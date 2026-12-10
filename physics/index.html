@@ -22,6 +22,39 @@ button{font-family:inherit}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .wrap{max-width:1040px;margin:0 auto;padding:0 16px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.cwwrap{overflow-x:auto;padding:4px 0}
+.cwg,.wsg{display:grid;gap:0;grid-auto-rows:var(--cs);width:max-content;margin:8px 0;border:2px solid var(--ink);user-select:none;-webkit-user-select:none}
+.cwb{background:var(--ink);width:var(--cs);height:var(--cs)}
+.cwc{position:relative;width:var(--cs);height:var(--cs);border:1px solid #8a94a6;background:#fff}
+.cwc i{position:absolute;top:0;left:2px;font-size:calc(var(--cs)*.3);line-height:1.1;font-style:normal;font-weight:700;color:#14263f;pointer-events:none;z-index:1}
+.cwc input{all:unset;box-sizing:border-box;width:100%;height:100%;text-align:center;font:700 calc(var(--cs)*.58)/1 var(--font-b,system-ui);color:#14263f;text-transform:uppercase;padding-top:calc(var(--cs)*.12);caret-color:transparent;cursor:pointer}
+.cwc.act{background:#e6efff}.cwc.cur{background:#ffe9a8}.cwc.bad{background:#ffc9c9}
+.cwc input:focus-visible{outline:2px solid #1D4E89;outline-offset:-2px}
+.cwcl{display:grid;grid-template-columns:1fr 1fr;gap:12px 24px}
+@media (max-width:640px){.cwcl{grid-template-columns:1fr}}
+.cwl{margin:0;padding:0;list-style:none;font-size:.92rem}
+.cwl li{padding:4px 6px;border-radius:6px;cursor:pointer;margin:2px 0}.cwl li.on{background:#ffe9a8;color:#14263f}
+.pzh{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:4px;margin:12px 0 6px}
+.pzh b{font-size:1.1rem}.pzh span{font-weight:600}
+.wsc{width:var(--cs);height:var(--cs);display:flex;align-items:center;justify-content:center;font:700 calc(var(--cs)*.55)/1 var(--font-b,system-ui);background:#fff;color:#14263f;border:1px solid #dfe5ee;touch-action:none;cursor:pointer}
+.wsg{touch-action:none}
+.wsc.sel{background:#9ad0f5!important}
+.wsl{list-style:none;margin:0;padding:0;columns:2 200px;column-gap:20px}
+.wsl li{padding:3px 0;break-inside:avoid}.wsl li.dn{text-decoration:line-through;opacity:.7}.wsl li.dn b{text-decoration:none;display:inline-block}
+.wbk{border:2px dashed var(--line);border-radius:12px;padding:10px 12px;margin:8px 0 12px}
+.wchip{font:inherit;font-weight:600;padding:4px 10px;border:1px solid var(--line);border-radius:99px;background:var(--surface);color:var(--ink);cursor:pointer;margin:2px}
+.wchip.used{opacity:.4;text-decoration:line-through}
+.gl{padding-left:22px}.gl li{margin:10px 0;line-height:2}
+.gap,.ui,.msel{font:inherit;padding:2px 6px;border:0;border-bottom:2px solid var(--ink);background:var(--bg);color:var(--ink);border-radius:4px 4px 0 0;text-align:center;max-width:100%}
+.ui{text-align:left;border:1px solid var(--line);border-bottom:2px solid var(--ink)}
+.gap.ok,.ui.ok,.msel.ok{background:#d6f5dd!important;border-color:#1b8a3a;color:#14263f}
+.gap.bad,.ui.bad,.msel.bad{background:#ffd9d9!important;border-color:#c0392b;color:#14263f}
+.mtc{display:grid;grid-template-columns:1fr 1.4fr;gap:20px}
+@media (max-width:640px){.mtc{grid-template-columns:1fr}}
+.ml,.mr{margin:0;padding-left:22px}.mr{list-style:none;padding:0}.ml li,.mr li{margin:8px 0;line-height:1.5}.ml li span{font-weight:700}
+.ukeys{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}.ukey{font:inherit;font-weight:700;min-width:40px;min-height:40px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);cursor:pointer}
+.ut td{vertical-align:middle}.ut .ui{width:100%;min-width:60px}
+@media print{.pz{font-size:10pt}.cwg,.wsg{margin:6px 0}.cwc input{color:#000}.cwc.act,.cwc.cur,.cwc.bad{background:#fff!important}.cwcl{grid-template-columns:1fr 1fr;font-size:9pt}.cwl li.on{background:none}.wsc{font-size:11pt}.gap,.ui,.msel{border-color:#000;background:#fff;color:#000}.gap.ok,.ui.ok,.msel.ok,.gap.bad,.ui.bad,.msel.bad{background:#fff!important}.wchip{border:1px solid #000;background:#fff;color:#000}.wsl li.dn{text-decoration:none;opacity:1}.cwwrap{overflow:visible}}
 </style>
 </head>
 <body>
@@ -514,7 +547,7 @@ function overlap(a,b){var A=toks(a);return toks(b).some(function(w){return A.ind
 function buildDefs(){
   return shuf(DEFS).slice(0,15).map(function(x){
     var base=x.t.replace(/\s*\(.*?\)\s*/g,'').trim();
-    var d=x.d.replace(new RegExp(base.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'s?','ig'),'_____');
+    var d=x.d.replace(new RegExp('(^|[^A-Za-z])'+base.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'(?:s|es)?(?![A-Za-z])','ig'),'$1_____');
     var cand=shuf(DEFS.filter(function(y){return y.t!==x.t&&!overlap(x.t,y.t)}));
     var same=cand.filter(function(y){return Math.abs(y.c-x.c)<=1}).slice(0,3);
     var ds=same.concat(cand.filter(function(y){return same.indexOf(y)<0})).slice(0,3);
@@ -878,7 +911,7 @@ function gBubble(){
     if(r>=rounds.length||lives<=0)return finish();
     busy=false;left=30;
     var x=rounds[r],base=x.t.replace(/\s*\(.*?\)\s*/g,'').trim();
-    var d=x.d.replace(new RegExp(base.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'s?','ig'),'_____');
+    var d=x.d.replace(new RegExp('(^|[^A-Za-z])'+base.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'(?:s|es)?(?![A-Za-z])','ig'),'$1_____');
     var cand=shuf(DEFS.filter(function(y){return y.t!==x.t&&y.t.length<=32&&!overlap(x.t,y.t)}));
     var same=cand.filter(function(y){return Math.abs(y.c-x.c)<=2}).slice(0,3);
     var op=shuf([x].concat(same.concat(cand.filter(function(y){return same.indexOf(y)<0})).slice(0,5)));
@@ -1629,6 +1662,9 @@ var LT=['Rookie','Observer','Experimenter','Calculator','Analyst','Physicist','Q
 function ltitle(l){return LT[Math.min(l-1,LT.length-1)]}
 function toast(t){var b=document.getElementById('toasts');if(!b){b=document.createElement('div');b.id='toasts';b.setAttribute('aria-live','polite');document.body.appendChild(b)}var d=document.createElement('div');d.className='toast';d.textContent=t;b.appendChild(d);setTimeout(function(){d.classList.add('out')},2600);setTimeout(function(){d.remove()},3000)}
 var BADGES=[
+ {id:'case5',e:'📰',n:'News Reader',d:'Finish 5 physics-in-the-news case studies',f:function(p){return (p.st.cs||0)>=5}},
+ {id:'puz5',e:'🧩',n:'Puzzle Solver',d:'Complete 5 crosswords or word searches',f:function(p){return (p.st.cw||0)+(p.st.ws||0)>=5}},
+ {id:'dr10',e:'📋',n:'Sheet Master',d:'Finish 10 practice sheets',f:function(p){return (p.st.dr||0)>=10}},
  {id:'first',e:'🎓',n:'First Steps',d:'Finish your first quiz',f:function(p){return p.st.q>=1}},
  {id:'perfect',e:'💯',n:'Perfect Score',d:'Get every question right in a quiz',f:function(p){return p.st.perf>=1}},
  {id:'q10',e:'📚',n:'Quiz Machine',d:'Finish 10 quizzes',f:function(p){return p.st.q>=10}},
@@ -2159,7 +2195,7 @@ var _route=route;
 route=function(){
   if(!D)return;
   if(q.value.trim().length>1)return _route();
-  var h=location.hash.replace('#',''),m=/^([a-z]+)(?:-(\w+))?$/.exec(h),F={study:study,daily:daily,weak:weak,boss:function(a){if(a)bossFight(a);else bossMenu()},cards:function(a){if(a)cardsRun(a);else cardsMenu()},map:mapPage,plan:plan,me:me,sims:simsMenu,sim:function(a){simPage(a)},practice:function(a){if(a)pracRun(a);else pracHub()},check:checkRun,labs:labsMenu,lab:labRun,finder:finderPage,invest:investPage,exam:examStart,fix:fixPage,bank:bankPage,sheets:sheetsMenu,sheet:sheetPage};
+  var h=location.hash.replace('#',''),m=/^([a-z]+)(?:-(\w+))?$/.exec(h),F={study:study,daily:daily,weak:weak,boss:function(a){if(a)bossFight(a);else bossMenu()},cards:function(a){if(a)cardsRun(a);else cardsMenu()},map:mapPage,plan:plan,me:me,sims:simsMenu,sim:function(a){simPage(a)},practice:function(a){if(a)pracRun(a);else pracHub()},check:checkRun,labs:labsMenu,lab:labRun,finder:finderPage,invest:investPage,exam:examStart,fix:fixPage,bank:bankPage,sheets:sheetsMenu,sheet:sheetPage,cases:casesPage,case:casePage,puzzles:puzzlesPage,cw:cwPage,ws:wsPage,drills:drillsPage,drill:drillPage};
   if(m&&F[m[1]]){KEYH=null;gstop();document.body.classList.toggle('ingame',m[1]==='sim');F[m[1]](m[2]);window.scrollTo(0,0);return}
   _route();
 };
@@ -2929,18 +2965,531 @@ function sheetPage(arg){
   });
 }
 
+/* ---------- physics in the news: case studies ---------- */
+var CASES=null;
+function loadC(cb){if(CASES)return cb();fetch('cases.json').then(function(r){return r.json()}).then(function(j){CASES=j;cb()}).catch(function(){app.innerHTML=crumb2('Physics in the news')+'<p>The case studies could not be loaded. Please refresh the page.</p>'})}
+function cdone(){var o=LS.get('lcp_case',{});return o&&typeof o==='object'?o:{}}
+function casesPage(){
+  hero.style.display='none';nav('study');
+  loadC(function(){
+    var done=cdone(),nd=CASES.filter(function(c){return done[c.id]}).length;
+    var h=crumb2('Physics in the news')+'<div class="ban" style="--c:#0b6e6e"><span class="em">📰</span><div><h2>Physics in the news</h2><p>Real stories from 2025 and 2026, each linked to the chapters they connect to. Read the story, look at the data, then answer the questions and check them against the marking scheme. '+nd+' of '+CASES.length+' done.</p></div></div>';
+    h+='<div class="labbox"><div class="axsel"><label>Chapter <select id="cfl"><option value="0">All chapters</option>'+D.chapters.map(function(c){return '<option value="'+c.n+'">'+c.n+'. '+esc(ttl(c))+'</option>'}).join('')+'</select></label></div><p class="hint" id="cc" style="margin:6px 0 0"></p></div><div class="grid" id="cl" style="margin-top:14px"></div>';
+    h+='<p class="hint" style="margin-top:14px">Summaries are written in our own words from the source named on each story, and figures are as that source reported them. The questions are original practice questions made for this site. They are not official examination questions.</p>';
+    app.innerHTML=h;
+    function draw(){
+      var n=+document.getElementById('cfl').value,l=CASES.filter(function(c){return !n||c.c.indexOf(n)>-1||c.also.indexOf(n)>-1});
+      document.getElementById('cc').textContent=l.length+' stor'+(l.length===1?'y':'ies')+(n?' for chapter '+n:'');
+      document.getElementById('cl').innerHTML=l.map(function(c){var d=done[c.id],mx=c.qs.reduce(function(a,q){return a+q.m},0);
+        return '<a class="card" style="--c:'+col(c.c[0])+'" href="#case-'+c.id+'"><span class="em">'+(d?'✅':EMO[c.c[0]])+'</span><span class="n">Chapter '+c.c.join(', ')+'</span><span class="t">'+esc(c.title)+'</span><span class="m">'+esc(c.src.split(' (')[0].split(',')[0])+' · '+(d?'your score '+d.s+'/'+d.m:mx+' marks')+'</span></a>'}).join('');
+    }
+    document.getElementById('cfl').onchange=draw;draw();
+  });
+}
+function casePage(id){
+  hero.style.display='none';nav('study');
+  loadC(function(){
+    var k=-1;CASES.forEach(function(c,i){if(c.id===id)k=i});
+    if(k<0){casesPage();return}
+    var c=CASES[k],done=cdone(),mx=c.qs.reduce(function(a,q){return a+q.m},0),cl=col(c.c[0]);
+    var h='<div class="crumb"><a href="#study">Study</a><span>/</span><a href="#cases">Physics in the news</a><span>/</span><span>'+esc(c.title.length>38?c.title.slice(0,36)+'…':c.title)+'</span></div>';
+    h+='<div class="ban" style="--c:'+cl+'"><span class="em">'+EMO[c.c[0]]+'</span><div><h2>'+esc(c.title)+'</h2><p>'+esc(c.src)+' · '+esc(c.date)+'</p><div class="chips">'+c.c.map(function(x){return '<span>Chapter '+x+'</span>'}).join('')+c.also.map(function(x){return '<span style="opacity:.8">Also ch '+x+'</span>'}).join('')+'</div></div></div>';
+    h+='<h3>The story</h3>'+c.summary.map(function(p){return '<p>'+esc(p)+'</p>'}).join('');
+    h+='<p class="noprint"><a class="qbtn alt" style="display:inline-block;text-decoration:none" href="'+esc(c.url)+'" target="_blank" rel="noopener">Read the original story ↗</a> <button class="qbtn alt" id="cp" type="button">Copy link</button></p><p class="hint" id="cpm" style="word-break:break-all;display:none"></p>';
+    h+='<h3>Key data</h3><table class="tb">'+c.facts.map(function(f){return '<tr><td><b>'+esc(f[0])+'</b></td><td>'+esc(f[1])+'</td></tr>'}).join('')+'</table>';
+    h+='<h3>Questions <small style="font-weight:600">('+mx+' marks)</small></h3><p class="hint">Answer on paper or type here, then open the marking scheme and give yourself marks.</p>';
+    c.qs.forEach(function(q,i){
+      h+='<div class="labbox cq" data-i="'+i+'"><p style="margin:0 0 8px"><b>'+esc(q.q)+'</b> <span class="hint">['+q.m+' mark'+(q.m>1?'s':'')+']</span></p><textarea class="ta" rows="3" aria-label="Your answer to question '+(i+1)+'"></textarea><div style="margin-top:8px"><button class="qbtn alt cm" type="button" aria-expanded="false">Show marking scheme</button> <label class="cb" style="display:inline-flex"><span>My mark&nbsp;</span><select class="cs" aria-label="My mark for question '+(i+1)+'">';
+      for(var m=0;m<=q.m;m++)h+='<option value="'+m+'">'+m+'</option>';
+      h+='</select><span>&nbsp;/ '+q.m+'</span></label></div><div class="ms" hidden><b>Marking scheme</b><ul style="margin:6px 0 0 18px;padding:0">'+q.ms.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul></div></div>';
+    });
+    h+='<div class="labbox"><p style="margin:0 0 8px"><b>Total: <span id="ct">0</span> / '+mx+'</b>'+(done[c.id]?' <span class="hint">· saved score '+done[c.id].s+'/'+done[c.id].m+'</span>':'')+'</p><button class="qbtn" id="csv" type="button">Save my score</button> <span class="hint" id="csm"></span></div>';
+    h+='<p class="noprint" style="margin-top:14px">'+(k>0?'<a class="qbtn alt" style="display:inline-block;text-decoration:none" href="#case-'+CASES[k-1].id+'">← Previous</a>':'')+(k<CASES.length-1?'<a class="qbtn alt" style="display:inline-block;text-decoration:none" href="#case-'+CASES[k+1].id+'">Next →</a>':'')+'<a class="qbtn alt" style="display:inline-block;text-decoration:none" href="#cases">All stories</a></p>';
+    app.innerHTML=h;
+    function tot(){var t=0;[].forEach.call(app.querySelectorAll('.cs'),function(s){t+=+s.value});document.getElementById('ct').textContent=t;return t}
+    [].forEach.call(app.querySelectorAll('.cq'),function(b){
+      var bt=b.querySelector('.cm'),ms=b.querySelector('.ms');
+      bt.onclick=function(){var o=ms.hidden;ms.hidden=!o;bt.textContent=o?'Hide marking scheme':'Show marking scheme';bt.setAttribute('aria-expanded',o?'true':'false')};
+      b.querySelector('.cs').onchange=tot;
+    });
+    document.getElementById('cp').onclick=function(){
+      var m=document.getElementById('cpm');m.style.display='block';m.textContent=c.url;
+      try{navigator.clipboard.writeText(c.url).then(function(){toast('Link copied')},function(){toast('Select the link below to copy it')})}catch(e){toast('Select the link below to copy it')}
+    };
+    document.getElementById('csv').onclick=function(){
+      var t=tot(),o=cdone(),first=!o[c.id];
+      if(!o[c.id]||t>=o[c.id].s)o[c.id]={s:t,m:mx,t:today()};
+      LS.set('lcp_case',o);
+      document.getElementById('csm').textContent='Saved: '+o[c.id].s+' / '+mx;
+      if(first){xp(15,'case study');try{var p=PL();p.st.cs=(p.st.cs||0)+1;SV(p);chk()}catch(e){}}
+    };
+  });
+}
+
+/* ---------- puzzles: crosswords and word searches ---------- */
+function pzTerms(c,min,max,multi){
+  var out=[],seen={};
+  DEFS.forEach(function(x){
+    if(c&&x.c!==c)return;
+    var t=x.t.replace(/\([^)]*\)/g,'').replace(/\s+/g,' ').trim();
+    if(!/^[A-Za-z][A-Za-z \-]*$/.test(t)||/ and /i.test(t))return;
+    var w=t.split(/[ \-]+/);if(w.length>3||(!multi&&w.length>1))return;
+    var a=t.replace(/[^A-Za-z]/g,'').toUpperCase();
+    if(a.length<min||a.length>max||seen[a])return;
+    seen[a]=1;out.push({a:a,t:t,len:w.map(function(z){return z.length}).join(','),p:x.p||'',d:x.d||'',c:x.c});
+  });
+  return out;
+}
+function pzPool(c,min,max,multi,need){
+  var l=pzTerms(c,min,max,multi),notes='';
+  if(c&&l.length<need){
+    var all=pzTerms(0,min,max,multi),have={};l.forEach(function(x){have[x.a]=1});
+    var near=all.filter(function(x){return !have[x.a]&&Math.abs(x.c-c)<=2&&x.c!==c});
+    near=shuf(near);var add=near.slice(0,need-l.length);
+    if(add.length){l=l.concat(add);notes='Chapter '+c+' has only a few suitable keywords, so some come from the chapters next to it.'}
+    if(l.length<need){var rest=shuf(all.filter(function(x){return !have[x.a]&&add.indexOf(x)<0})).slice(0,need-l.length);l=l.concat(rest);notes='Chapter '+c+' has only a few suitable keywords, so some come from nearby chapters.'}
+  }
+  return {l:l,notes:notes};
+}
+function pzClue(x,easy){
+  var src=(easy&&x.p&&x.p.length>12)?x.p:x.d,t=src;
+  x.t.replace(/\([^)]*\)/g,'').split(/[ \-]+/).forEach(function(tok){
+    if(tok.length<4)return;var st=tok.slice(0,Math.max(4,tok.length-2)).replace(/[^A-Za-z]/g,'');
+    if(st.length<4)return;try{t=t.replace(new RegExp('\\b'+st+'[a-z]*','ig'),'______')}catch(e){}
+  });
+  if(t.length>170){var k=t.lastIndexOf('. ',170);t=k>60?t.slice(0,k+1):t.slice(0,t.lastIndexOf(' ',165))+'…'}
+  return t;
+}
+function chSel(id,cur){return '<select id="'+id+'"><option value="0">Mixed: all chapters</option>'+D.chapters.map(function(c){return '<option value="'+c.n+'"'+(c.n===cur?' selected':'')+'>'+c.n+'. '+esc(ttl(c))+'</option>'}).join('')+'</select>'}
+function puzzlesPage(){
+  hero.style.display='none';nav('study');
+  var h=crumb2('Puzzles')+'<div class="ban" style="--c:#5B3E96"><span class="em">🧩</span><div><h2>Puzzles</h2><p>Crosswords and word searches built from the course keywords. A brand new puzzle every time, one chapter at a time or mixed. Every puzzle can be printed on A4.</p></div></div><div class="grid">'+
+  '<a class="card" style="--c:#5B3E96" href="#cw-0"><span class="em">✏️</span><span class="n">Crossword</span><span class="t">Keyword crossword</span><span class="m">Clues are the real definitions</span></a>'+
+  '<a class="card" style="--c:#0b6e6e" href="#ws-0"><span class="em">🔎</span><span class="n">Word search</span><span class="t">Keyword word search</span><span class="m">Drag or tap to find the words</span></a></div>';
+  app.innerHTML=h;
+}
+/* crossword */
+function cwBuild(words){
+  var N=23,best=null;
+  function fits(g,dm,w,r,c,dir){
+    var dr=dir?1:0,dc=dir?0:1,L=w.length,er=r+dr*L,ec=c+dc*L;
+    if(r<0||c<0||r+dr*(L-1)>=N||c+dc*(L-1)>=N)return -1;
+    if(r-dr>=0&&c-dc>=0&&g[r-dr][c-dc])return -1;
+    if(er<N&&ec<N&&g[er][ec])return -1;
+    var x=0;
+    for(var k=0;k<L;k++){
+      var rr=r+dr*k,cc=c+dc*k,ch=g[rr][cc];
+      if(ch){if(ch!==w[k]||(dm[rr][cc]&(dir?2:1)))return -1;x++}
+      else{
+        var ar=rr+dc,ac=cc+dr,br=rr-dc,bc=cc-dr;
+        if(ar<N&&ac<N&&g[ar][ac])return -1;
+        if(br>=0&&bc>=0&&g[br][bc])return -1;
+      }
+    }
+    return x;
+  }
+  for(var att=0;att<90;att++){
+    var ws=words.slice().sort(function(a,b){return b.a.length-a.a.length+(Math.random()-.5)*3});
+    var g=[],dm=[],pl=[];for(var i=0;i<N;i++){g.push(new Array(N).fill(''));dm.push(new Array(N).fill(0))}
+    var f=ws[0],r0=Math.floor(N/2),c0=Math.floor((N-f.a.length)/2);
+    for(var k=0;k<f.a.length;k++){g[r0][c0+k]=f.a[k];dm[r0][c0+k]|=1}
+    pl.push({w:f,r:r0,c:c0,dir:0});
+    var left=ws.slice(1);
+    for(var pass=0;pass<3&&left.length;pass++){
+      var next=[];
+      left.forEach(function(w){
+        var cand=[],bs=-1;
+        for(var r=0;r<N;r++)for(var c=0;c<N;c++)for(var dir=0;dir<2;dir++){
+          var x=fits(g,dm,w.a,r,c,dir);if(x>0){var sc=x*3+Math.random()*2;cand.push([sc,r,c,dir])}
+        }
+        if(!cand.length){next.push(w);return}
+        cand.sort(function(a,b){return b[0]-a[0]});var t=cand[0],dr=t[3]?1:0,dc=t[3]?0:1;
+        for(var k=0;k<w.a.length;k++){g[t[1]+dr*k][t[2]+dc*k]=w.a[k];dm[t[1]+dr*k][t[2]+dc*k]|=(t[3]?2:1)}
+        pl.push({w:w,r:t[1],c:t[2],dir:t[3]});
+      });
+      left=next;
+    }
+    var r1=N,r2=-1,c1=N,c2=-1;
+    pl.forEach(function(p){var L=p.w.a.length;r1=Math.min(r1,p.r);c1=Math.min(c1,p.c);r2=Math.max(r2,p.r+(p.dir?L-1:0));c2=Math.max(c2,p.c+(p.dir?0:L-1))});
+    var area=(r2-r1+1)*(c2-c1+1),sc=pl.length*45-area;
+    if(!best||sc>best.sc)best={sc:sc,pl:pl,r1:r1,c1:c1,H:r2-r1+1,W:c2-c1+1};
+  }
+  return best;
+}
+function cwPage(arg){
+  var c0=parseInt(arg,10)||0;hero.style.display='none';nav('study');
+  ensure(function(){
+    var st={c:c0,easy:LS.get('lcp_cweasy',false)===true};
+    var h=crumb2('Crossword')+'<div class="ban" style="--c:#5B3E96"><span class="em">✏️</span><div><h2>Keyword crossword</h2><p>Each clue is the definition of a keyword with the keyword itself hidden. Type straight into the grid. Use the arrow keys, or tap a clue to jump to it.</p></div></div><div class="labbox noprint"><div class="axsel"><label>Chapter '+chSel('pzc',c0)+'</label><label class="cb"><input type="checkbox" id="pze"'+(st.easy?' checked':'')+'> Plain-language clues (easier)</label><button class="qbtn" id="pzn" type="button" style="margin:0">New puzzle</button></div></div><div id="pzb"></div>';
+    app.innerHTML=h;
+    function run(){
+      st.c=+document.getElementById('pzc').value;st.easy=document.getElementById('pze').checked;LS.set('lcp_cweasy',st.easy);
+      var pool=pzPool(st.c,4,13,true,14),L=shuf(pool.l).slice(0,16);
+      var bd=cwBuild(L);cwDraw(bd,st,pool.notes);
+    }
+    document.getElementById('pzn').onclick=run;document.getElementById('pzc').onchange=run;document.getElementById('pze').onchange=run;
+    run();
+  });
+}
+function cwDraw(bd,st,notes){
+  var box=document.getElementById('pzb'),cells={},num=0,pl=bd.pl;
+  var starts={};pl.forEach(function(p){var k=(p.r-bd.r1)+','+(p.c-bd.c1);(starts[k]=starts[k]||[]).push(p)});
+  var keys=Object.keys(starts).sort(function(a,b){var x=a.split(',').map(Number),y=b.split(',').map(Number);return x[0]-y[0]||x[1]-y[1]});
+  keys.forEach(function(k){num++;starts[k].forEach(function(p){p.n=num})});
+  pl.forEach(function(p){for(var k=0;k<p.w.a.length;k++){var r=p.r-bd.r1+(p.dir?k:0),c=p.c-bd.c1+(p.dir?0:k),key=r+','+c;(cells[key]=cells[key]||{r:r,c:c,a:p.w.a[k],ws:[]}).ws.push(p)}});
+  var across=pl.filter(function(p){return !p.dir}).sort(function(a,b){return a.n-b.n}),down=pl.filter(function(p){return p.dir}).sort(function(a,b){return a.n-b.n});
+  var cs=Math.max(17,Math.min(36,Math.floor((Math.min(innerWidth,760)-40)/bd.W)));
+  var g='<div class="cwg" id="cwg" style="grid-template-columns:repeat('+bd.W+',var(--cs));--cs:'+cs+'px" role="grid" aria-label="Crossword grid">';
+  for(var r=0;r<bd.H;r++)for(var c=0;c<bd.W;c++){
+    var z=cells[r+','+c];
+    if(!z){g+='<div class="cwb"></div>';continue}
+    var n=starts[r+','+c]?starts[r+','+c][0].n:'';
+    g+='<div class="cwc" data-r="'+r+'" data-c="'+c+'">'+(n?'<i>'+n+'</i>':'')+'<input type="text" maxlength="1" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Row '+(r+1)+' column '+(c+1)+(n?', clue '+n:'')+'"></div>';
+  }
+  g+='</div>';
+  function cl(p){return '<li data-n="'+p.n+'" data-d="'+p.dir+'" tabindex="0"><b>'+p.n+'.</b> '+esc(pzClue(p.w,st.easy))+' <span class="hint">('+p.w.len+')</span></li>'}
+  var h='<article class="pz"><header class="pzh"><b>Keyword crossword</b><span>'+(st.c?'Chapter '+st.c+': '+esc(ttl(chRange(st.c))):'Mixed chapters')+'</span></header>';
+  h+=(notes?'<p class="hint noprint">'+esc(notes)+'</p>':'')+'<div class="cwwrap">'+g+'</div><div class="cwcl"><div><h3>Across</h3><ol class="cwl" id="cwa">'+across.map(cl).join('')+'</ol></div><div><h3>Down</h3><ol class="cwl" id="cwd">'+down.map(cl).join('')+'</ol></div></div></article>';
+  h+='<div class="labbox noprint"><p id="cwm" style="margin:0 0 8px"><b>'+pl.length+' words.</b> <span class="hint">Fill in the grid, then check it.</span></p><button class="qbtn" id="cwk" type="button">Check my answers</button><button class="qbtn alt" id="cwl" type="button">Reveal letter</button><button class="qbtn alt" id="cww" type="button">Reveal word</button><button class="qbtn alt" id="cwp" type="button">🖨️ Print</button><button class="qbtn alt" id="cwx" type="button">Show solution</button> <span class="hint" id="cwh"></span></div>';
+  box.innerHTML=h;
+  var cur={r:-1,c:-1,dir:0},used=0,won=false,inp={};
+  [].forEach.call(box.querySelectorAll('.cwc'),function(d){inp[d.dataset.r+','+d.dataset.c]=d.querySelector('input')});
+  function cellAt(r,c){return cells[r+','+c]}
+  function wordAt(r,c,dir){var z=cellAt(r,c);if(!z)return null;for(var i=0;i<z.ws.length;i++)if(z.ws[i].dir===dir)return z.ws[i];return null}
+  function hl(){
+    [].forEach.call(box.querySelectorAll('.cwc'),function(d){d.classList.remove('act','cur')});
+    var w=wordAt(cur.r,cur.c,cur.dir);if(!w)return;
+    for(var k=0;k<w.w.a.length;k++){var r=w.r-bd.r1+(w.dir?k:0),c=w.c-bd.c1+(w.dir?0:k);inp[r+','+c].parentNode.classList.add('act')}
+    inp[cur.r+','+cur.c].parentNode.classList.add('cur');
+    [].forEach.call(box.querySelectorAll('.cwl li'),function(li){li.classList.toggle('on',+li.dataset.n===w.n&&+li.dataset.d===w.dir)});
+  }
+  function focusCell(r,c,dir){
+    if(!cellAt(r,c))return;
+    if(dir==null){dir=cur.dir}
+    if(!wordAt(r,c,dir)){dir=dir?0:1}
+    cur={r:r,c:c,dir:dir};inp[r+','+c].focus();hl();
+  }
+  function step(d){
+    var w=wordAt(cur.r,cur.c,cur.dir);if(!w)return;
+    var r=cur.r+(cur.dir?d:0),c=cur.c+(cur.dir?0:d);
+    if(cellAt(r,c)&&wordAt(r,c,cur.dir))focusCell(r,c,cur.dir);
+  }
+  function checkWin(){
+    if(won)return;var all=true;Object.keys(cells).forEach(function(k){if((inp[k].value||'').toUpperCase()!==cells[k].a)all=false});
+    if(!all)return;won=true;
+    var m=document.getElementById('cwm');m.innerHTML='<b>🎉 Solved!</b> '+(used?'(with some help)':'No help used.');
+    try{var p=PL();p.st.cw=(p.st.cw||0)+1;SV(p)}catch(e){}
+    xp(used?5:25,'crossword');if(!used)confetti();
+  }
+  Object.keys(inp).forEach(function(k){
+    var el=inp[k],rc=k.split(',').map(Number);
+    el.addEventListener('focus',function(){if(cur.r!==rc[0]||cur.c!==rc[1]){cur.r=rc[0];cur.c=rc[1];if(!wordAt(rc[0],rc[1],cur.dir))cur.dir=cur.dir?0:1;hl()}});
+    el.addEventListener('click',function(){
+      var z=cellAt(rc[0],rc[1]);
+      if(cur.r===rc[0]&&cur.c===rc[1]&&z.ws.length>1)cur.dir=cur.dir?0:1;
+      hl();
+    });
+    el.addEventListener('input',function(){
+      var v=(el.value||'').replace(/[^A-Za-z]/g,'');el.value=v?v.slice(-1).toUpperCase():'';
+      el.parentNode.classList.remove('bad');
+      if(el.value){step(1);checkWin()}
+    });
+    el.addEventListener('keydown',function(e){
+      var k=e.key;
+      if(k==='ArrowRight'){e.preventDefault();cur.dir=0;focusCell(rc[0],rc[1]+1,0)}
+      else if(k==='ArrowLeft'){e.preventDefault();cur.dir=0;focusCell(rc[0],rc[1]-1,0)}
+      else if(k==='ArrowDown'){e.preventDefault();cur.dir=1;focusCell(rc[0]+1,rc[1],1)}
+      else if(k==='ArrowUp'){e.preventDefault();cur.dir=1;focusCell(rc[0]-1,rc[1],1)}
+      else if(k==='Backspace'&&!el.value){e.preventDefault();step(-1);var q=inp[cur.r+','+cur.c];if(q){q.value='';q.parentNode.classList.remove('bad')}}
+      else if(k===' '){e.preventDefault();var z=cellAt(rc[0],rc[1]);if(z.ws.length>1){cur.dir=cur.dir?0:1;hl()}}
+    });
+  });
+  [].forEach.call(box.querySelectorAll('.cwl li'),function(li){
+    function go(){var n=+li.dataset.n,d=+li.dataset.d,w=pl.filter(function(p){return p.n===n&&p.dir===d})[0];focusCell(w.r-bd.r1,w.c-bd.c1,d)}
+    li.onclick=go;li.onkeydown=function(e){if(e.key==='Enter')go()};
+  });
+  document.getElementById('cwk').onclick=function(){
+    var ok=0,bad=0,tot=Object.keys(cells).length;
+    Object.keys(cells).forEach(function(k){var v=(inp[k].value||'').toUpperCase(),d=inp[k].parentNode;d.classList.remove('bad');if(v===cells[k].a)ok++;else if(v){bad++;d.classList.add('bad')}});
+    document.getElementById('cwh').textContent=ok+' of '+tot+' letters correct'+(bad?'. Wrong letters are shaded red.':'.');
+  };
+  document.getElementById('cwl').onclick=function(){
+    var z=cellAt(cur.r,cur.c);if(!z){document.getElementById('cwh').textContent='Click a square first.';return}
+    inp[cur.r+','+cur.c].value=z.a;inp[cur.r+','+cur.c].parentNode.classList.remove('bad');used++;checkWin();
+  };
+  document.getElementById('cww').onclick=function(){
+    var w=wordAt(cur.r,cur.c,cur.dir);if(!w){document.getElementById('cwh').textContent='Click a square first.';return}
+    for(var k=0;k<w.w.a.length;k++){var q=inp[(w.r-bd.r1+(w.dir?k:0))+','+(w.c-bd.c1+(w.dir?0:k))];q.value=w.w.a[k];q.parentNode.classList.remove('bad')}used+=3;checkWin();
+  };
+  document.getElementById('cwx').onclick=function(){
+    Object.keys(cells).forEach(function(k){inp[k].value=cells[k].a;inp[k].parentNode.classList.remove('bad')});used+=99;won=true;
+    document.getElementById('cwm').innerHTML='<b>Solution shown.</b> <span class="hint">Try a new puzzle to earn XP.</span>';
+  };
+  document.getElementById('cwp').onclick=function(){try{window.print()}catch(e){}document.getElementById('cwh').textContent=' If nothing opened, use Ctrl+P (Cmd+P on a Mac).'};
+  var f0=across[0]||down[0];focusCell(f0.r-bd.r1,f0.c-bd.c1,f0.dir);
+  document.activeElement&&document.activeElement.blur&&document.activeElement.blur();hl();
+}
+/* word search */
+function wsBuild(words,size,dirs){
+  var DR={e:[0,1],s:[1,0],se:[1,1],ne:[-1,1],w:[0,-1],n:[-1,0],sw:[1,-1],nw:[-1,-1]};
+  for(var att=0;att<40;att++){
+    var g=[];for(var i=0;i<size;i++)g.push(new Array(size).fill(''));
+    var ws=words.slice().sort(function(a,b){return b.a.length-a.a.length}),pl=[],ok=true;
+    for(var wi=0;wi<ws.length&&ok;wi++){
+      var w=ws[wi],done=false;
+      for(var t=0;t<300&&!done;t++){
+        var d=DR[dirs[Math.floor(Math.random()*dirs.length)]],r=Math.floor(Math.random()*size),c=Math.floor(Math.random()*size),L=w.a.length;
+        var er=r+d[0]*(L-1),ec=c+d[1]*(L-1);if(er<0||ec<0||er>=size||ec>=size)continue;
+        var good=true;for(var k=0;k<L;k++){var ch=g[r+d[0]*k][c+d[1]*k];if(ch&&ch!==w.a[k]){good=false;break}}
+        if(!good)continue;
+        for(var k=0;k<L;k++)g[r+d[0]*k][c+d[1]*k]=w.a[k];
+        pl.push({w:w,r:r,c:c,dr:d[0],dc:d[1]});done=true;
+      }
+      if(!done)ok=false;
+    }
+    if(ok){
+      var A='ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+      for(var r=0;r<size;r++)for(var c=0;c<size;c++)if(!g[r][c])g[r][c]=A[Math.floor(Math.random()*26)];
+      return {g:g,pl:pl,size:size};
+    }
+  }
+  return null;
+}
+function wsPage(arg){
+  var c0=parseInt(arg,10)||0;hero.style.display='none';nav('study');
+  ensure(function(){
+    var st={easy:LS.get('lcp_wsd','e')};
+    var h=crumb2('Word search')+'<div class="ban" style="--c:#0b6e6e"><span class="em">🔎</span><div><h2>Keyword word search</h2><p>Find the hidden keywords. Drag across the letters, or tap the first and last letter of a word. Words can run forwards, and on harder settings they can go diagonally and backwards.</p></div></div><div class="labbox noprint"><div class="axsel"><label>Chapter '+chSel('pzc',c0)+'</label><label>Difficulty <select id="pzd"><option value="e">Easy (across and down)</option><option value="m">Medium (adds diagonals)</option><option value="h">Hard (all eight directions)</option></select></label><label class="cb"><input type="checkbox" id="pzde"> Show clues instead of the words</label><button class="qbtn" id="pzn" type="button" style="margin:0">New puzzle</button></div></div><div id="pzb"></div>';
+    app.innerHTML=h;document.getElementById('pzd').value=['e','m','h'].indexOf(st.easy)>-1?st.easy:'e';
+    function run(){
+      var c=+document.getElementById('pzc').value,dl=document.getElementById('pzd').value,clues=document.getElementById('pzde').checked;
+      LS.set('lcp_wsd',dl);
+      var pool=pzPool(c,4,12,false,12),L=shuf(pool.l).slice(0,dl==='e'?10:(dl==='m'?12:14));
+      var size=dl==='e'?12:(dl==='m'?13:15);
+      var dirs=dl==='e'?['e','s']:(dl==='m'?['e','s','se','ne']:['e','s','se','ne','w','n','sw','nw']);
+      var bd=wsBuild(L,size,dirs);
+      if(!bd){document.getElementById('pzb').innerHTML='<p>Could not build a puzzle. Press New puzzle to try again.</p>';return}
+      wsDraw(bd,c,clues,pool.notes);
+    }
+    document.getElementById('pzn').onclick=run;document.getElementById('pzc').onchange=run;document.getElementById('pzd').onchange=run;document.getElementById('pzde').onchange=run;
+    run();
+  });
+}
+function wsDraw(bd,c,clues,notes){
+  var box=document.getElementById('pzb'),n=bd.size,cs=Math.max(22,Math.min(34,Math.floor((Math.min(innerWidth,760)-40)/n)));
+  var g='<div class="wsg" id="wsg" style="grid-template-columns:repeat('+n+',var(--cs));--cs:'+cs+'px" role="grid" aria-label="Word search grid">';
+  for(var r=0;r<n;r++)for(var k=0;k<n;k++)g+='<div class="wsc" data-r="'+r+'" data-c="'+k+'" role="gridcell">'+bd.g[r][k]+'</div>';
+  g+='</div>';
+  var ls=bd.pl.slice().sort(function(a,b){return a.w.a<b.w.a?-1:1});
+  var h='<article class="pz"><header class="pzh"><b>Keyword word search</b><span>'+(c?'Chapter '+c+': '+esc(ttl(chRange(c))):'Mixed chapters')+'</span></header>'+(notes?'<p class="hint noprint">'+esc(notes)+'</p>':'')+'<div class="cwwrap">'+g+'</div><h3>Find these '+bd.pl.length+' keywords</h3><ul class="wsl" id="wsl">'+ls.map(function(p,i){
+    var txt=clues?pzClue(p.w,true)+' <span class="hint">('+p.w.a.length+' letters)</span>':esc(p.w.t.toUpperCase());
+    return '<li data-a="'+p.w.a+'">'+(clues?txt:txt)+'</li>'}).join('')+'</ul></article>';
+  h+='<div class="labbox noprint"><p id="wsm" style="margin:0 0 8px"><b><span id="wsn">0</span> of '+bd.pl.length+' found.</b></p><button class="qbtn alt" id="wsp" type="button">🖨️ Print</button><button class="qbtn alt" id="wsx" type="button">Show the words</button> <span class="hint" id="wsh"></span></div>';
+  box.innerHTML=h;
+  var grid=document.getElementById('wsg'),found={},start=null,end=null,down=false,pend=null,gave=false;
+  var colors=['#ffd166','#8CC152','#4FC3C3','#f4a261','#c3a6ff','#ff9aa2','#9ad0f5'];
+  function cell(r,k){return grid.querySelector('[data-r="'+r+'"][data-c="'+k+'"]')}
+  function line(a,b){
+    var dr=b[0]-a[0],dc=b[1]-a[1],L=Math.max(Math.abs(dr),Math.abs(dc));
+    if(L===0)return [a];
+    if(!(dr===0||dc===0||Math.abs(dr)===Math.abs(dc)))return null;
+    var sr=Math.sign(dr),sc=Math.sign(dc),o=[];for(var i=0;i<=L;i++)o.push([a[0]+sr*i,a[1]+sc*i]);return o;
+  }
+  function clearSel(){[].forEach.call(grid.querySelectorAll('.sel'),function(x){x.classList.remove('sel')})}
+  function paint(l){clearSel();if(l)l.forEach(function(p){cell(p[0],p[1]).classList.add('sel')})}
+  function evalLine(l){
+    if(!l||l.length<2)return;
+    var s=l.map(function(p){return bd.g[p[0]][p[1]]}).join(''),rs=s.split('').reverse().join('');
+    var hit=null;bd.pl.forEach(function(p){if(!found[p.w.a]&&(p.w.a===s||p.w.a===rs))hit=p});
+    if(!hit){toast('Not one of the words');return}
+    mark(hit,true);
+  }
+  var ci=0;
+  function mark(p,real){
+    if(found[p.w.a])return;found[p.w.a]=real?1:2;
+    var col=real?colors[ci++%colors.length]:'#ccc';
+    for(var k=0;k<p.w.a.length;k++){var z=cell(p.r+p.dr*k,p.c+p.dc*k);z.classList.add('fd');z.style.background=col;z.style.color='#14263f'}
+    var li=box.querySelector('li[data-a="'+p.w.a+'"]');if(li){li.classList.add('dn');if(clues&&!li.querySelector('b')){li.insertAdjacentHTML('beforeend',' <b>'+esc(p.w.t.toUpperCase())+'</b>')}}
+    var nf=Object.keys(found).length;
+    document.getElementById('wsn').textContent=nf;
+    if(real){if(nf===bd.pl.length&&!gave){try{var q=PL();q.st.ws=(q.st.ws||0)+1;SV(q)}catch(e){}xp(25,'word search');confetti();document.getElementById('wsm').innerHTML='<b>🎉 All '+nf+' found!</b>'}}
+  }
+  function pt(e){var el=document.elementFromPoint(e.clientX,e.clientY);if(el&&el.classList&&el.classList.contains('wsc'))return [+el.dataset.r,+el.dataset.c];return null}
+  grid.addEventListener('pointerdown',function(e){
+    var p=pt(e);if(!p)return;e.preventDefault();down=true;start=p;end=p;paint([p]);
+    try{grid.setPointerCapture(e.pointerId)}catch(x){}
+  });
+  grid.addEventListener('pointermove',function(e){
+    if(!down)return;var p=pt(e);if(!p)return;var l=line(start,p);if(l){end=p;paint(l)}
+  });
+  function up(e){
+    if(!down)return;down=false;
+    if(start&&end&&(start[0]!==end[0]||start[1]!==end[1])){var l=line(start,end);paint(null);pend=null;evalLine(l)}
+    else{
+      if(pend&&(pend[0]!==start[0]||pend[1]!==start[1])){var l2=line(pend,start);paint(null);var pp=pend;pend=null;if(l2)evalLine(l2);else toast('Words run in straight lines')}
+      else{pend=start;paint([start])}
+    }
+  }
+  grid.addEventListener('pointerup',up);grid.addEventListener('pointercancel',function(){down=false;paint(null)});
+  document.getElementById('wsp').onclick=function(){try{window.print()}catch(e){}document.getElementById('wsh').textContent=' If nothing opened, use Ctrl+P (Cmd+P on a Mac).'};
+  document.getElementById('wsx').onclick=function(){gave=true;bd.pl.forEach(function(p){mark(p,false)});document.getElementById('wsm').innerHTML='<b>Words shown.</b> <span class="hint">Try a new puzzle to earn XP.</span>'};
+}
+
+/* ---------- practice sheets: gap-fill, match-up, units and symbols ---------- */
+var UNITS=[
+[1,'Length','l','metre','m'],[1,'Mass','m','kilogram','kg'],[1,'Time','t','second','s'],[1,'Temperature (absolute)','T','kelvin','K'],
+[2,'Angle of incidence','i','degree','°'],[2,'Angle of reflection','r','degree','°'],
+[3,'Refractive index','n','none (a ratio)','none'],[3,'Critical angle','C','degree','°'],
+[4,'Focal length','f','metre','m'],[4,'Magnification','m','none (a ratio)','none'],
+[5,'Speed','v','metre per second','m s⁻¹'],[5,'Displacement','s','metre','m'],[5,'Velocity','v','metre per second','m s⁻¹'],
+[6,'Acceleration','a','metre per second squared','m s⁻²'],
+[8,'Force','F','newton','N'],[8,'Momentum','p','kilogram metre per second','kg m s⁻¹'],[8,'Weight','W','newton','N'],[8,'Impulse','Ft','newton second','N s'],
+[9,'Density','ρ','kilogram per cubic metre','kg m⁻³'],[9,'Pressure','P','pascal','Pa'],[9,'Gravitational field strength','g','newton per kilogram','N kg⁻¹'],
+[10,'Work done','W','joule','J'],[10,'Energy','E','joule','J'],[10,'Power','P','watt','W'],
+[11,'Angular velocity','ω','radian per second','rad s⁻¹'],[11,'Period','T','second','s'],[11,'Frequency','f','hertz','Hz'],
+[12,'Spring constant','k','newton per metre','N m⁻¹'],
+[13,'Temperature (Celsius)','θ','degree Celsius','°C'],
+[14,'Specific heat capacity','c','joule per kilogram per kelvin','J kg⁻¹ K⁻¹'],[14,'Specific latent heat','l','joule per kilogram','J kg⁻¹'],[14,'Heat energy','Q','joule','J'],
+[15,'Wavelength','λ','metre','m'],[15,'Wave speed','v','metre per second','m s⁻¹'],
+[18,'Electric charge','Q','coulomb','C'],
+[19,'Potential difference','V','volt','V'],
+[20,'Electric current','I','ampere','A'],
+[21,'Electromotive force (emf)','E','volt','V'],
+[22,'Resistance','R','ohm','Ω'],[22,'Resistivity','ρ','ohm metre','Ω m'],
+[23,'Electrical power','P','watt','W'],[23,'Electrical energy','E','joule','J'],
+[25,'Magnetic flux density','B','tesla','T'],[26,'Magnetic flux','Φ','weber','Wb'],
+[28,'Charge on an electron','e','coulomb','C'],
+[29,'Activity of a source','A','becquerel','Bq'],[29,'Half-life','T½','second','s'],
+[30,'Mass defect','Δm','kilogram','kg'],[30,'Energy released (E = mc²)','E','joule','J']
+];
+var UGRP=[['All topics',1,31],['Mechanics (ch 1 to 12)',1,12],['Heat and waves (ch 13 to 17)',13,17],['Electricity (ch 18 to 24)',18,24],['Magnetism and modern physics (ch 25 to 31)',25,31]];
+function drillsPage(){
+  hero.style.display='none';nav('study');
+  var h=crumb2('Practice sheets')+'<div class="ban" style="--c:#8A5A00"><span class="em">📋</span><div><h2>Practice sheets</h2><p>Self-marking sheets that are different every time you open them. Fill them in on screen and press Check, or print them and work on paper first.</p></div></div><div class="grid">'+
+  '<a class="card" style="--c:#8A5A00" href="#drill-gap"><span class="em">🧱</span><span class="n">Gap-fill</span><span class="t">Complete the definitions</span><span class="m">Word bank, tap a word to fill a gap</span></a>'+
+  '<a class="card" style="--c:#1D4E89" href="#drill-match"><span class="em">🔗</span><span class="n">Match-up</span><span class="t">Match the keyword</span><span class="m">Join each keyword to its meaning</span></a>'+
+  '<a class="card" style="--c:#9B1C31" href="#drill-units"><span class="em">📏</span><span class="n">Units</span><span class="t">Symbols and units</span><span class="m">Quantity, symbol, unit, unit symbol</span></a></div>';
+  app.innerHTML=h;
+}
+function drillPage(kind){
+  hero.style.display='none';nav('study');
+  var nm={gap:'Gap-fill',match:'Match-up',units:'Symbols and units'}[kind];
+  if(!nm){drillsPage();return}
+  ensure(function(){
+    var h='<div class="crumb"><a href="#study">Study</a><span>/</span><a href="#drills">Practice sheets</a><span>/</span><span>'+nm+'</span></div><div class="labbox noprint"><div class="axsel"><label>'+(kind==='units'?'Topic <select id="dc">'+UGRP.map(function(g,i){return '<option value="'+i+'">'+g[0]+'</option>'}).join('')+'</select>':'Chapter '+chSel('dc',0))+'</label><button class="qbtn" id="dn" type="button" style="margin:0">New sheet</button></div></div><div id="db"></div>';
+    app.innerHTML=h;
+    function run(){var v=+document.getElementById('dc').value;({gap:gapDraw,match:matchDraw,units:unitsDraw})[kind](v)}
+    document.getElementById('dn').onclick=run;document.getElementById('dc').onchange=run;run();
+  });
+}
+function dHead(t,c){return '<header class="pzh"><b>'+t+'</b><span>'+c+'</span></header>'}
+function dDone(key,score,max,what){
+  var p=PL();p.st.dr=(p.st.dr||0)+1;SV(p);
+  if(max&&score/max>=.8){xp(15,what);if(score===max)confetti()}else xp(5,what);
+}
+function dBtns(extra){return '<div class="labbox noprint"><p id="dm" style="margin:0 0 8px"><b></b></p>'+extra+'<button class="qbtn alt" id="dp" type="button">🖨️ Print</button> <span class="hint" id="dh"></span></div>'}
+function dPrint(){document.getElementById('dp').onclick=function(){try{window.print()}catch(e){}document.getElementById('dh').textContent=' If nothing opened, use Ctrl+P (Cmd+P on a Mac).'}}
+/* gap-fill */
+var STOPW={'which':1,'where':1,'there':1,'their':1,'these':1,'those':1,'being':1,'between':1,'through':1,'around':1,'another':1,'without':1,'because':1,'should':1,'would':1,'could':1,'about':1,'after':1,'before':1,'other':1,'always':1,'usually':1,'example':1,'called':1,'measured':1,'depends':1,'equal':1};
+function gapItem(x){
+  var d=x.d,m,re=/\b[A-Za-z]{6,}\b/g,c=[],ban=x.t.toLowerCase();
+  while((m=re.exec(d))){var w=m[0].toLowerCase();if(STOPW[w]||ban.indexOf(w.slice(0,5))>-1)continue;c.push({w:m[0],i:m.index})}
+  if(c.length<2)return null;
+  c=shuf(c).slice(0,2).sort(function(a,b){return a.i-b.i});
+  if(c[1].i<c[0].i+c[0].w.length+1)return null;
+  return {t:x.t,d:d,g:c};
+}
+function gapDraw(ch){
+  var src=DEFS.filter(function(x){return (!ch||x.c===ch)&&x.d.length>40&&x.d.length<200}),its=[];
+  shuf(src).forEach(function(x){if(its.length<8){var it=gapItem(x);if(it)its.push(it)}});
+  var all=its.reduce(function(a,it){return a.concat(it.g.map(function(g){return g.w}))},[]),bank=all.slice();
+  var extra=[];DEFS.forEach(function(x){(x.d.match(/\b[A-Za-z]{6,}\b/g)||[]).forEach(function(w){if(!STOPW[w.toLowerCase()])extra.push(w)})});
+  shuf(extra).forEach(function(w){if(bank.length<all.length+3&&bank.map(function(z){return z.toLowerCase()}).indexOf(w.toLowerCase())<0)bank.push(w)});
+  bank=shuf(bank);
+  var gi=0,h='<article class="pz">'+dHead('Gap-fill: complete the definitions',ch?'Chapter '+ch+': '+esc(ttl(chRange(ch))):'Mixed chapters')+'<div class="wbk"><b>Word bank:</b> '+bank.map(function(w,i){return '<button type="button" class="wchip" data-w="'+esc(w)+'">'+esc(w)+'</button>'}).join(' ')+'</div><ol class="gl">';
+  its.forEach(function(it){
+    var s='',pos=0;
+    it.g.forEach(function(g){s+=esc(it.d.slice(pos,g.i))+'<input class="gap" type="text" size="12" data-a="'+esc(g.w)+'" autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="Gap '+(++gi)+'">';pos=g.i+g.w.length});
+    s+=esc(it.d.slice(pos));
+    h+='<li><b>'+esc(it.t)+':</b> '+s+'</li>';
+  });
+  h+='</ol></article>'+dBtns('<button class="qbtn" id="dk" type="button">Check my answers</button><button class="qbtn alt" id="dx" type="button">Show answers</button>');
+  var box=document.getElementById('db');box.innerHTML=h;dPrint();
+  if(!its.length){box.innerHTML='<p>Not enough suitable definitions in this chapter. Choose Mixed or another chapter.</p>';return}
+  var gaps=[].slice.call(box.querySelectorAll('.gap')),last=null,fin=false,shown=false;
+  gaps.forEach(function(g){g.addEventListener('focus',function(){last=g});g.addEventListener('input',function(){g.classList.remove('ok','bad')})});
+  [].forEach.call(box.querySelectorAll('.wchip'),function(b){b.onclick=function(){
+    var t=(last&&!last.value)?last:gaps.filter(function(g){return !g.value})[0];if(!t)return;
+    t.value=b.dataset.w;t.classList.remove('ok','bad');b.classList.add('used');
+    var n=gaps.filter(function(g){return !g.value})[0];if(n){last=n;n.focus()}
+  }});
+  document.getElementById('dk').onclick=function(){
+    var ok=0;gaps.forEach(function(g){var r=g.value.trim().toLowerCase()===g.dataset.a.toLowerCase();g.classList.toggle('ok',r);g.classList.toggle('bad',!r&&!!g.value.trim());if(r)ok++});
+    document.getElementById('dm').innerHTML='<b>'+ok+' of '+gaps.length+' correct.</b>'+(ok<gaps.length?' <span class="hint">Red gaps are wrong. Grey-edged gaps are still empty.</span>':' 🎉');
+    if(!fin&&!shown){fin=true;dDone('gap',ok,gaps.length,'gap-fill')}
+  };
+  document.getElementById('dx').onclick=function(){shown=true;gaps.forEach(function(g){g.value=g.dataset.a;g.classList.add('ok');g.classList.remove('bad')});document.getElementById('dm').innerHTML='<b>Answers shown.</b> <span class="hint">New sheet for fresh practice.</span>'};
+}
+/* match-up */
+function matchDraw(ch){
+  var src=DEFS.filter(function(x){return (!ch||x.c===ch)&&x.p&&x.p.length>12&&x.p.length<150&&x.t.length<40}),seen={},l=[];
+  shuf(src).forEach(function(x){if(l.length<8&&!seen[x.t.toLowerCase()]){seen[x.t.toLowerCase()]=1;l.push(x)}});
+  if(l.length<4){document.getElementById('db').innerHTML='<p>Not enough keywords in this chapter. Choose Mixed or another chapter.</p>';return}
+  var order=shuf(l.map(function(x,i){return i})),L='ABCDEFGH';
+  var h='<article class="pz">'+dHead('Match-up: keyword to meaning',ch?'Chapter '+ch+': '+esc(ttl(chRange(ch))):'Mixed chapters')+'<p class="hint">Choose the letter of the meaning that fits each keyword.</p><div class="mtc"><div><ol class="ml">'+l.map(function(x,i){
+    return '<li><span>'+esc(x.t)+'</span> <select class="msel" data-i="'+i+'" aria-label="Meaning for '+esc(x.t)+'"><option value="">–</option>'+order.map(function(_,j){return '<option value="'+j+'">'+L[j]+'</option>'}).join('')+'</select></li>'}).join('')+'</ol></div><div><ul class="mr">'+order.map(function(oi,j){return '<li><b>'+L[j]+'.</b> '+esc(l[oi].p)+'</li>'}).join('')+'</ul></div></div></article>'+dBtns('<button class="qbtn" id="dk" type="button">Check my answers</button><button class="qbtn alt" id="dx" type="button">Show answers</button>');
+  var box=document.getElementById('db');box.innerHTML=h;dPrint();
+  var sels=[].slice.call(box.querySelectorAll('.msel')),fin=false,shown=false;
+  sels.forEach(function(s){s.onchange=function(){s.classList.remove('ok','bad')}});
+  function corr(i){return order.indexOf(i)}
+  document.getElementById('dk').onclick=function(){
+    var ok=0;sels.forEach(function(s){var i=+s.dataset.i,r=s.value!==''&&+s.value===corr(i);s.classList.toggle('ok',r);s.classList.toggle('bad',!r&&s.value!=='');if(r)ok++});
+    document.getElementById('dm').innerHTML='<b>'+ok+' of '+sels.length+' correct.</b>'+(ok<sels.length?' <span class="hint">Red answers are wrong. Change them and check again.</span>':' 🎉');
+    if(!fin&&!shown){fin=true;dDone('match',ok,sels.length,'match-up')}
+  };
+  document.getElementById('dx').onclick=function(){shown=true;sels.forEach(function(s){s.value=corr(+s.dataset.i);s.classList.add('ok');s.classList.remove('bad')});document.getElementById('dm').innerHTML='<b>Answers shown.</b> <span class="hint">New sheet for fresh practice.</span>'};
+}
+/* units and symbols */
+function uNorm(s){return String(s).toLowerCase().replace(/[\s·.\^*]/g,'').replace(/⁻¹/g,'-1').replace(/⁻²/g,'-2').replace(/⁻³/g,'-3').replace(/²/g,'2').replace(/³/g,'3').replace(/½/g,'1/2').replace(/µ/g,'u')}
+function uSym(s){var m={'ρ':'rho','ω':'omega','λ':'lambda','θ':'theta','Δ':'delta','Φ':'phi','Ω':'ohm','°':'deg'},t=String(s).replace(/\s/g,'');return t.replace(/[ρωλθΔΦΩ°]/g,function(c){return m[c]}).replace(/⁻¹/g,'-1').replace(/⁻²/g,'-2').replace(/⁻³/g,'-3').replace(/²/g,'2').replace(/³/g,'3').replace(/½/g,'1/2').replace(/[·.\^*]/g,'')}
+function uName(s){return String(s).toLowerCase().replace(/\(.*?\)/g,'').replace(/\b(\w+?)s\b/g,'$1').replace(/\s+/g,' ').trim()}
+function unitsDraw(gi){
+  var g=UGRP[gi]||UGRP[0],rows=UNITS.filter(function(r){return r[0]>=g[1]&&r[0]<=g[2]}),sel=shuf(rows).slice(0,12);
+  var keys='ρ ω λ θ Δ Φ Ω ° ⁻¹ ⁻² ² ³'.split(' ');
+  var h='<article class="pz">'+dHead('Symbols and units',esc(g[0]))+'<p class="hint">For each quantity write its usual symbol, the name of its SI unit and the unit symbol. Write ⁻¹ as -1 if you cannot type it. Write none for quantities with no unit.</p><div class="ukeys noprint" aria-label="Symbol keys">'+keys.map(function(k){return '<button type="button" class="ukey">'+k+'</button>'}).join('')+'</div><table class="tb ut"><thead><tr><th>Quantity</th><th>Symbol</th><th>Unit name</th><th>Unit symbol</th></tr></thead><tbody>'+sel.map(function(r,i){
+    return '<tr data-i="'+i+'"><td>'+esc(r[1])+' <small>(ch '+r[0]+')</small></td><td><input class="ui" data-k="2" size="4" autocomplete="off" spellcheck="false" aria-label="Symbol for '+esc(r[1])+'"></td><td><input class="ui" data-k="3" size="16" autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="Unit name for '+esc(r[1])+'"></td><td><input class="ui" data-k="4" size="8" autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="Unit symbol for '+esc(r[1])+'"></td></tr>'}).join('')+'</tbody></table></article>'+dBtns('<button class="qbtn" id="dk" type="button">Check my answers</button><button class="qbtn alt" id="dx" type="button">Show answers</button>');
+  var box=document.getElementById('db');box.innerHTML=h;dPrint();
+  if(!sel.length){box.innerHTML='<p>No rows for this topic.</p>';return}
+  var ins=[].slice.call(box.querySelectorAll('.ui')),last=null,fin=false,shown=false;
+  ins.forEach(function(x){x.addEventListener('focus',function(){last=x});x.addEventListener('input',function(){x.classList.remove('ok','bad')})});
+  [].forEach.call(box.querySelectorAll('.ukey'),function(b){b.onclick=function(){if(!last)last=ins[0];var s=last.selectionStart==null?last.value.length:last.selectionStart;last.value=last.value.slice(0,s)+b.textContent+last.value.slice(s);last.focus();try{last.setSelectionRange(s+1,s+1)}catch(e){}}});
+  function ok(x){
+    var r=sel[+x.closest('tr').dataset.i],k=+x.dataset.k,v=x.value.trim();
+    if(!v)return false;
+    if(k===2)return uSym(v)===uSym(r[2])||(r[2]==='T½'&&/^t(1\/2|½|half)$/i.test(v.replace(/\s/g,'')));
+    if(k===3)return uName(v)===uName(r[3])||(/^none/.test(r[3])&&/^(none|no unit|nil|unitless|ratio|-|—)$/.test(v.toLowerCase()));
+    if(/^none/.test(r[3]))return /^(none|no unit|nil|unitless|-|—)$/.test(v.toLowerCase());
+    return uNorm(v)===uNorm(r[4])||uSym(v)===uSym(r[4]);
+  }
+  document.getElementById('dk').onclick=function(){
+    var n=0;ins.forEach(function(x){var r=ok(x);x.classList.toggle('ok',r);x.classList.toggle('bad',!r&&!!x.value.trim());if(r)n++});
+    document.getElementById('dm').innerHTML='<b>'+n+' of '+ins.length+' correct.</b>'+(n<ins.length?' <span class="hint">Red answers are wrong. Empty boxes are not marked right.</span>':' 🎉');
+    if(!fin&&!shown){fin=true;dDone('units',n,ins.length,'units sheet')}
+  };
+  document.getElementById('dx').onclick=function(){shown=true;ins.forEach(function(x){var r=sel[+x.closest('tr').dataset.i];x.value=r[+x.dataset.k];x.classList.add('ok');x.classList.remove('bad')});document.getElementById('dm').innerHTML='<b>Answers shown.</b> <span class="hint">New sheet for fresh practice.</span>'};
+}
+
 /* ---------- wiring ---------- */
 var _study7=study;
 study=function(){
   _study7();
   var g=app.querySelector('.grid');if(!g)return;
   var ws=weakChapters();
-  [['#exam','#14263f','📝','Mock exam','Timed mock paper','Three sections, then mark your own'],['#fix','#0b6e6e','🩹','Fix it','Fix my weak chapters',ws.length?'Chapters '+ws.join(', ')+' need work':'Build a session from your weakest chapters'],['#bank','#5B3E96','🗃️','Practise','Question bank','Exam-style written questions with marking schemes'],['#sheets','#8A5A00','🖨️','Revise','Revision sheets','One printable A4 page per chapter']].reverse().forEach(function(x){
+  [['#exam','#14263f','📝','Mock exam','Timed mock paper','Three sections, then mark your own'],['#fix','#0b6e6e','🩹','Fix it','Fix my weak chapters',ws.length?'Chapters '+ws.join(', ')+' need work':'Build a session from your weakest chapters'],['#bank','#5B3E96','🗃️','Practise','Question bank','Exam-style written questions with marking schemes'],['#sheets','#8A5A00','🖨️','Revise','Revision sheets','One printable A4 page per chapter'],['#cases','#0b6e6e','📰','Read','Physics in the news','31 real stories with data questions'],['#puzzles','#5B3E96','🧩','Play','Crosswords and word searches','A fresh puzzle every time, printable'],['#drills','#8A5A00','📋','Practise','Practice sheets','Gap-fills, match-ups, units and symbols']].reverse().forEach(function(x){
     g.insertAdjacentHTML('afterbegin','<a class="card" style="--c:'+x[1]+'" href="'+x[0]+'"><span class="em">'+x[2]+'</span><span class="n">'+x[3]+'</span><span class="t">'+x[4]+'</span><span class="m">'+x[5]+'</span></a>');
   });
 };
 
 </script>
-<script data-goatcounter="https://fioslearning.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>

@@ -5,8 +5,8 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%2316324F'/%3E%3Cpath d='M25 52V27c0-8.5 5.2-13.5 13-13.5' fill='none' stroke='%23FFD166' stroke-width='6.5' stroke-linecap='round'/%3E%3Cpath d='M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z' fill='%238CC152'/%3E%3Cpath d='M15 33.5h26' stroke='%234FC3C3' stroke-width='5.5' stroke-linecap='round'/%3E%3Ccircle cx='48' cy='33.5' r='3.8' fill='%23FFD166'/%3E%3C/svg%3E">
 <meta name="theme-color" content="#0B1A2B">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FIOS Learning · Leaving Cert Science</title>
-<meta name="claude:search" content="FIOS Learning (Grow what you know): a landing page for Leaving Certificate science students to choose Agricultural Science or Physics, set against a night landscape where green farmland meets a starry sky of light rays and orbits. One search bar looks across both subjects' chapters, topics, worksheets and key words and opens the right chapter or the PDF itself. Also has a countdown to the exams, a continue button for the last subject opened, two key words of the day, a surprise-me topic button and two large subject doors. Also called a science study hub, subject picker or revision portal.">
+<title>FIOS Learning · Science</title>
+<meta name="claude:search" content="FIOS Learning (Grow what you know): a landing page for science students to choose Leaving Cert Agricultural Science, Leaving Cert Physics or Junior Cycle Science, set against a night landscape where green farmland meets a starry sky of light rays and orbits. One search bar looks across all three subjects' chapters, topics, worksheets and key words and opens the right chapter or the PDF itself. Also has a countdown to the exams, a continue button for the last subject opened, three key words of the day, a surprise-me topic button and three large subject doors. Also called a science study hub, subject picker or revision portal.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
@@ -93,8 +93,8 @@ a{color:inherit}button{font:inherit;color:inherit}
 </style>
 <header class="wrap hero">
   <div class="kicker"><a class="logo" href="./" aria-label="FIOS Learning home"><svg viewBox="0 0 64 64" width="46" height="46" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#16324F"/><path d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/><path d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/><path d="M15 33.5h26" stroke="#4FC3C3" stroke-width="5.5" stroke-linecap="round"/><circle cx="48" cy="33.5" r="3.8" fill="#FFD166"/></svg><span class="wm"><b>fios</b> learning</span></a><span class="tagl">Grow what you know</span></div>
-  <h1>What are you revising today?<span>Search both subjects, or pick one below.</span></h1>
-  <div class="stats" id="stats"><div><b>63</b>chapters</div><div><b>2</b>subjects</div></div>
+  <h1>What are you revising today?<span>Search all three subjects, or pick one below.</span></h1>
+  <div class="stats" id="stats"><div><b>100</b>chapters</div><div><b>3</b>subjects</div></div>
   <div class="tops">
     <div class="count" id="count" aria-live="polite"><b id="days">–</b><span><strong>days to the Leaving Cert</strong><small id="cnote">Written exams expected to start Wed 9 June 2027 (date not yet confirmed by the SEC)</small></span></div>
     <a class="cont" id="cont" hidden href="#"><span class="e" id="cemo"></span><span><small>Pick up where you left off</small><strong id="ctext">Continue</strong></span><span aria-hidden="true">→</span></a>
@@ -127,17 +127,18 @@ a{color:inherit}button{font:inherit;color:inherit}
 .chip.try{background:transparent;border-style:dashed}
 .hint{color:var(--muted);font-size:.95rem;margin-right:4px}
 </style>
-<section class="wrap" aria-label="Search both subjects">
+<section class="wrap" aria-label="Search all three subjects">
   <form class="search" id="sf" role="search">
     <div class="sbox">
       <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-      <input id="q" type="search" placeholder="Try: osmosis, lenses, barley, momentum…" aria-label="Search Ag Science and Physics" autocomplete="off">
+      <input id="q" type="search" placeholder="Try: osmosis, lenses, barley, density…" aria-label="Search Ag Science, Physics and Junior Cycle Science" autocomplete="off">
       <button type="button" id="lucky" title="Open a random topic">Surprise me</button>
     </div>
     <div class="filt" role="group" aria-label="Subject filter">
-      <button type="button" class="chip" data-s="" aria-pressed="true">Both</button>
-      <button type="button" class="chip" data-s="a" aria-pressed="false">🌾 Ag Science</button>
-      <button type="button" class="chip" data-s="p" aria-pressed="false">⚛️ Physics</button>
+      <button type="button" class="chip" data-s="" aria-pressed="true">All</button>
+      <button type="button" class="chip" data-s="a" aria-pressed="false">🌾 Ag Science (LC)</button>
+      <button type="button" class="chip" data-s="p" aria-pressed="false">⚛️ Physics (LC)</button>
+      <button type="button" class="chip" data-s="j" aria-pressed="false">🔬 Junior Cycle Science</button>
       <span class="hint" style="margin-left:10px">Popular:</span>
       <button type="button" class="chip try">soil</button>
       <button type="button" class="chip try">energy</button>
@@ -148,16 +149,16 @@ a{color:inherit}button{font:inherit;color:inherit}
 </section>
 
 <style>
-.res{margin-top:18px;max-width:1000px;display:none}
+.res{margin-top:18px;max-width:1160px;display:none}
 .res.on{display:block}
 .rhead{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:10px;color:var(--muted)}
 .rhead b{color:var(--ink)}
-.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media(max-width:980px){.cols{grid-template-columns:minmax(0,1fr)}}
 .col{background:var(--glass);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:18px;padding:14px}
 .col h3{font-size:1.05rem;display:flex;align-items:center;gap:8px;margin:2px 4px 10px}
 .col h3 small{font-family:'Source Sans 3',sans-serif;font-weight:600;color:var(--muted);font-size:.85rem;margin-left:auto}
-.col.a h3{color:var(--ag)}.col.p h3{color:var(--ph)}
+.col.a h3{color:var(--ag)}.col.p h3{color:var(--ph)}.col.j h3{color:#ff8a65}
 .hit{display:block;text-decoration:none;padding:10px 12px;border-radius:12px;border:1px solid transparent}
 .hit:hover,.hit:focus-visible{background:rgba(255,255,255,.08);border-color:var(--line)}
 .hit .k{display:inline-block;font-size:.78rem;font-weight:700;padding:1px 8px;border-radius:999px;margin-right:6px;background:rgba(255,255,255,.12);vertical-align:1px}
@@ -170,7 +171,7 @@ a{color:inherit}button{font:inherit;color:inherit}
 <section class="wrap"><div class="res" id="res" aria-live="polite"></div></section>
 
 <style>
-.doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.8vw,22px);padding-top:clamp(28px,4vw,48px)}
+.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:clamp(14px,1.8vw,22px);padding-top:clamp(28px,4vw,48px)}
 @media(max-width:700px){.doors{grid-template-columns:minmax(0,1fr)}}
 .door{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:clamp(360px,54vh,540px);border-radius:26px;overflow:hidden;text-decoration:none;color:#fff;isolation:isolate;border:1px solid var(--line);box-shadow:0 18px 50px rgba(0,0,0,.4);transition:transform .25s ease,box-shadow .25s ease}
 .door:hover{transform:translateY(-6px) rotate(-.4deg);box-shadow:0 26px 60px rgba(0,0,0,.5)}
@@ -186,6 +187,7 @@ a{color:inherit}button{font:inherit;color:inherit}
 .door:hover .go{gap:16px}
 .ag{background:#2c5a1f}.ag .go{background:#f2c14e;color:#1f3a17}
 .ph{background:#0f2038}.ph .go{background:#ffd166;color:#14263f}
+.jc{background:#17304f}.jc .go{background:#ff8a65;color:#2a1208}
 </style>
 <main class="wrap doors">
   <a class="door ag" href="ag/" aria-label="Open Agricultural Science resources">
@@ -214,7 +216,7 @@ a{color:inherit}button{font:inherit;color:inherit}
     <div class="txt">
       <h2>Agricultural Science</h2>
       <p>Soils, crops, animals and ecology, with the practicals and IIS coursework you need.</p>
-      <ul><li>32 chapters</li><li>Experiment lab</li><li>Case studies</li><li>Quizzes and games</li></ul>
+      <ul><li>Leaving Cert</li><li>32 chapters</li><li>Experiment lab</li><li>Case studies</li><li>Quizzes and games</li></ul>
       <span class="go">Open Ag Science <span aria-hidden="true">→</span></span>
     </div>
   </a>
@@ -243,18 +245,43 @@ a{color:inherit}button{font:inherit;color:inherit}
     <div class="txt">
       <h2>Physics</h2>
       <p>Mechanics, light, electricity and modern physics, with formulae, practice papers and planners.</p>
-      <ul><li>31 chapters</li><li>Formulae</li><li>Practice papers</li><li>Quizzes and games</li></ul>
+      <ul><li>Leaving Cert</li><li>31 chapters</li><li>Formulae</li><li>Practice papers</li><li>Quizzes and games</li></ul>
       <span class="go">Open Physics <span aria-hidden="true">→</span></span>
+    </div>
+  </a>
+  <a class="door jc" href="jc/" aria-label="Open Junior Cycle Science resources">
+    <svg class="scene" viewBox="0 0 600 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <radialGradient id="jv" cx=".3" cy=".2" r="1.1"><stop offset="0" stop-color="#2a6f6f"/><stop offset=".55" stop-color="#1b4a6b"/><stop offset="1" stop-color="#17304f"/></radialGradient>
+        <pattern id="jgrid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".06"/></pattern>
+      </defs>
+      <rect width="600" height="640" fill="url(#jv)"/><rect width="600" height="640" fill="url(#jgrid)"/>
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M250 120 H320 M262 120 V220 L190 360 Q176 392 208 394 H362 Q394 392 380 360 L308 220 V120" stroke="#cfeeee" stroke-width="5" fill="#7fd1d1" fill-opacity=".2"/>
+        <path d="M200 342 H370 L388 372 Q394 394 362 394 H208 Q176 394 182 372Z" fill="#ffd166" fill-opacity=".6" stroke="none"/>
+        <circle cx="250" cy="300" r="8" stroke="#fff" stroke-width="2.5" opacity=".8"/><circle cx="290" cy="270" r="5" stroke="#fff" stroke-width="2.5" opacity=".8"/><circle cx="320" cy="316" r="4" stroke="#fff" stroke-width="2.5" opacity=".8"/>
+        <g transform="translate(480 150)" stroke="#fff" stroke-opacity=".8" stroke-width="2.5"><ellipse rx="56" ry="20"/><ellipse rx="56" ry="20" transform="rotate(60)"/><ellipse rx="56" ry="20" transform="rotate(120)"/></g>
+        <circle cx="480" cy="150" r="9" fill="#ff8fa3" stroke="none"/>
+        <path d="M90 520 C80 470 120 430 170 430 C182 482 142 524 90 520Z" fill="#8CC152" stroke="none"/><path d="M92 518 C116 488 142 462 166 438" stroke="#2f6b1a" stroke-width="3.5"/>
+        <path d="M380 520 q22 -44 44 0 t44 0 t44 0" stroke="#ff8a65" stroke-width="3.5" opacity=".8"/>
+        <path d="M70 200 l16 -24 l16 24 l-16 24z" stroke="#ffd166" stroke-width="3"/>
+      </g>
+    </svg>
+    <div class="txt">
+      <h2>Junior Cycle Science</h2>
+      <p>Biology, chemistry, physics and Earth and space, with Bronze, Silver and Gold worksheets, practicals and puzzles.</p>
+      <ul><li>Junior Cycle</li><li>37 chapters</li><li>Practicals</li><li>Quizzes and flashcards</li></ul>
+      <span class="go">Open Junior Cycle Science <span aria-hidden="true">→</span></span>
     </div>
   </a>
 </main>
 
 <style>
-.wotd{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.8vw,22px);padding-top:clamp(22px,3vw,34px);padding-bottom:30px}
+.wotd{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:clamp(14px,1.8vw,22px);padding-top:clamp(22px,3vw,34px);padding-bottom:30px}
 @media(max-width:700px){.wotd{grid-template-columns:minmax(0,1fr)}}
 .word{background:var(--glass);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:20px;padding:20px 22px;display:flex;flex-direction:column;gap:6px}
 .word .lab{font-weight:700;font-size:.95rem}
-.word.a .lab{color:var(--ag)}.word.p .lab{color:var(--ph)}
+.word.a .lab{color:var(--ag)}.word.p .lab{color:var(--ph)}.word.j .lab{color:#ff8a65}
 .word h3{font-size:clamp(22px,2.6vw,28px)}
 .word p{margin:0;color:var(--muted)}
 .word .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
@@ -265,6 +292,7 @@ a{color:inherit}button{font:inherit;color:inherit}
 <section class="wrap wotd" aria-label="Key words of the day">
   <div class="word a" id="wa"><span class="lab">🌾 Ag Science key word of the day</span><h3>…</h3><p></p></div>
   <div class="word p" id="wp"><span class="lab">⚛️ Physics key word of the day</span><h3>…</h3><p></p></div>
+  <div class="word j" id="wj"><span class="lab">🔬 Junior Cycle Science key word of the day</span><h3>…</h3><p></p></div>
 </section>
 <style>
 .visit{display:none;grid-template-columns:auto minmax(0,1fr);gap:clamp(16px,3vw,36px);align-items:center;margin-bottom:30px;padding:22px 26px;border-radius:20px;background:var(--glass);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line)}
@@ -301,14 +329,14 @@ a{color:inherit}button{font:inherit;color:inherit}
     <div>
       <div class="kick">About us</div>
       <h2 id="about-h">What is FIOS Learning?</h2>
-      <p class="lead"><i>Fios</i> (say “fiss”) is the Irish word for <b>knowledge</b>. FIOS Learning is a free revision home for Leaving Cert science, built to help you <b>grow what you know</b>, one chapter at a time.</p>
+      <p class="lead"><i>Fios</i> (say “fiss”) is the Irish word for <b>knowledge</b>. FIOS Learning is a free revision home for Leaving Cert and Junior Cycle science, built to help you <b>grow what you know</b>, one chapter at a time.</p>
     </div>
   </div>
   <div class="about-grid">
     <div class="acard">
       <h3><span aria-hidden="true">🎓</span> Who it’s for</h3>
       <ul>
-        <li><b>Students</b> in 5th and 6th year taking Agricultural Science or Physics for the Leaving Cert.</li>
+        <li><b>Students</b> in 5th and 6th year taking Agricultural Science or Physics for the Leaving Cert, and Junior Cycle students studying Science.</li>
         <li><b>Teachers</b> who want ready-to-print notes, worksheets and posters for class.</li>
         <li><b>Parents</b> who want to see what their child is studying and help them revise.</li>
       </ul>
@@ -316,7 +344,7 @@ a{color:inherit}button{font:inherit;color:inherit}
     <div class="acard">
       <h3><span aria-hidden="true">📚</span> What’s inside</h3>
       <p>Every chapter has <b>revision notes, worksheets, key words and a quiz</b>. On top of that there are games, experiments, practice papers, revision planners and, for Physics, chapter posters and a formulae sheet.</p>
-      <p>Search both subjects at once from the box at the top of this page.</p>
+      <p>Search all three subjects at once from the box at the top of this page.</p>
     </div>
     <div class="acard">
       <h3><span aria-hidden="true">🌱</span> The name and the logo</h3>
@@ -333,18 +361,18 @@ a{color:inherit}button{font:inherit;color:inherit}
     <a class="vbtn" id="vlink" href="#" target="_blank" rel="noopener">See visitor locations <span aria-hidden="true">→</span></a>
   </div>
 </div></section>
-<footer class="foot"><span class="fmk"><svg viewBox="0 0 64 64" width="22" height="22" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#16324F"/><path d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/><path d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/><path d="M15 33.5h26" stroke="#4FC3C3" stroke-width="5.5" stroke-linecap="round"/><circle cx="48" cy="33.5" r="3.8" fill="#FFD166"/></svg><strong>FIOS Learning</strong></span> · Grow what you know · Bookmark this page to get back to both subjects.</footer>
+<footer class="foot"><span class="fmk"><svg viewBox="0 0 64 64" width="22" height="22" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#16324F"/><path d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/><path d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/><path d="M15 33.5h26" stroke="#4FC3C3" stroke-width="5.5" stroke-linecap="round"/><circle cx="48" cy="33.5" r="3.8" fill="#FFD166"/></svg><strong>FIOS Learning</strong></span> · Grow what you know · Bookmark this page to get back to all your subjects.</footer>
 
 <script>
 {
-const URL={a:'ag/',p:'physics/'};
-const NAME={a:'Ag Science',p:'Physics'},KIND=['Chapter','Topic','Resource','Key word'];
+const URL={a:'ag/',p:'physics/',j:'jc/'};
+const NAME={a:'Ag Science',p:'Physics',j:'Junior Cycle Science'},KIND=['Chapter','Topic','Resource','Key word'];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pad=n=>String(n).padStart(2,'0');
 const link=(s,n)=>URL[s]+(n?'#ch'+pad(n):'#course');
 const $=id=>document.getElementById(id);
 const q=$('q'),res=$('res');
-let D=null,CH={a:{},p:{}},subj='';
+let D=null,CH={a:{},p:{},j:{}},subj='';
 
 /* stars */
 const st=$('stars');let sv='';for(let i=0;i<90;i++){const x=(i*397)%1600,y=(i*211)%560,r=((i*7)%3)*.5+.6;sv+=`<circle class="${i%3?'':'tw'}" cx="${x}" cy="${y}" r="${r}" opacity="${.3+((i*13)%7)/10}" style="animation-delay:-${i%5}s"/>`}st.innerHTML=sv;
@@ -356,7 +384,7 @@ function search(raw){
   const w=norm(raw).split(/\s+/).filter(Boolean);
   if(!w.length){res.classList.remove('on');res.innerHTML='';return}
   if(!D){res.classList.add('on');res.innerHTML='<div class="none">Loading the index…</div>';return}
-  const out={a:[],p:[]};
+  const out={a:[],p:[],j:[]};
   for(const r of D.r){
     if(subj&&r[0]!==subj)continue;
     const t=norm(r[2]),d=norm(r[3]);let sc=0,ok=true;
@@ -366,22 +394,22 @@ function search(raw){
     sc+=[5,3,0,2][r[1]];
     out[r[0]].push([sc,r]);
   }
-  const total=out.a.length+out.p.length;
+  const total=out.a.length+out.p.length+out.j.length;
   const col=s=>{
     if(subj&&subj!==s)return '';
     const L=out[s].sort((x,y)=>y[0]-x[0]),show=L.slice(0,7);
-    let h=`<div class="col ${s}"><h3>${s==='a'?'🌾':'⚛️'} ${NAME[s]}<small>${L.length} match${L.length===1?'':'es'}</small></h3>`;
+    let h=`<div class="col ${s}"><h3>${({a:'🌾',p:'⚛️',j:'🔬'})[s]} ${NAME[s]}<small>${L.length} match${L.length===1?'':'es'}</small></h3>`;
     if(!show.length)h+=`<div class="none">Nothing in ${NAME[s]} for that.</div>`;
     for(const [,r] of show){
       const n=r[4],ct=n?`Ch ${n} · ${CH[s][n]||''}`:'Whole course';
       const d=r[1]===3?r[3]:(r[1]===0?`Chapter ${n}`:ct+(r[3]?' · '+r[3]:''));
       const pdf=r[1]===2&&r[5];
-      h+=`<a class="hit" data-s="${s}" href="${pdf?URL[s]+'f/'+r[5]+'.pdf':link(s,n)}"><span class="k">${pdf?'📄 PDF':KIND[r[1]]}</span><span class="t">${hl(r[2],w)}</span><span class="d">${r[1]===3?esc(ct)+' — ':''}${hl(d,w)}</span></a>`;
+      h+=`<a class="hit" data-s="${s}" href="${pdf?URL[s]+'#pdf-'+r[5]:link(s,n)}"><span class="k">${pdf?'📄 PDF':KIND[r[1]]}</span><span class="t">${hl(r[2],w)}</span><span class="d">${r[1]===3?esc(ct)+' — ':''}${hl(d,w)}</span></a>`;
     }
     if(L.length>7)h+=`<a class="more" href="${URL[s]}">Search all ${L.length} in ${NAME[s]} →</a>`;
     return h+'</div>';
   };
-  res.innerHTML=`<div class="rhead"><span><b>${total}</b> result${total===1?'':'s'} for “${esc(raw.trim())}”</span><span>PDFs open straight away; other results open their chapter</span></div><div class="cols"${subj?' style="grid-template-columns:minmax(0,1fr)"':''}>${col('a')}${col('p')}</div>`;
+  res.innerHTML=`<div class="rhead"><span><b>${total}</b> result${total===1?'':'s'} for “${esc(raw.trim())}”</span><span>PDFs open straight away; other results open their chapter</span></div><div class="cols"${subj?' style="grid-template-columns:minmax(0,1fr)"':''}>${col('a')}${col('p')}${col('j')}</div>`;
   res.classList.add('on');
 }
 
@@ -402,7 +430,7 @@ $('lucky').addEventListener('click',()=>{
 
 function wotd(){
   const day=Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5);
-  for(const s of ['a','p']){
+  for(const s of ['a','p','j']){
     const ws=D.r.filter(r=>r[0]===s&&r[1]===3&&r[3].length>25&&r[3].length<220);
     let i=day%ws.length;
     const box=$('w'+s);
@@ -424,34 +452,36 @@ const EXAM=[2027,5,9];
 })();
 
 /* remember the last subject opened */
-const LAST={a:['🌾','Continue with Ag Science'],p:['⚛️','Continue with Physics']};
+const LAST={a:['🌾','Continue with Ag Science'],p:['⚛️','Continue with Physics'],j:['🔬','Continue with Junior Cycle Science']};
 function remember(s){try{localStorage.setItem('hub-last',s)}catch(e){}}
 document.querySelector('.door.ag').addEventListener('click',()=>remember('a'));
 document.querySelector('.door.ph').addEventListener('click',()=>remember('p'));
+document.querySelector('.door.jc').addEventListener('click',()=>remember('j'));
 res.addEventListener('click',e=>{const a=e.target.closest('a[data-s]');if(a)remember(a.dataset.s)});
-document.addEventListener('click',e=>{const a=e.target.closest('.word a');if(a)remember(a.closest('.word').classList.contains('a')?'a':'p')});
+document.addEventListener('click',e=>{const a=e.target.closest('.word a');if(a)remember(['a','p','j'].find(x=>a.closest('.word').classList.contains(x)))});
 try{const s=localStorage.getItem('hub-last');if(LAST[s]){const c=$('cont');c.href=URL[s];$('cemo').textContent=LAST[s][0];$('ctext').textContent=LAST[s][1];c.hidden=false;c.addEventListener('click',()=>remember(s))}}catch(e){}
 
 /* visitor counter: set GC to your GoatCounter code (the "fios" in fios.goatcounter.com).
    Works on the public site only; claude.ai pages block outside services, so it stays hidden there. */
-const GC='fioslearning';
+const GC='';
 (function(){
   if(!GC||/claude\.ai|claudeusercontent/.test(location.hostname))return;
   const base='https://'+GC+'.goatcounter.com';
   const sc=document.createElement('script');sc.async=true;sc.src='https://gc.zgo.at/count.js';sc.dataset.goatcounter=base+'/count';document.body.appendChild(sc);
   $('vlink').href=base;
   fetch(base+'/counter/TOTAL.json').then(r=>r.ok?r.json():Promise.reject()).then(d=>{
-    const n=d.count_unique||d.count;if(!n||/^0$/.test(String(n).trim()))return;
+    const n=d.count_unique||d.count;if(!n)return;
     $('vnum').textContent=String(n);
     $('vlab').textContent=d.count_unique?'visitors to FIOS Learning':'visits to FIOS Learning';
     $('visit').classList.add('on');
   }).catch(()=>{});
 })();
 
-fetch('search.json').then(r=>r.json()).then(d=>{
-  D=d;for(const s of ['a','p'])for(const [n,t] of d.ch[s])CH[s][n]=t;
+Promise.all([fetch('search.json').then(r=>r.json()),fetch('search-j.json').then(r=>r.json()).catch(()=>({ch:[],r:[]}))]).then(([d,j])=>{
+  d.ch.j=j.ch;d.r=d.r.concat(j.r);
+  D=d;for(const s of ['a','p','j'])for(const [n,t] of d.ch[s])CH[s][n]=t;
   const kw=d.r.filter(r=>r[1]===3).length,rs=d.r.filter(r=>r[1]===2).length;
-  $('stats').innerHTML=`<div><b>${d.ch.a.length+d.ch.p.length}</b>chapters</div><div><b>${rs.toLocaleString()}</b>resources</div><div><b>${kw.toLocaleString()}</b>key words</div><div><b>2</b>subjects</div>`;
+  $('stats').innerHTML=`<div><b>${d.ch.a.length+d.ch.p.length+d.ch.j.length}</b>chapters</div><div><b>${rs.toLocaleString()}</b>resources</div><div><b>${kw.toLocaleString()}</b>key words</div><div><b>3</b>subjects</div>`;
   wotd();if(q.value)search(q.value);
 }).catch(()=>{$('stats').insertAdjacentHTML('beforeend','<div>Search is unavailable right now.</div>')});
 }

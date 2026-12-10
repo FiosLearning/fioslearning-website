@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%2316324F'/%3E%3Cpath d='M25 52V27c0-8.5 5.2-13.5 13-13.5' fill='none' stroke='%23FFD166' stroke-width='6.5' stroke-linecap='round'/%3E%3Cpath d='M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z' fill='%238CC152'/%3E%3Cpath d='M15 33.5h26' stroke='%234FC3C3' stroke-width='5.5' stroke-linecap='round'/%3E%3Ccircle cx='48' cy='33.5' r='3.8' fill='%23FFD166'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#0f2038">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FIOS Learning · Junior Cycle Science</title>
+<meta name="claude:search" content="FIOS Learning: a friendly study website for Junior Cycle Science students with a page for each of 37 chapters across Biological, Chemical, Physical and Earth and Space worlds. Each chapter groups printable PDFs (revision notes, keywords, Bronze Silver Gold worksheets, quizzes, puzzles, practicals) into learn, practise and test steps, plus a self-marking quiz and keyword flashcards. Colourful topic cards, search, progress ticks and dark mode. Also called a science revision hub or class resource library.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* plan: navy hero with a flask, leaf and atom motif; four strand colours (green, orange, blue, teal); every chapter has an emoji and a Learn - Practise - Test path */
+:root{--bg:#f1f5fa;--surface:#fff;--ink:#14263f;--muted:#586a80;--line:#d9e1ec;--accent:#0b6e6e;--accent-ink:#fff;--head:#0f2038;--head-ink:#fff;--soft:#e7eef7;--font-d:'Sora',system-ui,sans-serif;--font-b:'Source Sans 3',system-ui,sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1522;--surface:#162238;--ink:#e8eef7;--muted:#a0b1c7;--line:#2a3a55;--accent:#4fc3c3;--accent-ink:#06222a;--head:#09111e;--head-ink:#e8eef7;--soft:#1b2a44;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-b);font-size:17px;line-height:1.5}
+h1,h2,h3{font-family:var(--font-d);text-wrap:balance;margin:0;line-height:1.2}
+a{color:inherit}button{font-family:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<style>.pgi{position:relative;overflow:hidden;width:100%;max-width:860px;aspect-ratio:827/1170;margin:0 auto 16px;background:#fff;border:1px solid var(--line);box-shadow:0 2px 10px rgba(0,0,0,.08)}.pgi img{position:absolute;left:0;width:100%;display:block}@media print{.nav,.wrap>p,.wrap>h2,footer{display:none!important}.pgi{margin:0;border:0;box-shadow:none;max-width:100%;break-after:page}}</style>
+<link rel="stylesheet" href="game.css">
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:var(--head);color:var(--head-ink);box-shadow:0 2px 12px rgba(0,0,0,.25)}
+.nav .wrap{display:flex;align-items:center;gap:6px 14px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.brand{font-family:var(--font-d);font-weight:800;text-decoration:none;display:flex;gap:8px;align-items:center;margin-right:auto;font-size:1.05rem}
+.nav a.back{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:6px 12px;border-radius:10px;text-decoration:none;font-weight:700;font-size:.92rem;white-space:nowrap;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28)}
+.nav a.back:hover{background:rgba(255,255,255,.22)}
+.nav a.l{text-decoration:none;padding:8px 12px;border-radius:8px;font-weight:600;font-size:.95rem;opacity:.9}
+.nav a.l:hover,.nav a.l.on{background:rgba(255,255,255,.14);opacity:1}
+.nav input{flex:1 1 100%;order:5;padding:10px 14px;border-radius:10px;border:0;font:inherit;background:#fff;color:#14263f;min-width:0}
+@media (min-width:760px){.nav input{flex:0 1 240px;order:0}}
+.hero{background:radial-gradient(1200px 400px at 85% -10%,#1d4e89 0%,transparent 60%),linear-gradient(135deg,#0f2038,#17406b);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;gap:18px;grid-template-columns:1fr;align-items:center;padding-top:30px;padding-bottom:42px}
+@media (min-width:820px){.hero .wrap{grid-template-columns:1.2fr .8fr}}
+.hero h1{font-size:clamp(1.9rem,5vw,2.9rem);font-weight:800}
+.hero p{margin:12px 0 0;color:#cfdcef;font-size:1.1rem;max-width:52ch}
+.hero svg{width:100%;max-width:400px;justify-self:center}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 20px;border-radius:12px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
+.btn.p{background:#ffd166;color:#14263f}.btn.s{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.3)}
+.btn:hover{filter:brightness(1.08)}
+</style>
+<nav class="nav" aria-label="Main"><div class="wrap">
+  <a class="back" href="../" title="Back to the subject picker"><span aria-hidden="true">←</span> Back to subjects</a>
+  <a class="brand" href="#" aria-label="FIOS Learning, Junior Cycle Science home"><svg viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" style="flex:none"><rect width="64" height="64" rx="15" fill="#16324F" stroke="rgba(255,255,255,.25)" stroke-width="2"/><path d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/><path d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/><path d="M15 33.5h26" stroke="#4FC3C3" stroke-width="5.5" stroke-linecap="round"/><circle cx="48" cy="33.5" r="3.8" fill="#FFD166"/></svg><span style="white-space:nowrap"><span style="font-weight:800">fios</span> <span style="font-family:var(--font-b);font-weight:600;opacity:.8">learning</span></span><span style="font-family:var(--font-b);font-size:.8rem;font-weight:700;padding:2px 10px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);white-space:nowrap">Junior Cycle Science</span></a>
+  <a class="l" id="n-home" href="#">Chapters</a>
+  <a class="l" id="n-quiz" href="#quiz">Quizzes</a>
+  <a class="l" id="n-cards" href="#cards">Flashcards</a>
+  <a class="l" id="n-games" href="#games">Games</a>
+  <a class="l" id="n-course" href="#course">Whole course</a>
+  <a class="chip" id="chip" href="#me" title="Your level and streak">Lv 1</a>
+  <input id="q" type="search" placeholder="Search: osmosis, density, circuit..." aria-label="Search keywords and chapters" autocomplete="off">
+</div></nav>
+<header class="hero" id="hero"><div class="wrap">
+  <div>
+    <h1>Study Junior Cycle Science your way</h1>
+    <p>Notes, keywords, Bronze, Silver and Gold worksheets, practicals, puzzles and quizzes for 37 chapters. Pick a chapter and follow three steps: learn it, practise it, test yourself.</p>
+    <div class="cta"><a class="btn p" href="#quiz">🎯 Try a quiz</a><a class="btn p" href="#cards">🃏 Flashcards</a><a class="btn p" href="#games">🎮 Play games</a><a class="btn s" href="#course">📚 Whole course</a></div>
+  </div>
+  <svg viewBox="0 0 420 270" role="img" aria-label="Decorative drawing of a flask, a leaf and an atom">
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M170 40 H210 M180 40 V100 L130 200 Q122 220 142 222 H238 Q258 220 250 200 L200 100 V40" stroke="#cfeeee" stroke-width="4" fill="#7fd1d1" fill-opacity=".18"/>
+      <path d="M146 192 H234 L248 214 Q252 222 238 222 H142 Q128 222 132 214Z" fill="#ffd166" fill-opacity=".55" stroke="none"/>
+      <circle cx="176" cy="160" r="6" stroke="#fff" stroke-width="2" opacity=".8"/><circle cx="198" cy="140" r="4" stroke="#fff" stroke-width="2" opacity=".8"/><circle cx="210" cy="168" r="3" stroke="#fff" stroke-width="2" opacity=".8"/>
+      <g stroke="#fff" stroke-opacity=".8" stroke-width="2"><ellipse cx="330" cy="70" rx="40" ry="14"/><ellipse cx="330" cy="70" rx="40" ry="14" transform="rotate(60 330 70)"/><ellipse cx="330" cy="70" rx="40" ry="14" transform="rotate(120 330 70)"/></g>
+      <circle cx="330" cy="70" r="7" fill="#ff8fa3" stroke="none"/>
+      <path d="M300 230 C290 190 320 160 360 160 C370 200 340 232 300 230Z" fill="#8CC152" stroke="none"/><path d="M302 228 C320 205 340 188 356 168" stroke="#2f6b1a" stroke-width="3"/>
+      <path d="M60 80 l12 -18 l12 18 l-12 18z" stroke="#ffd166" stroke-width="3"/><path d="M40 150 q14 -26 28 0 t28 0" stroke="#7fd1d1" stroke-width="3"/>
+    </g>
+  </svg>
+</div></header>
+<main><div class="wrap" id="app"><p>Loading resources...</p></div></main>
+<div class="foot" style="text-align:center;color:var(--muted);font-size:.9rem;padding:10px 16px 40px">Print on A4. Resources follow the Junior Cycle Science specification. Printable answer keys are not on this site: answers appear after you finish a quiz.</div>
+<style>
+main{padding:22px 0 50px}
+.crumb{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 14px;color:var(--muted);font-size:.95rem}
+.crumb a{color:var(--accent);font-weight:700}
+.sec-t{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:30px 0 4px}
+.sec-t h2{font-size:1.25rem}
+.sec-s{margin:0 0 12px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:14px}
+.card{position:relative;display:flex;flex-direction:column;gap:6px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;text-decoration:none;min-width:0;transition:transform .15s,box-shadow .15s;overflow:hidden}
+.card::before{content:"";position:absolute;left:0;top:0;right:0;height:5px;background:var(--c)}
+.card:hover{transform:translateY(-3px);box-shadow:0 8px 22px rgba(15,32,56,.14)}
+.card .em{font-size:2rem;line-height:1;margin-top:4px}
+.card .n{font-family:var(--font-d);font-size:.78rem;font-weight:700;color:var(--c);letter-spacing:.03em;text-transform:uppercase}
+.card .t{font-weight:700;font-size:1.05rem;line-height:1.25}
+.card .m{font-size:.88rem;color:var(--muted)}
+.badge{position:absolute;right:10px;top:14px;font-size:.78rem;font-weight:700;padding:3px 9px;border-radius:99px;background:var(--soft);color:var(--muted)}
+.badge.done{background:#1b8a3a;color:#fff}
+.quick{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:-26px;position:relative}
+.qt{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px;text-decoration:none;box-shadow:0 6px 18px rgba(15,32,56,.12)}
+.qt span.e{font-size:1.8rem}.qt b{display:block;line-height:1.2}.qt small{color:var(--muted)}
+.qt:hover{border-color:var(--accent)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:6px}
+.stp{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px}
+.stp i{font-style:normal;display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-family:var(--font-d);font-weight:800;margin-bottom:6px}
+.stp b{display:block}.stp span{color:var(--muted);font-size:.95rem}
+.prog{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:22px}
+.prog .bar{height:10px;background:var(--line);border-radius:99px;overflow:hidden;margin-top:8px}
+.prog .bar i{display:block;height:100%;background:linear-gradient(90deg,#0b6e6e,#1b8a3a);border-radius:99px}
+.ban{border-radius:20px;color:#fff;padding:22px;background:linear-gradient(135deg,var(--c),#0f2038);display:flex;gap:16px;align-items:center}
+.ban .em{font-size:3.2rem;line-height:1}
+.ban h2{font-size:clamp(1.4rem,4vw,2rem);font-weight:800}
+.ban p{margin:6px 0 0;opacity:.88}
+@media (max-width:560px){.ban{flex-direction:column;align-items:flex-start;gap:8px}.ban .em{font-size:2.4rem}}
+.act{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 4px}
+.btn.q{background:var(--c);color:#fff}
+.btn.o{background:var(--surface);border:2px solid var(--line);color:var(--ink)}
+.btn.o.on{border-color:#1b8a3a;color:#1b8a3a}
+.stage{margin-top:22px}
+.stage h3{display:flex;gap:10px;align-items:center;font-size:1.15rem;margin-bottom:10px}
+.stage h3 i{font-style:normal;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--c);color:#fff;font-size:.9rem;font-weight:800}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.tile{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;min-width:0}
+.tile:hover{border-color:var(--c);box-shadow:0 4px 14px rgba(15,32,56,.1)}
+.tile .e{font-size:1.5rem;flex:none}.tile b{display:block;line-height:1.25;font-weight:700}.tile small{color:var(--muted)}
+.pn{display:flex;justify-content:space-between;gap:10px;margin-top:26px}
+.pn a{color:var(--accent);font-weight:700;text-decoration:none;display:inline-block;padding:10px 6px;min-height:44px}
+.note{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px;color:var(--muted);font-size:.95rem;margin-top:26px}
+.tbw{overflow-x:auto;margin:6px 0}
+.tb{border-collapse:collapse;font-size:.95rem;width:100%;background:var(--surface)}.tb td,.tb th{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}.tb th{background:var(--soft)}
+.cl{list-style:none;padding:0;margin:6px 0}.cl li{padding:6px 0;border-bottom:1px solid var(--line)}
+.qwrap{max-width:720px;margin:0 auto}
+.qtop{display:flex;justify-content:space-between;align-items:center;font-size:.95rem;color:var(--muted);margin-bottom:8px;font-weight:600}
+.pbar{height:10px;background:var(--line);border-radius:99px;overflow:hidden;margin-bottom:18px}
+.pbar i{display:block;height:100%;background:var(--c);border-radius:99px;transition:width .3s}
+.qcard{background:var(--surface);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:18px;padding:22px;box-shadow:0 4px 16px rgba(15,32,56,.08)}
+.qcard h3{font-size:1.2rem;line-height:1.4;margin-bottom:16px}
+.opt{display:flex;gap:12px;align-items:center;width:100%;text-align:left;font:inherit;color:inherit;background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:13px 14px;margin-bottom:10px;cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--c);transform:translateX(2px)}
+.opt b{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--surface);border:2px solid var(--line);font-family:var(--font-d);font-size:.85rem}
+.opt.ok{border-color:#1b8a3a;background:rgba(27,138,58,.16)}.opt.ok b{background:#1b8a3a;border-color:#1b8a3a;color:#fff}
+.opt.bad{border-color:#c0392b;background:rgba(192,57,43,.16)}.opt.bad b{background:#c0392b;border-color:#c0392b;color:#fff}
+.opt:disabled{cursor:default}
+.fb{border-radius:12px;padding:14px;margin:6px 0 14px;background:var(--bg);border-left:6px solid var(--c)}
+.fb.ok{border-color:#1b8a3a}.fb.bad{border-color:#c0392b}.fb strong{display:block;margin-bottom:4px;font-family:var(--font-d)}
+.qbtn{font:inherit;font-weight:700;padding:13px 24px;border-radius:12px;border:0;background:var(--accent);color:var(--accent-ink);cursor:pointer;margin:0 8px 8px 0}
+.qbtn.alt{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.qbtn.good{background:#1b8a3a;color:#fff}.qbtn.bad{background:#c0392b;color:#fff}
+.big{font-family:var(--font-d);font-size:2.8rem;font-weight:800;margin:6px 0}
+.rev{display:flex;gap:10px;padding:10px 0;border-top:1px solid var(--line);font-size:.97rem}
+.rev .d{flex:none;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:.75rem;font-weight:700}
+.rev .d.ok{background:#1b8a3a}.rev .d.bad{background:#c0392b}
+.fc{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;width:100%;min-height:240px;background:var(--surface);border:2px solid var(--c);border-radius:20px;padding:22px;text-align:center;cursor:pointer;color:var(--ink);font:inherit;box-shadow:0 8px 24px rgba(15,32,56,.12)}
+.fc.back{background:var(--soft)}.fc small{color:var(--muted)}
+.big2{font-family:var(--font-d);font-size:1.5rem;font-weight:800;line-height:1.3}
+.fcb{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}.fcb .qbtn{margin:0}
+.hint{color:var(--muted);font-size:.85rem;margin-top:4px}
+.sres{display:grid;gap:8px}
+.sres a{display:block;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;text-decoration:none}
+.sres a:hover{border-color:var(--accent)}.sres small{color:var(--muted);display:block}
+mark{background:rgba(255,209,102,.5);color:inherit;border-radius:3px}
+.seg{display:flex;gap:8px;flex-wrap:wrap}
+.chipl{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chipl a{background:var(--soft);border-radius:99px;padding:6px 12px;text-decoration:none;font-size:.9rem;font-weight:700}
+.chipl a:hover{background:var(--accent);color:var(--accent-ink)}
+#toasts{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:80;display:flex;flex-direction:column;gap:8px;align-items:center;pointer-events:none}
+.toast{background:#14263f;color:#fff;padding:10px 16px;border-radius:99px;font-weight:700;box-shadow:0 6px 20px rgba(0,0,0,.35);font-size:.95rem}
+</style>
+<div id="toasts" aria-live="polite"></div>
+<script src="game.js"></script>
+<script>
+(function(){
+var COL={"Biological World":"#2e8b57","Chemical World":"#d9732b","Physical World":"#1d6fb0","Earth and Space":"#0b8a8a"};
+var SEMO={"Biological World":"🌱","Chemical World":"⚗️","Physical World":"⚡","Earth and Space":"🌍"};
+var ICON={notes:"📘",plus:"✨",kw:"🔤",ws:"📝",quiz:"🎯",puz:"🧩",prac:"🧪",vis:"🗺️"};
+var SUB={notes:"Learn it in plain English",plus:"Summary, real-world links, check-up",kw:"Definition, meaning, simple English",ws:"Bronze, Silver and Gold",quiz:"Starters, quick quiz, topic test, exit ticket",puz:"Crossword, word search, mixed-up words",prac:"Method, results table and graph",vis:"Concept map and compare tables"};
+var STEP={learn:["notes","plus","kw","vis"],practise:["ws","puz","prac"],test:["quiz"]};
+var D=null,CH={},app=document.getElementById("app"),hero=document.getElementById("hero");
+function $(s){return document.querySelector(s)}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function pad(n){return String(n).padStart(2,"0")}
+function store(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem(k));localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}}
+function done(){return store("jc-done")||[]}
+function toast(t){var d=document.createElement("div");d.className="toast";d.textContent=t;$("#toasts").appendChild(d);setTimeout(function(){d.remove()},2600)}
+function shuf(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function pdf(n,k){return "#pdf-"+pad(n)+"-"+k}
+function setNav(id){["home","quiz","cards","games","course"].forEach(function(x){var e=document.getElementById("n-"+x);if(e)e.classList.toggle("on",x===id)})}
+
+/* ---------- home ---------- */
+function home(){
+  hero.style.display="";setNav("home");document.title="FIOS Learning · Junior Cycle Science";
+  var dn=done(),h='<div class="quick"><a class="qt" href="#quiz"><span class="e">🎯</span><span><b>Self-marking quizzes</b><small>Pick a chapter</small></span></a><a class="qt" href="#cards"><span class="e">🃏</span><span><b>Keyword flashcards</b><small>Flip and test yourself</small></span></a><a class="qt" href="#course"><span class="e">📚</span><span><b>Whole course</b><small>Every chapter in one list</small></span></a></div>';
+  h+='<div class="sec-t"><h2>How it works</h2></div><div class="steps"><div class="stp"><i>1</i><b>Learn it</b><span>Read the notes and learn the keywords.</span></div><div class="stp"><i>2</i><b>Practise it</b><span>Do the Bronze, Silver and Gold worksheets and practicals.</span></div><div class="stp"><i>3</i><b>Test yourself</b><span>Take the quiz, then tick the chapter off.</span></div></div>';
+  h+='<div class="prog"><b>Your progress: '+dn.length+' of '+D.chapters.length+' chapters finished</b><div class="bar"><i style="width:'+Math.round(100*dn.length/D.chapters.length)+'%"></i></div></div>';
+  Object.keys(COL).forEach(function(s){
+    var L=D.chapters.filter(function(c){return c.s===s});if(!L.length)return;
+    h+='<div class="sec-t"><h2>'+SEMO[s]+' '+s+'</h2><span class="sec-s">'+L.length+' chapters</span></div><div class="grid">';
+    L.forEach(function(c){h+=card(c,dn)});h+='</div>';
+  });
+  app.innerHTML=h;if(window.JCG)JCG.homeInject();
+}
+function card(c,dn){
+  var d=dn.indexOf(c.n)>=0,b=store("jc-best-"+c.n);
+  return '<a class="card" style="--c:'+COL[c.s]+'" href="#ch'+pad(c.n)+'">'+(d?'<span class="badge done">✓ Done</span>':(b!=null?'<span class="badge">Best '+b+'/10</span>':''))+'<span class="em">'+c.e+'</span><span class="n">Chapter '+c.n+'</span><span class="t">'+esc(c.t)+'</span><span class="m">'+c.f.length+' resources'+(c.q.length?' · quiz · flashcards':'')+'</span></a>';
+}
+
+/* ---------- chapter ---------- */
+function chapter(n){
+  var c=CH[n];if(!c)return home();
+  hero.style.display="none";setNav("home");document.title=c.t+" · Junior Cycle Science";scrollTo(0,0);
+  var col=COL[c.s],dn=done().indexOf(n)>=0,h='<p class="crumb"><a href="#">All chapters</a> › <span>Chapter '+n+'</span></p>';
+  h+='<div class="ban" style="--c:'+col+'"><span class="em">'+c.e+'</span><div><div style="opacity:.85;font-weight:700">'+c.s+' · Chapter '+n+'</div><h2>'+esc(c.t)+'</h2></div></div>';
+  h+='<div class="act" style="--c:'+col+'">'+(c.q.length?'<a class="btn q" href="#quiz-'+pad(n)+'">🎯 Take the quiz</a><a class="btn q" href="#cards-'+pad(n)+'">🃏 Flashcards</a>':'')+'<button class="btn o'+(dn?' on':'')+'" id="dn" type="button">'+(dn?'✓ Chapter finished':'☐ Mark chapter as done')+'</button></div>';
+  if(c.lo.length){h+='<div class="sec-t"><h2>By the end I can…</h2></div><ul class="cl">'+c.lo.map(function(x){return "<li>"+esc(x)+"</li>"}).join("")+"</ul>"}
+  var names={learn:"Learn it",practise:"Practise it",test:"Test yourself"},i=0;
+  ["learn","practise","test"].forEach(function(st){
+    var fs=STEP[st].filter(function(k){return c.f.indexOf(k)>=0});
+    var extra=(st==="test"&&c.q.length);
+    if(!fs.length&&!extra)return;i++;
+    h+='<div class="stage" style="--c:'+col+'"><h3><i>'+i+'</i>'+names[st]+'</h3><div class="tiles">';
+    fs.forEach(function(k){h+='<a class="tile" href="'+pdf(n,k)+'"><span class="e">'+ICON[k]+'</span><span><b>'+D.kinds[k]+'</b><small>'+SUB[k]+' · Printable</small></span></a>'});
+    if(extra)h+='<a class="tile" href="#quiz-'+pad(n)+'"><span class="e">✅</span><span><b>Self-marking quiz</b><small>10 random questions</small></span></a><a class="tile" href="#cards-'+pad(n)+'"><span class="e">🃏</span><span><b>Keyword flashcards</b><small>'+c.kw.length+' cards</small></span></a>';
+    h+='</div></div>';
+  });
+  if(c.kw.length){
+    h+='<div class="sec-t"><h2>Keywords</h2></div><div class="tbw"><table class="tb"><tr><th>Keyword</th><th>Definition</th><th>In simple English</th></tr>'+c.kw.map(function(k){return '<tr><td><b>'+esc(k[0])+'</b></td><td>'+esc(k[1])+'</td><td>'+esc(k[2])+'</td></tr>'}).join("")+'</table></div>';
+  }
+  if(c.cf.length){
+    h+='<div class="sec-t"><h2>Often mixed up</h2></div><div class="tbw"><table class="tb"><tr><th>Pair</th><th>The difference</th><th>Memory hook</th></tr>'+c.cf.map(function(k){return '<tr><td><b>'+esc(k[0])+'</b></td><td>'+esc(k[1])+'</td><td>'+esc(k[2])+'</td></tr>'}).join("")+'</table></div>';
+  }
+  var ix=D.chapters.indexOf(c),p=D.chapters[ix-1],nx=D.chapters[ix+1];
+  h+='<div class="pn"><span>'+(p?'<a href="#ch'+pad(p.n)+'">← Ch '+p.n+': '+esc(p.t)+'</a>':'')+'</span><span style="text-align:right">'+(nx?'<a href="#ch'+pad(nx.n)+'">Ch '+nx.n+': '+esc(nx.t)+' →</a>':'')+'</span></div>';
+  h+='<p class="note">Printable PDFs open in a new view. Use your browser’s back button to return to this page.</p>';
+  app.innerHTML=h;
+  $("#dn").onclick=function(){var d=done(),i=d.indexOf(n);if(i>=0)d.splice(i,1);else{d.push(n);toast("Chapter "+n+" finished! 🎉");if(window.JCG)JCG.chapterDone(n)}store("jc-done",d);chapter(n)};
+}
+
+/* ---------- pickers ---------- */
+function picker(kind){
+  hero.style.display="none";setNav(kind);scrollTo(0,0);
+  var h='<p class="crumb"><a href="#">All chapters</a> › <span>'+(kind==="quiz"?"Quizzes":"Flashcards")+'</span></p><div class="sec-t"><h2>'+(kind==="quiz"?"🎯 Choose a quiz":"🃏 Choose a flashcard set")+'</h2></div><p class="sec-s">'+(kind==="quiz"?"Ten random questions from the chapter. Your best score is saved on this device.":"Flip through the keywords and sort them into know it and again.")+'</p>';
+  Object.keys(COL).forEach(function(s){
+    var L=D.chapters.filter(function(c){return c.s===s&&c.q.length});if(!L.length)return;
+    h+='<div class="sec-t"><h3>'+SEMO[s]+' '+s+'</h3></div><div class="grid">';
+    L.forEach(function(c){var b=store("jc-best-"+c.n);h+='<a class="card" style="--c:'+COL[c.s]+'" href="#'+kind+'-'+pad(c.n)+'">'+(kind==="quiz"&&b!=null?'<span class="badge">Best '+b+'/10</span>':'')+'<span class="em">'+c.e+'</span><span class="n">Chapter '+c.n+'</span><span class="t">'+esc(c.t)+'</span></a>'});
+    h+='</div>';
+  });
+  app.innerHTML=h;
+}
+
+/* ---------- quiz ---------- */
+function quiz(n){
+  var c=CH[n];if(!c||!c.q.length)return picker("quiz");
+  hero.style.display="none";setNav("quiz");scrollTo(0,0);document.title="Quiz · "+c.t;
+  var qs=shuf(c.q).slice(0,10),i=0,score=0,miss=[],col=COL[c.s];
+  function show(){
+    var q=qs[i],order=q.o.length===2?[0,1]:shuf([0,1,2,3].slice(0,q.o.length));
+    app.innerHTML='<div class="qwrap" style="--c:'+col+'"><p class="crumb"><a href="#ch'+pad(n)+'">← Chapter '+n+'</a> › <span>Quiz</span></p><div class="qtop"><span>Question '+(i+1)+' of '+qs.length+'</span><span>Score '+score+'</span></div><div class="pbar"><i style="width:'+(100*i/qs.length)+'%"></i></div><div class="qcard"><h3>'+esc(q.q)+'</h3><div id="o"></div><div id="f"></div></div></div>';
+    var o=$("#o");
+    order.forEach(function(k,pos){
+      var b=document.createElement("button");b.className="opt";b.type="button";b.innerHTML='<b>'+(q.o.length===2?(pos?"✗":"✓"):"ABCD"[pos])+'</b><span>'+esc(q.o[k])+'</span>';
+      b.onclick=function(){
+        var ok=k===q.a;if(ok)score++;else miss.push(q);if(window.JCG)JCG.q(c.s,ok);
+        Array.prototype.forEach.call(o.children,function(x,xi){x.disabled=true;if(order[xi]===q.a)x.classList.add("ok");else if(x===b)x.classList.add("bad")});
+        $("#f").innerHTML='<div class="fb '+(ok?"ok":"bad")+'"><strong>'+(ok?"Correct! ✅":"Not quite")+'</strong>'+(ok?"":"The answer is: <b>"+esc(q.o[q.a])+"</b>")+'</div><button class="qbtn" id="nx" type="button">'+(i+1<qs.length?"Next question →":"See my score")+'</button>';
+        $("#nx").focus();$("#nx").onclick=function(){i++;i<qs.length?show():end()};
+      };
+      o.appendChild(b);
+    });
+  }
+  function end(){
+    var best=store("jc-best-"+n);if(best==null||score>best)store("jc-best-"+n,score);if(window.JCG)JCG.quizDone(score,qs.length);
+    var msg=score>=9?"Brilliant! 🌟":score>=7?"Great work! 💪":score>=5?"Getting there. Check the notes and try again.":"Have another look at the notes, then try again.";
+    var h='<div class="qwrap" style="--c:'+col+'"><div class="qcard" style="text-align:center"><div>Quiz finished</div><div class="big">'+score+' / '+qs.length+'</div><p>'+msg+'</p><a class="qbtn" href="#quiz-'+pad(n)+'" id="again">Try again</a><a class="qbtn alt" href="#ch'+pad(n)+'" style="text-decoration:none;display:inline-block">Back to chapter</a></div>';
+    if(miss.length){h+='<div class="sec-t"><h3>Review these</h3></div><div class="qcard">'+miss.map(function(q){return '<div class="rev"><span class="d bad">✗</span><span><b>'+esc(q.q)+'</b><br>Answer: '+esc(q.o[q.a])+'</span></div>'}).join("")+'</div>'}
+    app.innerHTML=h+'</div>';
+    $("#again").onclick=function(e){e.preventDefault();quiz(n)};
+  }
+  show();
+}
+
+/* ---------- flashcards ---------- */
+function cards(n){
+  var c=CH[n];if(!c||!c.kw.length)return picker("cards");
+  hero.style.display="none";setNav("cards");scrollTo(0,0);document.title="Flashcards · "+c.t;
+  var deck=shuf(c.kw),i=0,flip=false,know=0,col=COL[c.s],again=[];
+  function show(){
+    if(i>=deck.length){if(window.JCG&&!deck._x){deck._x=1;JCG.flash(know,c.kw.length)}
+      app.innerHTML='<div class="qwrap" style="--c:'+col+'"><div class="qcard" style="text-align:center"><div class="big">'+know+' / '+c.kw.length+'</div><p>cards you knew first time.</p>'+(again.length?'<button class="qbtn" id="re" type="button">Practise the '+again.length+' tricky ones</button>':'')+'<a class="qbtn alt" href="#cards-'+pad(n)+'" id="all" style="text-decoration:none;display:inline-block">Restart</a><a class="qbtn alt" href="#ch'+pad(n)+'" style="text-decoration:none;display:inline-block">Back to chapter</a></div></div>';
+      if(again.length)$("#re").onclick=function(){deck=shuf(again);again=[];i=0;flip=false;show()};
+      $("#all").onclick=function(e){e.preventDefault();cards(n)};return;
+    }
+    var k=deck[i];
+    app.innerHTML='<div class="qwrap" style="--c:'+col+'"><p class="crumb"><a href="#ch'+pad(n)+'">← Chapter '+n+'</a> › <span>Flashcards</span></p><div class="qtop"><span>Card '+(i+1)+' of '+deck.length+'</span><span>Tap the card to flip</span></div><div class="pbar"><i style="width:'+(100*i/deck.length)+'%"></i></div><button class="fc'+(flip?' back':'')+'" id="fc" type="button">'+(flip?'<small>Definition</small><div>'+esc(k[1])+'</div><small>In simple English</small><em>'+esc(k[2])+'</em>':'<small>Keyword</small><div class="big2">'+esc(k[0])+'</div>')+'</button>'+(flip?'<div class="fcb"><button class="qbtn bad" id="ag" type="button">Again</button><button class="qbtn good" id="kn" type="button">Got it</button></div>':'<p class="hint">Say the meaning out loud, then flip.</p>')+'</div>';
+    $("#fc").onclick=function(){flip=!flip;show()};
+    if(flip){$("#ag").onclick=function(){again.push(k);i++;flip=false;show()};$("#kn").onclick=function(){know++;i++;flip=false;show()}}
+  }
+  show();
+}
+
+/* ---------- course ---------- */
+function course(){
+  hero.style.display="none";setNav("course");scrollTo(0,0);document.title="Whole course · Junior Cycle Science";
+  var dn=done(),h='<p class="crumb"><a href="#">All chapters</a> › <span>Whole course</span></p><div class="sec-t"><h2>📚 The whole course</h2></div><p class="sec-s">All 37 chapters grouped by strand, with the resources for each. Tick chapters off as you finish them.</p>';
+  Object.keys(COL).forEach(function(s){
+    var L=D.chapters.filter(function(c){return c.s===s});
+    h+='<div class="sec-t"><h3>'+SEMO[s]+' '+s+'</h3></div><div class="tbw"><table class="tb"><tr><th>Chapter</th><th>Resources</th><th>Done</th></tr>';
+    L.forEach(function(c){h+='<tr><td><a href="#ch'+pad(c.n)+'"><b>'+c.n+'. '+esc(c.t)+'</b></a></td><td><div class="chipl" style="margin:0">'+c.f.map(function(k){return '<a href="'+pdf(c.n,k)+'">'+ICON[k]+' '+D.kinds[k].split(" (")[0]+'</a>'}).join("")+(c.q.length?'<a href="#quiz-'+pad(c.n)+'">✅ Quiz</a>':'')+'</div></td><td>'+(dn.indexOf(c.n)>=0?"✓":"")+'</td></tr>'});
+    h+='</table></div>';
+  });
+  h+='<div class="sec-t"><h2>Study tips</h2></div><ul class="cl"><li><b>Little and often.</b> Ten minutes of flashcards beats one long session.</li><li><b>Test before you reread.</b> Try the quiz first, then use the notes on what you missed.</li><li><b>Bronze, Silver, Gold.</b> Start at Bronze to build confidence, then climb.</li><li><b>Practicals matter.</b> Know the method, the variables and how to write a conclusion.</li></ul>';
+  app.innerHTML=h;
+}
+
+/* ---------- search ---------- */
+function search(raw){
+  var w=raw.toLowerCase().split(/\s+/).filter(Boolean);
+  hero.style.display="none";setNav("");
+  var out=[];
+  D.chapters.forEach(function(c){
+    var ct=c.t.toLowerCase();
+    if(w.every(function(x){return ct.indexOf(x)>=0}))out.push([9,'<a href="#ch'+pad(c.n)+'"><b>'+c.e+' Chapter '+c.n+': '+esc(c.t)+'</b><small>'+c.s+'</small></a>']);
+    c.kw.forEach(function(k){
+      var t=k[0].toLowerCase(),d=(k[1]+" "+k[2]).toLowerCase(),sc=0,ok=true;
+      w.forEach(function(x){if(t.indexOf(x)>=0)sc+=4;else if(d.indexOf(x)>=0)sc+=1;else ok=false});
+      if(ok)out.push([sc,'<a href="#ch'+pad(c.n)+'"><b>'+esc(k[0])+'</b><small>'+esc(k[1])+' · Chapter '+c.n+': '+esc(c.t)+'</small></a>']);
+    });
+  });
+  out.sort(function(a,b){return b[0]-a[0]});
+  app.innerHTML='<p class="crumb"><a href="#">All chapters</a> › <span>Search</span></p><div class="sec-t"><h2>'+out.length+' result'+(out.length===1?"":"s")+' for “'+esc(raw)+'”</h2></div><div class="sres">'+(out.slice(0,40).map(function(x){return x[1]}).join("")||'<p>No matches. Try a shorter word.</p>')+'</div>';
+}
+
+var PG=null;
+function viewer(id){
+  var kinds=D.kinds||{},m=/^(\d+)-([a-z]+)$/.exec(id),n=m?+m[1]:0,k=m?m[2]:"",c=CH[n];
+  var t=(c?c.n+'. '+c.t:'Chapter')+' · '+(kinds[k]||k);
+  app.innerHTML='<div class="wrap" style="padding-top:16px;padding-bottom:40px"><p style="margin:0 0 10px"><a href="#ch'+pad(n)+'"><b>← Back to chapter '+n+'</b></a></p><h2 style="font-size:1.3rem;margin-bottom:10px">'+esc(t)+'</h2><p style="margin:0 0 14px"><button type="button" id="pr" class="btn" style="padding:8px 14px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-weight:700;cursor:pointer">🖨️ Print these pages</button> <span style="color:var(--muted);font-size:.9rem">Print on A4.</span></p><div id="pgs"></div></div>';
+  hero.style.display="none";document.title=t+" · Junior Cycle Science";window.scrollTo(0,0);
+  var pb=document.getElementById('pr');pb.onclick=function(){try{window.print()}catch(e){}};
+  function draw(){var cnt=PG[id]||0,h='';if(!cnt){document.getElementById('pgs').innerHTML='<p>Sorry, that resource could not be found.</p>';return}for(var i=0;i<cnt;i++)h+='<div class="pgi" role="img" aria-label="'+esc(t)+', page '+(i+1)+' of '+cnt+'"><img src="q/'+id+'.jpg" alt="" onerror="var g=document.getElementById(\'pgs\');if(g)g.innerHTML=\'<p>This printable is not on this copy of the site yet.</p>\'" style="height:'+(cnt*100)+'%;top:-'+(i*100)+'%"></div>';document.getElementById('pgs').innerHTML=h}
+  if(PG)draw();else fetch('pages.json').then(function(r){return r.json()}).then(function(j){PG=j;draw()}).catch(function(){document.getElementById('pgs').innerHTML='<p>Sorry, the pages could not load. Please refresh.</p>'});
+}
+function route(){
+  if(!D)return;
+  var pm=/^#pdf-(\d+-[a-z]+)$/.exec(location.hash);if(pm){viewer(pm[1]);return}
+  if(window.JCG&&JCG.route(location.hash))return;
+  var h=location.hash,m;
+  if(m=/^#ch(\d+)$/.exec(h))chapter(+m[1]);
+  else if(m=/^#quiz-(\d+)$/.exec(h))quiz(+m[1]);
+  else if(m=/^#cards-(\d+)$/.exec(h))cards(+m[1]);
+  else if(h==="#quiz")picker("quiz");
+  else if(h==="#cards")picker("cards");
+  else if(h==="#course")course();
+  else home();
+}
+window.addEventListener("hashchange",function(){$("#q").value="";route()});
+var tm;$("#q").addEventListener("input",function(){clearTimeout(tm);var v=this.value;tm=setTimeout(function(){v.trim().length>1?search(v.trim()):route()},150)});
+fetch("data.json").then(function(r){return r.json()}).then(function(d){D=d;d.chapters.forEach(function(c){CH[c.n]=c});JCG.init(D,{app:app,hero:hero,esc:esc,shuf:shuf,store:store,toast:toast,setNav:setNav});route()}).catch(function(){app.innerHTML="<p>Sorry, the resources could not load. Please refresh.</p>"});
+})();
+</script>
+</body>
+</html>

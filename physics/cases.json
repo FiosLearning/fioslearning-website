@@ -1,0 +1,2528 @@
+[
+{
+"id": "n01",
+"n": 1,
+"c": [
+1
+],
+"also": [
+24,
+28
+],
+"title": "Nobel Prize 2025: quantum behaviour in a circuit you can hold",
+"src": "Royal Swedish Academy of Sciences (Nobel Prize)",
+"date": "7 October 2025",
+"url": "https://www.nobelprize.org/prizes/physics/2025/press-release/",
+"summary": [
+"The 2025 Nobel Prize in Physics went to John Clarke, Michel Devoret and John Martinis. They showed that strange quantum effects, normally seen only for single atoms or electrons, can also appear in an electrical circuit large enough to be held in the hand.",
+"Their circuit used superconducting parts separated by a very thin insulating layer, an arrangement called a Josephson junction. When they passed a current through it, the whole circuit behaved like one quantum object. It could tunnel through an energy barrier and it could only hold certain fixed energy values.",
+"The experiments were carried out in 1984 and 1985, and the prize came forty years later. The Nobel committee pointed out that quantum mechanics underlies all digital technology, which is one reason why basic experiments can turn out to matter long after they are done."
+],
+"facts": [
+[
+"Laureates",
+"John Clarke, Michel H. Devoret, John M. Martinis"
+],
+[
+"Prize for",
+"Discovery of macroscopic quantum tunnelling and energy quantisation in an electric circuit"
+],
+[
+"Experiments done",
+"1984 and 1985"
+],
+[
+"Key component",
+"Josephson junction: two superconductors separated by a thin insulator"
+],
+[
+"Prize announced",
+"7 October 2025"
+]
+],
+"qs": [
+{
+"q": "(a) Explain what is meant by quantum tunnelling.",
+"m": 2,
+"ms": [
+"1 mark: a particle can pass through an energy barrier / cross a region it does not have enough energy to cross by classical physics",
+"1 mark: this is a quantum (wave-like, probability) effect"
+]
+},
+{
+"q": "(b) The experiments were done in 1984–85 but recognised in 2025. Suggest two reasons why a scientific discovery might take decades to be recognised or used.",
+"m": 2,
+"ms": [
+"1 mark each, any two: applications take time to develop; results had to be repeated and confirmed by other groups; technology to use the idea did not yet exist; its importance only became clear later; Nobel committee waits to see lasting impact"
+]
+},
+{
+"q": "(c) The energy levels in such a circuit correspond to photons of frequency 5.0 GHz. Calculate the energy of one photon of this frequency. (Planck's constant h = 6.63 × 10⁻³⁴ J s)",
+"m": 3,
+"ms": [
+"1 mark: E = hf",
+"1 mark: substitution 6.63 × 10⁻³⁴ × 5.0 × 10⁹",
+"1 mark: E = 3.3 × 10⁻²⁴ J (3.32 × 10⁻²⁴ J)"
+]
+},
+{
+"q": "(d) Why is it important in science that other groups repeat an experiment before a result is accepted?",
+"m": 2,
+"ms": [
+"1 mark: to check the result is reliable / not due to error or chance",
+"1 mark: to confirm the result is reproducible by independent scientists using the same method"
+]
+}
+]
+},
+{
+"id": "n02",
+"n": 2,
+"c": [
+2
+],
+"also": [
+4
+],
+"title": "Rubin Observatory: a giant mirror and the biggest camera ever built",
+"src": "SLAC / NSF–DOE Vera C. Rubin Observatory",
+"date": "23 June 2025",
+"url": "https://www6.slac.stanford.edu/news/2025-06-23-ever-changing-universe-revealed-first-imagery-nsf-doe-vera-c-rubin-observatory",
+"summary": [
+"The Vera C. Rubin Observatory in the Chilean Andes released its first pictures on 23 June 2025. The pictures were taken with the LSST Camera, the largest digital camera ever made, and show huge numbers of galaxies, stars and asteroids.",
+"The telescope collects light using mirrors. Its main mirror is 8.4 metres across and also serves as the third mirror in the optical path, and a second mirror about 3.5 metres across sits above it. These mirrors bring the light to a focus on the camera, which has 3,200 megapixels and weighs more than three tonnes.",
+"Rubin will now repeatedly photograph the whole southern sky over a ten-year survey, called the Legacy Survey of Space and Time. By comparing the pictures it will pick out anything that moves or changes, such as asteroids and exploding stars."
+],
+"facts": [
+[
+"Camera resolution",
+"3,200 megapixels (3.2 × 10⁹ pixels)"
+],
+[
+"Camera mass",
+"Over 3,000 kg"
+],
+[
+"Main mirror diameter",
+"8.4 m"
+],
+[
+"Secondary mirror diameter",
+"3.5 m"
+],
+[
+"Survey length",
+"10 years"
+],
+[
+"First images released",
+"23 June 2025"
+]
+],
+"qs": [
+{
+"q": "(a) The main mirror is a concave (curved inwards) mirror. State where parallel rays of light from a distant star are brought to a focus by a concave mirror.",
+"m": 2,
+"ms": [
+"1 mark: at the principal focus",
+"1 mark: the point on the principal axis (half the radius of curvature in front of the mirror) where the reflected rays meet"
+]
+},
+{
+"q": "(b) Light-gathering ability depends on the area of the mirror, which is proportional to the square of its diameter. The pupil of a human eye in the dark is about 7 mm across. How many times more light can the 8.4 m mirror collect than the eye? Give your answer to two significant figures.",
+"m": 3,
+"ms": [
+"1 mark: ratio of diameters = 8.4 ÷ 0.007 = 1200",
+"1 mark: ratio of areas = (1200)²",
+"1 mark: 1.4 × 10⁶ times (1.44 × 10⁶)"
+]
+},
+{
+"q": "(c) A converging lens in a camera has focal length 0.50 m. An object is 2.0 m from the lens. Calculate the distance from the lens at which the image forms.",
+"m": 3,
+"ms": [
+"1 mark: 1/u + 1/v = 1/f",
+"1 mark: 1/v = 1/0.50 − 1/2.0 = 1.5",
+"1 mark: v = 0.67 m (0.667 m)"
+]
+},
+{
+"q": "(d) Find the magnification in part (c) and describe the image.",
+"m": 3,
+"ms": [
+"1 mark: m = v ÷ u = 0.667 ÷ 2.0",
+"1 mark: m = 0.33 (one third)",
+"1 mark: real, inverted and diminished (smaller than the object)"
+]
+}
+]
+},
+{
+"id": "n03",
+"n": 3,
+"c": [
+3
+],
+"also": [
+17
+],
+"title": "Sending a million gigabits per second through glass",
+"src": "NICT (Japan) press release",
+"date": "29 May 2025",
+"url": "https://www.nict.go.jp/en/press/2025/05/29-1.html",
+"summary": [
+"A Japanese team led by the National Institute of Information and Communications Technology, working with Sumitomo Electric, sent data through optical fibre at 1.02 petabits per second over 1,808 kilometres. A petabit is one million gigabits.",
+"The fibre they used has 19 separate light-carrying cores inside a cladding that is the standard 0.125 mm across, so it is the same thickness as the single-core fibre already laid in networks around the world. That matters because it could in principle be fitted into existing cables.",
+"Later in 2025 the same institute reported another record of 430 terabits per second through standard-compliant fibre over 10 km. All of these systems rely on light staying trapped inside the glass core by total internal reflection."
+],
+"facts": [
+[
+"Data rate",
+"1.02 petabits per second (1.02 × 10¹⁵ bits per s)"
+],
+[
+"Distance",
+"1,808 km"
+],
+[
+"Fibre",
+"19-core, 0.125 mm cladding diameter"
+],
+[
+"Later record (Nov 2025)",
+"430 terabits per second over 10 km"
+]
+],
+"qs": [
+{
+"q": "(a) State the two conditions needed for total internal reflection to occur.",
+"m": 2,
+"ms": [
+"1 mark: light travelling from a more optically dense medium to a less dense medium (core to cladding)",
+"1 mark: angle of incidence greater than the critical angle"
+]
+},
+{
+"q": "(b) The core of a fibre has refractive index 1.48 and the cladding 1.46. Calculate the critical angle at the core–cladding boundary.",
+"m": 3,
+"ms": [
+"1 mark: sin C = n₂ ÷ n₁ (or 1/n for relative index)",
+"1 mark: sin C = 1.46 ÷ 1.48 = 0.9865",
+"1 mark: C = 80.6° (81°)"
+]
+},
+{
+"q": "(c) Calculate the speed of light in the core (n = 1.48) and the time taken for a signal to travel 1,808 km through it. (Speed of light in a vacuum = 3.00 × 10⁸ m s⁻¹)",
+"m": 4,
+"ms": [
+"1 mark: v = c ÷ n",
+"1 mark: v = 3.00 × 10⁸ ÷ 1.48 = 2.03 × 10⁸ m s⁻¹",
+"1 mark: t = s ÷ v = 1.808 × 10⁶ ÷ 2.03 × 10⁸",
+"1 mark: t = 8.9 × 10⁻³ s (about 9 ms)"
+]
+},
+{
+"q": "(d) How many bits are transmitted in one millisecond at 1.02 × 10¹⁵ bits per second?",
+"m": 2,
+"ms": [
+"1 mark: bits = rate × time = 1.02 × 10¹⁵ × 1 × 10⁻³",
+"1 mark: 1.02 × 10¹² bits"
+]
+}
+]
+},
+{
+"id": "n04",
+"n": 4,
+"c": [
+4
+],
+"also": [
+2
+],
+"title": "Seeing the crater: telescope optics at Rubin",
+"src": "Brookhaven National Laboratory (BNL) and SLAC",
+"date": "23 June 2025",
+"url": "https://www.bnl.gov/newsroom/news.php?a=222360",
+"summary": [
+"The LSST Camera at the heart of the Rubin Observatory was installed in March 2025 and pointed at the sky for the first time in April. It is built around a set of lenses and a huge array of light sensors that together record each image.",
+"Because the camera is so heavy, more than three tonnes, and the telescope has to swing quickly from one patch of sky to the next, the whole structure had to be built with great precision. Even the smallest misalignment of a lens or mirror would blur the stars.",
+"Optical designers therefore treat lenses and mirrors as one system. The mirrors collect and focus light, and lenses inside the camera correct the image and bring it to a sharp focus on the sensor, in the same way that the lens in your eye focuses an image on your retina."
+],
+"facts": [
+[
+"Camera",
+"LSST Camera, 3,200 megapixels"
+],
+[
+"Camera first pointed at sky",
+"15 April 2025"
+],
+[
+"Camera installed",
+"March 2025"
+],
+[
+"Camera mass",
+"Over 3,000 kg"
+]
+],
+"qs": [
+{
+"q": "(a) Name the type of lens used to focus light onto a sensor and state what it does to parallel rays of light.",
+"m": 2,
+"ms": [
+"1 mark: converging (convex) lens",
+"1 mark: brings parallel rays together to a point (the principal focus)"
+]
+},
+{
+"q": "(b) A lens of focal length 0.20 m forms a real image of an object placed 0.60 m in front of it. Calculate the image distance.",
+"m": 3,
+"ms": [
+"1 mark: 1/u + 1/v = 1/f",
+"1 mark: 1/v = 1/0.20 − 1/0.60 = 5.0 − 1.67 = 3.33",
+"1 mark: v = 0.30 m"
+]
+},
+{
+"q": "(c) Calculate the magnification and say whether the image is bigger or smaller than the object.",
+"m": 2,
+"ms": [
+"1 mark: m = v ÷ u = 0.30 ÷ 0.60 = 0.50",
+"1 mark: image is smaller (half the size)"
+]
+},
+{
+"q": "(d) Define the power of a lens and calculate the power of the lens in part (b). Give the unit.",
+"m": 3,
+"ms": [
+"1 mark: power = 1 ÷ focal length (in metres)",
+"1 mark: P = 1 ÷ 0.20 = 5.0",
+"1 mark: unit dioptre (D)"
+]
+}
+]
+},
+{
+"id": "n05",
+"n": 5,
+"c": [
+5
+],
+"also": [
+6,
+10
+],
+"title": "Why Ireland is cutting urban speed limits to 30 km/h",
+"src": "Department of Transport (gov.ie)",
+"date": "16 October 2025",
+"url": "https://www.gov.ie/ga/an-roinn-iompair/preaseisiuinti/minister-for-transport-directs-review-of-urban-speed-limits-to-enhance-road-safety",
+"summary": [
+"In October 2025 the Minister for Transport directed local authorities to review speed limits in built-up and urban areas. The aim is to have 30 km/h limits operating there by 31 March 2027, where councils agree them.",
+"This follows a change in February 2025 that cut the default limit on rural local roads from 80 km/h to 60 km/h. The department says lower speeds especially protect people who walk, scoot or cycle.",
+"The physics is that stopping a vehicle takes both thinking time, when it moves at constant speed, and braking time, when it decelerates. Both distances grow quickly with speed, and the energy that must be removed grows with the square of the speed."
+],
+"facts": [
+[
+"Urban limit target",
+"30 km/h, operational by 31 March 2027"
+],
+[
+"Previous urban default",
+"50 km/h"
+],
+[
+"Rural local roads (Feb 2025)",
+"80 km/h reduced to 60 km/h"
+],
+[
+"Road deaths in Ireland in 2025",
+"183 (reported by the Department)"
+]
+],
+"qs": [
+{
+"q": "(a) Convert 50 km/h and 30 km/h into metres per second.",
+"m": 2,
+"ms": [
+"1 mark: 50 km/h = 50 ÷ 3.6 = 13.9 m s⁻¹",
+"1 mark: 30 km/h = 30 ÷ 3.6 = 8.33 m s⁻¹"
+]
+},
+{
+"q": "(b) A driver's reaction time is 0.75 s. Calculate the distance travelled during this time at (i) 50 km/h and (ii) 30 km/h.",
+"m": 3,
+"ms": [
+"1 mark: s = v × t (constant speed)",
+"1 mark: (i) 13.9 × 0.75 = 10.4 m",
+"1 mark: (ii) 8.33 × 0.75 = 6.25 m (6.3 m)"
+]
+},
+{
+"q": "(c) After the driver reacts, the car decelerates uniformly at 6.0 m s⁻² until it stops. Use v² = u² + 2as to find the braking distance from (i) 50 km/h and (ii) 30 km/h. Then state the total stopping distance in each case.",
+"m": 5,
+"ms": [
+"1 mark: 0 = u² − 2 × 6.0 × s (or equivalent)",
+"1 mark: (i) s = 13.9² ÷ 12 = 16.1 m",
+"1 mark: (ii) s = 8.33² ÷ 12 = 5.8 m",
+"1 mark: total (i) 10.4 + 16.1 = 26.5 m",
+"1 mark: total (ii) 6.25 + 5.8 = 12.0 m"
+]
+},
+{
+"q": "(d) A car of mass 1,200 kg is travelling at 50 km/h. Show that its kinetic energy is about 3 times its kinetic energy at 30 km/h.",
+"m": 3,
+"ms": [
+"1 mark: KE = ½mv²",
+"1 mark: at 50 km/h KE = ½ × 1200 × 13.9² = 1.16 × 10⁵ J; at 30 km/h KE = 4.17 × 10⁴ J",
+"1 mark: ratio = 2.8 ≈ 3 (= (50/30)²)"
+]
+}
+]
+},
+{
+"id": "n06",
+"n": 6,
+"c": [
+6
+],
+"also": [
+26,
+27
+],
+"title": "From 0 to 700 km/h in two seconds",
+"src": "Daily Mirror (Sri Lanka), reporting China's CCTV and National University of Defence Technology",
+"date": "December 2025",
+"url": "https://www.dailymirror.lk/international/700-kmph-in-2-seconds-China-sets-world-record-with-high-speed-maglev-train/107-328907",
+"summary": [
+"Researchers at China's National University of Defence Technology reported that they accelerated a vehicle weighing about one tonne to 700 km/h in just two seconds, on a test track only 400 metres long. The vehicle was then brought safely to a stop.",
+"The vehicle floats above the track on a magnetic cushion generated by powerful superconducting magnets, so there is no wheel friction to overcome. It is pushed along by electromagnetic forces, and only air resistance holds it back.",
+"Earlier in 2025 a different Chinese team reported a 1.1 tonne vehicle reaching 650 km/h in 7 seconds on a 600 m section of a 1 km track. These are test vehicles on short tracks, not passenger trains."
+],
+"facts": [
+[
+"Final speed",
+"700 km/h"
+],
+[
+"Time",
+"2 s"
+],
+[
+"Track length",
+"400 m (including stopping)"
+],
+[
+"Vehicle mass",
+"About 1 tonne"
+],
+[
+"Earlier result (June 2025)",
+"650 km/h in 7 s, 1.1 t vehicle"
+]
+],
+"qs": [
+{
+"q": "(a) Convert 700 km/h to metres per second.",
+"m": 2,
+"ms": [
+"1 mark: divide by 3.6 (or × 1000 ÷ 3600)",
+"1 mark: 194 m s⁻¹ (194.4 m s⁻¹)"
+]
+},
+{
+"q": "(b) Calculate the average acceleration, assuming it starts from rest. Express your answer as a multiple of g = 9.8 m s⁻².",
+"m": 3,
+"ms": [
+"1 mark: a = (v − u) ÷ t",
+"1 mark: a = 194.4 ÷ 2 = 97 m s⁻²",
+"1 mark: about 10 g (9.9 g)"
+]
+},
+{
+"q": "(c) Calculate the distance travelled during the 2 s acceleration if it is uniform, and comment on whether this fits on a 400 m track.",
+"m": 3,
+"ms": [
+"1 mark: s = ut + ½at² (u = 0)",
+"1 mark: s = ½ × 97.2 × 2² = 194 m",
+"1 mark: fits: about 206 m remain for stopping"
+]
+},
+{
+"q": "(d) Find the average force needed to accelerate the one-tonne (1,000 kg) vehicle at this rate, ignoring air resistance.",
+"m": 2,
+"ms": [
+"1 mark: F = ma",
+"1 mark: F = 1000 × 97.2 = 9.7 × 10⁴ N (97 kN)"
+]
+},
+{
+"q": "(e) In the earlier test, 650 km/h was reached in 7 s. Calculate that acceleration and compare it with part (b).",
+"m": 3,
+"ms": [
+"1 mark: 650 km/h = 180.6 m s⁻¹",
+"1 mark: a = 180.6 ÷ 7 = 25.8 m s⁻²",
+"1 mark: the 2 s test had about 3.8 times greater acceleration"
+]
+}
+]
+},
+{
+"id": "n07",
+"n": 7,
+"c": [
+7
+],
+"also": [],
+"title": "Crosswinds at Dublin Airport: when the wind will not line up",
+"src": "RTÉ News",
+"date": "31 August 2025",
+"url": "https://www.rte.ie/news/2025/0831/1531082-dublin-airport-flights",
+"summary": [
+"On 31 August 2025 nine flights had to be diverted from Dublin Airport because of strong winds. Eight went to Shannon and one to Birmingham, and eight of them later returned to Dublin after refuelling.",
+"A meteorologist explained the problem: Dublin's main runway points east–west, but the wind that day blew straight from the south. That meant it blew across the runway rather than along it, creating a crosswind.",
+"A pilot landing in a crosswind has to deal with two velocities at once, the aircraft's velocity through the air and the velocity of the air itself. The aircraft's velocity relative to the ground is the vector sum of the two."
+],
+"facts": [
+[
+"Flights diverted",
+"9 (8 to Shannon, 1 to Birmingham)"
+],
+[
+"Runway direction",
+"East–west"
+],
+[
+"Wind direction on the day",
+"From due south"
+],
+[
+"Date",
+"31 August 2025"
+]
+],
+"qs": [
+{
+"q": "(a) Distinguish between a scalar and a vector quantity. Give one example of each from this story.",
+"m": 3,
+"ms": [
+"1 mark: scalar has magnitude only; vector has magnitude and direction",
+"1 mark: example of vector e.g. wind velocity, aircraft velocity",
+"1 mark: example of scalar e.g. speed, time, number of flights"
+]
+},
+{
+"q": "(b) An aircraft flies at 220 km/h relative to the air, heading east along the runway. The wind blows from the south at 50 km/h. Calculate the magnitude of the aircraft's velocity relative to the ground.",
+"m": 3,
+"ms": [
+"1 mark: the two velocities are perpendicular, so use Pythagoras",
+"1 mark: v = √(220² + 50²) = √50,900",
+"1 mark: v = 226 km/h"
+]
+},
+{
+"q": "(c) Find the angle between the ground track and the direction in which the aircraft is pointing. State which way the wind pushes the aircraft.",
+"m": 3,
+"ms": [
+"1 mark: tan θ = 50 ÷ 220",
+"1 mark: θ = 12.8° (13°)",
+"1 mark: wind pushes the aircraft north (blows from the south toward the north)"
+]
+},
+{
+"q": "(d) To fly exactly along the runway, the pilot points the aircraft partly into the wind at an angle θ. Calculate θ if the airspeed is 220 km/h, and the ground speed along the runway.",
+"m": 4,
+"ms": [
+"1 mark: sin θ = 50 ÷ 220 (sideways components cancel)",
+"1 mark: θ = 13.1° (13°)",
+"1 mark: ground speed = 220 cos θ",
+"1 mark: = 214 km/h"
+]
+}
+]
+},
+{
+"id": "n08",
+"n": 8,
+"c": [
+8
+],
+"also": [
+11
+],
+"title": "Hera reaches the asteroid that was hit on purpose",
+"src": "DLR (German Space Agency) and ESA",
+"date": "25 November 2026",
+"url": "https://www.dlr.de/en/latest/news/2026/asteroid-defence-hera-spacecraft-reaches-its-destination",
+"summary": [
+"In September 2022 NASA's DART spacecraft crashed into Dimorphos, a small moon that orbits the larger asteroid Didymos. It was the first time humans changed the path of a natural object in space.",
+"The European Space Agency's Hera spacecraft launched in October 2024 and reached the Didymos system in November 2026 after just over two years of travel. It sent back first pictures showing a clear crater on Dimorphos, and it will now study both asteroids for about six months.",
+"Scientists want to know how much of the push on Dimorphos came from DART itself and how much came from material thrown out of the crater, because that ejected material carries momentum too. To work this out Hera will measure Dimorphos's mass accurately."
+],
+"facts": [
+[
+"DART impact",
+"26 September 2022"
+],
+[
+"Hera launch",
+"7 October 2024"
+],
+[
+"Hera arrival at Didymos",
+"November 2026"
+],
+[
+"Planned study time",
+"About 6 months"
+],
+[
+"Didymos diameter",
+"About 780 m"
+]
+],
+"qs": [
+{
+"q": "(a) Define the momentum of an object and state the principle of conservation of momentum.",
+"m": 3,
+"ms": [
+"1 mark: momentum = mass × velocity",
+"1 mark: in a closed/isolated system total momentum before a collision equals total momentum after",
+"1 mark: no external force acts on the system"
+]
+},
+{
+"q": "(b) Suppose, as a simplified model, a 600 kg probe hits a 5.0 × 10⁹ kg asteroid moon at 6.0 km s⁻¹, and sticks to it. Calculate the speed it gives the moon. (These are illustrative values, not the real figures.)",
+"m": 4,
+"ms": [
+"1 mark: momentum before = 600 × 6000 = 3.6 × 10⁶ kg m s⁻¹",
+"1 mark: momentum after = (m₁ + m₂)v",
+"1 mark: v = 3.6 × 10⁶ ÷ (5.0 × 10⁹ + 600)",
+"1 mark: v = 7.2 × 10⁻⁴ m s⁻¹ (0.72 mm s⁻¹)"
+]
+},
+{
+"q": "(c) In reality, ejected material leaves the crater in the direction the probe came from. Explain why this means the moon's change in momentum is larger than the probe's momentum.",
+"m": 3,
+"ms": [
+"1 mark: total momentum is conserved",
+"1 mark: debris carries momentum away in the opposite direction to the push (back toward where the probe came from)",
+"1 mark: so the moon must gain extra momentum in the forward direction to balance it"
+]
+},
+{
+"q": "(d) State Newton's third law and explain how it applies to the impact.",
+"m": 2,
+"ms": [
+"1 mark: when one body exerts a force on another, the second exerts an equal and opposite force on the first",
+"1 mark: the probe pushes the asteroid and the asteroid pushes back on the probe (equal size, opposite direction, act on different bodies)"
+]
+}
+]
+},
+{
+"id": "n09",
+"n": 9,
+"c": [
+9
+],
+"also": [
+5,
+10
+],
+"title": "Storm Éowyn: the strongest wind ever recorded in Ireland",
+"src": "The Irish Times, citing Met Éireann",
+"date": "6 February 2025",
+"url": "https://www.irishtimes.com/environment/climate-crisis/2025/02/06/storm-eowyn-broke-wind-records-at-multiple-locations-met-eireann-confirms",
+"summary": [
+"On 24 January 2025 Storm Éowyn brought record winds to Ireland. At Mace Head in County Galway the fastest gust was 184 km/h and the highest 10-minute average wind speed was 142 km/h. These were the highest provisional values in Ireland's digital records.",
+"Mace Head and Malin Head both reached hurricane force 12 on the Beaufort scale for the average wind. At its peak the storm left about 768,000 electricity customers without power, according to ESB reports on the day.",
+"Moving air pushes on whatever it hits. The pressure it exerts depends on the air's density and on the square of its speed, which is why a wind twice as fast pushes four times as hard."
+],
+"facts": [
+[
+"Date",
+"24 January 2025"
+],
+[
+"Highest gust (Mace Head)",
+"184 km/h"
+],
+[
+"Highest 10-minute mean speed",
+"142 km/h"
+],
+[
+"Peak customers without power",
+"About 768,000 (ESB)"
+]
+],
+"qs": [
+{
+"q": "(a) Convert the record gust of 184 km/h to metres per second.",
+"m": 2,
+"ms": [
+"1 mark: divide by 3.6",
+"1 mark: 51.1 m s⁻¹"
+]
+},
+{
+"q": "(b) The pressure exerted by wind on a surface it stops is approximately p = ½ρv². Calculate this pressure for the record gust. (Density of air ρ = 1.2 kg m⁻³)",
+"m": 3,
+"ms": [
+"1 mark: p = ½ρv²",
+"1 mark: p = 0.5 × 1.2 × 51.1²",
+"1 mark: p = 1.6 × 10³ Pa (1,567 Pa)"
+]
+},
+{
+"q": "(c) Calculate the force of this wind on a wall of area 10 m².",
+"m": 2,
+"ms": [
+"1 mark: F = pressure × area",
+"1 mark: F = 1,567 × 10 = 1.6 × 10⁴ N (16 kN)"
+]
+},
+{
+"q": "(d) Show that the gust (184 km/h) exerts about 1.7 times the pressure of the 10-minute mean wind (142 km/h). Explain why.",
+"m": 3,
+"ms": [
+"1 mark: ratio = (184 ÷ 142)²",
+"1 mark: = 1.68",
+"1 mark: pressure is proportional to speed squared"
+]
+},
+{
+"q": "(e) Normal atmospheric pressure is 1.01 × 10⁵ Pa. Why do the wind's pressure and atmospheric pressure not usually crush a building?",
+"m": 2,
+"ms": [
+"1 mark: atmospheric pressure acts on all sides (inside and out), so the forces balance",
+"1 mark: wind adds a difference in pressure only on one side"
+]
+}
+]
+},
+{
+"id": "n10",
+"n": 10,
+"c": [
+10
+],
+"also": [
+19,
+23
+],
+"title": "Record wind, record demand: Ireland's electricity grid in 2026",
+"src": "EirGrid",
+"date": "6 March 2026",
+"url": "https://www.eirgrid.ie/news/almost-50-electricity-came-renewable-sources-february-new-peak-wind-energy-recorded",
+"summary": [
+"EirGrid reported that on Saturday 14 February 2026 wind farms produced a record 3,898 MW at 5.50 pm. That beat the previous record of 3,884 MW, set in February 2025.",
+"The same day also set a new record for Saturday demand: 5,408 MW at 6.10 pm. In February as a whole, 48% of Ireland's electricity came from renewables, with gas supplying 37% and the rest imported through interconnectors.",
+"Later in the year grid-scale solar also set new peaks, reaching 1.3 GW on 24 August 2026. Power, the rate at which energy is delivered, is what these records measure."
+],
+"facts": [
+[
+"Wind record",
+"3,898 MW, 14 Feb 2026 at 5.50 pm"
+],
+[
+"Saturday demand record",
+"5,408 MW, 14 Feb 2026 at 6.10 pm"
+],
+[
+"Renewable share, February 2026",
+"48%"
+],
+[
+"Solar peak (24 Aug 2026)",
+"1.3 GW"
+]
+],
+"qs": [
+{
+"q": "(a) Define power and state its unit.",
+"m": 2,
+"ms": [
+"1 mark: power = energy transferred (work done) per unit time (P = W ÷ t)",
+"1 mark: watt (W) = joule per second"
+]
+},
+{
+"q": "(b) Wind produced 3,898 MW at its peak. Express this in watts and calculate the energy produced in one hour, in joules.",
+"m": 3,
+"ms": [
+"1 mark: 3,898 MW = 3.898 × 10⁹ W",
+"1 mark: E = P × t = 3.898 × 10⁹ × 3600",
+"1 mark: E = 1.40 × 10¹³ J"
+]
+},
+{
+"q": "(c) Using the two records, estimate the fraction of the Saturday demand peak that the wind peak could have supplied. State one reason why this is only an estimate.",
+"m": 3,
+"ms": [
+"1 mark: 3,898 ÷ 5,408",
+"1 mark: 0.72 (72%)",
+"1 mark: the two peaks occurred at slightly different times / demand and wind change from minute to minute"
+]
+},
+{
+"q": "(d) EirGrid says a solar peak of 983 MW is enough for about 500,000 customers. Calculate the average power per customer this represents.",
+"m": 2,
+"ms": [
+"1 mark: 983 × 10⁶ ÷ 500,000",
+"1 mark: about 2.0 kW (1,966 W)"
+]
+},
+{
+"q": "(e) Name one advantage and one disadvantage of wind as an energy source for the electricity grid.",
+"m": 2,
+"ms": [
+"1 mark: advantage e.g. renewable, no carbon dioxide emitted when generating, free fuel",
+"1 mark: disadvantage e.g. output depends on the weather / variable, needs backup or storage"
+]
+}
+]
+},
+{
+"id": "n11",
+"n": 11,
+"c": [
+10
+],
+"also": [
+14
+],
+"title": "Artemis II: surviving re-entry at 35 times the speed of sound",
+"src": "NASA and ScienceDaily",
+"date": "April–May 2026",
+"url": "https://www.nasa.gov/news/artemis/rigorous-analysis-confirms-nasas-artemis-ii-heat-shield-performance/",
+"summary": [
+"NASA's Artemis II mission carried four astronauts around the Moon and back in a journey of nearly ten days. Their Orion capsule splashed down in the Pacific Ocean off California on 10 April 2026 at 8:07 pm Eastern time.",
+"During re-entry the capsule was moving at roughly 35 times the speed of sound. Its heat shield, made of 186 blocks of an ablative material called Avcoat, protected the crew by slowly burning and flaking away so that the heat did not reach the capsule.",
+"The flight path was changed after damage to the heat shield was found on the uncrewed Artemis I flight in 2022. After Artemis II, NASA reported that the heat shield performed as expected, with far less charring and cracking."
+],
+"facts": [
+[
+"Splashdown",
+"10 April 2026, 8:07 pm EDT"
+],
+[
+"Mission length",
+"Nearly 10 days"
+],
+[
+"Re-entry speed",
+"About 35 × the speed of sound"
+],
+[
+"Heat shield",
+"186 blocks of Avcoat (ablative)"
+],
+[
+"Re-entry path length",
+"About 3,287 km (1,775 nautical miles)"
+]
+],
+"qs": [
+{
+"q": "(a) Take the speed of sound as 340 m s⁻¹. Calculate the capsule's re-entry speed.",
+"m": 2,
+"ms": [
+"1 mark: 35 × 340",
+"1 mark: 1.2 × 10⁴ m s⁻¹ (11,900 m s⁻¹)"
+]
+},
+{
+"q": "(b) Calculate the kinetic energy of each kilogram of capsule at this speed.",
+"m": 3,
+"ms": [
+"1 mark: KE = ½mv² with m = 1 kg",
+"1 mark: ½ × (1.19 × 10⁴)²",
+"1 mark: 7.1 × 10⁷ J per kg"
+]
+},
+{
+"q": "(c) The capsule's mass is about 1.0 × 10⁴ kg. Calculate its kinetic energy at re-entry speed and explain where most of this energy goes.",
+"m": 4,
+"ms": [
+"1 mark: KE = ½ × 1.0 × 10⁴ × (1.19 × 10⁴)²",
+"1 mark: KE = 7.1 × 10¹¹ J",
+"1 mark: most is converted to heat (internal energy) of the air and shield by friction/compression",
+"1 mark: a small part is carried away by the ablating material"
+]
+},
+{
+"q": "(d) Explain why an ablative heat shield is better than a shield that simply gets hot and stays in place.",
+"m": 2,
+"ms": [
+"1 mark: material absorbs a large amount of energy as it chars, melts or vaporises",
+"1 mark: hot material is carried away so heat does not conduct through to the capsule/crew"
+]
+}
+]
+},
+{
+"id": "n12",
+"n": 12,
+"c": [
+11
+],
+"also": [
+9,
+15
+],
+"title": "EIRSAT-1: Ireland's first satellite completes its orbits",
+"src": "University College Dublin",
+"date": "30 September 2025",
+"url": "https://www.ucd.ie/research/news/2025/irelandsfirstsatelliteeirsat-1completesitsmission",
+"summary": [
+"EIRSAT-1 was built by students and staff at University College Dublin and launched on 1 December 2023, becoming Ireland's first satellite. It is a small CubeSat, and it spent about two years circling the Earth in low orbit before it burned up on re-entry in early September 2025.",
+"It carried three experiments: a gamma-ray detector developed at UCD, thermal coatings from the Irish company ENBIO, and a new method for controlling which way the satellite points. Mission control was on the UCD campus, run by students.",
+"A satellite stays in orbit because gravity provides exactly the centripetal force needed to keep it moving in a circle. Low orbits get thin traces of air, which slowly drag the satellite lower until it re-enters."
+],
+"facts": [
+[
+"Launch",
+"1 December 2023 (Falcon 9)"
+],
+[
+"Re-entry",
+"About 4 September 2025"
+],
+[
+"Type",
+"2U CubeSat, low Earth orbit"
+],
+[
+"Payloads",
+"GMOD gamma-ray detector, EMOD coatings, WBC attitude control"
+],
+[
+"Radio beacon frequency",
+"437.1 MHz (UHF)"
+]
+],
+"qs": [
+{
+"q": "(a) What provides the centripetal force that keeps a satellite in orbit? Write the equation for it.",
+"m": 2,
+"ms": [
+"1 mark: gravity (gravitational attraction of the Earth)",
+"1 mark: F = GMm ÷ r² (= mv²/r)"
+]
+},
+{
+"q": "(b) Assume EIRSAT-1 orbits at a distance r = 6.9 × 10⁶ m from the centre of the Earth. Show that its orbital speed is about 7.6 × 10³ m s⁻¹. (G = 6.67 × 10⁻¹¹ N m² kg⁻², M = 5.97 × 10²⁴ kg)",
+"m": 4,
+"ms": [
+"1 mark: GMm/r² = mv²/r so v² = GM/r",
+"1 mark: GM = 6.67 × 10⁻¹¹ × 5.97 × 10²⁴ = 3.98 × 10¹⁴",
+"1 mark: v² = 3.98 × 10¹⁴ ÷ 6.9 × 10⁶ = 5.77 × 10⁷",
+"1 mark: v = 7.6 × 10³ m s⁻¹"
+]
+},
+{
+"q": "(c) Calculate the time for one orbit, in minutes.",
+"m": 3,
+"ms": [
+"1 mark: T = 2πr ÷ v",
+"1 mark: T = 2π × 6.9 × 10⁶ ÷ 7.6 × 10³ = 5.7 × 10³ s",
+"1 mark: 95 minutes"
+]
+},
+{
+"q": "(d) The satellite transmits at 437.1 MHz. Calculate the wavelength of this radio wave. (c = 3.00 × 10⁸ m s⁻¹)",
+"m": 3,
+"ms": [
+"1 mark: c = fλ",
+"1 mark: λ = 3.00 × 10⁸ ÷ 437.1 × 10⁶",
+"1 mark: λ = 0.686 m (0.69 m)"
+]
+}
+]
+},
+{
+"id": "n13",
+"n": 13,
+"c": [
+12
+],
+"also": [
+10
+],
+"title": "Duplantis clears 6.30 m: energy and a bending pole",
+"src": "World Athletics",
+"date": "15 September 2025",
+"url": "https://worldathletics.org/en/competitions/world-athletics-championships/world-athletics-championships-tokyo-2025-7190593/news/report/world-championships-tokyo-25-report-mens-pole-vault",
+"summary": [
+"At the World Athletics Championships in Tokyo, Armand Duplantis of Sweden cleared 6.30 metres on his final attempt. It was his 14th world record and the fourth he set in 2025.",
+"He has beaten his own record by one centimetre at a time. When he first broke the record in February 2020 it stood at 6.16 m, which means the record has gone up by 14 cm in a few years.",
+"A pole vaulter turns kinetic energy from the run-up into elastic potential energy stored in the bending pole, then into gravitational potential energy as the body rises. The pole is flexible, so it can store a lot of energy as it bends and give it back as it straightens."
+],
+"facts": [
+[
+"New world record",
+"6.30 m"
+],
+[
+"Date",
+"15 September 2025, Tokyo"
+],
+[
+"Previous record by the same athlete",
+"6.29 m (Budapest, 12 Aug 2025)"
+],
+[
+"Record before Duplantis began",
+"6.16 m (Lavillenie)"
+],
+[
+"Career world records",
+"14"
+]
+],
+"qs": [
+{
+"q": "(a) State the principle of conservation of energy and name the three forms of energy involved in a pole vault.",
+"m": 3,
+"ms": [
+"1 mark: energy cannot be created or destroyed, only converted from one form to another",
+"1 mark: kinetic energy and elastic potential energy",
+"1 mark: gravitational potential energy"
+]
+},
+{
+"q": "(b) An athlete of mass 80 kg raises his centre of mass by 5.0 m. Calculate the gain in gravitational potential energy. (g = 9.8 m s⁻²)",
+"m": 3,
+"ms": [
+"1 mark: PE = mgh",
+"1 mark: 80 × 9.8 × 5.0",
+"1 mark: 3.9 × 10³ J (3,920 J)"
+]
+},
+{
+"q": "(c) In an ideal vault all of the athlete's kinetic energy is turned into this potential energy. Calculate the run-up speed needed.",
+"m": 3,
+"ms": [
+"1 mark: ½mv² = mgh so v = √(2gh)",
+"1 mark: v = √(2 × 9.8 × 5.0) = √98",
+"1 mark: v = 9.9 m s⁻¹"
+]
+},
+{
+"q": "(d) Calculate the extra gravitational potential energy needed to raise an 80 kg athlete's centre of mass by 1 cm (the usual size of Duplantis's record increases).",
+"m": 2,
+"ms": [
+"1 mark: E = 80 × 9.8 × 0.01",
+"1 mark: 7.8 J"
+]
+},
+{
+"q": "(e) The record height rose from 6.16 m to 6.30 m. By how many centimetres, and as a percentage of 6.16 m?",
+"m": 2,
+"ms": [
+"1 mark: 14 cm",
+"1 mark: 14 ÷ 616 × 100 = 2.3%"
+]
+}
+]
+},
+{
+"id": "n14",
+"n": 14,
+"c": [
+13
+],
+"also": [
+14
+],
+"title": "2025: Ireland's second-warmest year on record",
+"src": "RTÉ News, reporting Met Éireann's Annual Climate Statement",
+"date": "6 January 2026",
+"url": "https://www.rte.ie/news/ireland/2026/0106/1551723-met-eireann-climate-statement",
+"summary": [
+"Met Éireann reported that 2025 was the second-warmest year in Ireland since records began in 1900. The average air temperature was 11.14 °C, just behind 2023, which averaged 11.21 °C.",
+"Twenty-three of Met Éireann's 25 stations had their warmest spring on record, and the summer was also the warmest on record. The highest temperature of the year at any official station was 32.2 °C, in Connemara National Park on 13 July.",
+"The climatologist quoted said the warming trend is very clear, with the last four years the warmest four on record. Temperature measurements like these depend on carefully calibrated thermometers, and scientists convert between Celsius and the absolute Kelvin scale for many calculations."
+],
+"facts": [
+[
+"2025 average air temperature",
+"11.14 °C"
+],
+[
+"2023 average (warmest year)",
+"11.21 °C"
+],
+[
+"Above the 1961–1990 average by",
+"1.59 °C"
+],
+[
+"Highest temperature in 2025",
+"32.2 °C (Connemara, 13 July)"
+],
+[
+"Stations with warmest spring",
+"23 of 25"
+]
+],
+"qs": [
+{
+"q": "(a) Convert the highest temperature, 32.2 °C, to kelvin.",
+"m": 2,
+"ms": [
+"1 mark: T(K) = T(°C) + 273",
+"1 mark: 305 K (305.2 K or 305.35 K accepted)"
+]
+},
+{
+"q": "(b) The average for 2023 was 11.21 °C and for 2025 was 11.14 °C. State the difference in kelvin and explain why it is the same as the difference in °C.",
+"m": 3,
+"ms": [
+"1 mark: 0.07 K",
+"1 mark: one kelvin and one degree Celsius are the same size",
+"1 mark: the scales differ only in where zero is placed"
+]
+},
+{
+"q": "(c) 2025 was 1.59 °C above the 1961–1990 long-term average. Calculate that long-term average.",
+"m": 2,
+"ms": [
+"1 mark: 11.14 − 1.59",
+"1 mark: 9.55 °C"
+]
+},
+{
+"q": "(d) Describe how a liquid-in-glass thermometer measures temperature. Name a thermometric property it uses.",
+"m": 3,
+"ms": [
+"1 mark: the liquid expands when heated",
+"1 mark: it moves along a scale calibrated with fixed points (ice point 0 °C, steam point 100 °C)",
+"1 mark: thermometric property: volume (length of the liquid column) of the liquid"
+]
+}
+]
+},
+{
+"id": "n15",
+"n": 15,
+"c": [
+14
+],
+"also": [
+23
+],
+"title": "Heat pumps: more heat out than electricity in",
+"src": "Sustainable Energy Authority of Ireland (SEAI)",
+"date": "3 February 2026",
+"url": "https://www.seai.ie/blog/heat-pump-grant",
+"summary": [
+"From 3 February 2026 the maximum SEAI grant for a heat pump system in Ireland rose from €6,500 to €12,500, as part of a package of improved grants for home energy upgrades.",
+"A heat pump does not make heat from electricity directly. It uses electricity to move heat from the outside air or ground into a building. SEAI explains that it typically delivers three to four units of heat for every one unit of electricity, and uses an example with a coefficient of performance of 4.",
+"That sounds like getting something for nothing, but it is not. The extra energy comes from the surroundings, so the total energy is conserved: heat delivered equals electrical energy used plus heat taken from outside."
+],
+"facts": [
+[
+"Maximum grant before",
+"€6,500"
+],
+[
+"Maximum grant from 3 Feb 2026",
+"€12,500"
+],
+[
+"Typical heat per unit of electricity",
+"3 to 4 units"
+],
+[
+"Example in SEAI guide",
+"Coefficient of performance (COP) = 4"
+]
+],
+"qs": [
+{
+"q": "(a) Calculate the increase in the maximum grant, in euro and as a percentage of the old value.",
+"m": 2,
+"ms": [
+"1 mark: €12,500 − €6,500 = €6,000",
+"1 mark: 6,000 ÷ 6,500 × 100 = 92%"
+]
+},
+{
+"q": "(b) A heat pump has a COP of 3.5 and uses 2.0 kW of electrical power. Calculate the rate at which it delivers heat to the house.",
+"m": 3,
+"ms": [
+"1 mark: COP = heat out ÷ electrical energy in",
+"1 mark: heat power = 3.5 × 2.0",
+"1 mark: 7.0 kW"
+]
+},
+{
+"q": "(c) Calculate how much heat energy it delivers in 5 hours, in kWh and in megajoules. (1 kWh = 3.6 MJ)",
+"m": 3,
+"ms": [
+"1 mark: 7.0 kW × 5 h = 35 kWh",
+"1 mark: 35 × 3.6",
+"1 mark: 126 MJ"
+]
+},
+{
+"q": "(d) How much of the 35 kWh comes from the outside air? Explain why this does not break the law of conservation of energy.",
+"m": 3,
+"ms": [
+"1 mark: electrical input = 2.0 × 5 = 10 kWh",
+"1 mark: 35 − 10 = 25 kWh taken from the surroundings",
+"1 mark: energy delivered = electrical energy in + heat taken in, so the total is conserved"
+]
+},
+{
+"q": "(e) Electricity costs 30 c per kWh. Compare the cost of producing 35 kWh of heat with this heat pump and with a resistive electric heater that is 100% efficient.",
+"m": 3,
+"ms": [
+"1 mark: heat pump 10 kWh × €0.30 = €3.00",
+"1 mark: resistive heater 35 kWh × €0.30 = €10.50",
+"1 mark: heat pump is €7.50 cheaper"
+]
+}
+]
+},
+{
+"id": "n16",
+"n": 16,
+"c": [
+15
+],
+"also": [],
+"title": "Kamchatka earthquake: a tsunami crosses the Pacific",
+"src": "GeoNet (New Zealand Geological Hazards Monitoring)",
+"date": "1 August 2025",
+"url": "https://www.geonet.org.nz/news/4O1zMlf5rXqq8mFCJOfcEq",
+"summary": [
+"On 29 July 2025 (UTC) a magnitude 8.8 earthquake struck off the coast of the Kamchatka Peninsula in far-east Russia. It generated a tsunami that was recorded across the Pacific Ocean.",
+"Some places saw waves of 3–5 metres, and more than two million people were told to leave the shoreline. Damage turned out to be relatively small for such a large earthquake. New Zealand's GeoNet reported that the wave travelled more than 10,000 km in 13.5 hours to reach New Zealand.",
+"A tsunami is a wave with an extremely long wavelength, which is why it moves so quickly across deep ocean. As it approaches shallow water it slows and its height increases."
+],
+"facts": [
+[
+"Earthquake magnitude",
+"8.8"
+],
+[
+"Distance travelled to New Zealand",
+"More than 10,000 km"
+],
+[
+"Travel time to New Zealand",
+"13.5 hours"
+],
+[
+"Wave height in parts of the Pacific",
+"3–5 m"
+],
+[
+"People evacuated",
+"More than 2 million"
+]
+],
+"qs": [
+{
+"q": "(a) Calculate the average speed of the tsunami in km/h and in m s⁻¹, using 10,000 km and 13.5 hours.",
+"m": 3,
+"ms": [
+"1 mark: speed = distance ÷ time = 10,000 ÷ 13.5",
+"1 mark: 741 km/h",
+"1 mark: 206 m s⁻¹ (741 ÷ 3.6)"
+]
+},
+{
+"q": "(b) For a long wave in water of depth d the speed is v = √(gd). Use your answer to (a) to estimate the average ocean depth along the route. (g = 9.8 m s⁻²)",
+"m": 3,
+"ms": [
+"1 mark: d = v² ÷ g",
+"1 mark: d = 206² ÷ 9.8",
+"1 mark: about 4.3 × 10³ m (4.3 km)"
+]
+},
+{
+"q": "(c) The tsunami waves have a period of 20 minutes. Calculate their wavelength using v = fλ.",
+"m": 3,
+"ms": [
+"1 mark: T = 1200 s so f = 1/1200 = 8.3 × 10⁻⁴ Hz",
+"1 mark: λ = v ÷ f = 206 × 1200",
+"1 mark: λ = 2.5 × 10⁵ m (250 km)"
+]
+},
+{
+"q": "(d) Explain why the wave slows down and grows taller as it approaches the shore.",
+"m": 2,
+"ms": [
+"1 mark: water gets shallower so speed decreases (v = √gd)",
+"1 mark: wave energy is squeezed into a shorter wavelength/shallower water so the amplitude (height) increases"
+]
+}
+]
+},
+{
+"id": "n17",
+"n": 17,
+"c": [
+16
+],
+"also": [
+15
+],
+"title": "Noise Summit Ireland 2026: sound as a health issue",
+"src": "Trinity College Dublin (Noise 2050 research project)",
+"date": "2026",
+"url": "https://www.tcd.ie/eleceng/news/2026/noise-summit-ireland-2026-sets-agenda-for-the-future-of-environmental-noise-management/",
+"summary": [
+"In 2026 researchers from Trinity College Dublin, University College Dublin and the University of Galway held Ireland's first national noise summit, as part of an EPA-funded project called Noise 2050. It brought together councils, engineers, policy makers and scientists.",
+"The organisers described environmental noise as a growing public health challenge. It is increasingly linked to cardiovascular disease and sleep disturbance. The panels covered road noise, noise mapping and how to measure and reduce exposure.",
+"Noise is just sound we do not want. Sound is a longitudinal wave caused by vibrating objects, and its pitch depends on the frequency while its loudness depends on the amplitude. Engineers reduce noise by blocking it, absorbing it or cutting it off at the source."
+],
+"facts": [
+[
+"Organised by",
+"Noise 2050 project: TCD, UCD, University of Galway"
+],
+[
+"Funded through",
+"EPA Research Programme"
+],
+[
+"Health links",
+"Cardiovascular disease, sleep disturbance"
+],
+[
+"Topics",
+"Road noise, noise mapping, monitoring, mitigation"
+]
+],
+"qs": [
+{
+"q": "(a) State two characteristics of sound waves, and say whether sound is a longitudinal or a transverse wave.",
+"m": 3,
+"ms": [
+"1 mark: longitudinal",
+"1 mark each, any two: needs a medium; travels about 340 m s⁻¹ in air; reflects (echoes); can be diffracted; has frequency and amplitude"
+]
+},
+{
+"q": "(b) A traffic noise has a frequency of 500 Hz. Calculate its wavelength in air. (Speed of sound = 340 m s⁻¹)",
+"m": 3,
+"ms": [
+"1 mark: v = fλ",
+"1 mark: λ = 340 ÷ 500",
+"1 mark: 0.68 m"
+]
+},
+{
+"q": "(c) A student sees lightning and hears the thunder 3.0 s later. Calculate how far away the lightning was.",
+"m": 2,
+"ms": [
+"1 mark: d = v × t = 340 × 3.0",
+"1 mark: 1,020 m (about 1 km)"
+]
+},
+{
+"q": "(d) Explain how a noise barrier beside a road reduces noise on the other side, referring to what happens to the sound waves.",
+"m": 3,
+"ms": [
+"1 mark: the barrier reflects some of the sound back toward the source",
+"1 mark: a soft/porous surface absorbs some of the energy",
+"1 mark: sound is diffracted over the top, which is much weaker (longer wavelengths bend more, so the barrier must be tall)"
+]
+},
+{
+"q": "(e) Distinguish between the pitch and the loudness of a sound in terms of the wave.",
+"m": 2,
+"ms": [
+"1 mark: pitch depends on frequency",
+"1 mark: loudness depends on amplitude (intensity)"
+]
+}
+]
+},
+{
+"id": "n18",
+"n": 18,
+"c": [
+17
+],
+"also": [
+1,
+15
+],
+"title": "LIGO's loudest signal: black holes and interference",
+"src": "American Physical Society / LIGO-Virgo-KAGRA",
+"date": "10 September 2025",
+"url": "https://www.aps.org/about/news/2025/09/clearest-signal-hawkings-area-theorem",
+"summary": [
+"On 14 January 2025 the two LIGO detectors in the United States recorded gravitational waves from two black holes merging. The signal, named GW250114, was the clearest ever detected, almost ten years after the first detection in 2015.",
+"The two black holes had masses of roughly 34 and 32 times the mass of the Sun. With such a strong signal the team could test Stephen Hawking's area theorem from 1971, which says the total area of black hole event horizons cannot decrease in a merger. The result agreed with the theorem.",
+"LIGO works by splitting a laser beam into two perpendicular arms, bouncing the light off mirrors, and recombining it. A passing gravitational wave stretches one arm and squeezes the other by an almost unbelievably small amount, which changes the way the two beams interfere."
+],
+"facts": [
+[
+"Signal",
+"GW250114, detected 14 January 2025"
+],
+[
+"Masses of black holes",
+"About 34 and 32 solar masses"
+],
+[
+"Change in arm length",
+"About one thousandth of a proton's diameter"
+],
+[
+"Result",
+"Confirmed Hawking's area theorem"
+]
+],
+"qs": [
+{
+"q": "(a) Explain what is meant by interference of light and state the condition for destructive interference between two waves of the same wavelength.",
+"m": 3,
+"ms": [
+"1 mark: two (or more) waves overlap and combine by superposition",
+"1 mark: destructive: the waves meet out of phase / peak meets trough",
+"1 mark: path difference is an odd number of half wavelengths (n + ½)λ"
+]
+},
+{
+"q": "(b) The laser in each arm has a wavelength of 1,064 nm. By how much must the path of one beam change relative to the other so that bright light becomes dark (the smallest change)?",
+"m": 3,
+"ms": [
+"1 mark: path difference of λ/2 needed",
+"1 mark: 1064 ÷ 2",
+"1 mark: 532 nm (5.32 × 10⁻⁷ m)"
+]
+},
+{
+"q": "(c) A proton has a diameter of about 1.7 × 10⁻¹⁵ m. Calculate the change in arm length reported, a thousandth of this.",
+"m": 2,
+"ms": [
+"1 mark: 1.7 × 10⁻¹⁵ ÷ 1000",
+"1 mark: 1.7 × 10⁻¹⁸ m"
+]
+},
+{
+"q": "(d) Each arm is 4.0 km long. Calculate the fractional change in length (change ÷ original length).",
+"m": 2,
+"ms": [
+"1 mark: 1.7 × 10⁻¹⁸ ÷ 4000",
+"1 mark: 4.3 × 10⁻²² (4.25 × 10⁻²²)"
+]
+},
+{
+"q": "(e) Why must the experiment be repeated and checked by several detectors before a result like this is accepted?",
+"m": 2,
+"ms": [
+"1 mark: to rule out local noise / error / false signals",
+"1 mark: independent confirmation (two detectors, other teams) makes the result reliable"
+]
+}
+]
+},
+{
+"id": "n19",
+"n": 19,
+"c": [
+18
+],
+"also": [],
+"title": "Thunderstorm warnings: where does lightning come from?",
+"src": "Government of Ireland (National Directorate for Fire and Emergency Management)",
+"date": "26 June 2026",
+"url": "https://www.gov.ie/en/department-of-housing-local-government-and-heritage/press-releases/national-directorate-for-fire-emergency-management-statement-following-meeting-of-the-national-severe-weather-flooding-coordination-group-on-friday-26-june-2026/",
+"summary": [
+"In late June 2026 the National Severe Weather and Flooding Coordination Group met because of hot, humid conditions. Met Éireann had issued thunderstorm warnings for many counties with heavy rain, lightning, local flooding and a chance of hail.",
+"Daytime temperatures were expected to exceed 27 °C, and a yellow high-temperature warning stayed in place until the morning of Saturday 27 June. The public were told to keep checking the Met Éireann website and app.",
+"Lightning is a giant electrostatic discharge. Collisions between ice particles and water droplets in storm clouds separate charge, so the bottom of the cloud becomes negative and the ground below becomes positive. When the electric field is large enough, the air breaks down and a huge current flows."
+],
+"facts": [
+[
+"Statement date",
+"26 June 2026"
+],
+[
+"Warnings",
+"Thunderstorms, heavy rain, lightning, flooding, hail"
+],
+[
+"Temperatures",
+"Above 27 °C expected in the daytime"
+],
+[
+"Yellow high-temperature warning until",
+"09:00 on Saturday 27 June 2026"
+]
+],
+"qs": [
+{
+"q": "(a) Describe how an object can be given a charge by friction, and state what is transferred.",
+"m": 3,
+"ms": [
+"1 mark: two different insulating materials are rubbed together",
+"1 mark: electrons are transferred from one to the other",
+"1 mark: one becomes negatively charged (gains electrons), the other positively charged (loses electrons)"
+]
+},
+{
+"q": "(b) A lightning flash transfers 15 C of charge through a potential difference of 1.0 × 10⁸ V. Calculate the energy released.",
+"m": 3,
+"ms": [
+"1 mark: W = QV",
+"1 mark: 15 × 1.0 × 10⁸",
+"1 mark: 1.5 × 10⁹ J"
+]
+},
+{
+"q": "(c) Light travels almost instantly, while sound travels at 340 m s⁻¹. You count 6.0 s between a flash and the thunder. How far away is the storm?",
+"m": 2,
+"ms": [
+"1 mark: d = v × t = 340 × 6.0",
+"1 mark: 2,040 m (about 2 km)"
+]
+},
+{
+"q": "(d) A lightning conductor on a tall building has a pointed metal tip connected to the ground. Explain how the point helps to protect the building.",
+"m": 3,
+"ms": [
+"1 mark: charge concentrates/leaks away at a sharp point (high charge density)",
+"1 mark: the point discharges the air gradually or provides the easiest path for a strike",
+"1 mark: the thick metal conductor safely carries the current to earth"
+]
+}
+]
+},
+{
+"id": "n20",
+"n": 20,
+"c": [
+19
+],
+"also": [
+20,
+23
+],
+"title": "Celtic Interconnector: a power cable to France",
+"src": "pv magazine, reporting EirGrid",
+"date": "5 December 2026",
+"url": "https://www.pv-magazine.com/2026/12/05/french-irish-interconnector-reaches-milestone-as-converter-station-goes-online/",
+"summary": [
+"The Celtic Interconnector will be the first direct electricity link between Ireland and mainland Europe. Its cable runs for about 575 km between East Cork and Brittany in France, and it is designed to carry up to 700 megawatts, enough for roughly 450,000 homes.",
+"In December 2026 EirGrid confirmed that the converter station at the Irish end had been energised. The final onshore cable work was finished in May 2026 and the link is targeted to be fully operating in the last quarter of 2028.",
+"The cable uses high-voltage direct current at a voltage of 320 kV. Transmitting power at very high voltage means a smaller current for the same power, and that greatly reduces the energy wasted as heat in the cable."
+],
+"facts": [
+[
+"Capacity",
+"700 MW"
+],
+[
+"Length",
+"About 575 km"
+],
+[
+"Voltage",
+"320 kV, direct current (HVDC)"
+],
+[
+"Homes powered",
+"About 450,000"
+],
+[
+"Target for full operation",
+"Q4 2028"
+]
+],
+"qs": [
+{
+"q": "(a) Calculate the current in the cable when carrying 700 MW at 320 kV. (P = VI)",
+"m": 3,
+"ms": [
+"1 mark: I = P ÷ V",
+"1 mark: 700 × 10⁶ ÷ 320 × 10³",
+"1 mark: 2.2 × 10³ A (2,188 A)"
+]
+},
+{
+"q": "(b) Suppose the total resistance of the cable is 10 Ω. Calculate the power lost as heat in the cable at this current.",
+"m": 3,
+"ms": [
+"1 mark: P = I²R",
+"1 mark: 2,188² × 10",
+"1 mark: 4.8 × 10⁷ W (47.9 MW)"
+]
+},
+{
+"q": "(c) Express the loss in part (b) as a percentage of the 700 MW transmitted.",
+"m": 2,
+"ms": [
+"1 mark: 47.9 ÷ 700",
+"1 mark: 6.8%"
+]
+},
+{
+"q": "(d) If the voltage were doubled to transmit the same power, by what factor would the current and the power loss change? Explain why high voltage is used.",
+"m": 4,
+"ms": [
+"1 mark: I = P ÷ V so the current is halved",
+"1 mark: P = I²R so loss falls to one quarter",
+"1 mark: loss would be about 12 MW",
+"1 mark: high voltage means lower current, so less energy wasted as heat in the cable"
+]
+},
+{
+"q": "(e) Define potential difference.",
+"m": 2,
+"ms": [
+"1 mark: energy transferred per unit charge (V = W ÷ Q)",
+"1 mark: between two points (the work done moving one coulomb from one point to the other)"
+]
+}
+]
+},
+{
+"id": "n21",
+"n": 21,
+"c": [
+20
+],
+"also": [
+21,
+23
+],
+"title": "Ireland's public EV chargers: how many per car?",
+"src": "Central Statistics Office (CSO)",
+"date": "28 August 2026",
+"url": "https://www-cloud.cso.ie/en/releasesandpublications/fp/fp-pcievi/publiccharginginfrastructureforelectricvehiclesinireland2025/keyfindings/",
+"summary": [
+"The CSO's report on public EV charging at the end of 2025 counted 1,125 charging locations in Ireland, with 3,416 individual charging points. Of those, 1,883 were fast chargers, which is 55% of the total.",
+"That works out as one charging point for every 30 electric vehicles, and one fast charging point for every 54. The CSO compared this with the EU-27 average of one charger for every seven electric vehicles in May 2026, which is far more chargers per car.",
+"When an electric car charges, a steady electric current carries charge into the battery. The amount of charge delivered is the current multiplied by the time, and the energy transferred depends also on the voltage."
+],
+"facts": [
+[
+"Charging locations (Dec 2025)",
+"1,125"
+],
+[
+"Charging points",
+"3,416"
+],
+[
+"Fast chargers",
+"1,883 (55%)"
+],
+[
+"EVs per charging point",
+"30 in Ireland; 7 EU-27 average"
+],
+[
+"EVs per fast charger",
+"54"
+]
+],
+"qs": [
+{
+"q": "(a) Show that 55% of the charging points are fast chargers.",
+"m": 2,
+"ms": [
+"1 mark: 1,883 ÷ 3,416",
+"1 mark: 0.551 = 55%"
+]
+},
+{
+"q": "(b) A home charger delivers 32 A for 8.0 hours. Calculate the charge delivered, in coulombs.",
+"m": 3,
+"ms": [
+"1 mark: Q = It",
+"1 mark: 32 × 8.0 × 3600 (28,800 s)",
+"1 mark: 9.2 × 10⁵ C (921,600 C)"
+]
+},
+{
+"q": "(c) The charger operates at 230 V. Calculate its power and the energy delivered in kWh.",
+"m": 4,
+"ms": [
+"1 mark: P = VI = 230 × 32",
+"1 mark: 7,360 W (7.36 kW)",
+"1 mark: E = Pt = 7.36 kW × 8.0 h",
+"1 mark: 58.9 kWh"
+]
+},
+{
+"q": "(d) At a public charger the price is 85 c per kWh. Calculate the cost of delivering the energy in part (c).",
+"m": 2,
+"ms": [
+"1 mark: 58.9 × 0.85",
+"1 mark: €50.05 (about €50)"
+]
+},
+{
+"q": "(e) Define electric current and state its unit.",
+"m": 2,
+"ms": [
+"1 mark: rate of flow of charge (I = Q ÷ t)",
+"1 mark: ampere (A), one coulomb per second"
+]
+}
+]
+},
+{
+"id": "n22",
+"n": 22,
+"c": [
+22
+],
+"also": [
+21,
+23
+],
+"title": "E-bike battery fires: when a short circuit goes wrong",
+"src": "UK Office for Product Safety and Standards (OPSS)",
+"date": "30 September 2026",
+"url": "https://www.gov.uk/government/publications/fires-in-e-bikes-and-e-scooters/fires-in-e-bikes-and-e-scooters-2025",
+"summary": [
+"The UK's Office for Product Safety and Standards collected reports of 267 fires involving e-bikes or e-scooters in 2025. Most of the reports came from London Fire Brigade. The biggest groups were e-bikes of unknown build (98), e-bike conversions (82) and e-scooters (46).",
+"For conversions, about 41% of the fires (34 of 82) happened while the battery was on charge. Fire services in Ireland, including Dublin Fire Brigade, give the same sort of advice: buy from reputable sellers, use the charger that came with the product, and do not leave batteries charging while you sleep.",
+"Lithium-ion batteries store a lot of energy in a small space. If a cell is damaged or overcharged, an internal short circuit can let a very large current flow through a tiny resistance, and the electrical energy turns into heat so quickly that the cell can burst into flames."
+],
+"facts": [
+[
+"Fires reported in 2025 (UK)",
+"267"
+],
+[
+"E-bike, unknown build",
+"98"
+],
+[
+"E-bike conversion",
+"82"
+],
+[
+"E-scooter",
+"46"
+],
+[
+"E-bike, manufactured",
+"37"
+],
+[
+"Conversion fires on charge",
+"34 of 82 (41%)"
+]
+],
+"qs": [
+{
+"q": "(a) What percentage of the 267 fires involved e-bike conversions? Give your answer to the nearest whole number.",
+"m": 2,
+"ms": [
+"1 mark: 82 ÷ 267",
+"1 mark: 31%"
+]
+},
+{
+"q": "(b) A 36 V battery develops an internal short circuit with a resistance of 0.050 Ω. Calculate the current that flows.",
+"m": 3,
+"ms": [
+"1 mark: V = IR so I = V ÷ R",
+"1 mark: 36 ÷ 0.050",
+"1 mark: 720 A"
+]
+},
+{
+"q": "(c) Calculate the power dissipated as heat in the short circuit and the energy released in 10 s.",
+"m": 4,
+"ms": [
+"1 mark: P = I²R (or V²/R)",
+"1 mark: 720² × 0.050 = 2.6 × 10⁴ W (25.9 kW)",
+"1 mark: E = Pt",
+"1 mark: 2.6 × 10⁵ J (259 kJ) in 10 s"
+]
+},
+{
+"q": "(d) Suppose 0.20 kg of cell material absorbs all this energy. Its specific heat capacity is 900 J kg⁻¹ K⁻¹. Calculate the temperature rise and comment on the answer.",
+"m": 4,
+"ms": [
+"1 mark: Q = mcΔθ",
+"1 mark: Δθ = 2.59 × 10⁵ ÷ (0.20 × 900)",
+"1 mark: about 1,400 °C (K)",
+"1 mark: far above what the cell can survive, so the material burns/melts (thermal runaway); real losses reduce this but the point stands"
+]
+},
+{
+"q": "(e) State one safety precaution when charging a lithium-ion battery and explain the physics behind it.",
+"m": 2,
+"ms": [
+"1 mark: e.g. use the manufacturer's charger, charge on a hard surface, do not charge overnight or leave unattended",
+"1 mark: reason e.g. a wrong charger can force excess current/overcharge, causing heating (P = I²R)"
+]
+}
+]
+},
+{
+"id": "n23",
+"n": 23,
+"c": [
+23
+],
+"also": [
+10,
+20
+],
+"title": "Data centres use almost a quarter of Ireland's electricity",
+"src": "Central Statistics Office (CSO)",
+"date": "7 July 2026",
+"url": "https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/keyfindings/",
+"summary": [
+"The Central Statistics Office reported that data centres in Ireland used 7,663 gigawatt-hours of metered electricity in 2025. That is up 10% from 6,973 GWh in 2024.",
+"Data centres now take 23% of all metered electricity in the country, compared with just 5% in 2015. By comparison, homes account for 28% of metered electricity use.",
+"Almost all of the electrical energy that goes into computer equipment ends up as heat, which is why data centres need so much cooling. The heating effect of a current is the same physics as a kettle element, only on an enormous scale."
+],
+"facts": [
+[
+"Data centre use in 2025",
+"7,663 GWh"
+],
+[
+"Data centre use in 2024",
+"6,973 GWh"
+],
+[
+"Share of metered electricity in 2025",
+"23%"
+],
+[
+"Share in 2015",
+"5%"
+],
+[
+"Household share (all dwellings)",
+"28%"
+]
+],
+"qs": [
+{
+"q": "(a) Calculate the percentage increase in data centre electricity use from 2024 to 2025.",
+"m": 2,
+"ms": [
+"1 mark: (7,663 − 6,973) ÷ 6,973",
+"1 mark: 9.9% (about 10%)"
+]
+},
+{
+"q": "(b) Convert 7,663 GWh to joules. (1 kWh = 3.6 × 10⁶ J; 1 GWh = 10⁶ kWh)",
+"m": 3,
+"ms": [
+"1 mark: 7,663 GWh = 7.663 × 10³ × 10⁶ kWh = 7.663 × 10⁹ kWh",
+"1 mark: multiply by 3.6 × 10⁶",
+"1 mark: 2.76 × 10¹⁶ J"
+]
+},
+{
+"q": "(c) Calculate the average power used by data centres during 2025 (365 days). Give your answer in MW.",
+"m": 3,
+"ms": [
+"1 mark: P = E ÷ t, with t = 365 × 24 = 8,760 h",
+"1 mark: 7,663 GWh ÷ 8,760 h = 0.875 GW",
+"1 mark: 875 MW"
+]
+},
+{
+"q": "(d) Explain, in terms of the heating effect of a current, why data centres need large cooling systems.",
+"m": 3,
+"ms": [
+"1 mark: current through components with resistance produces heat (P = I²R)",
+"1 mark: nearly all the electrical energy used ends up as heat",
+"1 mark: heat must be removed or equipment overheats"
+]
+},
+{
+"q": "(e) State the formula for the energy transferred by an electrical appliance of power P in time t, and give the kWh as a unit of energy.",
+"m": 2,
+"ms": [
+"1 mark: E = Pt",
+"1 mark: kilowatt hour = energy used by a 1 kW appliance in 1 hour (3.6 MJ)"
+]
+}
+]
+},
+{
+"id": "n24",
+"n": 24,
+"c": [
+24
+],
+"also": [
+19,
+21
+],
+"title": "Ireland passes 3.4 GW of solar power",
+"src": "TaiyangNews, citing Irish Government and Solar Ireland statistics",
+"date": "December 2026",
+"url": "https://taiyangnews.info/markets/ireland-crosses-34-gw-solar-capacity-9-gw-renewables",
+"summary": [
+"By the end of 2026 Ireland's installed solar capacity stood at about 3.4 gigawatts, made up of 2 GW from grid-scale solar farms and 1.4 GW from smaller installations on homes, businesses and farms. More than 200,000 homes have solar panels.",
+"In October 2026 renewable sources supplied about 47.6% of Ireland's electricity. The Government's Climate Action Plan sets a target of 8 GW of solar by 2030, which is more than twice today's capacity.",
+"Solar panels are made of semiconductor material, usually silicon. When light shines on the junction between two differently doped layers, it frees electrons and creates a voltage that drives a current."
+],
+"facts": [
+[
+"Installed solar capacity",
+"About 3.4 GW"
+],
+[
+"Grid-scale solar",
+"2 GW"
+],
+[
+"Rooftop and smaller systems",
+"1.4 GW"
+],
+[
+"Homes with solar panels",
+"Over 200,000"
+],
+[
+"Target for 2030",
+"8 GW"
+]
+],
+"qs": [
+{
+"q": "(a) By what factor must Irish solar capacity grow to reach 8 GW from 3.4 GW?",
+"m": 2,
+"ms": [
+"1 mark: 8 ÷ 3.4",
+"1 mark: 2.4 times (2.35)"
+]
+},
+{
+"q": "(b) Explain what is meant by doping a semiconductor and distinguish between n-type and p-type material.",
+"m": 4,
+"ms": [
+"1 mark: doping = adding a small amount of impurity atoms to a pure semiconductor to increase conductivity",
+"1 mark: n-type: impurity with extra electron (e.g. phosphorus), electrons are the majority carriers",
+"1 mark: p-type: impurity with one fewer electron (e.g. boron), creating holes",
+"1 mark: holes behave like positive charge carriers"
+]
+},
+{
+"q": "(c) Describe how a solar cell converts light into electrical energy.",
+"m": 3,
+"ms": [
+"1 mark: photons of light are absorbed at the p–n junction",
+"1 mark: they release electrons (and holes), which are separated by the junction's electric field",
+"1 mark: this produces a potential difference and a current in an external circuit"
+]
+},
+{
+"q": "(d) Sunlight delivers about 1,000 W per square metre. A solar array is 20% efficient. Calculate the area needed for a 4.0 kW system.",
+"m": 3,
+"ms": [
+"1 mark: output per m² = 0.20 × 1000 = 200 W",
+"1 mark: area = 4000 ÷ 200",
+"1 mark: 20 m²"
+]
+},
+{
+"q": "(e) Rooftop solar produces little electricity on winter evenings. Suggest one way of dealing with this.",
+"m": 1,
+"ms": [
+"1 mark: e.g. battery storage, imports from interconnectors, wind or other generation to fill the gap"
+]
+}
+]
+},
+{
+"id": "n25",
+"n": 25,
+"c": [
+25
+],
+"also": [
+26
+],
+"title": "MRI: powerful magnets in a hospital near you",
+"src": "Bon Secours Hospital Tralee and The Irish Times",
+"date": "27 July 2026",
+"url": "https://www.bonsecours.ie/about/news/new-mri-and-ct-imaging-service-bon-secours-hospital-tralee",
+"summary": [
+"On 27 July 2026 Bon Secours Hospital Tralee launched a new in-house MRI and CT imaging service, a €2 million investment. Before this, patients in the area would have had to travel for these scans.",
+"An MRI scanner works using a very strong magnetic field made by a superconducting electromagnet. The Irish Times has reported that scanner fields are usually 1 to 2 tesla, which is tens of thousands of times stronger than the Earth's magnetic field. Researchers in France have built a machine with an 11.7 tesla field.",
+"Because it takes days to cool a magnet to superconducting temperature, MRI magnets are kept switched on all the time. That is also why anything made of iron is dangerous near an MRI scanner."
+],
+"facts": [
+[
+"Launch of Tralee service",
+"27 July 2026"
+],
+[
+"Investment",
+"€2 million"
+],
+[
+"Typical MRI field strength",
+"1 to 2 tesla"
+],
+[
+"Strongest MRI reported (France)",
+"11.7 tesla"
+],
+[
+"Earth's magnetic field (approx.)",
+"5 × 10⁻⁵ T"
+]
+],
+"qs": [
+{
+"q": "(a) The Earth's magnetic field is about 5 × 10⁻⁵ T. How many times stronger than this is a 1.5 T MRI magnet?",
+"m": 2,
+"ms": [
+"1 mark: 1.5 ÷ 5 × 10⁻⁵",
+"1 mark: 30,000 times (3 × 10⁴)"
+]
+},
+{
+"q": "(b) What does a superconductor do when cooled below its critical temperature? Why is this useful for an MRI electromagnet?",
+"m": 3,
+"ms": [
+"1 mark: its electrical resistance falls to zero",
+"1 mark: very large current can flow with no heating (P = I²R = 0)",
+"1 mark: so a very strong magnetic field can be maintained without continuous power input"
+]
+},
+{
+"q": "(c) Sketch the magnetic field pattern around a bar magnet, or describe it, and state the direction of the field lines.",
+"m": 3,
+"ms": [
+"1 mark: lines leave the north pole and enter the south pole",
+"1 mark: lines form closed loops and never cross",
+"1 mark: field is strongest where lines are closest (at the poles)"
+]
+},
+{
+"q": "(d) Explain why a solenoid with a current flowing through it behaves like a bar magnet, and state two ways to increase its field strength.",
+"m": 3,
+"ms": [
+"1 mark: current produces a magnetic field around each wire; the fields add up inside the coil",
+"1 mark: increase the current",
+"1 mark: increase the number of turns per metre (or insert an iron core)"
+]
+},
+{
+"q": "(e) Name one safety hazard of having such a strong magnetic field in a hospital and one precaution.",
+"m": 2,
+"ms": [
+"1 mark: loose ferromagnetic objects (e.g. oxygen cylinders, tools, wheelchairs) can be pulled in; pacemakers and implants can be affected",
+"1 mark: precaution e.g. screening patients and staff for metal, controlled access zone"
+]
+}
+]
+},
+{
+"id": "n26",
+"n": 26,
+"c": [
+26
+],
+"also": [
+25
+],
+"title": "Northern lights over Ireland: charged particles in a magnetic field",
+"src": "RTÉ News",
+"date": "12 November 2025",
+"url": "https://www.rte.ie/news/2025/1112/1543480-northern-lights",
+"summary": [
+"In November 2025 the northern lights were seen across the skies of Ireland, from Dublin's Sandymount Strand to Courtmacsherry in Cork. The US Space Weather Prediction Center had issued a G4 severe geomagnetic storm watch after eruptions on the Sun.",
+"RTÉ explained that aurora displays happen when charged particles collide with gases in the atmosphere around the magnetic poles. The Sun regularly throws out clouds of charged particles, and when they reach Earth they are steered by our planet's magnetic field.",
+"A charged particle moving in a magnetic field feels a force at right angles to both its velocity and the field, so it spirals around the field lines. This funnels the particles toward the poles, where they hit the upper atmosphere and make it glow."
+],
+"facts": [
+[
+"Date reported",
+"12 November 2025"
+],
+[
+"Storm level",
+"G4 (severe) geomagnetic storm watch"
+],
+[
+"Seen at",
+"Sandymount Strand (Dublin), Courtmacsherry (Cork)"
+],
+[
+"Cause",
+"CMEs from the Sun hitting Earth's magnetic field"
+]
+],
+"qs": [
+{
+"q": "(a) Explain why a charged particle moving at right angles to a magnetic field moves in a circle or spiral.",
+"m": 3,
+"ms": [
+"1 mark: the force is perpendicular to its velocity",
+"1 mark: a force perpendicular to velocity changes direction but not speed",
+"1 mark: this is a centripetal force, so the path curves"
+]
+},
+{
+"q": "(b) A proton in the solar wind moves at 4.0 × 10⁵ m s⁻¹ at right angles to the Earth's field of 5.0 × 10⁻⁵ T. Calculate the force on it using F = Bqv. (charge of proton = 1.6 × 10⁻¹⁹ C)",
+"m": 3,
+"ms": [
+"1 mark: F = Bqv",
+"1 mark: 5.0 × 10⁻⁵ × 1.6 × 10⁻¹⁹ × 4.0 × 10⁵",
+"1 mark: 3.2 × 10⁻¹⁸ N"
+]
+},
+{
+"q": "(c) Use F = ma to find the acceleration of the proton (mass 1.67 × 10⁻²⁷ kg) and comment.",
+"m": 3,
+"ms": [
+"1 mark: a = F ÷ m",
+"1 mark: 3.2 × 10⁻¹⁸ ÷ 1.67 × 10⁻²⁷ = 1.9 × 10⁹ m s⁻²",
+"1 mark: a tiny force but a huge acceleration because the proton has a tiny mass"
+]
+},
+{
+"q": "(d) Describe the shape of the Earth's magnetic field and say why aurora are usually seen near the poles.",
+"m": 3,
+"ms": [
+"1 mark: like a bar magnet (dipole) field",
+"1 mark: field lines enter the Earth near the poles",
+"1 mark: charged particles are guided along the lines to the polar regions, where they excite gas atoms in the atmosphere"
+]
+}
+]
+},
+{
+"id": "n27",
+"n": 27,
+"c": [
+27
+],
+"also": [
+26
+],
+"title": "Roads that charge your electric lorry while it drives",
+"src": "PR Newswire (Charge as you drive project, France)",
+"date": "22 October 2025",
+"url": "https://tools.prnewswire.com/en-us/live/20813/release/20251022EN04265",
+"summary": [
+"On the A10 motorway in France, a consortium installed induction coils under 1.5 km of road in the world's first trial of dynamic wireless charging in live motorway traffic. Early results showed it could deliver more than 300 kW at peak and over 200 kW on average in ideal conditions.",
+"Separately, Germany has built a 1 km wireless-charging stretch of the A6 near Amberg, and Honda has said it plans public-road trials in Japan from 2027.",
+"The technology uses electromagnetic induction. An alternating current in coils under the road creates a changing magnetic field, and this induces a voltage in a receiving coil on the underside of the vehicle. It is the same principle as a transformer or a wireless phone charger."
+],
+"facts": [
+[
+"Trial road length (France, A10)",
+"1.5 km"
+],
+[
+"Peak power",
+"Over 300 kW"
+],
+[
+"Average power",
+"Over 200 kW"
+],
+[
+"Germany (A6, Amberg)",
+"1 km test stretch"
+]
+],
+"qs": [
+{
+"q": "(a) State Faraday's law of electromagnetic induction.",
+"m": 2,
+"ms": [
+"1 mark: the induced emf is proportional to the rate of change of magnetic flux linked with a circuit/coil",
+"1 mark: (Lenz) the induced current opposes the change that causes it"
+]
+},
+{
+"q": "(b) Explain why the current in the road coils must be alternating, not direct, for energy to be transferred to the lorry.",
+"m": 3,
+"ms": [
+"1 mark: a constant current gives a constant magnetic field",
+"1 mark: induction needs a changing flux through the receiving coil",
+"1 mark: alternating current produces a continuously changing field and induces an emf"
+]
+},
+{
+"q": "(c) A lorry drives the 1.5 km at a steady 90 km/h. Calculate the time taken.",
+"m": 3,
+"ms": [
+"1 mark: 90 km/h = 25 m s⁻¹",
+"1 mark: t = s ÷ v = 1500 ÷ 25",
+"1 mark: 60 s"
+]
+},
+{
+"q": "(d) At the average power of 200 kW, calculate the energy delivered during this pass in joules and in kWh.",
+"m": 3,
+"ms": [
+"1 mark: E = Pt = 200,000 × 60",
+"1 mark: 1.2 × 10⁷ J (12 MJ)",
+"1 mark: 3.3 kWh"
+]
+},
+{
+"q": "(e) A transformer has 200 turns on the primary and 50 on the secondary. The input is 400 V. Calculate the output voltage, and say whether the transformer is step-up or step-down.",
+"m": 3,
+"ms": [
+"1 mark: Vs ÷ Vp = Ns ÷ Np",
+"1 mark: Vs = 400 × 50 ÷ 200 = 100 V",
+"1 mark: step-down"
+]
+}
+]
+},
+{
+"id": "n28",
+"n": 28,
+"c": [
+28
+],
+"also": [
+24
+],
+"title": "Seeing atoms-level detail: Ireland's new cryo-electron microscopes",
+"src": "University College Dublin",
+"date": "2025",
+"url": "https://www.ucd.ie/sbbs/newsandevents/2025/cryo-emiscomingtoucd",
+"summary": [
+"UCD has installed a national cryo-electron microscopy facility. It was funded by a €4.3 million investment from Research Ireland and UCD, and was expected to be fully operating in 2026. It includes a 200 kV cryo-transmission electron microscope.",
+"Instead of light, an electron microscope uses a beam of electrons. Electrons have a much shorter wavelength than visible light, so the microscope can see far smaller detail. UCD says that for proteins above a certain size it can reach a resolution of 2.0–3.5 ångström, which is about the width of a few atoms.",
+"The samples are frozen very quickly into a glass-like state so that biological molecules keep their natural shape. Researchers can then work out the 3D structures of proteins, which helps in understanding diseases and designing medicines."
+],
+"facts": [
+[
+"Funding",
+"€4.3 million (Research Ireland and UCD)"
+],
+[
+"Instrument",
+"200 kV cryo-TEM and a cryo-FIB-SEM"
+],
+[
+"Resolution for proteins",
+"2.0–3.5 Å"
+],
+[
+"1 ångström (Å)",
+"10⁻¹⁰ m"
+],
+[
+"Expected fully operational",
+"2026"
+]
+],
+"qs": [
+{
+"q": "(a) Express a resolution of 2.0 Å in metres and in nanometres.",
+"m": 2,
+"ms": [
+"1 mark: 2.0 × 10⁻¹⁰ m",
+"1 mark: 0.20 nm"
+]
+},
+{
+"q": "(b) Electrons are accelerated through a potential difference of 200 kV. Calculate the kinetic energy each gains, in joules. (e = 1.6 × 10⁻¹⁹ C)",
+"m": 3,
+"ms": [
+"1 mark: KE = qV (work done on the electron)",
+"1 mark: 1.6 × 10⁻¹⁹ × 2.0 × 10⁵",
+"1 mark: 3.2 × 10⁻¹⁴ J"
+]
+},
+{
+"q": "(c) Use ½mv² = KE to calculate the speed of the electron. (mass = 9.11 × 10⁻³¹ kg) What fraction of the speed of light is it? Comment on whether this calculation is reliable.",
+"m": 4,
+"ms": [
+"1 mark: v = √(2KE ÷ m)",
+"1 mark: v = √(2 × 3.2 × 10⁻¹⁴ ÷ 9.11 × 10⁻³¹) = 2.65 × 10⁸ m s⁻¹",
+"1 mark: about 0.88 c",
+"1 mark: so close to c that the simple formula is not accurate (relativistic effects: real speed is about 0.70 c)"
+]
+},
+{
+"q": "(d) Why can an electron microscope see much finer detail than a light microscope?",
+"m": 2,
+"ms": [
+"1 mark: electrons have a much shorter wavelength than visible light",
+"1 mark: smaller wavelength means less diffraction and better resolution"
+]
+},
+{
+"q": "(e) State the charge of an electron and the name of the particle's family.",
+"m": 1,
+"ms": [
+"1 mark: −1.6 × 10⁻¹⁹ C; electrons are leptons (fundamental particles)"
+]
+}
+]
+},
+{
+"id": "n29",
+"n": 29,
+"c": [
+29
+],
+"also": [],
+"title": "Radon: the invisible radioactive gas in Irish homes",
+"src": "Environmental Protection Agency (EPA)",
+"date": "24 June 2026",
+"url": "https://www.epa.ie/news-releases/news-releases-2026/peoples-awareness-levels-of-radon-and-associated-health-risks-is-declining-says-the-epa-.php",
+"summary": [
+"The EPA says radon gas is Ireland's largest source of radiation exposure and a leading cause of lung cancer. A new survey found that public awareness of radon has fallen, from 82% in 2020 to 71% in 2025.",
+"More than half of the people surveyed did not know about the link between radon and lung cancer, and even among those who had heard of it, fewer than half were likely to test their homes. Radon is linked to about 350 lung cancer cases in Ireland every year.",
+"Radon is formed when uranium in rocks and soil decays. It is a radioactive gas that seeps into buildings from the ground. The EPA's reference level is 200 becquerels per cubic metre of air, above which action is recommended."
+],
+"facts": [
+[
+"Awareness in 2020",
+"82%"
+],
+[
+"Awareness in 2025",
+"71%"
+],
+[
+"Lung cancer cases linked to radon per year",
+"About 350"
+],
+[
+"Reference level",
+"200 Bq m⁻³"
+],
+[
+"Average Irish indoor level",
+"77 Bq m⁻³ (EPA)"
+]
+],
+"qs": [
+{
+"q": "(a) Define the becquerel and say what quantity it measures.",
+"m": 2,
+"ms": [
+"1 mark: one becquerel is one radioactive decay (disintegration) per second",
+"1 mark: it measures the activity of a radioactive source"
+]
+},
+{
+"q": "(b) A room measures 5.0 m × 4.0 m × 2.5 m. Calculate how many radon decays occur per second in the room's air if the radon level is 200 Bq m⁻³.",
+"m": 3,
+"ms": [
+"1 mark: volume = 50 m³",
+"1 mark: activity = 200 × 50",
+"1 mark: 1.0 × 10⁴ decays per second"
+]
+},
+{
+"q": "(c) Radon-222 has a half-life of 3.8 days. What fraction of a sample remains after 11.4 days?",
+"m": 3,
+"ms": [
+"1 mark: 11.4 ÷ 3.8 = 3 half-lives",
+"1 mark: (½)³",
+"1 mark: 1/8 (12.5%)"
+]
+},
+{
+"q": "(d) Radon-222 decays by emitting an alpha particle. Write the nuclear equation for the decay of ²²²₈₆Rn into polonium (Po).",
+"m": 3,
+"ms": [
+"1 mark: ²²²₈₆Rn → ²¹⁸₈₄Po + ⁴₂He",
+"1 mark: mass numbers balance (222 = 218 + 4)",
+"1 mark: atomic numbers balance (86 = 84 + 2)"
+]
+},
+{
+"q": "(e) Awareness fell from 82% to 71%. Calculate the drop in percentage points and as a percentage of the 2020 value.",
+"m": 2,
+"ms": [
+"1 mark: 11 percentage points",
+"1 mark: 11 ÷ 82 = 13%"
+]
+}
+]
+},
+{
+"id": "n30",
+"n": 30,
+"c": [
+30
+],
+"also": [],
+"title": "Fusion at the National Ignition Facility: a record 8.6 megajoules",
+"src": "Lawrence Livermore National Laboratory (LLNL)",
+"date": "February 2026 (experiment of 7 April 2025)",
+"url": "https://annual.llnl.gov/sites/annual/files/2026-02/llnlannual25-3-national-ignition-facility.pdf",
+"summary": [
+"On 7 April 2025 the National Ignition Facility in California fired its 192 lasers at a tiny capsule of hydrogen fuel and produced a record 8.6 megajoules of fusion energy. The lasers had delivered 2.08 megajoules to the target, so the energy gain was about four times.",
+"The previous record was 5.2 megajoules, set in February 2024. In December 2022 the same facility had first shown that a fusion experiment could release more energy than the lasers put in, with 3.15 megajoules from 2.05 megajoules.",
+"The fuel is deuterium and tritium, two heavy forms of hydrogen. At extreme temperature and pressure the nuclei fuse into helium, releasing a neutron and a lot of energy. The facility is a science experiment, not a power station, since it takes far more electricity to run the lasers than the fusion produces."
+],
+"facts": [
+[
+"Fusion yield (7 April 2025)",
+"8.6 MJ"
+],
+[
+"Laser energy delivered",
+"2.08 MJ"
+],
+[
+"Target gain",
+"4.13"
+],
+[
+"Peak laser power",
+"456 TW"
+],
+[
+"Previous record (Feb 2024)",
+"5.2 MJ"
+]
+],
+"qs": [
+{
+"q": "(a) Calculate the target gain (fusion energy out ÷ laser energy in) for the 7 April 2025 shot.",
+"m": 2,
+"ms": [
+"1 mark: 8.6 ÷ 2.08",
+"1 mark: 4.13 (4.1)"
+]
+},
+{
+"q": "(b) Complete the nuclear equation for the fusion of deuterium and tritium: ²₁H + ³₁H → ⁴₂He + ?",
+"m": 3,
+"ms": [
+"1 mark: a neutron ¹₀n",
+"1 mark: mass numbers balance (2 + 3 = 4 + 1)",
+"1 mark: atomic numbers balance (1 + 1 = 2 + 0)"
+]
+},
+{
+"q": "(c) Use E = mc² to calculate the mass converted into energy to release 8.6 MJ. (c = 3.00 × 10⁸ m s⁻¹)",
+"m": 3,
+"ms": [
+"1 mark: m = E ÷ c²",
+"1 mark: 8.6 × 10⁶ ÷ 9.0 × 10¹⁶",
+"1 mark: 9.6 × 10⁻¹¹ kg (about 0.1 microgram)"
+]
+},
+{
+"q": "(d) If the laser energy of 2.08 MJ were delivered at the stated peak power of 456 TW, estimate the duration of the pulse.",
+"m": 3,
+"ms": [
+"1 mark: t = E ÷ P",
+"1 mark: 2.08 × 10⁶ ÷ 4.56 × 10¹⁴",
+"1 mark: 4.6 × 10⁻⁹ s (about 5 ns), noting that a real pulse is longer since power varies"
+]
+},
+{
+"q": "(e) Explain why a gain greater than 1 at the target does not mean the facility makes more energy than it uses overall.",
+"m": 2,
+"ms": [
+"1 mark: the lasers use much more electrical energy from the grid than the 2.08 MJ they deliver to the target",
+"1 mark: only the laser energy reaching the target is counted in the gain"
+]
+}
+]
+},
+{
+"id": "n31",
+"n": 31,
+"c": [
+31
+],
+"also": [
+1
+],
+"title": "Ireland joins CERN as an Associate Member State",
+"src": "Department of Further and Higher Education, Research, Innovation and Science (gov.ie)",
+"date": "22 October 2025",
+"url": "https://www.gov.ie/en/department-of-further-and-higher-education-research-innovation-and-science/press-releases/ireland-joins-cern-as-an-associate-member-state",
+"summary": [
+"On 22 October 2025 Ireland officially became an Associate Member State of CERN, the European laboratory for particle physics near Geneva. The agreement had been signed in May 2025, and Ireland first applied in November 2023.",
+"Membership lets Irish students apply for CERN's graduate programmes, Irish researchers join experiments and Irish companies bid for CERN contracts. Before joining, only about 33 Irish researchers were registered at CERN. The Government has said membership costs €1.9 million a year.",
+"CERN's accelerators smash particles together at enormous energies to study the smallest known building blocks of matter. CERN research has also led to the World Wide Web and to medical applications."
+],
+"facts": [
+[
+"Associate membership began",
+"22 October 2025"
+],
+[
+"Agreement signed",
+"8 May 2025"
+],
+[
+"Application submitted",
+"November 2023"
+],
+[
+"Annual cost to Ireland",
+"€1.9 million"
+],
+[
+"Irish researchers registered (before joining)",
+"About 33"
+]
+],
+"qs": [
+{
+"q": "(a) Calculate the cost per person per year of Ireland's membership, taking the population as 5.4 million. Give your answer in cent.",
+"m": 2,
+"ms": [
+"1 mark: 1.9 × 10⁶ ÷ 5.4 × 10⁶",
+"1 mark: 0.35 euro = 35 cent (about 35 c)"
+]
+},
+{
+"q": "(b) Describe what a particle accelerator does and why charged particles are used.",
+"m": 3,
+"ms": [
+"1 mark: it increases the speed/kinetic energy of particles",
+"1 mark: electric fields accelerate charged particles; magnetic fields steer them",
+"1 mark: they are then collided to study the particles produced"
+]
+},
+{
+"q": "(c) A proton is accelerated from rest through a potential difference of 1.0 × 10⁶ V. Calculate its kinetic energy and its speed. (charge = 1.6 × 10⁻¹⁹ C, mass = 1.67 × 10⁻²⁷ kg)",
+"m": 4,
+"ms": [
+"1 mark: KE = qV = 1.6 × 10⁻¹⁹ × 1.0 × 10⁶",
+"1 mark: 1.6 × 10⁻¹³ J",
+"1 mark: v = √(2KE ÷ m)",
+"1 mark: 1.4 × 10⁷ m s⁻¹"
+]
+},
+{
+"q": "(d) Name the two families of fundamental matter particles and give one example from each.",
+"m": 3,
+"ms": [
+"1 mark: quarks (e.g. up, down)",
+"1 mark: leptons (e.g. electron, neutrino)",
+"1 mark: both families named correctly"
+]
+},
+{
+"q": "(e) Give two benefits to Ireland of CERN membership, as described in the story.",
+"m": 2,
+"ms": [
+"1 mark each: students can apply to CERN programmes; researchers can join experiments; companies can bid for contracts; stronger links in science and technology"
+]
+}
+]
+}
+]
