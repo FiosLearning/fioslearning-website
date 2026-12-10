@@ -2,9 +2,11 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%2316324F'/%3E%3Cpath d='M25 52V27c0-8.5 5.2-13.5 13-13.5' fill='none' stroke='%23FFD166' stroke-width='6.5' stroke-linecap='round'/%3E%3Cpath d='M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z' fill='%238CC152'/%3E%3Cpath d='M15 33.5h26' stroke='%234FC3C3' stroke-width='5.5' stroke-linecap='round'/%3E%3Ccircle cx='48' cy='33.5' r='3.8' fill='%23FFD166'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#0f2038">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Leaving Cert Physics Resources</title>
-<meta name="claude:search" content="A friendly study website for Leaving Certificate Physics students with a page for each of the 31 chapters of Real World Physics. Each chapter groups printable PDFs into learn, practise and test-yourself steps, plus a self-marking quiz with explanations. A whole-course page has formulae, practice papers and planners. Colourful topic cards, search, progress ticks and dark mode. Also called a physics revision hub or class resource library.">
+<title>FIOS Learning · Leaving Cert Physics</title>
+<meta name="claude:search" content="FIOS Learning: a friendly study website for Leaving Certificate Physics students with a page for each of the 31 chapters of Real World Physics. Each chapter groups printable PDFs into learn, practise and test-yourself steps, plus a self-marking quiz with explanations. A whole-course page has formulae, practice papers and planners. Colourful topic cards, search, progress ticks and dark mode. Also called a physics revision hub or class resource library.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
@@ -48,7 +50,7 @@ button{font-family:inherit}
 </style>
 <nav class="nav" aria-label="Main"><div class="wrap">
   <a class="back" href="../" title="Back to the subject picker"><span aria-hidden="true">←</span> Back to subjects</a>
-  <a class="brand" href="#">⚛️ <span>Leaving Cert Physics</span></a>
+  <a class="brand" href="#" aria-label="FIOS Learning, Physics home"><svg viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" style="flex:none"><rect width="64" height="64" rx="15" fill="#16324F" stroke="rgba(255,255,255,.25)" stroke-width="2"/><path d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/><path d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/><path d="M15 33.5h26" stroke="#4FC3C3" stroke-width="5.5" stroke-linecap="round"/><circle cx="48" cy="33.5" r="3.8" fill="#FFD166"/></svg><span style="white-space:nowrap"><span style="font-weight:800">fios</span> <span style="font-family:var(--font-b);font-weight:600;opacity:.8">learning</span></span><span style="font-family:var(--font-b);font-size:.8rem;font-weight:700;padding:2px 10px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);white-space:nowrap">Physics</span></a>
   <a class="l" id="n-home" href="#">Chapters</a>
   <a class="l" id="n-quiz" href="#quiz">Quizzes</a>
   <a class="l" id="n-study" href="#study">Study</a>
@@ -2920,7 +2922,7 @@ function sheetPage(arg){
     var h='<div class="crumb noprint"><a href="#study">Study</a><span>/</span><a href="#sheets">Revision sheets</a><span>/</span><span>Chapter '+n+'</span></div><div class="noprint" style="margin:8px 0"><button class="qbtn" id="pr" type="button">🖨️ Print this sheet</button> <a class="qbtn alt" style="display:inline-block;text-decoration:none" href="#sheet-'+pad(Math.max(1,n-1))+'">← Previous</a> <a class="qbtn alt" style="display:inline-block;text-decoration:none" href="#sheet-'+pad(Math.min(D.chapters.length,n+1))+'">Next →</a><span class="hint" id="prh"></span></div>';
     var dn=defs.reduce(function(a,d){return a+d.t.length+d.d.length},0)+fs.reduce(function(a,f){return a+f.f.length+f.w.length+(f.s||'').length},0);h+='<article class="sheet'+(dn>4500?' dense':'')+'"><header><b>Leaving Certificate Physics</b><span>Chapter '+n+': '+esc(ttl(c))+'</span></header><h3>Keywords</h3><div class="sg">'+defs.map(function(d){return '<div><b>'+esc(d.t)+'</b> '+esc(d.d)+'</div>'}).join('')+'</div>';
     if(fs.length)h+='<h3>Formulae</h3><table class="tb sf">'+fs.map(function(f){return '<tr><td><b>'+esc(f.f)+'</b></td><td>'+esc(f.w)+(f.hl?' (HL)':'')+'<br><small>'+esc(f.s||'')+'</small></td></tr>'}).join('')+'</table>';
-    h+='<footer>Leaving Cert Physics Resources · revision sheet · Chapter '+n+'</footer></article>';
+    h+='<footer>FIOS Learning · Leaving Cert Physics · revision sheet · Chapter '+n+'</footer></article>';
     app.innerHTML=h;
     document.getElementById('pr').onclick=function(){try{window.print()}catch(e){}document.getElementById('prh').textContent=' If nothing opened, use Ctrl+P (Cmd+P on a Mac).'};
   });

@@ -2,9 +2,11 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%2316324F'/%3E%3Cpath d='M25 52V27c0-8.5 5.2-13.5 13-13.5' fill='none' stroke='%23FFD166' stroke-width='6.5' stroke-linecap='round'/%3E%3Cpath d='M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z' fill='%238CC152'/%3E%3Cpath d='M15 33.5h26' stroke='%234FC3C3' stroke-width='5.5' stroke-linecap='round'/%3E%3Ccircle cx='48' cy='33.5' r='3.8' fill='%23FFD166'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#0B1A2B">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Leaving Cert Science Resources</title>
-<meta name="claude:search" content="A landing page for Leaving Certificate science students to choose Agricultural Science or Physics, set against a night landscape where green farmland meets a starry sky of light rays and orbits. One search bar looks across both subjects' chapters, topics, worksheets and key words and opens the right chapter or the PDF itself. Also has a countdown to the exams, a continue button for the last subject opened, two key words of the day, a surprise-me topic button and two large subject doors. Also called a science study hub, subject picker or revision portal.">
+<title>FIOS Learning · Leaving Cert Science</title>
+<meta name="claude:search" content="FIOS Learning (Grow what you know): a landing page for Leaving Certificate science students to choose Agricultural Science or Physics, set against a night landscape where green farmland meets a starry sky of light rays and orbits. One search bar looks across both subjects' chapters, topics, worksheets and key words and opens the right chapter or the PDF itself. Also has a countdown to the exams, a continue button for the last subject opened, two key words of the day, a surprise-me topic button and two large subject doors. Also called a science study hub, subject picker or revision portal.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
@@ -77,13 +79,20 @@ a{color:inherit}button{font:inherit;color:inherit}
 <style>
 .hero{padding-top:clamp(34px,6vw,76px);padding-bottom:18px}
 .kicker{display:inline-flex;gap:8px;align-items:center;font-weight:700;font-size:.95rem;color:var(--gold);margin-bottom:14px}
+.kicker{gap:14px 18px;flex-wrap:wrap;margin-bottom:22px}
+.logo{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.logo svg{flex:none;filter:drop-shadow(0 4px 14px rgba(0,0,0,.35))}
+.wm{font-family:'Source Sans 3',sans-serif;font-size:1.45rem;font-weight:600;color:var(--ag);white-space:nowrap}
+.wm b{font-family:'Sora',sans-serif;font-weight:800;font-size:1.75rem;color:var(--ink);letter-spacing:-.02em;margin-right:2px}
+.tagl{color:var(--gold);font-weight:700;font-size:.95rem;padding-left:18px;border-left:1px solid var(--line)}
+@media(max-width:520px){.tagl{border:0;padding:0}}
 .hero h1{font-size:clamp(34px,5.6vw,58px);font-weight:800;max-width:16ch}
 .hero h1 span{display:block;color:var(--muted);font-weight:700;font-size:.5em;margin-top:10px}
 .stats{display:flex;flex-wrap:wrap;gap:10px 26px;margin:20px 0 0;color:var(--muted);font-size:1rem}
 .stats b{display:block;font-family:'Sora',sans-serif;font-size:1.5rem;color:var(--ink)}
 </style>
 <header class="wrap hero">
-  <div class="kicker">🌾 ⚛️ Leaving Cert Science</div>
+  <div class="kicker"><a class="logo" href="./" aria-label="FIOS Learning home"><svg viewBox="0 0 64 64" width="46" height="46" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#16324F"/><path d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/><path d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/><path d="M15 33.5h26" stroke="#4FC3C3" stroke-width="5.5" stroke-linecap="round"/><circle cx="48" cy="33.5" r="3.8" fill="#FFD166"/></svg><span class="wm"><b>fios</b> learning</span></a><span class="tagl">Grow what you know</span></div>
   <h1>What are you revising today?<span>Search both subjects, or pick one below.</span></h1>
   <div class="stats" id="stats"><div><b>63</b>chapters</div><div><b>2</b>subjects</div></div>
   <div class="tops">
@@ -251,12 +260,32 @@ a{color:inherit}button{font:inherit;color:inherit}
 .word .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
 .word a,.word button{min-height:42px;display:inline-flex;align-items:center;padding:6px 14px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.08);text-decoration:none;font-weight:700;font-size:.95rem;cursor:pointer}
 .foot{text-align:center;color:var(--muted);font-size:.92rem;padding:6px 16px 30px}
+.fmk{display:inline-flex;align-items:center;gap:8px;vertical-align:middle;color:var(--ink)}
 </style>
 <section class="wrap wotd" aria-label="Key words of the day">
   <div class="word a" id="wa"><span class="lab">🌾 Ag Science key word of the day</span><h3>…</h3><p></p></div>
   <div class="word p" id="wp"><span class="lab">⚛️ Physics key word of the day</span><h3>…</h3><p></p></div>
 </section>
-<footer class="foot">Bookmark this page to get back to both subjects.</footer>
+<style>
+.visit{display:none;grid-template-columns:auto minmax(0,1fr);gap:clamp(16px,3vw,36px);align-items:center;margin-bottom:30px;padding:22px 26px;border-radius:20px;background:var(--glass);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line)}
+.visit.on{display:grid}
+@media(max-width:620px){.visit{grid-template-columns:minmax(0,1fr)}}
+.vnum{font-family:'Sora',sans-serif;font-weight:800;font-size:clamp(40px,6vw,56px);line-height:1;color:var(--gold);font-variant-numeric:tabular-nums}
+.vlab{color:var(--muted);font-weight:600;margin-top:6px}
+.vwhere h3{font-size:1.15rem;margin:0 0 6px}
+.vwhere p{margin:0 0 12px;color:var(--muted)}
+.vbtn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;border-radius:12px;background:var(--gold);color:#0B1A2B;font-weight:700;text-decoration:none}
+.vbtn:hover{filter:brightness(1.06)}
+</style>
+<section class="wrap" aria-label="Visitors"><div class="visit" id="visit">
+  <div><div class="vnum" id="vnum">–</div><div class="vlab" id="vlab">visits to FIOS Learning</div></div>
+  <div class="vwhere">
+    <h3>Where our visitors come from</h3>
+    <p>See which countries FIOS Learning is being used in. No cookies, and no one is personally tracked.</p>
+    <a class="vbtn" id="vlink" href="#" target="_blank" rel="noopener">See visitor locations <span aria-hidden="true">→</span></a>
+  </div>
+</div></section>
+<footer class="foot"><span class="fmk"><svg viewBox="0 0 64 64" width="22" height="22" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#16324F"/><path d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/><path d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/><path d="M15 33.5h26" stroke="#4FC3C3" stroke-width="5.5" stroke-linecap="round"/><circle cx="48" cy="33.5" r="3.8" fill="#FFD166"/></svg><strong>FIOS Learning</strong></span> · Grow what you know · Bookmark this page to get back to both subjects.</footer>
 
 <script>
 {
@@ -354,6 +383,22 @@ document.querySelector('.door.ph').addEventListener('click',()=>remember('p'));
 res.addEventListener('click',e=>{const a=e.target.closest('a[data-s]');if(a)remember(a.dataset.s)});
 document.addEventListener('click',e=>{const a=e.target.closest('.word a');if(a)remember(a.closest('.word').classList.contains('a')?'a':'p')});
 try{const s=localStorage.getItem('hub-last');if(LAST[s]){const c=$('cont');c.href=URL[s];$('cemo').textContent=LAST[s][0];$('ctext').textContent=LAST[s][1];c.hidden=false;c.addEventListener('click',()=>remember(s))}}catch(e){}
+
+/* visitor counter: set GC to your GoatCounter code (the "fios" in fios.goatcounter.com).
+   Works on the public site only; claude.ai pages block outside services, so it stays hidden there. */
+const GC='';
+(function(){
+  if(!GC||/claude\.ai|claudeusercontent/.test(location.hostname))return;
+  const base='https://'+GC+'.goatcounter.com';
+  const sc=document.createElement('script');sc.async=true;sc.src='https://gc.zgo.at/count.js';sc.dataset.goatcounter=base+'/count';document.body.appendChild(sc);
+  $('vlink').href=base;
+  fetch(base+'/counter/TOTAL.json').then(r=>r.ok?r.json():Promise.reject()).then(d=>{
+    const n=d.count_unique||d.count;if(!n)return;
+    $('vnum').textContent=String(n);
+    $('vlab').textContent=d.count_unique?'visitors to FIOS Learning':'visits to FIOS Learning';
+    $('visit').classList.add('on');
+  }).catch(()=>{});
+})();
 
 fetch('search.json').then(r=>r.json()).then(d=>{
   D=d;for(const s of ['a','p'])for(const [n,t] of d.ch[s])CH[s][n]=t;
