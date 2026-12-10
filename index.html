@@ -277,6 +277,54 @@ a{color:inherit}button{font:inherit;color:inherit}
 .vbtn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;border-radius:12px;background:var(--gold);color:#0B1A2B;font-weight:700;text-decoration:none}
 .vbtn:hover{filter:brightness(1.06)}
 </style>
+<style>
+.about{margin-bottom:30px;padding:clamp(22px,3vw,34px);border-radius:24px;background:var(--glass);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line)}
+.about-top{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(16px,2.6vw,30px);align-items:center;margin-bottom:clamp(18px,2.4vw,26px)}
+.about-top svg{width:clamp(64px,8vw,88px);height:auto;border-radius:20px;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.about .kick{font-weight:700;font-size:.9rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+.about h2{margin:4px 0 8px}
+.about .lead{margin:0;font-size:1.1rem;max-width:62ch;color:var(--ink)}
+.about .lead i{font-style:normal;color:var(--gold);font-weight:700}
+.about-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.6vw,18px)}
+@media(max-width:860px){.about-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.about-top{grid-template-columns:minmax(0,1fr)}}
+.acard{border-radius:16px;padding:18px 20px;background:rgba(255,255,255,.05);border:1px solid var(--line)}
+.acard h3{font-size:1.1rem;margin:0 0 8px;display:flex;align-items:center;gap:8px}
+.acard p{margin:0 0 8px;color:var(--muted)}
+.acard ul{margin:0;padding-left:1.1em;color:var(--muted)}
+.acard li{margin:3px 0}
+.acard b{color:var(--ink)}
+</style>
+<section class="wrap" aria-labelledby="about-h"><div class="about" id="about">
+  <div class="about-top">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#16324F"/><path d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/><path d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/><path d="M15 33.5h26" stroke="#4FC3C3" stroke-width="5.5" stroke-linecap="round"/><circle cx="48" cy="33.5" r="3.8" fill="#FFD166"/></svg>
+    <div>
+      <div class="kick">About us</div>
+      <h2 id="about-h">What is FIOS Learning?</h2>
+      <p class="lead"><i>Fios</i> (say “fiss”) is the Irish word for <b>knowledge</b>. FIOS Learning is a free revision home for Leaving Cert science, built to help you <b>grow what you know</b>, one chapter at a time.</p>
+    </div>
+  </div>
+  <div class="about-grid">
+    <div class="acard">
+      <h3><span aria-hidden="true">🎓</span> Who it’s for</h3>
+      <ul>
+        <li><b>Students</b> in 5th and 6th year taking Agricultural Science or Physics for the Leaving Cert.</li>
+        <li><b>Teachers</b> who want ready-to-print notes, worksheets and posters for class.</li>
+        <li><b>Parents</b> who want to see what their child is studying and help them revise.</li>
+      </ul>
+    </div>
+    <div class="acard">
+      <h3><span aria-hidden="true">📚</span> What’s inside</h3>
+      <p>Every chapter has <b>revision notes, worksheets, key words and a quiz</b>. On top of that there are games, experiments, practice papers, revision planners and, for Physics, chapter posters and a formulae sheet.</p>
+      <p>Search both subjects at once from the box at the top of this page.</p>
+    </div>
+    <div class="acard">
+      <h3><span aria-hidden="true">🌱</span> The name and the logo</h3>
+      <p>The logo is a small <b>f</b>. Its stem grows into a <b style="color:var(--ag)">leaf</b> for Ag Science, and a <b style="color:var(--ph)">ray of light</b> crosses it for Physics, ending in a spark: the moment something clicks.</p>
+      <p><b>Free to use</b>, with no sign-up and no ads. Your progress is saved on your own device only.</p>
+    </div>
+  </div>
+</div></section>
 <section class="wrap" aria-label="Visitors"><div class="visit" id="visit">
   <div><div class="vnum" id="vnum">–</div><div class="vlab" id="vlab">visits to FIOS Learning</div></div>
   <div class="vwhere">
