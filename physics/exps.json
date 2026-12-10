@@ -1,0 +1,810 @@
+[
+{
+"n": 1,
+"title": "Measuring velocity and showing constant velocity",
+"lvl": null,
+"ref": "Chapter 5–6   |   Specification outcome 1.1 LO2",
+"aim": "To measure the velocity of a trolley and show that its velocity is constant on a level, friction-compensated runway.",
+"app": "Runway, trolley, card of known length l, two light gates and timer (or ticker timer), metre stick, blocks.",
+"method": [
+"Raise one end of the runway slightly until the trolley, given a gentle push, keeps a steady speed.",
+"Measure the length l of the card. Place the two light gates a measured distance s apart.",
+"Push the trolley through both gates. Record the time t1 and t2 the card takes to cut each beam.",
+"Calculate v1 = l ÷ t1 and v2 = l ÷ t2. Record the time T the trolley takes to travel between the gates.",
+"Repeat for four more distances s. Plot displacement s against time T."
+],
+"graph": "Plot s (y-axis) against T (x-axis). State the shape of the graph. Find the slope and compare it with v1 and v2. Plot your graph on graph paper, label both axes with units and attach it to this sheet.",
+"hdr": [
+"s (m)",
+"T (s)",
+"t1 (s)",
+"t2 (s)",
+"v1 (m s⁻¹)",
+"v2 (m s⁻¹)"
+],
+"rows": 7,
+"teach": {
+"Expected result": "A straight line through the origin. The slope equals the constant velocity, and v1 ≈ v2 within experimental error.",
+"Typical values": "Typical: l = 0.100 m, t = 0.050 s gives v = 2.0 m s⁻¹.",
+"Precautions": "Compensate for friction first. Use a long enough card so the timer works but short enough to give a good estimate of speed at a point.",
+"Main sources of error": "Friction not fully removed (v2 < v1); reaction time if hand-timed; card edge not perpendicular to the beam."
+}
+},
+{
+"n": 2,
+"title": "Measuring constant acceleration",
+"lvl": null,
+"ref": "Chapter 6   |   Specification outcome 1.1 LO2",
+"aim": "To measure the acceleration of a trolley down a slope and show that it is constant.",
+"app": "Runway at a small angle, trolley with card (length l), two light gates with timer in “interval” mode, metre stick.",
+"method": [
+"Set the runway at a small angle. Measure the card length l.",
+"Place the gates a measured distance apart. Release the trolley from rest well above the first gate.",
+"Record t1 (card through gate 1), t2 (card through gate 2) and T (time between gates).",
+"Calculate u = l ÷ t1 and v = l ÷ t2, then a = (v − u) ÷ T.",
+"Repeat for four more gate separations and for a second slope angle."
+],
+"graph": "Plot v against T for the five runs from the same release point. State the shape. The slope is the acceleration. Compare it with the average of your calculated values of a. Plot your graph on graph paper, label both axes with units and attach it to this sheet.",
+"hdr": [
+"t1 (s)",
+"t2 (s)",
+"T (s)",
+"u (m s⁻¹)",
+"v (m s⁻¹)",
+"a (m s⁻²)"
+],
+"rows": 7,
+"teach": {
+"Expected result": "v–t is a straight line, so the acceleration is constant. Slope = a. Larger angle gives larger a.",
+"Typical values": "Typical: u = 0.40 m s⁻¹, v = 1.20 m s⁻¹, T = 1.0 s gives a = 0.80 m s⁻².",
+"Precautions": "Release from the same point each time. Keep the card vertical and aligned with the beam.",
+"Main sources of error": "Friction; very short t2 gives large percentage timing errors; release not from rest."
+}
+},
+{
+"n": 3,
+"title": "Verifying the law of addition of vectors",
+"lvl": "HL",
+"ref": "Chapter 7   |   Specification outcome 1.1 LO4",
+"aim": "To verify that the resultant of two forces equals the single force (equilibrant) that balances them, using the parallelogram of forces.",
+"app": "Drawing board, two pulleys on clamps, three hangers with slotted masses, string, paper, ruler, protractor, set square.",
+"method": [
+"Pin paper to the board. Tie three strings to a ring. Pass two over the pulleys and attach the hangers, and hang a third from the ring.",
+"Choose masses (for example 0.30 kg, 0.40 kg and 0.50 kg) and let the ring settle in equilibrium.",
+"Mark the direction of each string on the paper. Record each force F = mg.",
+"Choose a scale (for example 1 cm = 1 N). Draw the two forces from a point and complete the parallelogram. Measure the diagonal.",
+"Compare the length and direction of the diagonal with the third force, which acts in the opposite direction.",
+"Repeat with different masses and angles."
+],
+"graph": "Show that the resultant of F1 and F2 equals F3 in size and is opposite in direction. Calculate the percentage difference for each trial. Plot your graph on graph paper, label both axes with units and attach it to this sheet.",
+"hdr": [
+"F1 (N)",
+"F2 (N)",
+"F3 (N)",
+"Angle between F1, F2",
+"Resultant from diagram (N)",
+"% difference from F3"
+],
+"rows": 6,
+"teach": {
+"Expected result": "The diagonal equals the third force within about 5% and is in line and opposite.",
+"Typical values": "Typical: forces from 0.30 kg and 0.40 kg (2.94 N and 3.92 N) at 90° give a resultant of 4.9 N, which balances 0.50 kg (4.9 N).",
+"Precautions": "Check pulleys turn freely. Mark directions with the ring well settled and not touching the board.",
+"Main sources of error": "Pulley friction; angles read to the nearest degree; ring not exactly at the marked point."
+}
+},
+{
+"n": 4,
+"title": "Verifying Newton’s second law",
+"lvl": null,
+"ref": "Chapter 8   |   Specification outcome 1.2 LO2",
+"aim": "To verify that the acceleration of a trolley is directly proportional to the net force when the mass is constant.",
+"app": "Runway, trolley, pulley, hanger and slotted masses, string, light gates and timer or ticker timer, balance.",
+"method": [
+"Compensate the runway for friction.",
+"Total mass M of trolley plus hanger plus masses is kept constant: move 10 g masses between the trolley and the hanger.",
+"Release the trolley and measure its acceleration a (as in the acceleration experiment).",
+"The force is F = mg, where m is the mass on the hanger. Record F and a.",
+"Repeat for five values of F."
+],
+"graph": "Plot a (y-axis) against F (x-axis). A straight line through the origin shows a ∝ F. Find the slope and compare it with 1 ÷ M. Plot your graph on graph paper, label both axes with units and attach it to this sheet.",
+"hdr": [
+"Mass on hanger m (kg)",
+"F = mg (N)",
+"a (m s⁻²)"
+],
+"rows": 8,
+"teach": {
+"Expected result": "Straight line through the origin; slope = 1 ÷ M.",
+"Typical values": "Typical: M = 0.50 kg, F = 0.49 N gives a ≈ 0.98 m s⁻². Real runs give about 3 to 5% less.",
+"Precautions": "Keep total mass constant. Stop the trolley hitting the pulley. Catch the hanger.",
+"Main sources of error": "Friction not fully removed; string mass; pulley friction."
+}
+},
+{
+"n": 5,
+"title": "Investigating density",
+"lvl": null,
+"ref": "Chapter 9   |   Specification outcome 1.2 LO5",
+"aim": "To measure the density of regular and irregular solids and of a liquid and show that mass is proportional to volume.",
+"app": "Balance, ruler or vernier callipers, measuring cylinder, water, several blocks of one material, an irregular stone, a liquid, string.",
+"method": [
+"Measure the mass m of each block of the same material.",
+"Find the volume of each: V = length × width × height for regular blocks.",
+"For the stone, half-fill a measuring cylinder, record the volume, lower the stone on a thread and record the new volume. V is the difference.",
+"For a liquid, find the mass of an empty measuring cylinder, add a measured volume and weigh again.",
+"Calculate ρ = m ÷ V in each case."
+],
+"graph": "Plot m (y-axis) against V (x-axis) for the blocks. The slope is the density. Compare your values with a data table. Plot your graph on graph paper, label both axes with units and attach it to this sheet.",
+"hdr": [
+"Object",
+"m (kg)",
+"V (m³)",
+"ρ = m ÷ V (kg m⁻³)"
+],
+"rows": 7,
+"teach": {
+"Expected result": "Straight line through the origin; slope = density, for example aluminium about 2700 kg m⁻³, water 1000 kg m⁻³.",
+"Typical values": "Typical: aluminium 2.7 × 10³ kg m⁻³; steel 7.8 × 10³ kg m⁻³.",
+"Precautions": "Read the meniscus at eye level. Dry the objects before weighing. Convert cm³ to m³ and g to kg.",
+"Main sources of error": "Air bubbles on the stone; meniscus reading; unit conversion; balance not zeroed."
+}
+},
+{
+"n": 6,
+"title": "Investigating conservation of momentum",
+"lvl": null,
+"ref": "Chapter 8   |   Specification outcome 1.2 LO6",
+"aim": "To show that the total momentum of two trolleys is the same before and after a collision.",
+"app": "Runway, two trolleys with card and Velcro or a pin and wax, two light gates and timer, balance, metre stick.",
+"method": [
+"Compensate the runway for friction. Measure the masses m1 and m2 and the card length l.",
+"Place trolley 2 at rest between the gates. Push trolley 1 towards it through gate 1.",
+"Record the time for trolley 1 to pass gate 1 (velocity u1 before) and the time for the joined trolleys to pass gate 2 (velocity v after).",
+"Calculate momentum before m1u1 and after (m1 + m2)v.",
+"Repeat with different masses and a second collision type (springs, where the trolleys separate)."
+],
+"graph": "Compare the momentum before and after for each trial and calculate the percentage difference. Is momentum conserved? Is kinetic energy conserved in the sticking collision? Plot your graph on graph paper, label both axes with units and attach it to this sheet.",
+"hdr": [
+"m1 (kg)",
+"m2 (kg)",
+"u1 (m s⁻¹)",
+"p before (kg m s⁻¹)",
+"v (m s⁻¹)",
+"p after (kg m s⁻¹)"
+],
+"rows": 7,
+"teach": {
+"Expected result": "Momentum before ≈ after within about 5%. Kinetic energy is not conserved when the trolleys stick.",
+"Typical values": "Typical: m1 = 0.50 kg at 0.80 m s⁻¹, m2 = 0.50 kg: p = 0.40 kg m s⁻¹, v = 0.40 m s⁻¹.",
+"Precautions": "Compensate for friction. Keep the trolleys on the runway after the collision.",
+"Main sources of error": "Friction; velocity read over card length; trolleys not joining cleanly."
+}
+},
+{
+"n": 7,
+"title": "Verifying Hooke’s law",
+"lvl": null,
+"ref": "Chapter 12   |   Specification outcome 1.3 LO1, LO2",
+"aim": "To investigate the relationship between the force on a spring and its extension and to find the elastic constant k.",
+"app": "Spring, retort stand, clamp, slotted masses and hanger, metre stick or ruler with pointer.",
+"method": [
+"Hang the spring from the clamp. Record its unstretched length l0.",
+"Add a mass of 0.10 kg. Record the new length l. The extension is s = l − l0.",
+"The force is F = mg. Add masses in steps up to six readings.",
+"Remove masses in steps and record the lengths again (loading and unloading).",
+"Plot F against s."
+],
+"graph": "Plot F (y-axis) against s (x-axis). A straight line through the origin shows F ∝ s. The slope is k (N m⁻¹). State the limit of proportionality if the line bends. Plot your graph on graph paper, label both axes with units and attach it to this sheet.",
+"hdr": [
+"Mass m (kg)",
+"F = mg (N)",
+"Length l (m)",
+"Extension s (m)"
+],
+"rows": 8,
+"teach": {
+"Expected result": "Straight line through the origin; slope = k. The line curves once the elastic limit is passed.",
+"Typical values": "Typical soft spring: k ≈ 25 N m⁻¹ (0.10 kg gives s ≈ 3.9 cm).",
+"Precautions": "Read the ruler at eye level. Do not overload the spring. Wear eye protection.",
+"Main sources of error": "Parallax; spring not hanging vertically; stretching past the elastic limit."
+}
+},
+{
+"n": 8,
+"title": "Investigating conservation of energy",
+"lvl": null,
+"ref": "Chapter 10   |   Specification outcome 1.4 LO4",
+"aim": "To show that the potential energy lost by a falling object equals the kinetic energy gained.",
+"app": "Card of known length l and mass m, light gate and timer, metre stick, retort stand, clamp.",
+"method": [
+"Measure the mass m and length l of the card. Place the light gate a height h below the release point.",
+"Release the card from rest so that it falls vertically through the gate. Record the time t for the card to cut the beam.",
+"Calculate v = l ÷ t. Then the kinetic energy ½mv² and the loss of potential energy mgh.",
+"Repeat for six different heights."
+],
+"graph": "Plot ½mv² (y-axis) against mgh (x-axis). A line of slope 1 through the origin shows that energy is conserved. Compare the two energies for each trial. Plot your graph on graph paper, label both axes with units and attach it to this sheet.",
+"hdr": [
+"h (m)",
+"t (s)",
+"v (m s⁻¹)",
+"mgh (J)",
+"½mv² (J)"
+],
+"rows": 8,
+"teach": {
+"Expected result": "Slope close to 1 (typically 0.9 to 1.0; kinetic energy slightly smaller because of air resistance and the card not being at the exact release height).",
+"Typical values": "Typical: m = 0.050 kg, h = 0.50 m: mgh = 0.245 J, v = 3.1 m s⁻¹, ½mv² = 0.24 J.",
+"Precautions": "Catch the card. Make sure it falls straight through the beam.",
+"Main sources of error": "Air resistance; card tilting; h measured from the wrong position on the card."
+}
+},
+{
+"n": 9,
+"title": "Measuring g by free fall",
+"lvl": null,
+"ref": "Chapter 6   |   Specification outcome 1.5 LO1",
+"aim": "To determine the acceleration due to gravity g by timing a falling object.",
+"app": "Electromagnet release and trapdoor switch with timer (or two light gates), steel ball, metre stick, retort stand.",
+"method": [
+"Set the ball at a measured height s above the trapdoor. Release it and record the fall time t.",
+"Repeat three times for the same s and take the mean.",
+"Repeat for six heights from about 0.30 m to 1.50 m.",
+"Use s = ½gt² with u = 0."
+],
+"graph": "Plot s (y-axis) against t² (x-axis). The slope is ½g, so g = 2 × slope. Compare with 9.8 m s⁻². Plot your graph on graph paper, label both axes with units and attach it to this sheet.",
+"hdr": [
+"s (m)",
+"t (s)",
+"t² (s²)"
+],
+"rows": 9,
+"teach": {
+"Expected result": "Straight line through the origin; g = 2 × slope ≈ 9.8 m s⁻² (a lab result of 9.5 to 10.0 is typical).",
+"Typical values": "Typical: s = 1.00 m, t = 0.45 s.",
+"Precautions": "Keep the ball clear of your feet. Measure to the centre of the ball.",
+"Main sources of error": "Residual magnetism delays the release; timing delay in the switch; height measurement."
+}
+},
+{
+"n": 10,
+"title": "Measuring g with a simple pendulum",
+"lvl": "HL",
+"ref": "Chapter 6   |   Specification outcome 1.5 LO1",
+"aim": "To determine g using the period of a simple pendulum.",
+"app": "Retort stand, split cork, string, small dense bob, metre stick, stopwatch, protractor.",
+"method": [
+"Fix the string between the cork halves so the length l from the cork to the centre of the bob can be measured. Start with l = 1.00 m.",
+"Pull the bob aside through no more than about 10° and release it.",
+"Time 20 complete oscillations; calculate the period T.",
+"Repeat for six lengths from 1.00 m down to 0.30 m.",
+"Calculate T² for each length."
+],
+"graph": "Plot T² (y-axis) against l (x-axis). From T = 2π√(l ÷ g), the slope is 4π² ÷ g, so g = 4π² ÷ slope. Calculate g. Plot your graph on graph paper, label both axes with units and attach it to this sheet.",
+"hdr": [
+"l (m)",
+"Time for 20 oscillations (s)",
+"T (s)",
+"T² (s²)"
+],
+"rows": 8,
+"teach": {
+"Expected result": "Straight line through the origin; slope ≈ 4.0 s² m⁻¹ and g ≈ 9.8 m s⁻².",
+"Typical values": "Typical: l = 1.00 m gives T ≈ 2.0 s (20 oscillations in about 40 s).",
+"Precautions": "Start timing as the bob passes the centre. Use small angles. Keep the swing in one plane.",
+"Main sources of error": "Large amplitude; measuring l to the wrong point; counting oscillations; reaction time."
+}
+},
+{
+"n": 11,
+"title": "Comparing thermometric properties",
+"lvl": null,
+"ref": "Chapter 13   |   Specification outcome 2.1 LO1",
+"aim": "To compare how a thermistor and a liquid-in-glass thermometer respond to temperature and to calibrate the thermistor.",
+"app": "Thermistor with multimeter (ohms), liquid-in-glass thermometer, beaker, hot water, ice, stirrer, retort stand.",
+"method": [
+"Put the thermistor and thermometer in the same beaker of iced water. Stir and record the temperature θ and the resistance R.",
+"Heat the water gently and record R at every 10 °C up to about 80 °C. Stir before each reading.",
+"Plot R against θ."
+],
+"graph": "Plot R (y-axis) against θ (x-axis) and draw a smooth curve (a calibration curve). Describe the shape. Use it to find the temperature when R has a given value. Plot your graph on graph paper, label both axes with units and attach it to this sheet.",
+"hdr": [
+"θ (°C)",
+"R (Ω)"
+],
+"rows": 8,
+"teach": {
+"Expected result": "For an NTC thermistor R falls with temperature along a curve (not a straight line). This shows that resistance is a suitable thermometric property but non-linear.",
+"Typical values": "Typical: 10 kΩ at 25 °C falling to about 1.3 kΩ at 80 °C.",
+"Precautions": "Take care with hot water. Do not use a thermometer as a stirrer.",
+"Main sources of error": "Non-uniform temperature; thermistor and thermometer at different positions; slow response."
+}
+},
+{
+"n": 12,
+"title": "Specific heat capacity of water (electrical method)",
+"lvl": null,
+"ref": "Chapter 14   |   Specification outcome 2.1 LO2",
+"aim": "To measure the specific heat capacity c of water using an electric heater.",
+"app": "Lagged calorimeter, heater, joulemeter or ammeter, voltmeter and power supply, thermometer, balance, stopwatch, stirrer.",
+"method": [
+"Find the mass m of the water in the calorimeter. Record the starting temperature θ1.",
+"Switch on the heater and the stopwatch. Record the voltage V and current I (or the joulemeter reading).",
+"Stir continuously. After about 5 minutes switch off and record the highest temperature θ2.",
+"Calculate the energy supplied Q = VIt.",
+"Calculate c = Q ÷ [m(θ2 − θ1)] (include the calorimeter if it is not negligible)."
+],
+"graph": "Calculate c. Compare with the accepted value 4200 J kg⁻¹ K⁻¹ (or 4180) and comment on the percentage error. You may instead plot θ against t and use the slope. Plot your graph on graph paper, label both axes with units and attach it to this sheet.",
+"hdr": [
+"m (kg)",
+"θ1 (°C)",
+"θ2 (°C)",
+"Δθ (°C)",
+"V (V)",
+"I (A)",
+"t (s)",
+"Q = VIt (J)"
+],
+"rows": 7,
+"teach": {
+"Expected result": "c is about 4000 to 4400 J kg⁻¹ K⁻¹. Heat loss to the surroundings gives a value a little too high.",
+"Typical values": "Typical: 0.20 kg, 12 V × 3.0 A × 300 s = 10 800 J, Δθ = 12.9 °C gives c ≈ 4190 J kg⁻¹ K⁻¹.",
+"Precautions": "Heater fully covered. Do not switch on in air. Do not touch the hot heater.",
+"Main sources of error": "Heat loss; heat absorbed by the calorimeter and heater; thermometer not at the maximum."
+}
+},
+{
+"n": 13,
+"title": "Specific latent heat of fusion of ice",
+"lvl": "HL",
+"ref": "Chapter 14   |   Specification outcome 2.1 LO3",
+"aim": "To measure the specific latent heat of fusion of ice using the method of mixtures.",
+"app": "Lagged calorimeter and stirrer, warm water (about 40 °C), crushed ice dried with blotting paper, thermometer, balance.",
+"method": [
+"Find the mass of the empty calorimeter mc. Add warm water and find the mass of the water mw. Record the starting temperature θ1.",
+"Add small pieces of ice at 0 °C, dried, and stir until all have melted. Record the lowest temperature θ2 (about 10 °C).",
+"Find the final mass to get the mass of ice mi.",
+"Heat lost by warm water and calorimeter = heat gained by the ice: mi l + mi c(θ2 − 0) = (mw cw + mc cc)(θ1 − θ2).",
+"Calculate l."
+],
+"graph": "Calculate l using c water = 4180 J kg⁻¹ K⁻¹ and the specific heat capacity of the calorimeter metal. Compare with 3.34 × 10⁵ J kg⁻¹. Plot your graph on graph paper, label both axes with units and attach it to this sheet.",
+"hdr": [
+"mc (kg)",
+"mw (kg)",
+"mi (kg)",
+"θ1 (°C)",
+"θ2 (°C)"
+],
+"rows": 7,
+"teach": {
+"Expected result": "l ≈ 3.0 to 3.5 × 10⁵ J kg⁻¹. Wet ice or heat gained from the room give a result that is too high or low.",
+"Typical values": "Typical: 0.20 kg water at 40 °C cooled to 12 °C by 0.050 kg of ice.",
+"Precautions": "Dry the ice. Start with the water above room temperature and finish below it, so that heat gained from and lost to the room roughly cancel.",
+"Main sources of error": "Water clinging to the ice; heat exchange with the room; ice not at 0 °C."
+}
+},
+{
+"n": 14,
+"title": "Verifying Snell’s law of refraction",
+"lvl": null,
+"ref": "Chapter 3   |   Specification outcome 2.3 LO2",
+"aim": "To verify the law of refraction and measure the refractive index of glass.",
+"app": "Rectangular glass block, ray box with single slit (or pins), white paper, protractor, ruler, pencil.",
+"method": [
+"Place the block on paper and trace its outline. Draw the normal at a point on one face.",
+"Direct a ray into the block at an angle of incidence i. Mark the incident ray and the emergent ray.",
+"Remove the block, join the points to find the refracted ray inside the block, and measure the angle of refraction r.",
+"Repeat for i = 10°, 20°, 30°, 40°, 50°, 60°, 70°.",
+"Calculate sin i and sin r."
+],
+"graph": "Plot sin i (y-axis) against sin r (x-axis). The slope is the refractive index n of glass. Plot your graph on graph paper, label both axes with units and attach it to this sheet.",
+"hdr": [
+"i (°)",
+"r (°)",
+"sin i",
+"sin r",
+"sin i ÷ sin r"
+],
+"rows": 8,
+"teach": {
+"Expected result": "Straight line through the origin; slope = n ≈ 1.5 for glass (for example, 1.50 to 1.55).",
+"Typical values": "Typical: i = 40°, r = 25.0° gives n = 1.52.",
+"Precautions": "Use a thin ray. Measure angles from the normal, not from the surface.",
+"Main sources of error": "Thick ray; protractor reading; normal not exactly perpendicular."
+}
+},
+{
+"n": 15,
+"title": "Verifying the lens formula (converging lens)",
+"lvl": null,
+"ref": "Chapter 4   |   Specification outcome 2.3 LO3",
+"aim": "To verify the lens formula 1 ÷ u + 1 ÷ v = 1 ÷ f and measure the focal length f of a converging lens.",
+"app": "Converging lens, illuminated object (cross-wire), screen, optical bench or metre stick, lens holder.",
+"method": [
+"Estimate f by focusing a distant object on the screen.",
+"Place the object at a distance u (more than f) from the lens. Move the screen until a sharp image forms. Measure the image distance v.",
+"Repeat for six values of u from about 1.5f to 4f.",
+"Calculate 1 ÷ u and 1 ÷ v for each."
+],
+"graph": "Plot 1 ÷ v (y-axis) against 1 ÷ u (x-axis). A straight line of slope −1 with an intercept on each axis equal to 1 ÷ f verifies the formula. Calculate f from the intercept and compare with your estimate. Plot your graph on graph paper, label both axes with units and attach it to this sheet.",
+"hdr": [
+"u (cm)",
+"v (cm)",
+"1 ÷ u (cm⁻¹)",
+"1 ÷ v (cm⁻¹)",
+"f (cm)"
+],
+"rows": 8,
+"teach": {
+"Expected result": "Straight line, slope −1, intercepts 1 ÷ f. Each calculated f agrees with the others.",
+"Typical values": "Typical: f = 10.0 cm, u = 30.0 cm gives v = 15.0 cm.",
+"Precautions": "Measure from the centre of the lens. Judge the sharpest image carefully; repeat from both directions.",
+"Main sources of error": "Judging the position of the sharpest image; object and screen not on the axis; thick lens."
+}
+},
+{
+"n": 16,
+"title": "Stationary waves on a stretched string",
+"lvl": "HL",
+"ref": "Chapter 16   |   Specification outcome 2.6 LO2, LO3",
+"aim": "To verify the relationship between the frequency of a stationary wave and the length of a string and to verify f = (1 ÷ 2l)√(T ÷ μ).",
+"app": "Sonometer, set of tuning forks of known frequency, paper rider, metre stick, slotted masses, balance, short length of identical wire.",
+"method": [
+"Find the mass per unit length μ of the wire (mass ÷ length of a sample). Set the tension T = mg using a hanging mass.",
+"Strike a tuning fork and place its stem on the sonometer. Move the bridge to change the vibrating length l until the paper rider jumps off.",
+"Record l for each fork. Repeat for at least six frequencies.",
+"Calculate 1 ÷ l."
+],
+"graph": "Plot f (y-axis) against 1 ÷ l (x-axis). A straight line through the origin shows f ∝ 1 ÷ l. The slope is ½√(T ÷ μ). Calculate this value from T and μ and compare. Plot your graph on graph paper, label both axes with units and attach it to this sheet.",
+"hdr": [
+"f (Hz)",
+"l (m)",
+"1 ÷ l (m⁻¹)"
+],
+"rows": 6,
+"teach": {
+"Expected result": "Straight line through the origin. Measured slope agrees with ½√(T ÷ μ) to within about 5%.",
+"Typical values": "Typical: T = 49 N, μ = 0.0010 kg m⁻¹: ½√(49000) = 111 Hz m.",
+"Precautions": "Keep the masses clear of your feet. Wear eye protection. Do not overload the wire.",
+"Main sources of error": "Judging when the rider jumps; tension changed by friction at the pulley; μ measured on a short sample."
+}
+},
+{
+"n": 17,
+"title": "Wavelength of light with a diffraction grating",
+"lvl": "HL",
+"ref": "Chapter 17   |   Specification outcome 2.7 LO4",
+"aim": "To measure the wavelength of light using a diffraction grating, nλ = d sin θ.",
+"app": "Laser pointer (class 2 or less) or a lamp and slit with colour filter, diffraction grating of known lines per mm, screen, metre stick.",
+"method": [
+"Find the grating spacing d = 1 ÷ N, where N is the number of lines per metre.",
+"Shine the laser through the grating onto a screen at distance D. The central maximum and orders n = 1, 2 appear on each side.",
+"Measure the distance x from the central maximum to each order. Calculate tan θ = x ÷ D and θ.",
+"Use nλ = d sin θ to find λ for each order.",
+"Repeat for two values of D."
+],
+"graph": "Calculate the mean wavelength and compare with the stated value. Estimate the percentage error from the measuring uncertainty of x. Plot your graph on graph paper, label both axes with units and attach it to this sheet.",
+"hdr": [
+"n",
+"D (m)",
+"x (m)",
+"θ (°)",
+"sin θ",
+"λ (m)"
+],
+"rows": 7,
+"teach": {
+"Expected result": "λ ≈ 650 nm for a red laser pointer (532 nm for green).",
+"Typical values": "Typical: 300 lines mm⁻¹ gives d = 3.33 µm; for λ = 650 nm, the first order is at θ = 11.3°.",
+"Precautions": "Never look into the laser or shine it at anyone. Block reflections.",
+"Main sources of error": "Locating the centre of each bright spot; D measured from the wrong place; screen not perpendicular."
+}
+},
+{
+"n": 18,
+"title": "Verifying Ohm’s law",
+"lvl": null,
+"ref": "Chapter 22   |   Specification outcome 3.3 LO4",
+"aim": "To verify that the current through an ohmic conductor is proportional to the voltage across it.",
+"app": "Power supply (variable) or battery and rheostat, resistor of about 100 Ω, ammeter, voltmeter, leads, switch.",
+"method": [
+"Connect the resistor in series with the ammeter and the supply. Connect the voltmeter in parallel across the resistor.",
+"Increase the voltage in steps of 1 V up to 6 V.",
+"Record the current for each voltage.",
+"Switch off between readings to prevent heating the resistor."
+],
+"graph": "Plot V (y-axis) against I (x-axis). A straight line through the origin shows V ∝ I (Ohm’s law). The slope is the resistance R. Compare R with the colour code or a direct measurement. Plot your graph on graph paper, label both axes with units and attach it to this sheet.",
+"hdr": [
+"V (V)",
+"I (A)",
+"R = V ÷ I (Ω)"
+],
+"rows": 8,
+"teach": {
+"Expected result": "Straight line through the origin; slope = R. Individual R = V ÷ I values are nearly the same.",
+"Typical values": "Typical: 100 Ω: 6.0 V gives 0.060 A.",
+"Precautions": "Start from the lowest current. Check ammeter and voltmeter connections and ranges.",
+"Main sources of error": "Resistor warming; meter zero errors; contact resistance."
+}
+},
+{
+"n": 19,
+"title": "Current–voltage characteristic of a diode",
+"lvl": null,
+"ref": "Chapter 24   |   Specification outcome 3.3 LO3",
+"aim": "To investigate how the current through a diode varies with voltage in forward and reverse bias.",
+"app": "Silicon diode, protective resistor (about 100 Ω), variable supply or potential divider, ammeter (mA), voltmeter, leads.",
+"method": [
+"Connect the diode in forward bias (anode to positive) with the protective resistor in series. Increase the voltage across the diode in steps of 0.1 V up to about 0.8 V. Record the current.",
+"Reverse the diode (reverse bias). Record the current for voltages from 0 to −5 V.",
+"Do not exceed the rated current of the diode."
+],
+"graph": "Plot the I–V graph for forward and reverse bias on one set of axes. Describe the shape. State the voltage at which the diode starts to conduct. Plot your graph on graph paper, label both axes with units and attach it to this sheet.",
+"hdr": [
+"V forward (V)",
+"I (mA)",
+"V reverse (V)",
+"I (mA)"
+],
+"rows": 8,
+"teach": {
+"Expected result": "Almost no current until about 0.6 to 0.7 V (silicon), then a rapid rise. In reverse bias the current is almost zero.",
+"Typical values": "Typical: 0.50 V gives about 0.1 mA, 0.70 V gives about 20 mA.",
+"Precautions": "The protective resistor must stay in series. Check polarity before switching on.",
+"Main sources of error": "Meter resolution at low currents; diode warming."
+}
+},
+{
+"n": 20,
+"title": "Current–voltage characteristic of a filament bulb",
+"lvl": null,
+"ref": "Chapter 22   |   Specification outcome 3.3 LO5",
+"aim": "To investigate the relationship between current and voltage for a non-ohmic conductor, a filament lamp.",
+"app": "12 V filament lamp, variable power supply, ammeter, voltmeter, leads.",
+"method": [
+"Connect the lamp in series with the ammeter and the supply, with the voltmeter across the lamp.",
+"Increase the voltage from 0 to 12 V in steps of 1 V. Record the current.",
+"Calculate R = V ÷ I for each reading."
+],
+"graph": "Plot I against V. Describe the shape. Explain why the graph is not a straight line, referring to temperature and resistance. Plot your graph on graph paper, label both axes with units and attach it to this sheet.",
+"hdr": [
+"V (V)",
+"I (A)",
+"R = V ÷ I (Ω)"
+],
+"rows": 9,
+"teach": {
+"Expected result": "A curve that flattens as V increases: R rises as the filament gets hotter.",
+"Typical values": "Typical: 12 V, 24 W bulb about 2.0 A at 12 V, which is a hot resistance of 6 Ω.",
+"Precautions": "Do not exceed the lamp rating.",
+"Main sources of error": "Meter ranges; heating takes a moment to settle."
+}
+},
+{
+"n": 21,
+"title": "Effect of temperature on resistance",
+"lvl": null,
+"ref": "Chapter 22   |   Specification outcome 3.3 LO6",
+"aim": "To investigate how the resistance of a metal wire coil and a thermistor changes with temperature.",
+"app": "Coil of insulated copper wire, thermistor, multimeter (ohms), beaker of water, thermometer, hot plate or kettle, stirrer.",
+"method": [
+"Place the coil in a beaker of water. Record the resistance R and the temperature θ.",
+"Warm the water in steps of 10 °C up to about 80 °C. Stir and wait before each reading.",
+"Repeat with the thermistor in place of the coil."
+],
+"graph": "Plot R against θ for each on separate axes. Describe each graph and say what it tells you about metals and thermistors. Plot your graph on graph paper, label both axes with units and attach it to this sheet.",
+"hdr": [
+"θ (°C)",
+"R coil (Ω)",
+"R thermistor (Ω)"
+],
+"rows": 9,
+"teach": {
+"Expected result": "Metal: R rises almost linearly with temperature. NTC thermistor: R falls along a curve.",
+"Typical values": "Typical: a copper coil of 10.0 Ω at 20 °C is about 12.3 Ω at 80 °C.",
+"Precautions": "Take care with hot water. Keep meter leads out of the water.",
+"Main sources of error": "Slow thermal contact; uneven heating; lead resistance."
+}
+},
+{
+"n": 22,
+"title": "Resistors in series and parallel",
+"lvl": null,
+"ref": "Chapter 22   |   Specification outcome 3.3 LO7",
+"aim": "To verify the rules for combining resistors in series and in parallel.",
+"app": "Three resistors (for example 100 Ω, 200 Ω, 300 Ω), multimeter (ohms) or ammeter and voltmeter, leads.",
+"method": [
+"Measure each resistance R1, R2 and R3 separately.",
+"Connect them in series and measure the total resistance. Compare with R1 + R2 + R3.",
+"Connect them in parallel and measure the total resistance. Compare with 1 ÷ R = 1 ÷ R1 + 1 ÷ R2 + 1 ÷ R3.",
+"Repeat with two resistors only."
+],
+"graph": "Show that R in series is the sum of the resistances and that R in parallel is less than the smallest resistance. Calculate percentage differences. Plot your graph on graph paper, label both axes with units and attach it to this sheet.",
+"hdr": [
+"Arrangement",
+"R measured (Ω)",
+"R calculated (Ω)",
+"% difference"
+],
+"rows": 8,
+"teach": {
+"Expected result": "Series 600 Ω for 100 + 200 + 300. Parallel 54.5 Ω (1 ÷ R = 1/100 + 1/200 + 1/300 = 0.01833 S). Measured values agree within the resistor tolerance (about 5%).",
+"Typical values": "100 Ω and 200 Ω: series 300 Ω, parallel 66.7 Ω.",
+"Precautions": "Disconnect the power supply when measuring resistance.",
+"Main sources of error": "Resistor tolerance; meter zero error; contact resistance."
+}
+},
+{
+"n": 23,
+"title": "Force on a current-carrying conductor in a magnetic field",
+"lvl": "HL",
+"ref": "Chapter 26   |   Specification outcome 3.5 LO1",
+"aim": "To investigate how the force on a conductor in a magnetic field depends on the current, F = BIl.",
+"app": "U-shaped magnet or pair of magnets on an iron yoke, rigid wire frame, top-pan balance (0.01 g), variable DC supply, ammeter, leads.",
+"method": [
+"Place the magnet assembly on the balance and zero (tare) the balance. Mount the wire so that a length l is horizontal in the field between the poles, at right angles to the field.",
+"Pass a current I through the wire. The magnet is pushed in the opposite direction to the force on the wire, so the balance reading changes by Δm.",
+"The force on the wire is F = Δm g. Record Δm for currents from 0.5 A to 3.0 A.",
+"Reverse the current and observe the change in the reading."
+],
+"graph": "Plot F (y-axis) against I (x-axis). A straight line through the origin shows F ∝ I. The slope is Bl, so B = slope ÷ l. Plot your graph on graph paper, label both axes with units and attach it to this sheet.",
+"hdr": [
+"I (A)",
+"Δm (kg)",
+"F = Δm g (N)"
+],
+"rows": 7,
+"teach": {
+"Expected result": "Straight line through the origin. For B = 0.20 T and l = 0.050 m the slope is 0.010 N A⁻¹ (a reading change of about 1 g at 1 A).",
+"Typical values": "Typical: 2.0 A gives F = 0.020 N, Δm = 2.0 g.",
+"Precautions": "Keep the supply current small and short so the wire does not overheat. Keep magnets away from electronic devices.",
+"Main sources of error": "Wire not perpendicular to the field; stray fields; balance drift."
+}
+},
+{
+"n": 24,
+"title": "Investigating electromagnetic induction",
+"lvl": "HL",
+"ref": "Chapter 27   |   Specification outcome 3.6 LO1",
+"aim": "To investigate how the induced emf in a coil depends on the rate of change of magnetic flux.",
+"app": "Bar magnet, coils with different numbers of turns (for example 250, 500, 1000), sensitive voltmeter or galvanometer, leads, retort stand.",
+"method": [
+"Connect a coil to the galvanometer or sensitive voltmeter. Push the magnet into the coil slowly and then quickly. Record the maximum reading.",
+"Withdraw the magnet and note the direction of the deflection.",
+"Repeat with the same speed using coils with different numbers of turns N.",
+"Repeat using two magnets together, and with the magnet at rest in the coil."
+],
+"graph": "State what happens when the magnet moves faster, when N increases and when the magnet stops. Link your results to E = −N ΔΦ ÷ Δt and explain the direction of the deflection using Lenz’s law. Plot your graph on graph paper, label both axes with units and attach it to this sheet.",
+"hdr": [
+"Number of turns N",
+"Speed (slow/fast)",
+"Maximum deflection or voltage"
+],
+"rows": 7,
+"teach": {
+"Expected result": "A faster push gives a larger emf; more turns give a larger emf, roughly proportional to N; no motion gives no emf; reversing the direction of motion reverses the deflection.",
+"Typical values": "Typical: 500 turns: about 0.1 to 1 V for a quick push of a strong magnet.",
+"Precautions": "Keep strong magnets away from electronics and each other.",
+"Main sources of error": "Speed not controlled by hand; meter response; coil connections."
+}
+},
+{
+"n": 25,
+"title": "Pressure and depth in a liquid",
+"lvl": null,
+"ref": "Chapter 9   |   Specification outcome 1.2 (liquid pressure)",
+"aim": "To investigate how the pressure in a liquid varies with depth and to use the graph to find the density of the liquid.",
+"app": "Tall transparent cylinder of water, pressure sensor (or pressure gauge or U-tube manometer) with a thin probe, data logger or meter, metre stick, thermometer, water.",
+"method": [
+"Fill the cylinder with water. Record the water temperature. Set the sensor to read gauge pressure (pressure above atmospheric) and zero it in air.",
+"Lower the probe so its opening is at depth h = 0.05 m below the surface. Measure h with the metre stick, keeping the probe vertical and still.",
+"Record the pressure P once the reading has settled.",
+"Repeat for h = 0.10, 0.15, 0.20 and 0.25 m. Repeat the whole set and find the average pressure at each depth.",
+"Repeat for one different liquid (for example salt water or oil) if available."
+],
+"graph": "Plot P (y-axis) against h (x-axis). State the shape of the graph. Find the slope and use slope = ρg to calculate the density of the liquid. Calculate the percentage difference from the accepted density of water (1000 kg m⁻³). Predict the absolute pressure at 0.25 m depth if atmospheric pressure is 1.0 × 10⁵ Pa. Plot your graph on graph paper, label both axes with units and attach it to this sheet.",
+"hdr": [
+"h (m)",
+"P₁ (Pa)",
+"P₂ (Pa)",
+"P average (Pa)",
+"P ÷ h (Pa m⁻¹)"
+],
+"rows": 7,
+"teach": {
+"Expected result": "A straight line through the origin: P ∝ h. Slope = ρg ≈ 9.8 × 10³ Pa m⁻¹, so ρ ≈ 1.0 × 10³ kg m⁻³ for water. Absolute pressure at 0.25 m ≈ 1.02 × 10⁵ Pa.",
+"Typical values": "Typical (water): h = 0.05, 0.10, 0.15, 0.20, 0.25 m gives P = 490, 980, 1470, 1960, 2450 Pa (slope 9800 Pa m⁻¹, ρ = 1000 kg m⁻³).",
+"Precautions": "Zero the gauge before use. Keep the probe opening facing sideways or upwards and vertical. Wipe up spills. Measure depth from the water surface to the sensor opening.",
+"Main sources of error": "Parallax or a tilted metre stick when reading h; zero error on the gauge; the sensor not settled; temperature changing the density slightly."
+}
+},
+{
+"n": 26,
+"title": "Kepler’s third law and the mass of Jupiter (data analysis)",
+"lvl": null,
+"ref": "Chapter 11   |   Specification outcome 1.6 (satellites and orbits)",
+"aim": "To use orbital data for the moons of Jupiter to show that T² ∝ R³ and to calculate the mass of Jupiter.",
+"app": "Data table below, calculator, graph paper (or spreadsheet).  Moon data: Io R = 4.22 × 10⁸ m, T = 1.77 days; Europa 6.71 × 10⁸ m, 3.55 days; Ganymede 1.070 × 10⁹ m, 7.15 days; Callisto 1.883 × 10⁹ m, 16.69 days.  (G = 6.67 × 10⁻¹¹ N m² kg⁻²)",
+"method": [
+"Convert each period T to seconds (1 day = 86 400 s).",
+"Calculate T² and R³ for each moon.",
+"Calculate T² ÷ R³ for each moon and compare the four values.",
+"Plot T² (y-axis) against R³ (x-axis) and draw the line of best fit through the origin.",
+"Find the slope of the line."
+],
+"graph": "From the graph, state the relationship between T² and R³. Using slope = 4π² ÷ GM, calculate the mass M of Jupiter. Compare with the accepted value of 1.90 × 10²⁷ kg by calculating the percentage difference. Explain why the moons’ own masses can be ignored. Plot your graph on graph paper, label both axes with units and attach it to this sheet.",
+"hdr": [
+"Moon",
+"R (m)",
+"T (s)",
+"T² (s²)",
+"R³ (m³)",
+"T² ÷ R³ (s² m⁻³)"
+],
+"rows": 7,
+"teach": {
+"Expected result": "T² ÷ R³ is constant (about 3.11 × 10⁻¹⁶ s² m⁻³) and the graph is a straight line through the origin. M = 4π² ÷ (G × slope) ≈ 1.90 × 10²⁷ kg.",
+"Typical values": "Typical: T² ÷ R³ = 3.11 × 10⁻¹⁶ for all four moons, so M = 4π² ÷ (6.67 × 10⁻¹¹ × 3.11 × 10⁻¹⁶) ≈ 1.90 × 10²⁷ kg.",
+"Precautions": "Work in standard form and keep units consistent (metres and seconds). Use the cube of R, not the square. The experiment is a secondary data analysis: no apparatus is needed.",
+"Main sources of error": "Rounding in the given data; converting days to seconds incorrectly; using km instead of m; reading the graph slope from two data points instead of two points on the line."
+}
+},
+{
+"n": 27,
+"title": "Energy of an oscillating mass on a spring (motion sensor or data logger)",
+"lvl": "HL",
+"ref": "Chapter 12   |   Specification outcome 1.3 and 1.4 (HL oscillating mass)",
+"aim": "To measure the elastic constant of a spring and the maximum speed of an oscillating mass, and to test whether ½mv² (max) equals ½kA².",
+"app": "Spring, 0.200 kg slotted mass, retort stand, clamp, metre stick, motion sensor with data logger (or light gate with card), balance.",
+"method": [
+"Hang the mass from the spring. Add small extra masses to find the extension for several forces and calculate k from the slope of a force–extension graph (or use k = F ÷ s).",
+"Hang the 0.200 kg mass and pull it down by a measured amplitude A (for example 0.080 m). Release it.",
+"Use the motion sensor to record velocity against time and read the maximum speed v (max) at the equilibrium position.",
+"Repeat for amplitudes of 0.040, 0.060, 0.080 and 0.100 m.",
+"For each amplitude, calculate ½mv²(max) and ½kA²."
+],
+"graph": "Plot ½mv²(max) (y-axis) against ½kA² (x-axis). State what a slope of 1 would show and how close your slope is to 1. Explain any difference in terms of energy losses. Plot your graph on graph paper, label both axes with units and attach it to this sheet.",
+"hdr": [
+"A (m)",
+"v max (m s⁻¹)",
+"½mv² (J)",
+"½kA² (J)",
+"Difference (J)"
+],
+"rows": 7,
+"teach": {
+"Expected result": "A straight line through the origin with slope close to 1 (slightly less, due to friction and air resistance): the energy at the end of the swing (elastic) is transferred to kinetic energy at the equilibrium position.",
+"Typical values": "Typical: k = 25 N m⁻¹, m = 0.200 kg, A = 0.080 m: ½kA² = 0.080 J and v (max) = A√(k ÷ m) = 0.89 m s⁻¹, so ½mv² = 0.080 J.",
+"Precautions": "Keep the oscillations vertical so the mass does not swing sideways. Keep fingers and eyes away from the spring when releasing. Do not overstretch the spring beyond its elastic limit.",
+"Main sources of error": "Sensor sampling rate too low to catch the true maximum speed; the spring’s own mass; air resistance and internal friction in the spring; mass swinging sideways."
+}
+},
+{
+"n": 28,
+"title": "The Doppler effect: finding the speed of sound from frequency data",
+"lvl": null,
+"ref": "Chapter 15   |   Specification outcome 2.7 (Doppler effect)",
+"aim": "To use frequency data for a moving source of sound to test the Doppler formula and to find the speed of sound.",
+"app": "Data table below, calculator and graph paper.  A source of constant frequency 440 Hz moves towards a stationary observer at speed u.  Frequencies measured by the observer: u = 5 m s⁻¹, 446.6 Hz; 10 m s⁻¹, 453.3 Hz; 15 m s⁻¹, 460.3 Hz; 20 m s⁻¹, 467.5 Hz; 25 m s⁻¹, 474.9 Hz.",
+"method": [
+"Record the speed u and the frequency f′ heard in the table.",
+"For each speed, calculate 1 ÷ f′.",
+"Use f′ = fc ÷ (c − u) to show that 1 ÷ f′ = 1 ÷ f − u ÷ (fc).",
+"Plot 1 ÷ f′ (y-axis) against u (x-axis) and draw the line of best fit.",
+"Find the slope of the line."
+],
+"graph": "The slope of the graph is −1 ÷ (fc). Use f = 440 Hz to calculate the speed of sound c. Compare it with 340 m s⁻¹. Then calculate the frequency heard when the same source moves away at 25 m s⁻¹. (Optional demonstration: use a smartphone frequency app while a buzzer is moved towards and away from it.) Plot your graph on graph paper, label both axes with units and attach it to this sheet.",
+"hdr": [
+"u (m s⁻¹)",
+"f′ (Hz)",
+"1 ÷ f′ (Hz⁻¹)"
+],
+"rows": 7,
+"teach": {
+"Expected result": "A straight line with a negative slope. Slope ≈ −6.7 × 10⁻⁶ s m⁻¹ (Hz⁻¹ per m s⁻¹), so c = −1 ÷ (440 × slope) ≈ 340 m s⁻¹. Moving away at 25 m s⁻¹: f′ = 440 × 340 ÷ 365 ≈ 410 Hz.",
+"Typical values": "Typical: 1 ÷ f′ values are 2.239 × 10⁻³, 2.206 × 10⁻³, 2.172 × 10⁻³, 2.139 × 10⁻³ and 2.106 × 10⁻³ Hz⁻¹, giving c ≈ 340 m s⁻¹.",
+"Precautions": "Keep numbers to at least 4 significant figures when calculating 1 ÷ f′, because the differences are small. If using the optional demonstration, keep the buzzer volume low and move it safely.",
+"Main sources of error": "Rounding 1 ÷ f′ too early; mixing u and c units; reading the slope from data points rather than points on the line; for the demonstration, background noise and varying speed."
+}
+}
+]
