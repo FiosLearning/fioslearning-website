@@ -55,7 +55,7 @@ function addXP(n,why){
 }
 function chip(){
   var c=$("#chip");if(!c)return;var l=lvl(S.xp);
-  c.textContent="Lv "+l+(S.streak&&S.last&&daysSince(S.last)<=1?" · 🔥"+S.streak:"");
+  c.textContent="⭐ Lv "+l+(S.streak&&S.last&&daysSince(S.last)<=1?" · 🔥"+S.streak:"");
 }
 function daysSince(d){var a=new Date(d+"T00:00:00"),b=new Date(today()+"T00:00:00");return Math.round((b-a)/864e5)}
 J.q=function(strand,ok){var m=S.m[strand]||[0,0];m[1]++;if(ok){m[0]++;S.qc++}S.m[strand]=m;save()};
