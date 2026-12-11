@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%2316324F'/%3E%3Cpath d='M25 52V27c0-8.5 5.2-13.5 13-13.5' fill='none' stroke='%23FFD166' stroke-width='6.5' stroke-linecap='round'/%3E%3Cpath d='M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z' fill='%238CC152'/%3E%3Cpath d='M15 33.5h26' stroke='%234FC3C3' stroke-width='5.5' stroke-linecap='round'/%3E%3Ccircle cx='48' cy='33.5' r='3.8' fill='%23FFD166'/%3E%3C/svg%3E">
-<meta name="theme-color" content="#0f2038">
+<meta name="theme-color" content="#173a24">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FIOS Learning · Leaving Cert Physics</title>
 <meta name="claude:search" content="FIOS Learning: a friendly study website for Leaving Certificate Physics students with a page for each of the 31 chapters of Real World Physics. Each chapter groups printable PDFs into learn, practise and test-yourself steps, plus a self-marking quiz with explanations. A whole-course page has formulae, practice papers and planners. Colourful topic cards, search, progress ticks and dark mode. Also called a physics revision hub or class resource library.">
@@ -12,8 +12,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 /* plan: deep navy hero with a ray-diagram motif; light cool page; every chapter has an emoji, a topic colour and a Learn - Practise - Test path; quizzes are one card at a time */
-:root{--bg:#f1f5fa;--surface:#ffffff;--ink:#14263f;--muted:#586a80;--line:#d9e1ec;--accent:#0b6e6e;--accent-ink:#ffffff;--head:#0f2038;--head-ink:#ffffff;--soft:#e7eef7;--font-d:'Sora',system-ui,sans-serif;--font-b:'Source Sans 3',system-ui,sans-serif;color-scheme:light}
-@media (prefers-color-scheme:dark){:root{--bg:#0d1522;--surface:#162238;--ink:#e8eef7;--muted:#a0b1c7;--line:#2a3a55;--accent:#4fc3c3;--accent-ink:#06222a;--head:#09111e;--head-ink:#e8eef7;--soft:#1b2a44;color-scheme:dark}}
+:root{--bg:#f7f5ee;--surface:#ffffff;--ink:#14263f;--muted:#586a80;--line:#e3dfd2;--accent:#0b6e6e;--accent-ink:#ffffff;--head:#173a24;--head-ink:#ffffff;--soft:#efece1;--font-d:'Sora',system-ui,sans-serif;--font-b:'Source Sans 3',system-ui,sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1522;--surface:#162238;--ink:#e8eef7;--muted:#a0b1c7;--line:#2a3a55;--accent:#4fc3c3;--accent-ink:#06222a;--head:#0a120c;--head-ink:#e8eef7;--soft:#1b2a44;color-scheme:dark}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-b);font-size:17px;line-height:1.5}
 h1,h2,h3{font-family:var(--font-d);text-wrap:balance;margin:0;line-height:1.2}
@@ -82,14 +82,18 @@ button{font-family:inherit}
 .btn:hover{filter:brightness(1.08)}
 </style>
 <nav class="nav" aria-label="Main"><div class="wrap">
-  <a class="back" href="../" title="Back to the subject picker"><span aria-hidden="true">←</span> Back to subjects</a>
+  <a class="back" href="../" title="Back to the subject picker"><span aria-hidden="true">←</span> <span class="t">Subjects</span></a>
   <a class="brand" href="#" aria-label="FIOS Learning, Physics home"><svg viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" style="flex:none"><rect width="64" height="64" rx="15" fill="#16324F" stroke="rgba(255,255,255,.25)" stroke-width="2"/><path d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/><path d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/><path d="M15 33.5h26" stroke="#4FC3C3" stroke-width="5.5" stroke-linecap="round"/><circle cx="48" cy="33.5" r="3.8" fill="#FFD166"/></svg><span style="white-space:nowrap"><span style="font-weight:800">fios</span> <span style="font-family:var(--font-b);font-weight:600;opacity:.8">learning</span></span><span style="font-family:var(--font-b);font-size:.8rem;font-weight:700;padding:2px 10px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);white-space:nowrap">Physics</span></a>
+  <div class="links" id="links">
   <a class="l" id="n-home" href="#">Chapters</a>
   <a class="l" id="n-quiz" href="#quiz">Quizzes</a>
   <a class="l" id="n-study" href="#study">Study</a>
   <a class="l" id="n-games" href="#games">Games</a>
   <a class="l" id="n-course" href="#course">Whole course</a>
+  </div>
   <a class="chip" id="chip" href="#me" title="Your level and streak"></a>
+  <button class="sbtn" id="sbtn" type="button" aria-expanded="false" aria-label="Search"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+  <button class="menu-b" id="menu-b" type="button" aria-expanded="false" aria-controls="links" aria-label="Menu">☰</button>
   <input id="q" type="search" placeholder="Search: refraction, crossword, worksheet..." aria-label="Search resources" autocomplete="off">
 </div></nav>
 <style>
@@ -311,8 +315,8 @@ main{padding:22px 0 50px}
 @keyframes tin{from{transform:translateY(14px);opacity:0}to{transform:none;opacity:1}}
 #cf{position:fixed;inset:0;z-index:90;pointer-events:none}
 .nav .chip{margin-left:auto;text-decoration:none;font-weight:700;font-size:.9rem;background:rgba(255,255,255,.14);padding:7px 12px;border-radius:99px;white-space:nowrap;color:var(--head-ink)}
-html[data-th=dark]{--bg:#0d1522;--surface:#162238;--ink:#e8eef7;--muted:#a0b1c7;--line:#2a3a55;--accent:#4fc3c3;--accent-ink:#06222a;--head:#09111e;--head-ink:#e8eef7;--soft:#1b2a44;color-scheme:dark}
-html[data-th=light]{--bg:#f1f5fa;--surface:#ffffff;--ink:#14263f;--muted:#586a80;--line:#d9e1ec;--accent:#0b6e6e;--accent-ink:#ffffff;--head:#0f2038;--head-ink:#ffffff;--soft:#e7eef7;color-scheme:light}
+html[data-th=dark]{--bg:#0d1522;--surface:#162238;--ink:#e8eef7;--muted:#a0b1c7;--line:#2a3a55;--accent:#4fc3c3;--accent-ink:#06222a;--head:#0a120c;--head-ink:#e8eef7;--soft:#1b2a44;color-scheme:dark}
+html[data-th=light]{--bg:#f7f5ee;--surface:#ffffff;--ink:#14263f;--muted:#586a80;--line:#e3dfd2;--accent:#0b6e6e;--accent-ink:#ffffff;--head:#173a24;--head-ink:#ffffff;--soft:#efece1;color-scheme:light}
 .boss{display:flex;gap:14px;align-items:center;background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:16px;padding:12px 16px;margin-bottom:12px}
 .be{font-size:3.6rem;line-height:1}
 .be.hit{animation:shk .45s}.be.atk{animation:lng .45s}
@@ -3490,6 +3494,40 @@ study=function(){
   });
 };
 
+</script>
+<style id="fios-shared-nav">
+/* FIOS shared top bar (same pattern as Junior Cycle Science) */
+main{overflow-wrap:break-word}
+.nav .wrap{flex-wrap:wrap;gap:8px 10px;min-height:64px}
+.nav .brand{flex:none}
+.nav .links{display:flex;gap:2px;align-items:center;order:1}
+.nav .links a.l{white-space:nowrap}
+.nav .chip{order:2;margin-left:0}
+.nav .sbtn,.nav .menu-b{display:none;align-items:center;justify-content:center;width:44px;height:44px;border-radius:10px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);color:#fff;cursor:pointer;font-size:1.25rem;order:3}
+.nav .menu-b{order:4}
+.nav .sbtn:hover,.nav .sbtn[aria-expanded=true],.nav .menu-b:hover{background:rgba(255,255,255,.18)}
+.nav input#q{order:10;flex:1 1 100%;margin:0 0 4px}
+@media (min-width:1200px){.nav .sbtn{display:inline-flex}.nav input#q{display:none}.nav.sopen input#q{display:block}}
+@media (max-width:1199px){
+  .nav{position:sticky}
+  .nav .menu-b{display:inline-flex}
+  .nav .links{display:none;position:absolute;left:0;right:0;top:100%;z-index:40;flex-direction:column;align-items:stretch;background:var(--head);padding:8px 14px 14px;gap:2px;border-top:1px solid rgba(255,255,255,.08);box-shadow:0 14px 24px rgba(0,0,0,.25)}
+  .nav .links.open{display:flex}
+  .nav .links a.l{padding:13px 12px;font-size:1.02rem;order:0}
+  .nav .chip{margin-left:auto}
+}
+@media (max-width:640px){.nav{position:relative}}
+@media (max-width:600px){.nav .brand > span:first-of-type{display:none}}
+@media (max-width:420px){.nav a.back .t{display:none}}
+</style>
+<script>
+(function(){var n=document.querySelector(".nav"),l=document.getElementById("links"),m=document.getElementById("menu-b"),s=document.getElementById("sbtn"),q=document.getElementById("q");
+function close(){l.classList.remove("open");m.setAttribute("aria-expanded","false");m.textContent="☰"}
+m.onclick=function(){var o=!l.classList.contains("open");l.classList.toggle("open",o);m.setAttribute("aria-expanded",o);m.textContent=o?"✕":"☰"};
+s.onclick=function(){var o=!n.classList.contains("sopen");n.classList.toggle("sopen",o);s.setAttribute("aria-expanded",o);if(o)q.focus()};
+window.addEventListener("hashchange",function(){close();if(!q.value){n.classList.remove("sopen");s.setAttribute("aria-expanded","false")}});
+l.addEventListener("click",function(e){if(e.target.closest("a"))close()});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")close()});})();
 </script>
 </body>
 </html>

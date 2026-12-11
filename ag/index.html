@@ -50,14 +50,18 @@ button{font-family:inherit}
 .btn:hover{filter:brightness(1.08)}
 </style>
 <nav class="nav" aria-label="Main"><div class="wrap">
-  <a class="back" href="../" title="Back to the subject picker"><span aria-hidden="true">←</span> Back to subjects</a>
+  <a class="back" href="../" title="Back to the subject picker"><span aria-hidden="true">←</span> <span class="t">Subjects</span></a>
   <a class="brand" href="#" aria-label="FIOS Learning, Agricultural Science home"><svg viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" style="flex:none"><rect width="64" height="64" rx="15" fill="#16324F"/><path d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/><path d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/><path d="M15 33.5h26" stroke="#4FC3C3" stroke-width="5.5" stroke-linecap="round"/><circle cx="48" cy="33.5" r="3.8" fill="#FFD166"/></svg><span style="white-space:nowrap"><span style="font-weight:800">fios</span> <span style="font-family:var(--font-b);font-weight:600;opacity:.8">learning</span></span><span style="font-family:var(--font-b);font-size:.8rem;font-weight:700;padding:2px 10px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);white-space:nowrap">Ag Science</span></a>
+  <div class="links" id="links">
   <a class="l" id="n-home" href="#">Chapters</a>
   <a class="l" id="n-quiz" href="#quiz">Quizzes</a>
   <a class="l" id="n-study" href="#study">Study</a>
   <a class="l" id="n-games" href="#games">Games</a>
   <a class="l" id="n-course" href="#course">Whole course</a>
+  </div>
   <a class="chip" id="chip" href="#me" title="Your level and streak"></a>
+  <button class="sbtn" id="sbtn" type="button" aria-expanded="false" aria-label="Search"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+  <button class="menu-b" id="menu-b" type="button" aria-expanded="false" aria-controls="links" aria-label="Menu">☰</button>
   <input id="q" type="search" placeholder="Search: soil, barley, marking scheme..." aria-label="Search resources" autocomplete="off">
 </div></nav>
 <style>
@@ -3602,6 +3606,40 @@ var _chapterID=chapter;
 chapter=function(n){_chapterID(n);var ks=IDCH[n];if(!ks||document.getElementById('idlink'))return;var b=app.querySelector('.ban')||app.firstElementChild;if(!b)return;
   b.insertAdjacentHTML('afterend','<div id="idlink" style="display:flex;flex-wrap:wrap;gap:10px;margin:12px 0">'+ks.map(function(k){var g=idGroup(k);return '<a class="tile" style="--c:'+g.c+';flex:1 1 260px" href="#idg-'+k+'"><span class="e">'+g.e+'</span><span><b>Identify it: '+esc(g.t.toLowerCase())+'</b><small>ID cards with drawings, plus a quick quiz</small></span></a>'}).join('')+'</div>')};
 
+</script>
+<style id="fios-shared-nav">
+/* FIOS shared top bar (same pattern as Junior Cycle Science) */
+main{overflow-wrap:break-word}
+.nav .wrap{flex-wrap:wrap;gap:8px 10px;min-height:64px}
+.nav .brand{flex:none}
+.nav .links{display:flex;gap:2px;align-items:center;order:1}
+.nav .links a.l{white-space:nowrap}
+.nav .chip{order:2;margin-left:0}
+.nav .sbtn,.nav .menu-b{display:none;align-items:center;justify-content:center;width:44px;height:44px;border-radius:10px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);color:#fff;cursor:pointer;font-size:1.25rem;order:3}
+.nav .menu-b{order:4}
+.nav .sbtn:hover,.nav .sbtn[aria-expanded=true],.nav .menu-b:hover{background:rgba(255,255,255,.18)}
+.nav input#q{order:10;flex:1 1 100%;margin:0 0 4px}
+@media (min-width:1200px){.nav .sbtn{display:inline-flex}.nav input#q{display:none}.nav.sopen input#q{display:block}}
+@media (max-width:1199px){
+  .nav{position:sticky}
+  .nav .menu-b{display:inline-flex}
+  .nav .links{display:none;position:absolute;left:0;right:0;top:100%;z-index:40;flex-direction:column;align-items:stretch;background:var(--head);padding:8px 14px 14px;gap:2px;border-top:1px solid rgba(255,255,255,.08);box-shadow:0 14px 24px rgba(0,0,0,.25)}
+  .nav .links.open{display:flex}
+  .nav .links a.l{padding:13px 12px;font-size:1.02rem;order:0}
+  .nav .chip{margin-left:auto}
+}
+@media (max-width:640px){.nav{position:relative}}
+@media (max-width:600px){.nav .brand > span:first-of-type{display:none}}
+@media (max-width:420px){.nav a.back .t{display:none}}
+</style>
+<script>
+(function(){var n=document.querySelector(".nav"),l=document.getElementById("links"),m=document.getElementById("menu-b"),s=document.getElementById("sbtn"),q=document.getElementById("q");
+function close(){l.classList.remove("open");m.setAttribute("aria-expanded","false");m.textContent="☰"}
+m.onclick=function(){var o=!l.classList.contains("open");l.classList.toggle("open",o);m.setAttribute("aria-expanded",o);m.textContent=o?"✕":"☰"};
+s.onclick=function(){var o=!n.classList.contains("sopen");n.classList.toggle("sopen",o);s.setAttribute("aria-expanded",o);if(o)q.focus()};
+window.addEventListener("hashchange",function(){close();if(!q.value){n.classList.remove("sopen");s.setAttribute("aria-expanded","false")}});
+l.addEventListener("click",function(e){if(e.target.closest("a"))close()});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")close()});})();
 </script>
 </body>
 </html>
