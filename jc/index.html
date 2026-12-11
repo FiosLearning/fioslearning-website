@@ -45,7 +45,7 @@ a{color:inherit}button{font-family:inherit}
 .brand{flex:none;font-family:var(--font-d);font-weight:800;text-decoration:none;display:flex;gap:10px;align-items:center;font-size:1.05rem}
 .brand .tag{font-family:var(--font-b);font-size:.78rem;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--gold);color:var(--gold-ink);white-space:nowrap}
 .links{display:flex;gap:2px;margin-left:auto}
-.links a{text-decoration:none;padding:9px 12px;border-radius:10px;font-weight:600;font-size:.95rem;color:rgba(255,255,255,.86);white-space:nowrap}
+.links a{text-decoration:none;padding:9px 10px;border-radius:10px;font-weight:600;font-size:.94rem;color:rgba(255,255,255,.86);white-space:nowrap}
 .links a:hover{background:rgba(255,255,255,.1);color:#fff}
 .links a.on{background:rgba(255,255,255,.14);color:#fff;box-shadow:inset 0 -2px 0 var(--gold)}
 .nav .chip{text-decoration:none;font-weight:700;font-size:.88rem;background:rgba(255,209,102,.16);border:1px solid rgba(255,209,102,.4);color:#ffe7a8;padding:7px 12px;border-radius:99px;white-space:nowrap}
@@ -57,14 +57,14 @@ a{color:inherit}button{font-family:inherit}
 .sbtn{display:none;align-items:center;justify-content:center;width:44px;height:44px;border-radius:10px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);color:#fff;cursor:pointer}
 .sbtn:hover,.sbtn[aria-expanded=true]{background:rgba(255,255,255,.18)}
 @media (min-width:1200px){.sbtn{display:inline-flex}.sbar{display:none}.nav.sopen .sbar{display:block}}
-@media (max-width:860px){
+@media (max-width:1199px){
   .menu-b{display:inline-flex}
   .links{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;background:var(--head);padding:8px 14px 14px;gap:2px;border-top:1px solid rgba(255,255,255,.08);box-shadow:0 14px 24px rgba(0,0,0,.25)}
   .links.open{display:flex}
   .links a{padding:13px 12px;font-size:1.02rem}
   .nav .chip{margin-left:auto}
-  .brand .bw{display:none}
 }
+@media (max-width:600px){.brand .bw{display:none}}
 @media (max-width:420px){.nav a.back .t{display:none}.brand .tag{font-size:.72rem;padding:3px 8px}}
 
 /* ---------- buttons ---------- */
@@ -295,7 +295,7 @@ footer .base{border-top:1px solid rgba(255,255,255,.1);padding:14px 20px 26px;te
       <a id="n-quiz" href="#quiz">Quizzes</a>
       <a id="n-cards" href="#cards">Flashcards</a>
       <a id="n-games" href="#games">Games</a>
-      <a id="n-practicals" href="#practicals">Practicals</a>
+      <a id="n-practicals" href="#practicals">Inquiry &amp; Practicals</a>
       <a id="n-course" href="#course">Whole course</a>
     </div>
     <button class="sbtn" id="sbtn" type="button" aria-expanded="false" aria-controls="sbar" aria-label="Search"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
@@ -327,16 +327,16 @@ footer .base{border-top:1px solid rgba(255,255,255,.1);padding:14px 20px 26px;te
 <main><div class="wrap" id="app"><p>Loading resources…</p></div></main>
 <footer><div class="wrap">
   <div><h4>FIOS Learning</h4><p>Fios is the Irish word for knowledge. Free revision for Irish students, with no sign-up and no ads.</p><p><a href="../">← All FIOS subjects</a></p></div>
-  <div><h4>For students</h4><ul><li><a href="#chapters">All 37 chapters</a></li><li><a href="#levels">Bronze, Silver and Gold</a></li><li><a href="#practicals">Practical investigations</a></li><li><a href="#quiz">Quizzes</a> · <a href="#cards">Flashcards</a> · <a href="#games">Games</a></li></ul></div>
+  <div><h4>For students</h4><ul><li><a href="#chapters">All 37 chapters</a></li><li><a href="#levels">Bronze, Silver and Gold</a></li><li><a href="#practicals">Scientific Inquiry &amp; Practicals</a></li><li><a href="#quiz">Quizzes</a> · <a href="#cards">Flashcards</a> · <a href="#games">Games</a></li></ul></div>
   <div id="teachers"><h4>For teachers <span class="soon">Coming soon</span></h4><p>FIOS Teacher will offer classroom packs for teachers. Every resource for students on this site stays free.</p></div>
 </div><div class="base foot">Print on A4. Resources follow the Junior Cycle Science specification. Printable answer keys are not on this site: answers appear after you finish a quiz. Your progress is saved on this device only.</div></footer>
 <div id="toasts" aria-live="polite"></div>
 <script src="game.js"></script>
 <script>
 (function(){
-var COL={"Biological World":"#2e8b57","Chemical World":"#d9732b","Physical World":"#1d6fb0","Earth and Space":"#0b8a8a"};
-var SEMO={"Biological World":"🌱","Chemical World":"⚗️","Physical World":"⚡","Earth and Space":"🌍"};
-var SKEY={bio:"Biological World",chem:"Chemical World",phys:"Physical World",earth:"Earth and Space"};
+var COL={"Nature of Science":"#5b6b2e","Biological World":"#2e8b57","Chemical World":"#d9732b","Physical World":"#1d6fb0","Earth and Space":"#0b8a8a"};
+var SEMO={"Nature of Science":"🔎","Biological World":"🌱","Chemical World":"⚗️","Physical World":"⚡","Earth and Space":"🌍"};
+var SKEY={nos:"Nature of Science",bio:"Biological World",chem:"Chemical World",phys:"Physical World",earth:"Earth and Space"};
 var ICON={notes:"📘",plus:"✨",kw:"🔤",ws:"📝",quiz:"🎯",puz:"🧩",prac:"🧪",vis:"🗺️"};
 var SUB={notes:"Learn it in plain English",plus:"Summary, real-world links, check-up",kw:"Definition, meaning, simple English",ws:"All three levels in one set",quiz:"Starters, quick quiz, topic test, exit ticket",puz:"Crossword, word search, mixed-up words",prac:"Aim, method, variables, results and conclusion",vis:"Concept map and compare tables"};
 var STEP={learn:["notes","plus","kw","vis"],practise:["ws","puz","prac"],test:["quiz"]};
@@ -372,7 +372,7 @@ function home(scrollTo){
     feat("📘","Revision notes","The whole chapter in plain English, with exam focus tips.","#chapters")+
     feat("🔤","Key words","Exam-ready definitions with a simple English memory hook.","#cards")+
     feat("🥇","Bronze, Silver and Gold","Worksheets at three levels, from basics to challenge.","#levels")+
-    feat("🧪","Practical investigations","Aim, method, variables, results and conclusion.","#practicals")+
+    feat("🧪","Scientific Inquiry & Practicals","Investigations that build Nature of Science skills.","#practicals")+
     feat("🎯","Quizzes","Self-marking quizzes plus printable topic tests.","#quiz")+
     feat("🃏","Flashcards","Every key word as a flip card.","#cards")+
     feat("🎮","Revision games","Daily challenge, memory, speed rounds and more.","#games")+
@@ -380,10 +380,10 @@ function home(scrollTo){
   h+='<section class="sec" id="levels" aria-labelledby="h-lv"><div class="sec-h"><div><div class="kick">The FIOS worksheet system</div><h2 id="h-lv">Bronze, Silver and Gold</h2><p>Each chapter’s worksheets climb through three levels. Each level asks a different kind of thinking, not just more questions.</p></div></div><div class="lv3">'+
     lvCard(LV.b,null,'<span class="pp">'+LV.b.who+'</span>')+lvCard(LV.s,null,'<span class="pp">'+LV.s.who+'</span>')+lvCard(LV.g,null,'<span class="pp">'+LV.g.who+'</span>')+
     '</div><p class="lvnote">Open any chapter to start its Bronze, Silver or Gold worksheet. Each level opens and prints on its own.</p></section>';
-  h+='<section class="sec" id="chapters" aria-labelledby="h-ch"><div class="sec-h"><div><div class="kick">Browse the course</div><h2 id="h-ch">Choose a chapter</h2><p>Chapters are grouped by the strands of the Junior Cycle Science specification.</p></div></div><div id="prog"></div><div class="filters" role="group" aria-label="Filter chapters by strand">'+
+  h+='<section class="sec" id="chapters" aria-labelledby="h-ch"><div class="sec-h"><div><div class="kick">Browse the course</div><h2 id="h-ch">Choose a chapter</h2><p>Chapters are grouped by the four contextual strands of the Junior Cycle Science specification. Nature of Science is the unifying strand: it runs through every chapter, and especially through the <a href="#practicals">practical investigations</a>.</p></div></div><div id="prog"></div><div class="filters" role="group" aria-label="Filter chapters by strand">'+
     '<button class="fchip" data-f="all" type="button">All <span class="ct">'+D.chapters.length+'</span></button>';
   Object.keys(SKEY).forEach(function(k){var s=SKEY[k],L=D.chapters.filter(function(c){return c.s===s});if(L.length)h+='<button class="fchip" data-f="'+k+'" type="button" style="--fc:'+COL[s]+'">'+SEMO[s]+' '+s.replace(" World","")+' <span class="ct">'+L.length+'</span></button>'});
-  h+='<a class="fchip" href="#practicals" style="--fc:#5b6b2e">🔎 Nature of Science</a><label class="ffind"><span class="sr">Find a chapter</span><input id="ff" type="search" placeholder="Find a chapter…" autocomplete="off"></label></div><div id="cl"></div></section>';
+  h+='<a class="fchip" href="#practicals" style="--fc:#5b6b2e">🧪 Scientific Inquiry &amp; Practicals</a><label class="ffind"><span class="sr">Find a chapter</span><input id="ff" type="search" placeholder="Find a chapter…" autocomplete="off"></label></div><div id="cl"></div></section>';
   h+='<section class="sec" aria-label="For teachers"><div class="teach"><span class="e" aria-hidden="true">👩‍🏫</span><div><b>Teaching Junior Cycle Science?</b><span>Every resource here is free to print and use in class. FIOS Teacher, with classroom packs, is coming soon.</span></div></div></section>';
   app.innerHTML=h;
   drawList();
@@ -482,11 +482,17 @@ function picker(kind){
   app.innerHTML=h;
 }
 
-/* ---------- practicals (Nature of Science) ---------- */
+/* ---------- Scientific Inquiry & Practicals (Nature of Science in action) ---------- */
 function practicals(){
-  hero.style.display="none";setNav("practicals");scrollTo(0,0);document.title="Practical investigations · Junior Cycle Science";
+  hero.style.display="none";setNav("practicals");scrollTo(0,0);document.title="Scientific Inquiry & Practicals · Junior Cycle Science";
   var L=D.chapters.filter(function(c){return c.f.indexOf("prac")>=0});
-  var h='<p class="crumb"><a href="#chapters">All chapters</a> › <span>Practical investigations</span></p><div class="sec-h"><div><div class="kick">🔎 Nature of Science</div><h2>Practical investigations</h2><p>Nature of Science runs through the whole course. Every practical sheet takes you through an investigation: aim, prediction, equipment and safety, method, variables, results, analysis, conclusion and evaluation. There are '+L.length+' practicals in total.</p></div></div>';
+  var h='<p class="crumb"><a href="#chapters">All chapters</a> › <span>Scientific Inquiry &amp; Practicals</span></p><div class="sec-h"><div><div class="kick">🔎 Nature of Science in action</div><h2>Scientific Inquiry &amp; Practicals</h2><p>In Junior Cycle Science, Nature of Science is the unifying strand. It is not a separate topic: it runs through all four contextual strands (Biological, Chemical, Physical, and Earth and Space). Its four elements are understanding about science, investigating in science, communicating in science, and science in society. The practical investigations below are where you practise these skills most directly.</p></div></div>';
+  h+='<div class="inside">'+
+    '<div class="feat"><span class="e" aria-hidden="true">🔬</span><span><b>Investigating in science</b><span>Each practical sheet asks you to state an aim, make a prediction, name the independent, dependent and controlled variables, follow a method and complete a risk assessment.</span></span></div>'+
+    '<div class="feat"><span class="e" aria-hidden="true">📊</span><span><b>Communicating in science</b><span>You record results in a table, plot graphs where the practical has data, answer analysis questions and write a conclusion that answers the aim.</span></span></div>'+
+    '<div class="feat"><span class="e" aria-hidden="true">🤔</span><span><b>Understanding about science</b><span>Evaluation questions ask how to make results more reliable, why controls and fair tests matter, and what the limitations of a method or model are.</span></span></div>'+
+    '<div class="feat"><span class="e" aria-hidden="true">🌍</span><span><b>Science in society</b><span>The Revision notes plus sheets include real-world links that connect each chapter’s science to everyday life.</span></span></div>'+
+  '</div><p class="lvnote">There are '+L.length+' practical investigations, listed by strand. Every one opens and prints on its own.</p>';
   Object.keys(COL).forEach(function(s){
     var S=L.filter(function(c){return c.s===s});if(!S.length)return;
     h+='<div class="sec-t"><h3>'+SEMO[s]+' '+s+'</h3></div><div class="tiles">';
