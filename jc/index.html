@@ -3,160 +3,266 @@
 <head>
 <meta charset="utf-8">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%2316324F'/%3E%3Cpath d='M25 52V27c0-8.5 5.2-13.5 13-13.5' fill='none' stroke='%23FFD166' stroke-width='6.5' stroke-linecap='round'/%3E%3Cpath d='M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z' fill='%238CC152'/%3E%3Cpath d='M15 33.5h26' stroke='%234FC3C3' stroke-width='5.5' stroke-linecap='round'/%3E%3Ccircle cx='48' cy='33.5' r='3.8' fill='%23FFD166'/%3E%3C/svg%3E">
-<meta name="theme-color" content="#0f2038">
+<meta name="theme-color" content="#173a24">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FIOS Learning · Junior Cycle Science</title>
-<meta name="claude:search" content="FIOS Learning: a friendly study website for Junior Cycle Science students with a page for each of 37 chapters across Biological, Chemical, Physical and Earth and Space worlds. Each chapter groups printable PDFs (revision notes, keywords, Bronze Silver Gold worksheets, quizzes, puzzles, practicals) into learn, practise and test steps, plus a self-marking quiz and keyword flashcards. Colourful topic cards, search, progress ticks and dark mode. Also called a science revision hub or class resource library.">
+<meta name="description" content="Free Irish Junior Cycle Science revision: 37 chapters of revision notes, key words, Bronze, Silver and Gold worksheets, practical investigations, quizzes, flashcards and games.">
+<meta name="claude:search" content="FIOS Learning: a free study website for Irish Junior Cycle Science students with a page for each of 37 chapters across the Biological, Chemical, Physical and Earth and Space strands. Each chapter has printable revision notes, key words, Bronze Silver and Gold worksheets, practical investigations, quizzes and puzzles, plus a self-marking quiz, keyword flashcards and revision games. Progress ticks and dark mode.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* plan: navy hero with a flask, leaf and atom motif; four strand colours (green, orange, blue, teal); every chapter has an emoji and a Learn - Practise - Test path */
-:root{--bg:#f1f5fa;--surface:#fff;--ink:#14263f;--muted:#586a80;--line:#d9e1ec;--accent:#0b6e6e;--accent-ink:#fff;--head:#0f2038;--head-ink:#fff;--soft:#e7eef7;--font-d:'Sora',system-ui,sans-serif;--font-b:'Source Sans 3',system-ui,sans-serif;color-scheme:light}
-@media (prefers-color-scheme:dark){:root{--bg:#0d1522;--surface:#162238;--ink:#e8eef7;--muted:#a0b1c7;--line:#2a3a55;--accent:#4fc3c3;--accent-ink:#06222a;--head:#09111e;--head-ink:#e8eef7;--soft:#1b2a44;color-scheme:dark}}
+/* FIOS Junior Cycle Science. Brand: forest green and cream, with FIOS gold and the four strand colours. */
+:root{
+  --bg:#f7f5ee;--surface:#fff;--ink:#1d2a20;--muted:#5c6a5f;--line:#e3dfd2;--soft:#efece1;
+  --accent:#2e7d32;--accent-ink:#fff;--accent-soft:#e3efdf;--head:#173a24;--head-2:#1f4d2f;--head-ink:#fff;
+  --gold:#ffd166;--gold-ink:#3b2c00;
+  --bronze:#b8693a;--bronze-soft:#fbeadf;--silver:#6e7781;--silver-soft:#eef0f2;--goldl:#b98a00;--gold-soft:#fff4d1;
+  --sh-1:0 1px 2px rgba(29,42,32,.06),0 2px 8px rgba(29,42,32,.05);--sh-2:0 4px 10px rgba(29,42,32,.07),0 14px 30px rgba(29,42,32,.08);
+  --r:16px;--r-s:12px;
+  --font-d:'Sora',system-ui,sans-serif;--font-b:'Source Sans 3',system-ui,sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0f1611;--surface:#17211a;--ink:#e9efe7;--muted:#a6b4a8;--line:#2a372d;--soft:#1d2a20;
+  --accent:#8cc152;--accent-ink:#10200d;--accent-soft:#1f3320;--head:#0a120c;--head-2:#12261a;--head-ink:#e9efe7;
+  --bronze:#e0956a;--bronze-soft:#33241b;--silver:#b5bdc6;--silver-soft:#252b30;--goldl:#ffd166;--gold-soft:#332b12;
+  --sh-1:0 1px 2px rgba(0,0,0,.3);--sh-2:0 6px 20px rgba(0,0,0,.35);color-scheme:dark}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-b);font-size:17px;line-height:1.5}
-h1,h2,h3{font-family:var(--font-d);text-wrap:balance;margin:0;line-height:1.2}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-b);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--font-d);text-wrap:balance;margin:0;line-height:1.2;letter-spacing:-.01em}
 a{color:inherit}button{font-family:inherit}
-:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
-<style>.pgi{position:relative;overflow:hidden;width:100%;max-width:860px;aspect-ratio:827/1170;margin:0 auto 16px;background:#fff;border:1px solid var(--line);box-shadow:0 2px 10px rgba(0,0,0,.08)}.pgi img{position:absolute;left:0;width:100%;display:block}@media print{.nav,.wrap>p,.wrap>h2,footer{display:none!important}.pgi{margin:0;border:0;box-shadow:none;max-width:100%;break-after:page}}</style>
-<link rel="stylesheet" href="game.css">
-</head>
-<body>
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+@media (max-width:520px){.wrap{padding:0 14px}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 
-<style>
-.nav{position:sticky;top:0;z-index:20;background:var(--head);color:var(--head-ink);box-shadow:0 2px 12px rgba(0,0,0,.25)}
-.nav .wrap{display:flex;align-items:center;gap:6px 14px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
-.brand{font-family:var(--font-d);font-weight:800;text-decoration:none;display:flex;gap:8px;align-items:center;margin-right:auto;font-size:1.05rem}
-.nav a.back{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:6px 12px;border-radius:10px;text-decoration:none;font-weight:700;font-size:.92rem;white-space:nowrap;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28)}
-.nav a.back:hover{background:rgba(255,255,255,.22)}
-.nav a.l{text-decoration:none;padding:8px 12px;border-radius:8px;font-weight:600;font-size:.95rem;opacity:.9}
-.nav a.l:hover,.nav a.l.on{background:rgba(255,255,255,.14);opacity:1}
-.nav input{flex:1 1 100%;order:5;padding:10px 14px;border-radius:10px;border:0;font:inherit;background:#fff;color:#14263f;min-width:0}
-@media (min-width:760px){.nav input{flex:0 1 240px;order:0}}
-.hero{background:radial-gradient(1200px 400px at 85% -10%,#1d4e89 0%,transparent 60%),linear-gradient(135deg,#0f2038,#17406b);color:#fff;overflow:hidden}
-.hero .wrap{display:grid;gap:18px;grid-template-columns:1fr;align-items:center;padding-top:30px;padding-bottom:42px}
-@media (min-width:820px){.hero .wrap{grid-template-columns:1.2fr .8fr}}
-.hero h1{font-size:clamp(1.9rem,5vw,2.9rem);font-weight:800}
-.hero p{margin:12px 0 0;color:#cfdcef;font-size:1.1rem;max-width:52ch}
-.hero svg{width:100%;max-width:400px;justify-self:center}
-.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 20px;border-radius:12px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:1rem}
-.btn.p{background:#ffd166;color:#14263f}.btn.s{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.3)}
-.btn:hover{filter:brightness(1.08)}
-</style>
-<nav class="nav" aria-label="Main"><div class="wrap">
-  <a class="back" href="../" title="Back to the subject picker"><span aria-hidden="true">←</span> Back to subjects</a>
-  <a class="brand" href="#" aria-label="FIOS Learning, Junior Cycle Science home"><svg viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" style="flex:none"><rect width="64" height="64" rx="15" fill="#16324F" stroke="rgba(255,255,255,.25)" stroke-width="2"/><path d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/><path d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/><path d="M15 33.5h26" stroke="#4FC3C3" stroke-width="5.5" stroke-linecap="round"/><circle cx="48" cy="33.5" r="3.8" fill="#FFD166"/></svg><span style="white-space:nowrap"><span style="font-weight:800">fios</span> <span style="font-family:var(--font-b);font-weight:600;opacity:.8">learning</span></span><span style="font-family:var(--font-b);font-size:.8rem;font-weight:700;padding:2px 10px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);white-space:nowrap">Junior Cycle Science</span></a>
-  <a class="l" id="n-home" href="#">Chapters</a>
-  <a class="l" id="n-quiz" href="#quiz">Quizzes</a>
-  <a class="l" id="n-cards" href="#cards">Flashcards</a>
-  <a class="l" id="n-games" href="#games">Games</a>
-  <a class="l" id="n-course" href="#course">Whole course</a>
-  <a class="chip" id="chip" href="#me" title="Your level and streak">⭐ Lv 1</a>
-  <input id="q" type="search" placeholder="Search: osmosis, density, circuit..." aria-label="Search keywords and chapters" autocomplete="off">
-</div></nav>
-<header class="hero" id="hero"><div class="wrap">
-  <div>
-    <h1>Study Junior Cycle Science your way</h1>
-    <p>Notes, keywords, Bronze, Silver and Gold worksheets, practicals, puzzles and quizzes for 37 chapters. Pick a chapter and follow three steps: learn it, practise it, test yourself.</p>
-    <div class="cta"><a class="btn p" href="#quiz">🎯 Try a quiz</a><a class="btn p" href="#cards">🃏 Flashcards</a><a class="btn p" href="#games">🎮 Play games</a><a class="btn s" href="#course">📚 Whole course</a></div>
-  </div>
-  <svg viewBox="0 0 420 270" role="img" aria-label="Decorative drawing of a flask, a leaf and an atom">
-    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M170 40 H210 M180 40 V100 L130 200 Q122 220 142 222 H238 Q258 220 250 200 L200 100 V40" stroke="#cfeeee" stroke-width="4" fill="#7fd1d1" fill-opacity=".18"/>
-      <path d="M146 192 H234 L248 214 Q252 222 238 222 H142 Q128 222 132 214Z" fill="#ffd166" fill-opacity=".55" stroke="none"/>
-      <circle cx="176" cy="160" r="6" stroke="#fff" stroke-width="2" opacity=".8"/><circle cx="198" cy="140" r="4" stroke="#fff" stroke-width="2" opacity=".8"/><circle cx="210" cy="168" r="3" stroke="#fff" stroke-width="2" opacity=".8"/>
-      <g stroke="#fff" stroke-opacity=".8" stroke-width="2"><ellipse cx="330" cy="70" rx="40" ry="14"/><ellipse cx="330" cy="70" rx="40" ry="14" transform="rotate(60 330 70)"/><ellipse cx="330" cy="70" rx="40" ry="14" transform="rotate(120 330 70)"/></g>
-      <circle cx="330" cy="70" r="7" fill="#ff8fa3" stroke="none"/>
-      <path d="M300 230 C290 190 320 160 360 160 C370 200 340 232 300 230Z" fill="#8CC152" stroke="none"/><path d="M302 228 C320 205 340 188 356 168" stroke="#2f6b1a" stroke-width="3"/>
-      <path d="M60 80 l12 -18 l12 18 l-12 18z" stroke="#ffd166" stroke-width="3"/><path d="M40 150 q14 -26 28 0 t28 0" stroke="#7fd1d1" stroke-width="3"/>
-    </g>
-  </svg>
-</div></header>
-<main><div class="wrap" id="app"><p>Loading resources...</p></div></main>
-<div class="foot" style="text-align:center;color:var(--muted);font-size:.9rem;padding:10px 16px 40px">Print on A4. Resources follow the Junior Cycle Science specification. Printable answer keys are not on this site: answers appear after you finish a quiz.</div>
-<style>
-main{padding:22px 0 50px}
-.crumb{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 14px;color:var(--muted);font-size:.95rem}
-.crumb a{color:var(--accent);font-weight:700}
-.sec-t{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:30px 0 4px}
-.sec-t h2{font-size:1.25rem}
+/* ---------- top bar ---------- */
+.nav{position:sticky;top:0;z-index:30;background:var(--head);color:var(--head-ink);box-shadow:0 1px 0 rgba(255,255,255,.06),0 6px 18px rgba(0,0,0,.18)}
+.nav .bar{display:flex;align-items:center;gap:10px;min-height:64px}
+.nav a.back{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:6px 12px;border-radius:10px;text-decoration:none;font-weight:600;font-size:.92rem;white-space:nowrap;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18)}
+.nav a.back:hover{background:rgba(255,255,255,.16)}
+.brand{flex:none;font-family:var(--font-d);font-weight:800;text-decoration:none;display:flex;gap:10px;align-items:center;font-size:1.05rem}
+.brand .tag{font-family:var(--font-b);font-size:.78rem;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--gold);color:var(--gold-ink);white-space:nowrap}
+.links{display:flex;gap:2px;margin-left:auto}
+.links a{text-decoration:none;padding:9px 12px;border-radius:10px;font-weight:600;font-size:.95rem;color:rgba(255,255,255,.86);white-space:nowrap}
+.links a:hover{background:rgba(255,255,255,.1);color:#fff}
+.links a.on{background:rgba(255,255,255,.14);color:#fff;box-shadow:inset 0 -2px 0 var(--gold)}
+.nav .chip{text-decoration:none;font-weight:700;font-size:.88rem;background:rgba(255,209,102,.16);border:1px solid rgba(255,209,102,.4);color:#ffe7a8;padding:7px 12px;border-radius:99px;white-space:nowrap}
+.menu-b{display:none;align-items:center;justify-content:center;width:44px;height:44px;border-radius:10px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);color:#fff;cursor:pointer;font-size:1.3rem}
+.sbar{padding:0 0 12px}
+.search{position:relative}
+.search input{width:100%;padding:11px 14px 11px 42px;border-radius:12px;border:1px solid transparent;font:inherit;font-size:1rem;background:#fff;color:#1d2a20;min-width:0}
+.search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:#5c6a5f;pointer-events:none}
+.sbtn{display:none;align-items:center;justify-content:center;width:44px;height:44px;border-radius:10px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);color:#fff;cursor:pointer}
+.sbtn:hover,.sbtn[aria-expanded=true]{background:rgba(255,255,255,.18)}
+@media (min-width:1200px){.sbtn{display:inline-flex}.sbar{display:none}.nav.sopen .sbar{display:block}}
+@media (max-width:860px){
+  .menu-b{display:inline-flex}
+  .links{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;background:var(--head);padding:8px 14px 14px;gap:2px;border-top:1px solid rgba(255,255,255,.08);box-shadow:0 14px 24px rgba(0,0,0,.25)}
+  .links.open{display:flex}
+  .links a{padding:13px 12px;font-size:1.02rem}
+  .nav .chip{margin-left:auto}
+  .brand .bw{display:none}
+}
+@media (max-width:420px){.nav a.back .t{display:none}.brand .tag{font-size:.72rem;padding:3px 8px}}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 20px;border-radius:12px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:1rem;line-height:1.2;transition:transform .12s,box-shadow .12s,background .12s}
+.btn:hover{transform:translateY(-1px)}
+.btn.p{background:var(--gold);color:var(--gold-ink);box-shadow:0 2px 0 rgba(0,0,0,.12)}
+.btn.p:hover{background:#ffdb85}
+.btn.g{background:var(--accent);color:var(--accent-ink)}
+.btn.s{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.28)}
+.btn.s:hover{background:rgba(255,255,255,.18)}
+.btn.o{background:var(--surface);border:1.5px solid var(--line);color:var(--ink)}
+.btn.o:hover{border-color:var(--accent)}
+.btn.o.on{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
+.btn.q{background:var(--c,var(--accent));color:#fff}
+.btn.sm{min-height:40px;padding:8px 14px;font-size:.92rem;border-radius:10px}
+
+/* ---------- hero ---------- */
+.hero{position:relative;background:radial-gradient(900px 380px at 88% -20%,rgba(140,193,82,.32),transparent 60%),radial-gradient(700px 300px at -10% 120%,rgba(255,209,102,.16),transparent 60%),linear-gradient(160deg,var(--head) 0%,var(--head-2) 100%);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;gap:24px;grid-template-columns:1fr;align-items:center;padding-top:40px;padding-bottom:64px}
+@media (min-width:860px){.hero .wrap{grid-template-columns:1.25fr .75fr;padding-top:56px;padding-bottom:84px}}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:#cfe6b8}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--gold);border-radius:2px}
+.hero h1{font-size:clamp(2rem,5.4vw,3.3rem);font-weight:800;margin-top:12px;letter-spacing:-.02em}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p.lead{margin:16px 0 0;color:#dbe8d3;font-size:1.13rem;max-width:56ch}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.hero svg{width:100%;max-width:380px;justify-self:center}
+@media (max-width:859px){.hero svg{display:none}}
+@media (max-width:520px){.facts{grid-template-columns:1fr 1fr}}
+.facts{display:grid;grid-template-columns:repeat(4,max-content);gap:10px 28px;margin-top:28px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14)}
+.facts div{display:flex;flex-direction:column}
+.facts b{font-family:var(--font-d);font-size:1.45rem;font-weight:800;color:#fff;line-height:1.1}
+.facts span{font-size:.88rem;color:#c3d6b9}
+
+/* ---------- sections ---------- */
+main{padding:28px 0 56px}
+.sec{margin-top:44px}
+.sec:first-child{margin-top:0}
+.sec-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.sec-h h2{font-size:clamp(1.35rem,3vw,1.7rem);font-weight:800}
+.sec-h p{margin:6px 0 0;color:var(--muted);max-width:62ch}
+.kick{font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.crumb{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 16px;color:var(--muted);font-size:.95rem}
+.crumb a{color:var(--accent);font-weight:700;text-decoration:none}.crumb a:hover{text-decoration:underline}
+.sec-t{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:30px 0 8px}
+.sec-t h2{font-size:1.3rem}.sec-t h3{font-size:1.1rem}
 .sec-s{margin:0 0 12px;color:var(--muted)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:14px}
-.card{position:relative;display:flex;flex-direction:column;gap:6px;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;text-decoration:none;min-width:0;transition:transform .15s,box-shadow .15s;overflow:hidden}
-.card::before{content:"";position:absolute;left:0;top:0;right:0;height:5px;background:var(--c)}
-.card:hover{transform:translateY(-3px);box-shadow:0 8px 22px rgba(15,32,56,.14)}
-.card .em{font-size:2rem;line-height:1;margin-top:4px}
-.card .n{font-family:var(--font-d);font-size:.78rem;font-weight:700;color:var(--c);letter-spacing:.03em;text-transform:uppercase}
-.card .t{font-weight:700;font-size:1.05rem;line-height:1.25}
-.card .m{font-size:.88rem;color:var(--muted)}
-.badge{position:absolute;right:10px;top:14px;font-size:.78rem;font-weight:700;padding:3px 9px;border-radius:99px;background:var(--soft);color:var(--muted)}
-.badge.done{background:#1b8a3a;color:#fff}
-.quick{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:-26px;position:relative}
-.qt{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px;text-decoration:none;box-shadow:0 6px 18px rgba(15,32,56,.12)}
-.qt span.e{font-size:1.8rem}.qt b{display:block;line-height:1.2}.qt small{color:var(--muted)}
-.qt:hover{border-color:var(--accent)}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:6px}
-.stp{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px}
-.stp i{font-style:normal;display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-family:var(--font-d);font-weight:800;margin-bottom:6px}
-.stp b{display:block}.stp span{color:var(--muted);font-size:.95rem}
-.prog{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:22px}
-.prog .bar{height:10px;background:var(--line);border-radius:99px;overflow:hidden;margin-top:8px}
-.prog .bar i{display:block;height:100%;background:linear-gradient(90deg,#0b6e6e,#1b8a3a);border-radius:99px}
-.ban{border-radius:20px;color:#fff;padding:22px;background:linear-gradient(135deg,var(--c),#0f2038);display:flex;gap:16px;align-items:center}
-.ban .em{font-size:3.2rem;line-height:1}
-.ban h2{font-size:clamp(1.4rem,4vw,2rem);font-weight:800}
-.ban p{margin:6px 0 0;opacity:.88}
-@media (max-width:560px){.ban{flex-direction:column;align-items:flex-start;gap:8px}.ban .em{font-size:2.4rem}}
-.act{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 4px}
-.btn.q{background:var(--c);color:#fff}
-.btn.o{background:var(--surface);border:2px solid var(--line);color:var(--ink)}
-.btn.o.on{border-color:#1b8a3a;color:#1b8a3a}
-.stage{margin-top:22px}
-.stage h3{display:flex;gap:10px;align-items:center;font-size:1.15rem;margin-bottom:10px}
-.stage h3 i{font-style:normal;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--c);color:#fff;font-size:.9rem;font-weight:800}
-.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
-.tile{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none;min-width:0}
-.tile:hover{border-color:var(--c);box-shadow:0 4px 14px rgba(15,32,56,.1)}
-.tile .e{font-size:1.5rem;flex:none}.tile b{display:block;line-height:1.25;font-weight:700}.tile small{color:var(--muted)}
-.pn{display:flex;justify-content:space-between;gap:10px;margin-top:26px}
-.pn a{color:var(--accent);font-weight:700;text-decoration:none;display:inline-block;padding:10px 6px;min-height:44px}
-.note{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px;color:var(--muted);font-size:.95rem;margin-top:26px}
-.tbw{overflow-x:auto;margin:6px 0}
-.tb{border-collapse:collapse;font-size:.95rem;width:100%;background:var(--surface)}.tb td,.tb th{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}.tb th{background:var(--soft)}
-.cl{list-style:none;padding:0;margin:6px 0}.cl li{padding:6px 0;border-bottom:1px solid var(--line)}
+
+/* start row */
+.quick{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:-52px;position:relative;z-index:2}
+.qt{display:flex;gap:14px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px;text-decoration:none;box-shadow:var(--sh-2);transition:transform .12s,border-color .12s}
+.qt:hover{transform:translateY(-2px);border-color:var(--accent)}
+.qt .e{flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:12px;background:var(--accent-soft);font-size:1.5rem}
+.qt b{display:block;line-height:1.25;font-family:var(--font-d);font-size:1rem}.qt small{color:var(--muted);font-size:.9rem}
+
+/* what's inside */
+.inside{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.feat{display:flex;gap:14px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px;text-decoration:none;box-shadow:var(--sh-1)}
+a.feat:hover{border-color:var(--accent)}
+.feat .e{flex:none;font-size:1.5rem;line-height:1;margin-top:2px}
+.feat b{display:block;font-family:var(--font-d);font-size:.98rem;margin-bottom:2px}.feat span{color:var(--muted);font-size:.94rem;line-height:1.45}
+
+/* bronze silver gold */
+.lv3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.lvc{position:relative;display:flex;flex-direction:column;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px 18px 18px;box-shadow:var(--sh-1);text-decoration:none;overflow:hidden}
+.lvc::before{content:"";position:absolute;left:0;top:0;right:0;height:5px;background:var(--lc)}
+a.lvc:hover{border-color:var(--lc);box-shadow:var(--sh-2)}
+.lvc .medal{display:flex;align-items:center;gap:10px}
+.lvc .medal i{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--ls);color:var(--lc);font-style:normal;font-family:var(--font-d);font-weight:800;font-size:1rem;border:2px solid var(--lc)}
+.lvc .medal b{font-family:var(--font-d);font-size:1.1rem;color:var(--lc);letter-spacing:.02em}
+.lvc .medal small{display:block;font-weight:700;color:var(--ink);font-size:.95rem}
+.lvc ul{margin:4px 0 0;padding-left:18px;color:var(--muted);font-size:.95rem}
+.lvc ul li{margin:2px 0}
+.lvc .go{margin-top:auto;padding-top:8px;font-weight:700;color:var(--lc);font-size:.95rem}
+.lvc .pp{font-size:.85rem;color:var(--muted)}
+.bz{--lc:var(--bronze);--ls:var(--bronze-soft)}.sv{--lc:var(--silver);--ls:var(--silver-soft)}.gd{--lc:var(--goldl);--ls:var(--gold-soft)}
+.lvnote{margin:12px 0 0;color:var(--muted);font-size:.95rem}
+
+/* chapter browser */
+.filters{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 14px}
+.fchip{display:inline-flex;align-items:center;gap:6px;font:inherit;font-weight:700;font-size:.93rem;min-height:42px;padding:8px 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;text-decoration:none;white-space:nowrap}
+.fchip:hover{border-color:var(--fc,var(--accent))}
+.fchip.on{background:var(--fc,var(--accent));border-color:var(--fc,var(--accent));color:#fff}
+.fchip .ct{font-weight:600;opacity:.75;font-size:.85rem}
+.ffind{flex:1 1 220px;max-width:320px;margin-left:auto}
+.ffind input{width:100%;min-height:42px;padding:8px 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-size:.95rem}
+@media (max-width:640px){.filters{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;margin-right:-14px;scrollbar-width:none}.filters::-webkit-scrollbar{display:none}.ffind{display:none}}
+.strand-intro{margin:-4px 0 14px;color:var(--muted);font-size:.97rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+@media (max-width:520px){.grid{grid-template-columns:1fr;gap:10px}}
+.card{position:relative;display:flex;flex-direction:column;gap:6px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px 16px 14px;text-decoration:none;min-width:0;box-shadow:var(--sh-1);transition:transform .12s,box-shadow .12s,border-color .12s;overflow:hidden}
+.card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--c)}
+.card:hover{transform:translateY(-2px);box-shadow:var(--sh-2);border-color:color-mix(in srgb,var(--c) 45%,var(--line))}
+.card .top{display:flex;align-items:center;gap:12px}
+.card .em{flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:color-mix(in srgb,var(--c) 12%,var(--surface));font-size:1.45rem;line-height:1}
+.card .n{font-family:var(--font-d);font-size:.74rem;font-weight:700;color:var(--c);letter-spacing:.06em;text-transform:uppercase}
+.card .t{font-family:var(--font-d);font-weight:700;font-size:1.02rem;line-height:1.3;color:var(--ink)}
+.card .res{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.card .res span{font-size:.78rem;font-weight:600;padding:3px 8px;border-radius:99px;background:var(--soft);color:var(--muted);white-space:nowrap}
+.card .res span.lv{background:linear-gradient(90deg,var(--bronze-soft),var(--silver-soft),var(--gold-soft));color:var(--ink)}
+.badge{position:absolute;right:12px;top:12px;font-size:.76rem;font-weight:700;padding:3px 9px;border-radius:99px;background:var(--soft);color:var(--muted)}
+.badge.done{background:var(--accent);color:var(--accent-ink)}
+.empty{background:var(--surface);border:1px dashed var(--line);border-radius:var(--r);padding:18px;color:var(--muted)}
+.prog{display:flex;align-items:center;gap:16px;flex-wrap:wrap;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px 18px;margin:0 0 18px;box-shadow:var(--sh-1)}
+.prog b{font-family:var(--font-d);font-size:.98rem}
+.prog .bar{flex:1 1 200px;height:10px;background:var(--soft);border-radius:99px;overflow:hidden}
+.prog .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),#8cc152);border-radius:99px}
+
+/* teacher strip */
+.teach{display:flex;gap:18px;align-items:center;flex-wrap:wrap;background:linear-gradient(135deg,var(--accent-soft),var(--surface));border:1px solid var(--line);border-radius:var(--r);padding:20px 22px}
+.teach .e{font-size:2rem}.teach div{flex:1 1 300px}.teach b{font-family:var(--font-d);font-size:1.05rem;display:block}.teach span{color:var(--muted)}
+
+/* ---------- chapter page ---------- */
+.ban{position:relative;border-radius:20px;color:#fff;padding:24px;background:linear-gradient(135deg,var(--c) 0%,color-mix(in srgb,var(--c) 55%,#0d1f13) 100%);display:flex;gap:18px;align-items:center;overflow:hidden;box-shadow:var(--sh-2)}
+.ban::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:rgba(255,255,255,.08)}
+.ban .em{flex:none;display:grid;place-items:center;width:72px;height:72px;border-radius:18px;background:rgba(255,255,255,.16);font-size:2.4rem;line-height:1}
+.ban .k{opacity:.9;font-weight:700;font-size:.9rem;letter-spacing:.03em}
+.ban h2{font-size:clamp(1.5rem,4vw,2.1rem);font-weight:800;margin-top:4px}
+@media (min-width:1200px){.jump{position:sticky;top:64px}}
+@media (max-width:1199px){html{scroll-padding-top:136px}}
+@media (max-width:560px){.ban{flex-direction:column;align-items:flex-start;gap:10px;padding:20px}.ban .em{width:56px;height:56px;font-size:1.9rem}}
+.jump{z-index:10;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:14px -4px 0;padding:8px 4px;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px)}
+.jump::-webkit-scrollbar{display:none}
+.jump a{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:7px 13px;border-radius:99px;background:var(--surface);border:1px solid var(--line);text-decoration:none;font-weight:700;font-size:.9rem;white-space:nowrap}
+.jump a:hover{border-color:var(--c)}
+.jump a.do{background:var(--c);border-color:var(--c);color:#fff}
+.act{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 4px}
+.outc{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;box-shadow:var(--sh-1)}
+.cl{list-style:none;padding:0;margin:0}.cl li{position:relative;padding:7px 0 7px 28px;border-bottom:1px solid var(--line)}.cl li:last-child{border-bottom:0}
+.cl li::before{content:"";position:absolute;left:4px;top:13px;width:12px;height:12px;border-radius:4px;border:2px solid var(--c,var(--accent))}
+.stage{margin-top:30px}
+.stage h3{display:flex;gap:10px;align-items:center;font-size:1.2rem;margin-bottom:4px}
+.stage h3 i{font-style:normal;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--c);color:#fff;font-size:.9rem;font-weight:800}
+.stage .sd{margin:0 0 12px 42px;color:var(--muted);font-size:.95rem}
+@media (max-width:520px){.stage .sd{margin-left:0}}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.tile{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-s);padding:13px 14px;text-decoration:none;min-width:0;box-shadow:var(--sh-1);transition:border-color .12s,transform .12s}
+.tile:hover{border-color:var(--c);transform:translateY(-1px)}
+.tile .e{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:color-mix(in srgb,var(--c) 12%,var(--surface));font-size:1.3rem}
+.tile b{display:block;line-height:1.25;font-weight:700}.tile small{color:var(--muted);font-size:.88rem}
+.lv3.sm .lvc{padding:16px}
+.wsall{margin-top:10px}
+.tbw{overflow-x:auto;margin:6px 0;border:1px solid var(--line);border-radius:var(--r-s);box-shadow:var(--sh-1)}
+.tb{border-collapse:collapse;font-size:.96rem;width:100%;background:var(--surface)}.tb td,.tb th{border-bottom:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}.tb th{background:var(--soft);font-family:var(--font-d);font-size:.85rem;letter-spacing:.02em}.tb tr:last-child td{border-bottom:0}
+.tb td:first-child{white-space:nowrap}
+@media (max-width:600px){.tb td:first-child{white-space:normal}}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:32px}
+.pn a{display:flex;flex-direction:column;gap:2px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-s);padding:14px 16px;text-decoration:none;box-shadow:var(--sh-1);min-height:64px}
+.pn a:hover{border-color:var(--accent)}
+.pn small{color:var(--muted);font-weight:600;font-size:.85rem}.pn b{font-weight:700;line-height:1.3}
+.pn .nx{text-align:right}
+@media (max-width:520px){.pn{grid-template-columns:1fr}.pn .nx{text-align:left}}
+.note{background:var(--soft);border-radius:var(--r-s);padding:12px 16px;color:var(--muted);font-size:.93rem;margin-top:22px}
+
+/* ---------- viewer ---------- */
+.vtop{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.vtop h2{font-size:clamp(1.2rem,3vw,1.5rem)}
+.vtop .sub{color:var(--muted);margin-top:4px;font-size:.95rem}
+.vlv{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.vlv a{display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:8px 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--surface);text-decoration:none;font-weight:700;font-size:.93rem}
+.vlv a.on{background:var(--lc,var(--accent));border-color:var(--lc,var(--accent));color:#fff}
+.vlv a.bz:not(.on){color:var(--bronze)}.vlv a.sv:not(.on){color:var(--silver)}.vlv a.gd:not(.on){color:var(--goldl)}
+.vaim{display:flex;gap:12px;align-items:flex-start;background:var(--ls,var(--soft));border-left:5px solid var(--lc,var(--accent));border-radius:var(--r-s);padding:12px 16px;margin:0 0 16px;font-size:.96rem}
+.vaim b{font-family:var(--font-d)}
+.pgi{position:relative;overflow:hidden;width:100%;max-width:860px;aspect-ratio:827/1170;margin:0 auto 16px;background:#fff;border:1px solid var(--line);border-radius:6px;box-shadow:var(--sh-2)}
+.pgi img{position:absolute;left:0;width:100%;display:block}
+.vnav{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:860px;margin:18px auto 0}
+@media print{.nav,.vtop .btn,.vlv,.vaim,.vnav,.crumb,.foot,footer,.jump,#toasts{display:none!important}main{padding:0}.wrap{max-width:none;padding:0}.pgi{margin:0;border:0;border-radius:0;box-shadow:none;max-width:100%;break-after:page}}
+
+/* ---------- quiz, flashcards, search (shared with games) ---------- */
 .qwrap{max-width:720px;margin:0 auto}
 .qtop{display:flex;justify-content:space-between;align-items:center;font-size:.95rem;color:var(--muted);margin-bottom:8px;font-weight:600}
-.pbar{height:10px;background:var(--line);border-radius:99px;overflow:hidden;margin-bottom:18px}
+.pbar{height:10px;background:var(--soft);border-radius:99px;overflow:hidden;margin-bottom:18px}
 .pbar i{display:block;height:100%;background:var(--c);border-radius:99px;transition:width .3s}
-.qcard{background:var(--surface);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:18px;padding:22px;box-shadow:0 4px 16px rgba(15,32,56,.08)}
-.qcard h3{font-size:1.2rem;line-height:1.4;margin-bottom:16px}
-.opt{display:flex;gap:12px;align-items:center;width:100%;text-align:left;font:inherit;color:inherit;background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:13px 14px;margin-bottom:10px;cursor:pointer}
-.opt:hover:not(:disabled){border-color:var(--c);transform:translateX(2px)}
+.qcard{background:var(--surface);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:18px;padding:24px;box-shadow:var(--sh-2)}
+.qcard h3{font-size:1.2rem;line-height:1.45;margin-bottom:16px}
+.opt{display:flex;gap:12px;align-items:center;width:100%;text-align:left;font:inherit;color:inherit;background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:13px 14px;margin-bottom:10px;cursor:pointer;min-height:52px}
+.opt:hover:not(:disabled){border-color:var(--c)}
 .opt b{flex:none;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--surface);border:2px solid var(--line);font-family:var(--font-d);font-size:.85rem}
-.opt.ok{border-color:#1b8a3a;background:rgba(27,138,58,.16)}.opt.ok b{background:#1b8a3a;border-color:#1b8a3a;color:#fff}
-.opt.bad{border-color:#c0392b;background:rgba(192,57,43,.16)}.opt.bad b{background:#c0392b;border-color:#c0392b;color:#fff}
+.opt.ok{border-color:#1b8a3a;background:rgba(27,138,58,.14)}.opt.ok b{background:#1b8a3a;border-color:#1b8a3a;color:#fff}
+.opt.bad{border-color:#c0392b;background:rgba(192,57,43,.14)}.opt.bad b{background:#c0392b;border-color:#c0392b;color:#fff}
 .opt:disabled{cursor:default}
 .fb{border-radius:12px;padding:14px;margin:6px 0 14px;background:var(--bg);border-left:6px solid var(--c)}
 .fb.ok{border-color:#1b8a3a}.fb.bad{border-color:#c0392b}.fb strong{display:block;margin-bottom:4px;font-family:var(--font-d)}
-.qbtn{font:inherit;font-weight:700;padding:13px 24px;border-radius:12px;border:0;background:var(--accent);color:var(--accent-ink);cursor:pointer;margin:0 8px 8px 0}
+.qbtn{font:inherit;font-weight:700;min-height:48px;padding:12px 22px;border-radius:12px;border:0;background:var(--accent);color:var(--accent-ink);cursor:pointer;margin:0 8px 8px 0}
 .qbtn.alt{background:transparent;color:var(--ink);border:2px solid var(--line)}
 .qbtn.good{background:#1b8a3a;color:#fff}.qbtn.bad{background:#c0392b;color:#fff}
 .big{font-family:var(--font-d);font-size:2.8rem;font-weight:800;margin:6px 0}
 .rev{display:flex;gap:10px;padding:10px 0;border-top:1px solid var(--line);font-size:.97rem}
 .rev .d{flex:none;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:.75rem;font-weight:700}
 .rev .d.ok{background:#1b8a3a}.rev .d.bad{background:#c0392b}
-.fc{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;width:100%;min-height:240px;background:var(--surface);border:2px solid var(--c);border-radius:20px;padding:22px;text-align:center;cursor:pointer;color:var(--ink);font:inherit;box-shadow:0 8px 24px rgba(15,32,56,.12)}
+.fc{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;width:100%;min-height:260px;background:var(--surface);border:2px solid var(--c);border-radius:20px;padding:24px;text-align:center;cursor:pointer;color:var(--ink);font:inherit;box-shadow:var(--sh-2)}
 .fc.back{background:var(--soft)}.fc small{color:var(--muted)}
-.big2{font-family:var(--font-d);font-size:1.5rem;font-weight:800;line-height:1.3}
+.big2{font-family:var(--font-d);font-size:1.6rem;font-weight:800;line-height:1.3}
 .fcb{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}.fcb .qbtn{margin:0}
-.hint{color:var(--muted);font-size:.85rem;margin-top:4px}
+.hint{color:var(--muted);font-size:.88rem;margin-top:6px}
 .sres{display:grid;gap:8px}
-.sres a{display:block;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px;text-decoration:none}
+.sres a{display:block;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--c,var(--accent));border-radius:12px;padding:12px 16px;text-decoration:none;box-shadow:var(--sh-1)}
 .sres a:hover{border-color:var(--accent)}.sres small{color:var(--muted);display:block}
 mark{background:rgba(255,209,102,.5);color:inherit;border-radius:3px}
 .seg{display:flex;gap:8px;flex-wrap:wrap}
@@ -164,18 +270,85 @@ mark{background:rgba(255,209,102,.5);color:inherit;border-radius:3px}
 .chipl a{background:var(--soft);border-radius:99px;padding:6px 12px;text-decoration:none;font-size:.9rem;font-weight:700}
 .chipl a:hover{background:var(--accent);color:var(--accent-ink)}
 #toasts{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:80;display:flex;flex-direction:column;gap:8px;align-items:center;pointer-events:none}
-.toast{background:#14263f;color:#fff;padding:10px 16px;border-radius:99px;font-weight:700;box-shadow:0 6px 20px rgba(0,0,0,.35);font-size:.95rem}
+.toast{background:var(--head);color:#fff;padding:10px 16px;border-radius:99px;font-weight:700;box-shadow:0 6px 20px rgba(0,0,0,.35);font-size:.95rem}
+
+/* ---------- footer ---------- */
+footer{background:var(--head);color:#cfdcc8;margin-top:20px}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;padding-top:36px;padding-bottom:28px}
+footer h4{font-family:var(--font-d);color:#fff;font-size:.95rem;margin:0 0 10px}
+footer a{color:#e6f0df;text-decoration:none}footer a:hover{text-decoration:underline}
+footer ul{list-style:none;margin:0;padding:0}footer li{margin:6px 0}
+footer p{margin:0 0 8px;font-size:.94rem}
+footer .soon{display:inline-block;font-size:.75rem;font-weight:700;padding:2px 8px;border-radius:99px;background:var(--gold);color:var(--gold-ink);margin-left:6px;vertical-align:middle}
+footer .base{border-top:1px solid rgba(255,255,255,.1);padding:14px 20px 26px;text-align:center;font-size:.86rem;color:#a9bba1}
 </style>
+<link rel="stylesheet" href="game.css">
+</head>
+<body>
+<a class="sr" href="#app">Skip to content</a>
+<nav class="nav" aria-label="Main"><div class="wrap">
+  <div class="bar">
+    <a class="back" href="../" title="Back to all FIOS subjects"><span aria-hidden="true">←</span><span class="t">Subjects</span></a>
+    <a class="brand" href="#" aria-label="FIOS Learning, Junior Cycle Science home"><svg viewBox="0 0 64 64" width="32" height="32" aria-hidden="true" style="flex:none"><rect width="64" height="64" rx="15" fill="#16324F" stroke="rgba(255,255,255,.25)" stroke-width="2"/><path d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/><path d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/><path d="M15 33.5h26" stroke="#4FC3C3" stroke-width="5.5" stroke-linecap="round"/><circle cx="48" cy="33.5" r="3.8" fill="#FFD166"/></svg><span class="bw" style="white-space:nowrap"><span style="font-weight:800">fios</span> <span style="font-family:var(--font-b);font-weight:600;opacity:.8">learning</span></span><span class="tag">Junior Cycle Science</span></a>
+    <div class="links" id="links">
+      <a id="n-home" href="#chapters">Chapters</a>
+      <a id="n-quiz" href="#quiz">Quizzes</a>
+      <a id="n-cards" href="#cards">Flashcards</a>
+      <a id="n-games" href="#games">Games</a>
+      <a id="n-practicals" href="#practicals">Practicals</a>
+      <a id="n-course" href="#course">Whole course</a>
+    </div>
+    <button class="sbtn" id="sbtn" type="button" aria-expanded="false" aria-controls="sbar" aria-label="Search"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+    <a class="chip" id="chip" href="#me" title="Your level and streak">⭐ Lv 1</a>
+    <button class="menu-b" id="menu-b" type="button" aria-expanded="false" aria-controls="links" aria-label="Menu">☰</button>
+  </div>
+  <div class="sbar" id="sbar"><label class="search"><span class="sr">Search keywords and chapters</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input class="qin" id="q" type="search" placeholder="Search a topic or keyword: density, circuit, enzyme…" autocomplete="off"></label></div>
+</div></nav>
+<header class="hero" id="hero"><div class="wrap">
+  <div>
+    <span class="eyebrow">Free Irish Junior Cycle Science</span>
+    <h1>Junior Cycle Science, <em>made clear.</em></h1>
+    <p class="lead">Every chapter of the course in one place: revision notes, key words, Bronze, Silver and Gold worksheets, practical investigations, quizzes, flashcards and games. Pick a chapter and start in seconds.</p>
+    <div class="cta"><a class="btn p" href="#chapters">Start with a chapter →</a><a class="btn s" href="#quiz">🎯 Take a quiz</a><a class="btn s" href="#games">🎮 Play a game</a></div>
+    <div class="facts" id="facts"></div>
+  </div>
+  <svg viewBox="0 0 420 270" role="img" aria-label="Decorative drawing of a flask, a leaf and an atom">
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M170 40 H210 M180 40 V100 L130 200 Q122 220 142 222 H238 Q258 220 250 200 L200 100 V40" stroke="#e6f2da" stroke-width="4" fill="#cfe6b8" fill-opacity=".14"/>
+      <path d="M146 192 H234 L248 214 Q252 222 238 222 H142 Q128 222 132 214Z" fill="#ffd166" fill-opacity=".6" stroke="none"/>
+      <circle cx="176" cy="160" r="6" stroke="#fff" stroke-width="2" opacity=".8"/><circle cx="198" cy="140" r="4" stroke="#fff" stroke-width="2" opacity=".8"/><circle cx="210" cy="168" r="3" stroke="#fff" stroke-width="2" opacity=".8"/>
+      <g stroke="#fff" stroke-opacity=".75" stroke-width="2"><ellipse cx="330" cy="70" rx="40" ry="14"/><ellipse cx="330" cy="70" rx="40" ry="14" transform="rotate(60 330 70)"/><ellipse cx="330" cy="70" rx="40" ry="14" transform="rotate(120 330 70)"/></g>
+      <circle cx="330" cy="70" r="7" fill="#ffd166" stroke="none"/>
+      <path d="M300 230 C290 190 320 160 360 160 C370 200 340 232 300 230Z" fill="#8CC152" stroke="none"/><path d="M302 228 C320 205 340 188 356 168" stroke="#2f6b1a" stroke-width="3"/>
+      <path d="M60 80 l12 -18 l12 18 l-12 18z" stroke="#ffd166" stroke-width="3"/><path d="M40 150 q14 -26 28 0 t28 0" stroke="#cfe6b8" stroke-width="3"/>
+    </g>
+  </svg>
+</div></header>
+<main><div class="wrap" id="app"><p>Loading resources…</p></div></main>
+<footer><div class="wrap">
+  <div><h4>FIOS Learning</h4><p>Fios is the Irish word for knowledge. Free revision for Irish students, with no sign-up and no ads.</p><p><a href="../">← All FIOS subjects</a></p></div>
+  <div><h4>For students</h4><ul><li><a href="#chapters">All 37 chapters</a></li><li><a href="#levels">Bronze, Silver and Gold</a></li><li><a href="#practicals">Practical investigations</a></li><li><a href="#quiz">Quizzes</a> · <a href="#cards">Flashcards</a> · <a href="#games">Games</a></li></ul></div>
+  <div id="teachers"><h4>For teachers <span class="soon">Coming soon</span></h4><p>FIOS Teacher will offer classroom packs for teachers. Every resource for students on this site stays free.</p></div>
+</div><div class="base foot">Print on A4. Resources follow the Junior Cycle Science specification. Printable answer keys are not on this site: answers appear after you finish a quiz. Your progress is saved on this device only.</div></footer>
 <div id="toasts" aria-live="polite"></div>
 <script src="game.js"></script>
 <script>
 (function(){
 var COL={"Biological World":"#2e8b57","Chemical World":"#d9732b","Physical World":"#1d6fb0","Earth and Space":"#0b8a8a"};
 var SEMO={"Biological World":"🌱","Chemical World":"⚗️","Physical World":"⚡","Earth and Space":"🌍"};
+var SKEY={bio:"Biological World",chem:"Chemical World",phys:"Physical World",earth:"Earth and Space"};
 var ICON={notes:"📘",plus:"✨",kw:"🔤",ws:"📝",quiz:"🎯",puz:"🧩",prac:"🧪",vis:"🗺️"};
-var SUB={notes:"Learn it in plain English",plus:"Summary, real-world links, check-up",kw:"Definition, meaning, simple English",ws:"Bronze, Silver and Gold",quiz:"Starters, quick quiz, topic test, exit ticket",puz:"Crossword, word search, mixed-up words",prac:"Method, results table and graph",vis:"Concept map and compare tables"};
+var SUB={notes:"Learn it in plain English",plus:"Summary, real-world links, check-up",kw:"Definition, meaning, simple English",ws:"All three levels in one set",quiz:"Starters, quick quiz, topic test, exit ticket",puz:"Crossword, word search, mixed-up words",prac:"Aim, method, variables, results and conclusion",vis:"Concept map and compare tables"};
 var STEP={learn:["notes","plus","kw","vis"],practise:["ws","puz","prac"],test:["quiz"]};
-var D=null,CH={},app=document.getElementById("app"),hero=document.getElementById("hero");
+var ORDER=["notes","plus","kw","vis","ws","puz","prac","quiz"];
+/* Pages where Bronze, Silver and Gold start in each chapter's worksheet set, read from the sheets themselves: [bronze, silver, gold, total pages] */
+var LVP={"03":[2,5,8,9],"04":[2,4,6,7],"05":[2,4,6,7],"06":[2,4,6,6],"07":[2,4,6,6],"08":[2,4,6,6],"09":[2,4,6,6],"10":[2,4,6,6],"11":[2,4,6,6],"12":[2,4,5,5],"13":[2,4,6,6],"14":[2,4,6,6],"15":[2,4,6,6],"16":[2,4,6,6],"17":[2,4,6,6],"18":[2,4,6,6],"19":[2,4,6,6],"20":[2,4,6,6],"21":[2,4,6,6],"22":[2,3,5,5],"23":[2,4,6,6],"24":[2,4,6,6],"25":[2,3,5,5],"26":[2,4,6,6],"27":[2,4,6,6],"28":[2,3,5,5],"29":[2,4,6,6],"30":[2,4,6,6],"31":[2,4,6,6],"32":[2,4,6,6],"33":[2,4,6,6],"34":[2,4,6,6],"35":[2,4,6,6],"36":[2,4,5,5],"37":[2,4,6,6],"38":[2,4,6,6],"39":[2,4,6,6]};
+var LV={
+  b:{key:"b",cls:"bz",name:"Bronze",aim:"Build confidence",sheet:"Recall and recognise",pts:["Key word recall and definitions","Labelling and matching","Fill in the blanks, true or false","Straightforward questions"],who:"Start here to lock in the basics."},
+  s:{key:"s",cls:"sv",name:"Silver",aim:"Develop understanding",sheet:"Apply, explain and compare",pts:["Explain scientific ideas","Apply what you know","Interpret tables, data and diagrams","Exam-style questions"],who:"Move up once Bronze feels easy."},
+  g:{key:"g",cls:"gd",name:"Gold",aim:"Extend and challenge",sheet:"Reason, evaluate and plan",pts:["Higher-order thinking","Problem solving and evaluating claims","Planning investigations","Applying ideas to new situations"],who:"Stretch yourself for top marks."}
+};
+var D=null,CH={},app=document.getElementById("app"),hero=document.getElementById("hero"),FILT="all";
 function $(s){return document.querySelector(s)}
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function pad(n){return String(n).padStart(2,"0")}
@@ -183,66 +356,141 @@ function store(k,v){try{if(v===undefined)return JSON.parse(localStorage.getItem(
 function done(){return store("jc-done")||[]}
 function toast(t){var d=document.createElement("div");d.className="toast";d.textContent=t;$("#toasts").appendChild(d);setTimeout(function(){d.remove()},2600)}
 function shuf(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
-function pdf(n,k){return "#pdf-"+pad(n)+"-"+k}
-function setNav(id){["home","quiz","cards","games","course"].forEach(function(x){var e=document.getElementById("n-"+x);if(e)e.classList.toggle("on",x===id)})}
+function pdf(n,k,l){return "#pdf-"+pad(n)+"-"+k+(l?"-"+l:"")}
+function setNav(id){["home","quiz","cards","games","practicals","course"].forEach(function(x){var e=document.getElementById("n-"+x);if(e)e.classList.toggle("on",x===id)});closeMenu()}
+function closeMenu(){var l=$("#links"),b=$("#menu-b");if(l)l.classList.remove("open");if(b){b.setAttribute("aria-expanded","false");b.textContent="☰"}}
+function sum(f){return D.chapters.reduce(function(a,c){return a+f(c)},0)}
+function lvCard(L,href,extra,compact){return '<'+(href?'a href="'+href+'"':'div')+' class="lvc '+L.cls+'"><span class="medal"><i>'+L.name[0]+'</i><span><b>'+L.name.toUpperCase()+'</b><small>'+L.aim+'</small></span></span>'+(compact?'':'<ul>'+L.pts.map(function(p){return '<li>'+p+'</li>'}).join("")+'</ul>')+(extra||'')+'</'+(href?'a':'div')+'>'}
 
 /* ---------- home ---------- */
-function home(){
-  hero.style.display="";setNav("home");document.title="FIOS Learning · Junior Cycle Science";
-  var dn=done(),h='<div class="quick"><a class="qt" href="#quiz"><span class="e">🎯</span><span><b>Self-marking quizzes</b><small>Pick a chapter</small></span></a><a class="qt" href="#cards"><span class="e">🃏</span><span><b>Keyword flashcards</b><small>Flip and test yourself</small></span></a><a class="qt" href="#course"><span class="e">📚</span><span><b>Whole course</b><small>Every chapter in one list</small></span></a></div>';
-  h+='<div class="sec-t"><h2>How it works</h2></div><div class="steps"><div class="stp"><i>1</i><b>Learn it</b><span>Read the notes and learn the keywords.</span></div><div class="stp"><i>2</i><b>Practise it</b><span>Do the Bronze, Silver and Gold worksheets and practicals.</span></div><div class="stp"><i>3</i><b>Test yourself</b><span>Take the quiz, then tick the chapter off.</span></div></div>';
-  h+='<div class="prog"><b>Your progress: '+dn.length+' of '+D.chapters.length+' chapters finished</b><div class="bar"><i style="width:'+Math.round(100*dn.length/D.chapters.length)+'%"></i></div></div>';
-  Object.keys(COL).forEach(function(s){
-    var L=D.chapters.filter(function(c){return c.s===s});if(!L.length)return;
-    h+='<div class="sec-t"><h2>'+SEMO[s]+' '+s+'</h2><span class="sec-s">'+L.length+' chapters</span></div><div class="grid">';
+function home(scrollTo){
+  hero.style.display="";setNav(scrollTo==="chapters"?"home":"");document.title="FIOS Learning · Junior Cycle Science";
+  var nk=sum(function(c){return c.kw.length}),np=sum(function(c){return c.f.indexOf("prac")>=0?1:0}),nq=sum(function(c){return c.q.length});
+  $("#facts").innerHTML='<div><b>'+D.chapters.length+'</b><span>chapters</span></div><div><b>'+nk.toLocaleString()+'</b><span>key words</span></div><div><b>'+np+'</b><span>practical investigations</span></div><div><b>'+nq.toLocaleString()+'</b><span>quiz questions</span></div>';
+  var h='<div class="quick"><a class="qt" href="#chapters"><span class="e">📚</span><span><b>Pick a chapter</b><small>Notes, worksheets and more</small></span></a><a class="qt" href="#quiz"><span class="e">🎯</span><span><b>Self-marking quizzes</b><small>Ten questions, instant feedback</small></span></a><a class="qt" href="#cards"><span class="e">🃏</span><span><b>Keyword flashcards</b><small>Flip, test, repeat</small></span></a></div>';
+  h+='<section class="sec" aria-labelledby="h-in"><div class="sec-h"><div><div class="kick">What’s inside</div><h2 id="h-in">Everything you need for each chapter</h2><p>Every chapter follows the same three steps: learn it, practise it, then test yourself.</p></div></div><div class="inside">'+
+    feat("📘","Revision notes","The whole chapter in plain English, with exam focus tips.","#chapters")+
+    feat("🔤","Key words","Exam-ready definitions with a simple English memory hook.","#cards")+
+    feat("🥇","Bronze, Silver and Gold","Worksheets at three levels, from basics to challenge.","#levels")+
+    feat("🧪","Practical investigations","Aim, method, variables, results and conclusion.","#practicals")+
+    feat("🎯","Quizzes","Self-marking quizzes plus printable topic tests.","#quiz")+
+    feat("🃏","Flashcards","Every key word as a flip card.","#cards")+
+    feat("🎮","Revision games","Daily challenge, memory, speed rounds and more.","#games")+
+    feat("🧩","Puzzles","Crosswords, word searches and mixed-up words.","#course")+'</div></section>';
+  h+='<section class="sec" id="levels" aria-labelledby="h-lv"><div class="sec-h"><div><div class="kick">The FIOS worksheet system</div><h2 id="h-lv">Bronze, Silver and Gold</h2><p>Each chapter’s worksheets climb through three levels. Each level asks a different kind of thinking, not just more questions.</p></div></div><div class="lv3">'+
+    lvCard(LV.b,null,'<span class="pp">'+LV.b.who+'</span>')+lvCard(LV.s,null,'<span class="pp">'+LV.s.who+'</span>')+lvCard(LV.g,null,'<span class="pp">'+LV.g.who+'</span>')+
+    '</div><p class="lvnote">Open any chapter to start its Bronze, Silver or Gold worksheet. Each level opens and prints on its own.</p></section>';
+  h+='<section class="sec" id="chapters" aria-labelledby="h-ch"><div class="sec-h"><div><div class="kick">Browse the course</div><h2 id="h-ch">Choose a chapter</h2><p>Chapters are grouped by the strands of the Junior Cycle Science specification.</p></div></div><div id="prog"></div><div class="filters" role="group" aria-label="Filter chapters by strand">'+
+    '<button class="fchip" data-f="all" type="button">All <span class="ct">'+D.chapters.length+'</span></button>';
+  Object.keys(SKEY).forEach(function(k){var s=SKEY[k],L=D.chapters.filter(function(c){return c.s===s});if(L.length)h+='<button class="fchip" data-f="'+k+'" type="button" style="--fc:'+COL[s]+'">'+SEMO[s]+' '+s.replace(" World","")+' <span class="ct">'+L.length+'</span></button>'});
+  h+='<a class="fchip" href="#practicals" style="--fc:#5b6b2e">🔎 Nature of Science</a><label class="ffind"><span class="sr">Find a chapter</span><input id="ff" type="search" placeholder="Find a chapter…" autocomplete="off"></label></div><div id="cl"></div></section>';
+  h+='<section class="sec" aria-label="For teachers"><div class="teach"><span class="e" aria-hidden="true">👩‍🏫</span><div><b>Teaching Junior Cycle Science?</b><span>Every resource here is free to print and use in class. FIOS Teacher, with classroom packs, is coming soon.</span></div></div></section>';
+  app.innerHTML=h;
+  drawList();
+  app.querySelectorAll(".fchip[data-f]").forEach(function(b){b.onclick=function(){FILT=b.getAttribute("data-f");drawList()}});
+  $("#ff").addEventListener("input",drawList);
+  if(window.JCG)JCG.homeInject();
+  if(scrollTo){var el=document.getElementById(scrollTo);if(el)setTimeout(function(){el.scrollIntoView()},0)}else scroll(0,0);
+}
+function feat(e,t,s,href){return '<a class="feat" href="'+href+'"><span class="e" aria-hidden="true">'+e+'</span><span><b>'+t+'</b><span>'+s+'</span></span></a>'}
+function drawList(){
+  var dn=done(),q=(($("#ff")||{}).value||"").trim().toLowerCase(),h="";
+  $("#prog").innerHTML='<div class="prog"><b>Your progress: '+dn.length+' of '+D.chapters.length+' chapters finished</b><span class="bar"><i style="width:'+Math.round(100*dn.length/D.chapters.length)+'%"></i></span></div>';
+  app.querySelectorAll(".fchip[data-f]").forEach(function(b){var on=b.getAttribute("data-f")===FILT;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on)});
+  Object.keys(SKEY).forEach(function(k){
+    if(FILT!=="all"&&FILT!==k)return;
+    var s=SKEY[k],L=D.chapters.filter(function(c){return c.s===s&&(!q||c.t.toLowerCase().indexOf(q)>=0||String(c.n)===q)});if(!L.length)return;
+    h+='<div class="sec-t"><h3>'+SEMO[s]+' '+s+'</h3><span class="sec-s">'+L.length+' chapter'+(L.length>1?'s':'')+'</span></div><div class="grid">';
     L.forEach(function(c){h+=card(c,dn)});h+='</div>';
   });
-  app.innerHTML=h;if(window.JCG)JCG.homeInject();
+  $("#cl").innerHTML=h||'<p class="empty">No chapters match “'+esc(q)+'”. Try the search box at the top to look inside key words too.</p>';
 }
 function card(c,dn){
-  var d=dn.indexOf(c.n)>=0,b=store("jc-best-"+c.n);
-  return '<a class="card" style="--c:'+COL[c.s]+'" href="#ch'+pad(c.n)+'">'+(d?'<span class="badge done">✓ Done</span>':(b!=null?'<span class="badge">Best '+b+'/10</span>':''))+'<span class="em">'+c.e+'</span><span class="n">Chapter '+c.n+'</span><span class="t">'+esc(c.t)+'</span><span class="m">'+c.f.length+' resources'+(c.q.length?' · quiz · flashcards':'')+'</span></a>';
+  var d=dn.indexOf(c.n)>=0,b=store("jc-best-"+c.n),f=c.f,r=[];
+  if(f.indexOf("notes")>=0)r.push('<span>Notes</span>');
+  if(c.kw.length)r.push('<span>'+c.kw.length+' key words</span>');
+  if(f.indexOf("ws")>=0)r.push('<span class="lv">Bronze · Silver · Gold</span>');
+  if(f.indexOf("prac")>=0)r.push('<span>Practical</span>');
+  if(c.q.length)r.push('<span>Quiz</span>');
+  return '<a class="card" style="--c:'+COL[c.s]+'" href="#ch'+pad(c.n)+'">'+(d?'<span class="badge done">✓ Done</span>':(b!=null?'<span class="badge">Best '+b+'/10</span>':''))+'<span class="top"><span class="em" aria-hidden="true">'+c.e+'</span><span><span class="n">Chapter '+c.n+'</span><br><span class="t">'+esc(c.t)+'</span></span></span><span class="res">'+r.join("")+'</span></a>';
 }
 
 /* ---------- chapter ---------- */
 function chapter(n){
   var c=CH[n];if(!c)return home();
   hero.style.display="none";setNav("home");document.title=c.t+" · Junior Cycle Science";scrollTo(0,0);
-  var col=COL[c.s],dn=done().indexOf(n)>=0,h='<p class="crumb"><a href="#">All chapters</a> › <span>Chapter '+n+'</span></p>';
-  h+='<div class="ban" style="--c:'+col+'"><span class="em">'+c.e+'</span><div><div style="opacity:.85;font-weight:700">'+c.s+' · Chapter '+n+'</div><h2>'+esc(c.t)+'</h2></div></div>';
-  h+='<div class="act" style="--c:'+col+'">'+(c.q.length?'<a class="btn q" href="#quiz-'+pad(n)+'">🎯 Take the quiz</a><a class="btn q" href="#cards-'+pad(n)+'">🃏 Flashcards</a>':'')+'<button class="btn o'+(dn?' on':'')+'" id="dn" type="button">'+(dn?'✓ Chapter finished':'☐ Mark chapter as done')+'</button></div>';
-  if(c.lo.length){h+='<div class="sec-t"><h2>By the end I can…</h2></div><ul class="cl">'+c.lo.map(function(x){return "<li>"+esc(x)+"</li>"}).join("")+"</ul>"}
-  var names={learn:"Learn it",practise:"Practise it",test:"Test yourself"},i=0;
-  ["learn","practise","test"].forEach(function(st){
-    var fs=STEP[st].filter(function(k){return c.f.indexOf(k)>=0});
-    var extra=(st==="test"&&c.q.length);
-    if(!fs.length&&!extra)return;i++;
-    h+='<div class="stage" style="--c:'+col+'"><h3><i>'+i+'</i>'+names[st]+'</h3><div class="tiles">';
-    fs.forEach(function(k){h+='<a class="tile" href="'+pdf(n,k)+'"><span class="e">'+ICON[k]+'</span><span><b>'+D.kinds[k]+'</b><small>'+SUB[k]+' · Printable</small></span></a>'});
-    if(extra)h+='<a class="tile" href="#quiz-'+pad(n)+'"><span class="e">✅</span><span><b>Self-marking quiz</b><small>10 random questions</small></span></a><a class="tile" href="#cards-'+pad(n)+'"><span class="e">🃏</span><span><b>Keyword flashcards</b><small>'+c.kw.length+' cards</small></span></a>';
+  var col=COL[c.s],dn=done().indexOf(n)>=0,has=function(k){return c.f.indexOf(k)>=0};
+  var h='<div style="--c:'+col+'"><p class="crumb"><a href="#chapters">All chapters</a> › <span>'+c.s+'</span> › <span>Chapter '+n+'</span></p>';
+  h+='<div class="ban"><span class="em" aria-hidden="true">'+c.e+'</span><div><div class="k">'+SEMO[c.s]+' '+c.s+' · Chapter '+n+'</div><h2>'+esc(c.t)+'</h2></div></div>';
+  var J=[];
+  if(has("notes"))J.push('<a href="'+pdf(n,"notes")+'">📘 Notes</a>');
+  if(c.kw.length)J.push('<a href="#kw">🔤 Key words</a>');
+  if(has("ws"))J.push('<a href="#ws">📝 Worksheets</a>');
+  if(has("prac"))J.push('<a href="'+pdf(n,"prac")+'">🧪 Practical</a>');
+  if(c.q.length)J.push('<a class="do" href="#quiz-'+pad(n)+'">🎯 Quiz</a>','<a href="#cards-'+pad(n)+'">🃏 Flashcards</a>');
+  J.push('<a href="#games">🎮 Games</a>');
+  h+='<nav class="jump" aria-label="Jump to a resource in this chapter">'+J.join("")+'</nav>';
+  h+='<div class="act"><button class="btn o'+(dn?' on':'')+'" id="dn" type="button">'+(dn?'✓ Chapter finished':'☐ Mark chapter as done')+'</button></div>';
+  if(c.lo.length){h+='<div class="sec-t"><h2>By the end of this chapter I can…</h2></div><div class="outc"><ul class="cl">'+c.lo.map(function(x){return "<li>"+esc(x)+"</li>"}).join("")+"</ul></div>"}
+  var i=0;
+  /* learn */
+  var fl=STEP.learn.filter(has);
+  if(fl.length){i++;h+='<div class="stage"><h3><i>'+i+'</i>Learn it</h3><p class="sd">Read the notes, then learn the key words.</p><div class="tiles">'+fl.map(tile.bind(null,n)).join("")+'</div></div>'}
+  /* practise */
+  if(has("ws")||has("puz")||has("prac")){
+    i++;h+='<div class="stage" id="ws"><h3><i>'+i+'</i>Practise it</h3><p class="sd">Work up through Bronze, Silver and Gold, then do the practical.</p>';
+    if(has("ws")&&LVP[pad(n)]){
+      var P=LVP[pad(n)],cnt=function(a,b){var k=b-a;return k+" page"+(k>1?"s":"")};
+      h+='<p class="sd" style="margin-top:-4px"><a href="#levels">What do the levels mean?</a></p>';
+      h+='<div class="lv3 sm">'+lvCard(LV.b,pdf(n,"ws","b"),'<span class="pp">'+cnt(P[0],P[1])+' · '+LV.b.sheet+'</span><span class="go">Start Bronze →</span>',1)+lvCard(LV.s,pdf(n,"ws","s"),'<span class="pp">'+cnt(P[1],P[2])+' · '+LV.s.sheet+'</span><span class="go">Start Silver →</span>',1)+lvCard(LV.g,pdf(n,"ws","g"),'<span class="pp">'+cnt(P[2],P[3]+1)+' · '+LV.g.sheet+'</span><span class="go">Start Gold →</span>',1)+'</div>';
+    }
+    var fp=STEP.practise.filter(has);
+    h+='<div class="tiles wsall">'+fp.map(tile.bind(null,n)).join("")+'</div></div>';
+  }
+  /* test */
+  if(has("quiz")||c.q.length){
+    i++;h+='<div class="stage"><h3><i>'+i+'</i>Test yourself</h3><p class="sd">Take the quiz, then tick the chapter off.</p><div class="tiles">';
+    if(c.q.length)h+='<a class="tile" href="#quiz-'+pad(n)+'"><span class="e">✅</span><span><b>Self-marking quiz</b><small>10 random questions</small></span></a><a class="tile" href="#cards-'+pad(n)+'"><span class="e">🃏</span><span><b>Keyword flashcards</b><small>'+c.kw.length+' cards</small></span></a>';
+    if(has("quiz"))h+=tile(n,"quiz");
     h+='</div></div>';
-  });
+  }
   if(c.kw.length){
-    h+='<div class="sec-t"><h2>Keywords</h2></div><div class="tbw"><table class="tb"><tr><th>Keyword</th><th>Definition</th><th>In simple English</th></tr>'+c.kw.map(function(k){return '<tr><td><b>'+esc(k[0])+'</b></td><td>'+esc(k[1])+'</td><td>'+esc(k[2])+'</td></tr>'}).join("")+'</table></div>';
+    h+='<div class="sec-t" id="kw"><h2>Key words</h2>'+(c.q.length?'<a class="btn sm o" href="#cards-'+pad(n)+'">🃏 Practise as flashcards</a>':'')+'</div><div class="tbw"><table class="tb"><tr><th>Key word</th><th>Definition</th><th>In simple English</th></tr>'+c.kw.map(function(k){return '<tr><td><b>'+esc(k[0])+'</b></td><td>'+esc(k[1])+'</td><td>'+esc(k[2])+'</td></tr>'}).join("")+'</table></div>';
   }
   if(c.cf.length){
     h+='<div class="sec-t"><h2>Often mixed up</h2></div><div class="tbw"><table class="tb"><tr><th>Pair</th><th>The difference</th><th>Memory hook</th></tr>'+c.cf.map(function(k){return '<tr><td><b>'+esc(k[0])+'</b></td><td>'+esc(k[1])+'</td><td>'+esc(k[2])+'</td></tr>'}).join("")+'</table></div>';
   }
   var ix=D.chapters.indexOf(c),p=D.chapters[ix-1],nx=D.chapters[ix+1];
-  h+='<div class="pn"><span>'+(p?'<a href="#ch'+pad(p.n)+'">← Ch '+p.n+': '+esc(p.t)+'</a>':'')+'</span><span style="text-align:right">'+(nx?'<a href="#ch'+pad(nx.n)+'">Ch '+nx.n+': '+esc(nx.t)+' →</a>':'')+'</span></div>';
-  h+='<p class="note">Printable PDFs open in a new view. Use your browser’s back button to return to this page.</p>';
+  h+='<nav class="pn" aria-label="Other chapters">'+(p?'<a href="#ch'+pad(p.n)+'"><small>← Previous chapter</small><b>'+p.n+'. '+esc(p.t)+'</b></a>':'<span></span>')+(nx?'<a class="nx" href="#ch'+pad(nx.n)+'"><small>Next chapter →</small><b>'+nx.n+'. '+esc(nx.t)+'</b></a>':'<span></span>')+'</nav>';
+  h+='<p class="note">Printables open on this site. Use “Back to chapter” or your browser’s back button to return here.</p></div>';
   app.innerHTML=h;
   $("#dn").onclick=function(){var d=done(),i=d.indexOf(n);if(i>=0)d.splice(i,1);else{d.push(n);toast("Chapter "+n+" finished! 🎉");if(window.JCG)JCG.chapterDone(n)}store("jc-done",d);chapter(n)};
+  app.querySelectorAll('.jump a[href="#kw"],.jump a[href="#ws"]').forEach(function(a){a.onclick=function(e){e.preventDefault();var t=document.getElementById(a.getAttribute("href").slice(1));if(t)t.scrollIntoView()}});
 }
+function tile(n,k){return '<a class="tile" href="'+pdf(n,k)+'"><span class="e">'+ICON[k]+'</span><span><b>'+D.kinds[k]+'</b><small>'+SUB[k]+' · Printable</small></span></a>'}
 
 /* ---------- pickers ---------- */
 function picker(kind){
-  hero.style.display="none";setNav(kind);scrollTo(0,0);
-  var h='<p class="crumb"><a href="#">All chapters</a> › <span>'+(kind==="quiz"?"Quizzes":"Flashcards")+'</span></p><div class="sec-t"><h2>'+(kind==="quiz"?"🎯 Choose a quiz":"🃏 Choose a flashcard set")+'</h2></div><p class="sec-s">'+(kind==="quiz"?"Ten random questions from the chapter. Your best score is saved on this device.":"Flip through the keywords and sort them into know it and again.")+'</p>';
+  hero.style.display="none";setNav(kind);scrollTo(0,0);document.title=(kind==="quiz"?"Quizzes":"Flashcards")+" · Junior Cycle Science";
+  var h='<p class="crumb"><a href="#chapters">All chapters</a> › <span>'+(kind==="quiz"?"Quizzes":"Flashcards")+'</span></p><div class="sec-h"><div><h2>'+(kind==="quiz"?"🎯 Choose a quiz":"🃏 Choose a flashcard set")+'</h2><p>'+(kind==="quiz"?"Ten random questions from the chapter, marked as you go. Your best score is saved on this device.":"Flip through the key words and sort them into “got it” and “again”.")+'</p></div></div>';
   Object.keys(COL).forEach(function(s){
     var L=D.chapters.filter(function(c){return c.s===s&&c.q.length});if(!L.length)return;
     h+='<div class="sec-t"><h3>'+SEMO[s]+' '+s+'</h3></div><div class="grid">';
-    L.forEach(function(c){var b=store("jc-best-"+c.n);h+='<a class="card" style="--c:'+COL[c.s]+'" href="#'+kind+'-'+pad(c.n)+'">'+(kind==="quiz"&&b!=null?'<span class="badge">Best '+b+'/10</span>':'')+'<span class="em">'+c.e+'</span><span class="n">Chapter '+c.n+'</span><span class="t">'+esc(c.t)+'</span></a>'});
+    L.forEach(function(c){var b=store("jc-best-"+c.n);h+='<a class="card" style="--c:'+COL[c.s]+'" href="#'+kind+'-'+pad(c.n)+'">'+(kind==="quiz"&&b!=null?'<span class="badge">Best '+b+'/10</span>':'')+'<span class="top"><span class="em" aria-hidden="true">'+c.e+'</span><span><span class="n">Chapter '+c.n+'</span><br><span class="t">'+esc(c.t)+'</span></span></span><span class="res"><span>'+(kind==="quiz"?c.q.length+" questions":c.kw.length+" cards")+'</span></span></a>'});
+    h+='</div>';
+  });
+  app.innerHTML=h;
+}
+
+/* ---------- practicals (Nature of Science) ---------- */
+function practicals(){
+  hero.style.display="none";setNav("practicals");scrollTo(0,0);document.title="Practical investigations · Junior Cycle Science";
+  var L=D.chapters.filter(function(c){return c.f.indexOf("prac")>=0});
+  var h='<p class="crumb"><a href="#chapters">All chapters</a> › <span>Practical investigations</span></p><div class="sec-h"><div><div class="kick">🔎 Nature of Science</div><h2>Practical investigations</h2><p>Nature of Science runs through the whole course. Every practical sheet takes you through an investigation: aim, prediction, equipment and safety, method, variables, results, analysis, conclusion and evaluation. There are '+L.length+' practicals in total.</p></div></div>';
+  Object.keys(COL).forEach(function(s){
+    var S=L.filter(function(c){return c.s===s});if(!S.length)return;
+    h+='<div class="sec-t"><h3>'+SEMO[s]+' '+s+'</h3></div><div class="tiles">';
+    S.forEach(function(c){h+='<a class="tile" style="--c:'+COL[s]+'" href="'+pdf(c.n,"prac")+'"><span class="e">🧪</span><span><b>Chapter '+c.n+': '+esc(c.t)+'</b><small>Practical investigation · Printable</small></span></a>'});
     h+='</div>';
   });
   app.innerHTML=h;
@@ -255,7 +503,7 @@ function quiz(n){
   var qs=shuf(c.q).slice(0,10),i=0,score=0,miss=[],col=COL[c.s];
   function show(){
     var q=qs[i],order=q.o.length===2?[0,1]:shuf([0,1,2,3].slice(0,q.o.length));
-    app.innerHTML='<div class="qwrap" style="--c:'+col+'"><p class="crumb"><a href="#ch'+pad(n)+'">← Chapter '+n+'</a> › <span>Quiz</span></p><div class="qtop"><span>Question '+(i+1)+' of '+qs.length+'</span><span>Score '+score+'</span></div><div class="pbar"><i style="width:'+(100*i/qs.length)+'%"></i></div><div class="qcard"><h3>'+esc(q.q)+'</h3><div id="o"></div><div id="f"></div></div></div>';
+    app.innerHTML='<div class="qwrap" style="--c:'+col+'"><p class="crumb"><a href="#ch'+pad(n)+'">← Chapter '+n+': '+esc(c.t)+'</a> › <span>Quiz</span></p><div class="qtop"><span>Question '+(i+1)+' of '+qs.length+'</span><span>Score '+score+'</span></div><div class="pbar"><i style="width:'+(100*i/qs.length)+'%"></i></div><div class="qcard"><h3>'+esc(q.q)+'</h3><div id="o"></div><div id="f"></div></div></div>';
     var o=$("#o");
     order.forEach(function(k,pos){
       var b=document.createElement("button");b.className="opt";b.type="button";b.innerHTML='<b>'+(q.o.length===2?(pos?"✗":"✓"):"ABCD"[pos])+'</b><span>'+esc(q.o[k])+'</span>';
@@ -271,7 +519,7 @@ function quiz(n){
   function end(){
     var best=store("jc-best-"+n);if(best==null||score>best)store("jc-best-"+n,score);if(window.JCG)JCG.quizDone(score,qs.length);
     var msg=score>=9?"Brilliant! 🌟":score>=7?"Great work! 💪":score>=5?"Getting there. Check the notes and try again.":"Have another look at the notes, then try again.";
-    var h='<div class="qwrap" style="--c:'+col+'"><div class="qcard" style="text-align:center"><div>Quiz finished</div><div class="big">'+score+' / '+qs.length+'</div><p>'+msg+'</p><a class="qbtn" href="#quiz-'+pad(n)+'" id="again">Try again</a><a class="qbtn alt" href="#ch'+pad(n)+'" style="text-decoration:none;display:inline-block">Back to chapter</a></div>';
+    var h='<div class="qwrap" style="--c:'+col+'"><div class="qcard" style="text-align:center"><div>Quiz finished</div><div class="big">'+score+' / '+qs.length+'</div><p>'+msg+'</p><a class="qbtn" href="#quiz-'+pad(n)+'" id="again">Try again</a><a class="qbtn alt" href="#cards-'+pad(n)+'" style="text-decoration:none;display:inline-block">Flashcards</a><a class="qbtn alt" href="#ch'+pad(n)+'" style="text-decoration:none;display:inline-block">Back to chapter</a></div>';
     if(miss.length){h+='<div class="sec-t"><h3>Review these</h3></div><div class="qcard">'+miss.map(function(q){return '<div class="rev"><span class="d bad">✗</span><span><b>'+esc(q.q)+'</b><br>Answer: '+esc(q.o[q.a])+'</span></div>'}).join("")+'</div>'}
     app.innerHTML=h+'</div>';
     $("#again").onclick=function(e){e.preventDefault();quiz(n)};
@@ -286,12 +534,12 @@ function cards(n){
   var deck=shuf(c.kw),i=0,flip=false,know=0,col=COL[c.s],again=[];
   function show(){
     if(i>=deck.length){if(window.JCG&&!deck._x){deck._x=1;JCG.flash(know,c.kw.length)}
-      app.innerHTML='<div class="qwrap" style="--c:'+col+'"><div class="qcard" style="text-align:center"><div class="big">'+know+' / '+c.kw.length+'</div><p>cards you knew first time.</p>'+(again.length?'<button class="qbtn" id="re" type="button">Practise the '+again.length+' tricky ones</button>':'')+'<a class="qbtn alt" href="#cards-'+pad(n)+'" id="all" style="text-decoration:none;display:inline-block">Restart</a><a class="qbtn alt" href="#ch'+pad(n)+'" style="text-decoration:none;display:inline-block">Back to chapter</a></div></div>';
+      app.innerHTML='<div class="qwrap" style="--c:'+col+'"><div class="qcard" style="text-align:center"><div class="big">'+know+' / '+c.kw.length+'</div><p>cards you knew first time.</p>'+(again.length?'<button class="qbtn" id="re" type="button">Practise the '+again.length+' tricky ones</button>':'')+'<a class="qbtn alt" href="#cards-'+pad(n)+'" id="all" style="text-decoration:none;display:inline-block">Restart</a><a class="qbtn alt" href="#quiz-'+pad(n)+'" style="text-decoration:none;display:inline-block">Take the quiz</a><a class="qbtn alt" href="#ch'+pad(n)+'" style="text-decoration:none;display:inline-block">Back to chapter</a></div></div>';
       if(again.length)$("#re").onclick=function(){deck=shuf(again);again=[];i=0;flip=false;show()};
       $("#all").onclick=function(e){e.preventDefault();cards(n)};return;
     }
     var k=deck[i];
-    app.innerHTML='<div class="qwrap" style="--c:'+col+'"><p class="crumb"><a href="#ch'+pad(n)+'">← Chapter '+n+'</a> › <span>Flashcards</span></p><div class="qtop"><span>Card '+(i+1)+' of '+deck.length+'</span><span>Tap the card to flip</span></div><div class="pbar"><i style="width:'+(100*i/deck.length)+'%"></i></div><button class="fc'+(flip?' back':'')+'" id="fc" type="button">'+(flip?'<small>Definition</small><div>'+esc(k[1])+'</div><small>In simple English</small><em>'+esc(k[2])+'</em>':'<small>Keyword</small><div class="big2">'+esc(k[0])+'</div>')+'</button>'+(flip?'<div class="fcb"><button class="qbtn bad" id="ag" type="button">Again</button><button class="qbtn good" id="kn" type="button">Got it</button></div>':'<p class="hint">Say the meaning out loud, then flip.</p>')+'</div>';
+    app.innerHTML='<div class="qwrap" style="--c:'+col+'"><p class="crumb"><a href="#ch'+pad(n)+'">← Chapter '+n+': '+esc(c.t)+'</a> › <span>Flashcards</span></p><div class="qtop"><span>Card '+(i+1)+' of '+deck.length+'</span><span>Tap the card to flip</span></div><div class="pbar"><i style="width:'+(100*i/deck.length)+'%"></i></div><button class="fc'+(flip?' back':'')+'" id="fc" type="button">'+(flip?'<small>Definition</small><div>'+esc(k[1])+'</div><small>In simple English</small><em>'+esc(k[2])+'</em>':'<small>Key word</small><div class="big2">'+esc(k[0])+'</div>')+'</button>'+(flip?'<div class="fcb"><button class="qbtn bad" id="ag" type="button">Again</button><button class="qbtn good" id="kn" type="button">Got it</button></div>':'<p class="hint">Say the meaning out loud, then flip.</p>')+'</div>';
     $("#fc").onclick=function(){flip=!flip;show()};
     if(flip){$("#ag").onclick=function(){again.push(k);i++;flip=false;show()};$("#kn").onclick=function(){know++;i++;flip=false;show()}}
   }
@@ -301,14 +549,14 @@ function cards(n){
 /* ---------- course ---------- */
 function course(){
   hero.style.display="none";setNav("course");scrollTo(0,0);document.title="Whole course · Junior Cycle Science";
-  var dn=done(),h='<p class="crumb"><a href="#">All chapters</a> › <span>Whole course</span></p><div class="sec-t"><h2>📚 The whole course</h2></div><p class="sec-s">All 37 chapters grouped by strand, with the resources for each. Tick chapters off as you finish them.</p>';
+  var dn=done(),h='<p class="crumb"><a href="#chapters">All chapters</a> › <span>Whole course</span></p><div class="sec-h"><div><h2>📚 The whole course</h2><p>All '+D.chapters.length+' chapters grouped by strand, with every resource for each. Tick chapters off as you finish them.</p></div></div>';
   Object.keys(COL).forEach(function(s){
     var L=D.chapters.filter(function(c){return c.s===s});
     h+='<div class="sec-t"><h3>'+SEMO[s]+' '+s+'</h3></div><div class="tbw"><table class="tb"><tr><th>Chapter</th><th>Resources</th><th>Done</th></tr>';
     L.forEach(function(c){h+='<tr><td><a href="#ch'+pad(c.n)+'"><b>'+c.n+'. '+esc(c.t)+'</b></a></td><td><div class="chipl" style="margin:0">'+c.f.map(function(k){return '<a href="'+pdf(c.n,k)+'">'+ICON[k]+' '+D.kinds[k].split(" (")[0]+'</a>'}).join("")+(c.q.length?'<a href="#quiz-'+pad(c.n)+'">✅ Quiz</a>':'')+'</div></td><td>'+(dn.indexOf(c.n)>=0?"✓":"")+'</td></tr>'});
     h+='</table></div>';
   });
-  h+='<div class="sec-t"><h2>Study tips</h2></div><ul class="cl"><li><b>Little and often.</b> Ten minutes of flashcards beats one long session.</li><li><b>Test before you reread.</b> Try the quiz first, then use the notes on what you missed.</li><li><b>Bronze, Silver, Gold.</b> Start at Bronze to build confidence, then climb.</li><li><b>Practicals matter.</b> Know the method, the variables and how to write a conclusion.</li></ul>';
+  h+='<div class="sec-t"><h2>Study tips</h2></div><div class="outc"><ul class="cl"><li><b>Little and often.</b> Ten minutes of flashcards beats one long session.</li><li><b>Test before you reread.</b> Try the quiz first, then use the notes on what you missed.</li><li><b>Bronze, Silver, Gold.</b> Start at Bronze to build confidence, then climb.</li><li><b>Practicals matter.</b> Know the method, the variables and how to write a conclusion.</li></ul></div>';
   app.innerHTML=h;
 }
 
@@ -318,32 +566,55 @@ function search(raw){
   hero.style.display="none";setNav("");
   var out=[];
   D.chapters.forEach(function(c){
-    var ct=c.t.toLowerCase();
-    if(w.every(function(x){return ct.indexOf(x)>=0}))out.push([9,'<a href="#ch'+pad(c.n)+'"><b>'+c.e+' Chapter '+c.n+': '+esc(c.t)+'</b><small>'+c.s+'</small></a>']);
+    var ct=c.t.toLowerCase(),st=' style="--c:'+COL[c.s]+'"';
+    if(w.every(function(x){return ct.indexOf(x)>=0}))out.push([9,'<a'+st+' href="#ch'+pad(c.n)+'"><b>'+c.e+' Chapter '+c.n+': '+esc(c.t)+'</b><small>'+c.s+'</small></a>']);
     c.kw.forEach(function(k){
       var t=k[0].toLowerCase(),d=(k[1]+" "+k[2]).toLowerCase(),sc=0,ok=true;
       w.forEach(function(x){if(t.indexOf(x)>=0)sc+=4;else if(d.indexOf(x)>=0)sc+=1;else ok=false});
-      if(ok)out.push([sc,'<a href="#ch'+pad(c.n)+'"><b>'+esc(k[0])+'</b><small>'+esc(k[1])+' · Chapter '+c.n+': '+esc(c.t)+'</small></a>']);
+      if(ok)out.push([sc,'<a'+st+' href="#ch'+pad(c.n)+'"><b>'+esc(k[0])+'</b><small>'+esc(k[1])+' · Chapter '+c.n+': '+esc(c.t)+'</small></a>']);
     });
   });
   out.sort(function(a,b){return b[0]-a[0]});
-  app.innerHTML='<p class="crumb"><a href="#">All chapters</a> › <span>Search</span></p><div class="sec-t"><h2>'+out.length+' result'+(out.length===1?"":"s")+' for “'+esc(raw)+'”</h2></div><div class="sres">'+(out.slice(0,40).map(function(x){return x[1]}).join("")||'<p>No matches. Try a shorter word.</p>')+'</div>';
+  app.innerHTML='<p class="crumb"><a href="#chapters">All chapters</a> › <span>Search</span></p><div class="sec-t"><h2>'+out.length+' result'+(out.length===1?"":"s")+' for “'+esc(raw)+'”</h2></div><div class="sres">'+(out.slice(0,40).map(function(x){return x[1]}).join("")||'<p class="empty">No matches. Try a shorter word.</p>')+'</div>';
 }
 
+/* ---------- printable viewer ---------- */
 var PG=null;
-function viewer(id){
-  var kinds=D.kinds||{},m=/^(\d+)-([a-z]+)$/.exec(id),n=m?+m[1]:0,k=m?m[2]:"",c=CH[n];
-  var t=(c?c.n+'. '+c.t:'Chapter')+' · '+(kinds[k]||k);
-  app.innerHTML='<div class="wrap" style="padding-top:16px;padding-bottom:40px"><p style="margin:0 0 10px"><a href="#ch'+pad(n)+'"><b>← Back to chapter '+n+'</b></a></p><h2 style="font-size:1.3rem;margin-bottom:10px">'+esc(t)+'</h2><p style="margin:0 0 14px"><button type="button" id="pr" class="btn" style="padding:8px 14px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-weight:700;cursor:pointer">🖨️ Print these pages</button> <span style="color:var(--muted);font-size:.9rem">Print on A4.</span></p><div id="pgs"></div></div>';
-  hero.style.display="none";document.title=t+" · Junior Cycle Science";window.scrollTo(0,0);
-  var pb=document.getElementById('pr');pb.onclick=function(){try{window.print()}catch(e){}};
-  function draw(){var cnt=PG[id]||0,h='';if(!cnt){document.getElementById('pgs').innerHTML='<p>Sorry, that resource could not be found.</p>';return}for(var i=0;i<cnt;i++)h+='<div class="pgi" role="img" aria-label="'+esc(t)+', page '+(i+1)+' of '+cnt+'"><img src="q/'+id+'.jpg" alt="" onerror="var g=document.getElementById(\'pgs\');if(g)g.innerHTML=\'<p>This printable is not on this copy of the site yet.</p>\'" style="height:'+(cnt*100)+'%;top:-'+(i*100)+'%"></div>';document.getElementById('pgs').innerHTML=h}
-  if(PG)draw();else fetch('pages.json').then(function(r){return r.json()}).then(function(j){PG=j;draw()}).catch(function(){document.getElementById('pgs').innerHTML='<p>Sorry, the pages could not load. Please refresh.</p>'});
+function viewer(id,lv){
+  var kinds=D.kinds||{},m=/^(\d+)-([a-z]+)$/.exec(id),n=m?+m[1]:0,k=m?m[2]:"",c=CH[n],L=lv?LV[lv]:null,P=LVP[pad(n)];
+  if(L&&(k!=="ws"||!P)){L=null;lv=""}
+  var name=L?L.name+" worksheet":(kinds[k]||k),t=(c?c.n+'. '+c.t:'Chapter')+' · '+name;
+  var h='<p class="crumb"><a href="#chapters">All chapters</a> › <a href="#ch'+pad(n)+'">Chapter '+n+'</a> › <span>'+esc(name)+'</span></p>';
+  h+='<div class="vtop"><div><h2>'+esc(name)+'</h2><div class="sub">'+(c?'Chapter '+c.n+': '+esc(c.t):'')+'</div></div><div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn sm o" href="#ch'+pad(n)+'">← Back to chapter</a><button type="button" id="pr" class="btn sm g">🖨️ Print these pages</button></div></div>';
+  if(k==="ws"&&P){
+    h+='<nav class="vlv" aria-label="Worksheet level">'+["b","s","g"].map(function(x){var X=LV[x];return '<a class="'+X.cls+(lv===x?' on':'')+'" style="--lc:var(--'+({b:"bronze",s:"silver",g:"goldl"})[x]+')" href="'+pdf(n,"ws",x)+'">'+X.name+'</a>'}).join("")+'<a class="'+(!lv?'on':'')+'" href="'+pdf(n,"ws")+'">All levels</a></nav>';
+    if(L)h+='<div class="vaim '+L.cls+'"><span><b>'+L.name+': '+L.aim+'.</b> '+L.sheet+'. '+L.who+'</span></div>';
+  }
+  h+='<div id="pgs"></div>';
+  var seq=c?ORDER.filter(function(x){return c.f.indexOf(x)>=0}):[],si=seq.indexOf(k),pv=seq[si-1],nv=seq[si+1];
+  if(L){var li=["b","s","g"].indexOf(lv);pv=null;nv=null;var pl=["b","s","g"][li-1],nl=["b","s","g"][li+1];
+    h+='<nav class="vnav pn" aria-label="Other levels">'+(pl?'<a href="'+pdf(n,"ws",pl)+'"><small>← Previous level</small><b>'+LV[pl].name+'</b></a>':'<span></span>')+(nl?'<a class="nx" href="'+pdf(n,"ws",nl)+'"><small>Next level →</small><b>'+LV[nl].name+': '+LV[nl].aim+'</b></a>':'<a class="nx" href="#ch'+pad(n)+'"><small>Finished Gold?</small><b>Back to chapter '+n+'</b></a>')+'</nav>';
+  }else if(c){
+    h+='<nav class="vnav pn" aria-label="Other resources in this chapter">'+(pv?'<a href="'+pdf(n,pv)+'"><small>← Previous resource</small><b>'+esc(kinds[pv])+'</b></a>':'<span></span>')+(nv?'<a class="nx" href="'+pdf(n,nv)+'"><small>Next resource →</small><b>'+esc(kinds[nv])+'</b></a>':'<a class="nx" href="#ch'+pad(n)+'"><small>All done here</small><b>Back to chapter '+n+'</b></a>')+'</nav>';
+  }
+  app.innerHTML=h;
+  hero.style.display="none";setNav("");document.title=t+" · Junior Cycle Science";window.scrollTo(0,0);
+  document.getElementById('pr').onclick=function(){try{window.print()}catch(e){}};
+  function draw(){
+    var cnt=PG[id]||0,a=1,b=cnt,out='';
+    if(!cnt){document.getElementById('pgs').innerHTML='<p class="empty">Sorry, that resource could not be found.</p>';return}
+    if(L){a=P[["b","s","g"].indexOf(lv)];b=lv==="g"?cnt:P[["b","s","g"].indexOf(lv)+1]-1}
+    for(var i=a-1;i<b;i++)out+='<div class="pgi" role="img" aria-label="'+esc(t)+', page '+(i-a+2)+' of '+(b-a+1)+'"><img src="q/'+id+'.jpg" alt="" loading="'+(i-a<2?'eager':'lazy')+'" onerror="var g=document.getElementById(\'pgs\');if(g)g.innerHTML=\'<p class=empty>This printable could not load. Please refresh the page.</p>\'" style="height:'+(cnt*100)+'%;top:-'+(i*100)+'%"></div>';
+    document.getElementById('pgs').innerHTML=out;
+  }
+  if(PG)draw();else fetch('pages.json').then(function(r){return r.json()}).then(function(j){PG=j;draw()}).catch(function(){document.getElementById('pgs').innerHTML='<p class="empty">Sorry, the pages could not load. Please refresh.</p>'});
 }
+
+/* ---------- routing ---------- */
 function route(){
   if(!D)return;
-  var pm=/^#pdf-(\d+-[a-z]+)$/.exec(location.hash);if(pm){viewer(pm[1]);return}
-  if(window.JCG&&JCG.route(location.hash))return;
+  var pm=/^#pdf-(\d+-[a-z]+)(?:-([bsg]))?$/.exec(location.hash);if(pm){viewer(pm[1],pm[2]);return}
+  if(window.JCG&&JCG.route(location.hash)){closeMenu();return}
   var h=location.hash,m;
   if(m=/^#ch(\d+)$/.exec(h))chapter(+m[1]);
   else if(m=/^#quiz-(\d+)$/.exec(h))quiz(+m[1]);
@@ -351,10 +622,16 @@ function route(){
   else if(h==="#quiz")picker("quiz");
   else if(h==="#cards")picker("cards");
   else if(h==="#course")course();
+  else if(h==="#practicals")practicals();
+  else if(h==="#chapters"||h==="#levels")home(h.slice(1));
+  else if(h==="#teachers"){home();var t=document.getElementById("teachers");if(t)t.scrollIntoView()}
   else home();
 }
-window.addEventListener("hashchange",function(){$("#q").value="";route()});
-var tm;$("#q").addEventListener("input",function(){clearTimeout(tm);var v=this.value;tm=setTimeout(function(){v.trim().length>1?search(v.trim()):route()},150)});
+window.addEventListener("hashchange",function(){document.querySelectorAll(".qin").forEach(function(x){x.value=""});var n=$(".nav");n.classList.remove("sopen");$("#sbtn").setAttribute("aria-expanded","false");route()});
+var tm;document.querySelectorAll(".qin").forEach(function(inp){inp.addEventListener("input",function(){clearTimeout(tm);var v=this.value;document.querySelectorAll(".qin").forEach(function(x){if(x!==inp)x.value=v});tm=setTimeout(function(){v.trim().length>1?search(v.trim()):route()},150)})});
+$("#sbtn").onclick=function(){var n=$(".nav"),o=!n.classList.contains("sopen");n.classList.toggle("sopen",o);this.setAttribute("aria-expanded",o);if(o)$("#q").focus()};
+$("#menu-b").onclick=function(){var l=$("#links"),o=!l.classList.contains("open");l.classList.toggle("open",o);this.setAttribute("aria-expanded",o);this.textContent=o?"✕":"☰"};
+document.addEventListener("keydown",function(e){if(e.key==="Escape")closeMenu()});
 fetch("data.json").then(function(r){return r.json()}).then(function(d){D=d;d.chapters.forEach(function(c){CH[c.n]=c});JCG.init(D,{app:app,hero:hero,esc:esc,shuf:shuf,store:store,toast:toast,setNav:setNav});route()}).catch(function(){app.innerHTML="<p>Sorry, the resources could not load. Please refresh.</p>"});
 })();
 </script>
