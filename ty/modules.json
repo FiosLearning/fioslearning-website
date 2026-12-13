@@ -434,7 +434,7 @@
       "short": "How Stuff Works",
       "icon": "⚙️",
       "colour": "#1f5f8b",
-      "status": "planned",
+      "status": "ready",
       "blurb": "Touchscreens, speakers, motors, fridges, cameras and Wi-Fi. Students take everyday technology apart, build working versions and explain how they work.",
       "big_idea": "Everyday technology runs on a few big ideas: electricity and magnetism, energy transfer and waves.",
       "dimensions": [
@@ -446,66 +446,78 @@
         {
           "n": 1,
           "title": "Take It Apart",
-          "summary": "Reverse-engineer an old device safely and identify its parts."
+          "summary": "Describe a device as a system of input, process and output."
         },
         {
           "n": 2,
           "title": "Touchscreens",
-          "summary": "How capacitive screens sense your finger. Make a stylus."
+          "summary": "Explain how a capacitive touchscreen detects a touch."
         },
         {
           "n": 3,
-          "title": "Speakers and Headphones",
-          "summary": "Magnets and coils turn electricity into sound. Build a paper-cup speaker."
+          "title": "Speakers",
+          "summary": "Explain how an electric current makes a magnetic field."
         },
         {
           "n": 4,
           "title": "Electric Motors",
-          "summary": "Build a simple motor with a battery, magnet and wire."
+          "summary": "Explain how a motor turns electrical energy into movement."
         },
         {
           "n": 5,
           "title": "Fridges and Heat Pumps",
-          "summary": "How evaporation moves heat, and how fridges and heat pumps work."
+          "summary": "Explain how evaporation causes cooling."
         },
         {
           "n": 6,
           "title": "Microwaves and Light",
-          "summary": "The electromagnetic spectrum, and measuring the speed of light with chocolate (teacher demonstration)."
+          "summary": "Describe the electromagnetic spectrum and where microwaves fit."
         },
         {
           "n": 7,
           "title": "Bikes and Gears",
-          "summary": "Gear ratios, force and speed on a real bicycle."
+          "summary": "Explain what gears do."
         },
         {
           "n": 8,
           "title": "Cameras and Lenses",
-          "summary": "Build a pinhole camera and see how lenses form images."
+          "summary": "Explain how a pinhole camera forms an image."
         },
         {
           "n": 9,
           "title": "The Internet and Careers",
-          "summary": "Binary, signals and fibre optics, and careers in engineering and technology."
+          "summary": "Explain how computers use binary."
         },
         {
           "n": 10,
           "title": "How It Works Expo",
-          "summary": "Create and present an exhibit explaining one piece of technology."
+          "summary": "Plan an exhibit that explains how a device works."
         }
       ],
       "equipment": [
-        "Old devices with batteries removed (keyboards, toys, remote controls); small screwdrivers",
-        "Kitchen foil, cotton buds, pencils",
-        "Copper wire, AA batteries, strong magnets",
-        "Paper cups, enamelled wire, small magnets",
-        "A bicycle",
-        "Cardboard boxes, tracing paper, pins",
-        "Torch",
+        "Old battery-powered devices (batteries removed)",
+        "Small screwdriver sets",
         "Safety glasses",
-        "Note: no mains-powered devices, microwaves or old TVs for take-apart"
+        "Trays or tubs for screws",
+        "Tablets or phones with a drawing app (with permission)",
+        "Kitchen foil, cotton buds, tape",
+        "Large iron nails (10 cm)",
+        "Insulated copper wire",
+        "AA batteries and holders",
+        "Paper clips",
+        "Neodymium disc magnets (about 12 mm)",
+        "Bare copper wire (about 1 mm)",
+        "Pliers",
+        "Thermometers or temperature probes",
+        "Insulation materials (bubble wrap, cotton wool, polystyrene)",
+        "Paper cups",
+        "Chocolate bars (flat), plate (teacher demo)",
+        "Bike with gears (borrowed)",
+        "Crisp tubes or shoeboxes, tracing paper, black card",
+        "Torches, clear plastic bottles"
       ],
-      "n": 6
+      "n": 6,
+      "folder": "how-stuff-works"
     },
     {
       "id": "escape",
