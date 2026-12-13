@@ -1,0 +1,129 @@
+{
+ "modules": [
+  {
+   "id": "forensics",
+   "n": 1,
+   "title": "Forensic Science: The Case of the Vanishing Trophy",
+   "short": "Forensic Science",
+   "icon": "🔍",
+   "colour": "#7a2e3a",
+   "status": "ready",
+   "blurb": "The night before the County Science Fair, the Gold Cup vanishes from a smashed trophy cabinet. Over ten weeks, students learn real forensic techniques and use them to work out which of four suspects took it.",
+   "big_idea": "Scientific evidence is gathered carefully, tested fairly and combined, because no single clue proves anything on its own.",
+   "dimensions": ["Being a Learner: hands-on investigations, teamwork and an extended case", "Civic and Community Engagement: justice, fairness and wrongful convictions", "Career Exploration: forensic, Garda and laboratory careers", "Personal Growth: presenting a case to the class"],
+   "lessons": [
+    {"n": 1, "title": "The Crime Scene", "summary": "Locard's exchange principle, how a scene is secured and recorded, and a first look at the case."},
+    {"n": 2, "title": "Fingerprints", "summary": "Arches, loops and whorls. Take your own prints, lift a print and compare it with the suspects."},
+    {"n": 3, "title": "The Note: Ink Chromatography", "summary": "Separate black inks with paper chromatography, calculate Rf values and match the note to a pen."},
+    {"n": 4, "title": "Hair and Fibres", "summary": "Use a microscope to tell wool, cotton and polyester apart, and identify the fibres on the broken glass."},
+    {"n": 5, "title": "Blood Spatter", "summary": "Investigate how drop height and angle change a blood drop, using fake blood, and read the trail at the scene."},
+    {"n": 6, "title": "DNA", "summary": "Extract DNA from strawberries, learn how DNA profiles work and compare the scene profile with the suspects."},
+    {"n": 7, "title": "Footprints and Height", "summary": "Test whether foot length predicts height using class data, then estimate the thief's height."},
+    {"n": 8, "title": "The White Powder", "summary": "Identify unknown white powders with safe chemical tests, and find out what the powder at the scene was."},
+    {"n": 9, "title": "Digital Evidence and Justice", "summary": "Door logs, CCTV and phone data, then how bias and weak evidence lead to wrongful convictions. Careers in forensics."},
+    {"n": 10, "title": "Case Closed: The Court", "summary": "Teams bring all the evidence together and present their case. Peer-assessed, with a portfolio reflection."}
+   ],
+   "equipment": ["Hand lenses (1 per pair)", "Soft pencils (2B) and clear sticky tape", "Cocoa powder and soft make-up brushes", "Four different brands of black water-based marker, labelled A to D", "Filter paper or coffee filters, cups or beakers, rulers, pencils", "Microscopes or USB microscopes, slides and cover slips", "Small samples of wool, cotton and polyester thread", "Fake blood: water, golden syrup, red food colouring", "Droppers or pipettes, large sheets of paper, metre sticks, protractors", "Strawberries, zip-lock bags, washing-up liquid, salt, coffee filters", "Ice-cold isopropyl alcohol (70% or more) or ethanol, kept in a freezer", "Test tubes or clear plastic cups, wooden skewers", "Tape measures", "Baking soda, cornflour, salt, sugar; vinegar; dilute iodine solution", "Spotting tiles or egg cartons", "Safety glasses, disposable gloves, paper towels"]
+  },
+  {
+   "id": "space",
+   "n": 2,
+   "title": "Space: Our Place in the Universe",
+   "short": "Space and Astronomy",
+   "icon": "🚀",
+   "colour": "#2b3f8c",
+   "status": "planned",
+   "blurb": "From the scale of the Solar System to rockets, Mars missions and the search for life, students explore space with models, simple instruments and a team mission challenge.",
+   "big_idea": "Almost everything we know about space comes from studying light, and from careful models of things too big or far away to touch.",
+   "dimensions": ["Being a Learner: modelling and investigation", "Career Exploration: Ireland's space sector and ESA", "Personal Growth: team mission pitch"],
+   "lessons": [
+    {"n": 1, "title": "How Big Is Space?", "summary": "Build a scale model of the Solar System along a corridor or toilet roll."},
+    {"n": 2, "title": "The Night Sky from Ireland", "summary": "Constellations, light pollution and a star-map challenge with free planetarium software."},
+    {"n": 3, "title": "The Moon", "summary": "Model the phases of the Moon and eclipses with a lamp and a ball."},
+    {"n": 4, "title": "Telescopes", "summary": "How lenses gather light. Build a simple two-lens telescope."},
+    {"n": 5, "title": "Reading Starlight", "summary": "Make a spectroscope from an old CD and compare light sources."},
+    {"n": 6, "title": "Rockets", "summary": "Newton's third law with balloon rockets and fizzing-tablet canister rockets."},
+    {"n": 7, "title": "Living in Space", "summary": "Microgravity, the International Space Station and what space does to the human body."},
+    {"n": 8, "title": "Mission to Mars", "summary": "Team challenge: design a habitat that keeps four astronauts alive."},
+    {"n": 9, "title": "Is Anyone Out There?", "summary": "Finding exoplanets with the transit method, and careers in the space sector."},
+    {"n": 10, "title": "Mission Pitch", "summary": "Teams pitch a space mission to a panel. Peer-assessed, with a portfolio reflection."}
+   ],
+   "equipment": ["Toilet roll or till roll, metre sticks", "Desk lamp with a bare bulb", "Polystyrene balls on sticks", "Free planetarium software (Stellarium)", "Pairs of convex lenses (one long, one short focal length), cardboard tubes", "Old CDs or DVDs, cardboard boxes, foil, tape", "Balloons, string, straws, tape", "Film canisters with snap-on lids, effervescent tablets, water", "Safety glasses", "Card, scissors, craft materials for habitat models", "Phone light-meter app (optional) for the transit model"]
+  },
+  {
+   "id": "sport",
+   "n": 3,
+   "title": "Sports Science: The Human Machine",
+   "short": "Sports and Human Performance",
+   "icon": "🏃",
+   "colour": "#b3541e",
+   "status": "planned",
+   "blurb": "Heart, lungs, reaction time, fuel, sleep and the physics of movement. Students test themselves safely and design a training investigation of their own.",
+   "big_idea": "Performance depends on many body systems working together, and good science helps athletes train smarter rather than just harder.",
+   "dimensions": ["Personal Growth: health, wellbeing and goal-setting", "Being a Learner: designing a fair test", "Career Exploration: physiotherapy, sports science and nutrition"],
+   "lessons": [
+    {"n": 1, "title": "What Makes an Athlete?", "summary": "Components of fitness and how to measure them fairly."},
+    {"n": 2, "title": "Heart Rate and Recovery", "summary": "Measure pulse before and after exercise and graph recovery."},
+    {"n": 3, "title": "Lungs and Breathing", "summary": "Estimate lung volume with a simple bottle spirometer."},
+    {"n": 4, "title": "Fuel for Performance", "summary": "Carbohydrates, protein and fats, food labels and sports drinks."},
+    {"n": 5, "title": "Keeping Cool", "summary": "How sweating cools the body: an evaporation investigation with thermometers."},
+    {"n": 6, "title": "Reaction Time", "summary": "The ruler-drop test and what affects how fast you react."},
+    {"n": 7, "title": "The Physics of Movement", "summary": "Use slow-motion phone video to analyse a jump or a throw."},
+    {"n": 8, "title": "Muscles and Levers", "summary": "Build a model arm and see how muscles, bones and joints work as levers."},
+    {"n": 9, "title": "Sleep, Mindset and Careers", "summary": "Why rest matters, and careers in sport and health science."},
+    {"n": 10, "title": "My Training Investigation", "summary": "Present a small investigation. Peer-assessed, with a portfolio reflection."}
+   ],
+   "equipment": ["Stopwatches or phone timers", "Metre rulers", "5-litre plastic bottles, basin, flexible tubing, mouthpieces (one per student)", "Food packaging for label analysis", "Thermometers, paper towels, water, small fan", "Phones or tablets for slow-motion video", "Card, split pins, elastic bands, string for model arms", "Note: no body-weight measurements; any student can sit out physical tests"]
+  },
+  {
+   "id": "kitchen",
+   "n": 4,
+   "title": "Kitchen Chemistry: The Science of Food",
+   "short": "Kitchen Chemistry",
+   "icon": "🧁",
+   "colour": "#8a5a00",
+   "status": "planned",
+   "blurb": "Indicators from red cabbage, yeast that blows up balloons, ice cream in a bag and mould that grows on bread. Everyday food turns out to be full of chemistry.",
+   "big_idea": "Cooking is chemistry: heat, acids, microbes and mixing change the molecules in food in ways we can predict.",
+   "dimensions": ["Being a Learner: practical investigations", "Civic and Community Engagement: food waste and food safety", "Career Exploration: Ireland's food industry"],
+   "lessons": [
+    {"n": 1, "title": "The Kitchen Is a Lab", "summary": "Hygiene, safety and measuring accurately."},
+    {"n": 2, "title": "Acids and Bases", "summary": "Make red cabbage indicator and test kitchen liquids."},
+    {"n": 3, "title": "Raising Agents", "summary": "Yeast, baking soda and baking powder: which makes the most gas?"},
+    {"n": 4, "title": "Emulsions", "summary": "Why oil and water separate, and how emulsifiers hold them together."},
+    {"n": 5, "title": "Proteins and Heat", "summary": "What happens to egg white when it is heated or whisked."},
+    {"n": 6, "title": "Sugar Science", "summary": "Dissolving, crystals and caramel (caramel is a teacher demonstration)."},
+    {"n": 7, "title": "Ice Cream in a Bag", "summary": "Salt, ice and freezing point."},
+    {"n": 8, "title": "Microbes and Mould", "summary": "A sealed-bag investigation into what makes bread go mouldy."},
+    {"n": 9, "title": "Labels, Additives and Careers", "summary": "Reading labels and E-numbers, and careers in food science."},
+    {"n": 10, "title": "New Product Challenge", "summary": "Design and pitch a new food product. Peer-assessed, with a portfolio reflection."}
+   ],
+   "equipment": ["Red cabbage, kettle, sieve, clear cups", "Vinegar, lemon juice, baking soda, washing-up liquid, milk", "Dried yeast, sugar, baking powder, balloons, small bottles", "Oil, water, mustard, egg yolk or lecithin, jars with lids", "Eggs, hot plate or water bath (teacher)", "Sugar, saucepan, thermometer (caramel demo by teacher only)", "Milk, sugar, vanilla, ice, salt, zip-lock bags (large and small), gloves", "Bread, zip-lock bags, marker", "Food packaging", "Note: check allergies; no tasting unless done in a food room under school policy"]
+  },
+  {
+   "id": "climate",
+   "n": 5,
+   "title": "Climate and Energy: Build a Greener World",
+   "short": "Climate and Energy",
+   "icon": "🌍",
+   "colour": "#1f6b5c",
+   "status": "planned",
+   "blurb": "Greenhouse models, solar cells, wind turbines and an energy audit of the school, ending with a real student-led action for a more sustainable school.",
+   "big_idea": "Climate change is understood through evidence, and small, measured actions add up when communities act together.",
+   "dimensions": ["Civic and Community Engagement: a student-led sustainability action", "Being a Learner: measurement and data", "Career Exploration: green careers"],
+   "lessons": [
+    {"n": 1, "title": "The Greenhouse Effect", "summary": "Model the greenhouse effect with jars, a lamp and thermometers."},
+    {"n": 2, "title": "My Carbon Footprint", "summary": "Estimate a personal footprint and find the biggest sources."},
+    {"n": 3, "title": "Energy at Home and School", "summary": "Measure appliance power with a plug-in meter and find standby waste."},
+    {"n": 4, "title": "Solar Power", "summary": "How angle and shade change a solar cell's output."},
+    {"n": 5, "title": "Wind Power", "summary": "Design and test turbine blades."},
+    {"n": 6, "title": "Keeping Heat In", "summary": "Which insulator keeps hot water hot longest?"},
+    {"n": 7, "title": "Water", "summary": "Build and test a water filter, and track water use."},
+    {"n": 8, "title": "Plastics and Waste", "summary": "Audit a bin, and make a bioplastic from milk."},
+    {"n": 9, "title": "Biodiversity and Green Careers", "summary": "Survey the school grounds, and explore green careers."},
+    {"n": 10, "title": "Take Action", "summary": "Plan and pitch a sustainability action for the school. Peer-assessed, with a portfolio reflection."}
+   ],
+   "equipment": ["Two glass jars, cling film, desk lamp, two thermometers", "Plug-in energy meter", "Small solar panels with leads, multimeters", "Small motor or generator, card, dowel, desk fan", "Cups, lids, insulating materials, kettle, thermometers, stopwatch", "Plastic bottles, sand, gravel, cotton wool, charcoal, muddy water", "Milk, vinegar, sieve, kitchen paper", "Quadrats, tape measures, identification sheets", "Gloves for the bin audit"]
+  }
+ ]
+}

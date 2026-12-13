@@ -171,7 +171,7 @@ a{color:inherit}button{font:inherit;color:inherit}
 <section class="wrap"><div class="res" id="res" aria-live="polite"></div></section>
 
 <style>
-.doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:clamp(14px,1.8vw,22px);padding-top:clamp(28px,4vw,48px)}
+.doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.8vw,22px);padding-top:clamp(28px,4vw,48px)}
 @media(max-width:700px){.doors{grid-template-columns:minmax(0,1fr)}}
 .door{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:clamp(360px,54vh,540px);border-radius:26px;overflow:hidden;text-decoration:none;color:#fff;isolation:isolate;border:1px solid var(--line);box-shadow:0 18px 50px rgba(0,0,0,.4);transition:transform .25s ease,box-shadow .25s ease}
 .door:hover{transform:translateY(-6px) rotate(-.4deg);box-shadow:0 26px 60px rgba(0,0,0,.5)}
@@ -188,6 +188,8 @@ a{color:inherit}button{font:inherit;color:inherit}
 .ag{background:#2c5a1f}.ag .go{background:#f2c14e;color:#1f3a17}
 .ph{background:#0f2038}.ph .go{background:#ffd166;color:#14263f}
 .jc{background:#17304f}.jc .go{background:#ff8a65;color:#2a1208}
+.ty{background:#173a24}.ty .go{background:#ffd166;color:#173a24}
+.door.ty:hover{transform:translateY(-6px) rotate(.4deg)}
 </style>
 <main class="wrap doors">
   <a class="door ag" href="ag/" aria-label="Open Agricultural Science resources">
@@ -274,6 +276,30 @@ a{color:inherit}button{font:inherit;color:inherit}
       <span class="go">Open Junior Cycle Science <span aria-hidden="true">→</span></span>
     </div>
   </a>
+  <a class="door ty" href="ty/" aria-label="Open Transition Year Science modules">
+    <svg class="scene" viewBox="0 0 600 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <radialGradient id="tv" cx=".7" cy=".25" r="1.1"><stop offset="0" stop-color="#3f7a3a"/><stop offset=".55" stop-color="#245232"/><stop offset="1" stop-color="#173a24"/></radialGradient>
+        <pattern id="tgrid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".06"/></pattern>
+      </defs>
+      <rect width="600" height="640" fill="url(#tv)"/><rect width="600" height="640" fill="url(#tgrid)"/>
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(60 -30) scale(.8)">
+        <circle cx="230" cy="210" r="92" stroke="#ffd166" stroke-width="10"/><circle cx="230" cy="210" r="70" fill="#ffffff" fill-opacity=".1" stroke="none"/>
+        <path d="M296 276 L380 360" stroke="#ffd166" stroke-width="22"/>
+        <path d="M200 185c14-20 46-22 60-2M192 215c18 18 54 18 72-4M206 240c10 10 32 10 44 0" stroke="#fff" stroke-width="5" opacity=".85"/>
+        <g transform="translate(470 140)" stroke="#9ccc65" stroke-width="4" opacity=".9"><ellipse rx="56" ry="20"/><ellipse rx="56" ry="20" transform="rotate(60)"/><ellipse rx="56" ry="20" transform="rotate(120)"/></g>
+        <path d="M90 520 q22 -44 44 0 t44 0 t44 0" stroke="#4fc3c3" stroke-width="4" opacity=".8"/>
+        <path d="M440 470 l22 -70 l22 70 z" stroke="#ff8a65" stroke-width="4"/><path d="M448 470 l14 30 l14 -30" stroke="#ffd166" stroke-width="4"/>
+      </g>
+      <circle cx="470" cy="140" r="10" fill="#ff8a65"/>
+    </svg>
+    <div class="txt">
+      <h2>TY Science</h2>
+      <p>Ten-week mini modules for Transition Year: forensics, space, sport, food and climate.</p>
+      <ul><li>Transition Year</li><li>5 modules</li><li>1-hour lessons</li><li>Slides and lesson plans</li></ul>
+      <span class="go">Open TY Science <span aria-hidden="true">→</span></span>
+    </div>
+  </a>
 </main>
 
 <style>
@@ -329,15 +355,15 @@ a{color:inherit}button{font:inherit;color:inherit}
     <div>
       <div class="kick">About us</div>
       <h2 id="about-h">What is FIOS Learning?</h2>
-      <p class="lead"><i>Fios</i> (say “fiss”) is the Irish word for <b>knowledge</b>. FIOS Learning is a free revision home for Leaving Cert and Junior Cycle science, built to help you <b>grow what you know</b>, one chapter at a time.</p>
+      <p class="lead"><i>Fios</i> (say “fiss”) is the Irish word for <b>knowledge</b>. FIOS Learning is a free revision home for Leaving Cert and Junior Cycle science, with Transition Year modules too, built to help you <b>grow what you know</b>, one chapter at a time.</p>
     </div>
   </div>
   <div class="about-grid">
     <div class="acard">
       <h3><span aria-hidden="true">🎓</span> Who it’s for</h3>
       <ul>
-        <li><b>Students</b> in 5th and 6th year taking Agricultural Science or Physics for the Leaving Cert, and Junior Cycle students studying Science.</li>
-        <li><b>Teachers</b> who want ready-to-print notes, worksheets and posters for class.</li>
+        <li><b>Students</b> in 5th and 6th year taking Agricultural Science or Physics for the Leaving Cert, Junior Cycle students studying Science, and Transition Year students.</li>
+        <li><b>Teachers</b> who want ready-to-print notes, worksheets and posters for class, and complete TY Science modules with PowerPoints and lesson plans.</li>
         <li><b>Parents</b> who want to see what their child is studying and help them revise.</li>
       </ul>
     </div>

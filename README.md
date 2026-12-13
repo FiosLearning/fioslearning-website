@@ -2,12 +2,13 @@
 
 <img src="brand/fios-lockup-light.svg" alt="FIOS Learning" width="300">
 
-**Grow what you know.** Free revision sites for Leaving Certificate Agricultural Science and Physics and Junior Cycle Science, with a landing page where students pick their subject. *Fios* is the Irish word for knowledge.
+**Grow what you know.** Free revision sites for Leaving Certificate Agricultural Science and Physics and Junior Cycle Science, plus Transition Year Science modules, with a landing page where students pick their subject. *Fios* is the Irish word for knowledge.
 
 - `index.html`: landing page with search across both subjects, exam countdown and key words of the day
 - `ag/`: Agricultural Science site (32 chapters)
 - `physics/`: Physics site (31 chapters)
 - `jc/`: Junior Cycle Science site (37 chapters); printable pages live in `jc/q/`
+- `ty/`: TY Science site. `ty/modules.json` holds the five module plans; `ty/m1/` holds Module 1's lessons (PowerPoint, lesson plan, worksheet and activity for each) and teacher resources; `ty/_build/` has the scripts that generate them
 - `search.json` and `search-j.json`: the landing page's search index (Leaving Cert subjects, and Junior Cycle Science)
 - `brand/`: the FIOS Learning logo files (mark, flat mark for small sizes, lockups for light and dark backgrounds)
 
