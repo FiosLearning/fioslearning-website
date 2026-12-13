@@ -5,162 +5,122 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#173a24">
-<title>FIOS Teacher · FIOS Learning</title>
+<title>FIOS Teacher · Preview</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%2316324F'/%3E%3Cpath d='M25 52V27c0-8.5 5.2-13.5 13-13.5' fill='none' stroke='%23FFD166' stroke-width='6.5' stroke-linecap='round'/%3E%3Cpath d='M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z' fill='%238CC152'/%3E%3Cpath d='M15 33.5h26' stroke='%234FC3C3' stroke-width='5.5' stroke-linecap='round'/%3E%3Ccircle cx='48' cy='33.5' r='3.8' fill='%23FFD166'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f7f5ee;--ink:#1d2a22;--muted:#56665b;--head:#173a24;--line:#e3dfd2;--soft:#efece1;--gold:#d9b44a;--card:#fff;--ag:#2c5a1f;--ph:#0f2038;--jc:#17304f}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 'Source Sans 3',system-ui,sans-serif;min-height:100vh;display:flex;flex-direction:column}
-h1,h2,h3{font-family:'Sora',system-ui,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
-a{color:inherit}button,input{font:inherit;color:inherit}
-:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-.wrap{width:100%;max-width:1100px;margin:0 auto;padding:0 max(4vw,16px)}
-.top{background:var(--head);color:#f7f5ee}
-.top .wrap{display:flex;align-items:center;gap:12px 18px;min-height:64px;flex-wrap:wrap}
-.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-family:'Sora',sans-serif;font-weight:800;font-size:1.15rem}
-.brand small{font-family:'Source Sans 3',sans-serif;font-weight:700;font-size:.8rem;color:var(--head);background:var(--gold);padding:2px 9px;border-radius:999px}
-.top .sp{flex:1}
-.top .who{font-size:.95rem;opacity:.85;overflow-wrap:anywhere}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 18px;border-radius:12px;border:0;font-weight:700;cursor:pointer;text-decoration:none}
-.btn.pri{background:var(--head);color:#f7f5ee}
-.btn.ghost{background:transparent;color:#f7f5ee;border:1px solid rgba(255,255,255,.35)}
-.btn.line{background:var(--card);border:1px solid var(--line);color:var(--head)}
-.btn.line:hover{border-color:var(--head)}
-.top .back{font-size:.95rem;opacity:.9;text-decoration:none}
-.top .back:hover{text-decoration:underline}
-main{flex:1;padding:clamp(28px,5vw,56px) 0}
-.note{background:#fff7dc;border:1px solid #ecd58c;color:#5a4710;border-radius:14px;padding:12px 16px;font-size:.95rem;margin-bottom:22px}
-.note b{color:#3e3108}
-/* sign in */
-.signin{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,60px);align-items:center}
-@media(max-width:820px){.signin{grid-template-columns:minmax(0,1fr)}}
-.intro h1{font-size:clamp(32px,5vw,50px);font-weight:800;color:var(--head)}
-.intro p{color:var(--muted);font-size:1.1rem;max-width:44ch;margin:14px 0 0}
-.intro ul{list-style:none;padding:0;margin:20px 0 0;display:flex;flex-wrap:wrap;gap:8px}
-.intro li{font-weight:700;font-size:.92rem;padding:5px 12px;border-radius:999px;color:#fff}
-.form{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,3vw,32px);box-shadow:0 18px 40px rgba(23,58,36,.08)}
-.form h2{font-size:1.5rem;color:var(--head);margin-bottom:16px}
-.form label{display:block;font-weight:700;margin:14px 0 6px}
-.form input{width:100%;min-height:48px;padding:10px 14px;border:1px solid #cfcab9;border-radius:12px;background:#fff}
-.form input:focus{border-color:var(--head)}
-.form .btn{width:100%;margin-top:20px;font-size:1.05rem;min-height:50px}
-.err{color:#a3271b;font-weight:600;margin:12px 0 0;min-height:1.5em}
-.form .small{color:var(--muted);font-size:.92rem;margin:14px 0 0}
-/* subjects */
-.hello h1{font-size:clamp(28px,4vw,42px);font-weight:800;color:var(--head)}
-.hello p{color:var(--muted);margin:8px 0 0;font-size:1.08rem}
-.subs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
-@media(max-width:900px){.subs{grid-template-columns:minmax(0,1fr)}}
-.sub{display:flex;flex-direction:column;gap:10px;min-height:220px;padding:24px;border-radius:22px;color:#fff;text-decoration:none;position:relative;overflow:hidden;transition:transform .2s,box-shadow .2s}
-.sub:hover{transform:translateY(-4px);box-shadow:0 20px 44px rgba(0,0,0,.22)}
-.sub .ic{font-size:34px;line-height:1}
-.sub h2{font-size:1.6rem;font-weight:800}
-.sub .lv{font-weight:700;font-size:.9rem;opacity:.85}
-.sub p{margin:0;opacity:.92}
-.sub .go{margin-top:auto;font-weight:700;display:inline-flex;gap:8px;align-items:center}
-.ag{background:var(--ag)}.ph{background:var(--ph)}.jc{background:var(--jc)}
-.sub.ag .go{color:#f2c14e}.sub.ph .go{color:#ffd166}.sub.jc .go{color:#ff8a65}
-/* subject page */
-.crumb{font-size:.95rem;margin-bottom:14px}
-.crumb a{color:var(--head);font-weight:700}
-.shead{display:flex;align-items:center;gap:18px;padding:24px;border-radius:22px;color:#fff;flex-wrap:wrap}
-.shead .ic{font-size:40px}
-.shead h1{font-size:clamp(26px,4vw,38px);font-weight:800}
-.shead .lv{font-weight:700;opacity:.85}
-.empty{margin-top:22px;background:var(--card);border:1px dashed #c9c3ae;border-radius:18px;padding:28px;text-align:center;color:var(--muted)}
-.empty b{display:block;color:var(--head);font-family:'Sora',sans-serif;font-size:1.2rem;margin-bottom:6px}
-.empty .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
-footer{color:var(--muted);text-align:center;font-size:.92rem;padding:20px 16px 30px}
-@media(max-width:600px){.top .who{display:none!important}.top .back{font-size:.9rem}}
-[hidden]{display:none!important}
+/* FIOS Teacher. Same brand as the student sites: forest green bar, cream page, gold highlights. Physics teal as the subject colour. */
+:root{--bg:#f7f5ee;--surface:#fff;--ink:#1d2a20;--muted:#5c6a5f;--line:#e3dfd2;--soft:#efece1;--head:#173a24;--head-2:#1f4d2f;--accent:#2e7d32;--accent-soft:#e3efdf;--gold:#ffd166;--gold-ink:#3b2c00;--ph:#0b6e6e;--ph-soft:#dff0ef;--warn:#9a5b00;--warn-soft:#fff1d6;--r:16px;--sh:0 1px 2px rgba(29,42,32,.06),0 2px 8px rgba(29,42,32,.05);--font-d:'Sora',system-ui,sans-serif;--font-b:'Source Sans 3',system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1611;--surface:#17211a;--ink:#e9efe7;--muted:#a6b4a8;--line:#2a372d;--soft:#1d2a20;--head:#0a120c;--head-2:#12261a;--accent:#8cc152;--accent-soft:#1f3320;--ph:#4fc3c3;--ph-soft:#163232;--warn:#ffc46b;--warn-soft:#33270f;--sh:0 1px 2px rgba(0,0,0,.3)}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-b);font-size:17px;line-height:1.55}
+h1,h2,h3{font-family:var(--font-d);margin:0;line-height:1.2;letter-spacing:-.01em}a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.nav{background:var(--head);color:#fff}
+.nav .wrap{display:flex;align-items:center;gap:10px;min-height:64px}
+.nav a.back{display:inline-flex;gap:6px;align-items:center;min-height:40px;padding:6px 12px;border-radius:10px;text-decoration:none;font-weight:600;font-size:.92rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18)}
+.brand{display:flex;gap:10px;align-items:center;text-decoration:none;font-family:var(--font-d);font-weight:800}
+.brand .tag{font-family:var(--font-b);font-size:.78rem;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--gold);color:var(--gold-ink)}
+.preview{margin-left:auto;font-size:.82rem;font-weight:700;padding:5px 10px;border-radius:99px;border:1px solid rgba(255,209,102,.5);color:#ffe7a8}
+@media (max-width:560px){.brand .bw,.nav a.back .t{display:none}}
+.hero{background:radial-gradient(800px 300px at 90% -20%,rgba(79,195,195,.28),transparent 60%),linear-gradient(160deg,var(--head),var(--head-2));color:#fff}
+.hero .wrap{padding-top:40px;padding-bottom:44px}
+.eyebrow{font-weight:700;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:#cfe6b8}
+.hero h1{font-size:clamp(1.9rem,4.6vw,2.8rem);font-weight:800;margin-top:10px}
+.hero p{color:#dbe8d3;max-width:62ch;margin:14px 0 0;font-size:1.08rem}
+.subj{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.subj span{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:99px;font-weight:700;font-size:.93rem;border:1px solid rgba(255,255,255,.25);color:rgba(255,255,255,.75)}
+.subj span.on{background:var(--gold);color:var(--gold-ink);border-color:var(--gold)}
+main{padding:28px 0 56px}
+.note{background:var(--warn-soft);border-left:5px solid var(--warn);border-radius:12px;padding:12px 16px;font-size:.96rem;margin-bottom:24px}
+.sec-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:30px 0 14px}
+.sec-h h2{font-size:1.4rem}.sec-h p{margin:6px 0 0;color:var(--muted);max-width:66ch}
+.legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;box-shadow:var(--sh)}
+.box h3{font-size:1rem;margin-bottom:8px}.box ul{margin:0;padding-left:18px;color:var(--muted);font-size:.95rem}.box li{margin:3px 0}
+.box.inc h3{color:var(--accent)}.box.todo h3{color:var(--warn)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:12px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;box-shadow:var(--sh)}
+.stat b{display:block;font-family:var(--font-d);font-size:1.5rem}.stat span{color:var(--muted);font-size:.9rem}
+.find{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+.find input{flex:1 1 260px;max-width:380px;min-height:44px;padding:8px 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font:inherit}
+.find .ct{color:var(--muted);font-size:.93rem}
+.packs{display:grid;gap:12px}
+details.pack{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--ph);border-radius:var(--r);box-shadow:var(--sh)}
+details.pack summary{list-style:none;cursor:pointer;display:flex;gap:14px;align-items:center;padding:14px 16px;flex-wrap:wrap}
+details.pack summary::-webkit-details-marker{display:none}
+.pn{flex:none;display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:var(--ph-soft);color:var(--ph);font-family:var(--font-d);font-weight:800}
+.pt{flex:1 1 240px;font-family:var(--font-d);font-weight:700;font-size:1.02rem}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{font-size:.78rem;font-weight:700;padding:3px 9px;border-radius:99px;background:var(--soft);color:var(--muted);white-space:nowrap}
+.chip.ok{background:var(--accent-soft);color:var(--accent)}.chip.todo{background:var(--warn-soft);color:var(--warn)}
+details.pack[open] summary{border-bottom:1px solid var(--line)}
+.body{padding:14px 18px 18px;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.body h4{margin:0 0 6px;font-family:var(--font-d);font-size:.92rem;letter-spacing:.02em}
+.body ul{margin:0;padding-left:18px;font-size:.95rem}.body li{margin:3px 0}
+.body a{color:var(--ph);font-weight:600}
+.body .muted{color:var(--muted)}
+.st{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;font-size:.95rem}
+.st i{font-style:normal;font-weight:700}.st .ok{color:var(--accent)}.st .todo{color:var(--warn)}
+footer{background:var(--head);color:#cfdcc8;margin-top:24px}footer .wrap{padding-top:24px;padding-bottom:28px;font-size:.92rem}footer a{color:#e6f0df}
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap">
-  <a class="brand" href="./" aria-label="FIOS Teacher home"><svg viewBox="0 0 64 64" width="36" height="36" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#16324F"/><path d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/><path d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/><path d="M15 33.5h26" stroke="#4FC3C3" stroke-width="5.5" stroke-linecap="round"/><circle cx="48" cy="33.5" r="3.8" fill="#FFD166"/></svg>FIOS <small>Teacher</small></a>
-  <span class="sp"></span>
-  <span class="who" id="who" hidden></span>
-  <button class="btn ghost" id="out" type="button" hidden>Sign out</button>
-  <a class="back" href="../" id="home-l">← FIOS Learning</a>
+<nav class="nav"><div class="wrap">
+  <a class="back" href="../" title="Back to all FIOS subjects"><span aria-hidden="true">←</span><span class="t">Subjects</span></a>
+  <a class="brand" href="./"><svg viewBox="0 0 64 64" width="32" height="32" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#16324F" stroke="rgba(255,255,255,.25)" stroke-width="2"/><path d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/><path d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/><path d="M15 33.5h26" stroke="#4FC3C3" stroke-width="5.5" stroke-linecap="round"/><circle cx="48" cy="33.5" r="3.8" fill="#FFD166"/></svg><span class="bw"><span>fios</span> <span style="font-family:var(--font-b);font-weight:600;opacity:.8">learning</span></span><span class="tag">Teacher</span></a>
+  <span class="preview">Preview · not public</span>
+</div></nav>
+<header class="hero"><div class="wrap">
+  <div class="eyebrow">FIOS Teacher</div>
+  <h1>Classroom packs for Irish science teachers</h1>
+  <p>One pack per chapter: the student resources teachers already use, plus answer keys, mark schemes, practical notes, PowerPoints and lesson plans. Leaving Cert Physics comes first.</p>
+  <div class="subj" aria-label="Subjects"><span class="on">⚛️ LC Physics</span><span>🌾 LC Ag Science · later</span><span>🔬 Junior Cycle Science · later</span></div>
 </div></header>
-
 <main><div class="wrap">
-  <p class="note" id="pv" hidden><b>Preview sign-in.</b> No sign-in service is connected yet, so any email and password will open the teacher area. Don't use a real password here.</p>
-  <div id="view"></div>
+  <p class="note"><b>This is a preview for planning.</b> Nothing here is for sale yet, and every student resource on FIOS stays free. Items marked “in preparation” do not exist yet, so they have no links.</p>
+  <section aria-labelledby="h-pack">
+    <div class="sec-h"><div><h2 id="h-pack">What a Physics chapter pack holds</h2><p>Built from the Physics site, so a pack always matches what students see.</p></div></div>
+    <div class="legend">
+      <div class="box inc"><h3>✓ Included now</h3><ul><li>Revision notes and key words</li><li>Student worksheet, chapter test and exam questions</li><li>Worked examples, numerical practice and quiz bank</li><li>Experiments with teacher notes and their specification outcome</li><li>A3 poster, flashcards, puzzles and class games</li><li>Simulations, where the chapter has them</li></ul></div>
+      <div class="box todo"><h3>… In preparation (teacher only)</h3><ul><li>Printable answer key for the worksheet and chapter test</li><li>Mark scheme for the exam questions</li><li>Chapter PowerPoint</li><li>Lesson plan</li><li>Practical notes for chapters with no listed experiment</li></ul></div>
+    </div>
+    <div class="stats" id="stats"></div>
+  </section>
+  <section aria-labelledby="h-list">
+    <div class="sec-h"><div><h2 id="h-list">Physics packs by chapter</h2><p>Open a chapter to see what its pack contains and what is still to be made.</p></div></div>
+    <div class="find"><label class="sr" for="f">Find a chapter</label><input id="f" type="search" placeholder="Find a chapter or topic…" autocomplete="off"><span class="ct" id="ct"></span></div>
+    <div class="packs" id="packs"><p>Loading packs…</p></div>
+  </section>
 </div></main>
-
-<footer>FIOS Learning · Grow what you know · Every student resource on FIOS Learning stays free.</footer>
-
-<script src="auth.js"></script>
+<footer><div class="wrap">FIOS Learning · Grow what you know · <a href="../physics/">Physics student site</a> · Preview built from the site's own data (<code>teacher/build_packs.py</code>).</div></footer>
 <script>
 (function(){
-var SUBJ={
-  ag:{name:"Agricultural Science",lv:"Leaving Cert",ic:"🌾",cls:"ag",site:"../ag/",blurb:"Soils, crops, animals and ecology."},
-  physics:{name:"Physics",lv:"Leaving Cert",ic:"🔭",cls:"ph",site:"../physics/",blurb:"Mechanics, light, electricity and modern physics."},
-  jc:{name:"Junior Cycle Science",lv:"Junior Cycle",ic:"🧪",cls:"jc",site:"../jc/",blurb:"Biological, chemical and physical world, Earth and space."}
-};
-var ORDER=["ag","physics","jc"];
-var view=document.getElementById("view");
+var P=null,el=document.getElementById("packs");
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
-
-function header(u){
-  document.getElementById("who").hidden=!u;
-  document.getElementById("out").hidden=!u;
-  if(u)document.getElementById("who").textContent=u.email;
-  document.getElementById("pv").hidden=!FiosAuth.isPreview;
+var GROUP=[["Notes",["Revision Notes","Keywords and Definitions","Worked Examples","Common mistakes"]],["Practice and assessment",["Student Worksheets","Chapter Tests","Examination Questions"]],["Class activities",["A3 Poster","Flashcards","Crosswords and Word Searches","Games","Simulation"]]];
+function ans(a,label){var done=a[1]&&a[0]===a[1];return '<i class="'+(done?'ok':'todo')+'">'+(done?'✓':'…')+'</i><span>'+label+': '+a[0]+' of '+a[1]+' answers written'+(done?', printable key to make':'')+'</span>'}
+function pack(p){
+  var f=p.files,h='<details class="pack" data-q="'+esc((p.n+' '+p.title+' '+p.secs.join(' ')).toLowerCase())+'"><summary><span class="pn">'+p.n+'</span><span class="pt">'+esc(p.title)+'</span><span class="chips">'+
+    '<span class="chip ok">'+f.length+' resources</span>'+(p.exps.length?'<span class="chip ok">'+p.exps.length+' experiment'+(p.exps.length>1?'s':'')+'</span>':'<span class="chip todo">No experiment listed</span>')+(p.hl?'<span class="chip">'+p.hl+' HL-only questions</span>':'')+'<span class="chip todo">Teacher items in preparation</span></span></summary><div class="body">';
+  GROUP.forEach(function(g){var L=f.filter(function(x){return g[1].indexOf(x.s)>=0});if(L.length)h+='<div><h4>'+g[0]+'</h4><ul>'+L.map(function(x){return '<li><a href="'+esc(x.p)+'">'+esc(x.t)+'</a></li>'}).join("")+'</ul></div>'});
+  h+='<div><h4>Experiments and specification</h4>'+(p.exps.length?'<ul>'+p.exps.map(function(e){return '<li><a href="../physics/#lab-'+e.n+'">E'+e.n+': '+esc(e.t)+'</a> <span class="muted">· outcome '+esc(e.spec)+'</span></li>'}).join("")+'</ul>':'<p class="muted" style="margin:0">No experiment is linked to this chapter in the site data.</p>')+'<p class="muted" style="margin:8px 0 0;font-size:.9rem">Also: '+p.numerical+' numerical practice items and '+p.quiz+' quiz questions with answers.</p></div>';
+  h+='<div><h4>Teacher items</h4><div class="st">'+ans(p.answers.worksheet,'Worksheet')+ans(p.answers.test,'Chapter test')+'<i class="todo">…</i><span>Exam questions: mark scheme to write ('+p.answers.exam[1]+' questions)</span><i class="todo">…</i><span>PowerPoint: in preparation</span><i class="todo">…</i><span>Lesson plan: in preparation</span></div></div>';
+  return h+'</div></details>';
 }
-
-function signInView(){
-  document.title="Sign in · FIOS Teacher";
-  view.innerHTML='<div class="signin"><div class="intro"><h1>FIOS Teacher</h1>'+
-    '<p>The teacher area of FIOS Learning, for Agricultural Science, Physics and Junior Cycle Science.</p>'+
-    '<ul><li class="ag">Ag Science</li><li class="ph">Physics</li><li class="jc">Junior Cycle Science</li></ul></div>'+
-    '<form class="form" id="f" novalidate><h2>Teacher sign in</h2>'+
-    '<label for="em">Email</label><input id="em" type="email" autocomplete="username" required>'+
-    '<label for="pw">Password</label><input id="pw" type="password" autocomplete="current-password" required>'+
-    '<button class="btn pri" type="submit">Sign in</button>'+
-    '<p class="err" id="err" role="alert"></p>'+
-    '<p class="small">Students don\'t need to sign in. Every student resource is free on <a href="../">FIOS Learning</a>.</p></form></div>';
-  document.getElementById("f").addEventListener("submit",function(e){
-    e.preventDefault();
-    var err=document.getElementById("err");err.textContent="";
-    FiosAuth.signIn(document.getElementById("em").value,document.getElementById("pw").value)
-      .then(function(){ if(location.hash&&location.hash!=="#/")route(); else location.hash="#/"; })
-      .catch(function(x){err.textContent=x.message||"Sign in failed."});
-  });
-  document.getElementById("em").focus();
+function draw(){
+  var q=(document.getElementById("f").value||"").trim().toLowerCase(),L=P.packs.filter(function(p){return !q||(p.n+' '+p.title+' '+p.secs.join(' ')).toLowerCase().indexOf(q)>=0});
+  el.innerHTML=L.map(pack).join("")||'<p>No chapter matches “'+esc(q)+'”.</p>';
+  document.getElementById("ct").textContent=L.length+" of "+P.packs.length+" packs";
 }
-
-function subjectsView(u){
-  document.title="Subjects · FIOS Teacher";
-  var h='<div class="hello"><h1>Choose a subject</h1><p>Signed in as '+esc(u.email)+'.</p></div><div class="subs">';
-  ORDER.forEach(function(k){var s=SUBJ[k];
-    h+='<a class="sub '+s.cls+'" href="#/'+k+'"><span class="ic" aria-hidden="true">'+s.ic+'</span><span class="lv">'+s.lv+'</span><h2>'+s.name+'</h2><p>'+s.blurb+'</p><span class="go">Open <span aria-hidden="true">→</span></span></a>';
-  });
-  view.innerHTML=h+'</div>';
-}
-
-function subjectView(k){
-  var s=SUBJ[k];
-  document.title=s.name+" · FIOS Teacher";
-  view.innerHTML='<p class="crumb"><a href="#/">Subjects</a> › '+s.name+'</p>'+
-    '<div class="shead '+s.cls+'"><span class="ic" aria-hidden="true">'+s.ic+'</span><div><span class="lv">'+s.lv+'</span><h1>'+s.name+'</h1></div></div>'+
-    '<div class="empty"><b>No teacher resources yet</b>Teacher resources for '+s.name+' will appear here.'+
-    '<div class="row"><a class="btn line" href="#/">← All subjects</a><a class="btn line" href="'+s.site+'">Open the student site</a></div></div>';
-}
-
-function route(){
-  var u=FiosAuth.current();header(u);
-  if(!u){signInView();return}
-  var k=(location.hash||"").replace(/^#\/?/,"");
-  if(SUBJ[k])subjectView(k);else subjectsView(u);
-  window.scrollTo(0,0);
-}
-document.getElementById("out").addEventListener("click",function(){FiosAuth.signOut().then(function(){history.replaceState(null,"",location.pathname);route()})});
-window.addEventListener("hashchange",route);
-route();
+fetch("packs.json").then(function(r){return r.json()}).then(function(d){
+  P=d;var s=function(k){return d.packs.reduce(function(a,p){return a+p.answers[k][0]},0)},t=function(k){return d.packs.reduce(function(a,p){return a+p.answers[k][1]},0)};
+  var U={};d.packs.forEach(function(p){p.exps.forEach(function(e){U[e.n]=1})});var ne=Object.keys(U).length;
+  document.getElementById("stats").innerHTML='<div class="stat"><b>'+d.packs.length+'</b><span>chapter packs</span></div><div class="stat"><b>'+s('worksheet')+' / '+t('worksheet')+'</b><span>worksheet answers written</span></div><div class="stat"><b>'+s('test')+' / '+t('test')+'</b><span>chapter test answers written</span></div><div class="stat"><b>'+s('exam')+' / '+t('exam')+'</b><span>exam question mark schemes</span></div><div class="stat"><b>'+ne+'</b><span>experiments with teacher notes</span></div>';
+  draw();document.getElementById("f").addEventListener("input",draw);
+}).catch(function(){el.innerHTML='<p>Sorry, the packs could not load. Please refresh.</p>'});
 })();
 </script>
 </body>
