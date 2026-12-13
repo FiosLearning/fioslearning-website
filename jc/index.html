@@ -328,7 +328,7 @@ footer .base{border-top:1px solid rgba(255,255,255,.1);padding:14px 20px 26px;te
 <footer><div class="wrap">
   <div><h4>FIOS Learning</h4><p>Fios is the Irish word for knowledge. Free revision for Irish students, with no sign-up and no ads.</p><p><a href="../">← All FIOS subjects</a></p></div>
   <div><h4>For students</h4><ul><li><a href="#chapters">All 37 chapters</a></li><li><a href="#levels">Bronze, Silver and Gold</a></li><li><a href="#practicals">Scientific Inquiry &amp; Practicals</a></li><li><a href="#quiz">Quizzes</a> · <a href="#cards">Flashcards</a> · <a href="#games">Games</a></li></ul></div>
-  <div id="teachers"><h4>For teachers <span class="soon">Coming soon</span></h4><p>FIOS Teacher will offer classroom packs for teachers. Every resource for students on this site stays free.</p></div>
+  <div id="teachers"><h4>For teachers</h4><p>Every worksheet, test and practical here is free to print and use in class.</p></div>
 </div><div class="base foot">Print on A4. Resources follow the Junior Cycle Science specification. Printable answer keys are not on this site: answers appear after you finish a quiz. Your progress is saved on this device only.</div></footer>
 <div id="toasts" aria-live="polite"></div>
 <script src="game.js"></script>
@@ -384,7 +384,7 @@ function home(scrollTo){
     '<button class="fchip" data-f="all" type="button">All <span class="ct">'+D.chapters.length+'</span></button>';
   Object.keys(SKEY).forEach(function(k){var s=SKEY[k],L=D.chapters.filter(function(c){return c.s===s});if(L.length)h+='<button class="fchip" data-f="'+k+'" type="button" style="--fc:'+COL[s]+'">'+SEMO[s]+' '+s.replace(" World","")+' <span class="ct">'+L.length+'</span></button>'});
   h+='<a class="fchip" href="#practicals" style="--fc:#5b6b2e">🧪 Scientific Inquiry &amp; Practicals</a><label class="ffind"><span class="sr">Find a chapter</span><input id="ff" type="search" placeholder="Find a chapter…" autocomplete="off"></label></div><div id="cl"></div></section>';
-  h+='<section class="sec" aria-label="For teachers"><div class="teach"><span class="e" aria-hidden="true">👩‍🏫</span><div><b>Teaching Junior Cycle Science?</b><span>Every resource here is free to print and use in class. FIOS Teacher, with classroom packs, is coming soon.</span></div></div></section>';
+  h+='<section class="sec" aria-label="For teachers"><div class="teach"><span class="e" aria-hidden="true">👩‍🏫</span><div><b>Teaching Junior Cycle Science?</b><span>Every resource here is free to print and use in class.</span></div></div></section>';
   app.innerHTML=h;
   drawList();
   app.querySelectorAll(".fchip[data-f]").forEach(function(b){b.onclick=function(){FILT=b.getAttribute("data-f");drawList()}});
