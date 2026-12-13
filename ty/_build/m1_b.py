@@ -1,4 +1,4 @@
-# Module 2: CSI Forensic Science. Lessons 6-10.
+# Module 1: Forensic Science. Lessons 6-10.
 
 L6 = dict(
 n=6, title="DNA",
@@ -161,7 +161,8 @@ slides=[
  dict(t="Observation or conclusion?", b=["Observation: 'it fizzed'","Conclusion: 'it is a carbonate'","Record observations first, then decide"]),
  dict(t="Activity", b=["Test the four known powders: build your key","Test unknown X (from the scene)","Test unknown Y (from D's apron)","Use your key to identify them"]),
  dict(t="Case update", b=["What is X? What is Y?","The volcano display at the fair used baking soda","Does the powder link D to the scene?"]),
- dict(t="Red herrings", b=["Evidence can look important and still mean nothing","Good investigators test, rather than assume","Exit ticket: what did the powder evidence show?"])],
+ dict(t="Red herrings", b=["Evidence can look important and still mean nothing","Good investigators test, rather than assume","The powder pointed at D, but the tests cleared her"]),
+ dict(t="Exit ticket", b=["What is X? How do you know?","Does the powder link D to the scene?","Why must you never taste an unknown powder?"])],
 ws=[
  dict(h="Key words", type="keywords"),
  dict(h="Questions", qs=[

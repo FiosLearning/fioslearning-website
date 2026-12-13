@@ -1,4 +1,4 @@
-# Module 2: CSI Forensic Science. Lessons 1-5.
+# Module 1: Forensic Science. Lessons 1-5.
 # ws / act questions: (question, answer_lines, model_answer)
 
 L1 = dict(
@@ -28,7 +28,7 @@ plan=[
  (5,"Starter","Show the 'breaking news' slide. Students suggest what investigators should do first. Collect ideas on the board without judging them."),
  (10,"Teach","Locard's exchange principle and the steps at a scene: secure, record, search, collect, package, chain of custody. Use the scene map to point out each evidence marker."),
  (10,"Activity part 1","Trace transfer test: students press sticky tape on a partner's sleeve, stick it on paper and examine it with a hand lens. Discuss what they found and what it proves (and doesn't prove)."),
- (20,"Activity part 2","Teams study the scene map and evidence list, sketch the scene, and complete the evidence plan: what each item is, how to collect it, which test to use."),
+ (25,"Activity part 2","Teams study the scene map and evidence list, sketch the scene, and complete the evidence plan: what each item is, how to collect it, which test to use."),
  (10,"Case update and plenary","Introduce the four suspects in the Case File. Exit ticket: one thing every contact leaves, and one way evidence can be contaminated.")],
 support="Give the evidence-to-test matching as a cut-and-stick card sort instead of a written table.",
 stretch="Ask which piece of evidence would be most useful in court and why; introduce the idea that evidence can only support, not prove, a conclusion.",

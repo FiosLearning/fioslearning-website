@@ -240,25 +240,43 @@ def t_next(D, L, nxt, n, case):
         st = D.rect(sl, D.W - Inches(4.6), Inches(1.4), Inches(3.8), Inches(1.6), None, line=TH["r"], lw=6, rot=-10)
         D.shape_text(st, "SOLVED", 54, TH["r"], TH["head"])
 
+def phase(L, *names):
+    for m, p, w in L["plan"]:
+        if any(p.startswith(n) for n in names): return "%s (%d min): %s" % (p, m, w)
+    return ""
+
+def note_for(L, kind, d, extra=""):
+    if kind == "starter": base = phase(L, "Starter")
+    elif kind == "mission": base = "Read the mission aloud. Success criteria: " + " / ".join(L["success"])
+    elif kind == "lab": base = phase(L, "Activity", "Prepare", "Court") + " Safety: " + " ".join(L["safety"])
+    elif kind == "case": base = phase(L, "Case update", "Careers", "Verdict")
+    elif kind == "exit": base = phase(L, "Plenary", "Reflection", "Case update and plenary") + " Homework or portfolio: " + L["homework"]
+    elif kind == "fact": base = "Fact slide: read it out and ask the class if it surprises them. Useful as a brain break between teaching and the practical."
+    else: base = phase(L, "Teach")
+    return ((extra + "\n\n") if extra else "") + "LESSON PLAN: " + base
+
 def slides(L, path, modname, nxt=None, case="The Case of the Vanishing Trophy"):
     D = Deck(); t_title(D, L, modname, case)
+    D.prs.slides[0].notes_slide.notes_text_frame.text = "Hook: " + L["hook"] + "\n\nBEFORE THE LESSON: " + " ".join(L["prep"]) + "\n\nLEARNING INTENTIONS: " + " / ".join(L["intentions"])
     plan = {p: m for m, p, _ in L["plan"]}
     starter_m = L["plan"][0][0]; act_m = next((m for m, p, _ in L["plan"] if p.startswith("Activity") or p in ("Court", "Prepare")), 25)
     acts = [m for m, p, _ in L["plan"] if p.startswith("Activity") or p in ("Court", "Prepare")] or [25]; ai = 0
     n = 2; fact_done = False
     for i, d in enumerate(L["slides"]):
         t = d["t"]; tl = t.lower()
-        if i == 0: t_starter(D, L, d, n, starter_m)
-        elif tl == "learning intentions": t_mission(D, L, d, n)
-        elif tl.startswith("exit ticket") or tl in ("plenary",) or (i == len(L["slides"]) - 1): t_exit(D, L, d, n)
-        elif tl.startswith("case update") or tl.startswith("meet the suspects"): t_case(D, L, d, n)
+        if i == 0: t_starter(D, L, d, n, starter_m); kind = "starter"
+        elif tl == "learning intentions": t_mission(D, L, d, n); kind = "mission"
+        elif tl.startswith("exit ticket") or tl in ("plenary",) or (i == len(L["slides"]) - 1): t_exit(D, L, d, n); kind = "exit"
+        elif tl.startswith("case update") or tl.startswith("meet the suspects"): t_case(D, L, d, n); kind = "case"
         elif tl.startswith("activity") or tl.startswith("plan your case") or tl.startswith("in court"):
-            t_lab(D, L, d, n, acts[min(ai, len(acts) - 1)]); ai += 1
-        elif d.get("img"): t_image(D, L, d, n)
-        else: t_cards(D, L, d, n)
-        if d.get("notes"): D.prs.slides[-1].notes_slide.notes_text_frame.text = d["notes"]
+            t_lab(D, L, d, n, acts[min(ai, len(acts) - 1)]); ai += 1; kind = "lab"
+        elif d.get("img"): t_image(D, L, d, n); kind = "teach"
+        else: t_cards(D, L, d, n); kind = "teach"
+        D.prs.slides[-1].notes_slide.notes_text_frame.text = note_for(L, kind, d, d.get("notes", ""))
         n += 1
-        if i == 2 and not fact_done: t_fact(D, L, n); n += 1; fact_done = True
+        if i == 2 and not fact_done:
+            t_fact(D, L, n); D.prs.slides[-1].notes_slide.notes_text_frame.text = note_for(L, "fact", None); n += 1; fact_done = True
     t_next(D, L, nxt, n, case)
+    D.prs.slides[-1].notes_slide.notes_text_frame.text = ("Teaser for next lesson: " + nxt["title"] + ". Remind students to bring their Case File.") if nxt else "Read the epilogue from the answer key, then hand out certificates."
     D.prs.core_properties.title = "Lesson %d: %s" % (L["n"], L["title"]); D.prs.core_properties.author = "FIOS Learning"
     D.prs.save(path)

@@ -24,7 +24,7 @@ IMG = "/home/claude/tybuild/img/"
 KIND_COL = {"Worksheet": colors.HexColor("#2e7d32"), "Activity": colors.HexColor("#b3541e"), "Lesson plan": colors.HexColor("#2b3f8c"),
             "Answer key": colors.HexColor("#7a2e3a"), "Teacher guide": colors.HexColor("#173a24"), "Case File": colors.HexColor("#7a2e3a"),
             "Equipment and preparation": colors.HexColor("#8a5a00"), "Safety notes": colors.HexColor("#9b1c24"),
-            "Rubric and feedback": colors.HexColor("#2b3f8c"), "Portfolio reflection": colors.HexColor("#1f6b5c"), "Certificate": GOLD}
+            "Rubric and feedback": colors.HexColor("#2b3f8c"), "Support pack": colors.HexColor("#1f6b5c"), "Printing checklist": colors.HexColor("#8a5a00"), "Portfolio reflection": colors.HexColor("#1f6b5c"), "Certificate": GOLD}
 
 st = {}
 def S(name, **kw):
@@ -138,5 +138,47 @@ def make_doc(path, kind, title, subtitle, story_fn, header_right, landscape_page
     story = [Pill(kind, KIND_COL.get(kind, GREEN)), Spacer(1, 5), P(esc(title), "h1")]
     if subtitle: story += [Spacer(1, 3), P(esc(subtitle), "hook")]
     story += [Spacer(1, 8)]
-    story += story_fn(doc.width)
+    body = story_fn(doc.width); out = []
+    for f in body:
+        if isinstance(f, Paragraph) and f.style.name in ("h2", "h3"): out.append(CondPageBreak(42*mm if f.style.name == "h2" else 30*mm))
+        out.append(f)
+    story += out
     doc.build(story)
+
+class TimeLine(Flowable):
+    """Horizontal timeline 20:30 to 22:30 with 15-minute ticks. marked=True adds the event labels (support version)."""
+    def __init__(self, marked=False, events=None): super().__init__(); self.marked = marked; self.events = events or []
+    def wrap(self, aw, ah): self.aw = aw; return aw, (62*mm if self.marked else 34*mm)
+    def draw(self):
+        c = self.canv; y = 20*mm if not self.marked else 34*mm; x0, x1 = 8, self.aw - 8
+        c.setStrokeColor(INK); c.setLineWidth(2); c.line(x0, y, x1, y)
+        for i in range(9):
+            x = x0 + (x1 - x0) * i / 8; c.setLineWidth(1.2 if i % 2 == 0 else 0.6); c.line(x, y - (5 if i % 2 == 0 else 3), x, y + (5 if i % 2 == 0 else 3))
+            if i % 2 == 0:
+                c.setFont("SS-Semi", 9); c.setFillColor(INK); c.drawCentredString(x, y - 14, "%d:%02d" % (20 + (30 + 15*i) // 60, (30 + 15*i) % 60))
+        c.setFillColor(colors.HexColor("#fdecea")); c.setStrokeColor(RED); c.setLineWidth(0.8)
+        xa = x0 + (x1 - x0) * 60/120; xb = x0 + (x1 - x0) * 105/120
+        by = y - 30 if self.marked else y + 8
+        c.rect(xa, by, xb - xa, 9, stroke=1, fill=1); c.setFillColor(RED); c.setFont("SS-Bold", 8); c.drawCentredString((xa + xb)/2, by + 2.5, "Theft window 21:30 to 22:15")
+        if self.marked:
+            for k, (t, lab) in enumerate(self.events):
+                hh, mm_ = map(int, t.split(":")); m = (hh*60 + mm_) - (20*60 + 30); x = x0 + (x1 - x0) * m / 120
+                c.setStrokeColor(MUTED); c.setLineWidth(0.6); top = y + 22 + (k % 3) * 22
+                c.line(x, y, x, top); c.setFillColor(INK); c.setFont("SS-Semi", 8); c.drawString(x + 2, top - 3, t)
+
+class AxesGraph(Flowable):
+    def __init__(self, xl, yl, x0, x1, xs, y0, y1, ys, h=120*mm): super().__init__(); self.a = (xl, yl, x0, x1, xs, y0, y1, ys); self.h = h
+    def wrap(self, aw, ah): self.aw = aw; return aw, self.h
+    def draw(self):
+        xl, yl, x0, x1, xs, y0, y1, ys = self.a; c = self.canv; L, B = 18*mm, 14*mm; Wd, Hd = self.aw - L - 4*mm, self.h - B - 4*mm
+        c.setStrokeColor(colors.HexColor("#d9e6dc")); c.setLineWidth(0.3)
+        for i in range(41): x = L + Wd * i / 40; c.line(x, B, x, B + Hd)
+        for i in range(31): y = B + Hd * i / 30; c.line(L, y, L + Wd, y)
+        c.setStrokeColor(INK); c.setLineWidth(1.4); c.line(L, B, L + Wd, B); c.line(L, B, L, B + Hd)
+        c.setFont("SS", 8.5); c.setFillColor(INK)
+        v = x0
+        while v <= x1 + 1e-9: x = L + Wd * (v - x0) / (x1 - x0); c.line(x, B, x, B - 3); c.drawCentredString(x, B - 11, ("%g" % v)); v += xs
+        v = y0
+        while v <= y1 + 1e-9: y = B + Hd * (v - y0) / (y1 - y0); c.line(L, y, L - 3, y); c.drawRightString(L - 5, y - 3, ("%g" % v)); v += ys
+        c.setFont("SS-Bold", 10); c.drawCentredString(L + Wd / 2, 0, xl)
+        c.saveState(); c.translate(4, B + Hd / 2); c.rotate(90); c.drawCentredString(0, 0, yl); c.restoreState()

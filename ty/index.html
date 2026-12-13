@@ -131,6 +131,12 @@ a.lrow:hover{border-color:var(--accent)}
 .pn small{display:block;color:var(--muted);font-weight:600}
 .pn .nx{text-align:right;grid-column:2}
 h2.s{font-size:1.25rem;margin:26px 0 10px}
+.card.print{border-color:#d9b44a;border-width:2px}
+.pl{list-style:none;padding:0!important;margin:0}
+.pl li{padding:7px 0;border-top:1px solid var(--line)}
+.pl li:first-child{border-top:0}
+.pl b{display:block;font-size:.96rem;line-height:1.3}
+.pl span{font-size:.88rem;color:var(--muted)}
 footer{margin-top:56px;background:var(--head);color:rgba(255,255,255,.85);padding:30px 0}
 footer .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
 @media (max-width:760px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
@@ -228,13 +234,14 @@ function lessonPage(m,n){
    '<div class="mhead" style="background:'+m.colour+'"><span class="ic" aria-hidden="true">'+m.icon+'</span><div><span class="eyebrow" style="margin:0;color:#ffe7a8">Lesson '+n+' of 10 · one hour</span><h1>'+esc(L.title)+'</h1><p>'+esc(L.hook)+'</p></div></div>'+
    '<div class="res4">'+
    '<a class="rbtn r-sl" href="'+f("slides")+'" download><span class="e" aria-hidden="true">📊</span><b>PowerPoint</b><span>Editable .pptx with notes</span></a>'+
-   '<a class="rbtn r-pl" href="'+f("plan")+'" target="_blank" rel="noopener"><span class="e" aria-hidden="true">📝</span><b>Lesson plan</b><span>Timed one-hour plan (PDF)</span></a>'+
+   '<a class="rbtn r-pl" href="'+f("plan")+'" target="_blank" rel="noopener"><span class="e" aria-hidden="true">📝</span><b>Lesson plan</b><span>One-hour plan with print list (PDF)</span></a>'+
    '<a class="rbtn r-ws" href="'+f("worksheet")+'" target="_blank" rel="noopener"><span class="e" aria-hidden="true">✏️</span><b>Worksheet</b><span>Key words and questions (PDF)</span></a>'+
    '<a class="rbtn r-ac" href="'+f("activity")+'" target="_blank" rel="noopener"><span class="e" aria-hidden="true">🧪</span><b>Activity</b><span>'+esc(L.activity)+' (PDF)</span></a></div>'+
    '<div class="grid2"><div><h2 class="s" style="margin-top:0">Learning intentions</h2><ul>'+L.intentions.map(function(x){return '<li>'+esc(x)+'</li>'}).join("")+'</ul>'+
    '<h2 class="s">Success criteria</h2><ul>'+L.success.map(function(x){return '<li>'+esc(x)+'</li>'}).join("")+'</ul>'+
    '<h2 class="s">Key words</h2><div class="kw">'+L.keywords.map(function(k){return '<div>'+esc(k[0])+'</div><div>'+esc(k[1])+'</div>'}).join("")+'</div></div>'+
-   '<aside class="side"><div class="card" style="margin-bottom:16px"><h3>Activity: '+esc(L.activity)+'</h3><p style="margin:0;color:var(--muted)">'+esc(L.aim)+'</p></div>'+
+   '<aside class="side"><div class="card print" style="margin-bottom:16px"><h3>🖨️ Print for this lesson</h3><ul class="pl">'+L.print.map(function(r){return '<li><b>'+esc(r[0])+'</b><span>'+esc(r[1])+(r[2]?' · '+esc(r[2]):'')+'</span></li>'}).join("")+'</ul><p style="margin:8px 0 0;font-size:.9rem"><a href="csi/printing-checklist.pdf" target="_blank" rel="noopener">Printing checklist for the whole module</a></p></div>'+
+   '<div class="card" style="margin-bottom:16px"><h3>Activity: '+esc(L.activity)+'</h3><p style="margin:0;color:var(--muted)">'+esc(L.aim)+'</p></div>'+
    '<div class="card" style="margin-bottom:16px"><h3>You will need</h3><ul>'+L.equipment.map(function(x){return '<li>'+esc(x)+'</li>'}).join("")+'</ul></div>'+
    '<div class="card"><h3>Safety</h3><ul>'+L.safety.map(function(x){return '<li>'+esc(x)+'</li>'}).join("")+'</ul><p style="margin:8px 0 0;font-size:.9rem;color:var(--muted)">Check against your school\'s safety procedures.</p></div></aside></div>'+
    '<p style="margin-top:18px;color:var(--muted)">Students also need their <a href="csi/case-file.pdf" target="_blank" rel="noopener">Case File</a>. Model answers are in the <a href="csi/answer-key.pdf" target="_blank" rel="noopener">answer key</a> (it gives away the ending).</p>'+

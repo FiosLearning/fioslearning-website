@@ -4,6 +4,7 @@ from render_pdf import *
 from m1_a import L1, L2, L3, L4, L5
 from m1_b import L6, L7, L8, L9, L10
 LESSONS = [L1, L2, L3, L4, L5, L6, L7, L8, L9, L10]
+from m1_print import PRINT, SUPPORT_REF
 OUT = "/home/claude/fioslearning-website/ty/csi/"
 os.makedirs(OUT, exist_ok=True)
 MODNAME = "Module 2: CSI Forensic Science"
@@ -66,12 +67,20 @@ def worksheet(L):
         return s
     make_doc(OUT + fname(L, "worksheet.pdf"), "Worksheet", "Lesson %d: %s" % (L["n"], L["title"]), L["hook"], story, hdr(L))
 
+def act_time(L):
+    prac = sum(m for m, p, _ in L["plan"] if p.startswith("Activity") or p in ("Prepare", "Court"))
+    extra = [(m, p) for m, p, _ in L["plan"] if p == "Case update" or p == "Careers"]
+    if extra:
+        m, p = extra[0]
+        return "%d minutes (%d for the practical, %d for the %s)" % (prac + m, prac, m, "case questions" if p == "Case update" else "careers task")
+    return "%d minutes" % prac
+
 # ---------------- activity ----------------
 def activity(L):
     A = L["act"]
     def story(w):
         s = [name_line(), Spacer(1, 6), callout("Aim", A["aim"], bg=SOFT, border=LINE), Spacer(1, 4),
-             P("<b>Time:</b> %s &nbsp;&nbsp; <b>Work in:</b> %s" % (esc(A["time"]), esc(A["groups"])), "body"),
+             P("<b>Time:</b> %s &nbsp;&nbsp; <b>Work in:</b> %s" % (esc(act_time(L)), esc(A["groups"])), "body"),
              P("You will need", "h2")] + bullets(L["equipment"])
         if L["safety"] and L["safety"] != ["None beyond normal classroom rules."]:
             s += [Spacer(1, 6), callout("Stay safe", L["safety"], bg=colors.HexColor("#fdecea"), border=RED)]
@@ -79,9 +88,9 @@ def activity(L):
         if A.get("doc"):
             d = A["doc"]; s += [P(esc(d["title"]), "h2"), tbl(["Time", "Record"], d["rows"], widths=[w*.12, w*.88], zebra=True),
                                 P("Statements given to Gardaí", "h2"), tbl(["Suspect", "Statement"], A["statements"], widths=[w*.25, w*.75], zebra=True),
-                                P("Timeline: 20:30 to 22:30", "h2"), Box("Mark each event on the line in time order", 38*mm)]
+                                P("Timeline: 20:30 to 22:30", "h2"), TimeLine(False)]
         for lab, n in A.get("boxes", []): s += [Spacer(1, 8), Box(lab, n*14*mm)]
-        if A.get("circles"): s += [P("Drawings", "h2"), Circles(A["circles"])]
+        if A.get("circles"): s += [CondPageBreak(75*mm), KeepTogether([P("Drawings", "h2"), Circles(A["circles"])])]
         if A.get("table"):
             t = A["table"]; nc = len(t["cols"])
             s += [P("Results", "h2"), tbl(t["cols"], t["rows"], widths=[w/nc]*nc, minh=10*mm)]
@@ -118,19 +127,20 @@ def lesson_plan(L):
         s[0]._cellvalues[0] = [P("<b>At a glance</b>", "cellh"), P("", "cellh")]
         s += [P("Learning intentions", "h2")] + bullets(L["intentions"]) + [P("Success criteria", "h2")] + bullets(L["success"])
         s += [P("Key words", "h2"), P(", ".join(esc(k) for k, _ in L["keywords"]), "body")]
+        s += [P("Print before the lesson", "h2"), tbl(["What to print", "Copies (class of 24)", "Notes"], [list(r) for r in PRINT[L["n"]]], widths=[w*.45, w*.17, w*.38], zebra=True, head=colors.HexColor("#8a5a00"))]
         s += [P("Equipment", "h2")] + bullets(L["equipment"]) + [P("Before the lesson", "h2")] + bullets(L["prep"])
         s += [Spacer(1, 6), callout("Safety", L["safety"] + ["Check against your school's safety statement and risk assessment."], bg=colors.HexColor("#fdecea"), border=RED)]
         t0 = 0; rows = []
         for mins, phase, what in L["plan"]:
             rows.append(["%d to %d min" % (t0, t0 + mins), phase, what]); t0 += mins
         s += [CondPageBreak(70*mm), P("Lesson outline (%d minutes)" % t0, "h2"), tbl(["Time", "Phase", "What happens"], rows, widths=[w*.15, w*.17, w*.68], zebra=True)]
-        s += [P("Differentiation", "h2"), P("<b>Support:</b> " + esc(L["support"])), Spacer(1, 3), P("<b>Stretch:</b> " + esc(L["stretch"]))]
+        s += [P("Differentiation", "h2"), P("<b>Support:</b> " + esc(L["support"]) + " <i>(" + SUPPORT_REF[L["n"]] + ")</i>"), Spacer(1, 3), P("<b>Stretch:</b> " + esc(L["stretch"]))]
         exit_slide = L["slides"][-1]
         s += [P("Assessment", "h2"), P("<b>During the lesson:</b> questioning, and checking the Activity sheet against the success criteria."),
               P("<b>Exit ticket:</b> " + esc(" / ".join(exit_slide["b"]))),
               P("<b>Homework or portfolio:</b> " + esc(L["homework"]))]
         s += [P("Resources for this lesson", "h2")] + bullets([fname(L, "slides.pptx") + " (PowerPoint)", fname(L, "worksheet.pdf"), fname(L, "activity.pdf"),
-                                                              "Case File (students keep it all module)", "Answer key (teacher)"])
+                                                              "Case File (students keep it all module)", "Support pack, page %d" % L["n"], "Answer key (teacher)", "Printing checklist (all lessons)"])
         return s
     make_doc(OUT + fname(L, "lesson-plan.pdf"), "Lesson plan", "Lesson %d: %s" % (L["n"], L["title"]), L["hook"], story, hdr(L))
 
@@ -243,9 +253,13 @@ SHOP = [("Hand lenses", "12"), ("Soft pencils (2B or softer)", "24"), ("Clear st
         ("Golden syrup", "1 tin"), ("Red food colouring", "1 bottle"), ("Droppers or pipettes", "12"), ("Lining paper or newspaper", "1 roll"),
         ("Metre sticks", "6"), ("Protractors", "6"), ("Aprons", "24"), ("Strawberries", "2 punnets"), ("Zip-lock bags", "15"), ("Washing-up liquid", "1 bottle"),
         ("Table salt", "1 small bag"), ("Isopropyl alcohol 70% or higher (or ethanol)", "500 ml"), ("Test tubes or narrow clear cups", "12"), ("Wooden skewers", "12"),
-        ("Tape measures", "6"), ("Graph paper", "1 pack"), ("Calculators", "12"), ("Baking soda, cornflour, salt, sugar, plain flour", "1 small bag each"),
+        ("Tape measures", "6"), ("Rulers (30 cm)", "24"), ("Graph paper", "1 pack"), ("Calculators", "12"), ("Baking soda, cornflour, salt, sugar, plain flour", "1 small bag each"),
         ("Vinegar", "500 ml"), ("Dilute iodine solution", "100 ml"), ("Spotting tiles or egg cartons", "6"), ("Safety glasses", "24"), ("Disposable gloves", "1 box"),
-        ("Highlighters (four colours)", "6 sets"), ("Paper towels", "2 rolls")]
+        ("Highlighters (four colours)", "6 sets"), ("Paper towels", "2 rolls"), ("Wet wipes", "1 pack"),
+        ("Smooth clean surfaces for latent prints (CD cases, glass or plastic tiles)", "6"), ("Paper clips", "1 box"),
+        ("Clipboards or boards that can be propped at an angle", "6"), ("Dropper bottles (for vinegar, water, iodine)", "18"),
+        ("Spatulas or lolly sticks", "12"), ("Small pots with lids (for powders)", "36"), ("Envelopes (for fibre samples)", "30"),
+        ("Funnels (optional, for filtering)", "12"), ("Optional mock scene: tape, numbered cards (see labels-and-markers.pdf)", "1 set")]
 
 def equipment():
     def story(w):
@@ -335,11 +349,14 @@ def export_json():
         ["answer-key.pdf", "Answer key", "Model answers for every sheet. Includes the case solution"],
         ["rubric-and-feedback.pdf", "Rubric", "Court presentation rubric for Lesson 10"],
         ["portfolio-reflection.pdf", "Portfolio reflection", "End-of-module reflection for the TY portfolio"],
-        ["certificate.pdf", "Certificate", "Forensic Investigator certificate"]]}
+        ["certificate.pdf", "Certificate", "Forensic Investigator certificate"],
+        ["printing-checklist.pdf", "Printing checklist", "Everything to print, lesson by lesson, with copies for a class of 24"],
+        ["support-pack.pdf", "Support pack", "Differentiation sheets: one page per lesson"],
+        ["labels-and-markers.pdf", "Labels and evidence markers", "Evidence markers, pen, fibre and powder labels"]]}
     for L in LESSONS:
         out["lessons"].append({"n": L["n"], "title": L["title"], "hook": L["hook"], "intentions": L["intentions"], "success": L["success"],
             "keywords": L["keywords"], "equipment": L["equipment"], "safety": L["safety"], "activity": L["act"]["title"], "aim": L["act"]["aim"],
-            "dimension": L["dimension"], "files": {k: fname(L, v) for k, v in [("slides", "slides.pptx"), ("plan", "lesson-plan.pdf"), ("worksheet", "worksheet.pdf"), ("activity", "activity.pdf")]}})
+            "dimension": L["dimension"], "print": [list(r) for r in PRINT[L["n"]]], "files": {k: fname(L, v) for k, v in [("slides", "slides.pptx"), ("plan", "lesson-plan.pdf"), ("worksheet", "worksheet.pdf"), ("activity", "activity.pdf")]}})
     for e in out["extras"]: assert os.path.exists(OUT + e[0]), e
     json.dump(out, open(OUT + "lessons.json", "w"), ensure_ascii=False, separators=(",", ":"))
     print("lessons.json", os.path.getsize(OUT + "lessons.json"))
