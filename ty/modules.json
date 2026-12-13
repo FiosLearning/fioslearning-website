@@ -260,8 +260,8 @@
    "short": "Science of the Impossible",
    "icon": "✨",
    "colour": "#3d2a8c",
-   "status": "planned",
-   "blurb": "Invisibility, levitation, walking on liquid and time travel. Students find out which 'impossible' things science can actually do, and bust a few myths along the way.",
+   "status": "ready",
+   "blurb": "Vanishing glass, floating magnets, walking on liquid, time travel and mind reading. Every lesson opens an Impossible File: teams test the claim themselves and stamp a verdict of busted, plausible or confirmed. They finish by pitching an impossible invention.",
    "big_idea": "Many things that sound impossible follow simple rules of physics and chemistry; science is how we tell real from fake.",
    "dimensions": [
     "Being a Learner: testing claims and myths",
@@ -272,63 +272,70 @@
     {
      "n": 1,
      "title": "Impossible? Says Who?",
-     "summary": "How science tests claims, and 'impossible' things that became real."
+     "summary": "Explain how scientists test a claim with evidence."
     },
     {
      "n": 2,
      "title": "Invisibility",
-     "summary": "Make glass disappear in oil, and find out how cloaking works."
+     "summary": "Explain refraction and why we can see clear objects."
     },
     {
      "n": 3,
      "title": "Levitation",
-     "summary": "Magnets, air pressure and floating ping-pong balls."
+     "summary": "Explain how magnets can make objects float."
     },
     {
      "n": 4,
      "title": "Walking on Liquid",
-     "summary": "Make a non-Newtonian fluid from cornflour and test it."
+     "summary": "Describe the difference between Newtonian and non-Newtonian fluids."
     },
     {
      "n": 5,
      "title": "Time Travel",
-     "summary": "The speed of light, and why satellite clocks run at a different rate."
+     "summary": "Explain why looking at distant objects means seeing the past."
     },
     {
      "n": 6,
      "title": "Superheroes vs Physics",
-     "summary": "Super strength, spider silk and falling from height: what physics allows."
+     "summary": "Explain air resistance and terminal velocity."
     },
     {
      "n": 7,
      "title": "Fire Tricks",
-     "summary": "The fire triangle, and why a paper cup of water doesn't burn (teacher demonstration)."
+     "summary": "Describe the fire triangle."
     },
     {
      "n": 8,
      "title": "Mind Reading?",
-     "summary": "Brain scanners, brain-computer interfaces and how mind-reading tricks really work."
+     "summary": "Describe what brain scanners and brain-computer interfaces can and can't do."
     },
     {
      "n": 9,
      "title": "Myth Busters and Careers",
-     "summary": "Design a test to bust a myth, and careers in research and engineering."
+     "summary": "Design and carry out a fair test of a popular myth."
     },
     {
      "n": 10,
      "title": "Impossible Invention Pitch",
-     "summary": "Pitch an 'impossible' invention, with the science that could make it work."
+     "summary": "Choose an 'impossible' invention and research the real science behind it."
     }
    ],
    "equipment": [
-    "Pyrex or borosilicate glass items, vegetable oil or glycerine",
-    "Magnets of different strengths",
-    "Hairdryer, ping-pong balls",
-    "Cornflour, water, trays",
-    "Paper cups, candle or Bunsen burner (teacher demonstration only)",
-    "Card, scissors, tape for myth tests"
+    "Postcards or index cards",
+    "Scissors",
+    "Salt",
+    "String",
+    "Pyrex or borosilicate test tubes or small beakers",
+    "Vegetable oil or glycerine",
+    "Clear plastic cups",
+    "Ring magnets",
+    "Hairdryers (cool setting)",
+    "Ping-pong balls",
+    "Cornflour",
+    "Marbles"
    ],
-   "n": 4
+   "n": 4,
+   "folder": "impossible"
   },
   {
    "id": "space",
