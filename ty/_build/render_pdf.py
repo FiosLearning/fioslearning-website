@@ -129,7 +129,7 @@ def make_doc(path, kind, title, subtitle, story_fn, header_right, landscape_page
         c.setFont("SS-Bold", 9); c.setFillColor(GOLD); c.drawString(15*mm + pdfmetrics.stringWidth("fios learning   ", "SS-Black", 13), H - 10.6*mm, "TY SCIENCE")
         c.setFillColor(CREAM); c.setFont("SS-Semi", 9.5); c.drawRightString(W - 15*mm, H - 10.6*mm, header_right)
         c.setFillColor(MUTED); c.setFont("SS", 8.5)
-        c.drawString(15*mm, 9*mm, footer or "FIOS Learning · TY Science · Module 1: Forensic Science · Free to print and use in class")
+        c.drawString(15*mm, 9*mm, footer or "FIOS Learning · TY Science · Module 2: CSI Forensic Science · Free to print and use in class")
         c.drawRightString(W - 15*mm, 9*mm, "%s · page %d" % (kind, d.page)); c.restoreState()
     doc = BaseDocTemplate(path, pagesize=size, leftMargin=15*mm, rightMargin=15*mm, topMargin=24*mm, bottomMargin=16*mm,
                           title="%s: %s" % (kind, title), author="FIOS Learning", subject="TY Science")

@@ -1,4 +1,4 @@
-# Module 1: Forensic Science. Lessons 6-10.
+# Module 2: CSI Forensic Science. Lessons 6-10.
 
 L6 = dict(
 n=6, title="DNA",

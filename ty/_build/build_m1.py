@@ -4,9 +4,9 @@ from render_pdf import *
 from m1_a import L1, L2, L3, L4, L5
 from m1_b import L6, L7, L8, L9, L10
 LESSONS = [L1, L2, L3, L4, L5, L6, L7, L8, L9, L10]
-OUT = "/home/claude/fioslearning-website/ty/m1/"
+OUT = "/home/claude/fioslearning-website/ty/csi/"
 os.makedirs(OUT, exist_ok=True)
-MODNAME = "Module 1: Forensic Science"
+MODNAME = "Module 2: CSI Forensic Science"
 CASE = "The Case of the Vanishing Trophy"
 
 SUSPECTS = [
@@ -190,7 +190,7 @@ def case_file():
 
 # ---------------- teacher guide ----------------
 def teacher_guide():
-    M = json.load(open("/home/claude/fioslearning-website/ty/modules.json"))["modules"][0]
+    M = [m for m in json.load(open("/home/claude/fioslearning-website/ty/modules.json"))["modules"] if m["id"] == "forensics"][0]
     def story(w):
         s = [P("About this module", "h2"),
              P(esc(M["blurb"]) + " Each lesson is one hour and has a PowerPoint, a lesson plan, a worksheet and an activity sheet. Students keep a Case File for the whole module, so each practical adds a real piece of evidence to the investigation."),
@@ -319,9 +319,10 @@ def certificate():
     c.showPage(); c.save()
 
 if __name__ == "__main__":
-    from build_pptx import slides
-    for L in LESSONS:
-        worksheet(L); activity(L); lesson_plan(L); slides(L, OUT + fname(L, "slides.pptx"), MODNAME)
+    from build_pptx2 import slides
+    for i, L in enumerate(LESSONS):
+        worksheet(L); activity(L); lesson_plan(L)
+        slides(L, OUT + fname(L, "slides.pptx"), MODNAME, LESSONS[i + 1] if i < 9 else None)
     answer_key(); case_file(); teacher_guide(); equipment(); safety(); rubric(); reflection(); certificate()
     print(len(os.listdir(OUT)), "files")
 

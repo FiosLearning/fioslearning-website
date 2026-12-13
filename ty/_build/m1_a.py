@@ -1,4 +1,4 @@
-# Module 1: Forensic Science. Lessons 1-5.
+# Module 2: CSI Forensic Science. Lessons 1-5.
 # ws / act questions: (question, answer_lines, model_answer)
 
 L1 = dict(
