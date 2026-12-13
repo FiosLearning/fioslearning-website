@@ -1,811 +1,821 @@
 {
- "modules": [
-  {
-   "id": "brain",
-   "title": "Brain Games and Psychology",
-   "short": "Brain Games and Psychology",
-   "icon": "🧠",
-   "colour": "#6a3fa0",
-   "status": "ready",
-   "blurb": "Optical illusions, memory tricks, a human nerve chain, the Stroop test and the science of persuasion. Teams battle in the Brain Games League all module, then design and run their own psychology experiment.",
-   "big_idea": "Your brain is constantly guessing, filling gaps and taking shortcuts, and psychologists use careful experiments to find out how.",
-   "dimensions": [
-    "Personal Growth: sleep, stress and wellbeing",
-    "Being a Learner: designing fair, ethical experiments",
-    "Career Exploration: psychology, neuroscience and occupational therapy"
-   ],
-   "lessons": [
+  "modules": [
     {
-     "n": 1,
-     "title": "Your Amazing Brain",
-     "summary": "Name the main parts of the brain and what each one does."
+      "id": "brain",
+      "title": "Brain Games and Psychology",
+      "short": "Brain Games and Psychology",
+      "icon": "🧠",
+      "colour": "#6a3fa0",
+      "status": "ready",
+      "blurb": "Optical illusions, memory tricks, a human nerve chain, the Stroop test and the science of persuasion. Teams battle in the Brain Games League all module, then design and run their own psychology experiment.",
+      "big_idea": "Your brain is constantly guessing, filling gaps and taking shortcuts, and psychologists use careful experiments to find out how.",
+      "dimensions": [
+        "Personal Growth: sleep, stress and wellbeing",
+        "Being a Learner: designing fair, ethical experiments",
+        "Career Exploration: psychology, neuroscience and occupational therapy"
+      ],
+      "lessons": [
+        {
+          "n": 1,
+          "title": "Your Amazing Brain",
+          "summary": "Name the main parts of the brain and what each one does."
+        },
+        {
+          "n": 2,
+          "title": "Seeing Isn't Believing",
+          "summary": "Explain that perception is the brain interpreting signals from the eyes."
+        },
+        {
+          "n": 3,
+          "title": "Memory Masters",
+          "summary": "Describe sensory, short-term and long-term memory."
+        },
+        {
+          "n": 4,
+          "title": "Brain Speed: The Human Chain",
+          "summary": "Describe how nerve impulses travel from receptor to brain to muscle."
+        },
+        {
+          "n": 5,
+          "title": "Can You Multitask?",
+          "summary": "Explain what attention is and why multitasking is difficult."
+        },
+        {
+          "n": 6,
+          "title": "Fooling the Senses",
+          "summary": "Name the senses and the receptors that detect each stimulus."
+        },
+        {
+          "n": 7,
+          "title": "Sleep and the Teenage Brain",
+          "summary": "Explain the body clock and the role of melatonin."
+        },
+        {
+          "n": 8,
+          "title": "Persuasion and Peer Pressure",
+          "summary": "Describe conformity and Asch's line experiment."
+        },
+        {
+          "n": 9,
+          "title": "Mind Matters and Careers",
+          "summary": "Explain the stress response and how it affects the body."
+        },
+        {
+          "n": 10,
+          "title": "Run Your Own Experiment",
+          "summary": "Plan an ethical psychology experiment with a fair test."
+        }
+      ],
+      "equipment": [
+        "Modelling clay, six colours",
+        "Cocktail sticks and paper for flags",
+        "Stopwatches",
+        "Rulers (30 cm)",
+        "Metre sticks or tape measures",
+        "Calculators",
+        "Small opaque pots or film canisters with lids",
+        "Cotton wool",
+        "Scents: vanilla essence, peppermint essence, lemon juice, ground coffee, vinegar, cinnamon",
+        "Paper clips (to bend into two-point testers)",
+        "Three bowls and a thermometer",
+        "Ice"
+      ],
+      "n": 1,
+      "folder": "brain"
     },
     {
-     "n": 2,
-     "title": "Seeing Isn't Believing",
-     "summary": "Explain that perception is the brain interpreting signals from the eyes."
+      "id": "forensics",
+      "n": 2,
+      "title": "CSI: Forensic Science",
+      "short": "CSI: Forensic Science",
+      "icon": "🔍",
+      "colour": "#7a2e3a",
+      "status": "ready",
+      "blurb": "The night before the County Science Fair, the Gold Cup vanishes from a smashed trophy cabinet. Over ten weeks, students learn real forensic techniques and use them to work out which of four suspects took it.",
+      "big_idea": "Scientific evidence is gathered carefully, tested fairly and combined, because no single clue proves anything on its own.",
+      "dimensions": [
+        "Being a Learner: hands-on investigations, teamwork and an extended case",
+        "Civic and Community Engagement: justice, fairness and wrongful convictions",
+        "Career Exploration: forensic, Garda and laboratory careers",
+        "Personal Growth: presenting a case to the class"
+      ],
+      "lessons": [
+        {
+          "n": 1,
+          "title": "The Crime Scene",
+          "summary": "Locard's exchange principle, how a scene is secured and recorded, and a first look at the case."
+        },
+        {
+          "n": 2,
+          "title": "Fingerprints",
+          "summary": "Arches, loops and whorls. Take your own prints, lift a print and compare it with the suspects."
+        },
+        {
+          "n": 3,
+          "title": "The Note: Ink Chromatography",
+          "summary": "Separate black inks with paper chromatography, calculate Rf values and match the note to a pen."
+        },
+        {
+          "n": 4,
+          "title": "Hair and Fibres",
+          "summary": "Use a microscope to tell wool, cotton and polyester apart, and identify the fibres on the broken glass."
+        },
+        {
+          "n": 5,
+          "title": "Blood Spatter",
+          "summary": "Investigate how drop height and angle change a blood drop, using fake blood, and read the trail at the scene."
+        },
+        {
+          "n": 6,
+          "title": "DNA",
+          "summary": "Extract DNA from strawberries, learn how DNA profiles work and compare the scene profile with the suspects."
+        },
+        {
+          "n": 7,
+          "title": "Footprints and Height",
+          "summary": "Test whether foot length predicts height using class data, then estimate the thief's height."
+        },
+        {
+          "n": 8,
+          "title": "The White Powder",
+          "summary": "Identify unknown white powders with safe chemical tests, and find out what the powder at the scene was."
+        },
+        {
+          "n": 9,
+          "title": "Digital Evidence and Justice",
+          "summary": "Door logs, CCTV and phone data, then how bias and weak evidence lead to wrongful convictions. Careers in forensics."
+        },
+        {
+          "n": 10,
+          "title": "Case Closed: The Court",
+          "summary": "Teams bring all the evidence together and present their case. Peer-assessed, with a portfolio reflection."
+        }
+      ],
+      "equipment": [
+        "Hand lenses (1 per pair)",
+        "Soft pencils (2B) and clear sticky tape",
+        "Cocoa powder and soft make-up brushes",
+        "Four different brands of black water-based marker, labelled A to D",
+        "Filter paper or coffee filters, cups or beakers, rulers, pencils",
+        "Microscopes or USB microscopes, slides and cover slips",
+        "Small samples of wool, cotton and polyester thread",
+        "Fake blood: water, golden syrup, red food colouring",
+        "Droppers or pipettes, large sheets of paper, metre sticks, protractors",
+        "Strawberries, zip-lock bags, washing-up liquid, salt, coffee filters",
+        "Ice-cold isopropyl alcohol (70% or more) or ethanol, kept in a freezer",
+        "Test tubes or clear plastic cups, wooden skewers",
+        "Tape measures",
+        "Baking soda, cornflour, salt, sugar; vinegar; dilute iodine solution",
+        "Spotting tiles or egg cartons",
+        "Safety glasses, disposable gloves, paper towels"
+      ],
+      "folder": "csi"
     },
     {
-     "n": 3,
-     "title": "Memory Masters",
-     "summary": "Describe sensory, short-term and long-term memory."
+      "id": "sport",
+      "n": 3,
+      "title": "Sports Science: The Human Machine",
+      "short": "Sports Science",
+      "icon": "🏃",
+      "colour": "#b3541e",
+      "status": "ready",
+      "blurb": "Heart, lungs, reactions, jumps, fuel and recovery. Every student builds a Player Card of their own stats, then retests on Combine Day to beat their baseline. Students compete only against their own earlier scores.",
+      "big_idea": "Performance depends on many body systems working together, and good science helps athletes train smarter rather than just harder.",
+      "dimensions": [
+        "Personal Growth: health, wellbeing and goal-setting",
+        "Being a Learner: designing a fair test",
+        "Career Exploration: physiotherapy, sports science and nutrition"
+      ],
+      "lessons": [
+        {
+          "n": 1,
+          "title": "What Makes an Athlete?",
+          "summary": "Name the components of fitness and give a sport that needs each one."
+        },
+        {
+          "n": 2,
+          "title": "Heart Rate and Recovery",
+          "summary": "Measure heart rate accurately at rest and after exercise."
+        },
+        {
+          "n": 3,
+          "title": "Lungs and Breathing",
+          "summary": "Describe the path of air into the lungs and how oxygen gets into the blood."
+        },
+        {
+          "n": 4,
+          "title": "Fuel for Performance",
+          "summary": "Describe what carbohydrates, protein and fats do for an athlete."
+        },
+        {
+          "n": 5,
+          "title": "Keeping Cool",
+          "summary": "Explain how sweating cools the body by evaporation."
+        },
+        {
+          "n": 6,
+          "title": "Reaction Time",
+          "summary": "Explain reaction time and why it matters in sport."
+        },
+        {
+          "n": 7,
+          "title": "The Physics of Movement",
+          "summary": "Measure vertical jump height with the jump-and-reach test."
+        },
+        {
+          "n": 8,
+          "title": "Muscles and Levers",
+          "summary": "Explain how muscles work in antagonistic pairs."
+        },
+        {
+          "n": 9,
+          "title": "Sleep, Mindset and Careers",
+          "summary": "Explain why sleep and rest are part of training."
+        },
+        {
+          "n": 10,
+          "title": "Combine Day: Beat Your Baseline",
+          "summary": "Retest your fitness and compare with your baseline."
+        }
+      ],
+      "equipment": [
+        "Tape measures",
+        "Sit-and-reach box, or rulers taped to a bench",
+        "Stopwatches",
+        "Rulers (30 cm)",
+        "Sturdy steps or low benches (20 to 30 cm)",
+        "5-litre plastic bottles",
+        "Washing-up bowls",
+        "Flexible plastic tubing (50 cm lengths)",
+        "Disposable straws or mouthpieces",
+        "Measuring jug",
+        "Thermometers (digital preferred)",
+        "Paper towels"
+      ],
+      "folder": "sport"
     },
     {
-     "n": 4,
-     "title": "Brain Speed: The Human Chain",
-     "summary": "Describe how nerve impulses travel from receptor to brain to muscle."
+      "id": "impossible",
+      "title": "Science of the Impossible",
+      "short": "Science of the Impossible",
+      "icon": "✨",
+      "colour": "#3d2a8c",
+      "status": "ready",
+      "blurb": "Vanishing glass, floating magnets, walking on liquid, time travel and mind reading. Every lesson opens an Impossible File: teams test the claim themselves and stamp a verdict of busted, plausible or confirmed. They finish by pitching an impossible invention.",
+      "big_idea": "Many things that sound impossible follow simple rules of physics and chemistry; science is how we tell real from fake.",
+      "dimensions": [
+        "Being a Learner: testing claims and myths",
+        "Personal Growth: creative thinking and pitching",
+        "Career Exploration: research science and engineering"
+      ],
+      "lessons": [
+        {
+          "n": 1,
+          "title": "Impossible? Says Who?",
+          "summary": "Explain how scientists test a claim with evidence."
+        },
+        {
+          "n": 2,
+          "title": "Invisibility",
+          "summary": "Explain refraction and why we can see clear objects."
+        },
+        {
+          "n": 3,
+          "title": "Levitation",
+          "summary": "Explain how magnets can make objects float."
+        },
+        {
+          "n": 4,
+          "title": "Walking on Liquid",
+          "summary": "Describe the difference between Newtonian and non-Newtonian fluids."
+        },
+        {
+          "n": 5,
+          "title": "Time Travel",
+          "summary": "Explain why looking at distant objects means seeing the past."
+        },
+        {
+          "n": 6,
+          "title": "Superheroes vs Physics",
+          "summary": "Explain air resistance and terminal velocity."
+        },
+        {
+          "n": 7,
+          "title": "Fire Tricks",
+          "summary": "Describe the fire triangle."
+        },
+        {
+          "n": 8,
+          "title": "Mind Reading?",
+          "summary": "Describe what brain scanners and brain-computer interfaces can and can't do."
+        },
+        {
+          "n": 9,
+          "title": "Myth Busters and Careers",
+          "summary": "Design and carry out a fair test of a popular myth."
+        },
+        {
+          "n": 10,
+          "title": "Impossible Invention Pitch",
+          "summary": "Choose an 'impossible' invention and research the real science behind it."
+        }
+      ],
+      "equipment": [
+        "Postcards or index cards",
+        "Scissors",
+        "Salt",
+        "String",
+        "Pyrex or borosilicate test tubes or small beakers",
+        "Vegetable oil or glycerine",
+        "Clear plastic cups",
+        "Ring magnets",
+        "Hairdryers (cool setting)",
+        "Ping-pong balls",
+        "Cornflour",
+        "Marbles"
+      ],
+      "n": 4,
+      "folder": "impossible"
     },
     {
-     "n": 5,
-     "title": "Can You Multitask?",
-     "summary": "Explain what attention is and why multitasking is difficult."
+      "id": "space",
+      "n": 5,
+      "title": "Space: The Final Frontier",
+      "short": "Space: The Final Frontier",
+      "icon": "🚀",
+      "colour": "#2b3f8c",
+      "status": "ready",
+      "blurb": "From the scale of the Solar System to rockets, Mars missions and the search for life, students explore space with models, simple instruments and a team mission challenge.",
+      "big_idea": "Almost everything we know about space comes from studying light, and from careful models of things too big or far away to touch.",
+      "dimensions": [
+        "Being a Learner: modelling and investigation",
+        "Career Exploration: Ireland's space sector and ESA",
+        "Personal Growth: team mission pitch"
+      ],
+      "lessons": [
+        {
+          "n": 1,
+          "title": "How Big Is Space?",
+          "summary": "Describe the order and spacing of the planets."
+        },
+        {
+          "n": 2,
+          "title": "The Night Sky from Ireland",
+          "summary": "Recognise three constellations visible from Ireland."
+        },
+        {
+          "n": 3,
+          "title": "The Moon",
+          "summary": "Explain why the Moon has phases."
+        },
+        {
+          "n": 4,
+          "title": "Telescopes",
+          "summary": "Explain how convex lenses form images."
+        },
+        {
+          "n": 5,
+          "title": "Reading Starlight",
+          "summary": "Explain that white light is made of a spectrum of colours."
+        },
+        {
+          "n": 6,
+          "title": "Rockets",
+          "summary": "Explain how rockets move using Newton's third law."
+        },
+        {
+          "n": 7,
+          "title": "Living in Space",
+          "summary": "Explain why astronauts float on the International Space Station."
+        },
+        {
+          "n": 8,
+          "title": "Mission to Mars",
+          "summary": "Describe the conditions on Mars compared with Earth."
+        },
+        {
+          "n": 9,
+          "title": "Is Anyone Out There?",
+          "summary": "Explain how the transit method finds exoplanets."
+        },
+        {
+          "n": 10,
+          "title": "Mission Pitch",
+          "summary": "Plan a space mission using science from the module."
+        }
+      ],
+      "equipment": [
+        "Tape measures (30 m) or till roll",
+        "Masking tape",
+        "Paper cups",
+        "Pins or thumbtacks, Blu Tack",
+        "Torches",
+        "Lamp with a bare bulb",
+        "Polystyrene balls and pencils",
+        "Convex lenses: long focus (300 to 500 mm) and short focus (50 to 100 mm)",
+        "Cardboard tubes that slide inside each other",
+        "Old CDs or DVDs",
+        "Black card, kitchen foil",
+        "Long balloons",
+        "String or fishing line, straws",
+        "Stopwatches",
+        "Film canisters with snap-in lids, effervescent tablets (teacher demo)",
+        "Safety glasses",
+        "Thick gloves, nuts and bolts, small building blocks, small mirrors",
+        "Large paper, markers, card, scissors",
+        "Balls of different sizes on sticks",
+        "Phones with a light-sensor app (optional)"
+      ],
+      "folder": "space"
     },
     {
-     "n": 6,
-     "title": "Fooling the Senses",
-     "summary": "Name the senses and the receptors that detect each stimulus."
+      "id": "howstuff",
+      "title": "How Stuff Works",
+      "short": "How Stuff Works",
+      "icon": "⚙️",
+      "colour": "#1f5f8b",
+      "status": "planned",
+      "blurb": "Touchscreens, speakers, motors, fridges, cameras and Wi-Fi. Students take everyday technology apart, build working versions and explain how they work.",
+      "big_idea": "Everyday technology runs on a few big ideas: electricity and magnetism, energy transfer and waves.",
+      "dimensions": [
+        "Being a Learner: hands-on building and explaining",
+        "Career Exploration: engineering and apprenticeships",
+        "Personal Growth: presenting an exhibit"
+      ],
+      "lessons": [
+        {
+          "n": 1,
+          "title": "Take It Apart",
+          "summary": "Reverse-engineer an old device safely and identify its parts."
+        },
+        {
+          "n": 2,
+          "title": "Touchscreens",
+          "summary": "How capacitive screens sense your finger. Make a stylus."
+        },
+        {
+          "n": 3,
+          "title": "Speakers and Headphones",
+          "summary": "Magnets and coils turn electricity into sound. Build a paper-cup speaker."
+        },
+        {
+          "n": 4,
+          "title": "Electric Motors",
+          "summary": "Build a simple motor with a battery, magnet and wire."
+        },
+        {
+          "n": 5,
+          "title": "Fridges and Heat Pumps",
+          "summary": "How evaporation moves heat, and how fridges and heat pumps work."
+        },
+        {
+          "n": 6,
+          "title": "Microwaves and Light",
+          "summary": "The electromagnetic spectrum, and measuring the speed of light with chocolate (teacher demonstration)."
+        },
+        {
+          "n": 7,
+          "title": "Bikes and Gears",
+          "summary": "Gear ratios, force and speed on a real bicycle."
+        },
+        {
+          "n": 8,
+          "title": "Cameras and Lenses",
+          "summary": "Build a pinhole camera and see how lenses form images."
+        },
+        {
+          "n": 9,
+          "title": "The Internet and Careers",
+          "summary": "Binary, signals and fibre optics, and careers in engineering and technology."
+        },
+        {
+          "n": 10,
+          "title": "How It Works Expo",
+          "summary": "Create and present an exhibit explaining one piece of technology."
+        }
+      ],
+      "equipment": [
+        "Old devices with batteries removed (keyboards, toys, remote controls); small screwdrivers",
+        "Kitchen foil, cotton buds, pencils",
+        "Copper wire, AA batteries, strong magnets",
+        "Paper cups, enamelled wire, small magnets",
+        "A bicycle",
+        "Cardboard boxes, tracing paper, pins",
+        "Torch",
+        "Safety glasses",
+        "Note: no mains-powered devices, microwaves or old TVs for take-apart"
+      ],
+      "n": 6
     },
     {
-     "n": 7,
-     "title": "Sleep and the Teenage Brain",
-     "summary": "Explain the body clock and the role of melatonin."
+      "id": "escape",
+      "title": "Science Escape Room",
+      "short": "Science Escape Room",
+      "icon": "🔐",
+      "colour": "#8b1e3f",
+      "status": "planned",
+      "blurb": "Every lesson is a locked room: crack codes with indicators, circuits, invisible ink and density towers. Then students design and run their own escape room for younger students.",
+      "big_idea": "Scientific skills, from careful observation to logical thinking, are tools for solving any puzzle.",
+      "dimensions": [
+        "Civic and Community Engagement: running escape rooms for first years",
+        "Being a Learner: problem-solving under pressure",
+        "Personal Growth: teamwork and leadership"
+      ],
+      "lessons": [
+        {
+          "n": 1,
+          "title": "Escape the Lab",
+          "summary": "Codes, ciphers and teamwork: a first escape challenge."
+        },
+        {
+          "n": 2,
+          "title": "The Chemical Lock",
+          "summary": "Red cabbage indicator colours reveal the code."
+        },
+        {
+          "n": 3,
+          "title": "Circuit Breaker",
+          "summary": "Build the right circuits to light the bulbs that spell the code."
+        },
+        {
+          "n": 4,
+          "title": "Invisible Ink",
+          "summary": "Reveal hidden messages with heat and UV light."
+        },
+        {
+          "n": 5,
+          "title": "The Density Tower",
+          "summary": "Stack liquids in the right order to unlock the clue."
+        },
+        {
+          "n": 6,
+          "title": "Periodic Table Cipher",
+          "summary": "Use element symbols and numbers to decode messages."
+        },
+        {
+          "n": 7,
+          "title": "Light and Mirror Puzzles",
+          "summary": "Reflection, mirror writing and a torchlight maze."
+        },
+        {
+          "n": 8,
+          "title": "Design Your Own Room",
+          "summary": "Plan a story, puzzles and the science behind each one."
+        },
+        {
+          "n": 9,
+          "title": "Build and Test, and Careers",
+          "summary": "Build and test your room; careers in game design and science communication."
+        },
+        {
+          "n": 10,
+          "title": "Escape Day",
+          "summary": "Run your escape rooms for younger students, and reflect."
+        }
+      ],
+      "equipment": [
+        "Combination padlocks and lockable boxes or envelopes",
+        "Red cabbage indicator, vinegar, baking soda, washing-up liquid",
+        "Simple circuit kits (cells, bulbs or LEDs, wires)",
+        "Lemon juice, cotton buds, UV pens and UV torch",
+        "Honey, washing-up liquid, water, oil, food colouring, tall clear containers",
+        "Small mirrors, torches",
+        "Printed puzzles and periodic tables"
+      ],
+      "n": 7
     },
     {
-     "n": 8,
-     "title": "Persuasion and Peer Pressure",
-     "summary": "Describe conformity and Asch's line experiment."
+      "id": "consumer",
+      "title": "Consumer Science: Are We Being Fooled?",
+      "short": "Consumer Science",
+      "icon": "🛒",
+      "colour": "#b35c00",
+      "status": "planned",
+      "blurb": "Do expensive paper towels really soak up more? Is bottled water better than tap? Students test advertising claims with fair tests and learn to spot misleading science.",
+      "big_idea": "Fair tests and honest statistics let consumers check claims for themselves.",
+      "dimensions": [
+        "Civic and Community Engagement: consumer rights and honest advertising",
+        "Being a Learner: designing fair tests",
+        "Career Exploration: quality control, food science and regulation"
+      ],
+      "lessons": [
+        {
+          "n": 1,
+          "title": "Claims, Claims, Claims",
+          "summary": "Spot scientific-sounding claims in adverts."
+        },
+        {
+          "n": 2,
+          "title": "Fair Tests",
+          "summary": "Design a fair test: which paper towel really soaks up most?"
+        },
+        {
+          "n": 3,
+          "title": "Bubbles and Suds",
+          "summary": "Test whether washing-up liquids live up to their claims."
+        },
+        {
+          "n": 4,
+          "title": "Sun Cream and UV",
+          "summary": "Use UV beads to test sun cream and sunglasses."
+        },
+        {
+          "n": 5,
+          "title": "Sugar Detectives",
+          "summary": "Read labels and measure the sugar in popular drinks."
+        },
+        {
+          "n": 6,
+          "title": "Bottled vs Tap",
+          "summary": "Test pH and hardness, and run a blind taste preference survey."
+        },
+        {
+          "n": 7,
+          "title": "Energy and Sports Drinks",
+          "summary": "What's really in them, and what the claims mean."
+        },
+        {
+          "n": 8,
+          "title": "Lies, Graphs and Statistics",
+          "summary": "Misleading graphs, small samples and cherry-picked data."
+        },
+        {
+          "n": 9,
+          "title": "Consumer Rights and Careers",
+          "summary": "Your rights as a consumer in Ireland, and careers in testing and regulation."
+        },
+        {
+          "n": 10,
+          "title": "Ad Busters Report",
+          "summary": "Test a product claim and present your verdict."
+        }
+      ],
+      "equipment": [
+        "Several brands of paper towel, water, measuring cylinders",
+        "Several washing-up liquids",
+        "UV-sensitive beads, sun creams of different SPF, cling film",
+        "Sugar, teaspoons, kitchen scales, drink labels",
+        "pH paper, soap solution, bottled waters",
+        "Printed adverts and graphs",
+        "Note: blind taste tests only in line with school food policy"
+      ],
+      "n": 8
     },
     {
-     "n": 9,
-     "title": "Mind Matters and Careers",
-     "summary": "Explain the stress response and how it affects the body."
+      "id": "weather",
+      "title": "Extreme Weather and Natural Disasters",
+      "short": "Extreme Weather",
+      "icon": "🌪️",
+      "colour": "#2a6f97",
+      "status": "planned",
+      "blurb": "Storms, floods, lightning, earthquakes and volcanoes. Students model disasters in the lab, build earthquake-proof towers and write a disaster plan for their community.",
+      "big_idea": "Natural disasters follow physical laws we can model, forecast and prepare for.",
+      "dimensions": [
+        "Civic and Community Engagement: a community disaster plan",
+        "Being a Learner: modelling and testing designs",
+        "Career Exploration: meteorology and emergency management"
+      ],
+      "lessons": [
+        {
+          "n": 1,
+          "title": "Wild Weather",
+          "summary": "Weather vs climate, and how weather warnings work in Ireland."
+        },
+        {
+          "n": 2,
+          "title": "Storms and Air Pressure",
+          "summary": "What air pressure is, and how it drives storms."
+        },
+        {
+          "n": 3,
+          "title": "Tornado in a Bottle",
+          "summary": "Make a vortex and explore how tornadoes form."
+        },
+        {
+          "n": 4,
+          "title": "Floods",
+          "summary": "Model a flood plain and test flood defences."
+        },
+        {
+          "n": 5,
+          "title": "Lightning",
+          "summary": "Static electricity, how lightning forms and how to stay safe."
+        },
+        {
+          "n": 6,
+          "title": "Earthquakes",
+          "summary": "Build towers that survive a jelly shake table."
+        },
+        {
+          "n": 7,
+          "title": "Volcanoes",
+          "summary": "Why some volcanoes explode and others ooze: viscosity investigations."
+        },
+        {
+          "n": 8,
+          "title": "Tsunamis and Waves",
+          "summary": "Model waves in a tank and see what happens near the shore."
+        },
+        {
+          "n": 9,
+          "title": "Forecasting and Careers",
+          "summary": "Build a simple weather station, and careers in meteorology and emergency planning."
+        },
+        {
+          "n": 10,
+          "title": "Disaster Response Plan",
+          "summary": "Plan your community's response to a disaster and present it."
+        }
+      ],
+      "equipment": [
+        "Plastic bottles, tape or a tornado connector",
+        "Trays, sand, soil, a watering can",
+        "Balloons, a wool cloth",
+        "Spaghetti, marshmallows, jelly in a baking tray",
+        "Honey, water, syrup, stopwatch",
+        "A long clear tank or plastic box",
+        "Thermometers, a rain gauge, card for a wind vane"
+      ],
+      "n": 9
     },
     {
-     "n": 10,
-     "title": "Run Your Own Experiment",
-     "summary": "Plan an ethical psychology experiment with a fair test."
+      "id": "challenges",
+      "title": "Science Challenges",
+      "short": "Science Challenges",
+      "icon": "🏆",
+      "colour": "#2e7d32",
+      "status": "planned",
+      "blurb": "A new team challenge every week: egg drops, paper bridges, balloon cars, spaghetti towers and foil boats. Design, test, improve, and explain the science that won.",
+      "big_idea": "Engineers design, test and improve; the science explains why the best designs win.",
+      "dimensions": [
+        "Personal Growth: teamwork and perseverance",
+        "Being a Learner: design, test and improve",
+        "Career Exploration: engineering and design"
+      ],
+      "lessons": [
+        {
+          "n": 1,
+          "title": "Egg Drop",
+          "summary": "Protect an egg from a big fall: forces and cushioning."
+        },
+        {
+          "n": 2,
+          "title": "Paper Bridge",
+          "summary": "Build the strongest bridge from paper: shapes and strength."
+        },
+        {
+          "n": 3,
+          "title": "Balloon Car",
+          "summary": "Build a car powered by a balloon: Newton's laws."
+        },
+        {
+          "n": 4,
+          "title": "Tallest Tower",
+          "summary": "Spaghetti and marshmallow towers: stability and structures."
+        },
+        {
+          "n": 5,
+          "title": "Foil Boats",
+          "summary": "How many coins can your boat hold? Floating and density."
+        },
+        {
+          "n": 6,
+          "title": "Paper Helicopters",
+          "summary": "Make the slowest fall, changing one variable at a time."
+        },
+        {
+          "n": 7,
+          "title": "Catapult",
+          "summary": "Launch for distance and accuracy: energy and angles."
+        },
+        {
+          "n": 8,
+          "title": "Clean Water Challenge",
+          "summary": "Build the best water filter from simple materials."
+        },
+        {
+          "n": 9,
+          "title": "Marble Run and Careers",
+          "summary": "Design a marble run that takes exactly 30 seconds; careers in engineering."
+        },
+        {
+          "n": 10,
+          "title": "Grand Final",
+          "summary": "Teams pick their best challenge to rerun, and present what they learned."
+        }
+      ],
+      "equipment": [
+        "Eggs, straws, tape, paper, plastic bags",
+        "Paper, card, coins or small weights",
+        "Balloons, bottle caps, skewers, straws, card",
+        "Spaghetti, marshmallows",
+        "Kitchen foil, coins, a basin of water",
+        "Lolly sticks, elastic bands, plastic spoons, small soft balls",
+        "Sand, gravel, cotton wool, cut plastic bottles, muddy water",
+        "Card tubes, marbles, tape",
+        "Note: eye protection for catapults"
+      ],
+      "n": 10
     }
-   ],
-   "equipment": [
-    "Modelling clay, six colours",
-    "Cocktail sticks and paper for flags",
-    "Stopwatches",
-    "Rulers (30 cm)",
-    "Metre sticks or tape measures",
-    "Calculators",
-    "Small opaque pots or film canisters with lids",
-    "Cotton wool",
-    "Scents: vanilla essence, peppermint essence, lemon juice, ground coffee, vinegar, cinnamon",
-    "Paper clips (to bend into two-point testers)",
-    "Three bowls and a thermometer",
-    "Ice"
-   ],
-   "n": 1,
-   "folder": "brain"
-  },
-  {
-   "id": "forensics",
-   "n": 2,
-   "title": "CSI: Forensic Science",
-   "short": "CSI: Forensic Science",
-   "icon": "🔍",
-   "colour": "#7a2e3a",
-   "status": "ready",
-   "blurb": "The night before the County Science Fair, the Gold Cup vanishes from a smashed trophy cabinet. Over ten weeks, students learn real forensic techniques and use them to work out which of four suspects took it.",
-   "big_idea": "Scientific evidence is gathered carefully, tested fairly and combined, because no single clue proves anything on its own.",
-   "dimensions": [
-    "Being a Learner: hands-on investigations, teamwork and an extended case",
-    "Civic and Community Engagement: justice, fairness and wrongful convictions",
-    "Career Exploration: forensic, Garda and laboratory careers",
-    "Personal Growth: presenting a case to the class"
-   ],
-   "lessons": [
-    {
-     "n": 1,
-     "title": "The Crime Scene",
-     "summary": "Locard's exchange principle, how a scene is secured and recorded, and a first look at the case."
-    },
-    {
-     "n": 2,
-     "title": "Fingerprints",
-     "summary": "Arches, loops and whorls. Take your own prints, lift a print and compare it with the suspects."
-    },
-    {
-     "n": 3,
-     "title": "The Note: Ink Chromatography",
-     "summary": "Separate black inks with paper chromatography, calculate Rf values and match the note to a pen."
-    },
-    {
-     "n": 4,
-     "title": "Hair and Fibres",
-     "summary": "Use a microscope to tell wool, cotton and polyester apart, and identify the fibres on the broken glass."
-    },
-    {
-     "n": 5,
-     "title": "Blood Spatter",
-     "summary": "Investigate how drop height and angle change a blood drop, using fake blood, and read the trail at the scene."
-    },
-    {
-     "n": 6,
-     "title": "DNA",
-     "summary": "Extract DNA from strawberries, learn how DNA profiles work and compare the scene profile with the suspects."
-    },
-    {
-     "n": 7,
-     "title": "Footprints and Height",
-     "summary": "Test whether foot length predicts height using class data, then estimate the thief's height."
-    },
-    {
-     "n": 8,
-     "title": "The White Powder",
-     "summary": "Identify unknown white powders with safe chemical tests, and find out what the powder at the scene was."
-    },
-    {
-     "n": 9,
-     "title": "Digital Evidence and Justice",
-     "summary": "Door logs, CCTV and phone data, then how bias and weak evidence lead to wrongful convictions. Careers in forensics."
-    },
-    {
-     "n": 10,
-     "title": "Case Closed: The Court",
-     "summary": "Teams bring all the evidence together and present their case. Peer-assessed, with a portfolio reflection."
-    }
-   ],
-   "equipment": [
-    "Hand lenses (1 per pair)",
-    "Soft pencils (2B) and clear sticky tape",
-    "Cocoa powder and soft make-up brushes",
-    "Four different brands of black water-based marker, labelled A to D",
-    "Filter paper or coffee filters, cups or beakers, rulers, pencils",
-    "Microscopes or USB microscopes, slides and cover slips",
-    "Small samples of wool, cotton and polyester thread",
-    "Fake blood: water, golden syrup, red food colouring",
-    "Droppers or pipettes, large sheets of paper, metre sticks, protractors",
-    "Strawberries, zip-lock bags, washing-up liquid, salt, coffee filters",
-    "Ice-cold isopropyl alcohol (70% or more) or ethanol, kept in a freezer",
-    "Test tubes or clear plastic cups, wooden skewers",
-    "Tape measures",
-    "Baking soda, cornflour, salt, sugar; vinegar; dilute iodine solution",
-    "Spotting tiles or egg cartons",
-    "Safety glasses, disposable gloves, paper towels"
-   ],
-   "folder": "csi"
-  },
-  {
-   "id": "sport",
-   "n": 3,
-   "title": "Sports Science: The Human Machine",
-   "short": "Sports Science",
-   "icon": "🏃",
-   "colour": "#b3541e",
-   "status": "ready",
-   "blurb": "Heart, lungs, reactions, jumps, fuel and recovery. Every student builds a Player Card of their own stats, then retests on Combine Day to beat their baseline. Students compete only against their own earlier scores.",
-   "big_idea": "Performance depends on many body systems working together, and good science helps athletes train smarter rather than just harder.",
-   "dimensions": [
-    "Personal Growth: health, wellbeing and goal-setting",
-    "Being a Learner: designing a fair test",
-    "Career Exploration: physiotherapy, sports science and nutrition"
-   ],
-   "lessons": [
-    {
-     "n": 1,
-     "title": "What Makes an Athlete?",
-     "summary": "Name the components of fitness and give a sport that needs each one."
-    },
-    {
-     "n": 2,
-     "title": "Heart Rate and Recovery",
-     "summary": "Measure heart rate accurately at rest and after exercise."
-    },
-    {
-     "n": 3,
-     "title": "Lungs and Breathing",
-     "summary": "Describe the path of air into the lungs and how oxygen gets into the blood."
-    },
-    {
-     "n": 4,
-     "title": "Fuel for Performance",
-     "summary": "Describe what carbohydrates, protein and fats do for an athlete."
-    },
-    {
-     "n": 5,
-     "title": "Keeping Cool",
-     "summary": "Explain how sweating cools the body by evaporation."
-    },
-    {
-     "n": 6,
-     "title": "Reaction Time",
-     "summary": "Explain reaction time and why it matters in sport."
-    },
-    {
-     "n": 7,
-     "title": "The Physics of Movement",
-     "summary": "Measure vertical jump height with the jump-and-reach test."
-    },
-    {
-     "n": 8,
-     "title": "Muscles and Levers",
-     "summary": "Explain how muscles work in antagonistic pairs."
-    },
-    {
-     "n": 9,
-     "title": "Sleep, Mindset and Careers",
-     "summary": "Explain why sleep and rest are part of training."
-    },
-    {
-     "n": 10,
-     "title": "Combine Day: Beat Your Baseline",
-     "summary": "Retest your fitness and compare with your baseline."
-    }
-   ],
-   "equipment": [
-    "Tape measures",
-    "Sit-and-reach box, or rulers taped to a bench",
-    "Stopwatches",
-    "Rulers (30 cm)",
-    "Sturdy steps or low benches (20 to 30 cm)",
-    "5-litre plastic bottles",
-    "Washing-up bowls",
-    "Flexible plastic tubing (50 cm lengths)",
-    "Disposable straws or mouthpieces",
-    "Measuring jug",
-    "Thermometers (digital preferred)",
-    "Paper towels"
-   ],
-   "folder": "sport"
-  },
-  {
-   "id": "impossible",
-   "title": "Science of the Impossible",
-   "short": "Science of the Impossible",
-   "icon": "✨",
-   "colour": "#3d2a8c",
-   "status": "ready",
-   "blurb": "Vanishing glass, floating magnets, walking on liquid, time travel and mind reading. Every lesson opens an Impossible File: teams test the claim themselves and stamp a verdict of busted, plausible or confirmed. They finish by pitching an impossible invention.",
-   "big_idea": "Many things that sound impossible follow simple rules of physics and chemistry; science is how we tell real from fake.",
-   "dimensions": [
-    "Being a Learner: testing claims and myths",
-    "Personal Growth: creative thinking and pitching",
-    "Career Exploration: research science and engineering"
-   ],
-   "lessons": [
-    {
-     "n": 1,
-     "title": "Impossible? Says Who?",
-     "summary": "Explain how scientists test a claim with evidence."
-    },
-    {
-     "n": 2,
-     "title": "Invisibility",
-     "summary": "Explain refraction and why we can see clear objects."
-    },
-    {
-     "n": 3,
-     "title": "Levitation",
-     "summary": "Explain how magnets can make objects float."
-    },
-    {
-     "n": 4,
-     "title": "Walking on Liquid",
-     "summary": "Describe the difference between Newtonian and non-Newtonian fluids."
-    },
-    {
-     "n": 5,
-     "title": "Time Travel",
-     "summary": "Explain why looking at distant objects means seeing the past."
-    },
-    {
-     "n": 6,
-     "title": "Superheroes vs Physics",
-     "summary": "Explain air resistance and terminal velocity."
-    },
-    {
-     "n": 7,
-     "title": "Fire Tricks",
-     "summary": "Describe the fire triangle."
-    },
-    {
-     "n": 8,
-     "title": "Mind Reading?",
-     "summary": "Describe what brain scanners and brain-computer interfaces can and can't do."
-    },
-    {
-     "n": 9,
-     "title": "Myth Busters and Careers",
-     "summary": "Design and carry out a fair test of a popular myth."
-    },
-    {
-     "n": 10,
-     "title": "Impossible Invention Pitch",
-     "summary": "Choose an 'impossible' invention and research the real science behind it."
-    }
-   ],
-   "equipment": [
-    "Postcards or index cards",
-    "Scissors",
-    "Salt",
-    "String",
-    "Pyrex or borosilicate test tubes or small beakers",
-    "Vegetable oil or glycerine",
-    "Clear plastic cups",
-    "Ring magnets",
-    "Hairdryers (cool setting)",
-    "Ping-pong balls",
-    "Cornflour",
-    "Marbles"
-   ],
-   "n": 4,
-   "folder": "impossible"
-  },
-  {
-   "id": "space",
-   "n": 5,
-   "title": "Space: The Final Frontier",
-   "short": "Space: The Final Frontier",
-   "icon": "🚀",
-   "colour": "#2b3f8c",
-   "status": "planned",
-   "blurb": "From the scale of the Solar System to rockets, Mars missions and the search for life, students explore space with models, simple instruments and a team mission challenge.",
-   "big_idea": "Almost everything we know about space comes from studying light, and from careful models of things too big or far away to touch.",
-   "dimensions": [
-    "Being a Learner: modelling and investigation",
-    "Career Exploration: Ireland's space sector and ESA",
-    "Personal Growth: team mission pitch"
-   ],
-   "lessons": [
-    {
-     "n": 1,
-     "title": "How Big Is Space?",
-     "summary": "Build a scale model of the Solar System along a corridor or toilet roll."
-    },
-    {
-     "n": 2,
-     "title": "The Night Sky from Ireland",
-     "summary": "Constellations, light pollution and a star-map challenge with free planetarium software."
-    },
-    {
-     "n": 3,
-     "title": "The Moon",
-     "summary": "Model the phases of the Moon and eclipses with a lamp and a ball."
-    },
-    {
-     "n": 4,
-     "title": "Telescopes",
-     "summary": "How lenses gather light. Build a simple two-lens telescope."
-    },
-    {
-     "n": 5,
-     "title": "Reading Starlight",
-     "summary": "Make a spectroscope from an old CD and compare light sources."
-    },
-    {
-     "n": 6,
-     "title": "Rockets",
-     "summary": "Newton's third law with balloon rockets and fizzing-tablet canister rockets."
-    },
-    {
-     "n": 7,
-     "title": "Living in Space",
-     "summary": "Microgravity, the International Space Station and what space does to the human body."
-    },
-    {
-     "n": 8,
-     "title": "Mission to Mars",
-     "summary": "Team challenge: design a habitat that keeps four astronauts alive."
-    },
-    {
-     "n": 9,
-     "title": "Is Anyone Out There?",
-     "summary": "Finding exoplanets with the transit method, and careers in the space sector."
-    },
-    {
-     "n": 10,
-     "title": "Mission Pitch",
-     "summary": "Teams pitch a space mission to a panel. Peer-assessed, with a portfolio reflection."
-    }
-   ],
-   "equipment": [
-    "Toilet roll or till roll, metre sticks",
-    "Desk lamp with a bare bulb",
-    "Polystyrene balls on sticks",
-    "Free planetarium software (Stellarium)",
-    "Pairs of convex lenses (one long, one short focal length), cardboard tubes",
-    "Old CDs or DVDs, cardboard boxes, foil, tape",
-    "Balloons, string, straws, tape",
-    "Film canisters with snap-on lids, effervescent tablets, water",
-    "Safety glasses",
-    "Card, scissors, craft materials for habitat models",
-    "Phone light-meter app (optional) for the transit model"
-   ]
-  },
-  {
-   "id": "howstuff",
-   "title": "How Stuff Works",
-   "short": "How Stuff Works",
-   "icon": "⚙️",
-   "colour": "#1f5f8b",
-   "status": "planned",
-   "blurb": "Touchscreens, speakers, motors, fridges, cameras and Wi-Fi. Students take everyday technology apart, build working versions and explain how they work.",
-   "big_idea": "Everyday technology runs on a few big ideas: electricity and magnetism, energy transfer and waves.",
-   "dimensions": [
-    "Being a Learner: hands-on building and explaining",
-    "Career Exploration: engineering and apprenticeships",
-    "Personal Growth: presenting an exhibit"
-   ],
-   "lessons": [
-    {
-     "n": 1,
-     "title": "Take It Apart",
-     "summary": "Reverse-engineer an old device safely and identify its parts."
-    },
-    {
-     "n": 2,
-     "title": "Touchscreens",
-     "summary": "How capacitive screens sense your finger. Make a stylus."
-    },
-    {
-     "n": 3,
-     "title": "Speakers and Headphones",
-     "summary": "Magnets and coils turn electricity into sound. Build a paper-cup speaker."
-    },
-    {
-     "n": 4,
-     "title": "Electric Motors",
-     "summary": "Build a simple motor with a battery, magnet and wire."
-    },
-    {
-     "n": 5,
-     "title": "Fridges and Heat Pumps",
-     "summary": "How evaporation moves heat, and how fridges and heat pumps work."
-    },
-    {
-     "n": 6,
-     "title": "Microwaves and Light",
-     "summary": "The electromagnetic spectrum, and measuring the speed of light with chocolate (teacher demonstration)."
-    },
-    {
-     "n": 7,
-     "title": "Bikes and Gears",
-     "summary": "Gear ratios, force and speed on a real bicycle."
-    },
-    {
-     "n": 8,
-     "title": "Cameras and Lenses",
-     "summary": "Build a pinhole camera and see how lenses form images."
-    },
-    {
-     "n": 9,
-     "title": "The Internet and Careers",
-     "summary": "Binary, signals and fibre optics, and careers in engineering and technology."
-    },
-    {
-     "n": 10,
-     "title": "How It Works Expo",
-     "summary": "Create and present an exhibit explaining one piece of technology."
-    }
-   ],
-   "equipment": [
-    "Old devices with batteries removed (keyboards, toys, remote controls); small screwdrivers",
-    "Kitchen foil, cotton buds, pencils",
-    "Copper wire, AA batteries, strong magnets",
-    "Paper cups, enamelled wire, small magnets",
-    "A bicycle",
-    "Cardboard boxes, tracing paper, pins",
-    "Torch",
-    "Safety glasses",
-    "Note: no mains-powered devices, microwaves or old TVs for take-apart"
-   ],
-   "n": 6
-  },
-  {
-   "id": "escape",
-   "title": "Science Escape Room",
-   "short": "Science Escape Room",
-   "icon": "🔐",
-   "colour": "#8b1e3f",
-   "status": "planned",
-   "blurb": "Every lesson is a locked room: crack codes with indicators, circuits, invisible ink and density towers. Then students design and run their own escape room for younger students.",
-   "big_idea": "Scientific skills, from careful observation to logical thinking, are tools for solving any puzzle.",
-   "dimensions": [
-    "Civic and Community Engagement: running escape rooms for first years",
-    "Being a Learner: problem-solving under pressure",
-    "Personal Growth: teamwork and leadership"
-   ],
-   "lessons": [
-    {
-     "n": 1,
-     "title": "Escape the Lab",
-     "summary": "Codes, ciphers and teamwork: a first escape challenge."
-    },
-    {
-     "n": 2,
-     "title": "The Chemical Lock",
-     "summary": "Red cabbage indicator colours reveal the code."
-    },
-    {
-     "n": 3,
-     "title": "Circuit Breaker",
-     "summary": "Build the right circuits to light the bulbs that spell the code."
-    },
-    {
-     "n": 4,
-     "title": "Invisible Ink",
-     "summary": "Reveal hidden messages with heat and UV light."
-    },
-    {
-     "n": 5,
-     "title": "The Density Tower",
-     "summary": "Stack liquids in the right order to unlock the clue."
-    },
-    {
-     "n": 6,
-     "title": "Periodic Table Cipher",
-     "summary": "Use element symbols and numbers to decode messages."
-    },
-    {
-     "n": 7,
-     "title": "Light and Mirror Puzzles",
-     "summary": "Reflection, mirror writing and a torchlight maze."
-    },
-    {
-     "n": 8,
-     "title": "Design Your Own Room",
-     "summary": "Plan a story, puzzles and the science behind each one."
-    },
-    {
-     "n": 9,
-     "title": "Build and Test, and Careers",
-     "summary": "Build and test your room; careers in game design and science communication."
-    },
-    {
-     "n": 10,
-     "title": "Escape Day",
-     "summary": "Run your escape rooms for younger students, and reflect."
-    }
-   ],
-   "equipment": [
-    "Combination padlocks and lockable boxes or envelopes",
-    "Red cabbage indicator, vinegar, baking soda, washing-up liquid",
-    "Simple circuit kits (cells, bulbs or LEDs, wires)",
-    "Lemon juice, cotton buds, UV pens and UV torch",
-    "Honey, washing-up liquid, water, oil, food colouring, tall clear containers",
-    "Small mirrors, torches",
-    "Printed puzzles and periodic tables"
-   ],
-   "n": 7
-  },
-  {
-   "id": "consumer",
-   "title": "Consumer Science: Are We Being Fooled?",
-   "short": "Consumer Science",
-   "icon": "🛒",
-   "colour": "#b35c00",
-   "status": "planned",
-   "blurb": "Do expensive paper towels really soak up more? Is bottled water better than tap? Students test advertising claims with fair tests and learn to spot misleading science.",
-   "big_idea": "Fair tests and honest statistics let consumers check claims for themselves.",
-   "dimensions": [
-    "Civic and Community Engagement: consumer rights and honest advertising",
-    "Being a Learner: designing fair tests",
-    "Career Exploration: quality control, food science and regulation"
-   ],
-   "lessons": [
-    {
-     "n": 1,
-     "title": "Claims, Claims, Claims",
-     "summary": "Spot scientific-sounding claims in adverts."
-    },
-    {
-     "n": 2,
-     "title": "Fair Tests",
-     "summary": "Design a fair test: which paper towel really soaks up most?"
-    },
-    {
-     "n": 3,
-     "title": "Bubbles and Suds",
-     "summary": "Test whether washing-up liquids live up to their claims."
-    },
-    {
-     "n": 4,
-     "title": "Sun Cream and UV",
-     "summary": "Use UV beads to test sun cream and sunglasses."
-    },
-    {
-     "n": 5,
-     "title": "Sugar Detectives",
-     "summary": "Read labels and measure the sugar in popular drinks."
-    },
-    {
-     "n": 6,
-     "title": "Bottled vs Tap",
-     "summary": "Test pH and hardness, and run a blind taste preference survey."
-    },
-    {
-     "n": 7,
-     "title": "Energy and Sports Drinks",
-     "summary": "What's really in them, and what the claims mean."
-    },
-    {
-     "n": 8,
-     "title": "Lies, Graphs and Statistics",
-     "summary": "Misleading graphs, small samples and cherry-picked data."
-    },
-    {
-     "n": 9,
-     "title": "Consumer Rights and Careers",
-     "summary": "Your rights as a consumer in Ireland, and careers in testing and regulation."
-    },
-    {
-     "n": 10,
-     "title": "Ad Busters Report",
-     "summary": "Test a product claim and present your verdict."
-    }
-   ],
-   "equipment": [
-    "Several brands of paper towel, water, measuring cylinders",
-    "Several washing-up liquids",
-    "UV-sensitive beads, sun creams of different SPF, cling film",
-    "Sugar, teaspoons, kitchen scales, drink labels",
-    "pH paper, soap solution, bottled waters",
-    "Printed adverts and graphs",
-    "Note: blind taste tests only in line with school food policy"
-   ],
-   "n": 8
-  },
-  {
-   "id": "weather",
-   "title": "Extreme Weather and Natural Disasters",
-   "short": "Extreme Weather",
-   "icon": "🌪️",
-   "colour": "#2a6f97",
-   "status": "planned",
-   "blurb": "Storms, floods, lightning, earthquakes and volcanoes. Students model disasters in the lab, build earthquake-proof towers and write a disaster plan for their community.",
-   "big_idea": "Natural disasters follow physical laws we can model, forecast and prepare for.",
-   "dimensions": [
-    "Civic and Community Engagement: a community disaster plan",
-    "Being a Learner: modelling and testing designs",
-    "Career Exploration: meteorology and emergency management"
-   ],
-   "lessons": [
-    {
-     "n": 1,
-     "title": "Wild Weather",
-     "summary": "Weather vs climate, and how weather warnings work in Ireland."
-    },
-    {
-     "n": 2,
-     "title": "Storms and Air Pressure",
-     "summary": "What air pressure is, and how it drives storms."
-    },
-    {
-     "n": 3,
-     "title": "Tornado in a Bottle",
-     "summary": "Make a vortex and explore how tornadoes form."
-    },
-    {
-     "n": 4,
-     "title": "Floods",
-     "summary": "Model a flood plain and test flood defences."
-    },
-    {
-     "n": 5,
-     "title": "Lightning",
-     "summary": "Static electricity, how lightning forms and how to stay safe."
-    },
-    {
-     "n": 6,
-     "title": "Earthquakes",
-     "summary": "Build towers that survive a jelly shake table."
-    },
-    {
-     "n": 7,
-     "title": "Volcanoes",
-     "summary": "Why some volcanoes explode and others ooze: viscosity investigations."
-    },
-    {
-     "n": 8,
-     "title": "Tsunamis and Waves",
-     "summary": "Model waves in a tank and see what happens near the shore."
-    },
-    {
-     "n": 9,
-     "title": "Forecasting and Careers",
-     "summary": "Build a simple weather station, and careers in meteorology and emergency planning."
-    },
-    {
-     "n": 10,
-     "title": "Disaster Response Plan",
-     "summary": "Plan your community's response to a disaster and present it."
-    }
-   ],
-   "equipment": [
-    "Plastic bottles, tape or a tornado connector",
-    "Trays, sand, soil, a watering can",
-    "Balloons, a wool cloth",
-    "Spaghetti, marshmallows, jelly in a baking tray",
-    "Honey, water, syrup, stopwatch",
-    "A long clear tank or plastic box",
-    "Thermometers, a rain gauge, card for a wind vane"
-   ],
-   "n": 9
-  },
-  {
-   "id": "challenges",
-   "title": "Science Challenges",
-   "short": "Science Challenges",
-   "icon": "🏆",
-   "colour": "#2e7d32",
-   "status": "planned",
-   "blurb": "A new team challenge every week: egg drops, paper bridges, balloon cars, spaghetti towers and foil boats. Design, test, improve, and explain the science that won.",
-   "big_idea": "Engineers design, test and improve; the science explains why the best designs win.",
-   "dimensions": [
-    "Personal Growth: teamwork and perseverance",
-    "Being a Learner: design, test and improve",
-    "Career Exploration: engineering and design"
-   ],
-   "lessons": [
-    {
-     "n": 1,
-     "title": "Egg Drop",
-     "summary": "Protect an egg from a big fall: forces and cushioning."
-    },
-    {
-     "n": 2,
-     "title": "Paper Bridge",
-     "summary": "Build the strongest bridge from paper: shapes and strength."
-    },
-    {
-     "n": 3,
-     "title": "Balloon Car",
-     "summary": "Build a car powered by a balloon: Newton's laws."
-    },
-    {
-     "n": 4,
-     "title": "Tallest Tower",
-     "summary": "Spaghetti and marshmallow towers: stability and structures."
-    },
-    {
-     "n": 5,
-     "title": "Foil Boats",
-     "summary": "How many coins can your boat hold? Floating and density."
-    },
-    {
-     "n": 6,
-     "title": "Paper Helicopters",
-     "summary": "Make the slowest fall, changing one variable at a time."
-    },
-    {
-     "n": 7,
-     "title": "Catapult",
-     "summary": "Launch for distance and accuracy: energy and angles."
-    },
-    {
-     "n": 8,
-     "title": "Clean Water Challenge",
-     "summary": "Build the best water filter from simple materials."
-    },
-    {
-     "n": 9,
-     "title": "Marble Run and Careers",
-     "summary": "Design a marble run that takes exactly 30 seconds; careers in engineering."
-    },
-    {
-     "n": 10,
-     "title": "Grand Final",
-     "summary": "Teams pick their best challenge to rerun, and present what they learned."
-    }
-   ],
-   "equipment": [
-    "Eggs, straws, tape, paper, plastic bags",
-    "Paper, card, coins or small weights",
-    "Balloons, bottle caps, skewers, straws, card",
-    "Spaghetti, marshmallows",
-    "Kitchen foil, coins, a basin of water",
-    "Lolly sticks, elastic bands, plastic spoons, small soft balls",
-    "Sand, gravel, cotton wool, cut plastic bottles, muddy water",
-    "Card tubes, marbles, tape",
-    "Note: eye protection for catapults"
-   ],
-   "n": 10
-  }
- ]
+  ]
 }
