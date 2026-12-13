@@ -163,7 +163,7 @@ footer a{color:var(--gold)}
 
 <script>
 (function(){
-var app=document.getElementById("app"),MODS=[],M1=null;
+var app=document.getElementById("app"),MODS=[],DATA={};
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function mod(id){for(var i=0;i<MODS.length;i++)if(MODS[i].id===id)return MODS[i]}
 var mb=document.getElementById("menu-b"),ln=document.getElementById("links");
@@ -178,8 +178,8 @@ function home(scroll){
   var h='<section class="hero"><div class="wrap"><div><span class="eyebrow">Free Transition Year Science</span><h1>Ten weeks. <em>Big ideas.</em> Real science.</h1>'+
    '<p>Ten mini modules for TY students that go way beyond the exam courses: brain games, CSI, sport, the impossible, space, escape rooms, extreme weather and more. Each module is ten one-hour lessons, and every lesson comes with a PowerPoint, a lesson plan, a worksheet and an activity.</p>'+
    '<div class="facts"><div><b>'+MODS.length+'</b><span>modules planned</span></div><div><b>10</b><span>one-hour lessons each</span></div><div><b>4</b><span>resources per lesson</span></div><div><b>'+ready+'</b><span>ready to teach now</span></div></div>'+
-   '<div class="btns"><a class="btn p" href="#m-forensics">Start CSI: Forensic Science →</a><a class="btn g" href="#how">How it works</a></div></div>'+heroSvg()+'</div></section>';
-  h+='<section class="sec wrap" id="modules"><h2>Modules</h2><p class="lead">Pick a module. Each one runs for about ten weeks with one lesson a week, and works as a TY elective on its own. CSI: Forensic Science is ready to teach now; the rest are planned and on the way.</p><div class="mods">';
+   '<div class="btns"><a class="btn p" href="#modules">Choose a module →</a><a class="btn g" href="#how">How it works</a></div></div>'+heroSvg()+'</div></section>';
+  h+='<section class="sec wrap" id="modules"><h2>Modules</h2><p class="lead">Pick a module. Each one runs for about ten weeks with one lesson a week, and works as a TY elective on its own. '+readyText()+'</p><div class="mods">';
   MODS.forEach(function(m){
     h+='<a class="mod" href="#m-'+m.id+'"><div class="top" style="background:'+m.colour+'"><span class="ic" aria-hidden="true">'+m.icon+'</span><div><div class="num">Module '+m.n+'</div><h3>'+esc(m.short)+'</h3></div></div>'+
        '<div class="body"><p>'+esc(m.blurb)+'</p>'+(m.status==="ready"?'<span class="pill ready">✓ Ready: 10 lessons, 40 resources</span>':'<span class="pill plan">Planned: lessons and equipment list</span>')+
@@ -201,13 +201,16 @@ function home(scroll){
   app.innerHTML=h;
   if(scroll){var t=document.getElementById(scroll);if(t)t.scrollIntoView()}else window.scrollTo(0,0);
 }
+function readyText(){var r=MODS.filter(function(m){return m.status==="ready"}).map(function(m){return m.short});
+  if(!r.length)return "";var t=r.length>1?r.slice(0,-1).join(", ")+" and "+r[r.length-1]:r[0];return "Ready to teach now: "+esc(t)+". The rest are planned and on the way."}
+function bookletOf(m){var D=DATA[m.id]||{};return {file:D.booklet||"case-file.pdf",title:D.booklet_title||"Case File"}}
 function card(e,t,p){return '<div class="card"><div class="e" aria-hidden="true">'+e+'</div><h3>'+t+'</h3><p>'+p+'</p></div>'}
 
 function fileLink(href,ic,t,s){return '<a class="file" href="'+href+'" target="_blank" rel="noopener"><span class="fi" aria-hidden="true">'+ic+'</span><span><b>'+esc(t)+'</b><span>'+esc(s)+'</span></span></a>'}
 
 function modulePage(m){
   document.title=m.short+" · TY Science · FIOS Learning";
-  var ready=m.status==="ready"&&M1;
+  var D=DATA[m.id],ready=m.status==="ready"&&D;
   var h='<div class="wrap"><p class="crumb"><a href="#">TY Science</a> › Module '+m.n+'</p>'+
    '<div class="mhead" style="background:'+m.colour+'"><span class="ic" aria-hidden="true">'+m.icon+'</span><div><span class="eyebrow" style="margin:0;color:#ffe7a8">Module '+m.n+' · 10 one-hour lessons</span><h1>'+esc(m.title)+'</h1><p>'+esc(m.blurb)+'</p></div></div>';
   if(!ready)h+='<p class="note" style="margin-top:18px"><b>This module is planned.</b> The lesson outline and equipment list are below. Its lessons, PowerPoints and worksheets are being written.</p>';
@@ -219,7 +222,7 @@ function modulePage(m){
   h+='</div></div><aside class="side">';
   if(ready){
     h+='<div class="card" style="margin-bottom:16px"><h3>Teacher resources</h3><div class="files">';
-    M1.extras.forEach(function(e){h+=fileLink("csi/"+e[0],e[0]==="case-file.pdf"?"🗂️":"📄",e[1],e[2])});
+    D.extras.forEach(function(e){h+=fileLink(m.folder+"/"+e[0],e[0]===bookletOf(m).file?"🗂️":"📄",e[1],e[2])});
     h+='</div></div>';
   }
   h+='<div class="card" style="margin-bottom:16px"><h3>TY Student Dimensions</h3><ul>'+m.dimensions.map(function(d){return '<li>'+esc(d)+'</li>'}).join("")+'</ul></div>';
@@ -228,8 +231,8 @@ function modulePage(m){
 }
 
 function lessonPage(m,n){
-  var L=M1.lessons[n-1];document.title="Lesson "+n+": "+L.title+" · TY Science";
-  var f=function(k){return "csi/"+L.files[k]};
+  var D=DATA[m.id],L=D.lessons[n-1],B=bookletOf(m);document.title="Lesson "+n+": "+L.title+" · TY Science";
+  var f=function(k){return m.folder+"/"+L.files[k]};
   var h='<div class="wrap"><p class="crumb"><a href="#">TY Science</a> › <a href="#m-'+m.id+'">Module '+m.n+': '+esc(m.short)+'</a> › Lesson '+n+'</p>'+
    '<div class="mhead" style="background:'+m.colour+'"><span class="ic" aria-hidden="true">'+m.icon+'</span><div><span class="eyebrow" style="margin:0;color:#ffe7a8">Lesson '+n+' of 10 · one hour</span><h1>'+esc(L.title)+'</h1><p>'+esc(L.hook)+'</p></div></div>'+
    '<div class="res4">'+
@@ -240,13 +243,13 @@ function lessonPage(m,n){
    '<div class="grid2"><div><h2 class="s" style="margin-top:0">Learning intentions</h2><ul>'+L.intentions.map(function(x){return '<li>'+esc(x)+'</li>'}).join("")+'</ul>'+
    '<h2 class="s">Success criteria</h2><ul>'+L.success.map(function(x){return '<li>'+esc(x)+'</li>'}).join("")+'</ul>'+
    '<h2 class="s">Key words</h2><div class="kw">'+L.keywords.map(function(k){return '<div>'+esc(k[0])+'</div><div>'+esc(k[1])+'</div>'}).join("")+'</div></div>'+
-   '<aside class="side"><div class="card print" style="margin-bottom:16px"><h3>🖨️ Print for this lesson</h3><ul class="pl">'+L.print.map(function(r){return '<li><b>'+esc(r[0])+'</b><span>'+esc(r[1])+(r[2]?' · '+esc(r[2]):'')+'</span></li>'}).join("")+'</ul><p style="margin:8px 0 0;font-size:.9rem"><a href="csi/printing-checklist.pdf" target="_blank" rel="noopener">Printing checklist for the whole module</a></p></div>'+
+   '<aside class="side"><div class="card print" style="margin-bottom:16px"><h3>🖨️ Print for this lesson</h3><ul class="pl">'+L.print.map(function(r){return '<li><b>'+esc(r[0])+'</b><span>'+esc(r[1])+(r[2]?' · '+esc(r[2]):'')+'</span></li>'}).join("")+'</ul><p style="margin:8px 0 0;font-size:.9rem"><a href="'+m.folder+'/printing-checklist.pdf" target="_blank" rel="noopener">Printing checklist for the whole module</a></p></div>'+
    '<div class="card" style="margin-bottom:16px"><h3>Activity: '+esc(L.activity)+'</h3><p style="margin:0;color:var(--muted)">'+esc(L.aim)+'</p></div>'+
    '<div class="card" style="margin-bottom:16px"><h3>You will need</h3><ul>'+L.equipment.map(function(x){return '<li>'+esc(x)+'</li>'}).join("")+'</ul></div>'+
    '<div class="card"><h3>Safety</h3><ul>'+L.safety.map(function(x){return '<li>'+esc(x)+'</li>'}).join("")+'</ul><p style="margin:8px 0 0;font-size:.9rem;color:var(--muted)">Check against your school\'s safety procedures.</p></div></aside></div>'+
-   '<p style="margin-top:18px;color:var(--muted)">Students also need their <a href="csi/case-file.pdf" target="_blank" rel="noopener">Case File</a>. Model answers are in the <a href="csi/answer-key.pdf" target="_blank" rel="noopener">answer key</a> (it gives away the ending).</p>'+
-   '<nav class="pn" aria-label="Lessons">'+(n>1?'<a href="#m-'+m.id+'-'+(n-1)+'"><small>← Previous lesson</small>'+esc(M1.lessons[n-2].title)+'</a>':'')+
-   (n<10?'<a class="nx" href="#m-'+m.id+'-'+(n+1)+'"><small>Next lesson →</small>'+esc(M1.lessons[n].title)+'</a>':'')+'</nav></div>';
+   '<p style="margin-top:18px;color:var(--muted)">Students also need their <a href="'+m.folder+'/'+B.file+'" target="_blank" rel="noopener">'+esc(B.title)+'</a>. Model answers are in the <a href="'+m.folder+'/answer-key.pdf" target="_blank" rel="noopener">answer key</a>'+(m.id==="forensics"?' (it gives away the ending)':'')+'.</p>'+
+   '<nav class="pn" aria-label="Lessons">'+(n>1?'<a href="#m-'+m.id+'-'+(n-1)+'"><small>← Previous lesson</small>'+esc(D.lessons[n-2].title)+'</a>':'')+
+   (n<10?'<a class="nx" href="#m-'+m.id+'-'+(n+1)+'"><small>Next lesson →</small>'+esc(D.lessons[n].title)+'</a>':'')+'</nav></div>';
   app.innerHTML=h;window.scrollTo(0,0);
 }
 
@@ -255,14 +258,17 @@ function route(){
   [].forEach.call(document.querySelectorAll(".links a"),function(a){a.classList.toggle("on",a.getAttribute("data-r")===h)});
   var mm=/^m-([a-z]+)(?:-(\d+))?$/.exec(h);
   if(mm&&mod(mm[1])){var m=mod(mm[1]),n=+mm[2];
-    if(n&&m.status==="ready"&&M1&&n>=1&&n<=10)return lessonPage(m,n);
+    if(n&&m.status==="ready"&&DATA[m.id]&&n>=1&&n<=10)return lessonPage(m,n);
     return modulePage(m)}
   if(h==="teachers"){if(!document.getElementById("modules"))home();document.getElementById("teachers").scrollIntoView();return}
   if(["modules","how","ty"].indexOf(h)>=0){if(!document.getElementById(h))home(h);else document.getElementById(h).scrollIntoView();return}
   home();
 }
-Promise.all([fetch("modules.json").then(function(r){return r.json()}),fetch("csi/lessons.json").then(function(r){return r.json()})]).then(function(d){
-  MODS=d[0].modules;M1=d[1];route();window.addEventListener("hashchange",route);
+fetch("modules.json").then(function(r){return r.json()}).then(function(d){
+  MODS=d.modules;var rd=MODS.filter(function(m){return m.status==="ready"});
+  return Promise.all(rd.map(function(m){return fetch(m.folder+"/lessons.json").then(function(r){return r.json()}).then(function(x){DATA[m.id]=x})}));
+}).then(function(){
+  route();window.addEventListener("hashchange",route);
 }).catch(function(){app.innerHTML='<p class="wrap" style="padding:40px 20px">Sorry, the TY Science modules could not load. Please refresh the page.</p>'});
 })();
 </script>

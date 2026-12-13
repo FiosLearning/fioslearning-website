@@ -10,3 +10,12 @@ To change a lesson: edit the content file, then run
 
 Paths at the top of the scripts assume the working folder `/home/claude/tybuild`; change them if you run this elsewhere.
 Needs Python with reportlab, python-pptx, matplotlib, Pillow and fontTools.
+
+## Other modules (generic builder)
+
+Modules 1 (brain) and 3 (sport) use the generic builder. Each module has a lessons file, a module file and an art file:
+
+    python3 brain_art.py && python3 build_module.py mod_brain && python3 check_module.py mod_brain
+    python3 sport_art.py && python3 build_module.py mod_sport && python3 check_module.py mod_sport
+
+`check_module.py` checks timings (60 minutes), answers, file references, slide notes and layout.

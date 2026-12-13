@@ -6,8 +6,8 @@
    "short": "Brain Games and Psychology",
    "icon": "🧠",
    "colour": "#6a3fa0",
-   "status": "planned",
-   "blurb": "Optical illusions, memory tricks, reaction races and the science of persuasion. Students test their own brains and finish by running an ethical psychology experiment.",
+   "status": "ready",
+   "blurb": "Optical illusions, memory tricks, a human nerve chain, the Stroop test and the science of persuasion. Teams battle in the Brain Games League all module, then design and run their own psychology experiment.",
    "big_idea": "Your brain is constantly guessing, filling gaps and taking shortcuts, and psychologists use careful experiments to find out how.",
    "dimensions": [
     "Personal Growth: sleep, stress and wellbeing",
@@ -18,63 +18,70 @@
     {
      "n": 1,
      "title": "Your Amazing Brain",
-     "summary": "The main parts of the brain and what they do. Build a brain model."
+     "summary": "Name the main parts of the brain and what each one does."
     },
     {
      "n": 2,
      "title": "Seeing Isn't Believing",
-     "summary": "Optical illusions and how the brain fills in gaps."
+     "summary": "Explain that perception is the brain interpreting signals from the eyes."
     },
     {
      "n": 3,
      "title": "Memory Masters",
-     "summary": "Test your memory, then improve it with chunking and the memory palace."
+     "summary": "Describe sensory, short-term and long-term memory."
     },
     {
      "n": 4,
-     "title": "Fast Reactions",
-     "summary": "The ruler-drop test, and what slows reactions down, including phones."
+     "title": "Brain Speed: The Human Chain",
+     "summary": "Describe how nerve impulses travel from receptor to brain to muscle."
     },
     {
      "n": 5,
      "title": "Can You Multitask?",
-     "summary": "The Stroop test and the limits of attention."
+     "summary": "Explain what attention is and why multitasking is difficult."
     },
     {
      "n": 6,
      "title": "Fooling the Senses",
-     "summary": "Taste, smell and touch: how senses work together and can be tricked."
+     "summary": "Name the senses and the receptors that detect each stimulus."
     },
     {
      "n": 7,
      "title": "Sleep and the Teenage Brain",
-     "summary": "Body clocks, why teenagers feel awake late, and a sleep diary."
+     "summary": "Explain the body clock and the role of melatonin."
     },
     {
      "n": 8,
      "title": "Persuasion and Peer Pressure",
-     "summary": "Conformity experiments and the psychology of advertising."
+     "summary": "Describe conformity and Asch's line experiment."
     },
     {
      "n": 9,
      "title": "Mind Matters and Careers",
-     "summary": "The science of stress and wellbeing, and careers in psychology and neuroscience."
+     "summary": "Explain the stress response and how it affects the body."
     },
     {
      "n": 10,
      "title": "Run Your Own Experiment",
-     "summary": "Plan, run and present an ethical psychology experiment."
+     "summary": "Plan an ethical psychology experiment with a fair test."
     }
    ],
    "equipment": [
-    "Rulers and stopwatches",
-    "Printed optical illusions and Stroop cards",
-    "Modelling clay in several colours",
-    "Cocktail sticks or paper clips for touch tests",
-    "Jelly beans or flavoured sweets (check allergies), blindfolds",
-    "Note: experiments on classmates need consent; avoid anything that could cause distress"
+    "Modelling clay, six colours",
+    "Cocktail sticks and paper for flags",
+    "Stopwatches",
+    "Rulers (30 cm)",
+    "Metre sticks or tape measures",
+    "Calculators",
+    "Small opaque pots or film canisters with lids",
+    "Cotton wool",
+    "Scents: vanilla essence, peppermint essence, lemon juice, ground coffee, vinegar, cinnamon",
+    "Paper clips (to bend into two-point testers)",
+    "Three bowls and a thermometer",
+    "Ice"
    ],
-   "n": 1
+   "n": 1,
+   "folder": "brain"
   },
   {
    "id": "forensics",
@@ -161,7 +168,8 @@
     "Baking soda, cornflour, salt, sugar; vinegar; dilute iodine solution",
     "Spotting tiles or egg cartons",
     "Safety glasses, disposable gloves, paper towels"
-   ]
+   ],
+   "folder": "csi"
   },
   {
    "id": "sport",
@@ -170,8 +178,8 @@
    "short": "Sports Science",
    "icon": "🏃",
    "colour": "#b3541e",
-   "status": "planned",
-   "blurb": "Heart, lungs, reaction time, fuel, sleep and the physics of movement. Students test themselves safely and design a training investigation of their own.",
+   "status": "ready",
+   "blurb": "Heart, lungs, reactions, jumps, fuel and recovery. Every student builds a Player Card of their own stats, then retests on Combine Day to beat their baseline. Students compete only against their own earlier scores.",
    "big_idea": "Performance depends on many body systems working together, and good science helps athletes train smarter rather than just harder.",
    "dimensions": [
     "Personal Growth: health, wellbeing and goal-setting",
@@ -182,64 +190,69 @@
     {
      "n": 1,
      "title": "What Makes an Athlete?",
-     "summary": "Components of fitness and how to measure them fairly."
+     "summary": "Name the components of fitness and give a sport that needs each one."
     },
     {
      "n": 2,
      "title": "Heart Rate and Recovery",
-     "summary": "Measure pulse before and after exercise and graph recovery."
+     "summary": "Measure heart rate accurately at rest and after exercise."
     },
     {
      "n": 3,
      "title": "Lungs and Breathing",
-     "summary": "Estimate lung volume with a simple bottle spirometer."
+     "summary": "Describe the path of air into the lungs and how oxygen gets into the blood."
     },
     {
      "n": 4,
      "title": "Fuel for Performance",
-     "summary": "Carbohydrates, protein and fats, food labels and sports drinks."
+     "summary": "Describe what carbohydrates, protein and fats do for an athlete."
     },
     {
      "n": 5,
      "title": "Keeping Cool",
-     "summary": "How sweating cools the body: an evaporation investigation with thermometers."
+     "summary": "Explain how sweating cools the body by evaporation."
     },
     {
      "n": 6,
      "title": "Reaction Time",
-     "summary": "The ruler-drop test and what affects how fast you react."
+     "summary": "Explain reaction time and why it matters in sport."
     },
     {
      "n": 7,
      "title": "The Physics of Movement",
-     "summary": "Use slow-motion phone video to analyse a jump or a throw."
+     "summary": "Measure vertical jump height with the jump-and-reach test."
     },
     {
      "n": 8,
      "title": "Muscles and Levers",
-     "summary": "Build a model arm and see how muscles, bones and joints work as levers."
+     "summary": "Explain how muscles work in antagonistic pairs."
     },
     {
      "n": 9,
      "title": "Sleep, Mindset and Careers",
-     "summary": "Why rest matters, and careers in sport and health science."
+     "summary": "Explain why sleep and rest are part of training."
     },
     {
      "n": 10,
-     "title": "My Training Investigation",
-     "summary": "Present a small investigation. Peer-assessed, with a portfolio reflection."
+     "title": "Combine Day: Beat Your Baseline",
+     "summary": "Retest your fitness and compare with your baseline."
     }
    ],
    "equipment": [
-    "Stopwatches or phone timers",
-    "Metre rulers",
-    "5-litre plastic bottles, basin, flexible tubing, mouthpieces (one per student)",
-    "Food packaging for label analysis",
-    "Thermometers, paper towels, water, small fan",
-    "Phones or tablets for slow-motion video",
-    "Card, split pins, elastic bands, string for model arms",
-    "Note: no body-weight measurements; any student can sit out physical tests"
-   ]
+    "Tape measures",
+    "Sit-and-reach box, or rulers taped to a bench",
+    "Stopwatches",
+    "Rulers (30 cm)",
+    "Sturdy steps or low benches (20 to 30 cm)",
+    "5-litre plastic bottles",
+    "Washing-up bowls",
+    "Flexible plastic tubing (50 cm lengths)",
+    "Disposable straws or mouthpieces",
+    "Measuring jug",
+    "Thermometers (digital preferred)",
+    "Paper towels"
+   ],
+   "folder": "sport"
   },
   {
    "id": "impossible",
