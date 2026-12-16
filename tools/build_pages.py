@@ -217,7 +217,7 @@ def jc():
         body += '<nav class="pn" aria-label="Other chapters">%s</nav>' % "".join(nav)
         URLS.append(page(folder, "%s – Junior Cycle Science | FIOS Learning" % title, desc, title,
                          "Junior Cycle Science · %s" % c.get("s", ""),
-                         [("Home", ""), ("JC Science", "jc/"), (title, folder + "/")], body, "#2e8b57", up))
+                         [("Home", ""), ("JC Science", "jc/"), (title, folder + "/")], body, "#23724a", up))
 
 # ---------------- TY Science modules ----------------
 def ty():

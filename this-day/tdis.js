@@ -77,9 +77,9 @@ function mini(e,key,opts){
 }
 var MCSS='.tdm{background:rgba(10,22,40,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.16);border-radius:20px;padding:14px 16px 12px;color:#f3f6fb;box-shadow:0 14px 36px rgba(0,0,0,.3)}'+
 '.tdm-top{display:flex;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:1px solid rgba(255,255,255,.18);padding-bottom:7px;margin-bottom:10px}'+
-'.tdm-brand{font-family:Sora,system-ui,sans-serif;font-weight:800;letter-spacing:.12em;font-size:.72rem;text-transform:uppercase;color:#ffd166}.tdm-date{font-weight:700;font-size:.88rem;color:#dfe7f1}'+
+'.tdm-brand{font-family:Sora,system-ui,sans-serif;font-weight:800;letter-spacing:.12em;font-size:.78rem;text-transform:uppercase;color:#ffd166}.tdm-date{font-weight:700;font-size:.88rem;color:#dfe7f1}'+
 '.tdm-row{display:flex;gap:12px;align-items:flex-start}.tdm-art{flex:none;width:64px;height:64px;border-radius:14px;overflow:hidden;background:#173a24}.tdm-art svg{width:100%;height:100%;display:block}'+
-'.tdm-meta{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-bottom:4px}.tdm-tag{color:#fff;font-size:.72rem;font-weight:800;padding:2px 8px;border-radius:999px}.tdm-ie{background:#169b62}.tdm-y{font-size:.8rem;font-weight:700;color:#c9d4e2}'+
+'.tdm-meta{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-bottom:4px}.tdm-tag{color:#fff;font-size:.78rem;font-weight:800;padding:2px 8px;border-radius:999px}.tdm-ie{background:#169b62}.tdm-y{font-size:.85rem;font-weight:700;color:#c9d4e2}'+
 '.tdm-h{font-family:Sora,system-ui,sans-serif;font-size:1.05rem;line-height:1.3;margin:0}.tdm-h a{color:#fff;text-decoration:none}.tdm-h a:hover{text-decoration:underline}'+
 '.tdm-s{margin:10px 0 0;font-size:.95rem;line-height:1.5;color:#dfe7f1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}'+
 '.tdm-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px}.tdm-go{color:#ffd166;font-weight:800;text-decoration:none;min-height:40px;display:inline-flex;align-items:center}.tdm-go:hover{text-decoration:underline}'+

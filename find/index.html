@@ -63,6 +63,7 @@ select{font:inherit;padding:8px 10px;border-radius:10px;border:1px solid var(--l
 .fr[hidden]{display:none}
 @media (max-width:640px){body{font-size:16px}.it{grid-template-columns:34px 1fr}.it .e{font-size:1.3rem}.op{grid-column:1/-1;flex-direction:row;flex-wrap:wrap}.op a{flex:1}.fr>b{width:100%}}
 </style>
+<style>/* a11y readability Dec 2026 */.bd{font-size:.82rem}</style>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -126,7 +127,9 @@ function band(B,n){for(var i=0;i<B.length;i++)if(n>=B[i][1]&&n<=B[i][2])return B
 function pad(n){return n<10?"0"+n:""+n}
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function J(u){return fetch(u).then(function(r){if(!r.ok)throw new Error(u);return r.json()})}
-var R=[],CHS={};
+var R=[],CHS={},FM={};
+/* page count and file size, so teachers know what they are opening */
+function fm(o){var k=o.url.replace(/^\.\.\//,""),m=FM[k];if(!m)return o.fmt;var kb=m[1],sz=kb>=1024?(kb/1024).toFixed(1)+" MB":Math.max(kb,1)+" KB";return (/\.pptx$/.test(k)?"PowerPoint · "+m[0]+" slide"+(m[0]===1?"":"s"):"PDF · "+m[0]+" page"+(m[0]===1?"":"s"))+" · "+sz}
 function add(o){o.hay=(o.title+" "+(o.ctl||"")+" "+(o.extra||"")+" "+TYP[o.t][0]+" "+TYP[o.t][2]+" "+SUB[o.s].n).toLowerCase();R.push(o)}
 function loadLC(key,dir,SEC,B){
   return Promise.all([J(dir+"manifest.json"),J(dir+"exps.json").catch(function(){return []})]).then(function(a){
@@ -209,7 +212,7 @@ function render(){
   document.getElementById("cnt").textContent=L.length?L.length+" resource"+(L.length===1?"":"s")+" found":"";
   var h="";
   L.slice(0,shown).forEach(function(o){var sb=SUB[o.s],ty=TYP[o.t];
-    h+='<article class="it" style="--c:'+sb.c+'"><span class="e" aria-hidden="true">'+ty[1]+'</span><div><h3>'+esc(o.title)+'</h3><p><span class="bd">'+esc(sb.n)+'</span><span class="bd">'+esc(ty[0])+'</span>'+esc(o.ctl||"")+' · '+esc(o.fmt)+'</p></div><div class="op"><a class="go" href="'+esc(o.url)+'">Open</a>'+(o.sec?'<a class="sec" href="'+esc(o.sec)+'">'+(o.s==="ty"?"Lesson page":"Chapter page")+'</a>':"")+'</div></article>'});
+    h+='<article class="it" style="--c:'+sb.c+'"><span class="e" aria-hidden="true">'+ty[1]+'</span><div><h3>'+esc(o.title)+'</h3><p><span class="bd">'+esc(sb.n)+'</span><span class="bd">'+esc(ty[0])+'</span>'+esc(o.ctl||"")+' · '+esc(fm(o))+'</p></div><div class="op"><a class="go" href="'+esc(o.url)+'">Open</a>'+(o.sec?'<a class="sec" href="'+esc(o.sec)+'">'+(o.s==="ty"?"Lesson page":"Chapter page")+'</a>':"")+'</div></article>'});
   if(!L.length)h='<div class="empty"><b>No resources match.</b> Try fewer words, a different spelling, or clear a filter.</div>';
   document.getElementById("res").innerHTML=h;
   document.getElementById("more").hidden=L.length<=shown;
@@ -222,7 +225,7 @@ document.getElementById("clr").onclick=function(){S={q:"",y:"",s:"",t:"",c:""};q
 readURL();qi.value=S.q;
 var KW={};
 function loadKW(u){return J(u).then(function(d){var m={a:"ag",p:"ph",j:"jc"};d.r.forEach(function(r){var s=m[r[0]];if(!s||!r[4]||r[1]!==3)return;KW[s]=KW[s]||{};KW[s][r[4]]=(KW[s][r[4]]||"")+" "+String(r[2]).toLowerCase()})})}
-Promise.all([loadJC(),loadLC("ph","../physics/",PH_SEC,PH_BANDS),loadLC("ag","../ag/",AG_SEC,AG_BANDS),loadTY(),loadKW("../search.json"),loadKW("../search-j.json")].map(function(p){return p.catch(function(e){console.error(e)})})).then(function(){
+Promise.all([J("../files-meta.json").then(function(m){FM=m}),loadJC(),loadLC("ph","../physics/",PH_SEC,PH_BANDS),loadLC("ag","../ag/",AG_SEC,AG_BANDS),loadTY(),loadKW("../search.json"),loadKW("../search-j.json")].map(function(p){return p.catch(function(e){console.error(e)})})).then(function(){
   /* add each chapter's key-word list to its resources, so topic words (e.g. osmosis) find the right chapter */
   R.forEach(function(o){o.prim=o.hay;var k=KW[o.s]&&o.ch&&KW[o.s][o.ch];if(k)o.hay+=" "+k});
   var ord={jc:0,ph:1,ag:2,ty:3},to=Object.keys(TYP);

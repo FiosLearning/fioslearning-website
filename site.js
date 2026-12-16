@@ -10,7 +10,7 @@ function ready(f){if(document.readyState==="loading")document.addEventListener("
 
 /* 1. skip link */
 function skip(){
-  if(document.querySelector(".skip"))return;
+  if(document.querySelector(".skip")||[].some.call(document.querySelectorAll('a[href^="#"]'),function(a){return /^skip to/i.test(a.textContent.trim())}))return;
   var m=document.querySelector("main")||document.getElementById("app");if(!m)return;
   if(!m.id)m.id="main";
   if(!m.hasAttribute("tabindex"))m.setAttribute("tabindex","-1");
