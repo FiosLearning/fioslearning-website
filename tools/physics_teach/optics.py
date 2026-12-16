@@ -109,3 +109,47 @@ def fibre(name):
     xs = [0.2, 2.2, 4.6, 7.0, 9.4, 11.8, 14.2, 15.9]; ys = [2.2, 3.05, 1.35, 3.05, 1.35, 3.05, 1.35, 2.3]
     for k in range(len(xs) - 1): ray(ax, xs[k], ys[k], xs[k + 1], ys[k + 1], mid=(k % 2 == 0))
     save(f, name)
+
+def lens_diagram(name, u, f, h=1.6, title=None):
+    """converging (f>0) or diverging (f<0) thin lens; object at distance u left of the lens, height h. Units are drawing units."""
+    v = 1 / (1 / f - 1 / u) if abs(1 / f - 1 / u) > 1e-9 else None   # real-is-positive convention, v<0 virtual
+    W = max(u, abs(f) * 2.2, abs(v) if v else 0) + 1.5
+    fg, ax = blank(11, 5.2, (-W, W), (-3.6, 3.9))
+    ax.plot([-W, W], [0, 0], color=MUTE, lw=1.4)
+    # lens symbol
+    if f > 0:
+        ax.add_patch(Ellipse((0, 0), 0.5, 6.0, fc="#D6E6F5", ec=NAVY, lw=2))
+    else:
+        ax.plot([0, 0], [-3, 3], color=NAVY, lw=2.5)
+        for yy, d in ((3, -1), (-3, 1)):
+            ax.plot([-0.3, 0, 0.3], [yy + 0.3 * d * -1, yy, yy + 0.3 * d * -1], color=NAVY, lw=2.5)
+    F = abs(f)
+    for x, lab in ((F, "F"), (-F, "F"), (2 * F, "2F"), (-2 * F, "2F")):
+        if abs(x) < W - 0.2:
+            ax.plot([x, x], [-0.12, 0.12], color=INK, lw=2); ax.text(x, -0.55, lab, ha="center", fontsize=15, color=INK)
+    # object
+    ax.annotate("", xy=(-u, h), xytext=(-u, 0), arrowprops=dict(arrowstyle="-|>", color=BLUE, lw=3, mutation_scale=22))
+    ax.text(-u - 0.15, h * 0.55, "object", ha="right", va="center", fontsize=15, color=BLUE)
+    hi = -h * v / u if v else None
+    if f > 0:
+        # ray 1 parallel then through far focus
+        ray(ax, -u, h, 0, h)
+        if v and v > 0:
+            ray(ax, 0, h, v, hi); ray(ax, -u, h, v, hi)  # through centre
+            ax.annotate("", xy=(v, hi), xytext=(v, 0), arrowprops=dict(arrowstyle="-|>", color=GREEN, lw=3, mutation_scale=22))
+            ax.text(v, hi - 0.45 if hi < 0 else hi + 0.3, "real image", ha="center", fontsize=15, color=GREEN)
+        elif v and v < 0:
+            x2 = W - 0.2; ray(ax, 0, h, x2, h + (h / -F) * x2 * -1 if False else h - h / F * x2)
+            k = (x2 + u) / u; ray(ax, -u, h, x2, h + (0 - h) / u * (x2 + u))
+            ax.plot([0, v], [h, hi], color=RED, ls="--", lw=1.8); ax.plot([-u, v], [h, hi], color=RED, ls="--", lw=1.8)
+            ax.annotate("", xy=(v, hi), xytext=(v, 0), arrowprops=dict(arrowstyle="-|>", color=GREEN, lw=3, mutation_scale=22, linestyle="--"))
+            ax.text(v - 0.15, hi * 0.55, "virtual\nimage", ha="right", va="center", fontsize=15, color=GREEN)
+    else:
+        x2 = W - 0.2
+        ray(ax, -u, h, 0, h); ray(ax, 0, h, x2, h + h / F * x2)
+        ax.plot([0, -F], [h, 0], color=RED, ls="--", lw=1.8)
+        ray(ax, -u, h, x2, h - h / u * (x2 + u))
+        ax.annotate("", xy=(v, hi), xytext=(v, 0), arrowprops=dict(arrowstyle="-|>", color=GREEN, lw=3, mutation_scale=22))
+        ax.text(v, -1.1, "virtual image", ha="center", fontsize=15, color=GREEN)
+    if title: ax.set_title(title, fontsize=17, color=INK, fontweight="bold")
+    save(fg, name)

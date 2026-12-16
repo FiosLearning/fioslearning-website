@@ -5,7 +5,7 @@ n=int(sys.argv[1]); d="/home/claude/fioslearning-website/physics/teach/%02d"%n; 
 shutil.rmtree(out,ignore_errors=True); os.makedirs(out)
 prof=tempfile.mkdtemp()
 subprocess.run(["soffice","-env:UserInstallation=file://"+prof,"--headless","--convert-to","pdf","--outdir",out,d+"/ch%02d-teaching-slides.pptx"%n],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,timeout=600)
-subprocess.run(["pdftoppm","-r","40","-png",out+"/ch%02d-teaching-slides.pdf"%n,out+"/s"])
+subprocess.run(["pdftoppm","-r","40","-png",out+"/ch%02d-teaching-slides.pdf"%n,out+"/s"],stderr=subprocess.DEVNULL)
 ims=sorted(glob.glob(out+"/s-*.png")); print(len(ims),"slides")
 cols=4; w,h=Image.open(ims[0]).size
 for k in range(0,len(ims),20):
