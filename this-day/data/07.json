@@ -1,0 +1,686 @@
+{
+ "month": "07",
+ "updated": "2026-12-16",
+ "entries": [
+  {
+   "d": "07-01",
+   "y": 1770,
+   "c": "space",
+   "k": "Closest approach",
+   "h": "Lexell’s Comet makes the closest comet pass in history",
+   "s": "A comet passed closer to the Earth than any other comet ever recorded, at a distance of about 0.015 astronomical units, roughly six times the distance to the Moon. It had been discovered a few weeks earlier by the French astronomer Charles Messier, and it moved unusually quickly across the sky as it swept past. The mathematician Anders Johan Lexell calculated its orbit and showed that it travelled around the Sun in only about five and a half years. Yet it was never seen again. Lexell showed that in 1779 the comet passed very close to Jupiter, whose powerful gravity changed its orbit completely.",
+   "f": "Charles Messier is famous for his catalogue of fuzzy objects that were not comets, such as M31, the Andromeda Galaxy.",
+   "u": "https://en.wikipedia.org/wiki/Lexell%27s_Comet",
+   "src": "Wikipedia: Lexell’s Comet",
+   "co": [
+    [
+     "physics",
+     11,
+     "Circular Motion"
+    ],
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "07-02",
+   "y": 1862,
+   "c": "physics",
+   "k": "Born",
+   "h": "William Henry Bragg and the X-ray family business",
+   "s": "William Henry Bragg was born at Westward, in Cumberland, England. He became a physicist in Australia and later in England. After it was discovered in 1912 that X-rays are diffracted by crystals, Bragg and his son, William Lawrence Bragg, developed a way to use the patterns to work out exactly how the atoms in a crystal are arranged. They built an instrument called the X-ray spectrometer and worked out the structures of simple crystals such as salt and diamond. Father and son shared the 1915 Nobel Prize in Physics. Their technique, X-ray crystallography, was later used to discover the structures of DNA, proteins and many medicines.",
+   "f": "Lawrence Bragg was 25 when the prize was awarded, and he is still one of the youngest ever Nobel Prize winners in science.",
+   "u": "https://en.wikipedia.org/wiki/William_Henry_Bragg",
+   "src": "Wikipedia: William Henry Bragg",
+   "co": [
+    [
+     "physics",
+     17,
+     "The Wave Nature of Light"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "07-03",
+   "y": 1938,
+   "c": "tech",
+   "k": "Speed record",
+   "h": "Mallard sets the world speed record for steam",
+   "s": "On a straight, downhill stretch of line called Stoke Bank, south of Grantham in England, the steam locomotive Mallard reached 126 miles per hour, about 203 kilometres per hour. No steam locomotive has officially beaten this record since. Mallard was designed by Nigel Gresley, and its smooth, sloping, streamlined shape had been tested in a wind tunnel to reduce air resistance. At high speeds, air resistance becomes the biggest force a train must overcome, and it increases rapidly as speed rises, so a streamlined shape makes a huge difference. The locomotive is now preserved at the National Railway Museum in York.",
+   "f": "Doubling your speed roughly quadruples the air resistance on a moving object.",
+   "u": "https://en.wikipedia.org/wiki/LNER_Class_A4_4468_Mallard",
+   "src": "Wikipedia: LNER Class A4 4468 Mallard",
+   "co": [
+    [
+     "physics",
+     8,
+     "Force, Mass and Momentum"
+    ],
+    [
+     "jc",
+     31,
+     "Speed, velocity and acceleration"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "07-04",
+   "y": 2012,
+   "c": "physics",
+   "k": "Announced",
+   "h": "The Higgs boson is discovered",
+   "s": "At CERN, the European laboratory for particle physics near Geneva, scientists announced that two huge experiments at the Large Hadron Collider, called ATLAS and CMS, had found a new particle with a mass of about 125 GeV. It turned out to be the Higgs boson, predicted almost fifty years earlier. The Higgs boson is linked to the Higgs field, which fills all of space and gives fundamental particles such as electrons their mass. Without it, atoms could not form. Finding it required smashing protons together billions of times and searching through enormous amounts of data. Peter Higgs and François Englert, who had predicted the particle, shared the 2013 Nobel Prize in Physics.",
+   "f": "The Large Hadron Collider is a ring 27 kilometres long, buried about 100 metres underground.",
+   "u": "https://en.wikipedia.org/wiki/Higgs_boson",
+   "src": "Wikipedia: Higgs boson",
+   "co": [
+    [
+     "physics",
+     31,
+     "Particle Physics"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "07-05",
+   "y": 1996,
+   "c": "agri",
+   "k": "Born",
+   "n": "Dolly was born on this day, but her existence was kept secret until it was announced in February 1997.",
+   "h": "Dolly the sheep, the first cloned mammal from an adult cell",
+   "s": "At the Roslin Institute near Edinburgh, a Finn-Dorset lamb named Dolly was born. She was the first mammal to be cloned from a cell taken from an adult animal. Scientists took a cell from the mammary gland of a six-year-old sheep, removed the nucleus and placed it inside an egg cell whose own nucleus had been removed. The egg grew into an embryo, which was placed into a surrogate mother. Dolly was genetically identical to the sheep that donated the cell. This showed that an adult cell’s DNA still contains all the instructions to make a whole animal. Dolly was named after the singer Dolly Parton, and she lived until 2003.",
+   "f": "Cloning is used in agriculture research, but most farm breeding still relies on artificial insemination and careful selection.",
+   "u": "https://en.wikipedia.org/wiki/Dolly_(sheep)",
+   "src": "Wikipedia: Dolly (sheep)",
+   "co": [
+    [
+     "ag",
+     23,
+     "Animal Reproduction"
+    ],
+    [
+     "ag",
+     24,
+     "Applied Animal Genetics"
+    ],
+    [
+     "jc",
+     10,
+     "Inheritance and variation"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "07-06",
+   "y": 1903,
+   "c": "biology",
+   "k": "Born",
+   "h": "Hugo Theorell and the enzymes that release energy",
+   "s": "Hugo Theorell was born in Linköping, Sweden. He became a biochemist who studied enzymes, the protein catalysts that speed up chemical reactions in living cells. He was especially interested in oxidation enzymes, which help cells release energy from food during respiration. He was one of the first to purify such enzymes and work out how they function, including the ‘yellow enzyme’ and cytochrome c. He also studied alcohol dehydrogenase, the enzyme in the liver that breaks down alcohol, and helped develop a blood test for alcohol. He received the 1955 Nobel Prize in Physiology or Medicine for his discoveries about the nature and action of oxidation enzymes.",
+   "f": "Enzymes are not used up in the reactions they speed up, so a tiny amount can process a huge number of molecules.",
+   "u": "https://www.nobelprize.org/prizes/medicine/1955/theorell/biographical/",
+   "src": "The Nobel Prize (nobelprize.org)",
+   "co": [
+    [
+     "jc",
+     7,
+     "Respiration"
+    ],
+    [
+     "ag",
+     9,
+     "Plant Physiology"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "07-07",
+   "y": 1861,
+   "c": "biology",
+   "k": "Born",
+   "h": "Nettie Stevens discovers how sex is determined",
+   "s": "Nettie Stevens was born in Cavendish, Vermont, USA. She worked as a teacher and librarian to save money for her education and did not begin university until her thirties. At Bryn Mawr College she studied chromosomes, the structures that carry genes. In 1905, studying mealworms, she found that females had pairs of large chromosomes, while males had one large and one small chromosome in one of the pairs. She concluded that these chromosomes, now called X and Y, determine whether an individual develops as male or female. At the time, many scientists believed sex was decided by the environment. Her discovery was a key step in linking genes to chromosomes.",
+   "f": "In humans, females usually have two X chromosomes and males have one X and one Y.",
+   "u": "https://en.wikipedia.org/wiki/Nettie_Stevens",
+   "src": "Wikipedia: Nettie Stevens",
+   "co": [
+    [
+     "jc",
+     10,
+     "Inheritance and variation"
+    ],
+    [
+     "ag",
+     24,
+     "Applied Animal Genetics"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "07-08",
+   "y": 2011,
+   "c": "space",
+   "k": "Launched",
+   "h": "The last Space Shuttle mission",
+   "s": "The Space Shuttle Atlantis lifted off from the Kennedy Space Center in Florida on mission STS-135, the 135th and final flight of the Space Shuttle programme. Its four-person crew carried supplies and equipment to the International Space Station. The Shuttle was the first reusable spacecraft: it launched like a rocket, orbited like a spacecraft and landed on a runway like a glider. Over thirty years, Shuttles launched the Hubble Space Telescope, built much of the space station and carried hundreds of astronauts. The programme also saw two tragic accidents, Challenger in 1986 and Columbia in 2003. Atlantis landed for the last time on 21 July 2011.",
+   "f": "On re-entry the Shuttle’s heat-resistant tiles had to withstand temperatures of over 1,500 °C.",
+   "u": "https://en.wikipedia.org/wiki/STS-135",
+   "src": "Wikipedia: STS-135",
+   "co": [
+    [
+     "physics",
+     11,
+     "Circular Motion"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "07-09",
+   "y": 1958,
+   "c": "environment",
+   "k": "Event",
+   "n": "This is the local date in Alaska; in Greenwich Mean Time it was already 10 July.",
+   "h": "Lituya Bay: the tallest wave ever recorded",
+   "s": "A powerful earthquake shook south-east Alaska and caused about 30 million cubic metres of rock to plunge from a steep mountainside into the narrow inlet of Lituya Bay. The sudden impact displaced a massive volume of water, which surged up the opposite slope to a height of about 524 metres, higher than the Empire State Building, stripping away the forest. A wave then raced down the bay. Remarkably, one fishing boat, the Edrie, rode out the wave, although five people in the area died. This kind of wave, caused by a landslide into a confined body of water, is called a megatsunami. Scientists still study it to understand how landslides can create huge waves.",
+   "f": "Most tsunamis are caused by undersea earthquakes, but landslides, volcanic eruptions and meteorite impacts can cause them too.",
+   "u": "https://en.wikipedia.org/wiki/1958_Lituya_Bay_earthquake_and_megatsunami",
+   "src": "Wikipedia: 1958 Lituya Bay earthquake and megatsunami",
+   "co": [
+    [
+     "physics",
+     15,
+     "Waves and Wave Motion"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "07-10",
+   "y": 1856,
+   "c": "physics",
+   "k": "Born",
+   "h": "Nikola Tesla and the alternating current revolution",
+   "s": "Nikola Tesla was born in Smiljan, then in the Austrian Empire and now in Croatia. He moved to the United States in 1884 and briefly worked for Thomas Edison. Tesla championed alternating current, AC, in which the direction of the current reverses many times a second. He invented an AC induction motor, which the Westinghouse company licensed in 1888. AC could be stepped up to high voltages with transformers and sent over long distances with less energy loss. The ‘war of currents’ between Edison’s direct current and Westinghouse’s AC system was won by AC, which powers homes around the world today. Tesla also invented the Tesla coil, which produces spectacular high-voltage sparks.",
+   "f": "The SI unit of magnetic flux density, the tesla (T), was named after him in 1960.",
+   "u": "https://en.wikipedia.org/wiki/Nikola_Tesla",
+   "src": "Wikipedia: Nikola Tesla",
+   "co": [
+    [
+     "physics",
+     27,
+     "Electromagnetic Induction"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "07-11",
+   "y": 1979,
+   "c": "space",
+   "k": "Re-entered",
+   "h": "Skylab falls back to Earth",
+   "s": "Skylab, the first American space station, re-entered Earth’s atmosphere and broke up, scattering pieces of debris across the remote south-west of Western Australia. It had been launched in 1973, and three crews had lived on board, carrying out experiments on the Sun, the Earth and the human body in weightlessness. Skylab was supposed to stay in orbit for longer, but the Sun became unusually active. This heated and expanded the upper atmosphere, increasing the drag on the station and pulling it down earlier than expected. Nobody was hurt. In a famous light-hearted gesture, the local council in Esperance fined NASA 400 Australian dollars for littering.",
+   "f": "Even at the height of the space station, there is a very thin trace of atmosphere, which slowly drags satellites down over time.",
+   "u": "https://en.wikipedia.org/wiki/Skylab",
+   "src": "Wikipedia: Skylab",
+   "co": [
+    [
+     "physics",
+     11,
+     "Circular Motion"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "07-12",
+   "y": 1813,
+   "c": "biology",
+   "k": "Born",
+   "h": "Claude Bernard and the body’s internal environment",
+   "s": "Claude Bernard was born in Saint-Julien, near Lyon in France. He became one of the founders of experimental medicine, insisting that physiology should be studied through careful, controlled experiments. Bernard discovered that the liver stores sugar in the form of glycogen and releases it into the blood when needed. From this and other work he developed the idea of the ‘milieu intérieur’, the internal environment. He argued that living things keep the conditions inside their bodies, such as temperature and the concentration of sugar in the blood, steady even when the outside world changes. This idea later became known as homeostasis, one of the central ideas in biology.",
+   "f": "Your body keeps its core temperature close to 37 °C, whether you are standing in snow or sitting in the sun.",
+   "u": "https://en.wikipedia.org/wiki/Claude_Bernard",
+   "src": "Wikipedia: Claude Bernard",
+   "co": [
+    [
+     "jc",
+     12,
+     "Human health"
+    ],
+    [
+     "ag",
+     22,
+     "Animal Physiology"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "07-13",
+   "y": 1944,
+   "c": "tech",
+   "k": "Born",
+   "h": "Ernő Rubik and the puzzle that fascinated the world",
+   "s": "Ernő Rubik was born in Budapest, Hungary. He became a teacher of architecture and design. In 1974 he built the first working prototype of the cube puzzle that now bears his name. He designed it as a teaching tool to help his students think about how objects move in three dimensions, and he worked out an ingenious internal mechanism that lets each face twist independently without the cube falling apart. It took him about a month to solve it himself for the first time. The Rubik’s Cube became one of the best-selling toys in history. Mathematicians use it to explore group theory, the mathematics of symmetry and movement.",
+   "f": "A standard Rubik’s Cube has about 43 quintillion possible arrangements, yet any of them can be solved in 20 moves or fewer.",
+   "u": "https://en.wikipedia.org/wiki/Ern%C5%91_Rubik",
+   "src": "Wikipedia: Ernő Rubik",
+   "co": [],
+   "img": null
+  },
+  {
+   "d": "07-14",
+   "y": 2015,
+   "c": "space",
+   "k": "Flyby",
+   "h": "New Horizons flies past Pluto",
+   "s": "After a journey of nine and a half years and more than five billion kilometres, NASA’s New Horizons spacecraft made its closest approach to Pluto, passing about 12,500 kilometres above its surface. For the first time, the distant dwarf planet was seen in sharp detail. The images revealed a surprisingly varied world, with towering mountains made of water ice, a vast heart-shaped plain of frozen nitrogen, and a thin, hazy blue atmosphere. Because radio signals from that distance take about four and a half hours to reach Earth, and the spacecraft’s transmitter is weak, it took more than a year to send all of the data home. New Horizons then flew on to explore an object called Arrokoth.",
+   "f": "New Horizons was the fastest spacecraft ever launched at the time, passing the Moon’s orbit in about nine hours.",
+   "u": "https://en.wikipedia.org/wiki/New_Horizons",
+   "src": "Wikipedia: New Horizons",
+   "co": [
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "07-15",
+   "y": 1943,
+   "c": "space",
+   "ie": 1,
+   "k": "Born",
+   "h": "Jocelyn Bell Burnell, discoverer of pulsars",
+   "s": "Jocelyn Bell Burnell was born in Lurgan, County Armagh. As a PhD student at Cambridge in 1967, she helped build a large radio telescope and analysed hundreds of metres of chart paper by hand. She noticed a tiny ‘bit of scruff’: a signal pulsing with extraordinary regularity, about once every 1.3 seconds. At first the team half-jokingly labelled it LGM-1, for ‘Little Green Men’. It turned out to be a pulsar: a rapidly spinning neutron star, the collapsed core of a massive star, sweeping a beam of radio waves past Earth like a lighthouse. The 1974 Nobel Prize for the discovery went to her supervisor and a colleague, but not to her.",
+   "f": "In 2018 she gave her entire 3 million dollar Breakthrough Prize to fund physics students from under-represented groups.",
+   "u": "https://en.wikipedia.org/wiki/Jocelyn_Bell_Burnell",
+   "src": "Wikipedia: Jocelyn Bell Burnell",
+   "co": [
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ],
+    [
+     "physics",
+     15,
+     "Waves and Wave Motion"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "07-16",
+   "y": 1945,
+   "c": "physics",
+   "k": "Event",
+   "h": "The Trinity test: the first nuclear explosion",
+   "s": "At 5:29 in the morning, in the desert of New Mexico, scientists of the Manhattan Project detonated the first nuclear weapon, a plutonium bomb nicknamed the Gadget. It released energy equivalent to about 25,000 tonnes of TNT, from the splitting of a few kilograms of plutonium nuclei. The blast created a fireball brighter than the Sun and melted the desert sand into a mildly radioactive green glass now called trinitite. Physicist Robert Oppenheimer, who led the laboratory, later recalled a line from Hindu scripture: ‘Now I am become Death, the destroyer of worlds.’ Weeks later, atomic bombs were used on Hiroshima and Nagasaki, and the world entered the nuclear age.",
+   "f": "Einstein’s E = mc² explains the huge energy: in fission, a tiny amount of mass is converted into energy.",
+   "u": "https://en.wikipedia.org/wiki/Trinity_(nuclear_test)",
+   "src": "Wikipedia: Trinity (nuclear test)",
+   "co": [
+    [
+     "physics",
+     30,
+     "Fission, Fusion and Nuclear Energy"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "07-17",
+   "y": 1894,
+   "c": "space",
+   "k": "Born",
+   "h": "Georges Lemaître, the priest who proposed the Big Bang",
+   "s": "Georges Lemaître was born in Charleroi, Belgium. He served as a soldier in the First World War, became a Catholic priest and also trained as a physicist and astronomer. In 1927 he published a paper arguing that the universe is expanding, with more distant galaxies moving away faster, two years before Edwin Hubble published similar observations. In 1931 he went further. If the universe is expanding, then in the past it must have been much smaller, and he proposed that it began from a single ‘primeval atom’. This idea developed into the Big Bang theory, now supported by strong evidence, including the cosmic microwave background radiation discovered in 1965.",
+   "f": "The law describing the expansion of the universe is now officially called the Hubble–Lemaître law.",
+   "u": "https://en.wikipedia.org/wiki/Georges_Lema%C3%AEtre",
+   "src": "Wikipedia: Georges Lemaître",
+   "co": [
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "07-18",
+   "y": 1968,
+   "c": "tech",
+   "k": "Founded",
+   "h": "Intel is founded and the microchip age speeds up",
+   "s": "Robert Noyce, a co-inventor of the integrated circuit, and the chemist Gordon Moore founded the company that became Intel in California. In 1971 Intel introduced the 4004, one of the first microprocessors: an entire computer processor on a single tiny chip. Moore had already noticed in 1965 that the number of components that could be squeezed onto a chip was doubling at a regular rate, an observation that became known as Moore’s law. For decades, this steady doubling made computers dramatically faster and cheaper. Intel has had a major manufacturing site at Leixlip, County Kildare, since the late 1980s, making it one of Ireland’s largest high-tech employers.",
+   "f": "The Intel 4004 contained about 2,300 transistors; modern processors contain billions.",
+   "u": "https://en.wikipedia.org/wiki/Intel",
+   "src": "Wikipedia: Intel",
+   "co": [
+    [
+     "physics",
+     24,
+     "Semiconductors"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "07-19",
+   "y": 1921,
+   "c": "medicine",
+   "k": "Born",
+   "h": "Rosalyn Yalow, the physicist who measured hormones",
+   "s": "Rosalyn Yalow was born in New York City. She trained as a physicist at a time when few women were allowed into physics, and she then brought her skills to medicine. With the doctor Solomon Berson, she developed a technique called radioimmunoassay, using radioactive substances to measure tiny quantities of hormones and other chemicals in the blood. They first used it to measure insulin. The method was so sensitive that it could detect substances in amounts of a billionth of a gram or less, and it was soon used to screen blood and to test for many medical conditions. Yalow received the 1977 Nobel Prize in Physiology or Medicine.",
+   "f": "Yalow and Berson chose not to patent radioimmunoassay, so that it could be used freely by everyone.",
+   "u": "https://www.nobelprize.org/prizes/medicine/1977/yalow/biographical/",
+   "src": "The Nobel Prize (nobelprize.org)",
+   "co": [
+    [
+     "physics",
+     29,
+     "The Atom, the Nucleus and Radioactivity"
+    ],
+    [
+     "jc",
+     12,
+     "Human health"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "07-20",
+   "y": 1822,
+   "c": "agri",
+   "k": "Born",
+   "n": "22 July is sometimes given as his birthday; that is the date he was baptised.",
+   "h": "Gregor Mendel, father of genetics",
+   "s": "Gregor Mendel was born in Heinzendorf, in Silesia (now in the Czech Republic), to a farming family. He became a monk at the Abbey of St Thomas in Brno. Between 1856 and 1863 he grew and carefully crossed thousands of pea plants, recording features such as flower colour, seed shape and plant height. By counting the offspring, he found that features were passed on in predictable ratios, such as 3:1, by inherited ‘factors’ that come in pairs, one from each parent. We now call these factors genes. He presented his results in 1865, but they were largely ignored until 1900, when three other scientists rediscovered them.",
+   "f": "Mendel chose peas partly because they have clear, either-or features and can be easily cross-pollinated by hand.",
+   "u": "https://en.wikipedia.org/wiki/Gregor_Mendel",
+   "src": "Wikipedia: Gregor Mendel",
+   "co": [
+    [
+     "jc",
+     10,
+     "Inheritance and variation"
+    ],
+    [
+     "ag",
+     10,
+     "Applied Plant Genetics"
+    ],
+    [
+     "ag",
+     24,
+     "Applied Animal Genetics"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "07-21",
+   "y": 1969,
+   "c": "space",
+   "k": "First steps",
+   "n": "Apollo 11 landed on 20 July 1969 at 20:17 GMT. Armstrong stepped onto the Moon at 02:56 GMT on 21 July, which was still the evening of 20 July in the United States.",
+   "h": "Neil Armstrong steps onto the Moon",
+   "s": "About six and a half hours after landing on the Sea of Tranquillity, astronaut Neil Armstrong climbed down the ladder of the lunar module Eagle and became the first person to step onto the Moon. Buzz Aldrin joined him soon afterwards, while Michael Collins orbited overhead in the command module. Around 600 million people watched on television. The astronauts set up experiments, including a laser reflector that scientists still use today to measure the distance to the Moon very precisely, and collected 21.5 kilograms of rock and soil. Studying these samples helped scientists understand that the Moon probably formed from debris thrown out when a planet-sized object struck the young Earth.",
+   "f": "Because there is no wind or rain on the Moon, the astronauts’ footprints could last for millions of years.",
+   "u": "https://en.wikipedia.org/wiki/Apollo_11",
+   "src": "Wikipedia: Apollo 11",
+   "co": [
+    [
+     "jc",
+     38,
+     "The Earth, sun and moon"
+    ],
+    [
+     "physics",
+     9,
+     "Density, Pressure and Gravity"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "07-22",
+   "y": 1888,
+   "c": "agri",
+   "k": "Born",
+   "h": "Selman Waksman, who found medicines in the soil",
+   "s": "Selman Waksman was born in Priluka, near Kyiv, in the Russian Empire, and emigrated to the United States. He became a soil microbiologist at Rutgers University, studying the countless bacteria and fungi that live in soil, break down dead material and keep soils fertile. Waksman knew that some soil microbes produce chemicals that kill other microbes, and he set up a careful search for useful ones. In 1943 his laboratory isolated streptomycin from a soil bacterium. It became the first effective treatment for tuberculosis. Waksman popularised the word ‘antibiotic’ and received the 1952 Nobel Prize in Physiology or Medicine. Many antibiotics still come from soil organisms.",
+   "f": "A single teaspoon of healthy soil can contain more microorganisms than there are people on Earth.",
+   "u": "https://www.nobelprize.org/prizes/medicine/1952/waksman/biographical/",
+   "src": "The Nobel Prize (nobelprize.org)",
+   "co": [
+    [
+     "ag",
+     7,
+     "Soil Biology"
+    ],
+    [
+     "jc",
+     13,
+     "Microorganisms"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "07-23",
+   "y": 1972,
+   "c": "environment",
+   "k": "Launched",
+   "h": "Landsat 1 begins watching over the Earth",
+   "s": "Landsat 1 was launched from Vandenberg in California. It was the first satellite launched specifically to study and monitor the Earth’s land surface. Its cameras and multispectral scanner recorded not only visible light but also near-infrared light, which healthy green plants reflect strongly. By combining these images, scientists could map crops, forests, water and cities, and spot changes over time. Landsat images were soon used in agriculture, forestry, geology, mapping and ocean science. The Landsat programme has continued ever since, building up an unbroken record of the Earth’s surface over half a century, which is invaluable for tracking deforestation, urban growth and the effects of climate change.",
+   "f": "Healthy leaves reflect lots of near-infrared light, so satellites can tell when crops are stressed before farmers can see it.",
+   "u": "https://en.wikipedia.org/wiki/Landsat_1",
+   "src": "Wikipedia: Landsat 1",
+   "co": [
+    [
+     "ag",
+     12,
+     "Principles of Crop Production and Management"
+    ],
+    [
+     "jc",
+     15,
+     "Conservation of ecological biodiversity"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "07-24",
+   "y": 1914,
+   "c": "medicine",
+   "k": "Born",
+   "h": "Frances Kelsey, who stopped thalidomide in the USA",
+   "s": "Frances Oldham Kelsey was born in Cobble Hill, British Columbia, Canada. She became a pharmacologist and doctor, and in 1960 she joined the US Food and Drug Administration, where one of her first tasks was to review a sleeping pill called thalidomide, already sold in many countries. Kelsey was not satisfied with the evidence that it was safe and kept asking the company for more data, despite pressure to approve it. Then reports emerged that thalidomide taken in pregnancy was causing severe birth defects in thousands of babies. Because of her insistence on good evidence, the drug was never approved for sale in the United States. President Kennedy gave her an award in 1962.",
+   "f": "The thalidomide disaster led to much stricter testing of new medicines, including tests on their safety in pregnancy.",
+   "u": "https://en.wikipedia.org/wiki/Frances_Oldham_Kelsey",
+   "src": "Wikipedia: Frances Oldham Kelsey",
+   "co": [
+    [
+     "jc",
+     12,
+     "Human health"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "07-25",
+   "y": 1978,
+   "c": "medicine",
+   "k": "Born",
+   "h": "Louise Brown, the first IVF baby",
+   "s": "Louise Brown was born at Oldham General Hospital in England, the first person ever conceived by in vitro fertilisation, IVF. The technique was developed by the physiologist Robert Edwards, the gynaecologist Patrick Steptoe and the nurse and embryologist Jean Purdy, after many years of research. In IVF, egg cells are collected from a woman and fertilised by sperm in a laboratory dish; ‘in vitro’ means ‘in glass’. The resulting embryo is then placed in the mother’s uterus to develop. The birth caused worldwide excitement and debate. Since then, more than ten million babies have been born through IVF. Robert Edwards received the 2010 Nobel Prize in Physiology or Medicine.",
+   "f": "Similar embryo transfer techniques are widely used in cattle breeding to spread the genes of top animals.",
+   "u": "https://en.wikipedia.org/wiki/Louise_Brown",
+   "src": "Wikipedia: Louise Brown",
+   "co": [
+    [
+     "jc",
+     9,
+     "Human reproduction"
+    ],
+    [
+     "ag",
+     23,
+     "Animal Reproduction"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "07-26",
+   "y": 1919,
+   "c": "environment",
+   "k": "Born",
+   "h": "James Lovelock, who found CFCs everywhere",
+   "s": "James Lovelock was born in Letchworth, Hertfordshire, England. He was an independent scientist and inventor. His most important invention was the electron capture detector, an extremely sensitive instrument that can measure tiny traces of certain chemicals in the air. In the early 1970s he took it on a ship from the northern hemisphere to Antarctica and found CFCs, man-made chemicals used in fridges and aerosols, everywhere he measured. This helped lead to the discovery that CFCs destroy the ozone layer. Lovelock is also famous for the Gaia hypothesis, the idea that living things and their environment interact as a self-regulating system that keeps the Earth suitable for life.",
+   "f": "Lovelock worked for NASA in the 1960s, thinking about how to detect life on Mars.",
+   "u": "https://en.wikipedia.org/wiki/James_Lovelock",
+   "src": "Wikipedia: James Lovelock",
+   "co": [
+    [
+     "jc",
+     39,
+     "The water cycle, carbon cycle and climate change"
+    ],
+    [
+     "jc",
+     28,
+     "Sustainability and chemistry"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "07-27",
+   "y": 1866,
+   "c": "tech",
+   "ie": 1,
+   "k": "Entered service",
+   "h": "The transatlantic cable from Valentia Island works at last",
+   "s": "A telegraph cable laid by the giant steamship Great Eastern from Foilhommerum on Valentia Island, County Kerry, reached Heart’s Content in Newfoundland and went into service. For the first time, Europe and North America were reliably linked by a working cable, and messages that once took about ten days by ship could cross the Atlantic in minutes. An earlier cable in 1858 had failed within weeks, after too high a voltage was used to force signals through it. The 1866 cable was better designed and could carry about eight words a minute. Valentia Island became a key communications hub, and the site is now part of a bid for UNESCO World Heritage status.",
+   "f": "Physicist William Thomson, later Lord Kelvin, born in Belfast, designed sensitive instruments to detect the cable’s faint signals.",
+   "u": "https://en.wikipedia.org/wiki/Transatlantic_telegraph_cable",
+   "src": "Wikipedia: Transatlantic telegraph cable",
+   "co": [
+    [
+     "physics",
+     22,
+     "Resistance"
+    ],
+    [
+     "jc",
+     34,
+     "Current electricity"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "07-28",
+   "y": 1925,
+   "c": "medicine",
+   "k": "Born",
+   "h": "Baruch Blumberg and the vaccine against hepatitis B",
+   "s": "Baruch Blumberg was born in Brooklyn, New York. He studied why people in different parts of the world differ in their risk of disease. Testing blood samples from many populations, his team found an unusual protein in the blood of an Aboriginal Australian man in 1964. They called it the Australia antigen. It turned out to be part of the hepatitis B virus, which infects the liver and can cause liver cancer. This discovery made it possible to test donated blood for the virus, making transfusions much safer. Blumberg and his colleagues also developed a vaccine against hepatitis B. He shared the 1976 Nobel Prize in Physiology or Medicine.",
+   "f": "The hepatitis B vaccine is sometimes called the first vaccine against a cancer, because it prevents liver cancer caused by the virus.",
+   "u": "https://en.wikipedia.org/wiki/Baruch_Samuel_Blumberg",
+   "src": "Wikipedia: Baruch Samuel Blumberg",
+   "co": [
+    [
+     "jc",
+     13,
+     "Microorganisms"
+    ],
+    [
+     "jc",
+     12,
+     "Human health"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "07-29",
+   "y": 1958,
+   "c": "space",
+   "k": "Signed",
+   "n": "The law was signed on this day; NASA began operating on 1 October 1958.",
+   "h": "NASA is created",
+   "s": "US President Dwight Eisenhower signed the National Aeronautics and Space Act, creating NASA, the National Aeronautics and Space Administration. It was a response to the shock of the Soviet Union launching Sputnik, the first artificial satellite, the previous October. NASA took over the work of an older aviation research body and was set up as a civilian agency, focused on peaceful exploration and research. Within eleven years it had landed astronauts on the Moon. NASA has since sent robotic explorers to every planet in the Solar System, launched great space telescopes such as Hubble and Webb, and worked with many partners, including the European Space Agency.",
+   "f": "NASA’s first astronauts, chosen in 1959, were known as the Mercury Seven.",
+   "u": "https://en.wikipedia.org/wiki/National_Aeronautics_and_Space_Act",
+   "src": "Wikipedia: National Aeronautics and Space Act",
+   "co": [
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "07-30",
+   "y": 2003,
+   "c": "biology",
+   "k": "Born",
+   "h": "The first extinct animal brought back, for just a few minutes",
+   "s": "In Spain, a cloned Pyrenean ibex, a kind of wild mountain goat, was born. The species had become extinct in January 2000 when the last known individual, a female named Celia, was found dead. Before she died, scientists had preserved some of her skin cells. They used these to create cloned embryos, which were placed in goats of a related species. One clone was born alive, the first time an extinct animal had been ‘un-extinct’, but it died after only a few minutes because of a defect in its lungs. The Pyrenean ibex is therefore the only animal to have become extinct twice. The experiment raised many questions about whether ‘de-extinction’ is possible or wise.",
+   "f": "Conservation scientists keep frozen cells of many endangered species in ‘frozen zoos’ in case they are needed in future.",
+   "u": "https://en.wikipedia.org/wiki/Pyrenean_ibex",
+   "src": "Wikipedia: Pyrenean ibex",
+   "co": [
+    [
+     "jc",
+     15,
+     "Conservation of ecological biodiversity"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "07-31",
+   "y": 1923,
+   "c": "chemistry",
+   "k": "Born",
+   "h": "Stephanie Kwolek, inventor of Kevlar",
+   "s": "Stephanie Kwolek was born in New Kensington, Pennsylvania. She worked as a chemist at the DuPont company, searching for strong, lightweight fibres. In the mid-1960s she made a polymer solution that was thin and cloudy, quite unlike the thick, clear solutions usually used. Many chemists would have thrown it away, but she persuaded a colleague to spin it into fibres. The result was astonishingly strong and stiff. It was developed into Kevlar, which by weight is about five times stronger than steel. Kevlar is used in bulletproof vests, helmets, ropes, tyres, sports equipment and even smartphone cases. It is made of long chain molecules lined up neatly side by side.",
+   "f": "Polymers are long chain molecules made by joining many small units, called monomers, together.",
+   "u": "https://en.wikipedia.org/wiki/Stephanie_Kwolek",
+   "src": "Wikipedia: Stephanie Kwolek",
+   "co": [
+    [
+     "jc",
+     16,
+     "Materials"
+    ]
+   ],
+   "img": null
+  }
+ ]
+}
