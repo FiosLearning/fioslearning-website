@@ -525,8 +525,8 @@
       "short": "Science Escape Room",
       "icon": "🔐",
       "colour": "#8b1e3f",
-      "status": "planned",
-      "blurb": "Every lesson is a locked room: crack codes with indicators, circuits, invisible ink and density towers. Then students design and run their own escape room for younger students.",
+      "status": "ready",
+      "blurb": "Every lesson ends in a race against the clock: three science locks to crack with ciphers, indicators, circuits, invisible inks, density towers, the periodic table and mirrors. Then crews design and run their own escape room for younger students.",
       "big_idea": "Scientific skills, from careful observation to logical thinking, are tools for solving any puzzle.",
       "dimensions": [
         "Civic and Community Engagement: running escape rooms for first years",
@@ -537,64 +537,78 @@
         {
           "n": 1,
           "title": "Escape the Lab",
-          "summary": "Codes, ciphers and teamwork: a first escape challenge."
+          "summary": "Use ciphers to encode and decode messages."
         },
         {
           "n": 2,
           "title": "The Chemical Lock",
-          "summary": "Red cabbage indicator colours reveal the code."
+          "summary": "Describe acids, bases and the pH scale."
         },
         {
           "n": 3,
           "title": "Circuit Breaker",
-          "summary": "Build the right circuits to light the bulbs that spell the code."
+          "summary": "Build series and parallel circuits."
         },
         {
           "n": 4,
           "title": "Invisible Ink",
-          "summary": "Reveal hidden messages with heat and UV light."
+          "summary": "Explain how heat reveals lemon juice ink."
         },
         {
           "n": 5,
           "title": "The Density Tower",
-          "summary": "Stack liquids in the right order to unlock the clue."
+          "summary": "Explain what density is."
         },
         {
           "n": 6,
           "title": "Periodic Table Cipher",
-          "summary": "Use element symbols and numbers to decode messages."
+          "summary": "Describe how the periodic table is organised."
         },
         {
           "n": 7,
           "title": "Light and Mirror Puzzles",
-          "summary": "Reflection, mirror writing and a torchlight maze."
+          "summary": "State the law of reflection."
         },
         {
           "n": 8,
           "title": "Design Your Own Room",
-          "summary": "Plan a story, puzzles and the science behind each one."
+          "summary": "Plan an escape room with a story and a sequence of puzzles."
         },
         {
           "n": 9,
-          "title": "Build and Test, and Careers",
-          "summary": "Build and test your room; careers in game design and science communication."
+          "title": "Build, Test and Careers",
+          "summary": "Build a working escape room from the plan."
         },
         {
           "n": 10,
           "title": "Escape Day",
-          "summary": "Run your escape rooms for younger students, and reflect."
+          "summary": "Run an escape room for younger students safely and clearly."
         }
       ],
       "equipment": [
-        "Combination padlocks and lockable boxes or envelopes",
-        "Red cabbage indicator, vinegar, baking soda, washing-up liquid",
-        "Simple circuit kits (cells, bulbs or LEDs, wires)",
-        "Lemon juice, cotton buds, UV pens and UV torch",
-        "Honey, washing-up liquid, water, oil, food colouring, tall clear containers",
-        "Small mirrors, torches",
-        "Printed puzzles and periodic tables"
+        "Split pins (for cipher wheels)",
+        "Envelopes",
+        "Combination padlocks and small lockable boxes (optional)",
+        "Red cabbage",
+        "Test tubes, racks and droppers",
+        "Lemon juice, white vinegar, baking soda, washing soda",
+        "Safety glasses",
+        "Circuit kits: cells, bulbs, holders, switches, leads",
+        "Test materials (copper wire, foil, steel clips, tin, wood, glass, plastic)",
+        "UV invisible-ink pens and UV torches",
+        "Hairdryers",
+        "Cotton buds, paintbrushes",
+        "Tall clear glasses or 100 ml measuring cylinders",
+        "Honey, washing-up liquid, vegetable oil, food colouring",
+        "Electronic balances",
+        "Grapes, corks, plastic beads, coins, candle pieces",
+        "Ray boxes or narrow-beam torches",
+        "Plane mirrors with holders, small hand mirrors",
+        "Protractors and rulers",
+        "Card, markers, small boxes"
       ],
-      "n": 7
+      "n": 7,
+      "folder": "escape-room"
     },
     {
       "id": "consumer",
