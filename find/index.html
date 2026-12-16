@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Resource Finder · FIOS Learning</title>
+<meta name="description" content="Find any FIOS Learning resource in seconds: notes, worksheets, experiments, tests, quizzes, flashcards, games and PowerPoints for Junior Cycle Science, Leaving Cert Physics, Leaving Cert Agricultural Science and TY Science.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%2316324F'/%3E%3Cpath d='M25 52V27c0-8.5 5.2-13.5 13-13.5' fill='none' stroke='%23FFD166' stroke-width='6.5' stroke-linecap='round'/%3E%3Cpath d='M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z' fill='%238CC152'/%3E%3Cpath d='M15 33.5h26' stroke='%234FC3C3' stroke-width='5.5' stroke-linecap='round'/%3E%3Ccircle cx='48' cy='33.5' r='3.8' fill='%23FFD166'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f5ee;--surface:#fff;--ink:#14263f;--muted:#586a80;--line:#e3dfd2;--soft:#efece1;--head:#173a24;--gold:#ffd166;--accent:#1f6b3a;--font-d:'Sora',system-ui,sans-serif;--font-b:'Source Sans 3',system-ui,sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#10160c;--surface:#1a2414;--ink:#ebf1e4;--muted:#a9b79e;--line:#2f3d27;--soft:#22301b;--head:#0b1207;--accent:#9ccc65;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-b);font-size:17px;line-height:1.5}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.top{background:var(--head);color:#fff}
+.top .wrap{display:flex;align-items:center;gap:12px;min-height:64px;flex-wrap:wrap}
+.back{display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.25);color:#fff;text-decoration:none;font-weight:700}
+.brand{display:flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font-family:var(--font-d);font-size:1.1rem}
+.brand .tag{font-family:var(--font-b);font-size:.8rem;font-weight:700;padding:2px 10px;border-radius:999px;background:var(--gold);color:#14263f}
+.hd{background:linear-gradient(120deg,#173a24,#1f4d2e 55%,#14263f);color:#fff;padding:26px 0 22px}
+.hd h1{font-family:var(--font-d);font-size:clamp(1.6rem,4vw,2.3rem);margin:0 0 4px}
+.hd p{margin:0 0 16px;opacity:.9}
+.sbox{display:flex;gap:8px;background:#fff;border-radius:14px;padding:6px;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.sbox input{flex:1;min-width:0;border:0;outline:0;font:inherit;font-size:1.05rem;padding:10px 12px;color:#14263f;background:transparent}
+.sbox button{border:0;border-radius:10px;background:var(--gold);color:#14263f;font:inherit;font-weight:700;padding:0 16px;cursor:pointer;min-height:44px}
+.flt{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:18px 0 10px}
+.fr{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0}
+.fr>b{font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);min-width:96px}
+.ch{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:7px 13px;font:inherit;font-size:.93rem;font-weight:600;cursor:pointer;min-height:38px}
+.ch[aria-pressed=true]{background:var(--head);border-color:var(--head);color:#fff}
+.ch:focus-visible,.sbox input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+select{font:inherit;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:40px;max-width:100%}
+.meta{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin:14px 0 8px;color:var(--muted)}
+.meta button{border:0;background:none;color:var(--accent);font:inherit;font-weight:700;cursor:pointer;padding:8px 0}
+.res{display:grid;gap:10px;margin-bottom:24px}
+.it{display:grid;grid-template-columns:44px 1fr auto;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--c,#1f6b3a);border-radius:12px;padding:12px 14px}
+.it .e{font-size:1.6rem;text-align:center}
+.it h3{margin:0;font-size:1.02rem;font-family:var(--font-d);line-height:1.3}
+.it p{margin:2px 0 0;color:var(--muted);font-size:.92rem}
+.bd{display:inline-block;font-size:.75rem;font-weight:800;padding:1px 8px;border-radius:999px;background:var(--soft);color:var(--ink);margin-right:4px}
+.op{display:flex;flex-direction:column;gap:6px;align-items:stretch}
+.op a{text-decoration:none;font-weight:700;border-radius:10px;padding:8px 14px;text-align:center;white-space:nowrap}
+.op a.go{background:var(--head);color:#fff}
+.op a.sec{border:1px solid var(--line);font-size:.88rem;padding:6px 12px}
+.more{display:block;margin:0 auto 30px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:12px;padding:12px 22px;font:inherit;font-weight:700;cursor:pointer}
+.empty{background:var(--surface);border:1px dashed var(--line);border-radius:12px;padding:18px;color:var(--muted)}
+.note{color:var(--muted);font-size:.9rem;margin:0 0 30px}
+.sr{position:absolute;left:-9999px}
+.fr[hidden]{display:none}
+@media (max-width:640px){body{font-size:16px}.it{grid-template-columns:34px 1fr}.it .e{font-size:1.3rem}.op{grid-column:1/-1;flex-direction:row;flex-wrap:wrap}.op a{flex:1}.fr>b{width:100%}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="back" href="../"><span aria-hidden="true">←</span> Home</a>
+  <a class="brand" href="../" aria-label="FIOS Learning home"><svg viewBox="0 0 64 64" width="30" height="30" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#16324F" stroke="rgba(255,255,255,.25)" stroke-width="2"/><path d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/><path d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/><path d="M15 33.5h26" stroke="#4FC3C3" stroke-width="5.5" stroke-linecap="round"/><circle cx="48" cy="33.5" r="3.8" fill="#FFD166"/></svg><span><b>fios</b> <span style="opacity:.8;font-family:var(--font-b);font-weight:600">learning</span></span><span class="tag">Resource Finder</span></a>
+</div></header>
+<section class="hd"><div class="wrap">
+  <h1>Find a resource</h1>
+  <p>Every note, worksheet, experiment, test, quiz, flashcard set, game and PowerPoint on FIOS Learning, in one search.</p>
+  <form class="sbox" role="search" onsubmit="event.preventDefault();document.getElementById('q').blur()">
+    <label class="sr" for="q">Search resources</label>
+    <input id="q" type="search" placeholder="Try: soil worksheet, electricity, osmosis practical" autocomplete="off">
+    <button type="submit">Search</button>
+  </form>
+</div></section>
+<main class="wrap">
+  <div class="flt" aria-label="Filters">
+    <div class="fr" id="f-y"><b>Year group</b></div>
+    <div class="fr" id="f-s"><b>Subject</b></div>
+    <div class="fr" id="f-t"><b>Type</b></div>
+    <div class="fr" id="f-c" hidden><b><label for="chs">Chapter</label></b><select id="chs"></select></div>
+  </div>
+  <div class="meta" aria-live="polite"><span id="cnt">Loading resources…</span><button type="button" id="clr">Clear all filters</button></div>
+  <div class="res" id="res"></div>
+  <button type="button" class="more" id="more" hidden>Show more results</button>
+  <p class="note">The finder reads each subject’s own resource lists, so new resources appear here automatically. PDFs open in your browser; interactive resources open inside the subject site.</p>
+</main>
+<script>
+(function(){
+var SUB={
+  jc:{n:"JC Science",y:"jc",c:"#2e8b57",e:"🔬",home:"../jc/"},
+  ph:{n:"LC Physics",y:"lc",c:"#1d4e89",e:"⚛️",home:"../physics/"},
+  ag:{n:"LC Ag Science",y:"lc",c:"#4f7d1f",e:"🌾",home:"../ag/"},
+  ty:{n:"TY Science",y:"ty",c:"#6a3fa0",e:"🚀",home:"../ty/"}
+};
+var YRS=[["jc","Junior Cycle"],["lc","Leaving Cert"],["ty","Transition Year"]];
+var TYP={
+  notes:["Revision Notes","📖","notes revision summary poster"],
+  ws:["Worksheets","📝","worksheet worksheets practice sheet"],
+  exp:["Experiments & Practicals","🧪","experiment experiments practical practicals lab investigation spa mandatory"],
+  ppt:["PowerPoints","📊","powerpoint powerpoints slides presentation pptx"],
+  tests:["Tests & Exam Questions","✅","test tests exam exams paper questions marking scheme assessment"],
+  quiz:["Quizzes","🎯","quiz quizzes self-marking"],
+  cards:["Flashcards","🃏","flashcards flashcard cards"],
+  games:["Games & Puzzles","🎮","game games puzzle crossword wordsearch word search bingo"],
+  sims:["Simulations","🌀","simulation simulations interactive"],
+  cases:["Case Studies","🚜","case study studies news"],
+  kw:["Key Words","🔤","keywords key words definitions glossary vocabulary"],
+  act:["Classroom Activities","🎲","activity activities classroom"],
+  plan:["Lesson Plans & Teacher Guides","🧑‍🏫","lesson plan plans teacher guide answer key scheme of work"],
+  course:["Whole Course","📚","whole course planner specification syllabus"]
+};
+var PH_SEC={"Revision Notes":"notes","Worked Examples":"notes","Common mistakes":"notes","A3 Poster":"notes","Keywords and Definitions":"kw","Student Worksheets":"ws","Chapter Tests":"tests","Examination Questions":"tests","Flashcards":"cards","Games":"games","Crosswords and Word Searches":"games","Simulation":"sims",
+  "Exam preparation":"tests","Revision":"notes","Formulae":"notes","Glossary":"kw","Numerical practice":"ws","Physics in Practice":"exp","Practical experiments":"exp","Skills":"ws","Physicists":"course","Planning":"course"};
+var AG_SEC={"Student Notes":"notes","Revision Notes":"notes","Diagrams":"notes","Key Words":"kw","Worksheets":"ws","Practical Activities":"exp","Case Studies":"cases","Examination Questions":"tests","Marking Schemes":"tests","Multiple Choice Questions":"tests","Exam Preparation":"tests",
+  "Specification":"course","Coursework":"exp","Exam preparation":"tests","Planning":"course"};
+/* Strand names, used only to make topic searches such as "electricity" or "soil" find every chapter in that strand */
+var PH_BANDS=[["Getting started and light",1,4],["Forces and motion",5,12],["Heat, waves and sound",13,17],["Electricity and magnetism",18,27],["Modern physics",28,31]];
+var AG_BANDS=[["Scientific practices",1,3],["Soils",4,8],["Plants and crops",9,16],["Grassland",17,20],["Animal science",21,24],["Livestock production",25,31],["Environment and markets",32,32]];
+function band(B,n){for(var i=0;i<B.length;i++)if(n>=B[i][1]&&n<=B[i][2])return B[i][0];return ""}
+function pad(n){return n<10?"0"+n:""+n}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function J(u){return fetch(u).then(function(r){if(!r.ok)throw new Error(u);return r.json()})}
+var R=[],CHS={};
+function add(o){o.hay=(o.title+" "+(o.ctl||"")+" "+(o.extra||"")+" "+TYP[o.t][0]+" "+TYP[o.t][2]+" "+SUB[o.s].n).toLowerCase();R.push(o)}
+function loadLC(key,dir,SEC,B){
+  return Promise.all([J(dir+"manifest.json"),J(dir+"exps.json").catch(function(){return []})]).then(function(a){
+    var D=a[0],E=a[1],ct={};
+    CHS[key]=D.chapters.map(function(c){var t=c.title.replace("Hookes","Hooke’s");ct[c.n]=c;return [c.n,t]});
+    function cx(n){var c=ct[n];return c?{ch:n,ctl:"Chapter "+n+": "+c.title.replace("Hookes","Hooke’s"),extra:band(B,n)+" "+(c.secs||[]).join(" ")}:{}}
+    D.files.forEach(function(f){
+      var t=SEC[f.s];if(!t)return;
+      var o={s:key,t:t,title:f.t,url:dir+f.p,fmt:"PDF"};
+      if(f.g==="course"){o.ctl="Whole course";o.ch=0}else{var n=parseInt(f.g.slice(2),10),x=cx(n);o.ch=n;o.ctl=x.ctl;o.extra=x.extra;o.sec=dir+"#ch"+pad(n)}
+      add(o);
+    });
+    E.forEach(function(e){
+      var ns=[];if(e.c)ns=[e.c];else{var m=/Chapter\s+(\d+)(?:\s*[–-]\s*(\d+))?/.exec(e.ref||"");if(m)for(var i=+m[1];i<=+(m[2]||m[1]);i++)ns.push(i)}
+      var x=cx(ns[0]||0);
+      add({s:key,t:"exp",title:e.title.replace(/^Classroom activity:\s*/,"")+(e.kind==="SPA"?" (SPA)":"")+(e.lvl==="HL"?" (HL only)":""),url:dir+"#lab-"+e.n,fmt:"Interactive: aim, method, results and graph",ch:ns[0]||0,chs:ns,ctl:x.ctl||"",extra:(x.extra||"")+" "+(e.aim||""),sec:ns[0]?dir+"#ch"+pad(ns[0]):""});
+    });
+    D.chapters.forEach(function(c){
+      var x=cx(c.n);
+      add({s:key,t:"quiz",title:"Self-marking quiz",url:dir+"#quiz-"+pad(c.n),fmt:"Interactive",ch:c.n,ctl:x.ctl,extra:x.extra,sec:dir+"#ch"+pad(c.n)});
+      add({s:key,t:"notes",title:"Revision sheet (printable A4)",url:dir+"#sheet-"+pad(c.n),fmt:"Printable page",ch:c.n,ctl:x.ctl,extra:x.extra,sec:dir+"#ch"+pad(c.n)});
+    });
+  });
+}
+function loadJC(){
+  return J("../jc/data.json").then(function(D){
+    var K=D.kinds,MAP={notes:"notes",plus:"notes",vis:"notes",kw:"kw",ws:"ws",quiz:"quiz",puz:"games",prac:"exp"},IC={notes:"Revision notes",plus:"Revision notes plus",vis:"Visual learning",kw:"Key words",ws:"Worksheets: Bronze, Silver and Gold",quiz:"Printable quiz and retrieval",puz:"Crossword and word search",prac:"Practical investigation"};
+    CHS.jc=D.chapters.map(function(c){return [c.n,c.t]});
+    D.chapters.forEach(function(c){
+      var b={s:"jc",ch:c.n,ctl:"Chapter "+c.n+": "+c.t,extra:c.s,sec:"../jc/#ch"+pad(c.n)};
+      c.f.forEach(function(k){if(MAP[k])add(Object.assign({t:MAP[k],title:IC[k]||K[k],url:"../jc/#pdf-"+pad(c.n)+"-"+k,fmt:"Printable pages"},b))});
+      if(c.q.length){add(Object.assign({t:"quiz",title:"Self-marking quiz ("+c.q.length+" questions)",url:"../jc/#quiz-"+pad(c.n),fmt:"Interactive"},b));
+        add(Object.assign({t:"cards",title:"Key word flashcards ("+c.kw.length+" cards)",url:"../jc/#cards-"+pad(c.n),fmt:"Interactive"},b))}
+    });
+  });
+}
+function loadTY(){
+  return J("../ty/modules.json").then(function(M){
+    var ready=M.modules.filter(function(m){return m.status==="ready"&&m.folder});
+    CHS.ty=ready.map(function(m,i){return [i+1,m.title]});
+    return Promise.all(ready.map(function(m,i){
+      return J("../ty/"+m.folder+"/lessons.json").then(function(L){
+        var dir="../ty/"+m.folder+"/";
+        add({s:"ty",t:"plan",title:"Teacher guide: "+m.title,url:dir+"teacher-guide.pdf",fmt:"PDF",ch:i+1,ctl:"Module: "+m.title,extra:m.blurb||"",sec:"../ty/#m-"+m.id});
+        add({s:"ty",t:"plan",title:"Answer key: "+m.title,url:dir+"answer-key.pdf",fmt:"PDF",ch:i+1,ctl:"Module: "+m.title,extra:m.blurb||"",sec:"../ty/#m-"+m.id});
+        L.lessons.forEach(function(l){
+          var b={s:"ty",ch:i+1,ctl:"Module: "+m.title+" · Lesson "+l.n,extra:(l.activity||"")+" "+(l.aim||"")+" "+m.title,sec:"../ty/#m-"+m.id+"-"+l.n},p=dir+"L"+pad(l.n)+"-";
+          add(Object.assign({t:"ppt",title:"Lesson "+l.n+" slides: "+l.title,url:p+"slides.pptx",fmt:"PowerPoint (.pptx)"},b));
+          add(Object.assign({t:"plan",title:"Lesson "+l.n+" plan: "+l.title,url:p+"lesson-plan.pdf",fmt:"PDF"},b));
+          add(Object.assign({t:"ws",title:"Lesson "+l.n+" worksheet: "+l.title,url:p+"worksheet.pdf",fmt:"PDF"},b));
+          add(Object.assign({t:"act",title:"Lesson "+l.n+" activity: "+(l.activity||l.title),url:p+"activity.pdf",fmt:"PDF"},b));
+        });
+      }).catch(function(){});
+    }));
+  });
+}
+/* ---------- state ---------- */
+var S={q:"",y:"",s:"",t:"",c:""},LIM=40,shown=LIM;
+function readURL(){var p=new URLSearchParams(location.search);["q","y","s","t","c"].forEach(function(k){S[k]=p.get(k)||""})}
+function writeURL(){var p=new URLSearchParams();["q","y","s","t","c"].forEach(function(k){if(S[k])p.set(k,S[k])});var u=location.pathname+(p.toString()?"?"+p:"");history.replaceState(null,"",u)}
+function chips(el,list,key){
+  var box=document.getElementById(el);box.querySelectorAll(".ch").forEach(function(x){x.remove()});
+  [["","All"]].concat(list).forEach(function(x){var b=document.createElement("button");b.type="button";b.className="ch";b.textContent=x[1];b.setAttribute("aria-pressed",S[key]===x[0]);b.onclick=function(){S[key]=x[0];if(key==="s"||key==="y")S.c="";if(key==="y"&&S.s&&SUB[S.s].y!==S.y&&S.y)S.s="";if(key==="s"&&S.s)S.y="";shown=LIM;render()};box.appendChild(b)});
+}
+function stem(w){return w.replace(/(ities|ity|ies|es|s|ing|al)$/,"")||w}
+function match(o,toks){for(var i=0;i<toks.length;i++)if(o.hay.indexOf(toks[i])<0&&o.hay.indexOf(stem(toks[i]))<0)return false;return true}
+function render(){
+  writeURL();
+  var subs=Object.keys(SUB).filter(function(k){return !S.y||SUB[k].y===S.y});
+  chips("f-y",YRS,"y");
+  chips("f-s",subs.map(function(k){return [k,SUB[k].e+" "+SUB[k].n]}),"s");
+  var base=R.filter(function(o){return (!S.y||SUB[o.s].y===S.y)&&(!S.s||o.s===S.s)});
+  var present={};base.forEach(function(o){present[o.t]=1});
+  chips("f-t",Object.keys(TYP).filter(function(k){return present[k]}).map(function(k){return [k,TYP[k][1]+" "+TYP[k][0]]}),"t");
+  var fc=document.getElementById("f-c"),sel=document.getElementById("chs");
+  if(S.s&&CHS[S.s]){fc.hidden=false;var lab=S.s==="ty"?"module":"chapter";sel.innerHTML='<option value="">All '+lab+'s</option>'+CHS[S.s].map(function(c){return '<option value="'+c[0]+'"'+(String(c[0])===S.c?" selected":"")+'>'+(S.s==="ty"?"":c[0]+". ")+esc(c[1])+'</option>'}).join("");fc.querySelector("label").textContent=S.s==="ty"?"Module":"Chapter"}else{fc.hidden=true;S.c=""}
+  var toks=S.q.toLowerCase().split(/[\s,]+/).filter(function(w){return w.length>1});
+  var L=base.filter(function(o){return (!S.t||o.t===S.t)&&(!S.c||o.ch===+S.c||(o.chs&&o.chs.indexOf(+S.c)>=0))&&match(o,toks)});
+  if(toks.length){L.forEach(function(o,i){var n=0;toks.forEach(function(w){if(o.prim.indexOf(w)>=0)n+=2;else if(o.prim.indexOf(stem(w))>=0)n++});o.sc=n*100000-i});L.sort(function(a,b){return b.sc-a.sc})}
+  document.getElementById("cnt").textContent=L.length?L.length+" resource"+(L.length===1?"":"s")+" found":"";
+  var h="";
+  L.slice(0,shown).forEach(function(o){var sb=SUB[o.s],ty=TYP[o.t];
+    h+='<article class="it" style="--c:'+sb.c+'"><span class="e" aria-hidden="true">'+ty[1]+'</span><div><h3>'+esc(o.title)+'</h3><p><span class="bd">'+esc(sb.n)+'</span><span class="bd">'+esc(ty[0])+'</span>'+esc(o.ctl||"")+' · '+esc(o.fmt)+'</p></div><div class="op"><a class="go" href="'+esc(o.url)+'">Open</a>'+(o.sec?'<a class="sec" href="'+esc(o.sec)+'">'+(o.s==="ty"?"Lesson page":"Chapter page")+'</a>':"")+'</div></article>'});
+  if(!L.length)h='<div class="empty"><b>No resources match.</b> Try fewer words, a different spelling, or clear a filter.</div>';
+  document.getElementById("res").innerHTML=h;
+  document.getElementById("more").hidden=L.length<=shown;
+}
+var qi=document.getElementById("q"),tm;
+qi.addEventListener("input",function(){clearTimeout(tm);tm=setTimeout(function(){S.q=qi.value.trim();shown=LIM;render()},150)});
+document.getElementById("chs").onchange=function(){S.c=this.value;shown=LIM;render()};
+document.getElementById("more").onclick=function(){shown+=LIM;render()};
+document.getElementById("clr").onclick=function(){S={q:"",y:"",s:"",t:"",c:""};qi.value="";shown=LIM;render()};
+readURL();qi.value=S.q;
+var KW={};
+function loadKW(u){return J(u).then(function(d){var m={a:"ag",p:"ph",j:"jc"};d.r.forEach(function(r){var s=m[r[0]];if(!s||!r[4]||r[1]!==3)return;KW[s]=KW[s]||{};KW[s][r[4]]=(KW[s][r[4]]||"")+" "+String(r[2]).toLowerCase()})})}
+Promise.all([loadJC(),loadLC("ph","../physics/",PH_SEC,PH_BANDS),loadLC("ag","../ag/",AG_SEC,AG_BANDS),loadTY(),loadKW("../search.json"),loadKW("../search-j.json")].map(function(p){return p.catch(function(e){console.error(e)})})).then(function(){
+  /* add each chapter's key-word list to its resources, so topic words (e.g. osmosis) find the right chapter */
+  R.forEach(function(o){o.prim=o.hay;var k=KW[o.s]&&o.ch&&KW[o.s][o.ch];if(k)o.hay+=" "+k});
+  var ord={jc:0,ph:1,ag:2,ty:3},to=Object.keys(TYP);
+  R.sort(function(a,b){return ord[a.s]-ord[b.s]||(a.ch||999)-(b.ch||999)||to.indexOf(a.t)-to.indexOf(b.t)});
+  render();
+}).catch(function(){document.getElementById("cnt").textContent="The resource lists could not be loaded. Please refresh the page."});
+})();
+</script>
+</body>
+</html>

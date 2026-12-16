@@ -283,6 +283,43 @@ footer .soon{display:inline-block;font-size:.75rem;font-weight:700;padding:2px 8
 footer .base{border-top:1px solid rgba(255,255,255,.1);padding:14px 20px 26px;text-align:center;font-size:.86rem;color:#a9bba1}
 </style>
 <link rel="stylesheet" href="game.css">
+<style id="fios-resnav-css">
+/* FIOS "Find a resource" navigation (teacher-first). Added Dec 2026. Uses existing files only. */
+.rp{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px;margin:0 0 22px;box-shadow:0 6px 18px rgba(0,0,0,.06)}
+.rp-top{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:flex-end;justify-content:space-between;margin-bottom:12px}
+.rp-top h2{margin:0;font-family:var(--font-d);font-size:1.35rem}
+.rp-top p{margin:2px 0 0;color:var(--muted)}
+.rp-jump{display:flex;flex-direction:column;gap:4px;min-width:min(100%,280px)}
+.rp-jump label{font-size:.85rem;font-weight:700;color:var(--muted)}
+.rp-jump select,.rp-q{font:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px;max-width:100%}
+.rp-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+.rp-t{display:flex;flex-direction:column;gap:2px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);border-top:4px solid var(--rc,var(--accent));background:var(--bg);color:var(--ink);text-decoration:none;min-height:96px}
+.rp-t:hover,.rp-t:focus-visible{border-color:var(--rc,var(--accent));transform:translateY(-1px)}
+.rp-t .e{font-size:1.5rem;line-height:1}
+.rp-t b{font-family:var(--font-d);font-size:1rem;margin-top:4px}
+.rp-t small{color:var(--muted);font-size:.85rem;line-height:1.3}
+.rp-f{margin:12px 0 0;font-weight:700}
+.rp-f a{color:var(--accent)}
+.rp-tools{margin:16px 0 6px}
+.rp-h{font-family:var(--font-d);font-size:1.1rem;margin:22px 0 8px}
+.rp-r{display:grid;grid-template-columns:minmax(180px,260px) 1fr;gap:8px 16px;align-items:start;padding:12px 0;border-top:1px solid var(--line)}
+.rp-c{color:var(--ink);text-decoration:none;font-weight:700}
+.rp-c span{display:block;font-size:.8rem;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.rp-c:hover{color:var(--accent)}
+.rp-l{display:flex;flex-wrap:wrap;gap:6px}
+.rp-l a{display:inline-flex;align-items:center;gap:6px;padding:7px 11px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);text-decoration:none;font-size:.92rem;min-height:36px}
+.rp-l a:hover{border-color:var(--accent);color:var(--accent)}
+.rp-l a i{font-style:normal;font-size:.75rem;font-weight:800;color:var(--muted)}
+.rp-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0 4px}
+.rp-bar .rp-q{flex:1 1 260px}
+.rp-none{color:var(--muted);display:none}
+.rp-strip{display:none}
+@media (max-width:1199px){.rp-strip.on{display:flex;flex-wrap:wrap;gap:6px;padding:10px 16px 12px;background:var(--surface);border-bottom:1px solid var(--line)}
+ .rp-strip b{width:100%;font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+ .rp-strip a{display:inline-flex;align-items:center;gap:5px;padding:8px 12px;min-height:40px;border-radius:999px;border:1px solid var(--line);border-left:4px solid var(--rc,var(--accent));background:var(--bg);color:var(--ink);text-decoration:none;font-weight:700;font-size:.92rem}}
+@media (min-width:1200px){#n-res,#n-ws{display:none!important}}
+@media (max-width:640px){.rp{padding:14px}.rp-g{grid-template-columns:repeat(2,minmax(0,1fr))}.rp-t{min-height:84px;padding:10px 12px}.rp-r{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <a class="sr" href="#app">Skip to content</a>
@@ -292,6 +329,8 @@ footer .base{border-top:1px solid rgba(255,255,255,.1);padding:14px 20px 26px;te
     <a class="brand" href="#" aria-label="FIOS Learning, Junior Cycle Science home"><svg viewBox="0 0 64 64" width="32" height="32" aria-hidden="true" style="flex:none"><rect width="64" height="64" rx="15" fill="#16324F" stroke="rgba(255,255,255,.25)" stroke-width="2"/><path d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/><path d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/><path d="M15 33.5h26" stroke="#4FC3C3" stroke-width="5.5" stroke-linecap="round"/><circle cx="48" cy="33.5" r="3.8" fill="#FFD166"/></svg><span class="bw" style="white-space:nowrap"><span style="font-weight:800">fios</span> <span style="font-family:var(--font-b);font-weight:600;opacity:.8">learning</span></span><span class="tag">Junior Cycle Science</span></a>
     <div class="links" id="links">
       <a id="n-home" href="#chapters">Chapters</a>
+      <a id="n-res" href="#res">Resources</a>
+      <a id="n-ws" href="#res-ws">Worksheets</a>
       <a id="n-quiz" href="#quiz">Quizzes</a>
       <a id="n-cards" href="#cards">Flashcards</a>
       <a id="n-games" href="#games">Games</a>
@@ -357,7 +396,7 @@ function done(){return store("jc-done")||[]}
 function toast(t){var d=document.createElement("div");d.className="toast";d.textContent=t;$("#toasts").appendChild(d);setTimeout(function(){d.remove()},2600)}
 function shuf(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
 function pdf(n,k,l){return "#pdf-"+pad(n)+"-"+k+(l?"-"+l:"")}
-function setNav(id){["home","quiz","cards","games","practicals","course"].forEach(function(x){var e=document.getElementById("n-"+x);if(e)e.classList.toggle("on",x===id)});closeMenu()}
+function setNav(id){["home","res","ws","quiz","cards","games","practicals","course"].forEach(function(x){var e=document.getElementById("n-"+x);if(e)e.classList.toggle("on",x===id)});closeMenu()}
 function closeMenu(){var l=$("#links"),b=$("#menu-b");if(l)l.classList.remove("open");if(b){b.setAttribute("aria-expanded","false");b.textContent="☰"}}
 function sum(f){return D.chapters.reduce(function(a,c){return a+f(c)},0)}
 function lvCard(L,href,extra,compact){return '<'+(href?'a href="'+href+'"':'div')+' class="lvc '+L.cls+'"><span class="medal"><i>'+L.name[0]+'</i><span><b>'+L.name.toUpperCase()+'</b><small>'+L.aim+'</small></span></span>'+(compact?'':'<ul>'+L.pts.map(function(p){return '<li>'+p+'</li>'}).join("")+'</ul>')+(extra||'')+'</'+(href?'a':'div')+'>'}
@@ -617,12 +656,72 @@ function viewer(id,lv){
 }
 
 /* ---------- routing ---------- */
+/* ---------- FIND A RESOURCE: one page per resource type, linking to the existing chapter resources (added Dec 2026) ---------- */
+var RTYPES=[
+ {k:"notes",e:"📖",c:"#1d4e89",n:"Revision Notes",d:"Notes, notes plus and visual summaries",long:"Revision notes, revision notes plus and visual learning pages for every chapter.",kinds:["notes","plus","vis"]},
+ {k:"ws",e:"📝",c:"#8a5a00",n:"Worksheets",d:"Bronze, Silver and Gold for every chapter",long:"Bronze, Silver and Gold worksheets for every chapter. Each level opens and prints on its own.",ws:1},
+ {k:"exp",e:"🧪",c:"#0b6e6e",n:"Practical Investigations",d:"A practical investigation for each chapter",long:"The practical investigation sheet for each chapter that has one, grouped by strand.",kinds:["prac"],tools:[["#practicals","🔎","Scientific Inquiry & Practicals","Nature of Science and how the investigations work"]]},
+ {k:"quiz",e:"🎯",c:"#b5441a",n:"Quizzes & Tests",d:"Self-marking quizzes and printable tests",long:"A self-marking quiz and a printable quiz and retrieval sheet for every chapter.",kinds:["quiz"],selfq:1,tools:[["#quiz","🎯","All self-marking quizzes","Ten questions, instant feedback"],["#daily","📅","Daily challenge","A few questions every day"]]},
+ {k:"cards",e:"🃏",c:"#5b3e96",n:"Flashcards",d:"Key word flashcards for every chapter",long:"Online key word flashcards for every chapter.",cards:1,tools:[["#cards","🃏","All flashcard sets","Flip, test, repeat"]]},
+ {k:"games",e:"🎮",c:"#1b6b3a",n:"Games & Puzzles",d:"Online games, crosswords and word searches",long:"A crossword and word search for every chapter, plus the online revision games.",kinds:["puz"],tools:[["#games","🎮","Online games","Daily challenge, memory, speed rounds and more"]]},
+ {k:"kw",e:"🔤",c:"#246a8f",n:"Key Words",d:"Key word lists with definitions",long:"The key words and definitions sheet for every chapter.",kinds:["kw"]},
+ {k:"course",e:"📚",c:"#14263f",n:"Whole Course",d:"Every chapter and resource in one table",href:"#course"}
+];
+function rT(k){for(var i=0;i<RTYPES.length;i++)if(RTYPES[i].k===k)return RTYPES[i];return null}
+function rPanel(){
+  var h='<section class="rp" aria-labelledby="rp-h"><div class="rp-top"><div><h2 id="rp-h">Find a resource</h2><p>Pick a type to see it for every chapter, or jump straight to a chapter.</p></div>';
+  h+='<div class="rp-jump"><label for="rp-ch">Go to a chapter</label><select id="rp-ch"><option value="">Choose a chapter…</option>'+D.chapters.map(function(c){return '<option value="#ch'+pad(c.n)+'">'+c.n+'. '+esc(c.t)+'</option>'}).join("")+'</select></div></div><div class="rp-g">';
+  RTYPES.forEach(function(t){h+='<a class="rp-t" style="--rc:'+t.c+'" href="'+(t.href||"#res-"+t.k)+'"><span class="e" aria-hidden="true">'+t.e+'</span><b>'+esc(t.n)+'</b><small>'+esc(t.d)+'</small></a>'});
+  return h+'</div><p class="rp-f"><a href="../find/">🔎 Search all subjects in the Resource Finder →</a></p></section>';
+}
+function rWire(){var s=document.getElementById("rp-ch");if(s)s.onchange=function(){if(s.value)location.hash=s.value}}
+function rStrip(on){var s=document.getElementById("rp-strip");if(s)s.classList.toggle("on",!!on)}
+(function(){if(!hero||document.getElementById("rp-strip"))return;
+  var h='<nav class="rp-strip" id="rp-strip" aria-label="Resource types"><b>Find a resource</b>';
+  RTYPES.forEach(function(t){h+='<a style="--rc:'+t.c+'" href="'+(t.href||"#res-"+t.k)+'"><span aria-hidden="true">'+t.e+'</span>'+t.n.replace("Practical Investigations","Practicals")+'</a>'});
+  hero.insertAdjacentHTML("beforebegin",h+'<a style="--rc:#555" href="../find/"><span aria-hidden="true">🔎</span>Search all</a></nav>');
+})();
+function resPage(k){
+  hero.style.display="none";scrollTo(0,0);
+  var t=rT(k);
+  if(!t){setNav("res");document.title="Resources · Junior Cycle Science";app.innerHTML='<p class="crumb"><a href="#chapters">All chapters</a> › <span>Resources</span></p>'+rPanel();rWire();return}
+  setNav(k==="ws"?"ws":"res");document.title=t.n+" · Junior Cycle Science";
+  var h='<p class="crumb"><a href="#chapters">All chapters</a> › <a href="#res">Resources</a> › <span>'+esc(t.n)+'</span></p>';
+  h+='<div class="sec-h"><div><h2>'+t.e+' '+esc(t.n)+'</h2><p>'+esc(t.long)+'</p></div></div>';
+  if(t.tools){h+='<div class="tiles rp-tools" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px">';t.tools.forEach(function(x){h+='<a class="tile" href="'+x[0]+'"><span class="e" style="font-size:1.4rem">'+x[1]+'</span><span><b>'+esc(x[2])+'</b><br><small style="color:var(--muted)">'+esc(x[3])+'</small></span></a>'});h+='</div>'}
+  var any=false,body="";
+  Object.keys(COL).forEach(function(s){
+    var r="";
+    D.chapters.filter(function(c){return c.s===s}).forEach(function(c){
+      var L=[],has=function(x){return c.f.indexOf(x)>=0};
+      (t.kinds||[]).forEach(function(x){if(has(x))L.push('<a href="'+pdf(c.n,x)+'"><span aria-hidden="true">'+ICON[x]+'</span>'+esc(D.kinds[x].split(" (")[0])+'</a>')});
+      if(t.ws&&has("ws")){if(LVP[pad(c.n)])["b","s","g"].forEach(function(x){L.push('<a href="'+pdf(c.n,"ws",x)+'"><span aria-hidden="true">'+({b:"🥉",s:"🥈",g:"🥇"})[x]+'</span>'+LV[x].name+'</a>')});L.push('<a href="'+pdf(c.n,"ws")+'"><span aria-hidden="true">📝</span>All levels</a>')}
+      if(t.selfq&&c.q.length)L.push('<a href="#quiz-'+pad(c.n)+'"><span aria-hidden="true">✅</span>Self-marking quiz</a>');
+      if(t.cards&&c.q.length)L.push('<a href="#cards-'+pad(c.n)+'"><span aria-hidden="true">🃏</span>Flashcards ('+c.kw.length+')</a>');
+      if(L.length)r+='<div class="rp-r" data-s="'+esc((c.n+" "+c.t+" "+c.s).toLowerCase())+'"><a class="rp-c" href="#ch'+pad(c.n)+'"><span>Chapter '+c.n+'</span>'+esc(c.t)+'</a><div class="rp-l">'+L.join("")+'</div></div>';
+    });
+    if(r){any=true;body+='<section class="rp-band"><h3 class="rp-h">'+SEMO[s]+' '+esc(s)+'</h3>'+r+'</section>'}
+  });
+  if(any)h+='<div class="rp-bar"><input class="rp-q" id="rp-q" type="search" placeholder="Filter by chapter number or topic, e.g. 34 or acids" aria-label="Filter chapters"><a class="btn o" href="#res">All resource types</a></div>'+body+'<p class="rp-none" id="rp-none">No chapters match that filter.</p>';
+  app.innerHTML=h;
+  var qi=document.getElementById("rp-q");
+  if(qi)qi.oninput=function(){
+    var v=qi.value.trim().toLowerCase(),shown=0;
+    app.querySelectorAll(".rp-band").forEach(function(b){var n=0;b.querySelectorAll(".rp-r").forEach(function(r){var ok=!v||(/^\d+$/.test(v)?r.getAttribute("data-s").split(" ")[0]===v:r.getAttribute("data-s").indexOf(v)>=0);r.style.display=ok?"":"none";if(ok)n++});b.style.display=n?"":"none";shown+=n});
+    document.getElementById("rp-none").style.display=shown?"none":"block";
+  };
+}
+var _homeR=home;
+home=function(a){_homeR(a);rStrip(true);app.insertAdjacentHTML("afterbegin",rPanel());rWire()};
+
 function route(){
   if(!D)return;
+  rStrip(false);
   var pm=/^#pdf-(\d+-[a-z]+)(?:-([bsg]))?$/.exec(location.hash);if(pm){viewer(pm[1],pm[2]);return}
   if(window.JCG&&JCG.route(location.hash)){closeMenu();return}
   var h=location.hash,m;
-  if(m=/^#ch(\d+)$/.exec(h))chapter(+m[1]);
+  if(m=/^#res(?:-(\w+))?$/.exec(h))resPage(m[1]||"");
+  else if(m=/^#ch(\d+)$/.exec(h))chapter(+m[1]);
   else if(m=/^#quiz-(\d+)$/.exec(h))quiz(+m[1]);
   else if(m=/^#cards-(\d+)$/.exec(h))cards(+m[1]);
   else if(h==="#quiz")picker("quiz");

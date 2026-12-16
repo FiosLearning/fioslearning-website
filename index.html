@@ -171,6 +171,40 @@ a{color:inherit}button{font:inherit;color:inherit}
 <section class="wrap"><div class="res" id="res" aria-live="polite"></div></section>
 
 <style>
+/* Two clear routes: students pick a subject below; teachers go straight to classroom resources (added Dec 2026) */
+.rts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:14px;margin-top:22px}
+@media(max-width:860px){.rts{grid-template-columns:minmax(0,1fr)}}
+.rt{background:var(--glass);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:18px;padding:14px 16px}
+.rt h2{font-size:1.05rem;margin:0 0 4px;display:flex;align-items:center;gap:8px}
+.rt p{margin:0 0 10px;color:var(--muted);font-size:.95rem}
+.rt .rt-go{display:flex;flex-wrap:wrap;gap:8px}
+.rt a{display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:8px 14px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.08);color:var(--ink);text-decoration:none;font-weight:700;font-size:.95rem}
+.rt a:hover,.rt a:focus-visible{background:rgba(255,255,255,.16)}
+.rt a.rt-main{background:var(--gold);color:#1b2a1a;border-color:var(--gold)}
+.rt .rt-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:8px}
+.rt .rt-row b{font-size:.85rem;color:var(--muted);min-width:96px}
+.rt .rt-row a{min-height:38px;padding:6px 12px;font-size:.9rem}
+@media(max-width:480px){.rt .rt-row b{width:100%}}
+</style>
+<section class="wrap" aria-label="Choose your route">
+  <div class="rts">
+    <div class="rt">
+      <h2><span aria-hidden="true">🎒</span> Students</h2>
+      <p>Revising? Search above, or pick your subject below and choose a chapter.</p>
+      <div class="rt-go"><a href="#subjects">Choose a subject ↓</a></div>
+    </div>
+    <div class="rt">
+      <h2><span aria-hidden="true">🧑‍🏫</span> Teachers: classroom resources</h2>
+      <p>Go straight to experiments, worksheets, tests, PowerPoints and more, with no student features in the way.</p>
+      <div class="rt-go"><a class="rt-main" href="find/">🔎 Resource Finder</a><a href="ty/">📊 TY lessons &amp; PowerPoints</a></div>
+      <div class="rt-row"><b>🧪 Experiments</b><a href="jc/#res-exp">JC Science</a><a href="physics/#res-exp">LC Physics</a><a href="ag/#res-exp">LC Ag Science</a></div>
+      <div class="rt-row"><b>📝 Worksheets</b><a href="jc/#res-ws">JC Science</a><a href="physics/#res-ws">LC Physics</a><a href="ag/#res-ws">LC Ag Science</a></div>
+      <div class="rt-row"><b>✅ Tests</b><a href="jc/#res-quiz">JC Science</a><a href="physics/#res-tests">LC Physics</a><a href="ag/#res-tests">LC Ag Science</a></div>
+    </div>
+  </div>
+</section>
+
+<style>
 .doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.8vw,22px);padding-top:clamp(28px,4vw,48px)}
 @media(max-width:700px){.doors{grid-template-columns:minmax(0,1fr)}}
 .door{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:clamp(360px,54vh,540px);border-radius:26px;overflow:hidden;text-decoration:none;color:#fff;isolation:isolate;border:1px solid var(--line);box-shadow:0 18px 50px rgba(0,0,0,.4);transition:transform .25s ease,box-shadow .25s ease}
@@ -191,7 +225,7 @@ a{color:inherit}button{font:inherit;color:inherit}
 .ty{background:#173a24}.ty .go{background:#ffd166;color:#173a24}
 .door.ty:hover{transform:translateY(-6px) rotate(.4deg)}
 </style>
-<main class="wrap doors">
+<main class="wrap doors" id="subjects">
   <a class="door ag" href="ag/" aria-label="Open Agricultural Science resources">
     <svg class="scene" viewBox="0 0 600 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
       <defs>

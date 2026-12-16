@@ -54,6 +54,8 @@ button{font-family:inherit}
   <a class="brand" href="#" aria-label="FIOS Learning, Agricultural Science home"><svg viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" style="flex:none"><rect width="64" height="64" rx="15" fill="#16324F"/><path d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/><path d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/><path d="M15 33.5h26" stroke="#4FC3C3" stroke-width="5.5" stroke-linecap="round"/><circle cx="48" cy="33.5" r="3.8" fill="#FFD166"/></svg><span style="white-space:nowrap"><span style="font-weight:800">fios</span> <span style="font-family:var(--font-b);font-weight:600;opacity:.8">learning</span></span><span style="font-family:var(--font-b);font-size:.8rem;font-weight:700;padding:2px 10px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);white-space:nowrap">Ag Science</span></a>
   <div class="links" id="links">
   <a class="l" id="n-home" href="#">Chapters</a>
+  <a class="l" id="n-res" href="#res">Resources</a>
+  <a class="l" id="n-exp" href="#res-exp">Experiments</a>
   <a class="l" id="n-quiz" href="#quiz">Quizzes</a>
   <a class="l" id="n-study" href="#study">Study</a>
   <a class="l" id="n-games" href="#games">Games</a>
@@ -3640,6 +3642,109 @@ s.onclick=function(){var o=!n.classList.contains("sopen");n.classList.toggle("so
 window.addEventListener("hashchange",function(){close();if(!q.value){n.classList.remove("sopen");s.setAttribute("aria-expanded","false")}});
 l.addEventListener("click",function(e){if(e.target.closest("a"))close()});
 document.addEventListener("keydown",function(e){if(e.key==="Escape")close()});})();
+</script>
+<style id="fios-resnav-css">
+/* FIOS "Find a resource" navigation (teacher-first). Added Dec 2026. Uses existing files only. */
+.rp{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px;margin:0 0 22px;box-shadow:0 6px 18px rgba(0,0,0,.06)}
+.rp-top{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:flex-end;justify-content:space-between;margin-bottom:12px}
+.rp-top h2{margin:0;font-family:var(--font-d);font-size:1.35rem}
+.rp-top p{margin:2px 0 0;color:var(--muted)}
+.rp-jump{display:flex;flex-direction:column;gap:4px;min-width:min(100%,280px)}
+.rp-jump label{font-size:.85rem;font-weight:700;color:var(--muted)}
+.rp-jump select,.rp-q{font:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:44px;max-width:100%}
+.rp-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+.rp-t{display:flex;flex-direction:column;gap:2px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);border-top:4px solid var(--rc,var(--accent));background:var(--bg);color:var(--ink);text-decoration:none;min-height:96px}
+.rp-t:hover,.rp-t:focus-visible{border-color:var(--rc,var(--accent));transform:translateY(-1px)}
+.rp-t .e{font-size:1.5rem;line-height:1}
+.rp-t b{font-family:var(--font-d);font-size:1rem;margin-top:4px}
+.rp-t small{color:var(--muted);font-size:.85rem;line-height:1.3}
+.rp-f{margin:12px 0 0;font-weight:700}
+.rp-f a{color:var(--accent)}
+.rp-tools{margin:16px 0 6px}
+.rp-h{font-family:var(--font-d);font-size:1.1rem;margin:22px 0 8px}
+.rp-r{display:grid;grid-template-columns:minmax(180px,260px) 1fr;gap:8px 16px;align-items:start;padding:12px 0;border-top:1px solid var(--line)}
+.rp-c{color:var(--ink);text-decoration:none;font-weight:700}
+.rp-c span{display:block;font-size:.8rem;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.rp-c:hover{color:var(--accent)}
+.rp-l{display:flex;flex-wrap:wrap;gap:6px}
+.rp-l a{display:inline-flex;align-items:center;gap:6px;padding:7px 11px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);text-decoration:none;font-size:.92rem;min-height:36px}
+.rp-l a:hover{border-color:var(--accent);color:var(--accent)}
+.rp-l a i{font-style:normal;font-size:.75rem;font-weight:800;color:var(--muted)}
+.rp-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:18px 0 4px}
+.rp-bar .rp-q{flex:1 1 260px}
+.rp-none{color:var(--muted);display:none}
+@media (min-width:1200px){.nav .links a.l{padding:8px 7px}.nav .wrap{gap:8px 8px}}
+.rp-strip{display:none}
+@media (max-width:1199px){.rp-strip.on{display:flex;flex-wrap:wrap;gap:6px;padding:10px 16px 12px;background:var(--surface);border-bottom:1px solid var(--line)}
+ .rp-strip b{width:100%;font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+ .rp-strip a{display:inline-flex;align-items:center;gap:5px;padding:8px 12px;min-height:40px;border-radius:999px;border:1px solid var(--line);border-left:4px solid var(--rc,var(--accent));background:var(--bg);color:var(--ink);text-decoration:none;font-weight:700;font-size:.92rem}}
+@media (max-width:640px){.rp{padding:14px}.rp-g{grid-template-columns:repeat(2,minmax(0,1fr))}.rp-t{min-height:84px;padding:10px 12px}.rp-r{grid-template-columns:1fr}}
+</style>
+<script>
+/* ===================== FIND A RESOURCE: one page per resource type, linking to the existing files and tools ===================== */
+var RCFG={"name": "Leaving Certificate Agricultural Science", "ban": "#22331d", "types": [{"k": "notes", "e": "📖", "c": "#1d4e89", "n": "Revision Notes", "d": "Student notes, revision notes, key words, diagrams", "long": "Student notes, revision notes, key words and definitions, and diagrams for every chapter.", "secs": ["Student Notes", "Revision Notes", "Key Words", "Diagrams"], "course": ["Specification"], "tools": [["#sheets", "🖨️", "Revision sheets", "One printable A4 page per chapter"]]}, {"k": "ws", "e": "📝", "c": "#8a5a00", "n": "Worksheets", "d": "A worksheet for every chapter", "long": "The worksheet for every chapter, plus online practice questions.", "secs": ["Worksheets"], "course": [], "tools": [["#practice", "✍️", "Practice questions", "Auto-marked and self-marking practice"]]}, {"k": "exp", "e": "🧪", "c": "#0b6e6e", "n": "Experiments & Practicals", "d": "Practical activities, SPAs and the IIS", "exp": 1, "long": "The Practical Activities sheet for every chapter, and every experiment in the Experiment lab. SPA marks a specified practical activity. HL marks Higher Level only.", "secs": ["Practical Activities"], "course": ["Coursework"], "tools": [["#labs", "🥼", "Experiment lab", "All experiments with results tables and graphs"], ["#invest", "🔬", "IIS studio", "Plan and log your Individual Investigative Study"]]}, {"k": "tests", "e": "✅", "c": "#9b1c31", "n": "Tests & Exam Questions", "d": "Exam questions, marking schemes, MCQs, past papers", "long": "Examination questions, marking schemes and model answers, multiple choice questions and exam preparation for every chapter, plus SEC past papers.", "secs": ["Examination Questions", "Marking Schemes", "Multiple Choice Questions", "Exam Preparation"], "course": ["Exam preparation"], "tools": [["#past", "📜", "SEC past papers", "Past exam questions with marking schemes"], ["#exam", "📝", "Timed mock paper", "Sections, then mark your own"], ["#bank", "🗃️", "Question bank", "Exam-style written questions with marking schemes"]]}, {"k": "quiz", "e": "🎯", "c": "#b5441a", "n": "Quizzes", "d": "Self-marking quizzes and identification", "quiz": 1, "long": "A self-marking quiz for every chapter, plus recall quizzes, identification quizzes and whole-course quizzes.", "secs": [], "course": [], "tools": [["#quiz", "🎯", "All quizzes", "Choose a chapter or a whole-course quiz"], ["#quiz-all", "🎲", "Whole-course quiz", "20 random questions"], ["#recall", "🧠", "Recall quizzes", "Short recall practice"], ["#id", "🔍", "Identify it", "Plants, animals and more, with quick quizzes"], ["#daily", "📅", "Daily challenge", "5 questions a day"]]}, {"k": "cards", "e": "🃏", "c": "#5b3e96", "n": "Flashcards", "d": "Printable cards and online flashcards", "long": "Print-and-cut flashcards for every chapter, plus online flashcards and the flashcard quiz.", "secs": ["Flashcards"], "course": [], "tools": [["#cards", "🗂️", "Online flashcards", "Key words, spaced out"], ["#quiz-formulae", "🃏", "Flashcard quiz", "Random, from the whole course"]]}, {"k": "games", "e": "🎮", "c": "#1b6b3a", "n": "Games & Activities", "d": "Online games and boss battles", "href": "#games"}, {"k": "cases", "e": "🚜", "c": "#7a4b1e", "n": "Case Studies", "d": "Real Irish farming case studies", "long": "A case study for every chapter, plus farming news stories with exam questions.", "secs": ["Case Studies"], "course": [], "tools": [["#cases", "📰", "Farming news case studies", "Real Irish cases with exam questions"]]}, {"k": "course", "e": "📚", "c": "#14263f", "n": "Whole Course", "d": "Specification, IIS, SPA and planning guides", "href": "#course"}]};
+function rT(k){for(var i=0;i<RCFG.types.length;i++)if(RCFG.types[i].k===k)return RCFG.types[i];return null}
+function rChN(f){return parseInt(f.g.slice(2),10)}
+function rExpCh(e){if(e.c)return [e.c];var m=/Chapter\s+(\d+)(?:\s*[–-]\s*(\d+))?/.exec(e.ref||''),a=[];if(!m)return a;for(var i=+m[1];i<=+(m[2]||m[1]);i++)a.push(i);return a}
+function rPanel(){
+  var h='<section class="rp" aria-labelledby="rp-h"><div class="rp-top"><div><h2 id="rp-h">Find a resource</h2><p>Pick a type to see it for every chapter, or jump straight to a chapter.</p></div>';
+  h+='<div class="rp-jump"><label for="rp-ch">Go to a chapter</label><select id="rp-ch"><option value="">Choose a chapter…</option>'+D.chapters.map(function(c){return '<option value="#ch'+pad(c.n)+'">'+c.n+'. '+esc(ttl(c))+'</option>'}).join('')+'</select></div></div><div class="rp-g">';
+  RCFG.types.forEach(function(t){h+='<a class="rp-t" style="--rc:'+t.c+'" href="'+(t.href||'#res-'+t.k)+'"><span class="e" aria-hidden="true">'+t.e+'</span><b>'+esc(t.n)+'</b><small>'+esc(t.d)+'</small></a>'});
+  return h+'</div><p class="rp-f"><a href="../find/">🔎 Search all subjects in the Resource Finder →</a></p></section>';
+}
+function rWire(){var s=document.getElementById('rp-ch');if(s)s.onchange=function(){if(s.value)location.hash=s.value}}
+function resPage(k){
+  hero.style.display='none';
+  var t=rT(k);
+  if(!t){nav('res');document.title='Resources · '+RCFG.name;app.innerHTML='<div class="crumb"><a href="#">All chapters</a><span>/</span><span>Resources</span></div>'+rPanel();rWire();return}
+  if(t.exp&&!EXPS){app.innerHTML='<p>Loading...</p>';loadE(function(){if(location.hash==='#res-'+k)resPage(k)});return}
+  nav(k==='exp'?'exp':'res');document.title=t.n+' · '+RCFG.name;
+  var h='<div class="crumb"><a href="#">All chapters</a><span>/</span><a href="#res">Resources</a><span>/</span><span>'+esc(t.n)+'</span></div>';
+  h+='<div class="ban" style="--c:'+RCFG.ban+'"><span class="em">'+t.e+'</span><div><h2>'+esc(t.n)+'</h2><p>'+esc(t.long||t.d)+'</p></div></div>';
+  if(t.tools&&t.tools.length){h+='<div class="tiles rp-tools">';t.tools.forEach(function(x){h+='<a class="tile" style="--c:'+t.c+'" href="'+x[0]+'"><span class="e">'+x[1]+'</span><span><b>'+esc(x[2])+'</b><small>'+esc(x[3])+'</small></span></a>'});h+='</div>'}
+  var cf=D.files.filter(function(f){return f.g==='course'&&(t.course||[]).indexOf(f.s)>=0});
+  if(cf.length){h+='<h3 class="rp-h">Whole-course '+esc(t.n.toLowerCase())+'</h3><div class="tiles">';cf.forEach(function(f){h+=tile(f,t.c)});h+='</div>'}
+  var rows={},any=false;
+  D.chapters.forEach(function(c){
+    var L=[],id=pad(c.n);
+    (t.secs||[]).forEach(function(s){D.files.forEach(function(f){if(f.g==='ch'+id&&f.s===s)L.push('<a href="'+f.p+'"><span aria-hidden="true">'+(SEM[f.s]||'📄')+'</span>'+esc(f.t)+'</a>')})});
+    if(t.exp)EXPS.forEach(function(e){if(rExpCh(e).indexOf(c.n)>=0)L.push('<a href="#lab-'+e.n+'"><span aria-hidden="true">🧪</span>'+esc(e.title.replace(/^Classroom activity:\s*/,''))+(e.kind==='SPA'?' <i>SPA</i>':'')+(e.lvl==='HL'?' <i>HL</i>':'')+'</a>')});
+    if(t.quiz)L.push('<a href="#quiz-'+id+'"><span aria-hidden="true">🎯</span>Self-marking quiz</a>');
+    if(L.length){any=true;rows[c.n]='<div class="rp-r" data-s="'+esc((c.n+' '+ttl(c)+' '+(c.secs||[]).join(' ')).toLowerCase())+'"><a class="rp-c" href="#ch'+id+'"><span>Chapter '+c.n+'</span>'+esc(ttl(c))+'</a><div class="rp-l">'+L.join('')+'</div></div>'}
+  });
+  if(any){
+    h+='<div class="rp-bar"><input class="rp-q" id="rp-q" type="search" placeholder="Filter by chapter number or topic, e.g. 22 or soil" aria-label="Filter chapters"><a class="btn" href="#res" style="background:var(--soft);color:var(--ink)">All resource types</a></div>';
+    BANDS.forEach(function(b){
+      var r='';for(var n=b[1];n<=b[2];n++)if(rows[n])r+=rows[n];
+      if(r)h+='<section class="rp-band"><h3 class="rp-h">'+esc(b[0])+'</h3>'+r+'</section>';
+    });
+    h+='<p class="rp-none" id="rp-none">No chapters match that filter.</p>';
+  }
+  app.innerHTML=h;
+  var qi=document.getElementById('rp-q');
+  if(qi)qi.oninput=function(){
+    var v=qi.value.trim().toLowerCase(),shown=0;
+    app.querySelectorAll('.rp-band').forEach(function(b){var n=0;b.querySelectorAll('.rp-r').forEach(function(r){var ok=!v||(/^\d+$/.test(v)?r.getAttribute('data-s').split(' ')[0]===v:r.getAttribute('data-s').indexOf(v)>=0);r.style.display=ok?'':'none';if(ok)n++});b.style.display=n?'':'none';shown+=n});
+    document.getElementById('rp-none').style.display=shown?'none':'block';
+  };
+}
+(function(){var hd=document.getElementById('hero');if(!hd||document.getElementById('rp-strip'))return;
+  var h='<nav class="rp-strip" id="rp-strip" aria-label="Resource types"><b>Find a resource</b>';
+  RCFG.types.forEach(function(t){h+='<a style="--rc:'+t.c+'" href="'+(t.href||'#res-'+t.k)+'"><span aria-hidden="true">'+t.e+'</span>'+t.n.replace(' & Exam Questions','').replace('Experiments & Practicals','Experiments')+'</a>'});
+  hd.insertAdjacentHTML('beforebegin',h+'<a style="--rc:#555" href="../find/"><span aria-hidden="true">🔎</span>Search all</a></nav>');
+})();
+function rStrip(on){var s=document.getElementById('rp-strip');if(s)s.classList.toggle('on',!!on)}
+var _routeR=route;
+route=function(){
+  rStrip(false);
+  var m=/^#res(?:-(\w+))?$/.exec(location.hash);
+  if(D&&q.value.trim().length<2&&m){KEYH=null;gstop();document.body.classList.remove('ingame');resPage(m[1]||'');window.scrollTo(0,0);return}
+  _routeR();
+};
+var _homeR=home;
+home=function(){_homeR();rStrip(true);app.insertAdjacentHTML('afterbegin',rPanel());rWire()};
+var _navR=nav;
+nav=function(on){_navR(on);['res','exp'].forEach(function(k){var e=document.getElementById('n-'+k);if(e)e.classList.toggle('on',k===on)})};
 </script>
 </body>
 </html>
