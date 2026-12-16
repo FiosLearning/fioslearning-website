@@ -95,24 +95,24 @@
   },
   {
    "d": "10-05",
-   "y": 1882,
-   "c": "tech",
+   "y": 1879,
+   "c": "medicine",
    "k": "Born",
-   "h": "Robert Goddard, father of modern rocketry",
-   "s": "Robert Goddard was born in Worcester, Massachusetts. As a teenager he dreamed of space travel, and he became a physics professor who studied rockets. On 16 March 1926, on a farm in Auburn, Massachusetts, he launched the world’s first liquid-fuelled rocket, burning petrol and liquid oxygen. It flew for only 2.5 seconds and rose about 12 metres, but it proved the idea worked. In 1920, a New York Times editorial had mocked Goddard, wrongly claiming that a rocket could not work in the vacuum of space because there was nothing to push against. In 1969, the day after Apollo 11 was launched to the Moon, the newspaper published a correction.",
-   "f": "A rocket works in a vacuum because of Newton’s third law: it pushes exhaust gas backwards, and the gas pushes the rocket forwards.",
-   "u": "https://en.wikipedia.org/wiki/Robert_H._Goddard",
-   "src": "Wikipedia: Robert H. Goddard",
+   "h": "Peyton Rous and the virus that causes cancer",
+   "s": "Peyton Rous was born in Baltimore, Maryland, and became a doctor and researcher at the Rockefeller Institute in New York. In 1911 he studied a tumour that had appeared in a chicken. He ground up the tumour, filtered it so finely that no cells or bacteria could pass through, and injected the liquid into healthy chickens. They developed the same cancer. This meant that something smaller than a bacterium, a virus, could cause cancer. At the time most experts believed cancer could not be caused by an infection, and his finding was widely rejected. Decades later, other cancer-causing viruses were found. Rous received the Nobel Prize in 1966, aged 87, 55 years after his discovery.",
+   "f": "Some human cancers are linked to viruses: the HPV vaccine given to Irish secondary school students protects against cervical and other cancers.",
+   "u": "https://en.wikipedia.org/wiki/Peyton_Rous",
+   "src": "Wikipedia: Peyton Rous",
    "co": [
     [
-     "physics",
-     8,
-     "Force, Mass and Momentum"
+     "jc",
+     13,
+     "Microorganisms - viruses, bacteria and fungi"
     ],
     [
      "jc",
-     32,
-     "Forces"
+     12,
+     "Human health"
     ]
    ],
    "img": null
