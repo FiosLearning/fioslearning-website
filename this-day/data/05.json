@@ -1,0 +1,655 @@
+{
+ "month": "05",
+ "updated": "2026-12-16",
+ "entries": [
+  {
+   "d": "05-01",
+   "y": 1851,
+   "c": "tech",
+   "k": "Opened",
+   "h": "The Great Exhibition opens in the Crystal Palace",
+   "s": "Queen Victoria opened the Great Exhibition of the Works of Industry of All Nations in Hyde Park, London. Thousands of exhibits from around the world showed off the latest machines, inventions, materials and manufactured goods, from steam engines and printing presses to microscopes and telegraphs. The exhibition was housed in the Crystal Palace, a gigantic building of glass panes held in a cast-iron frame, designed by Joseph Paxton, who had earlier built glasshouses for plants. Made from standard parts, it was put up in just a few months. About six million visits were made. The profits were used to found museums in South Kensington, including what became the Science Museum and the Natural History Museum.",
+   "f": "Paxton’s design was inspired by the structure of the leaves of the giant Amazon water lily.",
+   "u": "https://en.wikipedia.org/wiki/Great_Exhibition",
+   "src": "Wikipedia: Great Exhibition",
+   "co": [
+    [
+     "jc",
+     16,
+     "Materials"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "05-02",
+   "y": 1844,
+   "c": "tech",
+   "k": "Born",
+   "n": "Some sources give 1843 as his year of birth.",
+   "h": "Elijah McCoy, who kept the engines running",
+   "s": "Elijah McCoy was born in Colchester, Ontario, Canada, to parents who had escaped slavery in the United States. He trained as an engineer in Scotland, but on returning to North America the only job he could get was as a fireman and oiler on a railway. Steam engines had to be stopped regularly so that their moving parts could be oiled by hand to reduce friction. McCoy invented an automatic lubricator, patented in 1872, which dripped oil into the engine while it was running. This saved time and reduced wear. He went on to receive dozens of patents. A popular story links him to the phrase ‘the real McCoy’, but that is now thought to be a myth.",
+   "f": "Lubricants reduce friction by keeping a thin layer of liquid between surfaces, so they slide over each other instead of grinding.",
+   "u": "https://en.wikipedia.org/wiki/Elijah_McCoy",
+   "src": "Wikipedia: Elijah McCoy",
+   "co": [
+    [
+     "jc",
+     32,
+     "Forces"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "05-03",
+   "y": 1715,
+   "c": "space",
+   "k": "Eclipse",
+   "h": "Halley predicts a total eclipse over England and Dublin",
+   "s": "A total eclipse of the Sun passed across England and Wales, and the path of totality also reached Dublin. The astronomer Edmond Halley had used Newton’s laws to predict exactly where and when it would happen, and published a map showing the path of the Moon’s shadow. He asked people across the country to time the eclipse and report back. His prediction was remarkably good: it was out by only about four minutes and about 30 kilometres, mainly because the tables of the Moon’s motion available at the time were slightly inaccurate. London enjoyed about three and a half minutes of totality. It was one of the first great public demonstrations of the predictive power of science.",
+   "f": "A total solar eclipse happens because the Moon is about 400 times smaller than the Sun but also about 400 times closer, so they appear almost the same size in our sky.",
+   "u": "https://en.wikipedia.org/wiki/Solar_eclipse_of_May_3,_1715",
+   "src": "Wikipedia: Solar eclipse of May 3, 1715",
+   "co": [
+    [
+     "jc",
+     38,
+     "The Earth, sun and moon"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "05-04",
+   "y": 1825,
+   "c": "biology",
+   "k": "Born",
+   "h": "Thomas Henry Huxley, ‘Darwin’s Bulldog’",
+   "s": "Thomas Henry Huxley was born in Ealing, near London. He had little formal schooling but taught himself science and became a leading biologist. After Charles Darwin published On the Origin of Species, Huxley became its fiercest public defender, earning the nickname ‘Darwin’s Bulldog’. In 1860, at a famous debate in Oxford, he clashed with Bishop Samuel Wilberforce over evolution. Huxley also made important scientific discoveries of his own. After comparing the early bird fossil Archaeopteryx with a small meat-eating dinosaur called Compsognathus, he concluded that birds had evolved from dinosaurs, an idea strongly supported by later evidence. He also worked hard to improve science education for ordinary people.",
+   "f": "Huxley invented the word ‘agnostic’ to describe his own position on religion.",
+   "u": "https://en.wikipedia.org/wiki/Thomas_Henry_Huxley",
+   "src": "Wikipedia: Thomas Henry Huxley",
+   "co": [
+    [
+     "jc",
+     11,
+     "Evolution"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "05-05",
+   "y": 1961,
+   "c": "space",
+   "k": "Launched",
+   "h": "Alan Shepard becomes the first American in space",
+   "s": "Less than a month after Yuri Gagarin’s flight, astronaut Alan Shepard was launched from Cape Canaveral in the Mercury capsule Freedom 7. His flight was suborbital: rather than circling the Earth, he travelled up to about 187 kilometres and then came back down, like a ball thrown very high, landing in the Atlantic Ocean about 15 minutes after launch. Unlike Gagarin, Shepard was able to take manual control of the spacecraft’s orientation during the flight, steering it in pitch, yaw and roll. The success of Freedom 7 encouraged President Kennedy, just weeks later, to set the goal of landing an American on the Moon before the end of the decade.",
+   "f": "Shepard later walked on the Moon in 1971 as commander of Apollo 14.",
+   "u": "https://en.wikipedia.org/wiki/Freedom_7",
+   "src": "Wikipedia: Freedom 7",
+   "co": [
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "05-06",
+   "y": 1937,
+   "c": "chemistry",
+   "k": "Event",
+   "h": "The Hindenburg disaster",
+   "s": "The giant German airship Hindenburg burst into flames as it came in to land at Lakehurst, New Jersey, USA, after crossing the Atlantic. Within about half a minute the airship was destroyed, and 36 people died. The Hindenburg was kept aloft by hydrogen, the lightest gas, which made it float in the denser air. But hydrogen is extremely flammable: it reacts with oxygen in the air to form water, releasing a lot of energy. Investigators concluded that the hydrogen had most likely been ignited by a spark of static electricity. The disaster, filmed and broadcast around the world, brought the age of passenger airships to an end. Modern airships use helium, which does not burn.",
+   "f": "Hydrogen burns to form only water: 2H₂ + O₂ → 2H₂O, which is why it is being studied as a clean fuel.",
+   "u": "https://en.wikipedia.org/wiki/Hindenburg_disaster",
+   "src": "Wikipedia: Hindenburg disaster",
+   "co": [
+    [
+     "jc",
+     21,
+     "Chemical reactions"
+    ],
+    [
+     "physics",
+     18,
+     "Static Electricity"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "05-07",
+   "y": 1895,
+   "c": "physics",
+   "k": "Demonstrated",
+   "h": "Alexander Popov’s radio lightning detector",
+   "s": "In St Petersburg, the Russian physicist Alexander Popov demonstrated a radio receiver to the Russian Physical and Chemical Society. Its key part was a coherer: a small glass tube of metal filings that normally conduct electricity poorly, but cling together and conduct much better when radio waves reach them. Popov connected his receiver to a long wire aerial and used it to detect the radio waves given off by distant lightning strikes, ringing a bell each time. It was one of the earliest radio receivers, built in the same years that Guglielmo Marconi was developing his own system. In Russia, 7 May has been celebrated as Radio Day since 1945.",
+   "f": "A lightning strike gives off radio waves across a wide range of frequencies, which is why it causes crackles on AM radio.",
+   "u": "https://en.wikipedia.org/wiki/Alexander_Stepanovich_Popov",
+   "src": "Wikipedia: Alexander Stepanovich Popov",
+   "co": [
+    [
+     "physics",
+     15,
+     "Waves and Wave Motion"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "05-08",
+   "y": 1794,
+   "c": "chemistry",
+   "k": "Died",
+   "h": "Antoine Lavoisier, father of modern chemistry, is executed",
+   "s": "During the French Revolution, the chemist Antoine Lavoisier was guillotined in Paris. He had worked as a tax collector, and he was convicted along with others in that role. Lavoisier had transformed chemistry. By weighing everything carefully before and after reactions, including the gases involved, he showed that mass is neither created nor destroyed in a chemical reaction: the law of conservation of mass. He named oxygen and recognised hydrogen as an element, and he explained combustion as a reaction with oxygen. His wife, Marie-Anne Paulze Lavoisier, worked closely with him, translating scientific papers and making detailed drawings of their apparatus. The mathematician Lagrange lamented how quickly a great mind had been lost.",
+   "f": "The mathematician Lagrange said: ‘It took only a moment to cause this head to fall.’",
+   "u": "https://en.wikipedia.org/wiki/Antoine_Lavoisier",
+   "src": "Wikipedia: Antoine Lavoisier",
+   "co": [
+    [
+     "jc",
+     21,
+     "Chemical reactions"
+    ],
+    [
+     "jc",
+     17,
+     "Elements, compounds and mixtures"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "05-09",
+   "y": 1845,
+   "c": "agri",
+   "k": "Born",
+   "h": "Gustaf de Laval and the cream separator",
+   "s": "Gustaf de Laval was born in Orsa, in the Dalarna region of Sweden. He was an engineer and inventor with a special interest in spinning machines. He developed a centrifugal separator for milk. When milk is spun very rapidly, the denser skimmed milk is flung outwards while the less dense cream collects nearer the centre, so the two can be drawn off separately. This was much faster than waiting for cream to rise to the top by itself. Separators transformed the dairy industry, including Ireland’s creameries. De Laval also designed a high-speed steam turbine and a specially shaped nozzle to speed up gases, an idea now used in rocket engines. The company bearing his name still makes milking equipment.",
+   "f": "Centrifuges are also used in hospitals to separate blood into red cells and plasma.",
+   "u": "https://en.wikipedia.org/wiki/Gustaf_de_Laval",
+   "src": "Wikipedia: Gustaf de Laval",
+   "co": [
+    [
+     "ag",
+     26,
+     "Milk Composition and the Dairy Industry"
+    ],
+    [
+     "physics",
+     11,
+     "Circular Motion"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "05-10",
+   "y": 1901,
+   "c": "chemistry",
+   "ie": 1,
+   "k": "Born",
+   "h": "J. D. Bernal, the Tipperary man who photographed proteins",
+   "s": "John Desmond Bernal was born in Nenagh, County Tipperary. He became a pioneer of X-ray crystallography, using the patterns made by X-rays passing through crystals to work out how atoms are arranged. In 1924 he worked out the structure of graphite, showing how its carbon atoms form flat sheets. In 1934 he and Dorothy Crowfoot, later Dorothy Hodgkin, took the first X-ray photographs of a crystal of a protein, pepsin, showing for the first time that the complex molecules of life could be studied this way. Bernal’s laboratory trained many famous scientists, including Hodgkin and Max Perutz, who both went on to win Nobel Prizes.",
+   "f": "Graphite’s flat sheets slide over each other easily, which is why pencils leave a mark and graphite works as a lubricant.",
+   "u": "https://en.wikipedia.org/wiki/John_Desmond_Bernal",
+   "src": "Wikipedia: John Desmond Bernal",
+   "co": [
+    [
+     "jc",
+     16,
+     "Materials"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "05-11",
+   "y": 1997,
+   "c": "tech",
+   "k": "Event",
+   "h": "Deep Blue beats the world chess champion",
+   "s": "In New York, the IBM computer Deep Blue won the final game of a six-game chess match against world champion Garry Kasparov, taking the match by three and a half points to two and a half. It was the first time a computer had beaten a reigning world champion in a match played under standard tournament conditions. Deep Blue did not ‘think’ like a human. It used specially designed chips to examine enormous numbers of possible moves every second and judged positions using rules written with the help of chess experts. Kasparov had beaten an earlier version the year before. The match became a landmark moment in the history of artificial intelligence.",
+   "f": "There are more possible chess games than there are atoms in the observable universe.",
+   "u": "https://en.wikipedia.org/wiki/Deep_Blue_versus_Garry_Kasparov",
+   "src": "Wikipedia: Deep Blue versus Garry Kasparov",
+   "co": [],
+   "img": null
+  },
+  {
+   "d": "05-12",
+   "y": 1820,
+   "c": "medicine",
+   "k": "Born",
+   "h": "Florence Nightingale, nurse and statistician",
+   "s": "Florence Nightingale was born in Florence, Italy, and was named after the city. During the Crimean War she led a team of nurses at the British army hospital at Scutari, near Istanbul. She found that many more soldiers were dying from diseases spread by dirty, crowded conditions than from their wounds. By improving hygiene, food and organisation, her team helped bring death rates down. Nightingale was also a brilliant statistician. She collected data carefully and presented it in clear charts, including her famous polar area diagram, to persuade the government to reform army hospitals. In 1859 she became the first woman elected to the Royal Statistical Society. International Nurses Day is held on her birthday.",
+   "f": "Nightingale was known as ‘the Lady with the Lamp’ because she made rounds of the wards at night.",
+   "u": "https://en.wikipedia.org/wiki/Florence_Nightingale",
+   "src": "Wikipedia: Florence Nightingale",
+   "co": [
+    [
+     "jc",
+     12,
+     "Human health"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "05-13",
+   "y": 1888,
+   "c": "environment",
+   "k": "Born",
+   "h": "Inge Lehmann discovers Earth’s inner core",
+   "s": "Inge Lehmann was born in Copenhagen, Denmark. She became a seismologist, studying how waves from earthquakes travel through the Earth. Scientists already knew the Earth had a liquid outer core, which creates a ‘shadow zone’ on the far side of the planet where certain earthquake waves should not arrive. But studying records from a large earthquake in New Zealand in 1929, Lehmann noticed faint waves turning up inside the shadow zone, at stations in Russia. She worked out that they must have bounced off something: a solid inner core inside the liquid outer core. She published the idea in 1936 in a paper with one of the shortest titles in science: P′.",
+   "f": "Earth’s inner core is about as hot as the surface of the Sun, but it stays solid because of the enormous pressure.",
+   "u": "https://en.wikipedia.org/wiki/Inge_Lehmann",
+   "src": "Wikipedia: Inge Lehmann",
+   "co": [
+    [
+     "physics",
+     15,
+     "Waves and Wave Motion"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "05-14",
+   "y": 1796,
+   "c": "medicine",
+   "k": "Experiment",
+   "h": "Edward Jenner gives the first vaccination",
+   "s": "In Berkeley, Gloucestershire, the country doctor Edward Jenner took material from cowpox blisters on the hand of a milkmaid named Sarah Nelmes and scratched it into the arm of James Phipps, the eight-year-old son of his gardener. Jenner had heard that milkmaids who caught the mild disease cowpox did not catch smallpox, a deadly disease. Some weeks later he exposed James to smallpox material, and the boy did not become ill. Such an experiment would never be allowed today, but it worked. Jenner called his method vaccination, from the Latin name for cowpox. Vaccination spread around the world and eventually led to the complete eradication of smallpox in 1980.",
+   "f": "The word vaccine comes from vacca, the Latin word for cow.",
+   "u": "https://en.wikipedia.org/wiki/Edward_Jenner",
+   "src": "Wikipedia: Edward Jenner",
+   "co": [
+    [
+     "jc",
+     12,
+     "Human health"
+    ],
+    [
+     "jc",
+     13,
+     "Microorganisms"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "05-15",
+   "y": 1845,
+   "c": "biology",
+   "k": "Born",
+   "h": "Ilya Mechnikov and the cells that eat invaders",
+   "s": "Ilya Mechnikov was born in a village near Kharkiv, in what is now Ukraine. While studying the transparent larvae of starfish in Messina, Italy, around 1882, he pushed small thorns from a tangerine tree into them. The next morning he saw that mobile cells had gathered around the thorns. He realised that these cells might be defending the body by surrounding and swallowing foreign material and microbes. He called the process phagocytosis, meaning ‘cell eating’. Today we know that white blood cells called phagocytes are a key part of the immune system. Mechnikov shared the 1908 Nobel Prize in Physiology or Medicine with Paul Ehrlich for their work on immunity.",
+   "f": "Pus is made largely of dead white blood cells that have been fighting infection.",
+   "u": "https://www.nobelprize.org/prizes/medicine/1908/mechnikov/biographical/",
+   "src": "The Nobel Prize (nobelprize.org)",
+   "co": [
+    [
+     "jc",
+     12,
+     "Human health"
+    ],
+    [
+     "jc",
+     5,
+     "The circulatory system"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "05-16",
+   "y": 1960,
+   "c": "physics",
+   "k": "First operated",
+   "h": "Theodore Maiman switches on the first laser",
+   "s": "At Hughes Research Laboratories in California, physicist Theodore Maiman operated the first working laser. At its heart was a small rod of synthetic ruby with silvered ends, surrounded by a coiled flash lamp. The intense flashes excited atoms in the ruby, which then gave out light that bounced back and forth between the mirrored ends, triggering more atoms to emit identical light. A brilliant beam of deep red light emerged. Laser stands for Light Amplification by Stimulated Emission of Radiation. At first it was called ‘a solution looking for a problem’. Today lasers are used in barcode scanners, eye surgery, fibre-optic internet cables, measuring distances and cutting metal.",
+   "f": "Laser light is monochromatic, meaning a single colour, and coherent, meaning its waves are all in step.",
+   "u": "https://en.wikipedia.org/wiki/Laser",
+   "src": "Wikipedia: Laser",
+   "co": [
+    [
+     "physics",
+     17,
+     "The Wave Nature of Light"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "05-17",
+   "y": 1902,
+   "c": "tech",
+   "k": "Identified",
+   "n": "The device was recovered from a shipwreck in 1901; this is the day archaeologist Valerios Stais noticed a gear wheel in one of the pieces.",
+   "h": "The Antikythera mechanism: an ancient computer",
+   "s": "In the National Archaeological Museum in Athens, the archaeologist Valerios Stais noticed a gear wheel embedded in a corroded lump of bronze and wood. It had been recovered the year before from an ancient Greek shipwreck off the island of Antikythera. Decades of research, including X-ray scans, have revealed that it was an intricate geared machine dating from around the second century BC. By turning a handle, its user could predict the positions of the Sun and Moon, the phases of the Moon and eclipses decades ahead, and even track the cycle of athletic games such as the Olympics. It is often described as the oldest known analogue computer.",
+   "f": "Nothing with gears of similar complexity is known from the following thousand years.",
+   "u": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+   "src": "Wikipedia: Antikythera mechanism",
+   "co": [
+    [
+     "jc",
+     38,
+     "The Earth, sun and moon"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "05-18",
+   "y": 1980,
+   "c": "environment",
+   "k": "Eruption",
+   "h": "Mount St Helens erupts",
+   "s": "At 8:32 in the morning, a magnitude 5.1 earthquake shook Mount St Helens, a volcano in Washington State, USA. For weeks, rising magma had been pushing out a bulge on its north side. The earthquake made the whole bulging side of the mountain collapse in the largest landslide in recorded history. This suddenly released the pressure on the gas-rich magma inside, causing a huge sideways blast. Around 57 people died, forests were flattened over a wide area, and the mountain lost about 400 metres of its height. Ash fell across eleven US states. Because the volcano had been closely monitored, the eruption taught scientists a great deal about how to forecast eruptions.",
+   "f": "The sideways blast flattened millions of trees, yet within a few years plants and animals were recolonising the area, a natural experiment in ecological succession.",
+   "u": "https://en.wikipedia.org/wiki/1980_eruption_of_Mount_St._Helens",
+   "src": "Wikipedia: 1980 eruption of Mount St. Helens",
+   "co": [
+    [
+     "jc",
+     14,
+     "Ecology and habitat study"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "05-19",
+   "y": 1743,
+   "c": "physics",
+   "k": "Published",
+   "h": "The Celsius scale is turned the right way up",
+   "s": "The French physicist Jean-Pierre Christin published his design for a mercury thermometer with a scale running from 0 for the freezing point of water to 100 for the boiling point. A year earlier, the Swedish astronomer Anders Celsius had proposed a 100-degree scale, but his ran the other way: 0 was boiling and 100 was freezing, so hotter meant a lower number. Christin, and separately the Swedish naturalist Carl Linnaeus in 1744, reversed it into the form we use today. The scale was long called ‘centigrade’, meaning ‘a hundred steps’, before being officially named after Celsius in 1948. Fixed points like freezing and boiling water make it easy to calibrate thermometers.",
+   "f": "The Celsius and Fahrenheit scales give the same reading at one temperature: −40 degrees.",
+   "u": "https://en.wikipedia.org/wiki/Celsius",
+   "src": "Wikipedia: Celsius",
+   "co": [
+    [
+     "physics",
+     13,
+     "Temperature and Thermometers"
+    ],
+    [
+     "jc",
+     29,
+     "Measurement in science"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "05-20",
+   "y": 1932,
+   "c": "tech",
+   "ie": 1,
+   "k": "Flight began",
+   "n": "Earhart took off from Newfoundland on 20 May and landed near Derry the following day.",
+   "h": "Amelia Earhart flies the Atlantic alone and lands in Derry",
+   "s": "Amelia Earhart took off from Harbour Grace in Newfoundland in a single-engine Lockheed Vega, aiming for Paris. During the night she faced strong winds, icing and mechanical problems, including a cracked exhaust manifold. Instead of continuing to France, she landed in a pasture at Culmore, just north of Derry, startling a local farmhand. She had become the first woman to fly solo nonstop across the Atlantic Ocean, and the second person ever after Charles Lindbergh. Long-distance flight depended on careful navigation, managing fuel and understanding the weather. Earhart used her fame to encourage women into aviation and engineering. A memorial near Culmore marks her landing site today.",
+   "f": "Ice forming on wings changes their shape and reduces lift, which is why modern aircraft have de-icing systems.",
+   "u": "https://en.wikipedia.org/wiki/Amelia_Earhart",
+   "src": "Wikipedia: Amelia Earhart",
+   "co": [
+    [
+     "physics",
+     8,
+     "Force, Mass and Momentum"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "05-21",
+   "y": 1799,
+   "c": "biology",
+   "k": "Born",
+   "h": "Mary Anning, the fossil hunter of Lyme Regis",
+   "s": "Mary Anning was born in Lyme Regis, on the Dorset coast of England. The crumbling cliffs there are full of fossils, and her family earned money by collecting and selling them. When she was about twelve, Mary and her brother found the first complete skeleton of an ichthyosaur, a dolphin-like marine reptile from the time of the dinosaurs. In 1823 she found the first complete plesiosaur, a long-necked sea reptile. Her discoveries helped convince scientists that species could become extinct, an important step towards the theory of evolution. Because she was a woman and from a poor family, she was not allowed to join the Geological Society, and she often received little credit.",
+   "f": "The tongue-twister ‘She sells seashells by the seashore’ is often said to have been inspired by Mary Anning.",
+   "u": "https://en.wikipedia.org/wiki/Mary_Anning",
+   "src": "Wikipedia: Mary Anning",
+   "co": [
+    [
+     "jc",
+     11,
+     "Evolution"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "05-22",
+   "y": 1783,
+   "c": "physics",
+   "k": "Born",
+   "h": "William Sturgeon, inventor of the electromagnet",
+   "s": "William Sturgeon was born in Whittington, Lancashire, England. He trained as a shoemaker and then served in the army, where he taught himself science. In 1825 he exhibited the first electromagnet: a horseshoe-shaped piece of iron with wire wrapped around it. When a current flowed through the wire, the iron became a strong magnet and could lift about nine pounds, around four kilograms; when the current was switched off, it let go. Electromagnets can be turned on and off and made stronger with more current or more turns of wire. In 1832 Sturgeon demonstrated an early electric motor using a commutator. Electromagnets are now used in scrapyard cranes, MRI scanners and doorbells.",
+   "f": "Putting an iron core inside a coil makes its magnetic field hundreds of times stronger.",
+   "u": "https://en.wikipedia.org/wiki/William_Sturgeon",
+   "src": "Wikipedia: William Sturgeon",
+   "co": [
+    [
+     "physics",
+     25,
+     "Magnets and Magnetic Fields"
+    ],
+    [
+     "physics",
+     26,
+     "Current in a Magnetic Field"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "05-23",
+   "y": 1707,
+   "c": "biology",
+   "k": "Born",
+   "n": "Sweden used its own calendar at the time, which recorded the date as 13 May; 23 May is the date on the modern calendar.",
+   "h": "Carl Linnaeus, who gave every living thing two names",
+   "s": "Carl Linnaeus was born in Råshult, in southern Sweden. He became a botanist and physician and set out to organise all the living things known to science. In 1735 he published the first edition of Systema Naturae, a system for classifying plants, animals and minerals. His most lasting contribution was binomial nomenclature: giving every species a two-part Latin name, made up of its genus and species, such as Bellis perennis for the daisy or Homo sapiens for humans. Before this, species often had long, inconsistent descriptive names. Scientists around the world still use his system, so that every species has one name recognised everywhere.",
+   "f": "Linnaeus named our own species Homo sapiens, meaning ‘wise human’.",
+   "u": "https://en.wikipedia.org/wiki/Carl_Linnaeus",
+   "src": "Wikipedia: Carl Linnaeus",
+   "co": [
+    [
+     "ag",
+     11,
+     "Plant Classification and Identification"
+    ],
+    [
+     "jc",
+     14,
+     "Ecology and habitat study"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "05-24",
+   "y": 1844,
+   "c": "tech",
+   "k": "First message",
+   "h": "‘What hath God wrought’: the telegraph line opens",
+   "s": "Samuel Morse sent the message ‘What hath God wrought’ along an experimental telegraph line between Washington and Baltimore, about 60 kilometres apart, officially opening the line. An electric telegraph sends messages as pulses of electric current along a wire. Turning the current on and off for short and long periods produces the dots and dashes of Morse code, which an operator at the other end can read. For the first time, messages could travel almost instantly over long distances instead of at the speed of a horse or a ship. Within a few decades telegraph wires crossed continents and oceans, including the transatlantic cable that came ashore on Valentia Island, County Kerry.",
+   "f": "The Morse code for SOS is three dots, three dashes, three dots: ··· ––– ···",
+   "u": "https://en.wikipedia.org/wiki/What_hath_God_wrought",
+   "src": "Wikipedia: What hath God wrought",
+   "co": [
+    [
+     "physics",
+     25,
+     "Magnets and Magnetic Fields"
+    ],
+    [
+     "jc",
+     34,
+     "Current electricity"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "05-25",
+   "y": 2008,
+   "c": "space",
+   "k": "Landed",
+   "h": "Phoenix lands near the north pole of Mars",
+   "s": "NASA’s Phoenix lander touched down in the far north of Mars, in a region called Vastitas Borealis. Unlike earlier landers, which bounced down inside airbags, Phoenix used rocket engines to slow down for a controlled landing on three legs. Its robotic arm dug into the soil and confirmed that water ice lies just below the surface. Phoenix also discovered a chemical called perchlorate in the soil, which affects whether microbes could live there, and its laser instrument detected snow falling from clouds high above. The mission lasted about five months, until the dark, cold Martian winter arrived and the lander’s solar panels could no longer power it.",
+   "f": "Mars has seasons, like Earth, because its axis is tilted by a similar angle: about 25 degrees.",
+   "u": "https://en.wikipedia.org/wiki/Phoenix_(spacecraft)",
+   "src": "Wikipedia: Phoenix (spacecraft)",
+   "co": [
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "05-26",
+   "y": 1927,
+   "c": "tech",
+   "ie": 1,
+   "k": "Production ended",
+   "n": "US production stopped on this day. The very last Model T was built at Ford’s factory in Cork in December 1927.",
+   "h": "The last Model T rolls off the line, with a Cork connection",
+   "s": "Production of the Ford Model T came to an end in the United States after about 19 years and around 15 million cars. The Model T was the car that brought motoring to ordinary families, mainly because of how it was built. In 1913 Henry Ford introduced the moving assembly line, where the car moved past workers, each doing one task. This cut the time needed to build a car from about twelve and a half hours to around an hour and a half, making cars far cheaper. Ford, whose father came from County Cork, opened a factory in Cork in 1917, and the very last Model T of all was built there in December 1927.",
+   "f": "The Cork plant began by making Fordson tractors, which were important for modernising Irish farms.",
+   "u": "https://en.wikipedia.org/wiki/Ford_Model_T",
+   "src": "Wikipedia: Ford Model T",
+   "co": [
+    [
+     "jc",
+     36,
+     "Technology and society"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "05-27",
+   "y": 1774,
+   "c": "environment",
+   "ie": 1,
+   "k": "Born",
+   "h": "Francis Beaufort and the scale that measures the wind",
+   "s": "Francis Beaufort was born in Navan, County Meath. He joined the Royal Navy as a boy and, as a young officer, developed a simple way of describing the strength of the wind by observing its effects. Rather than needing instruments, sailors could judge the wind force on a scale from 0, calm, to 12, hurricane, by looking at the sails and the state of the sea. Later versions describe effects on land too, such as smoke rising straight up at force 0 or whole trees in motion at force 7. Beaufort later served as Hydrographer of the Navy for over 25 years, overseeing the making of accurate sea charts. The Beaufort Sea in the Arctic is named after him.",
+   "f": "Met Éireann sea-area forecasts still describe wind using the Beaufort scale.",
+   "u": "https://en.wikipedia.org/wiki/Francis_Beaufort",
+   "src": "Wikipedia: Francis Beaufort",
+   "co": [
+    [
+     "jc",
+     29,
+     "Measurement in science"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "05-28",
+   "y": 1879,
+   "c": "environment",
+   "k": "Born",
+   "h": "Milutin Milanković and the rhythm of the ice ages",
+   "s": "Milutin Milanković was born in Dalj, then in Austria-Hungary and now in Croatia. He was an engineer and mathematician who set out to explain why the Earth has gone through repeated ice ages. He calculated how three slow changes in the Earth’s orbit and tilt affect the amount of sunlight reaching different parts of the planet: the shape of Earth’s orbit around the Sun, the angle of tilt of its axis, and the slow wobble of that axis. These cycles, lasting tens of thousands of years, change the strength of the seasons and can tip the climate into or out of an ice age. They are now called Milankovitch cycles and are a key part of climate science.",
+   "f": "Ireland was covered by ice sheets during the last ice age, which ended about 11,700 years ago, shaping many of its valleys and drumlins.",
+   "u": "https://en.wikipedia.org/wiki/Milutin_Milankovi%C4%87",
+   "src": "Wikipedia: Milutin Milanković",
+   "co": [
+    [
+     "jc",
+     39,
+     "The water cycle, carbon cycle and climate change"
+    ],
+    [
+     "jc",
+     38,
+     "The Earth, sun and moon"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "05-29",
+   "y": 1919,
+   "c": "physics",
+   "k": "Eclipse observed",
+   "n": "The photographs were taken on this day; the results were announced in London in November 1919.",
+   "h": "An eclipse proves Einstein right",
+   "s": "During a total eclipse of the Sun, two British teams photographed the stars around the darkened Sun: one led by Arthur Eddington on the island of Príncipe off West Africa, and another at Sobral in Brazil. Einstein’s general theory of relativity predicted that the Sun’s gravity would bend starlight passing close to it, by twice the amount expected from Newton’s physics. Normally those stars are hidden by the Sun’s glare, so an eclipse was the perfect opportunity. When the photographs were measured, the star positions had shifted by roughly the amount Einstein predicted. The results were announced in November 1919 and made Einstein world famous overnight.",
+   "f": "The same bending of light by gravity, called gravitational lensing, is now used to map dark matter in distant galaxies.",
+   "u": "https://en.wikipedia.org/wiki/Eddington_experiment",
+   "src": "Wikipedia: Eddington experiment",
+   "co": [
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "05-30",
+   "y": 1975,
+   "c": "space",
+   "k": "Founded",
+   "n": "The exact date comes from Wikipedia’s list for 30 May; the Read More article confirms the year.",
+   "h": "The European Space Agency is created",
+   "s": "European countries signed the convention creating the European Space Agency, ESA, bringing together two earlier organisations, one for space science and one for building rockets. By pooling money and expertise, European nations could carry out missions that none could afford alone. ESA went on to develop the Ariane rockets, launched from French Guiana, and missions such as Giotto to Halley’s Comet, the Huygens probe to Titan, the Rosetta comet mission and a share in the James Webb Space Telescope. Ireland became a full member, ratifying the convention in 1980, and Irish companies and universities now build parts for ESA missions, including the EIRSAT-1 satellite built at University College Dublin.",
+   "f": "ESA astronauts train at the European Astronaut Centre in Cologne, Germany.",
+   "u": "https://en.wikipedia.org/wiki/European_Space_Agency",
+   "src": "Wikipedia: European Space Agency; Wikipedia: May 30",
+   "co": [
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "05-31",
+   "y": 1912,
+   "c": "physics",
+   "k": "Born",
+   "h": "Chien-Shiung Wu, the First Lady of Physics",
+   "s": "Chien-Shiung Wu was born in Liuhe, near Shanghai in China. She moved to the United States to study physics and became one of the world’s leading experts on radioactive decay. In 1956, two theoretical physicists, Tsung-Dao Lee and Chen-Ning Yang, suggested that the laws of physics might not be perfectly symmetrical, like a mirror image, for a certain kind of nuclear process. Wu designed and carried out a difficult experiment using radioactive cobalt cooled almost to absolute zero, and showed they were right. It was a shock to physicists everywhere. Lee and Yang received the 1957 Nobel Prize in Physics, but Wu was not included, which many consider a serious omission.",
+   "f": "Wu’s nicknames included ‘the First Lady of Physics’ and ‘the Chinese Madame Curie’.",
+   "u": "https://en.wikipedia.org/wiki/Chien-Shiung_Wu",
+   "src": "Wikipedia: Chien-Shiung Wu",
+   "co": [
+    [
+     "physics",
+     29,
+     "The Atom, the Nucleus and Radioactivity"
+    ],
+    [
+     "physics",
+     31,
+     "Particle Physics"
+    ]
+   ],
+   "img": null
+  }
+ ]
+}
