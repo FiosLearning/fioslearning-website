@@ -32,3 +32,10 @@ lesson plans in Word + PDF; go straight through all 31 chapters, pushing each as
 3.4 Magnetic fields around permanent and temporary magnets · 3.5 The force experienced by a current-carrying conductor in a magnetic field ·
 3.6 Induced potential difference and the generator effect · 4.1 The electron · 4.2 Photoelectric emission and X-Ray production ·
 4.3 Early models of the atom · 4.4 Radioactivity · 4.5 Mass energy equivalence · 4.6 Harnessing energy from nuclear processes
+
+## Further flags found while building Chapters 14–31 (16 Dec 2026)
+- Ch 25: the FIOS notes give Oersted's discovery as 1819 on one slide and 1820 on another; the teaching slides give no date (note asks teacher to check).
+- Ch 31: the FIOS notes say the slides date antihydrogen at CERN as 1955; this looks wrong and is not used in the teaching slides (note asks teacher to check).
+- Ch 19: E = V ÷ d is marked "extra" in the FIOS notes; it appears only as an optional point.
+- Ch 24 and Ch 31: tagged "No 2025 sub-strand heading matches … check against your scheme". Experiment 19 keeps its exps.json outcome (3.3).
+- Expected-result graphs (Ch 22, 24, 29, 30) are labelled "Expected" or "Schematic"; the curve shapes follow the FIOS notes and exps.json, not measured data.
