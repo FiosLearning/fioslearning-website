@@ -616,8 +616,8 @@
       "short": "Consumer Science",
       "icon": "🛒",
       "colour": "#b35c00",
-      "status": "planned",
-      "blurb": "Do expensive paper towels really soak up more? Is bottled water better than tap? Students test advertising claims with fair tests and learn to spot misleading science.",
+      "status": "ready",
+      "blurb": "Do expensive paper towels really soak up more? Is bottled water better than tap? Every lesson, crews test a claim made by an invented product and give a verdict: backed by evidence, not proven, or misleading.",
       "big_idea": "Fair tests and honest statistics let consumers check claims for themselves.",
       "dimensions": [
         "Civic and Community Engagement: consumer rights and honest advertising",
@@ -628,64 +628,78 @@
         {
           "n": 1,
           "title": "Claims, Claims, Claims",
-          "summary": "Spot scientific-sounding claims in adverts."
+          "summary": "Identify scientific-sounding claims in adverts."
         },
         {
           "n": 2,
           "title": "Fair Tests",
-          "summary": "Design a fair test: which paper towel really soaks up most?"
+          "summary": "Identify independent, dependent and controlled variables."
         },
         {
           "n": 3,
           "title": "Bubbles and Suds",
-          "summary": "Test whether washing-up liquids live up to their claims."
+          "summary": "Explain how detergent molecules remove grease."
         },
         {
           "n": 4,
           "title": "Sun Cream and UV",
-          "summary": "Use UV beads to test sun cream and sunglasses."
+          "summary": "Describe what ultraviolet light is and why it can harm skin and eyes."
         },
         {
           "n": 5,
           "title": "Sugar Detectives",
-          "summary": "Read labels and measure the sugar in popular drinks."
+          "summary": "Read a nutrition label and find the sugar content."
         },
         {
           "n": 6,
           "title": "Bottled vs Tap",
-          "summary": "Test pH and hardness, and run a blind taste preference survey."
+          "summary": "Compare the pH and hardness of tap water and bottled waters."
         },
         {
           "n": 7,
           "title": "Energy and Sports Drinks",
-          "summary": "What's really in them, and what the claims mean."
+          "summary": "Read caffeine and sugar information on drink labels."
         },
         {
           "n": 8,
           "title": "Lies, Graphs and Statistics",
-          "summary": "Misleading graphs, small samples and cherry-picked data."
+          "summary": "Identify misleading graphs, including cut-off axes and scaled pictures."
         },
         {
           "n": 9,
           "title": "Consumer Rights and Careers",
-          "summary": "Your rights as a consumer in Ireland, and careers in testing and regulation."
+          "summary": "Describe the main consumer rights in Ireland."
         },
         {
           "n": 10,
           "title": "Ad Busters Report",
-          "summary": "Test a product claim and present your verdict."
+          "summary": "Choose a product claim and plan a fair test."
         }
       ],
       "equipment": [
-        "Several brands of paper towel, water, measuring cylinders",
-        "Several washing-up liquids",
-        "UV-sensitive beads, sun creams of different SPF, cling film",
-        "Sugar, teaspoons, kitchen scales, drink labels",
-        "pH paper, soap solution, bottled waters",
-        "Printed adverts and graphs",
-        "Note: blind taste tests only in line with school food policy"
+        "Paper towels: three brands",
+        "100 ml measuring cylinders, 10 ml measuring cylinders",
+        "Washing-up liquids: three brands",
+        "Boiling tubes with bungs, droppers",
+        "Ground black pepper, vegetable oil",
+        "UV-sensitive beads",
+        "Sun creams SPF 15, 30, 50 and a plain moisturiser",
+        "Acetate sheets or plastic wallets",
+        "Sunglasses (several, including cheap pairs)",
+        "UV torches",
+        "Granulated sugar, teaspoons, small clear bags",
+        "Electronic balances",
+        "Bottled waters (two or three still brands), distilled water",
+        "Universal indicator paper",
+        "Soap solution",
+        "Evaporating basins, hot plate",
+        "Conductivity testers (AA cells, holder, LED, probes, leads)",
+        "Sports drink and energy drink (to test, not drink)",
+        "Packs of pasta or rice with a stated net weight",
+        "Safety glasses"
       ],
-      "n": 8
+      "n": 8,
+      "folder": "consumer-science"
     },
     {
       "id": "weather",
