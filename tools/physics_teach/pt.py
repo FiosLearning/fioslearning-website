@@ -190,9 +190,9 @@ class Deck:
         for term, d in items:
             s.rect(sl, 0.6, y, 12.1, h, C["card"], C["line"], MSO_SHAPE.ROUNDED_RECTANGLE, 0.08)
             s.rect(sl, 0.6, y, 0.12, h, C["gold"])
-            sz = best([term], 3.0, h - 0.1, 22, 13, True)
+            sz = best([term], 3.0, h - 0.1, 26, 13, True)
             s.text(sl, 0.9, y + 0.05, 3.0, h - 0.1, term, sz, C["blue"], True, anchor=MSO_ANCHOR.MIDDLE)
-            sz = best([d], 8.4, h - 0.12, 22, 13)
+            sz = best([d], 8.4, h - 0.12, 26, 13)
             s.text(sl, 4.1, y + 0.06, 8.4, h - 0.12, d, sz, C["ink"], anchor=MSO_ANCHOR.MIDDLE)
             y += h + 0.15
 
@@ -240,23 +240,23 @@ class Deck:
 
     def lab(s, b):
         sl = s.new(b["t"], "Experiment", notes=b.get("note"))
-        s.rect(sl, 0.6, 1.95, 12.1, 0.8, C["goldsoft"], None, MSO_SHAPE.ROUNDED_RECTANGLE, 0.15)
-        s.fitted(sl, 0.85, 2.0, 11.6, 0.7, [(("Aim: ", True, C["navy"]), (b["aim"], False, C["ink"]))], 22, 14, anchor=MSO_ANCHOR.MIDDLE)
-        s.text(sl, 0.6, 2.95, 4.0, 0.4, "Apparatus", 20, C["blue"], True)
-        s.fitted(sl, 0.6, 3.4, 4.0, 3.45, b["apparatus"], 20, 12, bullets=True, gap=0.2)
+        s.rect(sl, 0.6, 1.95, 12.1, 0.95, C["goldsoft"], None, MSO_SHAPE.ROUNDED_RECTANGLE, 0.15)
+        s.fitted(sl, 0.85, 2.0, 11.6, 0.85, [(("Aim: ", True, C["navy"]), (b["aim"], False, C["ink"]))], 24, 14, anchor=MSO_ANCHOR.MIDDLE)
+        s.text(sl, 0.6, 3.1, 6.0, 0.45, "Apparatus", 22, C["blue"], True)
         if b.get("img"):
-            s.picture(sl, os.path.join(IMG, b["img"]), 4.85, 2.95, 7.85, 3.9)
+            s.fitted(sl, 0.6, 3.6, 5.2, 3.25, b["apparatus"], 24, 13, bullets=True, gap=0.2)
+            s.picture(sl, os.path.join(IMG, b["img"]), 6.0, 3.05, 6.7, 3.85)
         else:
-            s.text(sl, 4.85, 2.95, 7.8, 0.4, "Method", 20, C["blue"], True)
-            s.fitted(sl, 4.85, 3.4, 7.85, 3.45, ["%d. %s" % (i + 1, m) for i, m in enumerate(b["method"])], 20, 12, gap=0.25)
-        if b.get("img"):
-            sl2 = s.new(b["t"] + ": method", "Experiment", notes=b.get("note2"))
-            s.fitted(sl2, 0.6, 2.0, 12.1, 4.85, ["%d. %s" % (i + 1, m) for i, m in enumerate(b["method"])], 26, 14, gap=0.3)
+            half = (len(b["apparatus"]) + 1) // 2
+            s.fitted(sl, 0.6, 3.6, 5.9, 3.25, b["apparatus"][:half], 24, 13, bullets=True, gap=0.25)
+            if b["apparatus"][half:]: s.fitted(sl, 6.8, 3.6, 5.9, 3.25, b["apparatus"][half:], 24, 13, bullets=True, gap=0.25)
+        sl2 = s.new(b["t"] + ": method", "Experiment", notes=b.get("note2", "Model the set-up first; then groups work through the steps."))
+        s.fitted(sl2, 0.6, 2.0, 12.1, 4.85, ["%d. %s" % (i + 1, m) for i, m in enumerate(b["method"])], 28, 14, gap=0.3)
         sl3 = s.new(b["t"] + ": results and accuracy", "Experiment", notes=b.get("note3", "Students record results in their copies or lab book."))
-        s.text(sl3, 0.6, 2.0, 5.9, 0.4, "Results and calculation", 20, C["blue"], True)
-        s.fitted(sl3, 0.6, 2.45, 5.9, 4.4, b["results"], 22, 13, bullets=True, gap=0.3)
-        s.text(sl3, 6.8, 2.0, 5.9, 0.4, "Precautions and sources of error", 20, C["blue"], True)
-        s.fitted(sl3, 6.8, 2.45, 5.9, 4.4, b["precautions"] + (["Safety: " + b["safety"]] if b.get("safety") else []), 22, 13, bullets=True, gap=0.3)
+        s.text(sl3, 0.6, 2.0, 5.9, 0.45, "Results and calculation", 22, C["blue"], True)
+        s.fitted(sl3, 0.6, 2.5, 5.9, 4.35, b["results"], 26, 13, bullets=True, gap=0.3)
+        s.text(sl3, 6.8, 2.0, 5.9, 0.45, "Precautions and sources of error", 22, C["blue"], True)
+        s.fitted(sl3, 6.8, 2.5, 5.9, 4.35, b["precautions"] + (["Safety: " + b["safety"]] if b.get("safety") else []), 26, 13, bullets=True, gap=0.3)
 
     def task(s, b):
         sl = s.new(b["t"], b.get("kick", "Your turn"), notes=b.get("note"))
