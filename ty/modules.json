@@ -797,8 +797,8 @@
       "short": "Science Challenges",
       "icon": "🏆",
       "colour": "#2e7d32",
-      "status": "planned",
-      "blurb": "A new team challenge every week: egg drops, paper bridges, balloon cars, spaghetti towers and foil boats. Design, test, improve, and explain the science that won.",
+      "status": "ready",
+      "blurb": "A new team challenge every week: egg drops, paper bridges, balloon cars, paper towers, foil boats, helicopters, catapults, water filters and marble runs. Crews score points in the Challenge League and explain the science that won.",
       "big_idea": "Engineers design, test and improve; the science explains why the best designs win.",
       "dimensions": [
         "Personal Growth: teamwork and perseverance",
@@ -809,66 +809,77 @@
         {
           "n": 1,
           "title": "Egg Drop",
-          "summary": "Protect an egg from a big fall: forces and cushioning."
+          "summary": "Explain how increasing the stopping time reduces the force of an impact."
         },
         {
           "n": 2,
           "title": "Paper Bridge",
-          "summary": "Build the strongest bridge from paper: shapes and strength."
+          "summary": "Explain how shape affects the strength of a structure."
         },
         {
           "n": 3,
           "title": "Balloon Car",
-          "summary": "Build a car powered by a balloon: Newton's laws."
+          "summary": "Use Newton's third law to explain how a balloon car moves."
         },
         {
           "n": 4,
-          "title": "Tallest Tower",
-          "summary": "Spaghetti and marshmallow towers: stability and structures."
+          "title": "Paper Tower",
+          "summary": "Explain how base width and centre of mass affect stability."
         },
         {
           "n": 5,
           "title": "Foil Boats",
-          "summary": "How many coins can your boat hold? Floating and density."
+          "summary": "Explain floating using upthrust and Archimedes' principle."
         },
         {
           "n": 6,
           "title": "Paper Helicopters",
-          "summary": "Make the slowest fall, changing one variable at a time."
+          "summary": "Explain how air resistance slows a falling object."
         },
         {
           "n": 7,
           "title": "Catapult",
-          "summary": "Launch for distance and accuracy: energy and angles."
+          "summary": "Explain the energy transfers in a catapult."
         },
         {
           "n": 8,
           "title": "Clean Water Challenge",
-          "summary": "Build the best water filter from simple materials."
+          "summary": "Explain how filtration separates solids from liquids."
         },
         {
           "n": 9,
           "title": "Marble Run and Careers",
-          "summary": "Design a marble run that takes exactly 30 seconds; careers in engineering."
+          "summary": "Explain energy transfers in a marble run."
         },
         {
           "n": 10,
           "title": "Grand Final",
-          "summary": "Teams pick their best challenge to rerun, and present what they learned."
+          "summary": "Improve a design using evidence from earlier testing."
         }
       ],
       "equipment": [
-        "Eggs, straws, tape, paper, plastic bags",
-        "Paper, card, coins or small weights",
-        "Balloons, bottle caps, skewers, straws, card",
-        "Spaghetti, marshmallows",
-        "Kitchen foil, coins, a basin of water",
-        "Lolly sticks, elastic bands, plastic spoons, small soft balls",
-        "Sand, gravel, cotton wool, cut plastic bottles, muddy water",
-        "Card tubes, marbles, tape",
-        "Note: eye protection for catapults"
+        "Raw eggs",
+        "Straws (including some bendy straws and wide straws)",
+        "Masking tape",
+        "A4 paper",
+        "Plastic bags, elastic bands",
+        "Bin bags or a tarpaulin (egg drop)",
+        "Paper cups, coins or 10 g masses",
+        "Corrugated card, bottle caps, wooden skewers",
+        "Balloons",
+        "Tennis balls",
+        "Kitchen foil",
+        "Basins or trays",
+        "Paper clips",
+        "Lolly sticks, plastic spoons, pom-poms",
+        "Safety glasses",
+        "Large plastic bottles, gravel, coarse and fine sand, cotton wool, soil",
+        "Cardboard tubes, card, marbles",
+        "Stopwatches, tape measures, metre sticks",
+        "Electronic balance"
       ],
-      "n": 10
+      "n": 10,
+      "folder": "science-challenges"
     }
   ]
 }

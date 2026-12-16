@@ -177,7 +177,7 @@ function home(scroll){
   var ready=MODS.filter(function(m){return m.status==="ready"}).length;
   var h='<section class="hero"><div class="wrap"><div><span class="eyebrow">Free Transition Year Science</span><h1>Ten weeks. <em>Big ideas.</em> Real science.</h1>'+
    '<p>Ten mini modules for TY students that go way beyond the exam courses: brain games, CSI, sport, the impossible, space, escape rooms, extreme weather and more. Each module is ten one-hour lessons, and every lesson comes with a PowerPoint, a lesson plan, a worksheet and an activity.</p>'+
-   '<div class="facts"><div><b>'+MODS.length+'</b><span>modules planned</span></div><div><b>10</b><span>one-hour lessons each</span></div><div><b>4</b><span>resources per lesson</span></div><div><b>'+ready+'</b><span>ready to teach now</span></div></div>'+
+   '<div class="facts"><div><b>'+MODS.length+'</b><span>'+(ready===MODS.length?'modules':'modules planned')+'</span></div><div><b>10</b><span>one-hour lessons each</span></div><div><b>4</b><span>resources per lesson</span></div><div><b>'+ready+'</b><span>ready to teach now</span></div></div>'+
    '<div class="btns"><a class="btn p" href="#modules">Choose a module →</a><a class="btn g" href="#how">How it works</a></div></div>'+heroSvg()+'</div></section>';
   h+='<section class="sec wrap" id="modules"><h2>Modules</h2><p class="lead">Pick a module. Each one runs for about ten weeks with one lesson a week, and works as a TY elective on its own. '+readyText()+'</p><div class="mods">';
   MODS.forEach(function(m){
@@ -202,7 +202,7 @@ function home(scroll){
   if(scroll){var t=document.getElementById(scroll);if(t)t.scrollIntoView()}else window.scrollTo(0,0);
 }
 function readyText(){var r=MODS.filter(function(m){return m.status==="ready"}).map(function(m){return m.short});
-  if(!r.length)return "";var t=r.length>1?r.slice(0,-1).join(", ")+" and "+r[r.length-1]:r[0];return "Ready to teach now: "+esc(t)+". The rest are planned and on the way."}
+  if(!r.length)return "";if(r.length===MODS.length)return "All "+MODS.length+" modules are ready to teach.";var t=r.length>1?r.slice(0,-1).join(", ")+" and "+r[r.length-1]:r[0];return "Ready to teach now: "+esc(t)+". The rest are planned and on the way."}
 function bookletOf(m){var D=DATA[m.id]||{};return {file:D.booklet||"case-file.pdf",title:D.booklet_title||"Case File"}}
 function card(e,t,p){return '<div class="card"><div class="e" aria-hidden="true">'+e+'</div><h3>'+t+'</h3><p>'+p+'</p></div>'}
 
