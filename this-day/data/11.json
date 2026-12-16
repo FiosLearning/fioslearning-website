@@ -1,0 +1,661 @@
+{
+ "month": "11",
+ "updated": "2026-12-16",
+ "entries": [
+  {
+   "d": "11-01",
+   "y": 1857,
+   "c": "physics",
+   "ie": 1,
+   "k": "Born",
+   "h": "John Joly, the Offaly-born scientist of many talents",
+   "s": "John Joly was born in Bracknagh, in what is now County Offaly. He became Professor of Geology and Mineralogy at Trinity College Dublin. In 1899 he tried to estimate the age of the oceans from the amount of salt carried into them by rivers, getting about 80 to 100 million years. Later he realised that radioactivity could be used to date rocks, and his estimates for the age of the Earth grew much older. With Walter Stevenson he developed the ‘Dublin method’ of radiotherapy, placing radioactive material in hollow needles inserted into tumours. Joly also invented an early method of colour photography and instruments for measuring the specific heat capacity of gases.",
+   "f": "We now know the Earth is about 4.5 billion years old, measured using radioactive dating of rocks and meteorites.",
+   "u": "https://en.wikipedia.org/wiki/John_Joly",
+   "src": "Wikipedia: John Joly",
+   "co": [
+    [
+     "physics",
+     29,
+     "The Atom, the Nucleus and Radioactivity"
+    ],
+    [
+     "physics",
+     14,
+     "Heat Transfer and Temperature Change"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "11-02",
+   "y": 1815,
+   "c": "tech",
+   "ie": 1,
+   "k": "Born",
+   "h": "George Boole, Cork’s professor of logic",
+   "s": "George Boole was born in Lincoln, England, the son of a shoemaker. His family could not afford university, so he taught himself languages and advanced mathematics while working as a schoolteacher. His mathematical papers became so highly regarded that in 1849 he was appointed the first Professor of Mathematics at the new Queen’s College Cork, now University College Cork, despite having no degree. In Cork, in 1854, he published The Laws of Thought, which showed how logical reasoning could be written as algebra using just two values, true and false. Nearly a century later, engineers realised that Boolean algebra was exactly what was needed to design digital computer circuits.",
+   "f": "Every digital device uses Boolean logic gates, such as AND, OR and NOT, which work with just 1 and 0.",
+   "u": "https://mathshistory.st-andrews.ac.uk/Biographies/Boole/",
+   "src": "MacTutor History of Mathematics (University of St Andrews)",
+   "co": [
+    [
+     "jc",
+     35,
+     "Constructing electrical and electronic circuits"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "11-03",
+   "y": 1957,
+   "c": "space",
+   "k": "Launched",
+   "h": "Laika, the first animal to orbit the Earth",
+   "s": "Only a month after Sputnik 1, the Soviet Union launched Sputnik 2, carrying a small dog called Laika. She became the first animal to orbit the Earth. Scientists wanted to find out whether a living creature could survive launch and weightlessness, before sending people into space. Laika’s cabin had sensors that sent back her heartbeat and breathing. However, there was no way to bring the spacecraft back to Earth, so she was never expected to survive. For many years the Soviet authorities did not reveal exactly how she died. In 2002, a scientist involved in the mission revealed that she had died within hours, when the cabin overheated.",
+   "f": "Laika’s flight raised questions about animal welfare in research that are still debated today.",
+   "u": "https://en.wikipedia.org/wiki/Sputnik_2",
+   "src": "Wikipedia: Sputnik 2",
+   "co": [
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "11-04",
+   "y": 1884,
+   "c": "agri",
+   "ie": 1,
+   "k": "Born",
+   "h": "Harry Ferguson and the modern tractor",
+   "s": "Harry Ferguson was born at Growell, near Dromore in County Down. He was a gifted engineer: on the last day of 1909 he flew a monoplane he had built with his brother, becoming the first Irish person to build and fly his own aeroplane. His greatest achievement was in farming. Early tractors pulled ploughs on a chain, and they could flip over backwards if the plough hit an obstacle. Ferguson developed the three-point linkage, patented in 1925, which attached implements rigidly to the tractor so they worked as one unit, with automatic depth control. His light, affordable TE20 tractor, built from 1946, transformed farming in Ireland and around the world. His company later became Massey Ferguson.",
+   "f": "Almost every tractor in the world today uses a three-point linkage based on Ferguson’s system.",
+   "u": "https://en.wikipedia.org/wiki/Harry_Ferguson",
+   "src": "Wikipedia: Harry Ferguson",
+   "co": [
+    [
+     "ag",
+     8,
+     "Soil Management"
+    ],
+    [
+     "ag",
+     12,
+     "Principles of Crop Production and Management"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "11-05",
+   "y": 1892,
+   "c": "biology",
+   "k": "Born",
+   "h": "J. B. S. Haldane and the ‘primordial soup’",
+   "s": "J. B. S. Haldane was born in Oxford, England. His father was a physiologist, and from the age of eight Haldane helped with experiments, often using himself as the subject, for example by breathing air with high levels of carbon dioxide. He became one of the three main founders of population genetics, using mathematics to show how natural selection changes the frequency of genes in a population. In 1929 he wrote that the first life could have arisen in a ‘hot dilute soup’ of chemicals in the early oceans, an idea proposed independently by Alexander Oparin. In 1956 he moved to India, where he became a citizen and continued his research.",
+   "f": "A famous quip that the Creator must have ‘an inordinate fondness for beetles’ is often credited to Haldane, but it may never have been said.",
+   "u": "https://en.wikipedia.org/wiki/J._B._S._Haldane",
+   "src": "Wikipedia: J. B. S. Haldane",
+   "co": [
+    [
+     "jc",
+     10,
+     "Inheritance and variation"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "11-06",
+   "y": 1814,
+   "c": "physics",
+   "k": "Born",
+   "h": "Adolphe Sax, inventor of the saxophone",
+   "s": "Adolphe Sax was born in Dinant, in what is now Belgium. His father made musical instruments, and Adolphe learned the craft in his workshop. According to his first biographer, his childhood was full of accidents: he was said to have fallen down stairs, swallowed acid and survived a gunpowder explosion, although these stories may be exaggerated. He moved to Paris and, in the early 1840s, invented the saxophone, which he patented in 1846. It combines a single reed, like a clarinet, with a conical metal body. The sound is produced by the vibrating column of air inside, and pressing the keys changes the length of this column and so the pitch.",
+   "f": "A longer column of vibrating air produces a lower note, which is why the baritone saxophone is so much bigger than the soprano.",
+   "u": "https://en.wikipedia.org/wiki/Adolphe_Sax",
+   "src": "Wikipedia: Adolphe Sax",
+   "co": [
+    [
+     "physics",
+     16,
+     "Vibrations and Sound"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "11-07",
+   "y": 1867,
+   "c": "chemistry",
+   "k": "Born",
+   "h": "Marie Curie, pioneer of radioactivity",
+   "s": "Maria Skłodowska was born in Warsaw, then part of the Russian Empire. Women could not attend university there, so in 1891 she moved to Paris to study physics and mathematics. With her husband Pierre Curie, she investigated the mysterious rays given off by uranium, and in 1898 they discovered two new radioactive elements, polonium, named after her homeland Poland, and radium. She was the first woman to win a Nobel Prize, sharing the 1903 Physics prize, and in 1911 she won the Nobel Prize in Chemistry. She remains the only person to have won Nobel Prizes in two different sciences. During the First World War she organised mobile X-ray units.",
+   "f": "Curie died in 1934 of aplastic anaemia, probably caused by her many years of exposure to radiation.",
+   "u": "https://en.wikipedia.org/wiki/Marie_Curie",
+   "src": "Wikipedia: Marie Curie",
+   "co": [
+    [
+     "physics",
+     29,
+     "The Atom, the Nucleus and Radioactivity"
+    ],
+    [
+     "jc",
+     26,
+     "The Periodic Table and writing chemical formulas"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "11-08",
+   "y": 1895,
+   "c": "physics",
+   "k": "Discovered",
+   "h": "Wilhelm Röntgen discovers X-rays",
+   "s": "In his laboratory in Würzburg, Germany, Wilhelm Röntgen was experimenting with a cathode ray tube that he had covered in black cardboard. In the darkened room he noticed that a screen coated with a fluorescent chemical, a short distance away, was glowing. Some invisible rays from the tube were passing through the cardboard. He found that they could pass through paper, wood and flesh, but were stopped by bone and metal. A few weeks later he made an image of the bones in his wife’s hand. Because he did not know what the rays were, he called them X-rays, using the symbol for an unknown. Röntgen received the first Nobel Prize in Physics, in 1901.",
+   "f": "Röntgen refused to patent X-rays, because he wanted everyone to benefit from them.",
+   "u": "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen",
+   "src": "Wikipedia: Wilhelm Röntgen",
+   "co": [
+    [
+     "physics",
+     28,
+     "The Electron"
+    ],
+    [
+     "physics",
+     17,
+     "The Wave Nature of Light"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "11-09",
+   "y": 1914,
+   "c": "tech",
+   "k": "Born",
+   "h": "Hedy Lamarr, film star and inventor",
+   "s": "Hedwig Kiesler was born in Vienna, Austria. As Hedy Lamarr she became a famous Hollywood film actress, but she was also a keen inventor. During the Second World War, she and the composer George Antheil designed a way to guide torpedoes by radio that an enemy could not easily jam. Instead of using one radio frequency, the signal would hop rapidly between many frequencies in a pattern known only to the sender and receiver. Antheil had experience of synchronising mechanical pianos, which gave them the idea. They were granted a patent in 1942. Frequency hopping is one form of spread-spectrum technology, related to systems used in Bluetooth and Wi-Fi.",
+   "f": "Lamarr was inducted into the US National Inventors Hall of Fame in 2014, 14 years after her death.",
+   "u": "https://en.wikipedia.org/wiki/Hedy_Lamarr",
+   "src": "Wikipedia: Hedy Lamarr",
+   "co": [
+    [
+     "physics",
+     15,
+     "Waves and Wave Motion"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "11-10",
+   "y": 1970,
+   "c": "space",
+   "k": "Launched",
+   "n": "Luna 17 was launched on 10 November 1970 and landed on the Moon on 17 November 1970.",
+   "h": "Luna 17 carries the first rover to the Moon",
+   "s": "The Soviet Union launched Luna 17, carrying Lunokhod 1, the first robotic rover to explore the Moon. After landing a week later, the eight-wheeled vehicle drove down a ramp onto the lunar surface. It was driven remotely by a team on Earth, who had to cope with a delay of several seconds as radio signals travelled to the Moon and back. Solar panels in its lid charged the batteries during the lunar day, and a radioactive heater kept it warm through the freezing two-week lunar night. Designed to last three lunar days, it worked for eleven, driving over 10 kilometres, taking thousands of pictures and testing the soil.",
+   "f": "A laser reflector on Lunokhod 1 was located again in 2010 and is still used to measure the distance to the Moon.",
+   "u": "https://en.wikipedia.org/wiki/Lunokhod_1",
+   "src": "Wikipedia: Lunokhod 1",
+   "co": [
+    [
+     "jc",
+     38,
+     "The Earth, sun and moon"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "11-11",
+   "y": 1930,
+   "c": "chemistry",
+   "k": "Born",
+   "h": "Mildred Dresselhaus, the ‘Queen of Carbon’",
+   "s": "Mildred Dresselhaus was born in Brooklyn, New York. She became a physicist and engineer at the Massachusetts Institute of Technology, where in 1985 she became the first woman to be named an Institute Professor, its highest rank. She spent her career studying carbon in its different forms, including graphite, carbon nanotubes and other carbon nanomaterials. Her research showed how the arrangement of carbon atoms gives these materials remarkable electrical and thermal properties, and it helped prepare the way for the discovery of graphene, which won a Nobel Prize in 2010. She became known as the ‘Queen of Carbon’. She also worked hard to encourage girls and women into science and engineering.",
+   "f": "Diamond and graphite are both pure carbon: the difference in their properties comes from how the atoms are bonded.",
+   "u": "https://en.wikipedia.org/wiki/Mildred_Dresselhaus",
+   "src": "Wikipedia: Mildred Dresselhaus",
+   "co": [
+    [
+     "jc",
+     16,
+     "Materials"
+    ],
+    [
+     "jc",
+     26,
+     "The Periodic Table and writing chemical formulas"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "11-12",
+   "y": 2014,
+   "c": "space",
+   "k": "Landed",
+   "h": "Philae lands on a comet",
+   "s": "After a journey of more than ten years on board the European Space Agency’s Rosetta spacecraft, the small lander Philae was released and touched down on comet 67P/Churyumov–Gerasimenko. It was the first ever landing on a comet. But its harpoons, designed to anchor it to the surface, did not fire. In the comet’s extremely weak gravity, Philae bounced, rising about a kilometre, before finally coming to rest in the shadow of a cliff. With little sunlight reaching its solar panels, it worked on its battery for around two and a half days and sent back data before falling silent. Rosetta finally photographed it, wedged in a crevice, in 2016.",
+   "f": "Comets are made of ice, dust and rock left over from the formation of the Solar System.",
+   "u": "https://en.wikipedia.org/wiki/Philae_(spacecraft)",
+   "src": "Wikipedia: Philae (spacecraft)",
+   "co": [
+    [
+     "physics",
+     9,
+     "Density, Pressure and Gravity"
+    ],
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "11-13",
+   "y": 1985,
+   "c": "environment",
+   "k": "Disaster",
+   "h": "The Armero tragedy: when warnings were not acted on",
+   "s": "The volcano Nevado del Ruiz in Colombia erupted after decades of quiet. Hot material from the eruption melted part of the ice and snow on its summit, and the meltwater mixed with rock and ash to form lahars, fast-moving rivers of mud. Hours later they swept into the town of Armero killing over 20,000 of its 29,000 people. Scientists had warned weeks earlier that the area was in danger and had prepared a hazard map, but it was poorly distributed and the town was not evacuated in time. The disaster changed how scientists and governments communicate about volcanic hazards around the world.",
+   "f": "Modern volcano monitoring uses seismometers, gas measurements and satellites to give earlier warnings.",
+   "u": "https://en.wikipedia.org/wiki/Armero_tragedy",
+   "src": "Wikipedia: Armero tragedy",
+   "co": [
+    [
+     "jc",
+     28,
+     "Sustainability"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "11-14",
+   "y": 1891,
+   "c": "medicine",
+   "k": "Born",
+   "h": "Frederick Banting and the discovery of insulin",
+   "s": "Frederick Banting was born in Alliston, Ontario, Canada. He served as a doctor in the Canadian Army Medical Corps during the First World War, and was wounded and decorated for bravery. Back in Canada he became interested in diabetes, a disease in which the body cannot control the level of sugar in the blood, and which was then usually fatal. Working at the University of Toronto with a medical student, Charles Best, he extracted a hormone from the pancreas that controls blood sugar: insulin. Insulin injections turned diabetes into a disease that people could live with. Banting and J. J. R. Macleod shared the 1923 Nobel Prize in Physiology or Medicine.",
+   "f": "14 November, Banting’s birthday, is now World Diabetes Day.",
+   "u": "https://www.nobelprize.org/prizes/medicine/1923/banting/biographical/",
+   "src": "The Nobel Prize (nobelprize.org)",
+   "co": [
+    [
+     "jc",
+     12,
+     "Human health"
+    ],
+    [
+     "jc",
+     4,
+     "The digestive system and nutrition"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "11-15",
+   "y": 1738,
+   "c": "space",
+   "k": "Born",
+   "h": "William Herschel: musician, astronomer and discoverer of infrared",
+   "s": "William Herschel was born in Hanover, Germany, and moved to England as a young man, where he worked as a musician, organist and composer in Bath. In his spare time he built his own telescopes, grinding hundreds of mirrors, helped by his sister Caroline, who became an astronomer in her own right. On 13 March 1781 he spotted an object that turned out to be a new planet, Uranus, the first planet discovered since ancient times. In 1800 he passed sunlight through a prism and placed thermometers beyond the red end of the spectrum. They still warmed up, revealing invisible radiation that we now call infrared.",
+   "f": "Infrared radiation is used in TV remote controls, thermal imaging cameras and the James Webb Space Telescope.",
+   "u": "https://en.wikipedia.org/wiki/William_Herschel",
+   "src": "Wikipedia: William Herschel",
+   "co": [
+    [
+     "physics",
+     17,
+     "The Wave Nature of Light"
+    ],
+    [
+     "physics",
+     14,
+     "Heat Transfer and Temperature Change"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "11-16",
+   "y": 1904,
+   "c": "tech",
+   "k": "Patented",
+   "h": "John Ambrose Fleming patents the first electronic valve",
+   "s": "The English engineer John Ambrose Fleming was granted a patent for what he called an oscillation valve. Inside a glass bulb with the air removed, there was a heated filament and a metal plate. Because electrons boil off the hot filament but not the cold plate, current could flow through the valve in only one direction. This was the first diode, and the first electronic component of its kind. Fleming had worked with Guglielmo Marconi and designed the transmitter used in the first transatlantic radio signal in 1901. Valves, also called vacuum tubes, were used in radios, televisions, radar and early computers for decades, until transistors replaced them.",
+   "f": "Fleming is also remembered for his left-hand and right-hand rules for working out directions in electromagnetism.",
+   "u": "https://en.wikipedia.org/wiki/John_Ambrose_Fleming",
+   "src": "Wikipedia: John Ambrose Fleming",
+   "co": [
+    [
+     "physics",
+     24,
+     "Semiconductors"
+    ],
+    [
+     "physics",
+     28,
+     "The Electron"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "11-17",
+   "y": 1749,
+   "c": "agri",
+   "k": "Born",
+   "h": "Nicolas Appert, inventor of canning",
+   "s": "Nicolas Appert was born in Châlons, France. He worked as a confectioner and chef in Paris. At the time, armies and navies struggled to keep food from rotting on long journeys, and the French army offered a prize for a better method. Appert found that if food was sealed in airtight glass jars and then heated in boiling water, it would keep for months. In 1810 the French government awarded him 12,000 francs on condition that he publish his method, which he did that year. Appert did not know why it worked. Decades later, Louis Pasteur showed that heat kills the microorganisms that make food go bad.",
+   "f": "Canning, pasteurisation and refrigeration all preserve food by killing microorganisms or slowing their growth.",
+   "u": "https://en.wikipedia.org/wiki/Nicolas_Appert",
+   "src": "Wikipedia: Nicolas Appert",
+   "co": [
+    [
+     "jc",
+     13,
+     "Microorganisms - viruses, bacteria and fungi"
+    ],
+    [
+     "ag",
+     26,
+     "Milk Composition, Milk Production and the Dairy Industry"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "11-18",
+   "y": 1787,
+   "c": "tech",
+   "k": "Born",
+   "h": "Louis Daguerre and the first practical photographs",
+   "s": "Louis Daguerre was born in Cormeilles-en-Parisis, France. He was a theatre designer and painter who created huge illusions called dioramas. In 1829 he formed a partnership with Nicéphore Niépce, who had made the earliest surviving photograph. After Niépce died, Daguerre continued, and developed the daguerreotype. A silver-plated copper sheet was exposed to iodine vapour to make it sensitive to light, exposed in a camera, and then developed using mercury vapour. The images were extraordinarily sharp. The process was announced in 1839, and later that year the French government presented it as a gift, free to the world. Photography spread rapidly across Europe and America.",
+   "f": "Light-sensitive silver compounds were the basis of film photography until digital cameras took over.",
+   "u": "https://en.wikipedia.org/wiki/Louis_Daguerre",
+   "src": "Wikipedia: Louis Daguerre",
+   "co": [
+    [
+     "physics",
+     4,
+     "Lenses"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "11-19",
+   "y": 2002,
+   "c": "environment",
+   "k": "Sank",
+   "h": "The Prestige oil spill",
+   "s": "The oil tanker Prestige, carrying 77,000 tonnes of heavy fuel oil, split in two and sank in the Atlantic Ocean about 250 kilometres off the coast of Spain. It had been damaged in a storm days earlier and was towed out to sea rather than into a port. Tens of thousands of tonnes of oil leaked out, polluting around 2,300 kilometres of coastline in Spain, France and Portugal, especially the Costa da Morte in Galicia. Fishing was halted, and seabirds and other wildlife were killed. Thousands of volunteers helped clean the beaches. The disaster led to tighter European rules on old, single-hulled oil tankers.",
+   "f": "Oil floats on water because it is less dense, which is why spills spread across the surface and coat seabirds.",
+   "u": "https://en.wikipedia.org/wiki/Prestige_oil_spill",
+   "src": "Wikipedia: Prestige oil spill",
+   "co": [
+    [
+     "jc",
+     30,
+     "Density"
+    ],
+    [
+     "jc",
+     15,
+     "Conservation of ecological biodiversity"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "11-20",
+   "y": 1889,
+   "c": "space",
+   "k": "Born",
+   "h": "Edwin Hubble and the universe beyond our galaxy",
+   "s": "Edwin Hubble was born in Marshfield, Missouri. He studied law at Oxford as a Rhodes Scholar, but turned to astronomy. In the early 1920s many astronomers thought the Milky Way was the whole universe. Using the large telescope at Mount Wilson in California, Hubble found Cepheid variable stars in the Andromeda Nebula. Because the brightness of these stars reveals their distance, he showed that Andromeda was far outside the Milky Way, a separate galaxy. In 1929 he showed that more distant galaxies are moving away faster, evidence that the universe is expanding, an idea Georges Lemaître had proposed earlier. The Hubble Space Telescope is named after him.",
+   "f": "Astronomers now estimate there are hundreds of billions of galaxies in the observable universe.",
+   "u": "https://en.wikipedia.org/wiki/Edwin_Hubble",
+   "src": "Wikipedia: Edwin Hubble",
+   "co": [
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "11-21",
+   "y": 1783,
+   "c": "tech",
+   "k": "Flight",
+   "h": "The first free flight by people in a balloon",
+   "s": "From the garden of the Château de la Muette, on the edge of Paris, Jean-François Pilâtre de Rozier and the Marquis d’Arlandes took off in a hot-air balloon built by the Montgolfier brothers, who were paper makers. It was the first time people had flown freely, without being tied to the ground. They kept the fire burning to heat the air, and flew for about 25 minutes, travelling around 9 kilometres across Paris before landing safely. Two months earlier, a sheep, a duck and a cockerel had flown in a Montgolfier balloon at Versailles. A hot-air balloon rises because the heated air inside is less dense than the colder air around it.",
+   "f": "Pilâtre de Rozier also became the first person killed in an air accident, trying to cross the English Channel in 1785.",
+   "u": "https://en.wikipedia.org/wiki/Montgolfier_brothers",
+   "src": "Wikipedia: Montgolfier brothers; Wikipedia: Jean-François Pilâtre de Rozier",
+   "co": [
+    [
+     "jc",
+     30,
+     "Density"
+    ],
+    [
+     "physics",
+     9,
+     "Density, Pressure and Gravity"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "11-22",
+   "y": 1917,
+   "c": "biology",
+   "k": "Born",
+   "h": "Andrew Huxley and how nerves send messages",
+   "s": "Andrew Huxley was born in Hampstead, London. With Alan Hodgkin, he studied how electrical messages travel along nerves. They used the giant nerve fibre of the squid, which is wide enough to insert a fine electrode inside it. In 1939 they first recorded the electrical changes inside a nerve fibre as a nerve impulse passed. After the Second World War they carried out careful measurements and, in 1952, published a mathematical model explaining how the flow of sodium and potassium ions in and out of the nerve cell produces and carries the impulse. Hodgkin, Huxley and John Eccles shared the 1963 Nobel Prize in Physiology or Medicine.",
+   "f": "Nerve impulses can travel at over 100 metres per second along some nerve fibres.",
+   "u": "https://en.wikipedia.org/wiki/Andrew_Huxley",
+   "src": "Wikipedia: Andrew Huxley",
+   "co": [],
+   "img": null
+  },
+  {
+   "d": "11-23",
+   "y": 1887,
+   "c": "chemistry",
+   "k": "Born",
+   "h": "Henry Moseley puts the periodic table in order",
+   "s": "Henry Moseley was born in Weymouth, England. In 1913, working with X-rays, he found that each element gives off X-rays of a particular wavelength, and that these changed in a regular way from one element to the next. This revealed that the atomic number of an element is not just its position in the table but a real physical quantity, which we now know is the number of protons in the nucleus. Ordering the elements by atomic number fixed some puzzles in the periodic table and showed where elements were still missing, including those later found as technetium, promethium, hafnium and rhenium. Moseley was killed at Gallipoli in 1915, aged 27.",
+   "f": "Mendeleev ordered elements mainly by atomic mass; Moseley showed that atomic number is the true basis of the periodic table.",
+   "u": "https://en.wikipedia.org/wiki/Henry_Moseley",
+   "src": "Wikipedia: Henry Moseley",
+   "co": [
+    [
+     "jc",
+     26,
+     "The Periodic Table and writing chemical formulas"
+    ],
+    [
+     "jc",
+     25,
+     "Structure of the atom"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "11-24",
+   "y": 1859,
+   "c": "biology",
+   "k": "Published",
+   "h": "Darwin publishes On the Origin of Species",
+   "s": "Charles Darwin’s book On the Origin of Species was published in London by John Murray. Darwin argued that living things vary, that more are born than can survive, and that those with helpful variations are more likely to survive and reproduce, passing those features on. Over many generations, this natural selection changes species and gives rise to new ones, all descended from common ancestors. Darwin had developed the idea over twenty years, partly from observations on the voyage of HMS Beagle. He published after Alfred Russel Wallace independently reached the same idea; papers by both men had been read together in 1858. The first printing quickly sold out.",
+   "f": "The word ‘evolution’ did not appear in the first edition; Darwin first used it in the sixth edition.",
+   "u": "https://en.wikipedia.org/wiki/On_the_Origin_of_Species",
+   "src": "Wikipedia: On the Origin of Species",
+   "co": [
+    [
+     "jc",
+     11,
+     "Evolution"
+    ],
+    [
+     "jc",
+     10,
+     "Inheritance and variation"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "11-25",
+   "y": 1915,
+   "c": "physics",
+   "k": "Presented",
+   "n": "Einstein presented his final field equations to the Prussian Academy of Sciences in Berlin on this date in 1915; the paper appeared in the Academy’s proceedings under the same date.",
+   "h": "Einstein completes the general theory of relativity",
+   "s": "In Berlin, Albert Einstein presented the final form of the field equations of his general theory of relativity to the Prussian Academy of Sciences. Newton had described gravity as a force between masses. Einstein’s theory instead describes gravity as a curving of space and time caused by mass and energy: objects move along the straightest possible paths through this curved spacetime. The theory explained a small puzzle in the orbit of Mercury and predicted that light would bend as it passed the Sun, which was confirmed during a solar eclipse in 1919. General relativity also predicted black holes and gravitational waves, both later confirmed by observation.",
+   "f": "Satellite navigation systems must correct for relativity, or the positions they give would drift by kilometres each day.",
+   "u": "https://en.wikipedia.org/wiki/Einstein_field_equations",
+   "src": "Wikipedia: Einstein field equations",
+   "co": [
+    [
+     "physics",
+     9,
+     "Density, Pressure and Gravity"
+    ],
+    [
+     "jc",
+     32,
+     "Forces"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "11-26",
+   "y": 2004,
+   "c": "environment",
+   "k": "Died",
+   "h": "The last known poʻouli dies",
+   "s": "In a conservation centre on the island of Maui, in Hawaii, a male poʻouli died. He was the last of his species known to exist. The poʻouli, a small brown and black honeycreeper, had only been discovered in 1973, living in the rainforest on the slopes of the Haleakalā volcano, where it fed on snails and insects. Its decline was caused by loss of habitat, diseases such as avian malaria spread by introduced mosquitoes, and predators brought to the islands by people, including rats, cats and mongooses. Searches found no others, and in 2021 the United States officially declared the poʻouli extinct. Hawaii has lost many of its native bird species.",
+   "f": "Island species are especially vulnerable to extinction because they evolved without many of the predators and diseases that people introduce.",
+   "u": "https://en.wikipedia.org/wiki/Po%CA%BBouli",
+   "src": "Wikipedia: Poʻouli",
+   "co": [
+    [
+     "jc",
+     15,
+     "Conservation of ecological biodiversity"
+    ],
+    [
+     "jc",
+     14,
+     "Ecology and habitat study"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "11-27",
+   "y": 1701,
+   "c": "physics",
+   "k": "Born",
+   "h": "Anders Celsius and his upside-down temperature scale",
+   "s": "Anders Celsius was born in Uppsala, Sweden, and became professor of astronomy at Uppsala University. He took part in an expedition to Lapland in 1736 that measured the shape of the Earth and supported Isaac Newton’s idea that it is flattened at the poles. He was also the first to suggest a link between the northern lights and changes in the Earth’s magnetic field. In 1742 he proposed a temperature scale with 100 degrees between the freezing and boiling points of water. Surprisingly, he set the boiling point at 0 and the freezing point at 100. After his death the scale was turned the right way up, and it now bears his name.",
+   "f": "The scale was reversed in 1745, the year after Celsius died, by the botanist Carl Linnaeus.",
+   "u": "https://en.wikipedia.org/wiki/Anders_Celsius",
+   "src": "Wikipedia: Anders Celsius",
+   "co": [
+    [
+     "physics",
+     13,
+     "Temperature and Thermometers"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "11-28",
+   "y": 1967,
+   "c": "space",
+   "ie": 1,
+   "k": "Discovered",
+   "h": "Jocelyn Bell Burnell discovers the first pulsar",
+   "s": "At a radio observatory in Cambridge, Jocelyn Bell, a PhD student from Lurgan, County Armagh, was examining kilometres of paper chart from a radio telescope she had helped build. She noticed an unusual signal: a series of pulses arriving with extraordinary regularity, about once every 1.3 seconds. The pulses were so regular that the team jokingly called the source LGM-1, for ‘little green men’. But she soon found a similar signal in another part of the sky, ruling out aliens. The source was a pulsar, a rapidly spinning neutron star. When the 1974 Nobel Prize was awarded for this work to her supervisor and another astronomer, many felt she should have shared it.",
+   "f": "In 2018 Bell Burnell won a major science prize and donated the entire £2.3 million to help students from under-represented groups study physics.",
+   "u": "https://en.wikipedia.org/wiki/PSR_B1919%2B21",
+   "src": "Wikipedia: PSR B1919+21; Wikipedia: Jocelyn Bell Burnell",
+   "co": [
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "11-29",
+   "y": 1803,
+   "c": "physics",
+   "k": "Born",
+   "h": "Christian Doppler and the changing pitch of a siren",
+   "s": "Christian Doppler was born in Salzburg, in what is now Austria, the son of a stonemason. He became a mathematician and physicist. In 1842, in a paper about the coloured light of double stars, he proposed that the frequency of a wave depends on the motion of the source and the observer. When a source moves towards you, the waves are squashed together and the frequency rises; when it moves away, they are stretched and the frequency falls. His idea about star colours was wrong, but the principle was correct, and it is now called the Doppler effect. You hear it when the pitch of a siren drops as an ambulance passes.",
+   "f": "Doppler radar measures the speed of cars, and ultrasound uses the Doppler effect to measure blood flow.",
+   "u": "https://en.wikipedia.org/wiki/Christian_Doppler",
+   "src": "Wikipedia: Christian Doppler",
+   "co": [
+    [
+     "physics",
+     15,
+     "Waves and Wave Motion"
+    ],
+    [
+     "physics",
+     16,
+     "Vibrations and Sound"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "11-30",
+   "y": 1803,
+   "c": "medicine",
+   "k": "Set sail",
+   "h": "The Balmis Expedition carries smallpox vaccine around the world",
+   "s": "A ship called the María Pita left A Coruña, in Spain, on a remarkable medical mission led by the physician Francisco Javier de Balmis. Its aim was to carry Edward Jenner’s new smallpox vaccine to Spain’s colonies in the Americas and Asia. There was no refrigeration, and the vaccine would not survive a long voyage. So 22 orphan boys were brought along. Two at a time were infected with mild cowpox, and when their sores developed, material from them was used to infect the next two, keeping the vaccine alive. Isabel Zendal, the director of the boys’ orphanage, cared for them. The expedition vaccinated people as far away as the Philippines and China.",
+   "f": "Jenner wrote that he did not think history could furnish an example of philanthropy so noble and so extensive.",
+   "u": "https://en.wikipedia.org/wiki/Balmis_Expedition",
+   "src": "Wikipedia: Balmis Expedition",
+   "co": [
+    [
+     "jc",
+     12,
+     "Human health"
+    ]
+   ],
+   "img": null
+  }
+ ]
+}
