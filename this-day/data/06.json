@@ -1,0 +1,647 @@
+{
+ "month": "06",
+ "updated": "2026-12-16",
+ "entries": [
+  {
+   "d": "06-01",
+   "y": 1907,
+   "c": "tech",
+   "k": "Born",
+   "h": "Frank Whittle and the jet engine",
+   "s": "Frank Whittle was born in Coventry, England. As a young Royal Air Force cadet, he realised that propeller aircraft could never fly very high and fast, because propellers need thick air to push against. In 1930 he patented a different kind of engine: the turbojet. It sucks in air, compresses it, mixes it with fuel and burns it, and the hot gases rush out of the back at high speed, pushing the aircraft forwards by Newton’s third law. On the way out, the gases also spin a turbine that drives the compressor. Britain’s first jet aircraft, the Gloster E.28/39, flew on 15 May 1941. Hans von Ohain developed a jet engine independently in Germany at about the same time.",
+   "f": "Whittle and von Ohain later met and became friends, and in 1991 they shared a major engineering prize for the jet engine.",
+   "u": "https://en.wikipedia.org/wiki/Frank_Whittle",
+   "src": "Wikipedia: Frank Whittle",
+   "co": [
+    [
+     "physics",
+     8,
+     "Force, Mass and Momentum"
+    ],
+    [
+     "jc",
+     32,
+     "Forces"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "06-02",
+   "y": 1922,
+   "c": "environment",
+   "k": "Born",
+   "n": "Some lists give 1921; the Read More article gives 1922.",
+   "h": "Clair Patterson: the age of the Earth and the danger of lead",
+   "s": "Clair Cameron Patterson was born in Mitchellville, Iowa. As a geochemist, he set out to measure the age of the Earth using lead produced by the slow radioactive decay of uranium. Using lead from the Canyon Diablo meteorite, he calculated in 1956 that the Earth is about 4.55 billion years old, a figure still accepted today. To make his measurements, he had to build ultra-clean laboratories, because lead contamination was everywhere. This led him to a shocking discovery: lead from car exhaust, released by leaded petrol, had polluted the whole environment and was building up in people’s blood. He campaigned for years against powerful industries until leaded petrol was banned.",
+   "f": "Lead can damage the developing brain, which is why it was also removed from paint and water pipes.",
+   "u": "https://en.wikipedia.org/wiki/Clair_Cameron_Patterson",
+   "src": "Wikipedia: Clair Cameron Patterson",
+   "co": [
+    [
+     "physics",
+     29,
+     "The Atom, the Nucleus and Radioactivity"
+    ],
+    [
+     "jc",
+     28,
+     "Sustainability and chemistry"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "06-03",
+   "y": 1810,
+   "c": "environment",
+   "ie": 1,
+   "k": "Born",
+   "h": "Robert Mallet, the Dublin engineer who named seismology",
+   "s": "Robert Mallet was born in Dublin. He trained as an engineer and worked on bridges, railways and buildings, but he is best remembered as one of the founders of the science of earthquakes. He is credited with inventing the word ‘seismology’. Between 1852 and 1858 he carried out experiments in which he set off explosions and timed how long the vibrations took to travel through sand and solid rock, one of the first attempts to measure the speed of seismic waves. After a terrible earthquake struck the Naples region of Italy in December 1857, he travelled there to study the damage and worked out where the earthquake had come from. He is sometimes called the father of seismology.",
+   "f": "Mallet is also credited with coining the word ‘epicentre’, the point on the surface directly above where an earthquake starts.",
+   "u": "https://en.wikipedia.org/wiki/Robert_Mallet",
+   "src": "Wikipedia: Robert Mallet",
+   "co": [
+    [
+     "physics",
+     15,
+     "Waves and Wave Motion"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "06-04",
+   "y": 1783,
+   "c": "tech",
+   "k": "Demonstrated",
+   "h": "The Montgolfier brothers launch a hot-air balloon",
+   "s": "In the market square of Annonay in southern France, the paper manufacturers Joseph-Michel and Jacques-Étienne Montgolfier demonstrated a large balloon made of fabric and paper in front of local dignitaries. They filled it with hot air from a fire, and it rose to an estimated height of 1,600 to 2,000 metres, flying for about ten minutes and travelling about two kilometres. Hot air rises because it is less dense than the cooler air around it: when air is heated, its particles move faster and spread out. Later that year the brothers sent a sheep, a duck and a cockerel aloft, and then the first humans flew in one of their balloons.",
+   "f": "A hot-air balloon is steered up and down by heating or cooling the air inside, but sideways it simply drifts with the wind.",
+   "u": "https://en.wikipedia.org/wiki/Montgolfier_brothers",
+   "src": "Wikipedia: Montgolfier brothers",
+   "co": [
+    [
+     "jc",
+     30,
+     "Density"
+    ],
+    [
+     "physics",
+     14,
+     "Heat Transfer and Temperature Change"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "06-05",
+   "y": 1981,
+   "c": "medicine",
+   "k": "First report",
+   "h": "The first medical report of AIDS",
+   "s": "A short report from the US Centers for Disease Control described five cases of a rare kind of pneumonia, caused by a fungus called Pneumocystis, in previously healthy people whose immune systems had stopped working properly. It was the first published medical report of what became known as AIDS, acquired immune deficiency syndrome. In 1983 scientists identified the cause: a virus, later named HIV, that attacks key cells of the immune system. Over the following decades HIV infected tens of millions of people worldwide. Scientific research has since transformed the outlook: modern antiretroviral medicines allow people with HIV to live long, healthy lives and stop the virus from being passed on.",
+   "f": "With effective treatment, the amount of HIV in the blood can fall so low that it cannot be detected or transmitted.",
+   "u": "https://en.wikipedia.org/wiki/HIV/AIDS",
+   "src": "Wikipedia: HIV/AIDS",
+   "co": [
+    [
+     "jc",
+     12,
+     "Human health"
+    ],
+    [
+     "jc",
+     13,
+     "Microorganisms"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "06-06",
+   "y": 1822,
+   "c": "biology",
+   "k": "Event",
+   "h": "A gunshot wound opens a window into digestion",
+   "s": "On Mackinac Island in Michigan, a young fur trader named Alexis St Martin was accidentally shot in the stomach at close range. Army surgeon William Beaumont treated him and saved his life, but the wound never fully closed, leaving a permanent opening into his stomach called a fistula. Beaumont realised this gave him a unique chance to study digestion. He tied pieces of food to a string, lowered them into the stomach and pulled them out every few hours to see what had happened. He also collected gastric juice and showed that it could digest food in a cup, outside the body. His 1833 book showed that digestion is largely a chemical process.",
+   "f": "Your stomach produces hydrochloric acid strong enough to dissolve some metals, but a layer of mucus protects the stomach lining.",
+   "u": "https://en.wikipedia.org/wiki/William_Beaumont",
+   "src": "Wikipedia: William Beaumont",
+   "co": [
+    [
+     "jc",
+     4,
+     "The digestive system"
+    ],
+    [
+     "ag",
+     21,
+     "Animal Nutrition"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "06-07",
+   "y": 1909,
+   "c": "medicine",
+   "k": "Born",
+   "h": "Virginia Apgar and the first test of every newborn",
+   "s": "Virginia Apgar was born in Westfield, New Jersey. She became a doctor specialising in anaesthesia during childbirth. In 1952 she devised a quick, simple way to check the health of a newborn baby. Doctors and midwives score five signs from 0 to 2: heart rate, breathing, skin colour, muscle tone and reflexes. The total, out of 10, is worked out at one minute after birth and again at five minutes. A low score tells staff at once that a baby needs help. The Apgar score is still used for babies born all around the world, so almost everyone reading this was given an Apgar score within minutes of being born.",
+   "f": "The letters of APGAR are now often used as a memory aid: Appearance, Pulse, Grimace, Activity and Respiration.",
+   "u": "https://en.wikipedia.org/wiki/Virginia_Apgar",
+   "src": "Wikipedia: Virginia Apgar",
+   "co": [
+    [
+     "jc",
+     9,
+     "Human reproduction"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "06-08",
+   "y": 1783,
+   "c": "environment",
+   "k": "Eruption began",
+   "h": "The Laki eruption and the poisonous haze over Europe",
+   "s": "In southern Iceland, a long crack in the ground called Laki began to erupt, pouring out lava for eight months, until February 1784. It also released huge amounts of sulfur dioxide and fluorine gases. In Iceland, the fluorine poisoned grass, and about 80% of the sheep and half of the cattle and horses died. In the famine that followed, roughly a fifth of Iceland’s people died. A thick, sulfurous haze drifted across Europe that summer, and in Britain thousands of extra deaths were recorded. The eruption is now studied as a warning of how volcanic gases can affect air quality, farming and climate far from the volcano itself.",
+   "f": "Fluorine from volcanic ash damages grazing animals’ teeth and bones, a condition called fluorosis.",
+   "u": "https://en.wikipedia.org/wiki/Laki",
+   "src": "Wikipedia: Laki",
+   "co": [
+    [
+     "ag",
+     31,
+     "Animal Health and Disease"
+    ],
+    [
+     "jc",
+     39,
+     "The water cycle, carbon cycle and climate change"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "06-09",
+   "y": 1781,
+   "c": "tech",
+   "k": "Born",
+   "h": "George Stephenson, father of the railways",
+   "s": "George Stephenson was born in Wylam, Northumberland, England, into a poor family and could not read until he was eighteen. He worked with steam engines at coal mines and became a self-taught engineer. In 1825 his locomotive Locomotion hauled the first train on the Stockton and Darlington Railway, the first public railway to use steam locomotives. In 1829 the Rocket, designed by George and his son Robert, won the Rainhill Trials, a competition to find the best locomotive for the new Liverpool and Manchester Railway. The distance between the rails that Stephenson chose, 4 feet 8½ inches, became the standard gauge used across much of the world.",
+   "f": "Ireland’s railways use a wider gauge of 5 feet 3 inches, which is why Irish trains cannot simply run on British tracks.",
+   "u": "https://en.wikipedia.org/wiki/George_Stephenson",
+   "src": "Wikipedia: George Stephenson",
+   "co": [
+    [
+     "jc",
+     33,
+     "Energy and energy conversions"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "06-10",
+   "y": 1929,
+   "c": "biology",
+   "k": "Born",
+   "h": "E. O. Wilson, champion of biodiversity",
+   "s": "Edward O. Wilson was born in Birmingham, Alabama. He became the world’s leading expert on ants, showing how they communicate using chemical signals called pheromones. With Robert MacArthur, he developed the theory of island biogeography, which explains why larger islands, and those closer to a mainland, tend to have more species. This idea is now used to design nature reserves. Wilson also helped bring the word ‘biodiversity’ into everyday use, and he spent much of his later life warning about the loss of species. In 2016 he proposed that half of the Earth’s surface should be set aside for nature, an idea he called Half-Earth.",
+   "f": "Wilson estimated that there may be around ten thousand trillion ants alive at any one time.",
+   "u": "https://en.wikipedia.org/wiki/E._O._Wilson",
+   "src": "Wikipedia: E. O. Wilson",
+   "co": [
+    [
+     "jc",
+     15,
+     "Conservation of ecological biodiversity"
+    ],
+    [
+     "jc",
+     14,
+     "Ecology and habitat study"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "06-11",
+   "y": 1910,
+   "c": "environment",
+   "k": "Born",
+   "h": "Jacques Cousteau opens up the undersea world",
+   "s": "Jacques Cousteau was born in Saint-André-de-Cubzac, France. As a French naval officer he wanted to explore underwater freely, without heavy diving suits connected to the surface by air pipes. Working with the engineer Émile Gagnan, he co-developed the Aqua-Lung, first tested in 1943. Its key part was a regulator that delivered air from a tank on the diver’s back at the same pressure as the surrounding water, so divers could breathe easily at depth. This became the basis of modern scuba diving. From his research ship Calypso, Cousteau made famous films that showed millions of people life beneath the waves, and he became a passionate campaigner for protecting the oceans.",
+   "f": "Water pressure increases by about one atmosphere for every 10 metres a diver descends.",
+   "u": "https://en.wikipedia.org/wiki/Jacques_Cousteau",
+   "src": "Wikipedia: Jacques Cousteau",
+   "co": [
+    [
+     "physics",
+     9,
+     "Density, Pressure and Gravity"
+    ],
+    [
+     "jc",
+     15,
+     "Conservation of ecological biodiversity"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "06-12",
+   "y": 1851,
+   "c": "physics",
+   "k": "Born",
+   "h": "Oliver Lodge, radio pioneer",
+   "s": "Oliver Lodge was born in Penkhull, Staffordshire, England. He became a physicist and one of the pioneers of radio. In August 1894, at a meeting in Oxford, he demonstrated sending and receiving radio signals using a detector called a coherer, before Marconi became famous. One of Lodge’s most important ideas was tuning, which he called ‘syntony’. He showed that a transmitter and receiver could be matched to the same frequency, so that a receiver picks up only the station it is tuned to and ignores others. He patented this in 1898; it is the reason we can choose different radio stations. Lodge also patented an early electric spark ignition for engines.",
+   "f": "Tuning works by resonance, the same effect that makes a wine glass ring when a matching note is played.",
+   "u": "https://en.wikipedia.org/wiki/Oliver_Lodge",
+   "src": "Wikipedia: Oliver Lodge",
+   "co": [
+    [
+     "physics",
+     15,
+     "Waves and Wave Motion"
+    ],
+    [
+     "physics",
+     16,
+     "Vibrations and Sound"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "06-13",
+   "y": 1831,
+   "c": "physics",
+   "k": "Born",
+   "h": "James Clerk Maxwell, who showed that light is electromagnetic",
+   "s": "James Clerk Maxwell was born at 14 India Street in Edinburgh, Scotland. Building on Michael Faraday’s experiments, he wrote down a set of equations that describe how electric and magnetic fields behave and affect each other. His equations predicted that changing electric and magnetic fields would travel through space as a wave, and around 1862 he calculated that the speed of these waves equals the speed of light. He concluded that light itself is an electromagnetic wave, and predicted other, invisible kinds too, such as radio waves. Maxwell also showed that Saturn’s rings must be made of many small particles, and he made major contributions to the study of gases and colour vision.",
+   "f": "Einstein kept a photograph of Maxwell on his study wall, alongside Newton and Faraday.",
+   "u": "https://mathshistory.st-andrews.ac.uk/Biographies/Maxwell/",
+   "src": "MacTutor History of Mathematics, University of St Andrews",
+   "co": [
+    [
+     "physics",
+     17,
+     "The Wave Nature of Light"
+    ],
+    [
+     "physics",
+     27,
+     "Electromagnetic Induction"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "06-14",
+   "y": 1868,
+   "c": "medicine",
+   "k": "Born",
+   "h": "Karl Landsteiner discovers blood groups",
+   "s": "Karl Landsteiner was born in Vienna, Austria. Around 1900, blood transfusions were very dangerous: sometimes they worked, but often the patient’s blood clumped and they died. Landsteiner mixed samples of blood from different people and noticed that some combinations clumped while others did not. He realised that people have different blood types, which we now call A, B, AB and O. A transfusion is safe only if the donor’s blood is compatible with the patient’s. This discovery made blood transfusion safe and has saved countless lives in surgery, childbirth and emergencies. Later, with Alexander Wiener, he also discovered the Rhesus factor. He received the 1930 Nobel Prize in Physiology or Medicine.",
+   "f": "Group O negative blood can be given to almost anyone in an emergency, so its donors are called universal donors.",
+   "u": "https://www.nobelprize.org/prizes/medicine/1930/landsteiner/biographical/",
+   "src": "The Nobel Prize (nobelprize.org)",
+   "co": [
+    [
+     "jc",
+     5,
+     "The circulatory system"
+    ],
+    [
+     "jc",
+     10,
+     "Inheritance and variation"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "06-15",
+   "y": 1919,
+   "c": "tech",
+   "ie": 1,
+   "k": "Landed",
+   "n": "Alcock and Brown took off from Newfoundland on 14 June and landed in Ireland on the morning of 15 June.",
+   "h": "Alcock and Brown land in a Connemara bog",
+   "s": "At 8:40 in the morning, John Alcock and Arthur Whitten Brown landed their Vickers Vimy biplane in Derrygimlagh bog, near Clifden in County Galway, completing the first non-stop flight across the Atlantic Ocean. They had taken off from St John’s, Newfoundland, the previous afternoon and flew for just under sixteen hours. The journey was terrifying: thick fog hid the sea and stars, making navigation with a sextant almost impossible, their radio and heated suits failed, and ice built up on the aircraft. They mistook the green bog for a field, and the plane tipped onto its nose on landing, but both men were unhurt. They won a £10,000 prize from the Daily Mail.",
+   "f": "They landed close to Marconi’s transatlantic radio station at Clifden.",
+   "u": "https://en.wikipedia.org/wiki/Transatlantic_flight_of_Alcock_and_Brown",
+   "src": "Wikipedia: Transatlantic flight of Alcock and Brown",
+   "co": [
+    [
+     "physics",
+     8,
+     "Force, Mass and Momentum"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "06-16",
+   "y": 1963,
+   "c": "space",
+   "k": "Launched",
+   "h": "Valentina Tereshkova, the first woman in space",
+   "s": "Valentina Tereshkova was launched from the Soviet Union aboard Vostok 6, becoming the first woman to travel into space. Before becoming a cosmonaut she had worked in a textile factory and was a keen amateur parachutist, an important skill because Vostok pilots ejected and landed by parachute. During her flight of almost three days she orbited the Earth 48 times, more than all the American astronauts up to then put together. She kept a log, took photographs used to study the atmosphere and was monitored to see how the female body responded to spaceflight. It would be another 19 years before a second woman went into space.",
+   "f": "Her radio call sign was ‘Chaika’, which means seagull.",
+   "u": "https://en.wikipedia.org/wiki/Vostok_6",
+   "src": "Wikipedia: Vostok 6",
+   "co": [
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "06-17",
+   "y": 1800,
+   "c": "space",
+   "ie": 1,
+   "k": "Born",
+   "h": "Lord Rosse and the Leviathan of Birr",
+   "s": "William Parsons, who became the third Earl of Rosse, was born in York, England, into the family that owned Birr Castle in County Offaly. Fascinated by astronomy, he set out to build the biggest telescope in the world. In 1845, at Birr, he completed the Leviathan of Parsonstown, a reflecting telescope with a metal mirror 72 inches (1.8 metres) across. Local workers helped cast and polish the huge mirrors. It remained the largest telescope in the world for more than seventy years. With it, Rosse became the first person to see that some fuzzy ‘nebulae’ had a spiral structure, including the object now known as the Whirlpool Galaxy. The restored telescope can still be seen at Birr Castle.",
+   "f": "Rosse’s drawing of the Whirlpool Galaxy, made by eye through the telescope, is remarkably similar to modern photographs.",
+   "u": "https://en.wikipedia.org/wiki/William_Parsons,_3rd_Earl_of_Rosse",
+   "src": "Wikipedia: William Parsons, 3rd Earl of Rosse",
+   "co": [
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ],
+    [
+     "physics",
+     2,
+     "Reflection"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "06-18",
+   "y": 1858,
+   "c": "biology",
+   "k": "Letter received",
+   "h": "Darwin receives Wallace’s letter about evolution",
+   "s": "At his home in Kent, Charles Darwin opened a letter from the naturalist Alfred Russel Wallace, who was collecting specimens in the Malay Archipelago, in what is now Indonesia. With it was a short essay, written on the island of Ternate, describing almost exactly the theory of natural selection that Darwin had been quietly working on for twenty years. Darwin was shocked. His friends arranged for Wallace’s essay and extracts from Darwin’s own writings to be presented together at the Linnean Society of London on 1 July 1858. The following year Darwin published On the Origin of Species. Wallace is also famous for mapping the boundary between Asian and Australian animals, the Wallace Line.",
+   "f": "Wallace collected more than 125,000 specimens in the Malay Archipelago, including thousands of beetles.",
+   "u": "https://en.wikipedia.org/wiki/Alfred_Russel_Wallace",
+   "src": "Wikipedia: Alfred Russel Wallace",
+   "co": [
+    [
+     "jc",
+     11,
+     "Evolution"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "06-19",
+   "y": 1623,
+   "c": "physics",
+   "k": "Born",
+   "h": "Blaise Pascal and the pressure of the air",
+   "s": "Blaise Pascal was born in Clermont, now Clermont-Ferrand, in France. As a teenager he built one of the first mechanical calculators, the Pascaline, to help his father with tax calculations. He also studied fluids and air pressure. In 1648 experiments with a barometer, carried out with his brother-in-law, showed that atmospheric pressure decreases as you go higher, because there is less air above pressing down. From this Pascal concluded that there must be a vacuum above the atmosphere. He also discovered that pressure applied to a liquid in a closed container is passed on equally in all directions, the principle behind hydraulic brakes and lifts. The SI unit of pressure, the pascal (Pa), is named after him.",
+   "f": "Normal atmospheric pressure is about 101,000 pascals, roughly the weight of a large car pressing on every square metre.",
+   "u": "https://mathshistory.st-andrews.ac.uk/Biographies/Pascal/",
+   "src": "MacTutor History of Mathematics, University of St Andrews",
+   "co": [
+    [
+     "physics",
+     9,
+     "Density, Pressure and Gravity"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "06-20",
+   "y": 1875,
+   "c": "biology",
+   "k": "Born",
+   "h": "Reginald Punnett and his famous square",
+   "s": "Reginald Punnett was born in Tonbridge, Kent, England. He was one of the first geneticists, working at Cambridge soon after Gregor Mendel’s experiments on inheritance were rediscovered. In 1905 he devised the Punnett square, a simple grid for predicting the possible combinations of genes that offspring can inherit from two parents. Students around the world still use it to work out ratios such as 3:1. Working with William Bateson and Edith Saunders on sweet peas and chickens, he helped discover genetic linkage, where genes close together on a chromosome tend to be inherited together. He also bred the Cambar, the first chicken breed whose chicks could be sorted into males and females by their colour.",
+   "f": "Sorting chicks by sex at hatching mattered to farmers, because only hens lay eggs.",
+   "u": "https://en.wikipedia.org/wiki/Reginald_Punnett",
+   "src": "Wikipedia: Reginald Punnett",
+   "co": [
+    [
+     "jc",
+     10,
+     "Inheritance and variation"
+    ],
+    [
+     "ag",
+     24,
+     "Applied Animal Genetics"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "06-21",
+   "y": 1948,
+   "c": "tech",
+   "k": "First program",
+   "h": "The Manchester Baby runs the first stored program",
+   "s": "At the University of Manchester, a computer nicknamed the Baby ran its first program. Built by Frederic Williams, Tom Kilburn and Geoff Tootill, it was the first electronic computer to store its program in its own memory, rather than having to be rewired or fed instructions from outside for each new task. Its memory used a Williams tube, a kind of cathode ray tube that stored data as dots of charge on its screen. Its first program searched for the largest number that divides exactly into 2¹⁸ (262,144) apart from itself: the answer is 131,072. Storing the program in memory is how every computer, tablet and phone works today, so the Baby is a direct ancestor of them all.",
+   "f": "The Baby had a memory of just 32 words of 32 bits each: about 128 bytes.",
+   "u": "https://en.wikipedia.org/wiki/Manchester_Baby",
+   "src": "Wikipedia: Manchester Baby",
+   "co": [],
+   "img": null
+  },
+  {
+   "d": "06-22",
+   "y": 1633,
+   "c": "space",
+   "k": "Sentenced",
+   "h": "Galileo is forced to deny that the Earth moves",
+   "s": "In Rome, the Inquisition of the Catholic Church found the astronomer Galileo Galilei ‘vehemently suspect of heresy’ for teaching that the Earth moves around the Sun, as described in his 1632 book Dialogue Concerning the Two Chief World Systems. The 69-year-old Galileo was made to kneel and formally reject the idea. He was sentenced to imprisonment, which was changed the next day to house arrest for the rest of his life. A popular legend says he muttered ‘And yet it moves’ afterwards, but there is no evidence he did. In 1992 Pope John Paul II acknowledged that the Church’s judgement had been an error. The case is often discussed as a clash between evidence and authority.",
+   "f": "During his house arrest, Galileo wrote Two New Sciences, an important book about motion and the strength of materials.",
+   "u": "https://en.wikipedia.org/wiki/Galileo_affair",
+   "src": "Wikipedia: Galileo affair",
+   "co": [
+    [
+     "jc",
+     38,
+     "The Earth, sun and moon"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "06-23",
+   "y": 1912,
+   "c": "tech",
+   "k": "Born",
+   "h": "Alan Turing, father of computer science",
+   "s": "Alan Turing was born in London. In 1936, aged 24, he published a paper describing an imaginary machine that reads and writes symbols on a tape according to simple rules. This ‘Turing machine’ showed what any computer could, in principle, calculate, and it laid the foundations of computer science. During the Second World War, Turing worked at Bletchley Park, where he played a central role in breaking German codes created by the Enigma machine. In 1950 he asked whether machines could think, and proposed what became known as the Turing test. In 1952 he was prosecuted for being gay; in 2009 the British government apologised, and in 2013 he was pardoned.",
+   "f": "Turing appears on the Bank of England’s £50 note.",
+   "u": "https://mathshistory.st-andrews.ac.uk/Biographies/Turing/",
+   "src": "MacTutor History of Mathematics, University of St Andrews",
+   "co": [],
+   "img": null
+  },
+  {
+   "d": "06-24",
+   "y": 1883,
+   "c": "physics",
+   "k": "Born",
+   "h": "Victor Hess discovers radiation from space",
+   "s": "Victor Hess was born at Waldstein Castle, near Graz in Austria. Scientists had noticed that electroscopes slowly lost their charge, even when shielded, because of some kind of radiation in the air. Most assumed it came from radioactive rocks in the ground, so it should get weaker with height. Between 1911 and 1912 Hess carried instruments up in balloons to more than five kilometres. He found that the radiation first decreased a little but then increased with height, reaching about double the ground level. He concluded that it must be coming from outer space. We now call it cosmic radiation. Hess shared the 1936 Nobel Prize in Physics.",
+   "f": "Hess made some flights at night and one during a partial solar eclipse to show that the radiation was not coming mainly from the Sun.",
+   "u": "https://en.wikipedia.org/wiki/Victor_Francis_Hess",
+   "src": "Wikipedia: Victor Francis Hess",
+   "co": [
+    [
+     "physics",
+     29,
+     "The Atom, the Nucleus and Radioactivity"
+    ],
+    [
+     "physics",
+     18,
+     "Static Electricity"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "06-25",
+   "y": 1864,
+   "c": "chemistry",
+   "k": "Born",
+   "h": "Walther Nernst and the coldest temperature possible",
+   "s": "Walther Nernst was born in Briesen, then in West Prussia. He became one of the founders of physical chemistry, which uses physics to understand chemical reactions. He studied how batteries and electrochemical cells produce voltages, and the Nernst equation is still used to calculate them. In 1906 he developed his heat theorem, now known as the third law of thermodynamics. It says that as a substance is cooled towards absolute zero, its entropy approaches a minimum, and that absolute zero itself can never actually be reached. Nernst also invented an electric lamp with a ceramic glowing part. He received the 1920 Nobel Prize in Chemistry.",
+   "f": "Absolute zero is −273.15 °C, or 0 kelvin. Scientists have cooled atoms to within a billionth of a degree of it.",
+   "u": "https://www.nobelprize.org/prizes/chemistry/1920/nernst/biographical/",
+   "src": "The Nobel Prize (nobelprize.org)",
+   "co": [
+    [
+     "physics",
+     13,
+     "Temperature and Thermometers"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "06-26",
+   "y": 1824,
+   "c": "physics",
+   "ie": 1,
+   "k": "Born",
+   "h": "William Thomson, Lord Kelvin, born in Belfast",
+   "s": "William Thomson was born in Belfast. His family moved to Glasgow, and he entered Glasgow University at the age of ten. He became one of the greatest physicists of the nineteenth century. In 1848 he proposed an absolute temperature scale starting at absolute zero, the lowest possible temperature; its unit, the kelvin, is named after him. He made major contributions to thermodynamics, electricity and magnetism. He also worked on the transatlantic telegraph cable, which ran from Valentia Island in County Kerry, designing sensitive instruments to detect the faint signals and advising on how to make the cable work. He was made Baron Kelvin in 1892, taking his title from the River Kelvin in Glasgow.",
+   "f": "To convert degrees Celsius to kelvin, add 273: water boils at 373 K.",
+   "u": "https://mathshistory.st-andrews.ac.uk/Biographies/Thomson/",
+   "src": "MacTutor History of Mathematics, University of St Andrews",
+   "co": [
+    [
+     "physics",
+     13,
+     "Temperature and Thermometers"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "06-27",
+   "y": 1869,
+   "c": "biology",
+   "k": "Born",
+   "h": "Hans Spemann and the organiser of the embryo",
+   "s": "Hans Spemann was born in Stuttgart, Germany. He studied how a single fertilised egg develops into a complex animal with a head, tail, back and belly. Working with amphibian embryos, which are large and easy to operate on, he used extremely fine tools, including loops made from baby hair. In 1924, with his student Hilde Mangold, he discovered that a small region of the early embryo acts as an ‘organiser’. When this tissue was transplanted into another embryo, it caused a second body to begin forming. This showed that cells send signals to each other that tell them what to become. Spemann received the 1935 Nobel Prize in Physiology or Medicine.",
+   "f": "Hilde Mangold did the key experiments for her doctorate, but she died young in an accident before the prize was awarded.",
+   "u": "https://www.nobelprize.org/prizes/medicine/1935/spemann/biographical/",
+   "src": "The Nobel Prize (nobelprize.org)",
+   "co": [
+    [
+     "jc",
+     9,
+     "Human reproduction"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "06-28",
+   "y": 1930,
+   "c": "medicine",
+   "ie": 1,
+   "k": "Born",
+   "h": "William Campbell, Donegal’s Nobel Prize winner",
+   "s": "William C. Campbell was born in Ramelton, County Donegal. He studied zoology at Trinity College Dublin and became an expert on parasitic worms. Working at the pharmaceutical company Merck in the United States, he and his team tested compounds produced by soil bacteria that had been collected in Japan by Satoshi Ōmura. One, called avermectin, was remarkably effective against parasites, and an improved version, ivermectin, was first used to treat parasites in farm animals and pets. It was then developed to treat river blindness and lymphatic filariasis, diseases that affect millions of people in tropical countries. Campbell and Ōmura shared the 2015 Nobel Prize in Physiology or Medicine.",
+   "f": "Campbell is the first Irish-born person to win a Nobel Prize in Physiology or Medicine.",
+   "u": "https://en.wikipedia.org/wiki/William_C._Campbell_(scientist)",
+   "src": "Wikipedia: William C. Campbell (scientist)",
+   "co": [
+    [
+     "ag",
+     31,
+     "Animal Health and Disease"
+    ],
+    [
+     "jc",
+     13,
+     "Microorganisms"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "06-29",
+   "y": 2007,
+   "c": "tech",
+   "k": "Released",
+   "n": "The iPhone was announced on 9 January 2007; this is the date it went on sale in the United States.",
+   "h": "The first iPhone goes on sale",
+   "s": "Apple’s first iPhone went on sale in the United States, and it changed what people expected from a mobile phone. Its most important feature was a large multi-touch screen that could be controlled with fingers instead of a keyboard or stylus. Like most smartphone screens today, it was capacitive: a thin conducting layer carries a tiny electric charge, and when your finger, which also conducts, touches the glass, it changes the charge at that point. The phone detects where the change happens, even for several fingers at once. Smartphones combine many pieces of physics in one device, including radio communication, accelerometers, GPS and digital cameras.",
+   "f": "Capacitive screens do not work with ordinary gloves, because the fabric does not conduct electricity.",
+   "u": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)",
+   "src": "Wikipedia: iPhone (1st generation)",
+   "co": [
+    [
+     "physics",
+     18,
+     "Static Electricity"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "06-30",
+   "y": 1908,
+   "c": "space",
+   "k": "Event",
+   "h": "The Tunguska explosion flattens a Siberian forest",
+   "s": "At about seven in the morning, a gigantic explosion shook a remote forest region near the Podkamennaya Tunguska River in Siberia. Eyewitnesses many kilometres away described a fireball and a blast that knocked them off their feet. The explosion flattened about 80 million trees over an area of more than 2,000 square kilometres, larger than County Louth. Scientists think it was caused by an asteroid or comet, tens of metres across, that exploded in the air several kilometres above the ground, which is why no crater was ever found. The energy released may have been around 10 to 15 megatons, about a thousand times that of the Hiroshima atomic bomb.",
+   "f": "30 June is now Asteroid Day, to raise awareness of the importance of tracking near-Earth objects.",
+   "u": "https://en.wikipedia.org/wiki/Tunguska_event",
+   "src": "Wikipedia: Tunguska event",
+   "co": [
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ]
+   ],
+   "img": null
+  }
+ ]
+}
