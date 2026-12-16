@@ -1,0 +1,426 @@
+"""FIOS Learning – LC Physics teaching resources builder.
+
+For each chapter file (chNN.py, which defines CH) this builds:
+  physics/teach/NN/chNN-teaching-slides.pptx   one editable deck for the whole chapter, split into lessons
+  physics/teach/NN/chNN-lesson-L.docx / .pdf   one 60-minute lesson plan per lesson (Word to edit, PDF to print)
+
+Usage:  python3 tools/physics_teach/pt.py 14        (or several numbers, or "all")
+Needs python-pptx, python-docx, Pillow, matplotlib and LibreOffice (for the PDFs).
+"""
+import importlib, json, os, re, subprocess, sys, shutil, tempfile
+from PIL import ImageFont
+from pptx import Presentation
+from pptx.util import Inches, Pt, Emu
+from pptx.dml.color import RGBColor
+from pptx.enum.shapes import MSO_SHAPE
+from pptx.enum.text import PP_ALIGN, MSO_ANCHOR
+import docx
+from docx.shared import Pt as DPt, Cm, RGBColor as DRGB
+from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.enum.table import WD_TABLE_ALIGNMENT
+from docx.oxml.ns import qn
+from docx.oxml import OxmlElement
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(os.path.dirname(HERE))
+IMG = os.path.join(HERE, "img")
+sys.path.insert(0, HERE)
+
+C = dict(bg="#FBF8EF", navy="#10284A", blue="#1D4E89", gold="#E0A800", gold2="#FFD166", ink="#14263F", mute="#5A6B80",
+         card="#FFFFFF", line="#E3DFD2", green="#2E7D4F", red="#B3261E", soft="#EEF3FA", goldsoft="#FFF6DA")
+FONT = "Calibri"
+# DejaVu Sans is wider than Calibri, so text that fits when measured with it will fit in PowerPoint
+MEAS = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+MEASB = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+_fc = {}
+
+def rgb(h): h = h.lstrip("#"); return RGBColor(int(h[0:2], 16), int(h[2:4], 16), int(h[4:6], 16))
+
+def font(size, bold=False):
+    k = (size, bold)
+    if k not in _fc: _fc[k] = ImageFont.truetype(MEASB if bold else MEAS, int(size * 10))
+    return _fc[k]
+
+def lines_needed(text, size, width_in, bold=False):
+    """how many lines a paragraph needs at this point size in a box this wide (inches)"""
+    f = font(size, bold); maxw = width_in * 72 * 10 * 0.97
+    n = 0
+    for para in str(text).split("\n"):
+        words = para.split(" "); cur = ""; n += 1
+        for w in words:
+            t = (cur + " " + w).strip()
+            if f.getlength(t) <= maxw: cur = t
+            else:
+                n += 1; cur = w
+    return n
+
+def fits(paras, size, w_in, h_in, bold=False, gap=0.35):
+    tot = sum(lines_needed(p, size, w_in, bold) for p in paras) * size * 1.2 / 72 + max(0, len(paras) - 1) * size * gap / 72
+    return tot <= h_in
+
+def best(paras, w_in, h_in, start=28, low=14, bold=False, gap=0.35):
+    s = start
+    while s > low and not fits(paras, s, w_in, h_in, bold, gap): s -= 1
+    if not fits(paras, s, w_in, h_in, bold, gap):
+        raise ValueError("Text does not fit (%.1f x %.1f in): %r" % (w_in, h_in, paras[:2]))
+    return s
+
+
+class Deck:
+    def __init__(s, ch):
+        s.ch = ch; s.p = Presentation(); s.p.slide_width = Inches(13.333); s.p.slide_height = Inches(7.5)
+        s.n = 0; s.log = []
+
+    # primitives
+    def rect(s, sl, x, y, w, h, col, line=None, shape=MSO_SHAPE.RECTANGLE, adj=None, lw=1.25):
+        sh = sl.shapes.add_shape(shape, Inches(x), Inches(y), Inches(w), Inches(h))
+        if col: sh.fill.solid(); sh.fill.fore_color.rgb = rgb(col)
+        else: sh.fill.background()
+        if line: sh.line.color.rgb = rgb(line); sh.line.width = Pt(lw)
+        else: sh.line.fill.background()
+        sh.shadow.inherit = False
+        if adj is not None: sh.adjustments[0] = adj
+        return sh
+
+    def text(s, sl, x, y, w, h, paras, size, col=None, bold=False, align=PP_ALIGN.LEFT, anchor=MSO_ANCHOR.TOP, bullets=False, gap=0.35, runs=None):
+        tb = sl.shapes.add_textbox(Inches(x), Inches(y), Inches(w), Inches(h)); tf = tb.text_frame; tf.word_wrap = True
+        tf.vertical_anchor = anchor
+        for m in ("margin_left", "margin_right", "margin_top", "margin_bottom"): setattr(tf, m, Inches(0.04))
+        paras = paras if isinstance(paras, list) else [paras]
+        for i, t in enumerate(paras):
+            p = tf.paragraphs[0] if i == 0 else tf.add_paragraph(); p.alignment = align
+            p.space_after = Pt(size * gap)
+            segs = t if isinstance(t, tuple) else ((("• " if bullets else "") + t, bold, col or C["ink"]),)
+            for seg in segs:
+                r = p.add_run(); r.text = seg[0]; r.font.size = Pt(size); r.font.bold = seg[1]; r.font.color.rgb = rgb(seg[2]); r.font.name = FONT
+        return tb
+
+    def fitted(s, sl, x, y, w, h, paras, start=28, low=16, bullets=False, col=None, bold=False, gap=0.35, align=PP_ALIGN.LEFT, anchor=MSO_ANCHOR.TOP):
+        plain = [("• " if bullets else "") + (p if isinstance(p, str) else "".join(z[0] for z in p)) for p in paras]
+        size = best(plain, w - 0.1, h - 0.06, start, low, bold, gap)
+        s.text(sl, x, y, w, h, paras, size, col, bold, align, anchor, bullets, gap)
+        return size
+
+    def new(s, title, kicker=None, notes=None, dark=False):
+        sl = s.p.slides.add_slide(s.p.slide_layouts[6]); s.n += 1
+        s.rect(sl, 0, 0, 13.333, 7.5, C["navy"] if dark else C["bg"])
+        if not dark:
+            s.rect(sl, 0, 0, 13.333, 0.16, C["blue"])
+            if kicker: s.text(sl, 0.6, 0.38, 9, 0.4, kicker.upper(), 13, C["blue"], True)
+            tsz = best([title], 12.1, 0.95, 36, 24, True)
+            s.text(sl, 0.6, 0.7, 12.1, 0.95, title, tsz, C["navy"], True, anchor=MSO_ANCHOR.MIDDLE)
+            s.rect(sl, 0.6, 1.68, 1.3, 0.07, C["gold"])
+            s.text(sl, 0.6, 7.02, 8, 0.32, "FIOS Learning · LC Physics · Chapter %d: %s" % (s.ch["n"], s.ch["title"]), 11, C["mute"])
+            s.text(sl, 11.7, 7.02, 1.0, 0.32, str(s.n), 11, C["mute"], align=PP_ALIGN.RIGHT)
+        if notes: sl.notes_slide.notes_text_frame.text = notes
+        return sl
+
+    def picture(s, sl, path, x, y, w, h):
+        from PIL import Image
+        iw, ih = Image.open(path).size; sc = min(w / iw, h / ih)
+        pw, ph = iw * sc, ih * sc
+        sl.shapes.add_picture(path, Inches(x + (w - pw) / 2), Inches(y + (h - ph) / 2), Inches(pw), Inches(ph))
+
+    # ---------- slide types ----------
+    def title_slide(s):
+        ch = s.ch; sl = s.new("", dark=True)
+        s.rect(sl, 0, 0, 13.333, 0.16, C["gold"])
+        s.text(sl, 0.8, 1.4, 11, 0.5, "LEAVING CERTIFICATE PHYSICS · CHAPTER %d" % ch["n"], 18, C["gold2"], True)
+        tsz = best([ch["title"]], 11.6, 2.0, 54, 36, True)
+        s.text(sl, 0.8, 2.0, 11.6, 2.0, ch["title"], tsz, "#FFFFFF", True, anchor=MSO_ANCHOR.MIDDLE)
+        s.text(sl, 0.8, 4.2, 11.6, 0.9, "Teaching slides for %d lessons of about 60 minutes" % len(ch["lessons"]), 22, "#DCE6F2")
+        s.text(sl, 0.8, 6.4, 11.6, 0.5, "FIOS Learning · Grow what you know · Free to use and adapt in your classroom", 14, "#B9C7D8")
+        sl.notes_slide.notes_text_frame.text = ("This deck covers the whole chapter, split into lessons. Each lesson starts with a divider slide. "
+            "Every slide has teacher notes like these. Matching 60-minute lesson plans (Word and PDF) are on the chapter page.")
+
+    def overview(s):
+        ch = s.ch; sl = s.new("In this chapter", "Chapter overview", notes="Use this slide to show students where the chapter is going.")
+        y = 2.05
+        for i, L in enumerate(ch["lessons"]):
+            s.rect(sl, 0.6, y, 7.6, 0.78, C["card"], C["line"], MSO_SHAPE.ROUNDED_RECTANGLE, 0.12)
+            c = s.rect(sl, 0.78, y + 0.14, 0.5, 0.5, C["blue"], shape=MSO_SHAPE.OVAL)
+            s.text(sl, 0.78, y + 0.14, 0.5, 0.5, str(i + 1), 18, "#FFFFFF", True, PP_ALIGN.CENTER, MSO_ANCHOR.MIDDLE)
+            sz = best([L["title"]], 6.5, 0.7, 22, 14, True)
+            s.text(sl, 1.45, y + 0.04, 6.6, 0.7, L["title"], sz, C["ink"], True, anchor=MSO_ANCHOR.MIDDLE)
+            y += 0.9
+        s.rect(sl, 8.6, 2.05, 4.1, 4.6, C["soft"], None, MSO_SHAPE.ROUNDED_RECTANGLE, 0.05)
+        s.text(sl, 8.85, 2.2, 3.7, 0.4, "2025 specification links", 16, C["blue"], True)
+        s.fitted(sl, 8.85, 2.65, 3.7, 3.9, ch["spec"], 16, 11, bullets=False, gap=0.5)
+
+    def lesson_divider(s, i, L):
+        sl = s.new("", dark=True)
+        s.text(sl, 0.8, 1.6, 11, 0.5, "LESSON %d OF %d" % (i + 1, len(s.ch["lessons"])), 20, C["gold2"], True)
+        tsz = best([L["title"]], 11.6, 1.8, 48, 30, True)
+        s.text(sl, 0.8, 2.2, 11.6, 1.8, L["title"], tsz, "#FFFFFF", True, anchor=MSO_ANCHOR.MIDDLE)
+        s.text(sl, 0.8, 4.4, 11.6, 0.6, "Chapter %d: %s" % (s.ch["n"], s.ch["title"]), 20, "#DCE6F2")
+        sl.notes_slide.notes_text_frame.text = "Start of lesson %d. The matching lesson plan is ch%02d-lesson-%d (Word or PDF)." % (i + 1, s.ch["n"], i + 1)
+        L["_first"] = s.n
+
+    def intentions(s, L):
+        sl = s.new("Learning intentions", "Lesson goals", notes="Read these with the class. Come back to them at the end of the lesson.")
+        s.text(sl, 0.6, 2.0, 12, 0.5, "By the end of this lesson you should be able to:", 22, C["mute"])
+        s.fitted(sl, 0.6, 2.6, 12.1, 4.2, L["intentions"], 28, 18, bullets=True, gap=0.45)
+
+    def qa_pair(s, title, kicker, qs, notes_q, show_answers):
+        sl = s.new(title, kicker, notes=notes_q)
+        paras = ["%d.  %s" % (i + 1, q) for i, (q, a) in enumerate(qs)]
+        s.fitted(sl, 0.6, 2.0, 12.1, 4.8, paras, 30, 16, gap=0.5)
+        if show_answers:
+            sl2 = s.new("Answers: " + title, kicker, notes="Go through the answers. Ask students to mark their own work.")
+            paras = [(("%d.  " % (i + 1), True, C["blue"]), (q + "  ", False, C["mute"]), ("→ " + a, True, C["green"])) for i, (q, a) in enumerate(qs)]
+            s.fitted(sl2, 0.6, 2.0, 12.1, 4.8, paras, 26, 14, gap=0.5)
+
+    def concept(s, b):
+        sl = s.new(b["t"], b.get("kick", "Key idea"), notes=b.get("note"))
+        if b.get("img"):
+            s.fitted(sl, 0.6, 2.0, 6.3, 4.85, b["pts"], 26, 15, bullets=True, gap=0.45)
+            s.picture(sl, os.path.join(IMG, b["img"]), 7.15, 1.95, 5.6, 4.9)
+        else:
+            s.fitted(sl, 0.6, 2.0, 12.1, 4.85, b["pts"], 30, 16, bullets=True, gap=0.45)
+
+    def image(s, b):
+        sl = s.new(b["t"], b.get("kick", "Diagram"), notes=b.get("note"))
+        cap = b.get("cap")
+        s.picture(sl, os.path.join(IMG, b["img"]), 0.6, 1.95, 12.1, 4.35 if cap else 4.95)
+        if cap: s.fitted(sl, 0.6, 6.35, 12.1, 0.62, [cap], 20, 13, col=C["mute"], align=PP_ALIGN.CENTER)
+
+    def define(s, b):
+        sl = s.new(b["t"], b.get("kick", "Definitions to learn"), notes=b.get("note", "Students should learn these word for word: they are asked in the exam."))
+        items = b["items"]; n = len(items); h = (4.85 - 0.15 * (n - 1)) / n; y = 2.0
+        for term, d in items:
+            s.rect(sl, 0.6, y, 12.1, h, C["card"], C["line"], MSO_SHAPE.ROUNDED_RECTANGLE, 0.08)
+            s.rect(sl, 0.6, y, 0.12, h, C["gold"])
+            sz = best([term], 3.0, h - 0.1, 22, 13, True)
+            s.text(sl, 0.9, y + 0.05, 3.0, h - 0.1, term, sz, C["blue"], True, anchor=MSO_ANCHOR.MIDDLE)
+            sz = best([d], 8.4, h - 0.12, 22, 13)
+            s.text(sl, 4.1, y + 0.06, 8.4, h - 0.12, d, sz, C["ink"], anchor=MSO_ANCHOR.MIDDLE)
+            y += h + 0.15
+
+    def formula(s, b):
+        sl = s.new(b["t"], b.get("kick", "Formula"), notes=b.get("note"))
+        s.rect(sl, 0.6, 2.0, 12.1, 1.45, C["goldsoft"], C["gold"], MSO_SHAPE.ROUNDED_RECTANGLE, 0.12, lw=2)
+        sz = best([b["f"]], 11.6, 1.3, 44, 24, True)
+        s.text(sl, 0.85, 2.05, 11.6, 1.35, b["f"], sz, C["navy"], True, PP_ALIGN.CENTER, MSO_ANCHOR.MIDDLE)
+        rows = ["%s  =  %s%s" % (sym, name, ("  (%s)" % unit) if unit else "") for sym, name, unit in b.get("where", [])]
+        extra = b.get("pts", [])
+        paras = rows + extra
+        if paras: s.fitted(sl, 0.8, 3.7, 11.9, 3.15, paras, 26, 15, bullets=True, gap=0.35)
+
+    def example(s, b):
+        sl = s.new(b["t"], b.get("kick", "Worked example"), notes=b.get("note", "Do this live on the board first, then reveal the steps."))
+        s.rect(sl, 0.6, 1.95, 12.1, 1.25, C["soft"], None, MSO_SHAPE.ROUNDED_RECTANGLE, 0.1)
+        s.fitted(sl, 0.85, 2.0, 11.6, 1.15, [b["q"]], 24, 14, col=C["navy"], bold=True, anchor=MSO_ANCHOR.MIDDLE)
+        paras = list(b["steps"])
+        if b.get("ans"): paras.append((("Answer: " + b["ans"], True, C["green"]),))
+        s.fitted(sl, 0.85, 3.4, 11.6, 3.45, paras, 28, 14, gap=0.35)
+
+    def table(s, b):
+        sl = s.new(b["t"], b.get("kick", "Summary"), notes=b.get("note"))
+        head, rows = b["head"], b["rows"]; nc = len(head); nr = len(rows) + 1
+        widths = b.get("w") or [12.1 / nc] * nc
+        tot_h = min(4.85, 0.62 * nr + 0.2)
+        shp = sl.shapes.add_table(nr, nc, Inches(0.6), Inches(2.0), Inches(12.1), Inches(tot_h)); tb = shp.table
+        for j, wd in enumerate(widths): tb.columns[j].width = Inches(wd)
+        cells = [head] + rows
+        # choose one size for the whole table
+        size = 22
+        while size > 12:
+            ok = all(lines_needed(str(cells[i][j]), size, widths[j] - 0.25, i == 0) * size * 1.2 / 72 + 0.12 <= tot_h / nr * 1.6 for i in range(nr) for j in range(nc))
+            rows_h = sum(max(lines_needed(str(cells[i][j]), size, widths[j] - 0.25, i == 0) for j in range(nc)) * size * 1.2 / 72 + 0.16 for i in range(nr))
+            if rows_h <= 4.85: break
+            size -= 1
+        for i in range(nr):
+            for j in range(nc):
+                cell = tb.cell(i, j); cell.text = ""; tf = cell.text_frame; tf.word_wrap = True
+                cell.margin_left = cell.margin_right = Inches(0.1); cell.margin_top = cell.margin_bottom = Inches(0.05)
+                r = tf.paragraphs[0].add_run(); r.text = str(cells[i][j]); r.font.size = Pt(size); r.font.name = FONT
+                r.font.bold = (i == 0); r.font.color.rgb = rgb("#FFFFFF" if i == 0 else C["ink"])
+                cell.fill.solid(); cell.fill.fore_color.rgb = rgb(C["blue"] if i == 0 else ("#FFFFFF" if i % 2 else C["soft"]))
+        if rows_h > 4.9: raise ValueError("Table too tall: " + b["t"])
+
+    def lab(s, b):
+        sl = s.new(b["t"], "Experiment", notes=b.get("note"))
+        s.rect(sl, 0.6, 1.95, 12.1, 0.8, C["goldsoft"], None, MSO_SHAPE.ROUNDED_RECTANGLE, 0.15)
+        s.fitted(sl, 0.85, 2.0, 11.6, 0.7, [(("Aim: ", True, C["navy"]), (b["aim"], False, C["ink"]))], 22, 14, anchor=MSO_ANCHOR.MIDDLE)
+        s.text(sl, 0.6, 2.95, 4.0, 0.4, "Apparatus", 20, C["blue"], True)
+        s.fitted(sl, 0.6, 3.4, 4.0, 3.45, b["apparatus"], 20, 12, bullets=True, gap=0.2)
+        if b.get("img"):
+            s.picture(sl, os.path.join(IMG, b["img"]), 4.85, 2.95, 7.85, 3.9)
+        else:
+            s.text(sl, 4.85, 2.95, 7.8, 0.4, "Method", 20, C["blue"], True)
+            s.fitted(sl, 4.85, 3.4, 7.85, 3.45, ["%d. %s" % (i + 1, m) for i, m in enumerate(b["method"])], 20, 12, gap=0.25)
+        if b.get("img"):
+            sl2 = s.new(b["t"] + ": method", "Experiment", notes=b.get("note2"))
+            s.fitted(sl2, 0.6, 2.0, 12.1, 4.85, ["%d. %s" % (i + 1, m) for i, m in enumerate(b["method"])], 26, 14, gap=0.3)
+        sl3 = s.new(b["t"] + ": results and accuracy", "Experiment", notes=b.get("note3", "Students record results in their copies or lab book."))
+        s.text(sl3, 0.6, 2.0, 5.9, 0.4, "Results and calculation", 20, C["blue"], True)
+        s.fitted(sl3, 0.6, 2.45, 5.9, 4.4, b["results"], 22, 13, bullets=True, gap=0.3)
+        s.text(sl3, 6.8, 2.0, 5.9, 0.4, "Precautions and sources of error", 20, C["blue"], True)
+        s.fitted(sl3, 6.8, 2.45, 5.9, 4.4, b["precautions"] + (["Safety: " + b["safety"]] if b.get("safety") else []), 22, 13, bullets=True, gap=0.3)
+
+    def task(s, b):
+        sl = s.new(b["t"], b.get("kick", "Your turn"), notes=b.get("note"))
+        s.rect(sl, 0.6, 2.0, 12.1, 4.85, C["card"], C["line"], MSO_SHAPE.ROUNDED_RECTANGLE, 0.05)
+        s.rect(sl, 0.6, 2.0, 0.14, 4.85, C["green"])
+        s.fitted(sl, 1.0, 2.2, 11.5, 4.5, b["pts"], 26, 15, gap=0.45)
+
+    def check(s, b):
+        s.qa_pair(b["t"], b.get("kick", "Check your understanding"), b["qs"], b.get("note", "Students answer on mini-whiteboards or in their copies. Answers are on the next slide."), True)
+
+    def end(s, L, nxt):
+        s.qa_pair("Exit ticket", "Before you go", L["exit"], "Collect answers on a slip of paper or mini-whiteboards to see who needs help next lesson. Answers are on the next slide.", True)
+        sl = s.new("Homework and next lesson", "Lesson complete", notes="Homework uses resources that are free on the FIOS Learning chapter page.")
+        paras = [(("Homework: ", True, C["blue"]), (L["homework"], False, C["ink"]))]
+        if nxt: paras.append((("Next lesson: ", True, C["blue"]), (nxt, False, C["ink"])))
+        paras.append((("Look back: ", True, C["blue"]), ("can you do everything on the learning intentions slide?", False, C["ink"])))
+        s.fitted(sl, 0.6, 2.1, 12.1, 4.7, paras, 28, 16, gap=0.6)
+
+    def build(s, out):
+        s.title_slide(); s.overview()
+        for i, L in enumerate(s.ch["lessons"]):
+            s.lesson_divider(i, L)
+            s.qa_pair("Starter", "Retrieval practice", L["starter"], "Students answer from memory in 3 to 5 minutes. Answers are on the next slide.", True)
+            s.intentions(L)
+            for b in L["blocks"]:
+                b["_slide"] = s.n + 1
+                getattr(s, b["k"])(b)
+                b["_last"] = s.n
+            L["_exit"] = s.n + 1
+            s.end(L, s.ch["lessons"][i + 1]["title"] if i + 1 < len(s.ch["lessons"]) else None)
+            L["_last"] = s.n
+        s.p.save(out)
+        return s.n
+
+
+# ---------------- lesson plans (Word, then PDF through LibreOffice) ----------------
+def shade(cell, hexcol):
+    tcPr = cell._tc.get_or_add_tcPr(); sh = OxmlElement("w:shd"); sh.set(qn("w:val"), "clear"); sh.set(qn("w:color"), "auto"); sh.set(qn("w:fill"), hexcol.lstrip("#")); tcPr.append(sh)
+
+def setwidths(tb, widths):
+    tb.autofit = False
+    grid = tb._tbl.tblGrid
+    for j, gc in enumerate(grid.findall(qn("w:gridCol"))): gc.set(qn("w:w"), str(int(widths[j].twips if hasattr(widths[j], "twips") else widths[j] / 635)))
+    for row in tb.rows:
+        for j, w in enumerate(widths): row.cells[j].width = w
+
+def para(d, text, size=11, bold=False, col=None, after=4, italic=False, style=None):
+    p = d.add_paragraph(style=style) if style else d.add_paragraph()
+    if isinstance(text, str): text = [(text, bold)]
+    for t, b in text:
+        r = p.add_run(t); r.bold = b; r.italic = italic; r.font.size = DPt(size)
+        if col: r.font.color.rgb = DRGB.from_string(col.lstrip("#"))
+    p.paragraph_format.space_after = DPt(after); return p
+
+def heading(d, text, size=14):
+    p = para(d, text, size, True, C["blue"], after=3); p.paragraph_format.space_before = DPt(10); p.paragraph_format.keep_with_next = True; return p
+
+def bullets(d, items, size=11):
+    for it in items:
+        p = d.add_paragraph(style="List Bullet"); r = p.add_run(it); r.font.size = DPt(size); p.paragraph_format.space_after = DPt(2)
+
+def plan(ch, i, L, deckname, out_docx):
+    d = docx.Document()
+    sec = d.sections[0]; sec.page_width = Cm(21); sec.page_height = Cm(29.7)
+    for m in ("left_margin", "right_margin"): setattr(sec, m, Cm(1.8))
+    sec.top_margin = Cm(1.5); sec.bottom_margin = Cm(1.5)
+    st = d.styles["Normal"]; st.font.name = FONT; st.font.size = DPt(11)
+    st.element.rPr.rFonts.set(qn("w:eastAsia"), FONT)
+    para(d, "FIOS Learning · Leaving Certificate Physics · Lesson plan", 10, True, C["mute"], 2)
+    para(d, "Chapter %d: %s" % (ch["n"], ch["title"]), 12, True, C["blue"], 0)
+    para(d, "Lesson %d of %d: %s" % (i + 1, len(ch["lessons"]), L["title"]), 18, True, C["navy"], 6)
+    t = d.add_table(rows=2, cols=4); t.style = "Table Grid"; t.alignment = WD_TABLE_ALIGNMENT.CENTER
+    setwidths(t, [Cm(2.4), Cm(6.0), Cm(2.0), Cm(7.0)])
+    vals = [("Duration", "60 minutes"), ("Level", L.get("level", "Higher and Ordinary")), ("Slides", "%s, slides %d–%d" % (deckname, L["_first"], L["_last"])), ("Room", L.get("room", "Classroom"))]
+    for k, (a, b) in enumerate(vals):
+        c1 = t.cell(k // 2, (k % 2) * 2); c2 = t.cell(k // 2, (k % 2) * 2 + 1)
+        c1.text = a; c2.text = b; shade(c1, C["soft"]); c1.paragraphs[0].runs[0].bold = True
+        for c in (c1, c2): c.paragraphs[0].runs[0].font.size = DPt(10)
+    heading(d, "Specification links (2025 Leaving Certificate Physics)")
+    bullets(d, L.get("spec", ch["spec"]), 10)
+    heading(d, "Learning intentions")
+    para(d, "By the end of the lesson students should be able to:", 11, after=2)
+    bullets(d, L["intentions"])
+    if L.get("prior"):
+        heading(d, "Prior knowledge"); para(d, L["prior"])
+    heading(d, "Resources")
+    res = ["Teaching slides: %s (slides %d–%d)" % (deckname, L["_first"], L["_last"])] + L.get("resources", [])
+    bullets(d, res)
+    if L.get("safety"):
+        heading(d, "Safety"); para(d, L["safety"])
+    heading(d, "Lesson sequence")
+    tb = d.add_table(rows=1, cols=4); tb.style = "Table Grid"
+    for j, h in enumerate(["Time", "Phase", "What happens", "Slides"]):
+        c = tb.rows[0].cells[j]; c.text = h; shade(c, C["blue"]); r = c.paragraphs[0].runs[0]; r.bold = True; r.font.color.rgb = DRGB(255, 255, 255); r.font.size = DPt(10)
+    t0 = 0
+    for ph, mins, what, sl in L["_seq"]:
+        row = tb.add_row().cells
+        row[0].text = "%d–%d min" % (t0, t0 + mins); row[1].text = ph; row[2].text = what; row[3].text = sl
+        for c in row:
+            for r in c.paragraphs[0].runs: r.font.size = DPt(10)
+        row[1].paragraphs[0].runs[0].bold = True
+        t0 += mins
+    setwidths(tb, [Cm(2.3), Cm(2.6), Cm(10.6), Cm(1.9)])
+    if t0 != 60: raise ValueError("Lesson %d timings add to %d, not 60" % (i + 1, t0))
+    heading(d, "Questions and answers")
+    para(d, "Starter", 11, True, C["navy"], 2)
+    for k, (q, a) in enumerate(L["starter"]): para(d, [("%d. %s  " % (k + 1, q), False), ("Answer: " + a, True)], 10.5, after=2)
+    for b in L["blocks"]:
+        if b["k"] == "check":
+            para(d, b["t"], 11, True, C["navy"], 2)
+            for k, (q, a) in enumerate(b["qs"]): para(d, [("%d. %s  " % (k + 1, q), False), ("Answer: " + a, True)], 10.5, after=2)
+        if b["k"] == "example":
+            para(d, "Worked example: " + b["t"], 11, True, C["navy"], 2)
+            para(d, b["q"], 10.5, after=2)
+            para(d, "Answer: " + b.get("ans", ""), 10.5, True, after=2)
+    para(d, "Exit ticket", 11, True, C["navy"], 2)
+    for k, (q, a) in enumerate(L["exit"]): para(d, [("%d. %s  " % (k + 1, q), False), ("Answer: " + a, True)], 10.5, after=2)
+    heading(d, "Differentiation")
+    bullets(d, ["Support: " + L["support"], "Stretch: " + L["stretch"]])
+    if L.get("misconceptions"):
+        heading(d, "Common mistakes to watch for"); bullets(d, L["misconceptions"])
+    heading(d, "Homework")
+    para(d, L["homework"])
+    para(d, "Free to use and adapt in your classroom. FIOS Learning: fioslearning.github.io/fioslearning-website", 9, False, C["mute"], 0, True).paragraph_format.space_before = DPt(14)
+    d.save(out_docx)
+
+
+def sequence(L):
+    """turn the lesson's blocks into timed phases for the plan"""
+    seq = [("Starter", L.get("starter_min", 5), "Retrieval starter: students answer from memory, then self-mark. " + L.get("starter_note", ""), "%d–%d" % (L["_first"] + 1, L["_first"] + 2)),
+           ("Intentions", 2, "Share the learning intentions.", str(L["_first"] + 3))]
+    for b in L["blocks"]:
+        sl = str(b["_slide"]) if b["_slide"] == b["_last"] else "%d–%d" % (b["_slide"], b["_last"])
+        seq.append((b.get("phase", {"lab": "Experiment", "task": "Student task", "check": "Check", "example": "Worked example"}.get(b["k"], "Teach")), b["m"], b.get("plan", b.get("note", b["t"])), sl))
+    seq.append(("Exit ticket", L.get("exit_min", 5), "Exit ticket, then set homework.", "%d–%d" % (L["_exit"], L["_last"])))
+    return seq
+
+
+def to_pdf(paths, outdir):
+    prof = tempfile.mkdtemp()
+    subprocess.run(["soffice", "-env:UserInstallation=file://" + prof, "--headless", "--convert-to", "pdf", "--outdir", outdir] + paths,
+                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=600, check=True)
+    shutil.rmtree(prof, ignore_errors=True)
+
+
+def build(n):
+    mod = importlib.import_module("ch%02d" % n); importlib.reload(mod)
+    ch = mod.CH
+    if hasattr(mod, "art"): mod.art()
+    out = os.path.join(ROOT, "physics", "teach", "%02d" % n); os.makedirs(out, exist_ok=True)
+    deckname = "ch%02d-teaching-slides.pptx" % n
+    D = Deck(ch); nslides = D.build(os.path.join(out, deckname))
+    docs = []
+    for i, L in enumerate(ch["lessons"]):
+        L["_seq"] = sequence(L)
+        p = os.path.join(out, "ch%02d-lesson-%d.docx" % (n, i + 1)); plan(ch, i, L, deckname, p); docs.append(p)
+    to_pdf(docs, out)
+    for p in docs:
+        if not os.path.exists(p[:-5] + ".pdf"): raise SystemExit("PDF missing: " + p)
+    print("Chapter %d: %d slides, %d lesson plans" % (n, nslides, len(docs)))
+    return ch
+
+
+if __name__ == "__main__":
+    args = sys.argv[1:]
+    nums = range(1, 32) if args == ["all"] else [int(a) for a in args]
+    for n in nums: build(n)

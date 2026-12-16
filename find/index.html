@@ -117,7 +117,7 @@ var TYP={
   course:["Whole Course","📚","whole course planner specification syllabus"]
 };
 var PH_SEC={"Revision Notes":"notes","Worked Examples":"notes","Common mistakes":"notes","A3 Poster":"notes","Keywords and Definitions":"kw","Student Worksheets":"ws","Chapter Tests":"tests","Examination Questions":"tests","Flashcards":"cards","Games":"games","Crosswords and Word Searches":"games","Simulation":"sims",
-  "Exam preparation":"tests","Revision":"notes","Formulae":"notes","Glossary":"kw","Numerical practice":"ws","Physics in Practice":"exp","Practical experiments":"exp","Skills":"ws","Physicists":"course","Planning":"course"};
+  "Exam preparation":"tests","Revision":"notes","Formulae":"notes","Glossary":"kw","Numerical practice":"ws","Physics in Practice":"exp","Practical experiments":"exp","Skills":"ws","Physicists":"course","Planning":"course","Teaching PowerPoints":"ppt","Lesson Plans":"plan"};
 var AG_SEC={"Student Notes":"notes","Revision Notes":"notes","Diagrams":"notes","Key Words":"kw","Worksheets":"ws","Practical Activities":"exp","Case Studies":"cases","Examination Questions":"tests","Marking Schemes":"tests","Multiple Choice Questions":"tests","Exam Preparation":"tests",
   "Specification":"course","Coursework":"exp","Exam preparation":"tests","Planning":"course"};
 /* Strand names, used only to make topic searches such as "electricity" or "soil" find every chapter in that strand */
@@ -129,7 +129,7 @@ function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&am
 function J(u){return fetch(u).then(function(r){if(!r.ok)throw new Error(u);return r.json()})}
 var R=[],CHS={},FM={};
 /* page count and file size, so teachers know what they are opening */
-function fm(o){var k=o.url.replace(/^\.\.\//,""),m=FM[k];if(!m)return o.fmt;var kb=m[1],sz=kb>=1024?(kb/1024).toFixed(1)+" MB":Math.max(kb,1)+" KB";return (/\.pptx$/.test(k)?"PowerPoint · "+m[0]+" slide"+(m[0]===1?"":"s"):"PDF · "+m[0]+" page"+(m[0]===1?"":"s"))+" · "+sz}
+function fm(o){var k=o.url.replace(/^\.\.\//,""),m=FM[k];if(!m)return o.fmt;var kb=m[1],sz=kb>=1024?(kb/1024).toFixed(1)+" MB":Math.max(kb,1)+" KB";if(/\.docx$/.test(k))return "Word · "+(kb>=1024?(kb/1024).toFixed(1)+" MB":Math.max(kb,1)+" KB");return (/\.pptx$/.test(k)?"PowerPoint · "+m[0]+" slide"+(m[0]===1?"":"s"):"PDF · "+m[0]+" page"+(m[0]===1?"":"s"))+" · "+sz}
 function add(o){o.hay=(o.title+" "+(o.ctl||"")+" "+(o.extra||"")+" "+TYP[o.t][0]+" "+TYP[o.t][2]+" "+SUB[o.s].n).toLowerCase();R.push(o)}
 function loadLC(key,dir,SEC,B){
   return Promise.all([J(dir+"manifest.json"),J(dir+"exps.json").catch(function(){return []})]).then(function(a){

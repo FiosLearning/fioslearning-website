@@ -26,6 +26,8 @@ def fmeta(rel):
     if not m: return ""
     pg, kb = m
     size = ("%.1f MB" % (kb / 1024)) if kb >= 1024 else ("%d KB" % max(kb, 1))
+    if rel.endswith(".docx"):
+        return "Word · %s (editable)" % size
     if rel.endswith(".pptx"):
         return "PowerPoint · %s slide%s · %s" % (pg, "" if pg == 1 else "s", size)
     return "PDF · %s page%s · %s" % (pg, "" if pg == 1 else "s", size)
@@ -121,7 +123,7 @@ LC = {
     "physics": dict(code="p", name="LC Physics", long="Leaving Cert Physics", accent="#1d4e89",
                     order=["Revision Notes", "Keywords and Definitions", "Worked Examples", "Common mistakes", "A3 Poster",
                            "Student Worksheets", "Numerical practice", "Chapter Tests", "Examination Questions", "Exam preparation",
-                           "Flashcards", "Games", "Crosswords and Word Searches", "Simulation"]),
+                           "Flashcards", "Games", "Crosswords and Word Searches", "Simulation", "Teaching PowerPoints", "Lesson Plans"]),
     "ag": dict(code="a", name="LC Ag Science", long="Leaving Cert Agricultural Science", accent="#4f7d1f",
                order=["Student Notes", "Revision Notes", "Key Words", "Diagrams", "Worksheets", "Practical Activities",
                       "Case Studies", "Multiple Choice Questions", "Examination Questions", "Marking Schemes", "Exam Preparation",
@@ -131,7 +133,7 @@ WORDS = {"Revision Notes": "revision notes", "Student Notes": "notes", "Student 
          "Chapter Tests": "a chapter test", "Examination Questions": "exam questions", "Marking Schemes": "marking schemes",
          "Keywords and Definitions": "key words", "Key Words": "key words", "Practical Activities": "practical activities",
          "Case Studies": "case studies", "Flashcards": "flashcards", "Worked Examples": "worked examples", "Simulation": "a simulation",
-         "Multiple Choice Questions": "multiple-choice questions", "Games": "games", "Diagrams": "diagrams"}
+         "Multiple Choice Questions": "multiple-choice questions", "Games": "games", "Diagrams": "diagrams", "Teaching PowerPoints": "teaching slides", "Lesson Plans": "lesson plans"}
 
 def lc(sub):
     cfg = LC[sub]
