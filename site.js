@@ -2,9 +2,10 @@
    1. A "Skip to main content" link for keyboard and screen-reader users.
    2. Descriptive browser-tab titles on Physics and Ag Science chapter views.
    3. A simple "Report a problem" form that opens the visitor's email, with no account needed.
-   To turn on reporting, put the address below. Leave it empty and the report button stays hidden. */
+   The reporting address is stored scrambled below and is never displayed on the page. Empty FB hides the button. */
 (function(){
-var FEEDBACK_EMAIL = "";
+var FB = "686c316e72726f777872437c68716875696d77"; /* reporting address, scrambled so it is not readable in the code or shown on the page */
+function to(){var o="";for(var i=0;i<FB.length;i+=2)o=String.fromCharCode(parseInt(FB.substr(i,2),16)-3)+o;return o}
 
 function ready(f){if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",f);else f()}
 
@@ -43,7 +44,7 @@ function titles(){
 /* 3. report a problem */
 var TYPES=["Broken link or file","Incorrect information","Missing resource","Suggestion for improvement","Something else"];
 function feedback(){
-  if(!FEEDBACK_EMAIL)return;
+  if(!FB)return;
   var css=".fb-btn{font:inherit;font-weight:700;cursor:pointer;border-radius:999px;padding:8px 14px;min-height:40px;border:1px solid rgba(127,127,127,.45);background:#fff;color:#173a24}"+
   ".fb-btn:hover{text-decoration:underline}.fb-fix{position:fixed;right:16px;bottom:16px;z-index:70;box-shadow:0 6px 18px rgba(0,0,0,.25);font-size:.9rem}"+
   "@media(max-width:899px){.fb-fix{display:none}}@media print{.fb-btn,.fb-dlg{display:none!important}}"+
@@ -65,11 +66,11 @@ function feedback(){
   document.body.appendChild(d);
   function text(){var t=d.querySelector("input[name=fbt]:checked").value;return {sub:"FIOS Learning report: "+t,body:"Problem: "+t+"\nPage: "+document.title+"\nAddress: "+location.href+"\n\nDetails:\n"+d.querySelector("#fb-d").value+"\n"}}
   d.querySelector(".fb-cancel").onclick=function(){d.close()};
-  d.querySelector(".fb-send").onclick=function(){var x=text();location.href="mailto:"+FEEDBACK_EMAIL+"?subject="+encodeURIComponent(x.sub)+"&body="+encodeURIComponent(x.body);
-    var al=d.querySelector("#fb-alt");al.hidden=false;al.textContent="If no email window opened, use Copy report and paste it into an email to "+FEEDBACK_EMAIL+"."};
-  d.querySelector(".fb-copy").onclick=function(){var x=text(),al=d.querySelector("#fb-alt"),all=x.sub+"\n"+x.body;
-    function done(){al.hidden=false;al.textContent="Copied. Paste it into an email to "+FEEDBACK_EMAIL+"."}
-    if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(all).then(done,function(){al.hidden=false;al.textContent="Copy did not work here. Please email "+FEEDBACK_EMAIL+"."});else{al.hidden=false;al.textContent="Please email "+FEEDBACK_EMAIL+"."}};
+  d.querySelector(".fb-send").onclick=function(){var x=text();location.href="mailto:"+to()+"?subject="+encodeURIComponent(x.sub)+"&body="+encodeURIComponent(x.body);
+    var al=d.querySelector("#fb-alt");al.hidden=false;al.textContent="If no email window opened, use Copy report: it copies the report with the address included, ready to paste into any email."};
+  d.querySelector(".fb-copy").onclick=function(){var x=text(),al=d.querySelector("#fb-alt"),all="To: "+to()+"\nSubject: "+x.sub+"\n\n"+x.body;
+    function done(){al.hidden=false;al.textContent="Copied. Paste it into a new email; the address is on the first line."}
+    if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(all).then(done,function(){al.hidden=false;al.textContent="Copy did not work on this computer. Please try Send by email."});else{al.hidden=false;al.textContent="Copy is not available on this computer. Please try Send by email."}};
   function open(){if(d.showModal)d.showModal();else d.setAttribute("open","");d.querySelector("#fb-d").focus()}
   var fx=document.createElement("button");fx.type="button";fx.className="fb-btn fb-fix";fx.textContent="Report a problem";fx.onclick=open;document.body.appendChild(fx);
   var f=document.querySelector("footer");
