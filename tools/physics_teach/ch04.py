@@ -6,10 +6,10 @@ RES = ["FIOS Chapter 4 Revision Notes (PDF)", "FIOS Chapter 4 Keywords and Defin
 SPEC = ["Strand 2.3: Wave behaviour caused by the interaction of waves with their environment", "Unifying strand: Modelling in physics"]
 
 def art():
-    o.lens_diagram("ch04_beyond2f.png", 6, 2.5, title="Object beyond 2F")
-    o.lens_diagram("ch04_f2f.png", 4, 2.5, title="Object between F and 2F")
-    o.lens_diagram("ch04_insidef.png", 1.5, 2.5, 1.0, title="Object inside F: a magnifying glass")
-    o.lens_diagram("ch04_diverging.png", 4, -2.5, title="Diverging lens")
+    o.lens_diagram("ch04_beyond2f.png", 6, 2.5)
+    o.lens_diagram("ch04_f2f.png", 4, 2.5)
+    o.lens_diagram("ch04_insidef.png", 1.5, 2.5, 1.0)
+    o.lens_diagram("ch04_diverging.png", 4, -2.5)
 
 L1 = dict(
     title="Converging and diverging lenses",
