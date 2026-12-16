@@ -1,0 +1,686 @@
+{
+ "month": "03",
+ "updated": "2026-12-16",
+ "entries": [
+  {
+   "d": "03-01",
+   "y": 1872,
+   "c": "environment",
+   "k": "Established",
+   "h": "Yellowstone becomes the world’s first national park",
+   "s": "United States President Ulysses S. Grant signed a law setting aside a huge area of wild land in Wyoming and Montana as Yellowstone National Park. It is widely regarded as the first national park in the world: land protected for everyone to enjoy rather than being sold off for farming, mining or logging. Yellowstone sits on top of a giant volcanic system, a supervolcano whose heat powers more than half of all the geysers on Earth, along with bubbling mud pots and colourful hot springs. The most famous geyser, Old Faithful, erupts regularly, roughly every hour and a half. The idea of national parks has since spread around the world, including Ireland’s own six national parks.",
+   "f": "The bright colours of Yellowstone’s hot springs come from heat-loving microorganisms, each type thriving at a different temperature.",
+   "u": "https://en.wikipedia.org/wiki/Yellowstone_National_Park",
+   "src": "Wikipedia: Yellowstone National Park",
+   "co": [
+    [
+     "jc",
+     15,
+     "Conservation of ecological biodiversity"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "03-02",
+   "y": 1969,
+   "c": "tech",
+   "k": "First flight",
+   "h": "Concorde takes to the sky",
+   "s": "The supersonic airliner Concorde made its first flight from Toulouse in France. Built jointly by British and French engineers, it could cruise at more than twice the speed of sound, crossing the Atlantic from London to New York in about three and a half hours, roughly half the time of an ordinary airliner. Flying faster than sound creates a shock wave that reaches the ground as a loud sonic boom, so Concorde was only allowed to fly supersonically over the sea. Friction with the air at such speeds heated its skin so much that the aircraft stretched by several centimetres in flight. High costs and falling passenger numbers led to its retirement in 2003.",
+   "f": "The speed of sound in air is about 340 m/s, or roughly 1,225 km/h at sea level.",
+   "u": "https://en.wikipedia.org/wiki/Concorde",
+   "src": "Wikipedia: Concorde",
+   "co": [
+    [
+     "physics",
+     16,
+     "Vibrations and Sound"
+    ],
+    [
+     "jc",
+     31,
+     "Speed, velocity and acceleration"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "03-03",
+   "y": 1918,
+   "c": "biology",
+   "k": "Born",
+   "h": "Arthur Kornberg and the enzyme that copies DNA",
+   "s": "Arthur Kornberg was born in New York City. As a biochemist, he wanted to understand how a cell makes an exact copy of its DNA before it divides. In the 1950s he isolated an enzyme from bacteria that could join DNA building blocks together in the right order, using an existing strand as a template. This enzyme is called DNA polymerase. It showed, at the level of molecules, how genetic information is faithfully passed on from cell to cell. Kornberg shared the 1959 Nobel Prize in Physiology or Medicine with Severo Ochoa for their discoveries about how DNA and RNA are made. DNA polymerases are now essential tools in genetic testing and forensic science.",
+   "f": "Kornberg’s son Roger also won a Nobel Prize, for chemistry in 2006, for showing how DNA is copied into RNA.",
+   "u": "https://en.wikipedia.org/wiki/Arthur_Kornberg",
+   "src": "Wikipedia: Arthur Kornberg",
+   "co": [
+    [
+     "jc",
+     10,
+     "Inheritance and variation"
+    ],
+    [
+     "jc",
+     3,
+     "Cell structure"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "03-04",
+   "y": 1904,
+   "c": "space",
+   "k": "Born",
+   "h": "George Gamow and the echo of the Big Bang",
+   "s": "George Gamow was born in Odessa, in what is now Ukraine. In 1928 he explained alpha decay, a type of radioactivity, using the strange quantum idea that particles can ‘tunnel’ through barriers that should be impossible to cross. Later, in the United States, he turned to the origin of the universe. In 1948 Gamow and his student Ralph Alpher published a famous paper on how the lightest chemical elements could have formed in the hot, dense early universe. Gamow and his colleagues also predicted that the universe should still be filled with faint radiation left over from its fiery beginning. That cosmic microwave background was detected in 1965, strong evidence for the Big Bang.",
+   "f": "Gamow added physicist Hans Bethe’s name to the 1948 paper as a joke, so that the authors read Alpher, Bethe, Gamow, like alpha, beta, gamma.",
+   "u": "https://en.wikipedia.org/wiki/George_Gamow",
+   "src": "Wikipedia: George Gamow",
+   "co": [
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ],
+    [
+     "physics",
+     29,
+     "The Atom, the Nucleus and Radioactivity"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "03-05",
+   "y": 1938,
+   "c": "biology",
+   "k": "Born",
+   "h": "Lynn Margulis and the cells that swallowed each other",
+   "s": "Lynn Margulis was born in Chicago. As a young biologist she argued for a startling idea about the origin of complex cells. She proposed that mitochondria, the parts of our cells that release energy in respiration, and chloroplasts, the parts of plant cells that carry out photosynthesis, were once free-living bacteria. Long ago, she suggested, they were taken inside larger cells and, instead of being digested, lived on inside them in partnership. This is the endosymbiotic theory. Her key paper was rejected by about fifteen journals before it was published in 1967. Today the evidence is overwhelming: mitochondria and chloroplasts even have their own DNA, which resembles that of bacteria.",
+   "f": "Your mitochondria are inherited only from your mother, because sperm cells do not pass theirs on.",
+   "u": "https://en.wikipedia.org/wiki/Lynn_Margulis",
+   "src": "Wikipedia: Lynn Margulis",
+   "co": [
+    [
+     "jc",
+     3,
+     "Cell structure"
+    ],
+    [
+     "jc",
+     7,
+     "Respiration"
+    ],
+    [
+     "jc",
+     8,
+     "Photosynthesis"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "03-06",
+   "y": 1787,
+   "c": "physics",
+   "k": "Born",
+   "h": "Joseph von Fraunhofer and the dark lines in sunlight",
+   "s": "Joseph von Fraunhofer was born in Straubing, Bavaria. Orphaned at eleven, he was apprenticed to a harsh glassmaker, and in 1801 he was buried when the workshop collapsed. His rescue was led by the local prince, who then helped him with books and money. Fraunhofer became an expert maker of high-quality glass and lenses. When he passed sunlight through a prism, he noticed hundreds of fine dark lines crossing the spectrum, and mapped 574 of them. Decades later, scientists realised these lines are caused by chemical elements in the Sun absorbing particular wavelengths. Fraunhofer’s lines made it possible to discover what stars are made of without ever visiting them.",
+   "f": "Fraunhofer also built some of the first diffraction gratings, the same device you may use in the Leaving Cert wavelength experiment.",
+   "u": "https://en.wikipedia.org/wiki/Joseph_von_Fraunhofer",
+   "src": "Wikipedia: Joseph von Fraunhofer",
+   "co": [
+    [
+     "physics",
+     17,
+     "The Wave Nature of Light"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "03-07",
+   "y": 1849,
+   "c": "agri",
+   "k": "Born",
+   "h": "Luther Burbank and the potato that came to Ireland",
+   "s": "Luther Burbank was born in Lancaster, Massachusetts. He became one of the most famous plant breeders in history, developing more than 800 new strains and varieties of fruits, vegetables, flowers and grains. Burbank worked by crossing plants, growing huge numbers of seedlings and carefully selecting the few with the most useful features. His best-known creation is the Russet Burbank potato, a variety with a brownish skin. It had an important link to Ireland: because it was somewhat resistant to late blight, the disease that devastated Irish potato crops during the Great Famine, it was exported to Ireland. The Russet Burbank is still widely grown and is used for many chips.",
+   "f": "Late blight is caused by a fungus-like organism called Phytophthora infestans, which still threatens potato crops today.",
+   "u": "https://en.wikipedia.org/wiki/Luther_Burbank",
+   "src": "Wikipedia: Luther Burbank",
+   "co": [
+    [
+     "ag",
+     14,
+     "Potatoes"
+    ],
+    [
+     "ag",
+     10,
+     "Applied Plant Genetics"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "03-08",
+   "y": 1879,
+   "c": "chemistry",
+   "k": "Born",
+   "h": "Otto Hahn, who split the atom by chemistry",
+   "s": "Otto Hahn was born in Frankfurt am Main, Germany. He became a leading radiochemist, an expert at identifying tiny amounts of radioactive elements. In late 1938, working in Berlin with Fritz Strassmann, he bombarded uranium with neutrons and found barium among the products. Barium is a much lighter element, about half the mass of uranium. Hahn’s long-time colleague Lise Meitner, who had fled Nazi Germany, and her nephew Otto Frisch explained what had happened: the uranium nucleus had split in two. They called it nuclear fission. Hahn received the 1944 Nobel Prize in Chemistry; Meitner was not included, which is now widely seen as a serious injustice.",
+   "f": "Element 109, meitnerium, is named after Lise Meitner, a rare honour shared with very few other women.",
+   "u": "https://www.nobelprize.org/prizes/chemistry/1944/hahn/biographical/",
+   "src": "The Nobel Prize (nobelprize.org)",
+   "co": [
+    [
+     "physics",
+     30,
+     "Fission, Fusion and Nuclear Energy"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "03-09",
+   "y": 1960,
+   "c": "medicine",
+   "k": "First implant",
+   "n": "The date comes from Wikipedia’s list for 9 March; the Read More article on Scribner gives only the year.",
+   "h": "The Scribner shunt makes long-term dialysis possible",
+   "s": "In Seattle, doctor Belding Scribner fitted a patient, Clyde Shields, with a new device: a small U-shaped tube made of Teflon that permanently connected an artery to a vein in his arm. Kidneys filter waste from the blood, and when they fail, a dialysis machine can do the job instead. But until then, each dialysis session damaged the blood vessels, so it could only be used a few times. Scribner’s shunt could be connected to the machine again and again. Clyde Shields lived for more than eleven years. Because machines were scarce, Seattle doctors also had to decide who would be treated, which led to some of the first public debates about medical ethics.",
+   "f": "Healthy kidneys filter roughly 180 litres of blood plasma every day.",
+   "u": "https://en.wikipedia.org/wiki/Belding_H._Scribner",
+   "src": "Wikipedia: Belding H. Scribner; Wikipedia: March 9",
+   "co": [
+    [
+     "jc",
+     12,
+     "Human health"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "03-10",
+   "y": 1876,
+   "c": "tech",
+   "k": "First call",
+   "n": "Bell’s telephone patent had been granted three days earlier, on 7 March 1876.",
+   "h": "‘Mr Watson, come here’: the first telephone call",
+   "s": "In his workshop in Boston, Alexander Graham Bell spoke into his new invention and called to his assistant, Thomas Watson, in the next room: ‘Mr Watson, come here, I want to see you.’ Watson heard the words through the receiver. It was the first successful telephone call. A telephone converts the vibrations of sound waves into a changing electric current, sends it along a wire, and then converts it back into vibrations, and sound, at the other end. Bell, who was born in Edinburgh, had spent years teaching deaf people to speak, and his deep knowledge of how sound and speech work helped him with the invention.",
+   "f": "Bell taught deaf students, including Helen Keller, and much of his life’s work was devoted to deaf education.",
+   "u": "https://en.wikipedia.org/wiki/Alexander_Graham_Bell",
+   "src": "Wikipedia: Alexander Graham Bell",
+   "co": [
+    [
+     "physics",
+     16,
+     "Vibrations and Sound"
+    ],
+    [
+     "physics",
+     27,
+     "Electromagnetic Induction"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "03-11",
+   "y": 2011,
+   "c": "environment",
+   "k": "Event",
+   "h": "The Tōhoku earthquake and tsunami",
+   "s": "At 2:46 in the afternoon local time, one of the most powerful earthquakes ever recorded, magnitude 9.0 to 9.1, struck off the north-east coast of Japan. It happened where the Pacific Plate is sinking beneath the plate under northern Japan. The sudden movement of the seabed raised a huge tsunami, which reached heights of up to about 40 metres in places and swept far inland. Nearly 20,000 people died. The tsunami also flooded the Fukushima Daiichi nuclear power plant, knocking out the cooling systems and causing meltdowns in three reactors. The earthquake was so large that it shifted Earth’s axis slightly and shortened the length of the day by a tiny fraction of a second.",
+   "f": "The earthquake shortened the day by about 1.8 microseconds, by redistributing mass in the Earth.",
+   "u": "https://en.wikipedia.org/wiki/2011_T%C5%8Dhoku_earthquake_and_tsunami",
+   "src": "Wikipedia: 2011 Tōhoku earthquake and tsunami",
+   "co": [
+    [
+     "physics",
+     15,
+     "Waves and Wave Motion"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "03-12",
+   "y": 1824,
+   "c": "physics",
+   "k": "Born",
+   "h": "Gustav Kirchhoff and the laws of electric circuits",
+   "s": "Gustav Kirchhoff was born in Königsberg, Prussia (now Kaliningrad in Russia). While still a student, in 1845, he announced two simple rules for electric circuits that are still used by every electrical engineer. The first says that the total current flowing into a junction equals the total current flowing out, because charge cannot build up or disappear. The second says that around any closed loop in a circuit, the voltage gains and drops add up to zero, which is a result of the conservation of energy. Later, working with Robert Bunsen, Kirchhoff studied the light given off by heated elements and used spectroscopy to discover two new elements, caesium and rubidium.",
+   "f": "Kirchhoff’s current rule is why the currents in the branches of a parallel circuit add up to the total current.",
+   "u": "https://mathshistory.st-andrews.ac.uk/Biographies/Kirchhoff/",
+   "src": "MacTutor History of Mathematics, University of St Andrews",
+   "co": [
+    [
+     "physics",
+     22,
+     "Resistance"
+    ],
+    [
+     "jc",
+     35,
+     "Constructing electrical and electronic circuits"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "03-13",
+   "y": 1781,
+   "c": "space",
+   "k": "Discovered",
+   "h": "William Herschel finds a new planet",
+   "s": "From the garden of his house in Bath, England, the musician and amateur astronomer William Herschel was scanning the sky with a telescope he had built himself. He noticed an object that appeared as a small disc rather than a point of light like a star. Herschel first reported it as a comet, but other astronomers soon worked out from its slow movement and nearly circular orbit that it was a planet, beyond Saturn. It was the first planet discovered with a telescope and it doubled the known size of the Solar System. Herschel wanted to name it ‘George’s Star’ after King George III, but the name Uranus was eventually adopted.",
+   "f": "Herschel’s sister, Caroline Herschel, also became an astronomer and discovered several comets.",
+   "u": "https://en.wikipedia.org/wiki/Uranus",
+   "src": "Wikipedia: Uranus",
+   "co": [
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "03-14",
+   "y": 1879,
+   "c": "physics",
+   "k": "Born",
+   "h": "Albert Einstein is born",
+   "s": "Albert Einstein was born in Ulm, in the kingdom of Württemberg, Germany. In 1905, while working as a clerk in the Swiss patent office, he published a remarkable series of papers. One explained the photoelectric effect by treating light as made of packets of energy, now called photons. Another introduced his special theory of relativity, which showed that measurements of time and space depend on how fast you are moving, and led to the famous equation E = mc², linking mass and energy. In 1915 his general theory of relativity described gravity as the bending of space and time. Einstein received the 1921 Nobel Prize in Physics for his explanation of the photoelectric effect.",
+   "f": "14 March is also Pi Day, because in the American date format it is written 3/14.",
+   "u": "https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/",
+   "src": "The Nobel Prize (nobelprize.org)",
+   "co": [
+    [
+     "physics",
+     28,
+     "The Electron"
+    ],
+    [
+     "physics",
+     30,
+     "Fission, Fusion and Nuclear Energy"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "03-15",
+   "y": 1854,
+   "c": "medicine",
+   "k": "Born",
+   "h": "Emil von Behring and the first Nobel Prize for medicine",
+   "s": "Emil von Behring was born at Hansdorf, in what was then Prussia. Diphtheria was a terrifying disease that mainly killed young children by blocking their airways. Working with the Japanese scientist Shibasaburō Kitasato in 1890, Behring showed that animals infected with diphtheria or tetanus produced substances in their blood, called antitoxins, that neutralised the poisons made by the bacteria. Blood serum containing these antitoxins could be injected into sick patients to treat them. This serum therapy saved huge numbers of children’s lives. In 1901 Behring received the first ever Nobel Prize in Physiology or Medicine. His work helped lay the foundations of immunology.",
+   "f": "The antitoxins Behring discovered are what we now call antibodies, made by white blood cells.",
+   "u": "https://www.nobelprize.org/prizes/medicine/1901/behring/biographical/",
+   "src": "The Nobel Prize (nobelprize.org)",
+   "co": [
+    [
+     "jc",
+     12,
+     "Human health"
+    ],
+    [
+     "jc",
+     13,
+     "Microorganisms"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "03-16",
+   "y": 1926,
+   "c": "space",
+   "k": "Launched",
+   "h": "Robert Goddard launches the first liquid-fuelled rocket",
+   "s": "In a snowy field in Auburn, Massachusetts, physicist Robert Goddard launched a rocket powered by petrol and liquid oxygen. It rose about 12 metres, flew for two and a half seconds and landed about 56 metres away in a cabbage patch. It may not sound impressive, but it was the first flight of a liquid-fuelled rocket, the same basic technology later used to send people to the Moon. A rocket works by Newton’s third law: it pushes hot gases out backwards, and the gases push the rocket forwards. In 1920 the New York Times had mocked Goddard, claiming rockets could not work in a vacuum. In 1969, as Apollo 11 flew to the Moon, it printed a correction.",
+   "f": "Rockets work even better in the vacuum of space, because there is no air resistance slowing them down.",
+   "u": "https://en.wikipedia.org/wiki/Robert_H._Goddard",
+   "src": "Wikipedia: Robert H. Goddard",
+   "co": [
+    [
+     "physics",
+     8,
+     "Force, Mass and Momentum"
+    ],
+    [
+     "jc",
+     32,
+     "Forces"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "03-17",
+   "y": 1785,
+   "c": "biology",
+   "ie": 1,
+   "k": "Born",
+   "h": "Ellen Hutchins, Bantry’s pioneering botanist",
+   "s": "On St Patrick’s Day, Ellen Hutchins was born at Ballylickey House on Bantry Bay, County Cork. Although she suffered from poor health, she spent years exploring the shores, woods and hills around Bantry, collecting and identifying seaweeds, lichens, mosses and liverworts. These simple plants and algae were little studied at the time, and she found many species that were new to Ireland and some that were new to science. She made beautiful, accurate drawings and sent specimens to leading botanists in Britain, who named several species after her. She died in 1815, aged only 29. Today she is often described as Ireland’s first female botanist, and a festival in Bantry celebrates her work.",
+   "f": "Lichens are partnerships between a fungus and an alga, and many are sensitive indicators of clean air.",
+   "u": "https://en.wikipedia.org/wiki/Ellen_Hutchins",
+   "src": "Wikipedia: Ellen Hutchins",
+   "co": [
+    [
+     "jc",
+     14,
+     "Ecology and habitat study"
+    ],
+    [
+     "ag",
+     11,
+     "Plant Classification and Identification"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "03-18",
+   "y": 1858,
+   "c": "tech",
+   "k": "Born",
+   "h": "Rudolf Diesel and the engine with no spark",
+   "s": "Rudolf Diesel was born in Paris to German parents. He set out to build a more efficient engine than the steam engines and petrol engines of his day. His idea was compression ignition: air is squeezed so hard inside the cylinder that it becomes very hot, and when fuel is sprayed in, it ignites by itself without needing a spark plug. He received a patent in 1892 and built working engines within a few years. Diesel engines are more efficient than petrol engines and became the standard power source for tractors, lorries, ships and trains. In 1900 one of his engines was demonstrated running on peanut oil, an early example of a biofuel.",
+   "f": "When a gas is compressed quickly, work is done on it and its temperature rises, which is exactly what ignites the fuel in a diesel engine.",
+   "u": "https://en.wikipedia.org/wiki/Rudolf_Diesel",
+   "src": "Wikipedia: Rudolf Diesel",
+   "co": [
+    [
+     "physics",
+     14,
+     "Heat Transfer and Temperature Change"
+    ],
+    [
+     "jc",
+     33,
+     "Energy and energy conversions"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "03-19",
+   "y": 1943,
+   "c": "environment",
+   "k": "Born",
+   "h": "Mario Molina and the hole in the ozone layer",
+   "s": "Mario Molina was born in Mexico City. In 1974, working with Sherwood Rowland at the University of California, he showed that chemicals called CFCs, then widely used in aerosol sprays and fridges, could drift high into the stratosphere. There, ultraviolet light breaks them apart, releasing chlorine atoms that destroy ozone. The ozone layer protects life on Earth by absorbing harmful ultraviolet radiation. Their warning was confirmed in the 1980s when scientists discovered a large ‘ozone hole’ over Antarctica. This led to the Montreal Protocol, an international agreement to phase out CFCs. Molina, Rowland and Paul Crutzen shared the 1995 Nobel Prize in Chemistry.",
+   "f": "A single chlorine atom can destroy many thousands of ozone molecules before it is removed from the stratosphere.",
+   "u": "https://www.nobelprize.org/prizes/chemistry/1995/molina/facts/",
+   "src": "The Nobel Prize (nobelprize.org)",
+   "co": [
+    [
+     "jc",
+     39,
+     "The water cycle, carbon cycle and climate change"
+    ],
+    [
+     "jc",
+     28,
+     "Sustainability and chemistry"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "03-20",
+   "y": 1800,
+   "c": "physics",
+   "k": "Letter written",
+   "n": "This is the date on Volta’s letter. His description was published later in 1800.",
+   "h": "Volta describes the first battery",
+   "s": "The Italian physicist Alessandro Volta wrote a letter to the Royal Society in London describing a remarkable new device. It was a pile of alternating discs of two different metals, zinc and copper or silver, separated by pieces of cloth or card soaked in salt water. Connecting wires to the top and bottom of the pile produced a steady electric current. Before this, scientists could only produce brief sparks of static electricity. Volta’s pile was the first battery, and it allowed scientists to experiment with continuous electric currents, leading quickly to the discovery of electrolysis and, later, to electromagnetism. The unit of potential difference, the volt (V), is named after him.",
+   "f": "You can make a simple battery from a lemon, a copper coin and a galvanised (zinc-coated) nail.",
+   "u": "https://en.wikipedia.org/wiki/Voltaic_pile",
+   "src": "Wikipedia: Voltaic pile",
+   "co": [
+    [
+     "physics",
+     21,
+     "Electric Potential and Potential Difference"
+    ],
+    [
+     "jc",
+     34,
+     "Current electricity"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "03-21",
+   "y": 1866,
+   "c": "space",
+   "k": "Born",
+   "h": "Antonia Maury, who sorted the stars",
+   "s": "Antonia Maury was born in Cold Spring, New York. She worked at Harvard College Observatory as one of the ‘Harvard computers’, a group of women employed to analyse photographs of the spectra of stars. Maury studied the patterns of lines in thousands of stellar spectra very closely and devised her own detailed classification system, which included how sharp or fuzzy the lines were. Her supervisors were not convinced, but the Danish astronomer Ejnar Hertzsprung realised that her extra detail revealed the difference between giant stars and ordinary dwarf stars of the same colour. This helped lead to the Hertzsprung–Russell diagram, one of the most important tools in astronomy.",
+   "f": "Maury was the niece of Henry Draper, a pioneer of photographing the spectra of stars.",
+   "u": "https://en.wikipedia.org/wiki/Antonia_Maury",
+   "src": "Wikipedia: Antonia Maury",
+   "co": [
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "03-22",
+   "y": 1995,
+   "c": "space",
+   "k": "Landed",
+   "h": "Valeri Polyakov returns after 437 days in space",
+   "s": "Russian cosmonaut Valeri Polyakov landed back on Earth after about 437 days on board the Mir space station, the longest single spaceflight ever made by a human. Polyakov was a doctor, and the purpose of his mission was to find out how the human body copes with long periods of weightlessness, an essential question for any future journey to Mars, which could take a year or more each way. In microgravity, muscles weaken and bones lose calcium because they no longer have to support the body’s weight. Polyakov exercised every day and carried out medical tests on himself. When he landed, he walked from the capsule to show that it could be done.",
+   "f": "Astronauts can grow a few centimetres taller in space because their spines stretch without gravity pressing down on them.",
+   "u": "https://en.wikipedia.org/wiki/Valeri_Polyakov",
+   "src": "Wikipedia: Valeri Polyakov",
+   "co": [
+    [
+     "physics",
+     9,
+     "Density, Pressure and Gravity"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "03-23",
+   "y": 1989,
+   "c": "chemistry",
+   "k": "Announced",
+   "h": "The cold fusion claim: a lesson in how science checks itself",
+   "s": "At a press conference at the University of Utah, chemists Martin Fleischmann and Stanley Pons announced that they had produced nuclear fusion at room temperature in a simple tabletop experiment, passing electricity through heavy water with a palladium electrode. If true, it would have offered almost limitless cheap energy, and the announcement caused worldwide excitement. Laboratories around the world rushed to repeat the experiment, but most could not reproduce the excess heat, and the nuclear particles that fusion should produce were missing or far too few. Within months, most scientists had rejected the claim. It is a famous example of why results must be reproducible and checked by other scientists.",
+   "f": "Real nuclear fusion, which powers the Sun, needs temperatures of many millions of degrees.",
+   "u": "https://en.wikipedia.org/wiki/Cold_fusion",
+   "src": "Wikipedia: Cold fusion",
+   "co": [
+    [
+     "physics",
+     30,
+     "Fission, Fusion and Nuclear Energy"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "03-24",
+   "y": 1989,
+   "c": "environment",
+   "k": "Event",
+   "h": "The Exxon Valdez oil spill",
+   "s": "Shortly after midnight, the oil tanker Exxon Valdez ran aground on a reef in Prince William Sound, Alaska, and spilled about 41 million litres of crude oil into the sea. The oil spread along about 2,000 kilometres of coastline. Hundreds of thousands of seabirds died, along with thousands of sea otters, seals and other wildlife, and local fishing communities were badly affected. Oil floats on water because it is less dense, and it coats feathers and fur so that animals lose their insulation. Decades later, scientists still found oil beneath beaches. The disaster led to new laws in the United States requiring oil tankers to be built with double hulls.",
+   "f": "Microorganisms that naturally feed on oil help break down spills, a process called bioremediation.",
+   "u": "https://en.wikipedia.org/wiki/Exxon_Valdez_oil_spill",
+   "src": "Wikipedia: Exxon Valdez oil spill",
+   "co": [
+    [
+     "jc",
+     15,
+     "Conservation of ecological biodiversity"
+    ],
+    [
+     "jc",
+     30,
+     "Density"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "03-25",
+   "y": 1655,
+   "c": "space",
+   "k": "Discovered",
+   "h": "Christiaan Huygens discovers Titan",
+   "s": "The Dutch scientist Christiaan Huygens, using a telescope that he and his brother Constantijn had built, discovered a moon orbiting Saturn. It was later named Titan. It was only the second set of moons found around another planet, after Galileo’s discovery of the four large moons of Jupiter. Huygens also worked out that Saturn’s strange ‘ears’, seen by earlier astronomers, were actually a thin, flat ring surrounding the planet. Huygens was a remarkable all-round scientist: he invented the pendulum clock, which made accurate timekeeping possible, and developed a wave theory of light. Titan turned out to be the only moon in the Solar System with a thick atmosphere.",
+   "f": "Titan is bigger than the planet Mercury and has lakes and seas of liquid methane.",
+   "u": "https://en.wikipedia.org/wiki/Titan_(moon)",
+   "src": "Wikipedia: Titan (moon)",
+   "co": [
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "03-26",
+   "y": 1911,
+   "c": "biology",
+   "k": "Born",
+   "h": "Bernard Katz and how nerves talk to muscles",
+   "s": "Bernard Katz was born in Leipzig, Germany. He left Germany in 1935 and settled in London, where he spent most of his career at University College London. Katz studied the junction where a nerve meets a muscle. He showed that when a nerve signal arrives, chemical messengers are released from the nerve ending in tiny, fixed-sized packets, which then cross a microscopic gap to trigger the muscle to contract. This work explained a fundamental process in the nervous system: signals travel along nerves electrically but cross from cell to cell chemically. Katz shared the 1970 Nobel Prize in Physiology or Medicine for discoveries about how nerve signals are passed on.",
+   "f": "The gaps between nerve cells are called synapses, and they are only about 20 to 40 nanometres wide.",
+   "u": "https://www.nobelprize.org/prizes/medicine/1970/katz/biographical/",
+   "src": "The Nobel Prize (nobelprize.org)",
+   "co": [
+    [
+     "jc",
+     12,
+     "Human health"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "03-27",
+   "y": 1964,
+   "c": "environment",
+   "k": "Event",
+   "h": "The Great Alaska Earthquake",
+   "s": "On the evening of Good Friday, a magnitude 9.2 earthquake struck southern Alaska. It lasted about four and a half minutes and remains the most powerful earthquake ever recorded in North American history. The ground rose in some places and sank in others by several metres. It caused landslides and tsunamis, including a huge wave in a narrow inlet at Shoup Bay that reached about 67 metres high. The earthquake happened where the Pacific Plate dives beneath the North American Plate. Studying it helped scientists understand these subduction zones, at a time when the theory of plate tectonics was still being developed, and it improved tsunami warning systems around the Pacific.",
+   "f": "Each step of one on the earthquake magnitude scale means roughly 32 times more energy is released.",
+   "u": "https://en.wikipedia.org/wiki/1964_Alaska_earthquake",
+   "src": "Wikipedia: 1964 Alaska earthquake",
+   "co": [
+    [
+     "physics",
+     15,
+     "Waves and Wave Motion"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "03-28",
+   "y": 1979,
+   "c": "physics",
+   "k": "Event",
+   "h": "The Three Mile Island nuclear accident",
+   "s": "At the Three Mile Island nuclear power station near Harrisburg, Pennsylvania, a valve became stuck open and cooling water drained out of one of the reactors. Confusing instruments led the operators to misread what was happening, and part of the reactor core overheated and melted. It was the most serious accident at a commercial nuclear power plant in United States history. Some radioactive gas was released, but the containment building did its job, and studies found no clear health effects in the surrounding population. Even so, the accident badly shook public confidence in nuclear power, and dozens of planned reactors in the US were cancelled.",
+   "f": "Nuclear reactors must keep cooling their fuel even after shut-down, because radioactive decay continues to release heat.",
+   "u": "https://en.wikipedia.org/wiki/Three_Mile_Island_accident",
+   "src": "Wikipedia: Three Mile Island accident",
+   "co": [
+    [
+     "physics",
+     30,
+     "Fission, Fusion and Nuclear Energy"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "03-29",
+   "y": 1974,
+   "c": "space",
+   "k": "Flyby",
+   "h": "Mariner 10 makes the first visit to Mercury",
+   "s": "NASA’s Mariner 10 spacecraft flew past Mercury, the planet closest to the Sun, sending back the first close-up pictures of its cratered surface. To get there, it used a clever trick: in February 1974 it flew past Venus and used the planet’s gravity to bend its path and slow it down, the first ever gravity assist. This made Mariner 10 the first spacecraft to visit two planets. It went on to make three passes of Mercury in total and discovered that the planet has a magnetic field, which surprised scientists. Gravity assists are now used by many missions to save fuel, including the Voyager probes and the Parker Solar Probe.",
+   "f": "A day on Mercury, from one sunrise to the next, lasts about 176 Earth days, longer than its year of 88 days.",
+   "u": "https://en.wikipedia.org/wiki/Mariner_10",
+   "src": "Wikipedia: Mariner 10",
+   "co": [
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "03-30",
+   "y": 1842,
+   "c": "medicine",
+   "k": "Operation",
+   "n": "Long did not publish until 1849. The famous public demonstration of ether anaesthesia, by William Morton in Boston, took place on 16 October 1846.",
+   "h": "The first operation under ether",
+   "s": "In the small town of Jefferson, Georgia, doctor Crawford Long removed a tumour from the neck of a patient named James Venable, after first having him breathe ether vapour. Venable felt no pain during the operation. Before anaesthetics, surgery was a terrifying ordeal, carried out as quickly as possible while patients were held down. Long had noticed that friends who had inhaled ether at parties did not seem to feel the bruises they got. However, he did not publish his results until 1849, by which time others had demonstrated ether publicly and become famous for it. Anaesthesia transformed surgery, allowing longer and more careful operations.",
+   "f": "Modern general anaesthetics are carefully controlled mixtures of gases and drugs monitored by specialist doctors called anaesthetists.",
+   "u": "https://en.wikipedia.org/wiki/Crawford_Long",
+   "src": "Wikipedia: Crawford Long",
+   "co": [
+    [
+     "jc",
+     12,
+     "Human health"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "03-31",
+   "y": 1889,
+   "c": "tech",
+   "k": "Completed",
+   "n": "The tower was completed and inaugurated on this day. It opened to the public on 15 May 1889.",
+   "h": "The Eiffel Tower is completed",
+   "s": "Gustave Eiffel climbed to the top of his newly completed tower in Paris and raised the French flag. Built of wrought iron for the 1889 World’s Fair, it stood 300 metres tall and was the tallest structure in the world until 1930. Engineers designed its open lattice shape to resist the wind while using as little material as possible. The tower also shows thermal expansion very clearly. Metals expand when they are heated, so on a hot sunny day the side facing the Sun expands more than the shaded side, and the top of the tower can lean away from the Sun by up to about 18 centimetres. It shrinks back again as it cools.",
+   "f": "Many people hated the tower at first, and it was originally only meant to stand for 20 years.",
+   "u": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+   "src": "Wikipedia: Eiffel Tower",
+   "co": [
+    [
+     "physics",
+     13,
+     "Temperature and Thermometers"
+    ],
+    [
+     "jc",
+     16,
+     "Materials"
+    ]
+   ],
+   "img": null
+  }
+ ]
+}
