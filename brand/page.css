@@ -1,0 +1,60 @@
+/* FIOS Learning: plain chapter and module pages (forest green, cream and gold) */
+:root{--green:#173a24;--cream:#fbf8ef;--gold:#ffd166;--ink:#14263f;--muted:#4d5d70;--line:#e3dfd2}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--cream);color:var(--ink);font:18px/1.6 "Source Sans 3","Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+h1,h2,h3{font-family:Sora,"Segoe UI",system-ui,sans-serif;line-height:1.2;color:var(--ink)}
+a{color:var(--green)}
+a:focus-visible,button:focus-visible{outline:3px solid #b8860b;outline-offset:2px;border-radius:4px}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--gold);color:var(--ink);padding:10px 16px;font-weight:700;z-index:100}
+.skip:focus{left:10px;top:10px}
+.top{background:var(--green);color:#fff}
+.top .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-size:1.2rem}
+.brand b{font-weight:800}
+.top nav{display:flex;flex-wrap:wrap;gap:4px}
+.top nav a{color:#fff;text-decoration:none;font-weight:600;font-size:.95rem;padding:8px 10px;border-radius:8px;min-height:40px;display:inline-flex;align-items:center}
+.top nav a:hover{background:rgba(255,255,255,.12)}
+main{padding-top:18px;padding-bottom:40px}
+.crumbs{font-size:.92rem;color:var(--muted);margin:0 0 14px}
+.crumbs a{color:var(--muted)}
+.kick{margin:0;font-weight:700;color:var(--acc,var(--green));text-transform:uppercase;letter-spacing:.06em;font-size:.85rem}
+h1{font-size:clamp(1.8rem,4.5vw,2.6rem);margin:4px 0 10px}
+.lead{font-size:1.1rem;max-width:62ch;margin:0 0 16px}
+.spec{font-size:.95rem;color:var(--muted);max-width:75ch;border-left:4px solid var(--gold);padding:4px 0 4px 12px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 22px}
+.act{display:inline-flex;align-items:center;min-height:46px;padding:10px 18px;border-radius:12px;border:2px solid var(--acc,var(--green));color:var(--acc,var(--green));font-weight:700;text-decoration:none;background:#fff}
+.act.pri{background:var(--acc,var(--green));color:#fff}
+.act:hover{filter:brightness(1.08);text-decoration:underline}
+.blk{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin:18px 0}
+.blk h2{font-size:1.3rem;margin:0 0 10px}
+.blk h3{font-size:1.05rem;margin:18px 0 6px;color:var(--acc,var(--green))}
+.blk h3:first-of-type{margin-top:4px}
+.cols{columns:2 280px;column-gap:32px;padding-left:20px;margin:0}
+.cols li{break-inside:avoid;margin-bottom:4px}
+.res{list-style:none;margin:0;padding:0}
+.res li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 14px;padding:9px 0;border-bottom:1px solid #efece3}
+.res li:last-child{border-bottom:0}
+.res a{font-weight:700}
+.nm{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
+.ty{font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--acc,var(--green));background:#f1eee4;border-radius:6px;padding:1px 7px}
+.fmt{color:var(--muted);font-size:.88rem;white-space:nowrap}
+.kw{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px 24px;margin:0}
+.kw div{border-left:3px solid var(--gold);padding-left:10px}
+.kw dt{font-weight:700}
+.kw dd{margin:0;color:#2b3b52;font-size:.97rem}
+.lessons{padding-left:0;list-style:none;margin:0}
+.lessons li{padding:12px 0;border-bottom:1px solid #efece3}
+.lessons li:last-child{border-bottom:0}
+.lessons h3{margin:0 0 4px}
+.lessons p{margin:0 0 6px;color:var(--muted)}
+.lf{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
+.lf a{font-weight:700}
+.lf .fmt{margin-right:12px}
+.pn{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-top:24px}
+.pn a{font-weight:700;padding:10px 0}
+.foot{background:var(--green);color:#e8efe9;padding:22px 0;font-size:.95rem}
+.foot a{color:var(--gold)}
+@media(max-width:600px){body{font-size:17px}.blk{padding:14px 14px}.fmt{white-space:normal}}
+@media print{.top,.foot,.acts,.pn,.skip,.fb-btn{display:none!important}body{background:#fff}.blk{border:0;padding:0}}
