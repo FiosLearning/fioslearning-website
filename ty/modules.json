@@ -707,8 +707,8 @@
       "short": "Extreme Weather",
       "icon": "🌪️",
       "colour": "#2a6f97",
-      "status": "planned",
-      "blurb": "Storms, floods, lightning, earthquakes and volcanoes. Students model disasters in the lab, build earthquake-proof towers and write a disaster plan for their community.",
+      "status": "ready",
+      "blurb": "Storms, floods, lightning, earthquakes, volcanoes and tsunamis. Students model each disaster in the lab, respond to a Red Alert emergency every lesson, and present a disaster plan for their community.",
       "big_idea": "Natural disasters follow physical laws we can model, forecast and prepare for.",
       "dimensions": [
         "Civic and Community Engagement: a community disaster plan",
@@ -719,64 +719,77 @@
         {
           "n": 1,
           "title": "Wild Weather",
-          "summary": "Weather vs climate, and how weather warnings work in Ireland."
+          "summary": "Explain the difference between weather and climate."
         },
         {
           "n": 2,
           "title": "Storms and Air Pressure",
-          "summary": "What air pressure is, and how it drives storms."
+          "summary": "Show that air exerts pressure."
         },
         {
           "n": 3,
           "title": "Tornado in a Bottle",
-          "summary": "Make a vortex and explore how tornadoes form."
+          "summary": "Describe how tornadoes form."
         },
         {
           "n": 4,
           "title": "Floods",
-          "summary": "Model a flood plain and test flood defences."
+          "summary": "Explain how surfaces affect run-off and flooding."
         },
         {
           "n": 5,
           "title": "Lightning",
-          "summary": "Static electricity, how lightning forms and how to stay safe."
+          "summary": "Explain how objects become charged with static electricity."
         },
         {
           "n": 6,
           "title": "Earthquakes",
-          "summary": "Build towers that survive a jelly shake table."
+          "summary": "Explain what causes earthquakes."
         },
         {
           "n": 7,
           "title": "Volcanoes",
-          "summary": "Why some volcanoes explode and others ooze: viscosity investigations."
+          "summary": "Describe how volcanoes form."
         },
         {
           "n": 8,
           "title": "Tsunamis and Waves",
-          "summary": "Model waves in a tank and see what happens near the shore."
+          "summary": "Describe the parts of a wave."
         },
         {
           "n": 9,
           "title": "Forecasting and Careers",
-          "summary": "Build a simple weather station, and careers in meteorology and emergency planning."
+          "summary": "Describe the instruments used to measure weather."
         },
         {
           "n": 10,
           "title": "Disaster Response Plan",
-          "summary": "Plan your community's response to a disaster and present it."
+          "summary": "Plan a community response to a natural hazard using science from the module."
         }
       ],
       "equipment": [
-        "Plastic bottles, tape or a tornado connector",
-        "Trays, sand, soil, a watering can",
-        "Balloons, a wool cloth",
-        "Spaghetti, marshmallows, jelly in a baking tray",
-        "Honey, water, syrup, stopwatch",
-        "A long clear tank or plastic box",
-        "Thermometers, a rain gauge, card for a wind vane"
+        "Graph paper",
+        "Glasses, card, basin (demonstration)",
+        "Plastic bottles 500 ml with lids",
+        "Glass jars, balloons, rubber bands, straws",
+        "Pairs of 1.5 or 2 litre plastic bottles, tornado connectors (or washers and waterproof tape)",
+        "Food colouring",
+        "Trays (same size) for run-off",
+        "Soil, sand, plastic sheet or tile",
+        "Watering can or jug with holes, measuring jugs",
+        "Balloons, wool cloths, tissue, salt, pepper, empty cans",
+        "Jelly (enough for six baking trays), baking trays",
+        "Dry spaghetti, mini marshmallows",
+        "Honey, golden syrup, washing-up liquid",
+        "Ramps (boards or trays)",
+        "Long clear plastic tanks or boxes",
+        "Paper cups, pins, pencils with erasers, modelling clay, compasses",
+        "Stopwatches, rulers",
+        "Towels and trays",
+        "Large paper, markers"
       ],
-      "n": 9
+      "n": 9,
+      "folder": "extreme-weather"
     },
     {
       "id": "challenges",
