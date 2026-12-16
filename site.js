@@ -25,7 +25,7 @@ function skip(){
 /* 2. tab titles for hash routes that do not set their own */
 function titles(){
   var base=document.title;
-  if(!/Leaving Cert (Physics|Agricultural Science)/.test(base)||location.hash)return;
+  if(!/Leaving Cert (Physics|Agricultural Science)/.test(base))return;
   var subj=base.split("·").pop().trim();
   function upd(){
     setTimeout(function(){
@@ -37,6 +37,7 @@ function titles(){
     },80);
   }
   window.addEventListener("hashchange",function(){document.title=base;upd()});
+  setTimeout(upd,600);
 }
 
 /* 3. report a problem */
@@ -55,7 +56,7 @@ function feedback(){
   var st=document.createElement("style");st.textContent=css;document.head.appendChild(st);
   var d=document.createElement("dialog");d.className="fb-dlg";d.setAttribute("aria-labelledby","fb-h");
   d.innerHTML='<form method="dialog"><h2 id="fb-h">Report a problem</h2>'+
-    '<p class="fb-note">Spotted a mistake, a broken link or something missing? Tell us and we will fix it. This page’s address is added for you.</p>'+
+    '<p class="fb-note">Spotted a mistake, a broken link or something missing? Tell us and we will look into it. This page’s address is added for you.</p>'+
     '<fieldset><legend>What kind of problem?</legend>'+TYPES.map(function(t,i){return '<label><input type="radio" name="fbt" value="'+t+'"'+(i===0?" checked":"")+'> '+t+'</label>'}).join("")+'</fieldset>'+
     '<label for="fb-d" style="font-weight:700">Details</label><textarea id="fb-d" placeholder="For example: the answer to question 3 on the Chapter 5 worksheet says 20 N but it should be 2 N."></textarea>'+
     '<p class="fb-note">Please do not include personal details such as your name or school.</p>'+
