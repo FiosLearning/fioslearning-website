@@ -1,0 +1,654 @@
+{
+ "month": "12",
+ "updated": "2026-12-16",
+ "entries": [
+  {
+   "d": "12-01",
+   "y": 2023,
+   "c": "space",
+   "ie": 1,
+   "k": "Launched",
+   "h": "EIRSAT-1, Ireland’s first satellite, reaches orbit",
+   "s": "Ireland’s first satellite, EIRSAT-1, was launched on a SpaceX Falcon 9 rocket from Vandenberg in California. It was designed and built by students and staff at University College Dublin through the European Space Agency’s Fly Your Satellite! programme. EIRSAT-1 is a CubeSat, a small satellite built from standard ten-centimetre units, about the size of a large shoebox. It carried three Irish-made experiments: a detector for gamma-ray bursts, the most powerful explosions in the universe; a test of special surface coatings for spacecraft; and a system for controlling which way the satellite points using Earth’s magnetic field. The project gave hundreds of Irish students hands-on experience of real space engineering.",
+   "f": "The ‘EIR’ in EIRSAT stands for Educational Irish Research.",
+   "u": "https://en.wikipedia.org/wiki/EIRSAT-1",
+   "src": "Wikipedia: EIRSAT-1",
+   "co": [
+    [
+     "physics",
+     11,
+     "Circular Motion"
+    ],
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "12-02",
+   "y": 1942,
+   "c": "physics",
+   "k": "Event",
+   "h": "The first nuclear chain reaction",
+   "s": "Underneath the stands of an unused sports field at the University of Chicago, a team led by Enrico Fermi carried out the first controlled, self-sustaining nuclear chain reaction. Their reactor, Chicago Pile-1, was a carefully stacked pile of graphite blocks containing uranium. When a uranium nucleus splits in fission, it releases neutrons that can split more nuclei, which release more neutrons. To control this, the team used cadmium rods, which absorb neutrons. As the rods were slowly pulled out, the reaction grew until it sustained itself. It produced only about half a watt of power, less than a small torch bulb, but it proved that nuclear energy could be released and controlled.",
+   "f": "Graphite was used as a moderator: it slows neutrons down, which makes them much more likely to cause fission.",
+   "u": "https://en.wikipedia.org/wiki/Chicago_Pile-1",
+   "src": "Wikipedia: Chicago Pile-1",
+   "co": [
+    [
+     "physics",
+     30,
+     "Fission, Fusion and Nuclear Energy"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "12-03",
+   "y": 1967,
+   "c": "medicine",
+   "k": "Operation",
+   "h": "The first human heart transplant",
+   "s": "At Groote Schuur Hospital in Cape Town, South Africa, surgeon Christiaan Barnard and his team carried out the first transplant of a heart from one human to another. The patient, 54-year-old Louis Washkansky, was dying of heart failure. The donor heart came from Denise Darvall, a young woman who had been fatally injured in a road accident. The operation itself was a success and the new heart beat strongly. Washkansky lived for 18 days before dying of pneumonia, because the drugs used to stop his immune system rejecting the heart also weakened his defence against infection. Better anti-rejection medicines developed later made heart transplants a life-saving treatment for thousands of people every year.",
+   "f": "The heart is a double pump: the right side sends blood to the lungs and the left side sends it around the body.",
+   "u": "https://en.wikipedia.org/wiki/Christiaan_Barnard",
+   "src": "Wikipedia: Christiaan Barnard",
+   "co": [
+    [
+     "jc",
+     5,
+     "The circulatory system"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "12-04",
+   "y": 1996,
+   "c": "space",
+   "k": "Launched",
+   "h": "Mars Pathfinder sets off with a tiny rover",
+   "s": "NASA launched Mars Pathfinder, a mission designed to show that a landing on Mars could be done cheaply and cleverly. Seven months later, on 4 July 1997, it plunged through the thin Martian atmosphere, slowed down with a parachute and rockets, and then landed inside a cluster of giant airbags that bounced across the surface about fifteen times before coming to rest. Out rolled Sojourner, the first wheeled rover to explore another planet. It was about the size of a microwave oven. Sojourner analysed rocks and soil near the landing site while the lander photographed the surroundings and measured the weather. Pathfinder’s success led directly to bigger rovers such as Spirit, Opportunity, Curiosity and Perseverance.",
+   "f": "Mars’s atmosphere is about 100 times thinner than Earth’s, so parachutes alone cannot slow a spacecraft enough to land safely.",
+   "u": "https://science.nasa.gov/mission/mars-pathfinder/",
+   "src": "NASA Science: Mars Pathfinder",
+   "co": [
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "12-05",
+   "y": 1901,
+   "c": "physics",
+   "k": "Born",
+   "h": "Werner Heisenberg and the uncertainty principle",
+   "s": "Werner Heisenberg was born in Würzburg, Germany. In 1925, aged only 23, he developed a new way of describing the behaviour of electrons in atoms, one of the founding steps of quantum mechanics. Two years later he published his famous uncertainty principle. It says that there is a fundamental limit to how precisely we can know certain pairs of properties of a particle at the same time, such as its position and its momentum. This is not a problem with our equipment; it is a basic feature of nature at the scale of atoms. Heisenberg received the 1932 Nobel Prize in Physics. Quantum mechanics now underpins lasers, computer chips and modern chemistry.",
+   "f": "Quantum effects only become noticeable for extremely small objects such as electrons, atoms and photons.",
+   "u": "https://www.nobelprize.org/prizes/physics/1932/heisenberg/biographical/",
+   "src": "The Nobel Prize (nobelprize.org)",
+   "co": [
+    [
+     "physics",
+     28,
+     "The Electron"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "12-06",
+   "y": 1998,
+   "c": "tech",
+   "k": "Joined in orbit",
+   "h": "The International Space Station starts to come together",
+   "s": "Astronauts on the Space Shuttle Endeavour, mission STS-88, joined the American-built Unity module to the Russian-built Zarya module, which was already in orbit. It was the first connection between two parts of the International Space Station. Building the station in space was a huge engineering challenge. Each section had to be designed on the ground in different countries, launched separately, and then connected in orbit at a speed of about 28,000 km/h, with parts and plugs that had to fit first time. Over the following years dozens of further modules, solar panels and trusses were added. Astronauts have lived on board continuously since November 2000.",
+   "f": "The ISS orbits the Earth about 16 times a day, so its crew see around 16 sunrises and 16 sunsets every 24 hours.",
+   "u": "https://en.wikipedia.org/wiki/Unity_(ISS_module)",
+   "src": "Wikipedia: Unity (ISS module)",
+   "co": [
+    [
+     "physics",
+     11,
+     "Circular Motion"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "12-07",
+   "y": 1972,
+   "c": "environment",
+   "k": "Photograph",
+   "h": "The Blue Marble: Earth seen whole",
+   "s": "On their way to the Moon, the crew of Apollo 17 took a photograph of the whole Earth from about 29,000 kilometres away. Because the Sun was behind the spacecraft, the planet appeared fully lit: a bright blue sphere with swirling white clouds, the brown deserts of Africa and the white ice of Antarctica. The image, known as The Blue Marble, became one of the most reproduced photographs in history. It showed in a single picture how small and fragile our planet is, with a thin layer of atmosphere and no visible borders. The photograph became a symbol for the environmental movement and is still used today to illustrate climate science and the need to protect Earth.",
+   "f": "Apollo 17 was the last crewed mission to the Moon. No human has travelled that far from Earth since December 1972.",
+   "u": "https://en.wikipedia.org/wiki/The_Blue_Marble",
+   "src": "Wikipedia: The Blue Marble",
+   "co": [
+    [
+     "jc",
+     39,
+     "The water cycle, carbon cycle and climate change"
+    ],
+    [
+     "jc",
+     38,
+     "The Earth, sun and moon"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "12-08",
+   "y": 1765,
+   "c": "agri",
+   "k": "Born",
+   "h": "Eli Whitney and a machine that changed farming and history",
+   "s": "Eli Whitney was born in Westborough, Massachusetts. In 1793 he developed the cotton gin, a machine that separated the sticky seeds from the fibres of short-staple cotton. Doing this by hand was very slow, but the gin could clean cotton many times faster. The invention made cotton growing hugely profitable across the southern United States. It is also an important example of how technology can have harmful consequences: because cotton became so valuable, the demand for enslaved labour on plantations grew enormously, strengthening and prolonging slavery. Whitney received his patent in 1794 but made little money from the gin, because copies were easy to build.",
+   "f": "Cotton fibres are almost pure cellulose, the same substance that makes up plant cell walls.",
+   "u": "https://en.wikipedia.org/wiki/Eli_Whitney",
+   "src": "Wikipedia: Eli Whitney",
+   "co": [
+    [
+     "ag",
+     12,
+     "Principles of Crop Production and Management"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "12-09",
+   "y": 1868,
+   "c": "chemistry",
+   "k": "Born",
+   "h": "Fritz Haber: bread from the air",
+   "s": "Fritz Haber was born in Breslau, Germany (now Wrocław, Poland). Plants need nitrogen to grow, and although the air is 78% nitrogen gas, most plants cannot use it directly. In the early 1900s Haber found a way to combine nitrogen from the air with hydrogen to make ammonia, and Carl Bosch scaled the process up for industry. Ammonia is used to make fertilisers, and the Haber–Bosch process now helps produce food for billions of people. Haber received the 1918 Nobel Prize in Chemistry. His legacy is troubling, however: during the First World War he led Germany’s development of poison gas weapons. His life shows that science can be used both to feed and to harm.",
+   "f": "Making ammonia for fertiliser uses roughly 1–2% of all the energy used by humans worldwide.",
+   "u": "https://www.nobelprize.org/prizes/chemistry/1918/haber/biographical/",
+   "src": "The Nobel Prize (nobelprize.org)",
+   "co": [
+    [
+     "ag",
+     6,
+     "Chemical Characteristics of Soil"
+    ],
+    [
+     "jc",
+     21,
+     "Chemical reactions"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "12-10",
+   "y": 1901,
+   "c": "physics",
+   "k": "Awarded",
+   "h": "The first Nobel Prizes are awarded",
+   "s": "The first Nobel Prizes were awarded in Stockholm and Oslo, five years to the day after the death of Alfred Nobel, the Swedish chemist who invented dynamite. In his will, Nobel left most of his fortune to fund prizes for those who had brought the greatest benefit to humankind in physics, chemistry, physiology or medicine, literature and peace. The very first Nobel Prize in Physics went to Wilhelm Röntgen for his discovery of X-rays. The chemistry prize went to Jacobus van ’t Hoff and the medicine prize to Emil von Behring for his work on treating diphtheria. Today the ceremonies are still held every year on 10 December.",
+   "f": "The prize in economics was added later, in 1968, funded by Sweden’s central bank rather than Nobel’s will.",
+   "u": "https://en.wikipedia.org/wiki/Nobel_Prize",
+   "src": "Wikipedia: Nobel Prize",
+   "co": [],
+   "img": null
+  },
+  {
+   "d": "12-11",
+   "y": 1843,
+   "c": "medicine",
+   "k": "Born",
+   "h": "Robert Koch, the germ hunter",
+   "s": "Robert Koch was born at Clausthal in the Harz Mountains of Germany. He began his career as a country doctor and set up a small laboratory in his home. Koch proved that specific bacteria cause specific diseases, an idea at the heart of germ theory. In 1882 he announced that he had identified the bacterium that causes tuberculosis, one of the deadliest diseases of the time, and the following year he found the bacterium responsible for cholera. Koch also developed key laboratory techniques, such as growing bacteria on solid nutrient plates and staining them to see them under a microscope. He received the 1905 Nobel Prize in Physiology or Medicine.",
+   "f": "World Tuberculosis Day, 24 March, marks the day in 1882 when Koch announced his discovery.",
+   "u": "https://www.nobelprize.org/prizes/medicine/1905/koch/biographical/",
+   "src": "The Nobel Prize (nobelprize.org)",
+   "co": [
+    [
+     "jc",
+     13,
+     "Microorganisms"
+    ],
+    [
+     "ag",
+     31,
+     "Animal Health and Disease"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "12-12",
+   "y": 1901,
+   "c": "physics",
+   "k": "Signal received",
+   "h": "Marconi’s radio signal crosses the Atlantic",
+   "s": "At Signal Hill in St John’s, Newfoundland, Guglielmo Marconi listened through an earphone connected to an aerial held up by a kite. He reported hearing three faint clicks: the Morse code letter S, sent by radio from his station at Poldhu in Cornwall, more than 3,000 kilometres away. Many scientists had believed radio waves could not travel that far, because they move in straight lines and the Earth is curved. In fact, layers of the upper atmosphere reflect certain radio waves back down. Marconi had strong links with Ireland: his mother, Annie Jameson, was from the Irish whiskey family, and he later built a major transatlantic radio station at Clifden, County Galway.",
+   "f": "Some historians have questioned whether Marconi really heard the signal that day, as no independent recording was made.",
+   "u": "https://en.wikipedia.org/wiki/Guglielmo_Marconi",
+   "src": "Wikipedia: Guglielmo Marconi",
+   "co": [
+    [
+     "physics",
+     15,
+     "Waves and Wave Motion"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "12-13",
+   "y": 1816,
+   "c": "tech",
+   "k": "Born",
+   "h": "Werner von Siemens, electrical pioneer",
+   "s": "Werner von Siemens was born in Lenthe, near Hanover in Germany. He trained as an army officer and became fascinated by electricity. Siemens developed an improved pointer telegraph, which showed letters directly on a dial instead of needing operators who knew Morse code, and in 1847 he co-founded the company that still carries his name. He is closely associated with the self-exciting dynamo, a generator that uses part of its own current to power its electromagnets, which made it possible to produce large amounts of electricity cheaply. His companies also built long telegraph lines and early electric trams and railways. The SI unit of electrical conductance, the siemens (S), is named after him.",
+   "f": "Conductance is the opposite of resistance: one siemens is one divided by one ohm.",
+   "u": "https://en.wikipedia.org/wiki/Werner_von_Siemens",
+   "src": "Wikipedia: Werner von Siemens",
+   "co": [
+    [
+     "physics",
+     27,
+     "Electromagnetic Induction"
+    ],
+    [
+     "physics",
+     22,
+     "Resistance"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "12-14",
+   "y": 1900,
+   "c": "physics",
+   "k": "Presented",
+   "h": "Max Planck introduces the quantum",
+   "s": "At a meeting of the German Physical Society in Berlin, Max Planck presented a radical idea to explain the light given off by hot objects. Classical physics predicted the wrong answer, so Planck assumed that energy could only be given out or absorbed in tiny, fixed packets, which he called quanta. The energy of each packet is proportional to the frequency of the radiation: E = hf, where h is now called Planck’s constant. Planck himself thought of this as a mathematical trick, but in 1905 Einstein used the same idea to explain the photoelectric effect. Today, this meeting is often described as the birth of quantum theory. Planck received the 1918 Nobel Prize in Physics.",
+   "f": "Planck’s constant is extremely small: about 6.6 × 10⁻³⁴ joule-seconds.",
+   "u": "https://en.wikipedia.org/wiki/Max_Planck",
+   "src": "Wikipedia: Max Planck",
+   "co": [
+    [
+     "physics",
+     28,
+     "The Electron"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "12-15",
+   "y": 1852,
+   "c": "physics",
+   "k": "Born",
+   "h": "Henri Becquerel and the discovery of radioactivity",
+   "s": "Henri Becquerel was born in Paris into a family of physicists. In 1896, shortly after X-rays were discovered, he was investigating whether glowing uranium salts gave off similar rays. He wrapped photographic plates in thick black paper and placed uranium salts on top. When the plates were developed, they were fogged, even after a period of cloudy weather when the salts had not been in sunlight. Becquerel realised that the uranium itself was giving off invisible, penetrating radiation all the time. This was the discovery of natural radioactivity. He shared the 1903 Nobel Prize in Physics with Marie and Pierre Curie, who went on to investigate radioactive elements further.",
+   "f": "The SI unit of radioactivity, the becquerel (Bq), means one nucleus decaying per second.",
+   "u": "https://www.nobelprize.org/prizes/physics/1903/becquerel/biographical/",
+   "src": "The Nobel Prize (nobelprize.org)",
+   "co": [
+    [
+     "physics",
+     29,
+     "The Atom, the Nucleus and Radioactivity"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "12-16",
+   "y": 1917,
+   "c": "space",
+   "k": "Born",
+   "h": "Arthur C. Clarke and the satellites that stand still",
+   "s": "Science fiction writer Arthur C. Clarke was born in Minehead, Somerset, England. In October 1945, long before any satellite had been launched, he published an article in the magazine Wireless World proposing that three satellites placed about 36,000 km above the equator could relay radio and television signals around the whole world. At that height, a satellite takes exactly one day to orbit the Earth, the same time the Earth takes to spin, so from the ground it appears to stay fixed in the sky. This is called a geostationary orbit. Clarke’s idea became reality in the 1960s, and today satellite TV dishes point at fixed spots in the sky because of it.",
+   "f": "The International Astronomical Union officially calls the geostationary orbit the ‘Clarke Orbit’.",
+   "u": "https://en.wikipedia.org/wiki/Arthur_C._Clarke",
+   "src": "Wikipedia: Arthur C. Clarke",
+   "co": [
+    [
+     "physics",
+     11,
+     "Circular Motion"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "12-17",
+   "y": 1903,
+   "c": "tech",
+   "k": "First flight",
+   "h": "The Wright brothers fly",
+   "s": "Near Kitty Hawk in North Carolina, Orville Wright lay on the lower wing of the Wright Flyer and took off into a cold wind. The flight lasted 12 seconds and covered 37 metres, less than the length of a modern airliner, but it was the first controlled, sustained flight of a powered aeroplane carrying a pilot. The brothers took turns, making four flights that day. The longest, by Wilbur, lasted 59 seconds and covered 260 metres. Their real breakthrough was control: they worked out how to twist the wings to roll the aircraft, after years of experiments with gliders and a home-made wind tunnel. Every aeroplane today uses the same principles of lift, thrust, drag and control.",
+   "f": "A piece of fabric from the Wright Flyer travelled to Mars in 2021 attached to NASA’s Ingenuity helicopter.",
+   "u": "https://en.wikipedia.org/wiki/Wright_Flyer",
+   "src": "Wikipedia: Wright Flyer",
+   "co": [
+    [
+     "physics",
+     8,
+     "Force, Mass and Momentum"
+    ],
+    [
+     "jc",
+     32,
+     "Forces"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "12-18",
+   "y": 1856,
+   "c": "physics",
+   "k": "Born",
+   "h": "J. J. Thomson, discoverer of the electron",
+   "s": "Joseph John Thomson was born at Cheetham Hill, near Manchester, England. As head of the Cavendish Laboratory in Cambridge, he studied cathode rays, the mysterious glowing beams produced in glass tubes when most of the air is removed and a high voltage is applied. By measuring how the rays were bent by electric and magnetic fields, he showed that they were made of tiny, negatively charged particles, much lighter than any atom. He announced this discovery in 1897 in a lecture at the Royal Institution. These particles became known as electrons, the first subatomic particle to be discovered. Thomson received the 1906 Nobel Prize in Physics, and several of his students went on to win Nobel Prizes too.",
+   "f": "An electron is about 1,836 times lighter than a proton.",
+   "u": "https://www.nobelprize.org/prizes/physics/1906/thomson/biographical/",
+   "src": "The Nobel Prize (nobelprize.org)",
+   "co": [
+    [
+     "physics",
+     28,
+     "The Electron"
+    ],
+    [
+     "jc",
+     25,
+     "Structure of the atom"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "12-19",
+   "y": 1813,
+   "c": "chemistry",
+   "ie": 1,
+   "k": "Born",
+   "h": "Thomas Andrews and the critical point",
+   "s": "Thomas Andrews was born in Belfast and became professor of chemistry at Queen’s College, Belfast. His most famous experiments were on carbon dioxide. He showed that above a certain temperature, about 31 °C for carbon dioxide, a gas cannot be turned into a liquid however much it is squeezed. He called this the critical temperature, and he presented his results in 1869. His work showed that there is no sharp boundary between the liquid and gas states above that temperature, and it helped scientists learn how to liquefy gases such as oxygen and nitrogen by cooling them first. Andrews also investigated ozone, the form of oxygen whose layer in the atmosphere protects us from ultraviolet light.",
+   "f": "Supercritical carbon dioxide, above its critical point, is used to remove caffeine from coffee beans.",
+   "u": "https://en.wikipedia.org/wiki/Thomas_Andrews_(scientist)",
+   "src": "Wikipedia: Thomas Andrews (scientist)",
+   "co": [
+    [
+     "jc",
+     16,
+     "Materials"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "12-20",
+   "y": 1951,
+   "c": "physics",
+   "k": "Event",
+   "h": "Nuclear power lights its first bulbs",
+   "s": "In the desert of Idaho, USA, a research reactor called Experimental Breeder Reactor I generated electricity from nuclear energy for the first time. The heat from nuclear fission was used to produce steam, which turned a turbine connected to a generator. On that first day it lit four 200-watt light bulbs, and it was later used to supply electricity to the nearby town of Arco. EBR-I was also designed to test an important idea: whether a reactor could ‘breed’ new fuel by converting uranium-238 into plutonium while it ran. Within a few years, nuclear power stations were supplying electricity to homes, and today they generate about a tenth of the world’s electricity.",
+   "f": "Ireland has never had a nuclear power station. A plant proposed for Carnsore Point, County Wexford, in the 1970s was never built.",
+   "u": "https://en.wikipedia.org/wiki/Experimental_Breeder_Reactor_I",
+   "src": "Wikipedia: Experimental Breeder Reactor I",
+   "co": [
+    [
+     "physics",
+     30,
+     "Fission, Fusion and Nuclear Energy"
+    ],
+    [
+     "jc",
+     33,
+     "Energy and energy conversions"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "12-21",
+   "y": 1967,
+   "c": "space",
+   "ie": 1,
+   "k": "Observed",
+   "h": "Sunlight enters Newgrange at the winter solstice",
+   "s": "At dawn on the winter solstice, the archaeologist Professor Michael J. O’Kelly stood inside the passage tomb at Newgrange in County Meath and watched a beam of sunlight shine through a small opening above the entrance, called the roof-box, and travel along the passage to light up the inner chamber. He was the first person in modern times known to have witnessed it. Newgrange was built around 5,000 years ago, before Stonehenge and the Great Pyramids of Giza. Its builders must have tracked the position of the rising Sun very carefully over many years to align the passage so precisely. Today, a lottery decides who can stand inside to see the light each December.",
+   "f": "The winter solstice is the shortest day of the year in the Northern Hemisphere, because Earth’s axis is tilted away from the Sun.",
+   "u": "https://en.wikipedia.org/wiki/Newgrange",
+   "src": "Wikipedia: Newgrange",
+   "co": [
+    [
+     "jc",
+     38,
+     "The Earth, sun and moon"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "12-22",
+   "y": 1799,
+   "c": "physics",
+   "ie": 1,
+   "k": "Born",
+   "h": "Nicholas Callan and the induction coil",
+   "s": "Nicholas Callan was born in County Louth. He became a Catholic priest and professor of natural philosophy, which we would now call physics, at St Patrick’s College, Maynooth. In 1836 Callan invented the induction coil. He wound a short coil of thick wire and a much longer coil of thin wire around an iron core. When the current in the first coil was switched on and off rapidly, a very high voltage was induced in the second coil, producing large sparks. This is the same principle as a modern step-up transformer. Callan also built enormous batteries, including one with 577 cells, the largest of its time. His original apparatus can still be seen in the museum at Maynooth.",
+   "f": "The induction coil was later used to make the sparks in car engines and early radio transmitters.",
+   "u": "https://en.wikipedia.org/wiki/Nicholas_Callan",
+   "src": "Wikipedia: Nicholas Callan",
+   "co": [
+    [
+     "physics",
+     27,
+     "Electromagnetic Induction"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "12-23",
+   "y": 1947,
+   "c": "tech",
+   "k": "Demonstrated",
+   "n": "John Bardeen and Walter Brattain had been experimenting for several weeks; this is the date the working device was demonstrated to colleagues at Bell Labs.",
+   "h": "The transistor is born",
+   "s": "At Bell Laboratories in New Jersey, USA, Walter Brattain and his colleagues demonstrated a small device made from a piece of germanium touched by two fine gold contacts. It could amplify an electrical signal, making it stronger. This was the first transistor, invented by John Bardeen and Walter Brattain, with William Shockley leading the research group. Before transistors, electronic devices used glass vacuum tubes, which were large, fragile, hot and power-hungry. Transistors are made from semiconductors and can work as amplifiers or as switches. Today billions of tiny transistors are packed onto a single computer chip. The three men shared the 1956 Nobel Prize in Physics.",
+   "f": "A modern smartphone processor contains more than ten billion transistors.",
+   "u": "https://en.wikipedia.org/wiki/History_of_the_transistor",
+   "src": "Wikipedia: History of the transistor",
+   "co": [
+    [
+     "physics",
+     24,
+     "Semiconductors"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "12-24",
+   "y": 1968,
+   "c": "space",
+   "k": "Photograph",
+   "h": "Earthrise: the photograph from lunar orbit",
+   "s": "On Christmas Eve, the three astronauts of Apollo 8 became the first humans to orbit the Moon. As their spacecraft came round from the far side, astronaut William Anders saw the Earth rising above the grey lunar horizon. After a first black-and-white picture, he quickly found a roll of colour film and took the photograph now known as Earthrise. It shows our blue and white planet floating in the blackness of space above the lifeless surface of the Moon. Apollo 8 was also a scientific and engineering milestone: it proved that spacecraft could navigate to the Moon, enter orbit and return safely, paving the way for the first landing seven months later.",
+   "f": "From the Moon, the Earth appears about four times wider than the full Moon does from Earth.",
+   "u": "https://en.wikipedia.org/wiki/Earthrise",
+   "src": "Wikipedia: Earthrise",
+   "co": [
+    [
+     "jc",
+     38,
+     "The Earth, sun and moon"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "12-25",
+   "y": 2021,
+   "c": "space",
+   "k": "Launched",
+   "h": "The James Webb Space Telescope launches",
+   "s": "On Christmas morning, the James Webb Space Telescope was launched on an Ariane 5 rocket from the European spaceport in French Guiana. Webb is the largest and most powerful space telescope ever built, a joint project of NASA, the European Space Agency and the Canadian Space Agency. Its gold-coated main mirror, 6.5 metres across, was too big to fit in the rocket, so it was folded up and then carefully unfolded in space. Webb observes infrared light, which lets it see through dust clouds and detect light from the earliest galaxies, stretched to longer wavelengths as the universe expands. A month after launch it reached its orbit around the Sun, about 1.5 million kilometres from Earth.",
+   "f": "Webb’s mirror is coated with a very thin layer of gold because gold reflects infrared light extremely well.",
+   "u": "https://science.nasa.gov/mission/webb/",
+   "src": "NASA Science: James Webb Space Telescope",
+   "co": [
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ],
+    [
+     "physics",
+     17,
+     "The Wave Nature of Light"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "12-26",
+   "y": 1898,
+   "c": "chemistry",
+   "k": "Announced",
+   "h": "Marie and Pierre Curie announce radium",
+   "s": "Marie and Pierre Curie, working with Gustave Bémont, reported to the French Academy of Sciences that they had found a new element in pitchblende, a uranium ore. They named it radium, from the Latin word radius, meaning ray, because it gave off intense radiation. Earlier that year they had announced polonium, named after Marie’s home country, Poland. Separating these elements was exhausting work: the Curies processed tonnes of ore in a draughty shed to obtain tiny amounts. Marie Curie became the first person to win two Nobel Prizes, in physics in 1903 and in chemistry in 1911. Her notebooks are still so radioactive that they are kept in lead-lined boxes.",
+   "f": "Marie Curie is the only person to have won Nobel Prizes in two different sciences.",
+   "u": "https://en.wikipedia.org/wiki/Radium",
+   "src": "Wikipedia: Radium",
+   "co": [
+    [
+     "physics",
+     29,
+     "The Atom, the Nucleus and Radioactivity"
+    ],
+    [
+     "jc",
+     26,
+     "The Periodic Table"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "12-27",
+   "y": 1822,
+   "c": "biology",
+   "k": "Born",
+   "h": "Louis Pasteur, who proved germs don’t appear from nowhere",
+   "s": "Louis Pasteur was born in Dole, in eastern France. At the time, many people believed that microbes could appear spontaneously in rotting food. Pasteur tested this with flasks of broth whose long necks were bent into an S-shape. Air could get in, but dust and microbes were trapped in the bend. The broth stayed fresh unless the flask was tipped so that the broth touched the trapped dust. This showed that microbes come from other microbes. Pasteur also showed that gentle heating could kill harmful microbes in wine and milk, a process now called pasteurisation, and in 1885 he gave the first rabies vaccine to a boy named Joseph Meister.",
+   "f": "Pasteurised milk is usually heated to 72 °C for just 15 seconds, then cooled quickly.",
+   "u": "https://en.wikipedia.org/wiki/Louis_Pasteur",
+   "src": "Wikipedia: Louis Pasteur",
+   "co": [
+    [
+     "jc",
+     13,
+     "Microorganisms"
+    ],
+    [
+     "ag",
+     26,
+     "Milk Composition and the Dairy Industry"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "12-28",
+   "y": 1895,
+   "c": "medicine",
+   "k": "Published",
+   "n": "Röntgen first noticed the rays on 8 November 1895. This is the date his first paper about them was published.",
+   "h": "Röntgen announces a new kind of ray",
+   "s": "Wilhelm Röntgen’s first paper on X-rays, titled On a New Kind of Rays, was published in Würzburg, Germany. Seven weeks earlier, while experimenting with a cathode ray tube covered in black card, he had noticed a screen across the room glowing. Invisible rays were passing through the card. He found they could also pass through paper, wood and human flesh, but were stopped by bone and metal. Around this time he made an X-ray image of his wife’s hand, showing her bones and wedding ring. Within weeks doctors around the world were using X-rays to find broken bones and bullets. Röntgen called them X-rays because X stands for something unknown.",
+   "f": "Röntgen refused to patent X-rays, wanting everyone to benefit freely from his discovery.",
+   "u": "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen",
+   "src": "Wikipedia: Wilhelm Röntgen",
+   "co": [
+    [
+     "physics",
+     29,
+     "The Atom, the Nucleus and Radioactivity"
+    ],
+    [
+     "physics",
+     17,
+     "The Wave Nature of Light"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "12-29",
+   "y": 1959,
+   "c": "tech",
+   "k": "Lecture",
+   "h": "Feynman imagines nanotechnology",
+   "s": "At a meeting of the American Physical Society at the California Institute of Technology, physicist Richard Feynman gave a talk called There’s Plenty of Room at the Bottom. He asked why we could not write the entire Encyclopaedia Britannica on the head of a pin, and imagined machines that could arrange individual atoms. To encourage engineers, he offered two prizes of 1,000 dollars: one for a working electric motor smaller than a 0.4 mm cube, and one for shrinking a page of text 25,000 times. The motor prize was won within a year. The text prize was only claimed in 1985. The lecture is now seen as an early vision of nanotechnology.",
+   "f": "A nanometre is one billionth of a metre. A human hair is about 80,000 nanometres wide.",
+   "u": "https://en.wikipedia.org/wiki/There%27s_Plenty_of_Room_at_the_Bottom",
+   "src": "Wikipedia: There’s Plenty of Room at the Bottom",
+   "co": [],
+   "img": null
+  },
+  {
+   "d": "12-30",
+   "y": 1930,
+   "c": "medicine",
+   "k": "Born",
+   "h": "Tu Youyou and an ancient clue to fighting malaria",
+   "s": "Tu Youyou was born in Ningbo, China. In the 1960s and 1970s she led a research team searching for new treatments for malaria, a disease spread by mosquitoes that kills hundreds of thousands of people every year. Her team studied thousands of traditional herbal remedies. A text written about 1,600 years earlier described soaking sweet wormwood in cold water. Tu realised that the usual method of boiling might be destroying the active ingredient, so she used a low-temperature extraction instead. This led in 1972 to the discovery of artemisinin, now one of the most important malaria medicines in the world. She shared the 2015 Nobel Prize in Physiology or Medicine.",
+   "f": "Tu Youyou tested an early version of the extract on herself to check that it was safe.",
+   "u": "https://en.wikipedia.org/wiki/Tu_Youyou",
+   "src": "Wikipedia: Tu Youyou",
+   "co": [
+    [
+     "jc",
+     12,
+     "Human health"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "12-31",
+   "y": 2019,
+   "c": "medicine",
+   "k": "Reported",
+   "h": "The first alert about a new virus",
+   "s": "On the last day of 2019, the World Health Organization’s office in China was notified of a cluster of pneumonia cases of unknown cause in the city of Wuhan, and an investigation began. Within days, scientists identified a new coronavirus, and on 10 January 2020 its full genetic sequence was shared publicly. That sequence allowed laboratories around the world to develop tests and to begin designing vaccines almost immediately. The disease became known as COVID-19, and the WHO described it as a pandemic in March 2020. The rapid sharing of data, and the speed with which safe and effective vaccines were developed and tested, was one of the most remarkable scientific efforts in history.",
+   "f": "The first COVID-19 vaccines were approved for use less than a year after the virus’s genome was published.",
+   "u": "https://en.wikipedia.org/wiki/COVID-19_pandemic",
+   "src": "Wikipedia: COVID-19 pandemic",
+   "co": [
+    [
+     "jc",
+     13,
+     "Microorganisms"
+    ],
+    [
+     "jc",
+     12,
+     "Human health"
+    ]
+   ],
+   "img": null
+  }
+ ]
+}

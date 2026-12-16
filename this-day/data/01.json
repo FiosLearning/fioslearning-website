@@ -1,0 +1,653 @@
+{
+ "month": "01",
+ "updated": "2026-12-16",
+ "entries": [
+  {
+   "d": "01-01",
+   "y": 1801,
+   "c": "space",
+   "k": "Discovered",
+   "h": "Piazzi spots a new world between Mars and Jupiter",
+   "s": "On the first night of the nineteenth century, the Italian astronomer Giuseppe Piazzi was mapping stars from his observatory in Palermo, Sicily, when he noticed a faint point of light that did not match his catalogue. Over the following nights it moved against the background stars. Piazzi first thought it might be a comet, but he suspected it could be something more interesting. He was right: he had found Ceres, the first object discovered in the region between Mars and Jupiter that we now call the asteroid belt. Ceres was later counted as an asteroid, and since 2006 it has been classed as a dwarf planet. Piazzi’s careful, night-after-night measurements are a perfect example of how astronomers spot movement and change in the sky.",
+   "f": "Ceres is the largest object in the asteroid belt, and NASA’s Dawn spacecraft went into orbit around it in 2015.",
+   "u": "https://mathshistory.st-andrews.ac.uk/Biographies/Piazzi/",
+   "src": "MacTutor History of Mathematics, University of St Andrews",
+   "co": [
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "01-02",
+   "y": 1822,
+   "c": "physics",
+   "k": "Born",
+   "h": "Rudolf Clausius, the man who named entropy",
+   "s": "Rudolf Clausius was born on this day in Köslin, Prussia (now Koszalin in Poland). He became one of the founders of thermodynamics, the science of heat and energy. Clausius showed that heat does not flow by itself from a colder object to a hotter one, an idea now known as one form of the second law of thermodynamics. In 1865 he introduced a new word to measure how energy spreads out and becomes less useful: entropy. This is why a cup of tea always cools down to room temperature and never heats itself back up. His work explains why no engine can turn all of its heat into useful work, which matters for everything from car engines to power stations.",
+   "f": "Clausius built the word ‘entropy’ from a Greek word meaning ‘transformation’, chosen to sound like ‘energy’.",
+   "u": "https://mathshistory.st-andrews.ac.uk/Biographies/Clausius/",
+   "src": "MacTutor History of Mathematics, University of St Andrews",
+   "co": [
+    [
+     "physics",
+     14,
+     "Heat Transfer and Temperature Change"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "01-03",
+   "y": 2019,
+   "c": "space",
+   "k": "Landed",
+   "h": "The first soft landing on the far side of the Moon",
+   "s": "China’s Chang’e 4 spacecraft touched down on the far side of the Moon on this day, inside Von Kármán crater in the huge South Pole–Aitken basin. No spacecraft had ever made a soft landing there before. The far side always faces away from Earth, so radio signals cannot travel directly between the lander and mission control. To solve this, a relay satellite called Queqiao was placed beyond the Moon, near a gravitational balance point called Earth–Moon L2, where it could see both the lander and Earth. Chang’e 4 carried a small rover, Yutu-2, which went on to drive across the lunar surface for years, studying rocks and soil that had never been examined up close.",
+   "f": "The far side of the Moon is not dark. It gets just as much sunlight as the side we see; we simply never see it from Earth.",
+   "u": "https://en.wikipedia.org/wiki/Chang%27e_4",
+   "src": "Wikipedia: Chang’e 4",
+   "co": [
+    [
+     "jc",
+     38,
+     "The Earth, sun and moon"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "01-04",
+   "y": 1643,
+   "c": "physics",
+   "k": "Born",
+   "n": "England still used the old Julian calendar in 1643, so records there give his birth as Christmas Day 1642. 4 January 1643 is the same day on the modern Gregorian calendar.",
+   "h": "Isaac Newton is born",
+   "s": "Isaac Newton was born at the manor house of Woolsthorpe, near Grantham in Lincolnshire, England. He grew up to become one of the most influential scientists who ever lived. His three laws of motion explain how forces change the way objects move, from a football being kicked to a rocket leaving the launch pad. His law of universal gravitation showed that the same force that makes an apple fall also keeps the Moon in orbit around the Earth. Newton also split white light into a spectrum of colours with a prism, built an early reflecting telescope and helped invent calculus. Every time you use F = ma in a physics question, you are using Newton’s second law.",
+   "f": "The SI unit of force, the newton (N), is named after him. One newton is roughly the weight of a small apple.",
+   "u": "https://mathshistory.st-andrews.ac.uk/Biographies/Newton/",
+   "src": "MacTutor History of Mathematics, University of St Andrews",
+   "co": [
+    [
+     "physics",
+     8,
+     "Force, Mass and Momentum"
+    ],
+    [
+     "jc",
+     32,
+     "Forces"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "01-05",
+   "y": 1943,
+   "c": "agri",
+   "k": "Died",
+   "n": "Carver’s exact birth date is unknown. He was born into slavery in Missouri, probably in the early 1860s.",
+   "h": "George Washington Carver, the scientist who rescued worn-out soil",
+   "s": "Agricultural scientist George Washington Carver died on this day at Tuskegee, Alabama, where he had worked for decades. Born into slavery, he became one of the best-known scientists in the United States. In the American South, farmers had grown cotton on the same land year after year, and the soil had lost much of its nitrogen. Carver encouraged crop rotation: alternating cotton with crops such as peanuts, soybeans, cowpeas and sweet potatoes. Legumes like peanuts and cowpeas work with bacteria in their roots to put nitrogen back into the soil. He also designed the Jesup wagon, a mobile classroom that brought demonstrations and advice directly to farmers who could not travel to the college.",
+   "f": "Despite the popular story, Carver did not invent peanut butter, although he did develop hundreds of uses for peanuts.",
+   "u": "https://en.wikipedia.org/wiki/George_Washington_Carver",
+   "src": "Wikipedia: George Washington Carver",
+   "co": [
+    [
+     "ag",
+     12,
+     "Principles of Crop Production and Management"
+    ],
+    [
+     "ag",
+     6,
+     "Chemical Characteristics of Soil"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "01-06",
+   "y": 1912,
+   "c": "environment",
+   "k": "Presented",
+   "h": "Wegener proposes that the continents move",
+   "s": "At a meeting of the Geological Association in Frankfurt, the German scientist Alfred Wegener first presented his idea of continental drift. He argued that the continents had once been joined together and had slowly moved apart over millions of years. His evidence included the way the coastlines of South America and Africa fit together like jigsaw pieces, matching rock layers on different continents, and fossils of the same land animals and plants found on opposite sides of oceans. Most geologists rejected the idea, mainly because Wegener could not explain what force moved the continents. It took until the 1960s, when scientists studied the ocean floor, for the theory of plate tectonics to show that he had been largely right.",
+   "f": "Wegener was also a polar researcher and meteorologist. He died on an expedition across the Greenland ice sheet in 1930.",
+   "u": "https://en.wikipedia.org/wiki/Alfred_Wegener",
+   "src": "Wikipedia: Alfred Wegener",
+   "co": [],
+   "img": null
+  },
+  {
+   "d": "01-07",
+   "y": 1610,
+   "c": "space",
+   "k": "Observed",
+   "h": "Galileo sees ‘stars’ beside Jupiter",
+   "s": "Looking through his home-made telescope, Galileo Galilei noticed three small points of light lined up next to the planet Jupiter. Over the following nights the points changed position, and on 13 January he saw four of them at once. Galileo realised they were not stars at all but moons orbiting Jupiter. This was a huge discovery. At the time, many people believed that everything in the heavens circled the Earth. Here was clear proof that some objects orbit another planet. Galileo published his observations in March 1610 in a short book called Sidereus Nuncius (The Starry Messenger). The four moons, Io, Europa, Ganymede and Callisto, are still known as the Galilean moons.",
+   "f": "Ganymede, one of Galileo’s moons, is bigger than the planet Mercury.",
+   "u": "https://en.wikipedia.org/wiki/Galilean_moons",
+   "src": "Wikipedia: Galilean moons",
+   "co": [
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "01-08",
+   "y": 1942,
+   "c": "space",
+   "k": "Born",
+   "h": "Stephen Hawking is born",
+   "s": "Stephen Hawking was born in Oxford, England. As a young research student at Cambridge he was diagnosed with motor neurone disease and was told he might have only a few years to live. Instead he went on to work for more than five decades and became one of the best-known scientists in the world. Hawking studied black holes and the origin of the universe. His most famous idea is that black holes are not completely black: because of quantum effects near their edge, they should slowly give off radiation, now called Hawking radiation. He also wrote A Brief History of Time, a book that brought cosmology to millions of readers who had never studied physics.",
+   "f": "Hawking was born exactly 300 years after the death of Galileo, who died on 8 January 1642.",
+   "u": "https://mathshistory.st-andrews.ac.uk/Biographies/Hawking/",
+   "src": "MacTutor History of Mathematics, University of St Andrews",
+   "co": [
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "01-09",
+   "y": 1922,
+   "c": "biology",
+   "k": "Born",
+   "n": "This is the birth date on his official records. His Nobel biography notes that his exact date of birth is not known for certain.",
+   "h": "Har Gobind Khorana, decoder of the genetic code",
+   "s": "Har Gobind Khorana was born in the small village of Raipur in the Punjab, in what is now Pakistan. He grew up with very little money but studied chemistry in Lahore and later in Britain, Switzerland, Canada and the United States. In the 1960s he worked out how the order of the chemical ‘letters’ in genetic material spells out instructions for building proteins. He shared the 1968 Nobel Prize in Physiology or Medicine for his part in interpreting the genetic code. Later his team built the first artificial gene in a laboratory. Every time you learn how DNA controls the characteristics of living things, you are building on work by scientists like Khorana.",
+   "f": "The genetic code uses ‘words’ of three letters, called codons. There are 64 possible codons.",
+   "u": "https://www.nobelprize.org/prizes/medicine/1968/khorana/biographical/",
+   "src": "The Nobel Prize (nobelprize.org)",
+   "co": [
+    [
+     "jc",
+     10,
+     "Inheritance and variation"
+    ],
+    [
+     "ag",
+     24,
+     "Applied Animal Genetics"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "01-10",
+   "y": 1946,
+   "c": "physics",
+   "k": "First echo",
+   "h": "Bouncing radar off the Moon",
+   "s": "Just before midday at Camp Evans in New Jersey, a US Army Signal Corps team detected the first radar echo from the Moon, in an experiment called Project Diana. They fired a powerful pulse of radio waves at the rising Moon and waited. About 2.5 seconds later, a faint echo came back. This proved that radio waves could pass through Earth’s atmosphere and travel into space and back, an essential step towards satellite communication and the study of the planets by radar. The experiment is also a lovely piece of physics: the echo time tells you the distance. Radio waves travel at the speed of light, so a 2.5 second round trip means the Moon is roughly 375,000 km away.",
+   "f": "Try it yourself: distance = speed × time ÷ 2 = (3 × 10⁸ m/s × 2.5 s) ÷ 2 ≈ 3.75 × 10⁸ m.",
+   "u": "https://en.wikipedia.org/wiki/Project_Diana",
+   "src": "Wikipedia: Project Diana",
+   "co": [
+    [
+     "physics",
+     15,
+     "Waves and Wave Motion"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "01-11",
+   "y": 1922,
+   "c": "medicine",
+   "k": "First injection",
+   "h": "Insulin is given to a patient for the first time",
+   "s": "At Toronto General Hospital, a teenager named Leonard Thompson, who was seriously ill with type 1 diabetes, received the first injection of insulin given to a human. At that time, a diagnosis of type 1 diabetes was usually fatal. The first extract, prepared by Frederick Banting and Charles Best, was impure and caused an allergic reaction. The biochemist James Collip then improved the purification, and from 23 January Leonard began receiving the refined extract. His blood sugar fell and his health improved dramatically. Within months insulin was being produced for patients around the world. Banting and John Macleod received the 1923 Nobel Prize in Physiology or Medicine for the discovery of insulin.",
+   "f": "Insulin is a hormone made in the pancreas. It allows body cells to take in glucose from the blood.",
+   "u": "https://en.wikipedia.org/wiki/Leonard_Thompson_(diabetic)",
+   "src": "Wikipedia: Leonard Thompson (diabetic); Nobel Prize 1923",
+   "co": [
+    [
+     "jc",
+     12,
+     "Human health"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "01-12",
+   "y": 1899,
+   "c": "environment",
+   "k": "Born",
+   "h": "Paul Müller and the double-edged story of DDT",
+   "s": "Swiss chemist Paul Hermann Müller was born in Olten, Switzerland. In the late 1930s, while searching for a better insecticide, he discovered that a chemical called DDT killed insects very effectively. DDT was used to control the mosquitoes and lice that spread malaria and typhus, and it saved huge numbers of lives. Müller received the 1948 Nobel Prize in Physiology or Medicine. But the story did not end there. DDT does not break down easily, and it built up in food chains, harming birds of prey and other wildlife. Rachel Carson’s 1962 book Silent Spring drew public attention to these effects, and many countries later banned DDT for farm use. It is a classic example of a discovery with both benefits and costs.",
+   "f": "Because DDT builds up at each step of a food chain, top predators such as eagles and falcons received the highest doses.",
+   "u": "https://www.nobelprize.org/prizes/medicine/1948/muller/biographical/",
+   "src": "The Nobel Prize (nobelprize.org)",
+   "co": [
+    [
+     "jc",
+     15,
+     "Conservation of ecological biodiversity"
+    ],
+    [
+     "ag",
+     32,
+     "Environmental Impact of Agriculture"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "01-13",
+   "y": 1864,
+   "c": "physics",
+   "k": "Born",
+   "h": "Wilhelm Wien and the colour of hot objects",
+   "s": "Wilhelm Wien was born at Fischhausen, in East Prussia. He studied the light given off by hot objects, called thermal radiation. Wien discovered a simple rule: the hotter an object is, the shorter the wavelength at which it gives off the most light. This is Wien’s displacement law. It explains why a piece of metal in a fire first glows dull red, then orange, then yellow-white as it gets hotter. Astronomers use the same idea to measure the surface temperatures of stars from their colour: red stars are relatively cool, while blue-white stars are extremely hot. Wien received the 1911 Nobel Prize in Physics, and his work helped lead to the birth of quantum physics.",
+   "f": "The Sun’s light peaks in the green part of the spectrum, even though the Sun looks white to us.",
+   "u": "https://www.nobelprize.org/prizes/physics/1911/wien/biographical/",
+   "src": "The Nobel Prize (nobelprize.org)",
+   "co": [
+    [
+     "physics",
+     17,
+     "The Wave Nature of Light"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "01-14",
+   "y": 2005,
+   "c": "space",
+   "k": "Landed",
+   "h": "Huygens lands on Titan",
+   "s": "After a journey of more than seven years, the European Space Agency’s Huygens probe parachuted through the thick, hazy atmosphere of Titan, Saturn’s largest moon, and landed on its surface. Huygens had travelled to Saturn attached to NASA’s Cassini spacecraft. During its descent and for a time after landing it sent back pictures and measurements, revealing river channels and rounded pebbles. On Titan these are shaped not by water but by liquid methane and ethane, because the surface is around minus 180 °C. It remains the most distant landing a spacecraft has ever made from Earth. Titan is the only moon in the Solar System with a thick atmosphere, which makes it a fascinating place to study.",
+   "f": "The probe was named after Christiaan Huygens, the Dutch scientist who discovered Titan in 1655.",
+   "u": "https://en.wikipedia.org/wiki/Huygens_(spacecraft)",
+   "src": "Wikipedia: Huygens (spacecraft)",
+   "co": [
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "01-15",
+   "y": 1919,
+   "c": "physics",
+   "k": "Event",
+   "h": "The Great Molasses Flood: a lesson in viscosity",
+   "s": "In Boston, USA, a huge storage tank holding millions of litres of molasses burst open. A wave of thick, sticky syrup swept through the streets at an estimated 56 km/h, damaging buildings and killing 21 people. Molasses is famously slow-moving, so why was the flood so deadly? In 2016, a group of scientists at Harvard University modelled the disaster. They found that the warm molasses spread out very quickly at first, but as it cooled in the January air its viscosity, or resistance to flowing, increased sharply. It became thick and stiff, trapping people and making rescue very difficult. The disaster also led to stricter rules for checking the safety of large structures.",
+   "f": "Viscosity depends strongly on temperature. Warm honey pours much more easily than honey straight from the fridge.",
+   "u": "https://en.wikipedia.org/wiki/Great_Molasses_Flood",
+   "src": "Wikipedia: Great Molasses Flood",
+   "co": [
+    [
+     "jc",
+     30,
+     "Density"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "01-16",
+   "y": 1932,
+   "c": "biology",
+   "k": "Born",
+   "h": "Dian Fossey, champion of the mountain gorilla",
+   "s": "Primatologist Dian Fossey was born in San Francisco, California. In 1967 she set up the Karisoke Research Center in the Virunga Mountains of Rwanda to study mountain gorillas in the wild. She spent years patiently observing gorilla groups until they accepted her presence, and her research showed that gorillas live in close family groups with complex social lives, rather than being the aggressive monsters of popular stories. Fossey campaigned fiercely against poaching, which threatened the survival of the species. Her book Gorillas in the Mist made her work famous. Today, conservation efforts in the region continue, and mountain gorilla numbers have slowly increased, a rare piece of good news for an endangered species.",
+   "f": "Gorillas share about 98% of their DNA with humans.",
+   "u": "https://en.wikipedia.org/wiki/Dian_Fossey",
+   "src": "Wikipedia: Dian Fossey",
+   "co": [
+    [
+     "jc",
+     15,
+     "Conservation of ecological biodiversity"
+    ],
+    [
+     "jc",
+     14,
+     "Ecology and habitat study"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "01-17",
+   "y": 1706,
+   "c": "physics",
+   "k": "Born",
+   "n": "Some records give 6 January 1705 because of the old Julian calendar then used in Britain and its colonies.",
+   "h": "Benjamin Franklin, the scientist who tamed lightning",
+   "s": "Benjamin Franklin was born in Boston, then a British colony in North America. Today he is often remembered as a politician, but he was also a serious scientist. Franklin investigated static electricity and introduced the terms positive and negative charge that we still use. He argued that lightning is a giant electrical spark and proposed that a pointed metal rod, connected to the ground by a wire, could protect buildings by safely carrying the charge to earth. Lightning conductors based on his idea are still fitted to tall buildings and church spires today. He also invented bifocal glasses and studied the Gulf Stream ocean current.",
+   "f": "Franklin’s famous kite experiment is often told with him being struck by lightning. If that had happened, he would very likely have been killed.",
+   "u": "https://mathshistory.st-andrews.ac.uk/Biographies/Franklin_Benjamin/",
+   "src": "MacTutor History of Mathematics, University of St Andrews",
+   "co": [
+    [
+     "physics",
+     18,
+     "Static Electricity"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "01-18",
+   "y": 1911,
+   "c": "tech",
+   "k": "Event",
+   "h": "The first aeroplane lands on a ship",
+   "s": "Pilot Eugene Ely landed his aircraft on a wooden platform built on the armoured cruiser USS Pennsylvania, anchored in San Francisco Bay. Stopping a moving aeroplane in a short distance was a real physics problem. The solution was clever: 21 ropes were stretched across the platform, each with heavy sandbags tied to both ends. Hooks fitted under the plane caught the ropes, and as the plane dragged the sandbags along, it lost its kinetic energy and came to a stop. The same basic principle, called arresting gear, is still used to stop jets landing on aircraft carriers today, although modern systems use steel cables and hydraulic brakes rather than sandbags.",
+   "f": "Three hooks fitted under Ely’s plane were what caught the ropes; the same hook-and-wire idea is still used on aircraft carriers.",
+   "u": "https://en.wikipedia.org/wiki/Eugene_Burton_Ely",
+   "src": "Wikipedia: Eugene Burton Ely",
+   "co": [
+    [
+     "physics",
+     8,
+     "Force, Mass and Momentum"
+    ],
+    [
+     "physics",
+     10,
+     "Work, Energy and Power"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "01-19",
+   "y": 1785,
+   "c": "tech",
+   "ie": 1,
+   "k": "Flight",
+   "h": "Richard Crosbie makes Ireland’s first balloon flight",
+   "s": "Huge crowds gathered at Ranelagh Gardens in Dublin to watch Richard Crosbie, a young inventor from County Wicklow, take off in a hydrogen balloon. It was the first manned balloon flight in Ireland, only about a year after the first balloon flights in France. Crosbie’s balloon rose over the city and crossed to the north side, landing safely at Clontarf. Hydrogen balloons work because hydrogen is much less dense than air, so the balloon is pushed upwards by a buoyant force greater than its weight, in the same way that a cork floats up through water. Crosbie later attempted to fly across the Irish Sea, but that ambition ended with a landing in the water.",
+   "f": "Hydrogen is the least dense of all gases, about 14 times less dense than air.",
+   "u": "https://en.wikipedia.org/wiki/Richard_Crosbie",
+   "src": "Wikipedia: Richard Crosbie",
+   "co": [
+    [
+     "jc",
+     30,
+     "Density"
+    ],
+    [
+     "physics",
+     9,
+     "Density, Pressure and Gravity"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "01-20",
+   "y": 1775,
+   "c": "physics",
+   "k": "Born",
+   "h": "André-Marie Ampère, father of electrodynamics",
+   "s": "André-Marie Ampère was born in Lyon, France. In 1820 he heard about Hans Christian Ørsted’s discovery that an electric current can deflect a compass needle. Within weeks Ampère had carried out experiments showing that two parallel wires carrying currents push or pull on each other, depending on the direction of the currents. He developed the mathematics to describe these forces, founding the science he called electrodynamics, the link between electricity and magnetism. This connection is the basis of electric motors, loudspeakers and much of modern technology. The SI unit of electric current, the ampere or amp (A), is named in his honour.",
+   "f": "Until 2019, the ampere was defined using the force between two parallel current-carrying wires, exactly the effect Ampère studied.",
+   "u": "https://mathshistory.st-andrews.ac.uk/Biographies/Ampere/",
+   "src": "MacTutor History of Mathematics, University of St Andrews",
+   "co": [
+    [
+     "physics",
+     20,
+     "Current and Charge"
+    ],
+    [
+     "physics",
+     26,
+     "Current in a Magnetic Field"
+    ],
+    [
+     "jc",
+     34,
+     "Current electricity"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "01-21",
+   "y": 1954,
+   "c": "tech",
+   "k": "Launched",
+   "h": "Nautilus, the first nuclear-powered submarine",
+   "s": "USS Nautilus slid into the Thames River in Connecticut, USA, after being named by Mamie Eisenhower, wife of the US president. It was the first submarine powered by a nuclear reactor. Earlier submarines ran on diesel engines at the surface and on batteries underwater, so they had to come up regularly to recharge. Nautilus used the heat from nuclear fission to make steam and drive its turbines. Because a reactor does not need air, it could stay underwater for long periods and travel huge distances. In August 1958 Nautilus became the first vessel to travel under the ice to the North Pole. The same fission process is used in nuclear power stations to generate electricity.",
+   "f": "In nuclear fission, a large nucleus such as uranium-235 splits into two smaller nuclei, releasing energy and neutrons.",
+   "u": "https://en.wikipedia.org/wiki/USS_Nautilus_(SSN-571)",
+   "src": "Wikipedia: USS Nautilus (SSN-571)",
+   "co": [
+    [
+     "physics",
+     30,
+     "Fission, Fusion and Nuclear Energy"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "01-22",
+   "y": 1908,
+   "c": "physics",
+   "k": "Born",
+   "h": "Lev Landau and the strange world of superfluids",
+   "s": "Lev Landau was born in Baku, now the capital of Azerbaijan. He became one of the leading theoretical physicists of the twentieth century. Landau explained the bizarre behaviour of liquid helium when it is cooled close to absolute zero: it becomes a superfluid that flows with no friction at all and can even creep up and over the walls of its container. For this work he received the 1962 Nobel Prize in Physics. With his colleague Evgeny Lifshitz he also wrote a famous series of physics textbooks that are still studied by university students. Landau was known as a brilliant and demanding teacher who set his students a fearsome set of exams.",
+   "f": "Helium is the only element that does not freeze at normal pressure, even at absolute zero (−273.15 °C).",
+   "u": "https://www.nobelprize.org/prizes/physics/1962/landau/biographical/",
+   "src": "The Nobel Prize (nobelprize.org)",
+   "co": [
+    [
+     "physics",
+     13,
+     "Temperature and Thermometers"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "01-23",
+   "y": 1960,
+   "c": "environment",
+   "k": "Dive",
+   "h": "Trieste reaches the deepest point of the ocean",
+   "s": "Jacques Piccard and Don Walsh climbed into the small, heavy crew sphere of the bathyscaphe Trieste and descended into the Challenger Deep, in the Mariana Trench of the western Pacific Ocean. After a descent of almost five hours they reached the bottom, nearly 11 kilometres down, deeper than Mount Everest is tall. At that depth the water pressure is more than a thousand times atmospheric pressure. On the way down one of the outer window panes cracked with a loud bang, but the sphere held. The two men spent about twenty minutes on the seabed before beginning the long journey back up. No one returned to the Challenger Deep in person until 2012.",
+   "f": "Pressure in a liquid increases with depth: p = ρgh. Every 10 m of seawater adds about one atmosphere.",
+   "u": "https://en.wikipedia.org/wiki/Bathyscaphe_Trieste",
+   "src": "Wikipedia: Bathyscaphe Trieste",
+   "co": [
+    [
+     "physics",
+     9,
+     "Density, Pressure and Gravity"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "01-24",
+   "y": 1986,
+   "c": "space",
+   "k": "Flyby",
+   "h": "Voyager 2 visits Uranus",
+   "s": "NASA’s Voyager 2 spacecraft made its closest approach to Uranus, the seventh planet from the Sun, after a journey of more than eight years. It is still the only spacecraft ever to visit Uranus. In just a few hours of close observation, Voyager 2 discovered ten new moons and two new rings, measured the planet’s strange magnetic field and photographed its pale blue-green clouds. Uranus is unusual because it is tipped on its side, so each pole spends about 42 years in continuous sunlight followed by 42 years of darkness. Voyager 2 then used Uranus’s gravity to swing on towards Neptune, which it reached in 1989, before heading out of the Solar System.",
+   "f": "Light from the Sun takes about two hours and forty minutes to reach Uranus.",
+   "u": "https://science.nasa.gov/mission/voyager/voyager-2/",
+   "src": "NASA Science: Voyager 2",
+   "co": [
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "01-25",
+   "y": 1627,
+   "c": "chemistry",
+   "ie": 1,
+   "k": "Born",
+   "h": "Robert Boyle, Ireland’s founding father of chemistry",
+   "s": "Robert Boyle was born at Lismore Castle in County Waterford, the fourteenth child of the Earl of Cork. He became one of the founders of modern experimental science. Working with his assistant Robert Hooke and an air pump, Boyle carried out careful experiments on air and showed that, at a constant temperature, the pressure of a gas increases as its volume decreases. This relationship is Boyle’s law, published in 1662. His 1661 book The Sceptical Chymist challenged old ideas about the four ‘elements’ and argued that chemistry should be based on experiments rather than tradition. Boyle was also one of the early members of the Royal Society, which still exists today.",
+   "f": "Boyle’s law: pressure × volume = constant, for a fixed mass of gas at a fixed temperature.",
+   "u": "https://mathshistory.st-andrews.ac.uk/Biographies/Boyle/",
+   "src": "MacTutor History of Mathematics, University of St Andrews",
+   "co": [
+    [
+     "jc",
+     17,
+     "Elements, compounds and mixtures"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "01-26",
+   "y": 1700,
+   "c": "environment",
+   "k": "Event",
+   "h": "The Cascadia earthquake, dated by a tsunami in Japan",
+   "s": "Around nine o’clock in the evening, a huge earthquake, estimated at magnitude 8.7 to 9.2, struck the Cascadia subduction zone off the north-west coast of North America. There were no written records in the region at the time, so how do scientists know the exact date? Hours later, a tsunami struck the coast of Japan with no local earthquake to explain it, and Japanese officials carefully recorded the damage. Centuries later, scientists matched those records with drowned ‘ghost forests’ along the American coast, where tree rings showed the trees had stopped growing after 1699. Indigenous oral traditions from the region also describe a great earthquake and flood. Together the evidence pinpoints this day in 1700.",
+   "f": "A tsunami can cross the entire Pacific Ocean in less than a day, travelling as fast as a jet plane in deep water.",
+   "u": "https://en.wikipedia.org/wiki/1700_Cascadia_earthquake",
+   "src": "Wikipedia: 1700 Cascadia earthquake",
+   "co": [],
+   "img": null
+  },
+  {
+   "d": "01-27",
+   "y": 1880,
+   "c": "tech",
+   "k": "Patent granted",
+   "n": "This is the date the patent was granted. Edison filed it in November 1879, and other inventors, including Joseph Swan in England, had also built working bulbs.",
+   "h": "Edison’s electric lamp patent",
+   "s": "The United States Patent Office granted Thomas Edison patent number 223,898 for an ‘Electric Lamp’. Edison was not the first person to make a light bulb, but his team found a practical design that could last for many hours, using a thin carbon filament inside a glass bulb from which almost all the air had been removed. Without air, the hot filament could not burn away. An incandescent bulb works by the heating effect of an electric current: the current makes the thin, high-resistance filament so hot that it glows. Most of the energy is actually wasted as heat, which is why today we use much more efficient LED lights instead.",
+   "f": "A traditional filament bulb turns only about 5% of its electrical energy into light.",
+   "u": "https://patents.google.com/patent/US223898A/en",
+   "src": "Google Patents: US223898A",
+   "co": [
+    [
+     "physics",
+     23,
+     "Heating Effect of an Electric Current"
+    ],
+    [
+     "jc",
+     33,
+     "Energy and energy conversions"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "01-28",
+   "y": 1903,
+   "c": "chemistry",
+   "ie": 1,
+   "k": "Born",
+   "h": "Kathleen Lonsdale, who proved benzene is flat",
+   "s": "Kathleen Lonsdale was born in Newbridge, County Kildare. She became a pioneer of X-ray crystallography, a technique that uses the patterns made when X-rays pass through crystals to work out how atoms are arranged. In 1929 she showed that the benzene ring, a key structure in organic chemistry, is flat, settling a long debate among chemists. In 1945 she and the microbiologist Marjory Stephenson became the first two women elected as Fellows of the Royal Society. Lonsdale was also a committed pacifist. After spending a month in Holloway prison during the Second World War for refusing to register for war duties, she campaigned for prison reform for the rest of her life.",
+   "f": "A rare form of diamond found in meteorites is called lonsdaleite in her honour.",
+   "u": "https://en.wikipedia.org/wiki/Kathleen_Lonsdale",
+   "src": "Wikipedia: Kathleen Lonsdale",
+   "co": [
+    [
+     "jc",
+     25,
+     "Structure of the atom"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "01-29",
+   "y": 1886,
+   "c": "tech",
+   "k": "Patent filed",
+   "n": "This is the date the patent application was filed. The patent (DRP 37435) was granted on 2 November 1886.",
+   "h": "Karl Benz applies to patent his motor car",
+   "s": "German engineer Karl Benz applied for a patent for a ‘vehicle powered by a gas engine’. His three-wheeled Patent-Motorwagen is widely regarded as the first practical car designed from the start to be driven by an internal combustion engine. In an internal combustion engine, a fuel and air mixture burns inside a cylinder, and the expanding hot gases push a piston, turning chemical energy into kinetic energy. In August 1888 his wife, Bertha Benz, drove the car on a long journey to visit her mother, partly to show the public that it worked. Along the way she found a pharmacy to buy fuel and solved mechanical problems herself.",
+   "f": "On her journey, Bertha Benz is said to have used a hatpin to clear a blocked fuel line.",
+   "u": "https://en.wikipedia.org/wiki/Benz_Patent-Motorwagen",
+   "src": "Wikipedia: Benz Patent-Motorwagen",
+   "co": [
+    [
+     "jc",
+     33,
+     "Energy and energy conversions"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "01-30",
+   "y": 1899,
+   "c": "medicine",
+   "k": "Born",
+   "h": "Max Theiler and the yellow fever vaccine",
+   "s": "Max Theiler was born in Pretoria, South Africa. He became a virologist and spent years studying yellow fever, a virus spread by mosquitoes that killed huge numbers of people in tropical parts of Africa and South America. Theiler grew the virus in the laboratory again and again until he produced a weakened strain, called 17D. When it is given as a vaccine, 17D trains the immune system to recognise yellow fever without causing serious illness. It proved safe and effective and is still used today. In 1951 Theiler received the Nobel Prize in Physiology or Medicine, the first Nobel Prize ever awarded for the development of a vaccine.",
+   "f": "A single dose of the yellow fever vaccine usually gives lifelong protection.",
+   "u": "https://www.nobelprize.org/prizes/medicine/1951/theiler/biographical/",
+   "src": "The Nobel Prize (nobelprize.org)",
+   "co": [
+    [
+     "jc",
+     13,
+     "Microorganisms"
+    ],
+    [
+     "jc",
+     12,
+     "Human health"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "01-31",
+   "y": 1958,
+   "c": "space",
+   "k": "Launched",
+   "n": "Launch was at 10:48 p.m. on 31 January, US Eastern time, which was already 1 February in Greenwich Mean Time.",
+   "h": "Explorer 1 and the discovery of the Van Allen belts",
+   "s": "The United States launched its first satellite, Explorer 1, from Cape Canaveral in Florida, a few months after the Soviet Union had launched Sputnik 1. Explorer 1 was small, but it carried a scientific instrument designed by James Van Allen of the University of Iowa: a Geiger counter to measure cosmic rays. At high altitudes the counter sometimes fell silent. Van Allen worked out that it was actually being overwhelmed by intense radiation. This led to the discovery of the Van Allen radiation belts, zones of charged particles trapped by Earth’s magnetic field. It was one of the first major scientific discoveries of the space age.",
+   "f": "Earth’s magnetic field acts as a shield, deflecting many of the charged particles streaming from the Sun.",
+   "u": "https://en.wikipedia.org/wiki/Explorer_1",
+   "src": "Wikipedia: Explorer 1",
+   "co": [
+    [
+     "physics",
+     25,
+     "Magnets and Magnetic Fields"
+    ],
+    [
+     "physics",
+     29,
+     "The Atom, the Nucleus and Radioactivity"
+    ]
+   ],
+   "img": null
+  }
+ ]
+}
