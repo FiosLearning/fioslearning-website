@@ -19,8 +19,16 @@ lesson plans in Word + PDF; go straight through all 31 chapters, pushing each as
 25 3.4 · 26 3.5 · 27 3.6 · 28 4.1/4.2 · 29 4.3/4.4 · 30 4.5/4.6 · 31 none found
 
 ## Done
-- Chapters 1–15 done
+- Chapters 1–17 done
 
 ## Flags for the teacher
 - Ch 24 Semiconductors and Ch 31 Particle Physics: no matching 2025 sub-strand heading found.
 - Ch 9 pressure: exps.json tags Experiment 25 as outcome 1.2, so pressure is in Strand 1.2.
+
+## 2025 sub-strand headings (checked against the NCCA specification PDF, 16 Dec 2026)
+2.1 The transfer of heat energy and temperature change · 2.2 Travelling waves as models of disturbances transferring energy without transferring matter ·
+2.3 Wave behaviour caused by the interaction of waves with their environment · 2.4 Electromagnetic Energy · 2.5 Sound Energy ·
+2.6 Principle of superposition of waves · 2.7 Wave effects · 3.1 Charge interactions · 3.2 Modelling electric fields · 3.3 Electric circuits ·
+3.4 Magnetic fields around permanent and temporary magnets · 3.5 The force experienced by a current-carrying conductor in a magnetic field ·
+3.6 Induced potential difference and the generator effect · 4.1 The electron · 4.2 Photoelectric emission and X-Ray production ·
+4.3 Early models of the atom · 4.4 Radioactivity · 4.5 Mass energy equivalence · 4.6 Harnessing energy from nuclear processes

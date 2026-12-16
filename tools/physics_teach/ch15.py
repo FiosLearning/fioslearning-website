@@ -4,7 +4,7 @@ from art import *
 from lab import labfrom, spec as xspec
 
 RES = ["FIOS Chapter 15 Revision Notes (PDF)", "FIOS Chapter 15 Keywords and Definitions (PDF)"]
-SPEC = ["Strand 2.2: Travelling waves as models of disturbances", "Strand 2.3: Wave behaviour caused by the interaction of waves with their environment",
+SPEC = ["Strand 2.2: Travelling waves as models of disturbances transferring energy without transferring matter", "Strand 2.3: Wave behaviour caused by the interaction of waves with their environment",
         "Strand 2.6: Principle of superposition of waves", "Strand 2.7: Wave effects"]
 
 def art():
