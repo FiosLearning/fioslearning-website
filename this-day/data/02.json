@@ -1,0 +1,647 @@
+{
+ "month": "02",
+ "updated": "2026-12-16",
+ "entries": [
+  {
+   "d": "02-01",
+   "y": 1905,
+   "c": "physics",
+   "k": "Born",
+   "n": "This is his official date of birth. His Nobel biography notes that his own autobiography gives 30 January.",
+   "h": "Emilio Segrè, hunter of the antiproton",
+   "s": "Emilio Segrè was born in Tivoli, near Rome. He studied physics under Enrico Fermi and became an expert on the particles that make up atoms. With Carlo Perrier he identified technetium, the first element to be made artificially rather than found in nature. After moving to the United States, Segrè worked at the University of California, Berkeley, where in 1955 he and Owen Chamberlain led the team that discovered the antiproton. An antiproton has the same mass as a proton but the opposite charge: it is a particle of antimatter. When a particle meets its antiparticle they destroy each other, turning their mass into energy. Segrè and Chamberlain shared the 1959 Nobel Prize in Physics.",
+   "f": "Technetium’s name comes from the Greek word technetos, meaning ‘artificial’.",
+   "u": "https://www.nobelprize.org/prizes/physics/1959/segre/biographical/",
+   "src": "The Nobel Prize (nobelprize.org)",
+   "co": [
+    [
+     "physics",
+     31,
+     "Particle Physics"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "02-02",
+   "y": 1971,
+   "c": "environment",
+   "k": "Signed",
+   "h": "The world agrees to protect its wetlands",
+   "s": "In the Iranian city of Ramsar, on the shore of the Caspian Sea, representatives of several countries signed the Convention on Wetlands, now usually called the Ramsar Convention. It was one of the first international agreements focused on protecting a type of ecosystem. Wetlands, such as bogs, marshes, fens, estuaries and lakes, are among the most valuable habitats on Earth. They filter water, reduce flooding by soaking up rainfall, provide homes for many birds, fish and plants, and store huge amounts of carbon. Peat bogs, like those found across Ireland, are especially important carbon stores. Since 1997, 2 February has been celebrated each year as World Wetlands Day.",
+   "f": "Peatlands cover only about 3% of the world’s land surface but store roughly twice as much carbon as all the world’s forests.",
+   "u": "https://en.wikipedia.org/wiki/Ramsar_Convention",
+   "src": "Wikipedia: Ramsar Convention",
+   "co": [
+    [
+     "jc",
+     15,
+     "Conservation of ecological biodiversity"
+    ],
+    [
+     "jc",
+     39,
+     "The water cycle, carbon cycle and climate change"
+    ],
+    [
+     "ag",
+     32,
+     "Environmental Impact of Agriculture"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "02-03",
+   "y": 1966,
+   "c": "space",
+   "k": "Landed",
+   "h": "Luna 9 makes the first soft landing on the Moon",
+   "s": "The Soviet spacecraft Luna 9 became the first human-made object to make a soft landing on the Moon, setting down on the plain called Oceanus Procellarum, the Ocean of Storms. Earlier probes had simply crashed into the surface. Luna 9 then sent back the first photographs taken from the surface of another world, showing rocks and the lunar horizon. Its safe landing also answered an important scientific question. Some scientists had worried that the Moon might be covered in a deep layer of fine dust that would swallow any spacecraft or astronaut. Luna 9 showed that the surface was firm enough to support a lander, which was vital information for the crewed landings that followed.",
+   "f": "Luna 9’s pictures were picked up by the Jodrell Bank radio telescope in England, which published them before the Soviet Union did.",
+   "u": "https://en.wikipedia.org/wiki/Luna_9",
+   "src": "Wikipedia: Luna 9",
+   "co": [
+    [
+     "jc",
+     38,
+     "The Earth, sun and moon"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "02-04",
+   "y": 1975,
+   "c": "environment",
+   "k": "Event",
+   "h": "The Haicheng earthquake: a prediction that saved lives",
+   "s": "A powerful earthquake, around magnitude 7.3, struck the area around Haicheng in north-east China. In the days before, scientists and local officials had noticed warning signs: a series of small foreshocks, changes in groundwater levels and reports of unusual animal behaviour. Officials ordered a large-scale evacuation, and many people were outdoors when the main shock struck. The evacuation may have prevented a very large number of deaths, although how much was true prediction and how much was good luck is still debated. Sadly, the success was not repeated: the following year, the Tangshan earthquake struck with no such warning signs and killed more than 240,000 people.",
+   "f": "Scientists still cannot reliably predict the exact time of an earthquake, but they can map where large earthquakes are most likely.",
+   "u": "https://en.wikipedia.org/wiki/1975_Haicheng_earthquake",
+   "src": "Wikipedia: 1975 Haicheng earthquake",
+   "co": [],
+   "img": null
+  },
+  {
+   "d": "02-05",
+   "y": 1943,
+   "c": "biology",
+   "ie": 1,
+   "k": "Lecture",
+   "h": "Schrödinger asks ‘What is life?’ in Dublin",
+   "s": "At Trinity College Dublin, the Austrian physicist Erwin Schrödinger gave the first of three public lectures under the title What Is Life? Schrödinger had come to Ireland to work at the new Dublin Institute for Advanced Studies. In his lectures he asked how living things manage to pass on precise instructions from one generation to the next. He suggested that hereditary information must be stored in a special kind of molecule he called an ‘aperiodic crystal’: a structure that does not simply repeat, so that its pattern can carry a code. When the lectures were published as a book, they inspired a generation of scientists, including James Watson and Francis Crick, who later discovered the structure of DNA.",
+   "f": "Schrödinger was already famous for his equation describing electrons as waves, and for a thought experiment involving a cat in a box.",
+   "u": "https://en.wikipedia.org/wiki/What_Is_Life%3F",
+   "src": "Wikipedia: What Is Life?",
+   "co": [
+    [
+     "jc",
+     10,
+     "Inheritance and variation"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "02-06",
+   "y": 1959,
+   "c": "tech",
+   "k": "Patent filed",
+   "n": "Kilby demonstrated his first working integrated circuit on 12 September 1958. This is the date his patent application was filed.",
+   "h": "Jack Kilby files the patent for the microchip",
+   "s": "Engineer Jack Kilby of Texas Instruments filed a patent application for an idea that would change the world: the integrated circuit. Until then, electronic circuits were built by connecting separate components, such as transistors, resistors and capacitors, with wires. Kilby showed that all of these could be made from a single piece of semiconductor material and connected together on it. Around the same time, Robert Noyce developed a similar chip made from silicon. Integrated circuits made electronics far smaller, cheaper and more reliable, leading to calculators, computers, mobile phones and almost every modern device. Kilby shared the 2000 Nobel Prize in Physics for his part in the invention.",
+   "f": "Kilby’s first integrated circuit was made of germanium and was about the size of a paperclip.",
+   "u": "https://en.wikipedia.org/wiki/Jack_Kilby",
+   "src": "Wikipedia: Jack Kilby",
+   "co": [
+    [
+     "physics",
+     24,
+     "Semiconductors"
+    ],
+    [
+     "jc",
+     35,
+     "Constructing electrical and electronic circuits"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "02-07",
+   "y": 1804,
+   "c": "agri",
+   "k": "Born",
+   "h": "John Deere and the plough that broke the prairie",
+   "s": "John Deere was born in Rutland, Vermont, USA. He trained as a blacksmith and moved west to Illinois, where farmers were struggling to plough the thick, sticky clay soils of the prairie. Their cast-iron ploughs kept getting clogged, and farmers had to stop every few metres to scrape the soil off. In 1837 Deere built a plough with a highly polished steel blade and a carefully shaped mouldboard. The sticky soil slid off its smooth surface, so it ‘scoured’ itself clean as it worked. This made it possible to farm huge areas of prairie. The company he founded still makes tractors and farm machinery today, often painted in its famous green and yellow.",
+   "f": "Clay soils are sticky because their particles are tiny and flat, so they hold water and cling together.",
+   "u": "https://en.wikipedia.org/wiki/John_Deere_(inventor)",
+   "src": "Wikipedia: John Deere (inventor)",
+   "co": [
+    [
+     "ag",
+     5,
+     "Physical Characteristics of Soil"
+    ],
+    [
+     "ag",
+     8,
+     "Soil Management"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "02-08",
+   "y": 1834,
+   "c": "chemistry",
+   "k": "Born",
+   "n": "Russia then used the old Julian calendar, so his birth was recorded as 27 January 1834. 8 February is the same day on the modern calendar.",
+   "h": "Dmitri Mendeleev, architect of the periodic table",
+   "s": "Dmitri Mendeleev was born in Tobolsk, Siberia, the youngest of a large family. As a chemistry professor in St Petersburg, he arranged the known elements in order of their atomic masses and noticed that elements with similar properties appeared at regular intervals. In 1869 he presented his periodic table. His great insight was to leave gaps for elements that had not yet been discovered, and to predict their properties. One gap, which he called eka-aluminium, was filled in 1875 when gallium was discovered with almost exactly the properties he had forecast. Mendeleev’s table turned chemistry into an organised science, and its modern descendant hangs on the wall of every school laboratory.",
+   "f": "Element 101, mendelevium, is named after him.",
+   "u": "https://en.wikipedia.org/wiki/Dmitri_Mendeleev",
+   "src": "Wikipedia: Dmitri Mendeleev",
+   "co": [
+    [
+     "jc",
+     26,
+     "The Periodic Table and writing chemical formulas"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "02-09",
+   "y": 1910,
+   "c": "biology",
+   "k": "Born",
+   "h": "Jacques Monod and the genes that switch on and off",
+   "s": "Jacques Monod was born in Paris. Working at the Pasteur Institute, he studied how bacteria such as E. coli decide which enzymes to make. With his colleague François Jacob, he discovered that genes can be switched on and off depending on what the cell needs. For example, bacteria only make the enzymes needed to digest the sugar lactose when lactose is actually present. This idea of gene regulation was a major breakthrough: every cell in your body contains the same DNA, but a skin cell and a nerve cell use different genes. Monod, Jacob and André Lwoff shared the 1965 Nobel Prize in Physiology or Medicine for their discoveries.",
+   "f": "During the Second World War, Monod was an active member of the French Resistance.",
+   "u": "https://www.nobelprize.org/prizes/medicine/1965/monod/biographical/",
+   "src": "The Nobel Prize (nobelprize.org)",
+   "co": [
+    [
+     "jc",
+     10,
+     "Inheritance and variation"
+    ],
+    [
+     "jc",
+     13,
+     "Microorganisms"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "02-10",
+   "y": 1842,
+   "c": "space",
+   "ie": 1,
+   "k": "Born",
+   "h": "Agnes Clerke, historian of the stars",
+   "s": "Agnes Mary Clerke was born in Skibbereen, County Cork. She became fascinated by astronomy as a child and was largely educated at home. Women were then largely excluded from universities and observatories, but Clerke became one of the most respected astronomy writers of her time. In 1885 she published A Popular History of Astronomy during the Nineteenth Century, which explained the exciting new science of astrophysics, especially the use of spectroscopes to study the chemistry of stars. Professional astronomers read her books closely, and she was made an honorary member of the Royal Astronomical Society, a rare honour for a woman then.",
+   "f": "A crater on the Moon is named Clerke in her honour.",
+   "u": "https://en.wikipedia.org/wiki/Agnes_Mary_Clerke",
+   "src": "Wikipedia: Agnes Mary Clerke",
+   "co": [
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "02-11",
+   "y": 2016,
+   "c": "physics",
+   "k": "Announced",
+   "n": "The gravitational waves were detected on 14 September 2015. This is the date the discovery was announced, after months of careful checking.",
+   "h": "Gravitational waves are detected for the first time",
+   "s": "Scientists from the LIGO collaboration announced that they had detected gravitational waves, ripples in the fabric of space and time predicted by Albert Einstein a century earlier. The signal came from two black holes, about 36 and 29 times the mass of the Sun, spiralling into each other and merging around 1.4 billion light-years away. When the waves passed through Earth, they stretched and squeezed the four-kilometre arms of the LIGO detectors in the USA by less than one thousandth of the width of a proton. Measuring such a tiny change required lasers, mirrors and extraordinary engineering. Three of the project’s leaders received the 2017 Nobel Prize in Physics.",
+   "f": "Converted into sound, the signal became a short rising ‘chirp’, lasting a fraction of a second.",
+   "u": "https://en.wikipedia.org/wiki/First_observation_of_gravitational_waves",
+   "src": "Wikipedia: First observation of gravitational waves",
+   "co": [
+    [
+     "physics",
+     15,
+     "Waves and Wave Motion"
+    ],
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "02-12",
+   "y": 1809,
+   "c": "biology",
+   "k": "Born",
+   "h": "Charles Darwin is born",
+   "s": "Charles Darwin was born in Shrewsbury, England. As a young man he spent almost five years on the survey ship HMS Beagle, sailing around the world and collecting fossils, plants and animals. On the Galápagos Islands he noticed that similar species differed slightly from island to island. Over the next twenty years he gathered evidence for a theory to explain this: natural selection. Individuals vary, and those with features better suited to their environment are more likely to survive and reproduce, passing those features on. Over many generations, species change. Darwin published his ideas in 1859 in On the Origin of Species, one of the most important science books ever written.",
+   "f": "Alfred Russel Wallace came up with the idea of natural selection independently, and their ideas were first presented together in 1858.",
+   "u": "https://en.wikipedia.org/wiki/Charles_Darwin",
+   "src": "Wikipedia: Charles Darwin",
+   "co": [
+    [
+     "jc",
+     11,
+     "Evolution"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "02-13",
+   "y": 1728,
+   "c": "medicine",
+   "k": "Born",
+   "h": "John Hunter, the surgeon who experimented",
+   "s": "John Hunter was born at Long Calderwood, near East Kilbride in Scotland. He moved to London and became one of the most important surgeons of the eighteenth century. At a time when much of medicine relied on tradition, Hunter insisted on careful observation and experiment. He studied how bones grow, how teeth develop, how inflammation works and how gunshot wounds heal. He collected thousands of anatomical specimens, which he used to teach students. Many of his pupils went on to change medicine, including Edward Jenner, who developed the smallpox vaccine. Hunter’s collection survives today in the Hunterian Museum in London, which still teaches visitors about the human body.",
+   "f": "Hunter famously advised Jenner: ‘Don’t think, try. Be patient, be accurate.’",
+   "u": "https://en.wikipedia.org/wiki/John_Hunter_(surgeon)",
+   "src": "Wikipedia: John Hunter (surgeon)",
+   "co": [
+    [
+     "jc",
+     12,
+     "Human health"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "02-14",
+   "y": 1990,
+   "c": "space",
+   "k": "Photograph",
+   "h": "The Pale Blue Dot",
+   "s": "Nearly 13 years after its launch, and about six billion kilometres from home, NASA’s Voyager 1 spacecraft turned its camera back towards the Sun and photographed the planets of the Solar System. In one of the images, the Earth appears as a tiny speck, less than a single pixel, caught in a beam of scattered sunlight. The astronomer Carl Sagan had pushed for the photograph to be taken. He later wrote about it in his book Pale Blue Dot, reflecting that every person who has ever lived did so on that tiny dot, and that it shows our responsibility to look after the only home we have ever known. Voyager 1 is still travelling outward today.",
+   "f": "Voyager 1 is the most distant human-made object. Its radio signals now take almost a day to reach Earth.",
+   "u": "https://en.wikipedia.org/wiki/Pale_Blue_Dot",
+   "src": "Wikipedia: Pale Blue Dot",
+   "co": [
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "02-15",
+   "y": 1826,
+   "c": "physics",
+   "ie": 1,
+   "k": "Born",
+   "h": "George Johnstone Stoney, who named the electron",
+   "s": "George Johnstone Stoney was born at Oakley Park, near Clareen in County Offaly. He became a physicist and worked for many years as secretary of Queen’s University in Ireland, while carrying out research in his spare time. Stoney studied electrolysis and argued that electric charge must come in tiny, fixed amounts, a smallest possible unit of charge. In 1891 he proposed the name ‘electron’ for this unit. Six years later, J. J. Thomson discovered the particle that carries it, and Stoney’s name was adopted. Stoney also estimated the number of molecules in a small volume of gas. His nephew, George Francis FitzGerald, became another famous Irish physicist.",
+   "f": "The charge on one electron is about 1.6 × 10⁻¹⁹ coulombs, the value you will meet in Leaving Cert Physics.",
+   "u": "https://en.wikipedia.org/wiki/George_Johnstone_Stoney",
+   "src": "Wikipedia: George Johnstone Stoney",
+   "co": [
+    [
+     "physics",
+     28,
+     "The Electron"
+    ],
+    [
+     "physics",
+     20,
+     "Current and Charge"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "02-16",
+   "y": 2005,
+   "c": "environment",
+   "k": "In force",
+   "n": "The Kyoto Protocol was agreed in December 1997. This is the date it came into force as international law.",
+   "h": "The Kyoto Protocol comes into force",
+   "s": "The Kyoto Protocol, an international agreement to tackle climate change, came into force. It had been agreed in Kyoto, Japan, in 1997, but needed enough countries to ratify it before it became binding. Under the protocol, industrialised countries committed to cutting their emissions of greenhouse gases, such as carbon dioxide and methane, which trap heat in the atmosphere and cause global warming. It was the first legally binding international treaty to set targets for reducing emissions. It had limits, because some large emitters were not bound by targets, but it laid the foundations for the Paris Agreement of 2015, under which almost every country in the world pledged to limit warming.",
+   "f": "Methane from cattle digestion is a major source of greenhouse gas emissions from Irish agriculture.",
+   "u": "https://en.wikipedia.org/wiki/Kyoto_Protocol",
+   "src": "Wikipedia: Kyoto Protocol",
+   "co": [
+    [
+     "jc",
+     39,
+     "The water cycle, carbon cycle and climate change"
+    ],
+    [
+     "ag",
+     32,
+     "Environmental Impact of Agriculture"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "02-17",
+   "y": 1781,
+   "c": "medicine",
+   "k": "Born",
+   "h": "René Laennec and the first stethoscope",
+   "s": "René Laennec was born in Quimper, in Brittany, France. In 1816, as a doctor at the Necker Hospital in Paris, he needed to listen to a patient’s heart. Pressing an ear directly against a patient’s chest was the usual method, but it was awkward and often did not work well. Remembering that sound travels well through solid materials, Laennec rolled a sheaf of paper into a tight tube, placed one end on the patient’s chest and listened at the other. He heard the heartbeat far more clearly. He went on to design a wooden stethoscope and in 1819 published a book describing the sounds of healthy and diseased lungs and hearts.",
+   "f": "The word stethoscope comes from Greek words meaning ‘chest’ and ‘to look at’.",
+   "u": "https://en.wikipedia.org/wiki/Ren%C3%A9_Laennec",
+   "src": "Wikipedia: René Laennec",
+   "co": [
+    [
+     "physics",
+     16,
+     "Vibrations and Sound"
+    ],
+    [
+     "jc",
+     5,
+     "The circulatory system"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "02-18",
+   "y": 1930,
+   "c": "space",
+   "k": "Discovered",
+   "h": "Clyde Tombaugh finds Pluto",
+   "s": "At Lowell Observatory in Arizona, a 24-year-old assistant named Clyde Tombaugh was examining pairs of photographs of the same patch of sky, taken several nights apart in January. He used a machine called a blink comparator, which flicked rapidly between the two images. Stars stayed still, but anything moving across the sky appeared to jump back and forth. On this day he spotted a faint dot that had shifted: the object that would be named Pluto. For 76 years it was counted as the ninth planet, until in 2006 astronomers reclassified it as a dwarf planet. In 2015 NASA’s New Horizons spacecraft flew past Pluto and revealed mountains of ice and a heart-shaped plain.",
+   "f": "Some of Clyde Tombaugh’s ashes travelled past Pluto on board New Horizons.",
+   "u": "https://en.wikipedia.org/wiki/Clyde_Tombaugh",
+   "src": "Wikipedia: Clyde Tombaugh",
+   "co": [
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "02-19",
+   "y": 1473,
+   "c": "space",
+   "k": "Born",
+   "h": "Copernicus puts the Sun at the centre",
+   "s": "Nicolaus Copernicus was born in Toruń, Poland. At the time, almost everyone believed that the Earth stood still at the centre of the universe while the Sun, Moon, planets and stars moved around it. Copernicus, who worked as a church official while studying astronomy, developed a model in which the Earth and the other planets travel around the Sun, and the Earth spins on its axis once a day. His book On the Revolutions of the Heavenly Spheres was published in 1543, the year he died. His Sun-centred model was not immediately accepted, but it inspired later astronomers such as Galileo and Kepler, and it is often seen as the start of modern science.",
+   "f": "Copernicus also wrote about economics and described an early version of the idea that bad money drives out good.",
+   "u": "https://mathshistory.st-andrews.ac.uk/Biographies/Copernicus/",
+   "src": "MacTutor History of Mathematics, University of St Andrews",
+   "co": [
+    [
+     "jc",
+     38,
+     "The Earth, sun and moon"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "02-20",
+   "y": 1844,
+   "c": "physics",
+   "k": "Born",
+   "h": "Ludwig Boltzmann and the science of jiggling atoms",
+   "s": "Ludwig Boltzmann was born in Vienna, Austria. He was one of the first physicists to explain the properties of gases, such as temperature and pressure, in terms of the motion of huge numbers of tiny atoms and molecules. Pressure is caused by countless particles hitting the walls of a container; temperature is a measure of their average kinetic energy. Because there are so many particles, Boltzmann used statistics and probability to describe them, founding the field now called statistical mechanics. He also gave a new explanation of entropy, linking it to the number of ways the particles in a system can be arranged. Many scientists of his time doubted that atoms really existed, and Boltzmann had to defend his ideas fiercely.",
+   "f": "The Boltzmann constant links the energy of particles to temperature, and since 2019 it has been used to define the kelvin.",
+   "u": "https://mathshistory.st-andrews.ac.uk/Biographies/Boltzmann/",
+   "src": "MacTutor History of Mathematics, University of St Andrews",
+   "co": [
+    [
+     "physics",
+     13,
+     "Temperature and Thermometers"
+    ],
+    [
+     "physics",
+     14,
+     "Heat Transfer and Temperature Change"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "02-21",
+   "y": 1804,
+   "c": "tech",
+   "k": "Event",
+   "h": "The first steam locomotive runs on rails",
+   "s": "At the Penydarren ironworks in Merthyr Tydfil, Wales, Richard Trevithick’s steam locomotive pulled five wagons carrying ten tons of iron and about seventy people along a tramway to Abercynon, nearly sixteen kilometres away. It was the first journey by a steam locomotive on rails. The trip settled a bet between two ironmasters about whether a steam engine could haul such a load. Trevithick’s engine used high-pressure steam, which was more powerful for its size than the low-pressure engines of the time. The heavy locomotive cracked many of the cast-iron rails, so it was not used regularly, but it showed that steam power could transform transport.",
+   "f": "A steam engine converts the chemical energy in fuel to heat energy and then to kinetic energy.",
+   "u": "https://en.wikipedia.org/wiki/Richard_Trevithick",
+   "src": "Wikipedia: Richard Trevithick",
+   "co": [
+    [
+     "jc",
+     33,
+     "Energy and energy conversions"
+    ],
+    [
+     "physics",
+     10,
+     "Work, Energy and Power"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "02-22",
+   "y": 1857,
+   "c": "physics",
+   "k": "Born",
+   "h": "Heinrich Hertz proves radio waves exist",
+   "s": "Heinrich Hertz was born in Hamburg, Germany. In the 1860s, James Clerk Maxwell had predicted that there should be electromagnetic waves, travelling at the speed of light, with wavelengths much longer than those of visible light. In 1888, at Karlsruhe, Hertz built an apparatus that produced sparks across a gap and showed that these sparks sent out invisible waves that could be detected by a loop of wire with a small gap across the room. He measured their wavelength and showed that they could be reflected and refracted just like light. These were radio waves. Hertz did not see a practical use for them, but within a few years radio communication had begun.",
+   "f": "The unit of frequency, the hertz (Hz), means one cycle per second and is named after him.",
+   "u": "https://mathshistory.st-andrews.ac.uk/Biographies/Hertz_Heinrich/",
+   "src": "MacTutor History of Mathematics, University of St Andrews",
+   "co": [
+    [
+     "physics",
+     15,
+     "Waves and Wave Motion"
+    ],
+    [
+     "physics",
+     17,
+     "The Wave Nature of Light"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "02-23",
+   "y": 1987,
+   "c": "space",
+   "k": "Light arrived",
+   "n": "Light from the explosion reached Earth on 23 February 1987. Astronomers first spotted it the following day.",
+   "h": "Supernova 1987A lights up the southern sky",
+   "s": "Light from a massive exploding star reached Earth from the Large Magellanic Cloud, a small galaxy near our own, about 168,000 light-years away. The supernova was visible to the naked eye from the Southern Hemisphere and was the closest supernova seen since 1604. For the first time, scientists also detected neutrinos, ghostly particles that pass through almost anything, from a supernova. Detectors in Japan, the USA and Russia recorded about two dozen of them, a few hours before the light was seen. This confirmed theories about how the cores of giant stars collapse. Supernova 1987A has been studied ever since, including by the Hubble and James Webb space telescopes.",
+   "f": "The light that arrived in 1987 had left the star about 168,000 years earlier, so the explosion actually happened long before humans began farming.",
+   "u": "https://en.wikipedia.org/wiki/SN_1987A",
+   "src": "Wikipedia: SN 1987A",
+   "co": [
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "02-24",
+   "y": 1841,
+   "c": "tech",
+   "ie": 1,
+   "k": "Born",
+   "h": "John Philip Holland, the Clare man who built the submarine",
+   "s": "John Philip Holland was born in Liscannor, County Clare. He trained as a teacher with the Christian Brothers and became fascinated by the idea of underwater boats. After emigrating to the United States in 1873, he built a series of submarines. One, the Fenian Ram, was funded by Irish republicans. His greatest success, the Holland VI, combined a petrol engine for travelling on the surface with an electric motor powered by batteries for travelling underwater, and it could dive and surface in a controlled way. In 1900 the US Navy bought it as USS Holland, its first commissioned submarine. Navies around the world soon ordered submarines based on his designs.",
+   "f": "A submarine dives by letting water into ballast tanks, increasing its overall density, and surfaces by blowing the water out with compressed air.",
+   "u": "https://en.wikipedia.org/wiki/John_Philip_Holland",
+   "src": "Wikipedia: John Philip Holland",
+   "co": [
+    [
+     "jc",
+     30,
+     "Density"
+    ],
+    [
+     "physics",
+     9,
+     "Density, Pressure and Gravity"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "02-25",
+   "y": 1896,
+   "c": "chemistry",
+   "k": "Born",
+   "h": "Ida Noddack, who suggested fission before anyone believed it",
+   "s": "Ida Noddack, born Ida Tacke, was born in Lackhausen, Germany. She was one of the few women chemists of her time. In 1925, with Walter Noddack and Otto Berg, she discovered the element rhenium, one of the last stable elements to be found. In 1934 the physicist Enrico Fermi claimed to have made new elements heavier than uranium by firing neutrons at it. Noddack published a paper suggesting another possibility: that the uranium nucleus might be breaking into several large fragments. Most scientists ignored or dismissed her idea. Four years later, in 1938, nuclear fission was confirmed. Her story is a reminder that unpopular ideas in science sometimes turn out to be right.",
+   "f": "Rhenium has one of the highest melting points of any element, over 3,000 °C, and is used in jet engine parts.",
+   "u": "https://en.wikipedia.org/wiki/Ida_Noddack",
+   "src": "Wikipedia: Ida Noddack",
+   "co": [
+    [
+     "physics",
+     30,
+     "Fission, Fusion and Nuclear Energy"
+    ],
+    [
+     "jc",
+     26,
+     "The Periodic Table"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "02-26",
+   "y": 1935,
+   "c": "tech",
+   "k": "Experiment",
+   "h": "The Daventry experiment proves radar can work",
+   "s": "In a field near Daventry, England, Robert Watson-Watt and Arnold Wilkins tested whether radio waves could detect aircraft. They used the BBC’s powerful shortwave transmitter at Daventry as their source and set up receiving equipment in a van. An RAF Heyford bomber flew back and forth along the beam. As it passed, the radio waves reflected off its metal body and produced a clear signal on the receiver screen. The test worked on most of the passes. It convinced the British government to fund research into radio detection, which led to a chain of radar stations along the coast. Radar uses the time taken for a reflected wave to return to measure distance.",
+   "f": "Radar stands for RAdio Detection And Ranging. Similar principles are used today in weather forecasting and air traffic control.",
+   "u": "https://en.wikipedia.org/wiki/Daventry_experiment",
+   "src": "Wikipedia: Daventry experiment",
+   "co": [
+    [
+     "physics",
+     15,
+     "Waves and Wave Motion"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "02-27",
+   "y": 1940,
+   "c": "chemistry",
+   "k": "Discovered",
+   "h": "Carbon-14 is discovered",
+   "s": "At the University of California’s Radiation Laboratory in Berkeley, chemists Martin Kamen and Sam Ruben discovered carbon-14, a radioactive form of carbon. Like ordinary carbon-12, it has six protons, but it has eight neutrons instead of six. Carbon-14 is constantly made in the upper atmosphere and gets into all living things through the carbon cycle. When an organism dies it stops taking in carbon, and the carbon-14 inside slowly decays, halving roughly every 5,700 years. In 1949 Willard Libby and his colleagues used this to develop radiocarbon dating, which lets scientists work out the age of bones, wood and other once-living materials up to about 50,000 years old.",
+   "f": "Radiocarbon dating cannot be used on dinosaur fossils: after about 50,000 years, almost no carbon-14 is left to measure.",
+   "u": "https://en.wikipedia.org/wiki/Carbon-14",
+   "src": "Wikipedia: Carbon-14",
+   "co": [
+    [
+     "physics",
+     29,
+     "The Atom, the Nucleus and Radioactivity"
+    ],
+    [
+     "jc",
+     25,
+     "Structure of the atom"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "02-28",
+   "y": 1953,
+   "c": "biology",
+   "k": "Announced",
+   "n": "This was an informal announcement in a pub. Their paper describing the structure was published in the journal Nature on 25 April 1953.",
+   "h": "‘We have found the secret of life’",
+   "s": "At lunchtime in The Eagle pub in Cambridge, Francis Crick is said to have told the other customers that he and James Watson had discovered the secret of life. That morning they had worked out a model of the structure of DNA: two long strands twisted around each other in a double helix, joined by pairs of bases like the rungs of a ladder. The pairing explained how DNA can be copied: each strand acts as a template for a new one. Their model depended on X-ray diffraction data produced at King’s College London by Rosalind Franklin, whose work was used without her full knowledge. Watson, Crick and Maurice Wilkins later received the Nobel Prize.",
+   "f": "If all the DNA in one of your cells were stretched out, it would be about two metres long.",
+   "u": "https://en.wikipedia.org/wiki/The_Eagle,_Cambridge",
+   "src": "Wikipedia: The Eagle, Cambridge",
+   "co": [
+    [
+     "jc",
+     10,
+     "Inheritance and variation"
+    ],
+    [
+     "ag",
+     10,
+     "Applied Plant Genetics"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "02-29",
+   "y": 1860,
+   "c": "tech",
+   "k": "Born",
+   "h": "Herman Hollerith, the leap-day inventor of data processing",
+   "s": "Herman Hollerith was born in Buffalo, New York, on a leap day. He worked on the United States census, which counted the population every ten years. Counting by hand was so slow that the 1880 results took years to finish. Hollerith invented an electric tabulating machine that read information stored as holes punched in cards. Metal pins passed through the holes and completed electric circuits, advancing counters automatically. His machines were used for the 1890 census and processed the data far faster than ever before. His company later became part of the firm renamed International Business Machines, IBM, in 1924. Punched cards were used to store computer data for decades afterwards.",
+   "f": "Leap years exist because the Earth takes about 365.24 days to orbit the Sun, so an extra day is added roughly every four years.",
+   "u": "https://en.wikipedia.org/wiki/Herman_Hollerith",
+   "src": "Wikipedia: Herman Hollerith",
+   "co": [
+    [
+     "jc",
+     38,
+     "The Earth, sun and moon"
+    ],
+    [
+     "jc",
+     35,
+     "Constructing electrical and electronic circuits"
+    ]
+   ],
+   "img": null
+  }
+ ]
+}
