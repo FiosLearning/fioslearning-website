@@ -66,7 +66,26 @@ var CSS='.td-card{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr)
 '.td-src{font-size:.82rem;color:#586a80}.td-sr{position:absolute;left:-9999px}'+
 '.td-nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px;padding-top:10px;border-top:1px solid #e3dfd2}.td-nav a,.td-nav button{font:inherit;font-size:.92rem;font-weight:700;color:#173a24;background:#fff;border:1px solid #d9d4c4;border-radius:10px;padding:8px 12px;min-height:40px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}.td-nav a.td-all{margin-left:auto;background:#ffd166;border-color:#ffd166;color:#14263f}'+
 '@media(max-width:760px){.td-card{grid-template-columns:minmax(0,1fr)}.td-art{min-height:170px}.td-body{padding:18px 16px}.td-nav a.td-all{margin-left:0}}';
-function injectCSS(){if(document.getElementById("td-css"))return;var s=document.createElement("style");s.id="td-css";s.textContent=CSS;document.head.appendChild(s)}
+function mini(e,key,opts){
+  var root=opts.root||"",cat=CAT[e.c]||["Science","#173a24"],url=root+"this-day/#"+key;
+  var h='<article class="tdm" style="--tc:'+cat[1]+'">';
+  h+='<div class="tdm-top"><span class="tdm-brand">This Day in Science</span><span class="tdm-date">'+esc(opts.dateText)+'</span></div>';
+  h+='<div class="tdm-row"><div class="tdm-art" aria-hidden="true">'+art(e.c)+'</div><div class="tdm-hd"><div class="tdm-meta"><span class="tdm-tag" style="background:'+cat[1]+'">'+esc(cat[0])+'</span>'+(e.ie?'<span class="tdm-tag tdm-ie">Irish</span>':'')+'<span class="tdm-y">'+esc(e.k||"")+' '+esc(e.y)+'</span></div><h2 class="tdm-h"><a href="'+url+'">'+esc(e.h)+'</a></h2></div></div>';
+  h+='<p class="tdm-s">'+esc(e.s)+'</p>';
+  h+='<div class="tdm-foot"><a class="tdm-go" href="'+url+'">Read the story<span aria-hidden="true" style="margin-left:6px">→</span></a><span class="tdm-nav"><button type="button" data-s="-1" aria-label="Previous day">‹</button>'+(opts.isToday?'':'<button type="button" data-s="0" class="tdm-today">Today</button>')+'<button type="button" data-s="1" aria-label="Next day">›</button></span></div>';
+  return h+'</article>';
+}
+var MCSS='.tdm{background:rgba(10,22,40,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.16);border-radius:20px;padding:14px 16px 12px;color:#f3f6fb;box-shadow:0 14px 36px rgba(0,0,0,.3)}'+
+'.tdm-top{display:flex;justify-content:space-between;align-items:baseline;gap:8px;border-bottom:1px solid rgba(255,255,255,.18);padding-bottom:7px;margin-bottom:10px}'+
+'.tdm-brand{font-family:Sora,system-ui,sans-serif;font-weight:800;letter-spacing:.12em;font-size:.72rem;text-transform:uppercase;color:#ffd166}.tdm-date{font-weight:700;font-size:.88rem;color:#dfe7f1}'+
+'.tdm-row{display:flex;gap:12px;align-items:flex-start}.tdm-art{flex:none;width:64px;height:64px;border-radius:14px;overflow:hidden;background:#173a24}.tdm-art svg{width:100%;height:100%;display:block}'+
+'.tdm-meta{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-bottom:4px}.tdm-tag{color:#fff;font-size:.72rem;font-weight:800;padding:2px 8px;border-radius:999px}.tdm-ie{background:#169b62}.tdm-y{font-size:.8rem;font-weight:700;color:#c9d4e2}'+
+'.tdm-h{font-family:Sora,system-ui,sans-serif;font-size:1.05rem;line-height:1.3;margin:0}.tdm-h a{color:#fff;text-decoration:none}.tdm-h a:hover{text-decoration:underline}'+
+'.tdm-s{margin:10px 0 0;font-size:.95rem;line-height:1.5;color:#dfe7f1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}'+
+'.tdm-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px}.tdm-go{color:#ffd166;font-weight:800;text-decoration:none;min-height:40px;display:inline-flex;align-items:center}.tdm-go:hover{text-decoration:underline}'+
+'.tdm-nav{display:flex;gap:6px}.tdm-nav button{font:inherit;font-weight:800;min-width:40px;min-height:40px;border-radius:10px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;cursor:pointer;padding:0 10px}.tdm-nav button:hover{background:rgba(255,255,255,.18)}'+
+'.tdm a:focus-visible,.tdm button:focus-visible{outline:3px solid #ffd166;outline-offset:2px}';
+function injectCSS(){if(document.getElementById("td-css"))return;var s=document.createElement("style");s.id="td-css";s.textContent=CSS+MCSS;document.head.appendChild(s)}
 /* entries are stored one month per file (data/01.json ... data/12.json) so the homepage only downloads the month it needs */
 var CACHE={},DATA={};
 function loadMonth(base,mk){if(!CACHE[mk])CACHE[mk]=fetch(base+"data/"+mk+".json").then(function(r){if(!r.ok)throw new Error("month "+mk);return r.json()}).then(function(j){(j.entries||[]).forEach(function(e){DATA[e.d]=e});return DATA}).catch(function(err){delete CACHE[mk];throw err});return CACHE[mk]}
@@ -83,13 +102,14 @@ function home(){
     var k=nearest(M,cur);if(!k){box.hidden=true;return}
     var isToday=cur===todayKey&&k===cur,dt=isToday?now.toLocaleDateString("en-IE",{weekday:"long",day:"numeric",month:"long"}):label(k);
     var nav='<nav class="td-nav" aria-label="Other days"><button type="button" data-s="-1">‹ Previous day</button><button type="button" data-s="1">Next day ›</button>'+(isToday?'':'<button type="button" data-s="0">Back to today</button>')+'<a class="td-all" href="'+root+'this-day/#'+cur+'">Calendar and archive</a></nav>';
-    box.innerHTML=card(M[k],k,{root:root,today:isToday,dateText:dt,nav:nav});
-    box.querySelectorAll(".td-nav button").forEach(function(b){b.onclick=function(){var s=+b.getAttribute("data-s");cur=s?step(cur,s):todayKey;show()}});
+    if(box.getAttribute("data-mode")==="compact"){box.innerHTML=mini(M[k],k,{root:root,isToday:isToday,dateText:isToday?now.toLocaleDateString("en-IE",{weekday:"short",day:"numeric",month:"short"}):label(k)})}
+    else box.innerHTML=card(M[k],k,{root:root,today:isToday,dateText:dt,nav:nav});
+    box.querySelectorAll(".td-nav button,.tdm-nav button").forEach(function(b){b.onclick=function(){var s=+b.getAttribute("data-s");cur=s?step(cur,s):todayKey;show()}});
   }
   var base=root+"this-day/";
   function need(k){return loadKeys(base,[k,step(k,-1),step(k,1)])}
   need(cur).then(function(m){M=m;if(!nearest(M,cur)){box.hidden=true;return}box.hidden=false;show()});
-  box.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".td-nav button");if(b)need(cur).then(show)});
+  box.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".td-nav button,.tdm-nav button");if(b)need(cur).then(show)});
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",home);else home();
 })();
