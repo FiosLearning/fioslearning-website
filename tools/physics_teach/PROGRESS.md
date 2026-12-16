@@ -19,8 +19,8 @@ lesson plans in Word + PDF; go straight through all 31 chapters, pushing each as
 25 3.4 · 26 3.5 · 27 3.6 · 28 4.1/4.2 · 29 4.3/4.4 · 30 4.5/4.6 · 31 none found
 
 ## Done
-- Chapters 1–8 done (4,3,4,4,3,4,3,4 lessons)
+- Chapters 1–10 done
 
 ## Flags for the teacher
 - Ch 24 Semiconductors and Ch 31 Particle Physics: no matching 2025 sub-strand heading found.
-- Ch 9 pressure: check whether it is in the 2025 specification.
+- Ch 9 pressure: exps.json tags Experiment 25 as outcome 1.2, so pressure is in Strand 1.2.
