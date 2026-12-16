@@ -1,0 +1,654 @@
+{
+ "month": "04",
+ "updated": "2026-12-16",
+ "entries": [
+  {
+   "d": "04-01",
+   "y": 1960,
+   "c": "environment",
+   "k": "Launched",
+   "h": "TIROS-1, the first weather satellite, looks down on Earth",
+   "s": "The United States launched TIROS-1, the first successful operational weather satellite. Earlier experimental satellites had tried, but TIROS-1 was the first to send back useful television pictures of Earth’s weather from space. Its cameras photographed swirling cloud patterns, storms and weather systems over huge areas that ground stations and ships could not see all at once. Although it only worked for about two and a half months, it proved that satellites could transform weather forecasting. Today, weather satellites watch the whole planet continuously, tracking storms as they cross the Atlantic towards Ireland and providing data used to study climate change.",
+   "f": "Met Éireann uses images from European weather satellites, which photograph Ireland every few minutes.",
+   "u": "https://en.wikipedia.org/wiki/TIROS-1",
+   "src": "Wikipedia: TIROS-1",
+   "co": [
+    [
+     "jc",
+     39,
+     "The water cycle, carbon cycle and climate change"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "04-02",
+   "y": 1979,
+   "c": "medicine",
+   "k": "Event",
+   "h": "Sverdlovsk: how scientists uncovered a hidden anthrax leak",
+   "s": "In the Soviet city of Sverdlovsk, now Yekaterinburg in Russia, deadly anthrax spores escaped from a secret military laboratory, and at least 68 people died. At the time, Soviet officials claimed the outbreak was caused by people eating contaminated meat. Years later, in 1992, a team led by the American biologist Matthew Meselson investigated. They mapped where each victim had been during the day of the release and found that they all lay in a narrow band directly downwind of the military facility. This pattern could only be explained by spores carried on the wind. The investigation is a famous example of how careful epidemiology, the study of how diseases spread, can reveal the truth.",
+   "f": "Anthrax is caused by a bacterium that can survive for decades as tough, dormant spores in soil.",
+   "u": "https://en.wikipedia.org/wiki/Sverdlovsk_anthrax_leak",
+   "src": "Wikipedia: Sverdlovsk anthrax leak",
+   "co": [
+    [
+     "jc",
+     13,
+     "Microorganisms"
+    ],
+    [
+     "ag",
+     31,
+     "Animal Health and Disease"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "04-03",
+   "y": 1973,
+   "c": "tech",
+   "k": "First call",
+   "h": "The first call from a handheld mobile phone",
+   "s": "Standing on Sixth Avenue in New York City, Motorola engineer Martin Cooper made the first public call from a handheld mobile phone. Cheekily, he rang his rival, Joel Engel, who was working on mobile phones at another company. Cooper’s prototype, the DynaTAC, weighed about 1.1 kilograms, nicknamed ‘the brick’. It could manage only about 30 minutes of talking before its battery needed ten hours of charging. Mobile phones work by sending and receiving radio waves to and from a network of masts, each covering an area called a cell, which is why they are also called cell phones. Within a few decades, mobile phones had become one of the most widely used technologies in history.",
+   "f": "A modern smartphone weighs around 200 grams, about a sixth of the weight of Cooper’s first phone.",
+   "u": "https://en.wikipedia.org/wiki/Martin_Cooper_(inventor)",
+   "src": "Wikipedia: Martin Cooper (inventor)",
+   "co": [
+    [
+     "physics",
+     15,
+     "Waves and Wave Motion"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "04-04",
+   "y": 1969,
+   "c": "medicine",
+   "k": "Operation",
+   "h": "The first artificial heart is implanted",
+   "s": "At the Texas Heart Institute in Houston, surgeons Denton Cooley and Domingo Liotta implanted a mechanical heart in a dying patient. No donor heart was available, and the artificial heart was intended as a bridge: a way to keep him alive until a human heart could be found. The device pumped his blood for 64 hours. A donor heart was then transplanted, but sadly the patient died shortly afterwards. Even so, the operation showed that a machine could take over the work of the heart for a time. Today, mechanical pumps called ventricular assist devices help thousands of people with failing hearts to survive while they wait for a transplant.",
+   "f": "Your heart beats about 100,000 times a day, pumping roughly 7,000 litres of blood.",
+   "u": "https://en.wikipedia.org/wiki/Artificial_heart",
+   "src": "Wikipedia: Artificial heart",
+   "co": [
+    [
+     "jc",
+     5,
+     "The circulatory system"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "04-05",
+   "y": 1827,
+   "c": "medicine",
+   "k": "Born",
+   "h": "Joseph Lister, the surgeon who fought germs",
+   "s": "Joseph Lister was born at Upton House in West Ham, near London. When he became a surgeon, a large share of patients who survived major operations went on to die from infected wounds. Many doctors believed infection was caused by ‘bad air’. Lister read about Louis Pasteur’s work showing that microorganisms cause decay, and he reasoned that microbes might be causing infection in wounds. At the Glasgow Royal Infirmary he began using carbolic acid to clean wounds, dressings and surgical instruments, and death rates from infection fell dramatically. Lister’s antiseptic methods transformed surgery and led to the sterile operating theatres used today.",
+   "f": "The mouthwash brand Listerine was named in his honour, although he had nothing to do with it.",
+   "u": "https://en.wikipedia.org/wiki/Joseph_Lister",
+   "src": "Wikipedia: Joseph Lister",
+   "co": [
+    [
+     "jc",
+     13,
+     "Microorganisms"
+    ],
+    [
+     "jc",
+     12,
+     "Human health"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "04-06",
+   "y": 1965,
+   "c": "tech",
+   "k": "Launched",
+   "h": "Early Bird, the first commercial communications satellite",
+   "s": "Intelsat I, nicknamed Early Bird, was launched from Cape Kennedy in Florida. It was the first commercial communications satellite to be placed in a geosynchronous orbit, high above the Atlantic, where it took the same time to orbit as the Earth takes to spin. From the ground it appeared to hang still in the sky, so antennas could point at it continuously. Early Bird relayed telephone calls and live television between North America and Europe, bringing the world live pictures of events as they happened. It turned Arthur C. Clarke’s 1945 idea into a working business. Hundreds of communications satellites now orbit in the same belt above the equator.",
+   "f": "A geostationary satellite travels at about 3 km every second to keep pace with the spinning Earth below it.",
+   "u": "https://en.wikipedia.org/wiki/Intelsat_I",
+   "src": "Wikipedia: Intelsat I",
+   "co": [
+    [
+     "physics",
+     11,
+     "Circular Motion"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "04-07",
+   "y": 1948,
+   "c": "medicine",
+   "k": "Founded",
+   "h": "The World Health Organization is born",
+   "s": "The constitution of the World Health Organization, the United Nations agency for health, came into force when it was ratified by its 26th member state. The WHO coordinates international efforts to fight disease, sets health standards and helps countries respond to outbreaks. One of its greatest achievements was leading the global campaign to wipe out smallpox, a disease that had killed hundreds of millions of people over the centuries. Through vaccination and careful tracking of every case, smallpox was eventually eradicated, and in 1979 a global commission declared the world free of it. It remains the only human disease ever eradicated. Every year 7 April is celebrated as World Health Day.",
+   "f": "The last naturally occurring case of smallpox was in Somalia in 1977.",
+   "u": "https://en.wikipedia.org/wiki/World_Health_Organization",
+   "src": "Wikipedia: World Health Organization",
+   "co": [
+    [
+     "jc",
+     12,
+     "Human health"
+    ],
+    [
+     "jc",
+     13,
+     "Microorganisms"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "04-08",
+   "y": 1911,
+   "c": "biology",
+   "k": "Born",
+   "h": "Melvin Calvin traces the path of carbon in photosynthesis",
+   "s": "Melvin Calvin was born in St Paul, Minnesota. After the Second World War, radioactive carbon-14 became readily available to scientists, and Calvin realised he could use it as a tracer. His team fed green algae with carbon dioxide containing carbon-14 and then stopped their photosynthesis after just a few seconds. By finding which chemicals in the algae had become radioactive, and in what order, they worked out the series of reactions that plants use to turn carbon dioxide into sugar. This cycle of reactions is now called the Calvin cycle. It received the 1961 Nobel Prize in Chemistry and is central to our understanding of how plants make food.",
+   "f": "The enzyme at the heart of the Calvin cycle, called RuBisCO, is probably the most abundant protein on Earth.",
+   "u": "https://www.nobelprize.org/prizes/chemistry/1961/calvin/biographical/",
+   "src": "The Nobel Prize (nobelprize.org)",
+   "co": [
+    [
+     "jc",
+     8,
+     "Photosynthesis"
+    ],
+    [
+     "ag",
+     9,
+     "Plant Physiology"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "04-09",
+   "y": 1860,
+   "c": "physics",
+   "k": "Recorded",
+   "h": "The oldest recording of a human voice",
+   "s": "In Paris, the inventor Édouard-Léon Scott de Martinville recorded someone singing a few seconds of the French folk song Au Clair de la Lune. His device, the phonautograph, used a horn and a thin membrane attached to a bristle. As sound waves made the membrane vibrate, the bristle traced a wavy line on paper blackened with soot. Scott wanted to study the shapes of sound waves, and his machine was never designed to play anything back. The recordings sat in archives for almost 150 years. Then, in 2008, a group of researchers scanned the soot tracings and used computers to turn the wavy lines back into sound, so the voice could be heard for the first time.",
+   "f": "Scott’s recording is about 17 years older than Edison’s phonograph, the first machine that could both record and play back sound.",
+   "u": "https://en.wikipedia.org/wiki/Phonautograph",
+   "src": "Wikipedia: Phonautograph",
+   "co": [
+    [
+     "physics",
+     16,
+     "Vibrations and Sound"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "04-10",
+   "y": 1815,
+   "c": "environment",
+   "k": "Climax of eruption",
+   "n": "Mount Tambora’s huge eruption began on 5 April 1815; this is the day it reached its climax.",
+   "h": "Mount Tambora and the year without a summer",
+   "s": "On the island of Sumbawa, in what is now Indonesia, Mount Tambora reached the climax of the most powerful volcanic eruption in recorded history. Tens of thousands of people died, from the eruption itself and from the famine and disease that followed. The volcano blasted enormous amounts of ash and sulfur gases high into the atmosphere, where they spread around the globe and reflected some sunlight back into space. Global temperatures fell. The following year, 1816, became known as the Year Without a Summer. Crops failed across Europe and North America, and in Ireland failed wheat, oat and potato harvests led to famine and disease. It shows how closely climate and farming are linked.",
+   "f": "Large eruptions cool the climate for a year or two because sulfur droplets in the stratosphere reflect sunlight.",
+   "u": "https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora",
+   "src": "Wikipedia: 1815 eruption of Mount Tambora",
+   "co": [
+    [
+     "jc",
+     39,
+     "The water cycle, carbon cycle and climate change"
+    ],
+    [
+     "ag",
+     12,
+     "Principles of Crop Production and Management"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "04-11",
+   "y": 1899,
+   "c": "chemistry",
+   "k": "Born",
+   "h": "Percy Julian and the medicines made from soybeans",
+   "s": "Percy Lavon Julian was born in Montgomery, Alabama. As a Black chemist in the United States, he repeatedly faced racism that blocked his education and career. Despite this, he became one of the most important chemists of his time. In 1935 he was the first to synthesise physostigmine, a drug used to treat the eye disease glaucoma. He then worked out how to make large quantities of important steroid hormones, such as progesterone and cortisone, from sterols found in soybeans. This made medicines that had been rare and extremely expensive cheap enough for many more patients. Julian held more than 100 patents and later founded his own company.",
+   "f": "Cortisone is used to treat inflammation in conditions such as arthritis and asthma.",
+   "u": "https://en.wikipedia.org/wiki/Percy_Lavon_Julian",
+   "src": "Wikipedia: Percy Lavon Julian",
+   "co": [
+    [
+     "ag",
+     12,
+     "Principles of Crop Production and Management"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "04-12",
+   "y": 1961,
+   "c": "space",
+   "k": "Launched",
+   "h": "Yuri Gagarin becomes the first human in space",
+   "s": "Soviet cosmonaut Yuri Gagarin was launched from Baikonur in the spacecraft Vostok 1 and became the first person to travel into space. He made a single orbit of the Earth, a flight lasting about 108 minutes. As the capsule came back down through the atmosphere, Gagarin ejected at a height of about seven kilometres and landed by parachute separately from his spacecraft. To orbit the Earth, Vostok had to reach about 28,000 kilometres per hour, fast enough that as it fell towards the Earth, the curved surface fell away beneath it at the same rate. Gagarin became a worldwide celebrity, and 12 April is now celebrated as the International Day of Human Space Flight.",
+   "f": "Gagarin reportedly said ‘Poyekhali!’, meaning ‘Let’s go!’, as the rocket lifted off.",
+   "u": "https://en.wikipedia.org/wiki/Vostok_1",
+   "src": "Wikipedia: Vostok 1",
+   "co": [
+    [
+     "physics",
+     11,
+     "Circular Motion"
+    ],
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "04-13",
+   "y": 1960,
+   "c": "tech",
+   "k": "Launched",
+   "h": "Transit 1B and the birth of satellite navigation",
+   "s": "The United States launched Transit 1B, part of the first operational satellite navigation system, the ancestor of GPS. The idea came from an observation in 1957. When the Soviet Union launched Sputnik, two physicists at Johns Hopkins University listened to its radio signal and noticed that its frequency changed as the satellite approached and then moved away: the Doppler effect. They realised they could work out the satellite’s orbit from this change. Turning the idea around, if the satellite’s orbit was known, a receiver on the ground could work out its own position. The US Navy used Transit to help its submarines find their position anywhere on the oceans.",
+   "f": "The Doppler effect is the same reason a passing ambulance siren sounds higher as it approaches and lower as it moves away.",
+   "u": "https://en.wikipedia.org/wiki/Transit_(satellite)",
+   "src": "Wikipedia: Transit (satellite)",
+   "co": [
+    [
+     "physics",
+     15,
+     "Waves and Wave Motion"
+    ],
+    [
+     "physics",
+     16,
+     "Vibrations and Sound"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "04-14",
+   "y": 1932,
+   "c": "physics",
+   "ie": 1,
+   "k": "Experiment",
+   "h": "Ernest Walton and John Cockcroft split the atom",
+   "s": "At the Cavendish Laboratory in Cambridge, Ernest Walton, from Dungarvan, County Waterford, and John Cockcroft fired high-speed protons at a target of lithium. Walton was watching through a microscope when he saw tiny flashes of light on a screen: alpha particles. The lithium nuclei had absorbed the protons and split into two helium nuclei. It was the first time a nucleus had been split using a particle accelerator, a machine the two men had built themselves to accelerate protons using a very high voltage. The energy released matched Einstein’s equation E = mc². Walton and Cockcroft shared the 1951 Nobel Prize in Physics. Walton later returned to Ireland as a professor at Trinity College Dublin.",
+   "f": "Walton is the only Irish-born person to have won a Nobel Prize in Physics.",
+   "u": "https://en.wikipedia.org/wiki/Ernest_Walton",
+   "src": "Wikipedia: Ernest Walton",
+   "co": [
+    [
+     "physics",
+     30,
+     "Fission, Fusion and Nuclear Energy"
+    ],
+    [
+     "physics",
+     31,
+     "Particle Physics"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "04-15",
+   "y": 1452,
+   "c": "tech",
+   "k": "Born",
+   "n": "The exact birthplace is uncertain; he was probably born in Anchiano, near Vinci. Dates of this period follow the old Julian calendar.",
+   "h": "Leonardo da Vinci, artist and scientist",
+   "s": "Leonardo da Vinci was born near the town of Vinci in Tuscany, Italy. He is famous as the painter of the Mona Lisa, but he was also a remarkable scientist and engineer. He filled notebooks with observations and inventions. He dissected human bodies and made more than 240 detailed anatomical drawings, showing muscles, bones and organs with an accuracy far ahead of his time. He studied how birds fly and designed flying machines. He investigated how water flows and planned canals and river diversions. Leonardo believed that knowledge should come from careful observation of nature, an attitude that would become central to modern science.",
+   "f": "Leonardo wrote many of his notes in mirror writing, from right to left.",
+   "u": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
+   "src": "Wikipedia: Leonardo da Vinci",
+   "co": [],
+   "img": null
+  },
+  {
+   "d": "04-16",
+   "y": 1728,
+   "c": "chemistry",
+   "k": "Born",
+   "h": "Joseph Black, discoverer of carbon dioxide and latent heat",
+   "s": "Joseph Black was born in Bordeaux, France, to a family from Belfast and Scotland. As a chemist in Scotland, he identified a gas he called ‘fixed air’, which we now call carbon dioxide. He showed that it was produced by burning charcoal, by breathing and by fermentation. Black also made key discoveries about heat. He noticed that when ice melts, it absorbs heat without getting any warmer. He called this hidden heat ‘latent heat’. He also showed that equal masses of different substances need different amounts of heat to raise their temperature by the same amount, the idea we now call specific heat capacity. These ideas helped James Watt improve the steam engine.",
+   "f": "Latent heat is why steam at 100 °C scalds much more badly than boiling water at the same temperature.",
+   "u": "https://en.wikipedia.org/wiki/Joseph_Black",
+   "src": "Wikipedia: Joseph Black",
+   "co": [
+    [
+     "physics",
+     14,
+     "Heat Transfer and Temperature Change"
+    ],
+    [
+     "jc",
+     7,
+     "Respiration"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "04-17",
+   "y": 1970,
+   "c": "space",
+   "k": "Splashdown",
+   "n": "Apollo 13 launched on 11 April 1970. The oxygen tank exploded late on 13 April, US time. This is the date of its safe return.",
+   "h": "Apollo 13 returns safely to Earth",
+   "s": "After one of the most dramatic rescues in history, the crew of Apollo 13 splashed down safely in the Pacific Ocean. Four days earlier, an oxygen tank had exploded in the service module, crippling the spacecraft on its way to the Moon. The landing was abandoned. The astronauts moved into the lunar module and used it as a lifeboat while their spacecraft swung around the Moon and headed home. When carbon dioxide built up to dangerous levels, engineers on the ground worked out how to fit the command module’s square air filters into the lunar module’s round system, using plastic covers and duct tape. It became known as a ‘successful failure’.",
+   "f": "Because of the route they took around the Moon, the Apollo 13 crew travelled farther from Earth than any humans before them.",
+   "u": "https://en.wikipedia.org/wiki/Apollo_13",
+   "src": "Wikipedia: Apollo 13",
+   "co": [
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "04-18",
+   "y": 1906,
+   "c": "environment",
+   "k": "Event",
+   "h": "The San Francisco earthquake",
+   "s": "Just after five o’clock in the morning, a magnitude 7.9 earthquake struck San Francisco, California. It was caused by a sudden slip along the San Andreas Fault, a boundary where the Pacific Plate and the North American Plate slide past each other sideways. The shaking damaged many buildings, but the fires that followed were even more destructive. Broken gas pipes and overturned stoves started blazes, and broken water mains made them very hard to fight. The fires burned for several days and destroyed more than 80% of the city. Around 3,000 people are now thought to have died. Studying the earthquake helped scientists understand how stress builds up and is released along faults.",
+   "f": "The ground on either side of the San Andreas Fault moved by up to about six metres during the earthquake.",
+   "u": "https://en.wikipedia.org/wiki/1906_San_Francisco_earthquake",
+   "src": "Wikipedia: 1906 San Francisco earthquake",
+   "co": [],
+   "img": null
+  },
+  {
+   "d": "04-19",
+   "y": 2021,
+   "c": "tech",
+   "k": "First flight",
+   "h": "Ingenuity: the first powered flight on another planet",
+   "s": "NASA’s small robotic helicopter Ingenuity lifted off from the surface of Mars, hovered about three metres up for around 40 seconds, and landed again. It was the first powered, controlled flight of an aircraft on another planet. Flying on Mars is extremely difficult because the atmosphere is only about one hundredth as dense as Earth’s at sea level, so there is very little air for rotor blades to push against. Ingenuity’s blades had to spin at around 2,400 to 2,900 revolutions per minute, much faster than a helicopter on Earth. It was planned as a test of just five flights, but it went on to make 72 flights, scouting the way for the Perseverance rover.",
+   "f": "Ingenuity carried a tiny piece of fabric from the wing of the Wright brothers’ 1903 Flyer.",
+   "u": "https://en.wikipedia.org/wiki/Ingenuity_(helicopter)",
+   "src": "Wikipedia: Ingenuity (helicopter)",
+   "co": [
+    [
+     "physics",
+     8,
+     "Force, Mass and Momentum"
+    ],
+    [
+     "physics",
+     9,
+     "Density, Pressure and Gravity"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "04-20",
+   "y": 1955,
+   "c": "biology",
+   "k": "Born",
+   "h": "Svante Pääbo reads the DNA of Neanderthals",
+   "s": "Svante Pääbo was born in Stockholm, Sweden. He became the founder of a new science, palaeogenetics: studying the DNA of long-dead humans and animals. Ancient DNA breaks down into tiny fragments and is easily contaminated with modern DNA, so his team developed extremely careful laboratory methods. In 2010 they published the genome of the Neanderthals, our extinct close relatives. They found that many people alive today carry a small amount of Neanderthal DNA, showing that our ancestors and Neanderthals had children together. From a tiny finger bone found in a Siberian cave, Pääbo’s team also identified a previously unknown group of ancient humans, the Denisovans. He received the 2022 Nobel Prize in Physiology or Medicine.",
+   "f": "People of European and Asian ancestry typically carry around 1–2% Neanderthal DNA.",
+   "u": "https://www.nobelprize.org/prizes/medicine/2022/paabo/facts/",
+   "src": "The Nobel Prize (nobelprize.org)",
+   "co": [
+    [
+     "jc",
+     11,
+     "Evolution"
+    ],
+    [
+     "jc",
+     10,
+     "Inheritance and variation"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "04-21",
+   "y": 1915,
+   "c": "agri",
+   "k": "Born",
+   "h": "Garrett Hardin and the tragedy of the commons",
+   "s": "The ecologist Garrett Hardin was born in Dallas, Texas. In 1968 he published an influential essay in the journal Science called The Tragedy of the Commons. He used an example first described in the 1830s: imagine a shared pasture where many herders can graze their animals. Each herder gains by adding one more animal, while the cost of overgrazing is shared by everyone. If every herder acts this way, the pasture is destroyed and everyone loses. Hardin used this to describe problems such as overfishing and pollution. Later researchers, including Nobel Prize winner Elinor Ostrom, showed that communities can often manage shared resources well through agreed local rules.",
+   "f": "Grassland management, including stocking rate, is a key topic in Leaving Cert Agricultural Science.",
+   "u": "https://en.wikipedia.org/wiki/Garrett_Hardin",
+   "src": "Wikipedia: Garrett Hardin",
+   "co": [
+    [
+     "ag",
+     19,
+     "Grassland Management"
+    ],
+    [
+     "jc",
+     15,
+     "Conservation of ecological biodiversity"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "04-22",
+   "y": 1970,
+   "c": "environment",
+   "k": "First held",
+   "h": "The first Earth Day",
+   "s": "Around 20 million people across the United States took part in the first Earth Day, joining rallies, marches and teach-ins about the environment. It was the idea of Senator Gaylord Nelson, who was alarmed by air and water pollution and by events such as a large oil spill off California the year before. Earth Day helped turn environmental protection into a major public issue. In the following years the United States created its Environmental Protection Agency and passed laws to clean up the air and water. Earth Day is now marked in almost every country in the world, with events about climate change, biodiversity and pollution.",
+   "f": "Ireland’s own Environmental Protection Agency was set up in 1993.",
+   "u": "https://en.wikipedia.org/wiki/Earth_Day",
+   "src": "Wikipedia: Earth Day",
+   "co": [
+    [
+     "jc",
+     15,
+     "Conservation of ecological biodiversity"
+    ],
+    [
+     "jc",
+     28,
+     "Sustainability and chemistry"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "04-23",
+   "y": 1933,
+   "c": "tech",
+   "k": "Born",
+   "h": "Annie Easley, NASA’s rocket coder",
+   "s": "Annie Easley was born in Birmingham, Alabama. In 1955 she began working at what became NASA’s Lewis Research Center in Cleveland, Ohio, as a ‘human computer’, carrying out complex calculations by hand for engineers. As electronic computers arrived, she taught herself to program them. She wrote computer code for the Centaur rocket stage, which launched many important spacecraft, and she researched energy systems, including batteries for electric vehicles and ways of using solar and wind power. As one of very few Black women at the centre, Easley faced discrimination, and she worked to help other women and minorities enter science and engineering. She spent 34 years at NASA.",
+   "f": "Before electronic computers, the word ‘computer’ meant a person whose job was to carry out calculations.",
+   "u": "https://en.wikipedia.org/wiki/Annie_Easley",
+   "src": "Wikipedia: Annie Easley",
+   "co": [
+    [
+     "jc",
+     33,
+     "Energy and energy conversions"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "04-24",
+   "y": 1990,
+   "c": "space",
+   "k": "Launched",
+   "h": "The Hubble Space Telescope is launched",
+   "s": "The Space Shuttle Discovery carried the Hubble Space Telescope into orbit about 540 kilometres above the Earth. Above the blurring effect of the atmosphere, Hubble could see the universe far more sharply than telescopes on the ground. At first there was a problem: its main mirror had been ground to slightly the wrong shape, so images were fuzzy. In 1993 astronauts fitted corrective optics, like glasses for the telescope, and Hubble began producing stunning images. Its observations helped measure the age of the universe, about 13.8 billion years, and contributed to the discovery that the expansion of the universe is speeding up. Hubble is still working today.",
+   "f": "Hubble’s mirror flaw was smaller than one fiftieth of the thickness of a human hair.",
+   "u": "https://science.nasa.gov/mission/hubble/",
+   "src": "NASA Science: Hubble Space Telescope",
+   "co": [
+    [
+     "physics",
+     4,
+     "Lenses"
+    ],
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "04-25",
+   "y": 1900,
+   "c": "physics",
+   "k": "Born",
+   "h": "Wolfgang Pauli and the ghostly neutrino",
+   "s": "Wolfgang Pauli was born in Vienna, Austria. In the 1920s he proposed the exclusion principle, which says that no two electrons in an atom can be in exactly the same state. It explains why electrons fill up different shells around the nucleus, and therefore why the periodic table has its structure and why elements behave so differently. In 1930 Pauli tackled a puzzle in beta decay, where energy seemed to go missing. He suggested that an invisible, neutral, almost massless particle was carrying the energy away. It was named the neutrino and was finally detected in 1956. Pauli received the 1945 Nobel Prize in Physics.",
+   "f": "Trillions of neutrinos from the Sun pass through your body every second without you noticing.",
+   "u": "https://www.nobelprize.org/prizes/physics/1945/pauli/biographical/",
+   "src": "The Nobel Prize (nobelprize.org)",
+   "co": [
+    [
+     "physics",
+     31,
+     "Particle Physics"
+    ],
+    [
+     "physics",
+     29,
+     "The Atom, the Nucleus and Radioactivity"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "04-26",
+   "y": 1986,
+   "c": "physics",
+   "k": "Event",
+   "h": "The Chernobyl disaster",
+   "s": "At 1:23 in the morning, during a safety test at the Chernobyl nuclear power plant near Pripyat, in what is now Ukraine, Reactor 4 exploded. Flaws in the design of the reactor combined with mistakes by the operators caused a sudden surge of power. The explosions and fire released large amounts of radioactive material into the atmosphere. Two workers died in the explosions and 28 more died within months from acute radiation sickness. An exclusion zone was set up around the plant and later expanded to 30 kilometres. Radioactive material spread across Europe: two days later, workers at a nuclear plant in Sweden detected radiation, revealing to the world that something had gone badly wrong.",
+   "f": "Wildlife, including wolves, deer and wild horses, has thrived in the Chernobyl exclusion zone since people left.",
+   "u": "https://en.wikipedia.org/wiki/Chernobyl_disaster",
+   "src": "Wikipedia: Chernobyl disaster",
+   "co": [
+    [
+     "physics",
+     30,
+     "Fission, Fusion and Nuclear Energy"
+    ],
+    [
+     "physics",
+     29,
+     "The Atom, the Nucleus and Radioactivity"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "04-27",
+   "y": 1827,
+   "c": "biology",
+   "ie": 1,
+   "k": "Born",
+   "h": "Mary Ward, Offaly’s microscope pioneer",
+   "s": "Mary Ward was born at Ballylin, near Ferbane in County Offaly. Her cousin was the Earl of Rosse, who built the giant telescope at Birr Castle, and she grew up surrounded by science. Women could not attend university then, but Mary Ward became an expert microscopist and artist. She made detailed, accurate drawings of insects, plant structures and crystals, and in 1857 she published a popular book about using the microscope, which went through several editions. She was one of only three women on the mailing list of the Royal Astronomical Society. Sadly, in 1869 she was killed when she was thrown from an experimental steam carriage at Birr. She is often described as the world’s first motor vehicle fatality.",
+   "f": "Mary Ward illustrated her microscope book with her own drawings of what she saw.",
+   "u": "https://en.wikipedia.org/wiki/Mary_Ward_(scientist)",
+   "src": "Wikipedia: Mary Ward (scientist)",
+   "co": [
+    [
+     "jc",
+     3,
+     "Cell structure"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "04-28",
+   "y": 1854,
+   "c": "physics",
+   "k": "Born",
+   "h": "Hertha Ayrton and the science of the electric arc",
+   "s": "Hertha Ayrton, born Phoebe Sarah Marks, was born in Portsea, Portsmouth, England. She studied at Girton College, Cambridge, and became a physicist, engineer and inventor. Her most important research was on the electric arc, the brilliant spark of light that jumps between two carbon rods when a current flows, used at the time for street lighting. She worked out why arcs hissed and flickered and how to make them steadier. In 1904 she became the first woman to read a paper before the Royal Society, and in 1906 she received its Hughes Medal for her research. During the First World War she invented a fan to clear poison gas from the trenches.",
+   "f": "Ayrton was also a campaigner for women’s right to vote.",
+   "u": "https://en.wikipedia.org/wiki/Hertha_Ayrton",
+   "src": "Wikipedia: Hertha Ayrton",
+   "co": [
+    [
+     "physics",
+     23,
+     "Heating Effect of an Electric Current"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "04-29",
+   "y": 1893,
+   "c": "chemistry",
+   "k": "Born",
+   "h": "Harold Urey, discoverer of heavy hydrogen",
+   "s": "Harold Urey was born in Walkerton, Indiana. In 1931 he discovered deuterium, a heavier form of hydrogen whose nucleus contains a neutron as well as a proton. He found it by slowly evaporating large amounts of liquid hydrogen, so that the slightly heavier atoms were concentrated in the last few drops, and then detecting them with a spectroscope. He received the 1934 Nobel Prize in Chemistry. Deuterium and heavy water became important in nuclear research. Later, Urey’s student Stanley Miller carried out a famous experiment in which electric sparks passed through a mixture of gases produced amino acids, the building blocks of proteins, exploring how life might have begun on the early Earth.",
+   "f": "Deuterium and ordinary hydrogen are isotopes: atoms of the same element with different numbers of neutrons.",
+   "u": "https://www.nobelprize.org/prizes/chemistry/1934/urey/biographical/",
+   "src": "The Nobel Prize (nobelprize.org)",
+   "co": [
+    [
+     "jc",
+     25,
+     "Structure of the atom"
+    ],
+    [
+     "physics",
+     29,
+     "The Atom, the Nucleus and Radioactivity"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "04-30",
+   "y": 1777,
+   "c": "physics",
+   "k": "Born",
+   "h": "Carl Friedrich Gauss, the prince of mathematicians",
+   "s": "Carl Friedrich Gauss was born in Brunswick, Germany, to a poor family. A famous story says that as a schoolboy he added up all the numbers from 1 to 100 in moments by noticing that they could be paired to make fifty pairs each adding to 101. He became one of the greatest mathematicians in history, but he was also a scientist. In 1801 he worked out the orbit of the newly discovered dwarf planet Ceres so accurately that astronomers could find it again after it had been lost. With the physicist Wilhelm Weber he studied the Earth’s magnetism and built an early electric telegraph. A unit of magnetic field strength, the gauss, is named after him.",
+   "f": "Gauss’s trick: 1 + 2 + … + 100 = 50 × 101 = 5,050.",
+   "u": "https://mathshistory.st-andrews.ac.uk/Biographies/Gauss/",
+   "src": "MacTutor History of Mathematics, University of St Andrews",
+   "co": [
+    [
+     "physics",
+     25,
+     "Magnets and Magnetic Fields"
+    ]
+   ],
+   "img": null
+  }
+ ]
+}
