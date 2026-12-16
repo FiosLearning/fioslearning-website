@@ -1,0 +1,662 @@
+{
+ "month": "09",
+ "updated": "2026-12-16",
+ "entries": [
+  {
+   "d": "09-01",
+   "y": 1859,
+   "c": "space",
+   "k": "Observed",
+   "h": "The Carrington Event: the biggest solar storm on record",
+   "s": "The English astronomer Richard Carrington was sketching sunspots when he saw two patches of intensely bright white light flare up on the Sun for a few minutes. Another observer, Richard Hodgson, saw it too. It was the first solar flare ever recorded. Within a day, a huge cloud of charged particles from the Sun hit the Earth, causing the strongest geomagnetic storm on record. Auroras lit up the sky as far south as Cuba, Hawaii and Colombia. Telegraph systems went haywire: operators received electric shocks, sparks flew from equipment, and some operators found they could send messages using only the current induced by the storm, with their batteries disconnected.",
+   "f": "Scientists study the Carrington Event because a storm that strong today could damage satellites and power grids.",
+   "u": "https://en.wikipedia.org/wiki/Carrington_Event",
+   "src": "Wikipedia: Carrington Event",
+   "co": [
+    [
+     "physics",
+     27,
+     "Electromagnetic Induction"
+    ],
+    [
+     "physics",
+     25,
+     "Magnets and Magnetic Fields"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "09-02",
+   "y": 1877,
+   "c": "chemistry",
+   "k": "Born",
+   "h": "Frederick Soddy and the discovery of isotopes",
+   "s": "Frederick Soddy was born in Eastbourne, Sussex, England. Working with Ernest Rutherford at McGill University in Canada, he helped show that radioactivity involves atoms actually breaking apart and turning into atoms of different elements, a process called transmutation that had once been the dream of alchemists. Later Soddy noticed that some radioactive substances behaved exactly the same chemically but had different atomic masses. In 1913 he proposed that the same element can exist in forms with different masses, and named them isotopes, from Greek words meaning ‘same place’, because they occupy the same place in the periodic table. He received the 1921 Nobel Prize in Chemistry.",
+   "f": "Isotopes of an element have the same number of protons but different numbers of neutrons.",
+   "u": "https://www.nobelprize.org/prizes/chemistry/1921/soddy/biographical/",
+   "src": "The Nobel Prize (nobelprize.org)",
+   "co": [
+    [
+     "physics",
+     29,
+     "The Atom, the Nucleus and Radioactivity"
+    ],
+    [
+     "jc",
+     25,
+     "Structure of the atom"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "09-03",
+   "y": 1928,
+   "c": "medicine",
+   "k": "Noticed",
+   "h": "Alexander Fleming finds mould killing bacteria",
+   "s": "The Scottish bacteriologist Alexander Fleming returned to his laboratory at St Mary’s Hospital in London after a holiday. He had left dishes of Staphylococcus bacteria growing on his bench. On one of them, a blue-green mould had started to grow, and around it the bacteria had been killed, leaving a clear ring. Instead of throwing the dish away, Fleming investigated. He found that the mould, a type of Penicillium, produced a substance that killed many kinds of harmful bacteria. He called it penicillin. It was difficult to purify, and only in the 1940s did Howard Florey, Ernst Chain and their team turn it into a life-saving medicine. The three men shared the 1945 Nobel Prize.",
+   "f": "Antibiotics kill bacteria but have no effect on viruses, which is why they do not cure colds or flu.",
+   "u": "https://en.wikipedia.org/wiki/History_of_penicillin",
+   "src": "Wikipedia: History of penicillin",
+   "co": [
+    [
+     "jc",
+     13,
+     "Microorganisms - viruses, bacteria and fungi"
+    ],
+    [
+     "jc",
+     12,
+     "Human health"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "09-04",
+   "y": 1882,
+   "c": "tech",
+   "k": "Began operating",
+   "h": "Pearl Street Station lights up Manhattan",
+   "s": "Thomas Edison’s Pearl Street Station in Lower Manhattan, New York, began generating electricity for paying customers. Steam engines turned generators called dynamos, which produced direct current at 110 volts. The electricity was sent through wires laid under the streets to light electric lamps in nearby buildings. At first it served 82 customers; within two years it served more than 500. It is often regarded as the first central power station selling electricity in the United States, and it showed that electricity could be generated in one place and distributed to a whole neighbourhood. Today, power stations feed national grids, which in Ireland are run by EirGrid.",
+   "f": "A generator works by electromagnetic induction: spinning coils near magnets produce an electric current.",
+   "u": "https://en.wikipedia.org/wiki/Pearl_Street_Station",
+   "src": "Wikipedia: Pearl Street Station",
+   "co": [
+    [
+     "physics",
+     27,
+     "Electromagnetic Induction"
+    ],
+    [
+     "jc",
+     34,
+     "Current electricity"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "09-05",
+   "y": 1829,
+   "c": "tech",
+   "k": "Born",
+   "h": "Lester Pelton and the water wheel that powers turbines",
+   "s": "Lester Allan Pelton was born in Vermilion, Ohio. He went to California during the Gold Rush and worked around mining operations, where water wheels were used to power machinery. In the late 1870s he developed a much more efficient water wheel. Instead of flat paddles, his wheel had cups split in two, so that a high-speed jet of water hitting the middle of each cup was divided and turned back on itself, giving almost all of its kinetic energy to the wheel. Pelton wheels reached about 90% efficiency and were first installed at a mine in Nevada City in 1878. Turbines based on his design still generate hydroelectric power around the world today.",
+   "f": "Hydroelectric power converts the gravitational potential energy of stored water into kinetic energy and then electricity.",
+   "u": "https://en.wikipedia.org/wiki/Lester_Allan_Pelton",
+   "src": "Wikipedia: Lester Allan Pelton",
+   "co": [
+    [
+     "physics",
+     10,
+     "Work, Energy and Power"
+    ],
+    [
+     "jc",
+     33,
+     "Energy and energy conversions"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "09-06",
+   "y": 1766,
+   "c": "chemistry",
+   "k": "Born",
+   "n": "Records give his birthday as either 5 or 6 September 1766.",
+   "h": "John Dalton, the colour-blind father of atomic theory",
+   "s": "John Dalton was born in Eaglesfield, Cumberland, England, into a Quaker family, and became a teacher in Manchester. Around 1803 he developed an atomic theory: that every element is made of tiny, indivisible atoms, that all atoms of one element are identical, that atoms of different elements have different masses, and that compounds form when atoms combine in simple whole-number ratios. He published it in 1808. Although we now know atoms can be split, his theory laid the foundations of modern chemistry. Dalton was also colour-blind and gave the first scientific description of the condition, which is still called Daltonism in some languages. He also kept a weather diary for 57 years.",
+   "f": "Dalton asked for his eyes to be examined after his death; DNA tests in 1995 confirmed the type of colour blindness he had.",
+   "u": "https://en.wikipedia.org/wiki/John_Dalton",
+   "src": "Wikipedia: John Dalton",
+   "co": [
+    [
+     "jc",
+     25,
+     "Structure of the atom"
+    ],
+    [
+     "jc",
+     17,
+     "Elements, compounds and mixtures"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "09-07",
+   "y": 1829,
+   "c": "chemistry",
+   "k": "Born",
+   "h": "August Kekulé and the ring of benzene",
+   "s": "August Kekulé was born in Darmstadt, Germany. He became one of the founders of structural chemistry, the idea that the properties of a compound depend on how its atoms are joined together. In the late 1850s he proposed that carbon atoms always form four bonds and can link together in chains, which explained the huge variety of carbon compounds. In 1865 he suggested that benzene is a ring of six carbon atoms with alternating single and double bonds. Kekulé later said the idea came to him in a daydream of a snake biting its own tail, although some historians think he may have invented this story. Organic chemistry is built on his ideas.",
+   "f": "Carbon can form four bonds, which is why it can make long chains and rings, the backbone of all living things.",
+   "u": "https://en.wikipedia.org/wiki/August_Kekul%C3%A9",
+   "src": "Wikipedia: August Kekulé",
+   "co": [
+    [
+     "jc",
+     26,
+     "The Periodic Table and writing chemical formulas"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "09-08",
+   "y": 2016,
+   "c": "space",
+   "k": "Launched",
+   "h": "OSIRIS-REx sets off to collect an asteroid sample",
+   "s": "NASA’s OSIRIS-REx spacecraft was launched towards the asteroid Bennu, a small, dark, rubble-pile asteroid about half a kilometre wide. Asteroids like Bennu are leftovers from the formation of the Solar System about 4.5 billion years ago, so they can tell scientists what the early Solar System was made of. In October 2020, OSIRIS-REx briefly touched Bennu’s surface with its robotic arm and fired a burst of gas to stir up material, which it collected. Bennu’s surface turned out to be so loose that the arm sank in. On 24 September 2023 the sample capsule landed in Utah carrying about 121 grams of asteroid rock and dust, the largest asteroid sample ever returned.",
+   "f": "Bennu samples contain carbon-rich compounds and water-bearing minerals, ingredients that may have helped life begin on Earth.",
+   "u": "https://en.wikipedia.org/wiki/OSIRIS-REx",
+   "src": "Wikipedia: OSIRIS-REx",
+   "co": [
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "09-09",
+   "y": 1941,
+   "c": "tech",
+   "k": "Born",
+   "h": "Dennis Ritchie, creator of the C programming language",
+   "s": "Dennis Ritchie was born in Bronxville, New York. Working at Bell Labs, he created the C programming language in the early 1970s and, with Ken Thompson, developed the Unix operating system. C was powerful but simple, and it could be used on many different types of computer. Unix was rewritten in C, which made it easy to move to new machines, and its ideas spread widely. Today, the core of many operating systems, including Linux, Android and the systems inside Apple devices, descends from Unix or is written in C or languages inspired by it. Ritchie and Thompson received the Turing Award, often called the Nobel Prize of computing, in 1983.",
+   "f": "The traditional first program in a new language, which prints ‘hello, world’, was popularised by a book Ritchie co-wrote.",
+   "u": "https://en.wikipedia.org/wiki/Dennis_Ritchie",
+   "src": "Wikipedia: Dennis Ritchie",
+   "co": [],
+   "img": null
+  },
+  {
+   "d": "09-10",
+   "y": 2008,
+   "c": "physics",
+   "k": "First beam",
+   "h": "The Large Hadron Collider switches on",
+   "s": "At CERN near Geneva, the first beam of protons was sent all the way around the Large Hadron Collider, a ring 27 kilometres long buried underground. The LHC uses powerful superconducting magnets, cooled with liquid helium to below −271 °C, to steer beams of protons travelling at almost the speed of light, and then smashes them together. Detectors record the particles created in these collisions. Just nine days after the start, a faulty electrical connection caused an accident that damaged dozens of magnets and released tonnes of helium, delaying operations for over a year. After repairs, the LHC went on to discover the Higgs boson in 2012.",
+   "f": "Protons in the LHC go around the 27 km ring about 11,000 times every second.",
+   "u": "https://en.wikipedia.org/wiki/Large_Hadron_Collider",
+   "src": "Wikipedia: Large Hadron Collider",
+   "co": [
+    [
+     "physics",
+     31,
+     "Particle Physics"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "09-11",
+   "y": 1960,
+   "c": "physics",
+   "k": "Born",
+   "h": "Hiroshi Amano and the blue LED",
+   "s": "Hiroshi Amano was born in Hamamatsu, Japan. Red and green light-emitting diodes had existed for decades, but making an efficient blue LED was extremely difficult, because it required growing high-quality crystals of a semiconductor called gallium nitride. As a student working with Isamu Akasaki in the 1980s, Amano succeeded in growing these crystals and in creating the right kind of semiconductor layers. This led to bright, efficient blue LEDs. Combined with red and green, or with a coating that converts blue light, blue LEDs produce white light. LED lighting uses far less energy than filament bulbs. Amano, Akasaki and Shuji Nakamura shared the 2014 Nobel Prize in Physics.",
+   "f": "LED stands for light-emitting diode; a diode lets current flow in only one direction.",
+   "u": "https://www.nobelprize.org/prizes/physics/2014/amano/facts/",
+   "src": "The Nobel Prize (nobelprize.org)",
+   "co": [
+    [
+     "physics",
+     24,
+     "Semiconductors"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "09-12",
+   "y": 1897,
+   "c": "chemistry",
+   "k": "Born",
+   "h": "Irène Joliot-Curie and artificial radioactivity",
+   "s": "Irène Curie was born in Paris, the daughter of Marie and Pierre Curie. During the First World War she worked as a nurse radiographer, taking X-ray images of wounded soldiers. She went on to become a leading scientist in her own right. With her husband, Frédéric Joliot, she bombarded light elements such as aluminium with alpha particles and found in 1934 that this produced new radioactive atoms that do not exist in nature. This was the first artificial radioactivity. It opened the way to producing radioactive isotopes for medicine and research. The couple shared the 1935 Nobel Prize in Chemistry, making the Curies the family with the most Nobel Prizes.",
+   "f": "Artificially made radioactive isotopes are now used to diagnose and treat diseases such as cancer.",
+   "u": "https://www.nobelprize.org/prizes/chemistry/1935/joliot-curie/biographical/",
+   "src": "The Nobel Prize (nobelprize.org)",
+   "co": [
+    [
+     "physics",
+     29,
+     "The Atom, the Nucleus and Radioactivity"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "09-13",
+   "y": 1845,
+   "c": "agri",
+   "ie": 1,
+   "k": "Announced",
+   "n": "Reports of potato disease in Ireland appeared in mid-September 1845; this is the date of the Gardeners’ Chronicle announcement. The Freeman’s Journal had reported diseased potatoes on 11 September.",
+   "h": "Potato blight is declared in Ireland",
+   "s": "The Gardeners’ Chronicle announced that the potato ‘murrain’ had ‘unequivocally declared itself in Ireland’. A disease had been spreading through potato crops in Europe, turning leaves black and rotting the tubers in the ground. It was caused by Phytophthora infestans, a fungus-like organism whose spores spread rapidly in warm, damp weather. Much of the Irish population depended almost entirely on potatoes for food, and many farmers grew a single variety, the Lumper, so there was little genetic variety to resist the disease. The blight returned in the following years. In the Great Famine that followed, around one million people died and over a million emigrated.",
+   "f": "Modern potato farmers use resistant varieties, crop rotation and blight forecasts based on weather to protect crops.",
+   "u": "https://en.wikipedia.org/wiki/Great_Famine_(Ireland)",
+   "src": "Wikipedia: Great Famine (Ireland)",
+   "co": [
+    [
+     "ag",
+     14,
+     "Potatoes"
+    ],
+    [
+     "ag",
+     10,
+     "Applied Plant Genetics"
+    ],
+    [
+     "jc",
+     13,
+     "Microorganisms - viruses, bacteria and fungi"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "09-14",
+   "y": 1769,
+   "c": "environment",
+   "k": "Born",
+   "h": "Alexander von Humboldt, who saw nature as a connected whole",
+   "s": "Alexander von Humboldt was born in Berlin. Between 1799 and 1804 he and the botanist Aimé Bonpland explored Central and South America, collecting plants, measuring temperatures, altitudes and magnetism, and climbing high into the Andes. On the volcano Chimborazo in Ecuador he noticed how the types of plants changed in bands as he climbed, just as they change when travelling from the equator towards the poles, and he drew a famous diagram showing this. Humboldt saw nature as an interconnected web, and he warned that humans were damaging the environment, for example by cutting down forests. He is often seen as a founder of ecology and environmental science.",
+   "f": "More species and places are named after Humboldt than after almost anyone else, including a penguin, a squid and an ocean current.",
+   "u": "https://en.wikipedia.org/wiki/Alexander_von_Humboldt",
+   "src": "Wikipedia: Alexander von Humboldt",
+   "co": [
+    [
+     "jc",
+     14,
+     "Ecology and habitat study"
+    ],
+    [
+     "jc",
+     15,
+     "Conservation of ecological biodiversity"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "09-15",
+   "y": 1929,
+   "c": "physics",
+   "k": "Born",
+   "h": "Murray Gell-Mann and the quarks",
+   "s": "Murray Gell-Mann was born in New York City. By the 1950s, physicists had discovered dozens of new particles in cosmic rays and accelerators, a confusing ‘particle zoo’. Gell-Mann found patterns among them, a classification scheme he called the Eightfold Way, and used it to predict a new particle that was later found. In 1964 he proposed that protons, neutrons and many other particles are made of smaller particles, which he named quarks. Quarks were later detected in experiments, and they are now a key part of the Standard Model of particle physics. Gell-Mann received the 1969 Nobel Prize in Physics for his work on classifying elementary particles.",
+   "f": "A proton is made of two up quarks and one down quark; a neutron of one up quark and two down quarks.",
+   "u": "https://www.nobelprize.org/prizes/physics/1969/gell-mann/facts/",
+   "src": "The Nobel Prize (nobelprize.org)",
+   "co": [
+    [
+     "physics",
+     31,
+     "Particle Physics"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "09-16",
+   "y": 1987,
+   "c": "environment",
+   "k": "Signed",
+   "h": "The Montreal Protocol: the world agrees to save the ozone layer",
+   "s": "Countries meeting in Montreal, Canada, signed an agreement to phase out the chemicals that were destroying the ozone layer, especially CFCs used in fridges, air conditioners and aerosol sprays. Scientists had shown that these chemicals released chlorine high in the atmosphere, and in 1985 a dramatic ‘ozone hole’ had been discovered over Antarctica. The Montreal Protocol came into force in 1989 and was strengthened several times. It became the first United Nations treaty to be ratified by every country in the world. Thanks to it, the ozone layer is now slowly recovering and is expected to return to its 1980 condition over most of the world by around 2040.",
+   "f": "16 September is celebrated each year as the International Day for the Preservation of the Ozone Layer.",
+   "u": "https://en.wikipedia.org/wiki/Montreal_Protocol",
+   "src": "Wikipedia: Montreal Protocol",
+   "co": [
+    [
+     "jc",
+     39,
+     "The water cycle, carbon cycle and climate change"
+    ],
+    [
+     "jc",
+     28,
+     "Sustainability"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "09-17",
+   "y": 1683,
+   "c": "biology",
+   "k": "Letter written",
+   "h": "Leeuwenhoek describes bacteria from his teeth",
+   "s": "In the Dutch town of Delft, Antonie van Leeuwenhoek, a cloth merchant with no university training, wrote a letter describing tiny living things he had seen in the white matter scraped from between his teeth. He saw them through microscopes he made himself, each with a single tiny, carefully ground lens that could magnify about 270 times. Some of the creatures, which he called ‘animalcules’, were moving about. These were bacteria, and this letter contains some of the first descriptions of them. Leeuwenhoek sent many letters about his observations to the Royal Society in London, and he also observed blood cells, sperm cells and single-celled organisms in pond water.",
+   "f": "Leeuwenhoek kept his lens-making methods secret, and nobody fully matched his microscopes for many years.",
+   "u": "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek",
+   "src": "Wikipedia: Antonie van Leeuwenhoek",
+   "co": [
+    [
+     "jc",
+     13,
+     "Microorganisms - viruses, bacteria and fungi"
+    ],
+    [
+     "jc",
+     3,
+     "The Cell"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "09-18",
+   "y": 1819,
+   "c": "physics",
+   "k": "Born",
+   "h": "Léon Foucault and the pendulum that proves the Earth spins",
+   "s": "Léon Foucault was born in Paris. In 1851 he hung a heavy iron ball on a 67-metre wire from the dome of the Panthéon in Paris and set it swinging. Over the hours, the direction of the swing slowly rotated. In fact, the pendulum keeps swinging in the same direction while the Earth turns beneath it. This was the first simple, visible proof that the Earth rotates. Foucault also measured the speed of light in 1862 using a rapidly rotating mirror, obtaining about 298,000 km/s, very close to the modern value, and showed that light travels more slowly in water than in air. Foucault pendulums can be seen in many science museums today.",
+   "f": "At the North or South Pole, a Foucault pendulum would turn once every day; at the equator it would not turn at all.",
+   "u": "https://en.wikipedia.org/wiki/L%C3%A9on_Foucault",
+   "src": "Wikipedia: Léon Foucault",
+   "co": [
+    [
+     "jc",
+     38,
+     "The Earth, sun and moon"
+    ],
+    [
+     "physics",
+     3,
+     "Refraction of Light"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "09-19",
+   "y": 1991,
+   "c": "biology",
+   "k": "Discovered",
+   "h": "Ötzi the Iceman is found in the Alps",
+   "s": "Two hikers in the Ötztal Alps, on the border between Italy and Austria, found a body partly sticking out of a melting glacier. At first it was thought to be a modern mountaineer, but scientists discovered that the man had lived about 5,300 years ago, in the Copper Age. Because he had been preserved in ice, Ötzi is one of the best-preserved ancient humans ever found. Scientists studied his clothing, tools, tattoos, DNA and even the contents of his stomach, which showed his last meal included ibex and red deer meat and einkorn wheat. An arrowhead in his shoulder suggested that he was killed. He is now displayed in a museum in Bolzano, Italy.",
+   "f": "Ötzi has more than 60 tattoos, made by rubbing soot into small cuts in the skin.",
+   "u": "https://en.wikipedia.org/wiki/%C3%96tzi",
+   "src": "Wikipedia: Ötzi",
+   "co": [
+    [
+     "jc",
+     4,
+     "The digestive system and nutrition"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "09-20",
+   "y": 1842,
+   "c": "physics",
+   "k": "Born",
+   "h": "James Dewar and the vacuum flask",
+   "s": "James Dewar was born in Kincardine, Scotland. He became a professor in Cambridge and London and specialised in very low temperatures. To keep extremely cold liquefied gases from warming up, around 1892 he invented a double-walled glass container with a vacuum between the walls. Because a vacuum contains no particles, heat cannot pass through it by conduction or convection, and silvering the walls reduces radiation. In 1898 he became the first person to produce liquid hydrogen. Dewar never patented his flask, and a German company later sold it as the Thermos. Your school lunch flask works on the same principles, keeping hot drinks hot and cold drinks cold.",
+   "f": "Heat can travel by conduction, convection and radiation; a vacuum flask is designed to reduce all three.",
+   "u": "https://en.wikipedia.org/wiki/James_Dewar",
+   "src": "Wikipedia: James Dewar",
+   "co": [
+    [
+     "physics",
+     14,
+     "Heat Transfer and Temperature Change"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "09-21",
+   "y": 1906,
+   "c": "agri",
+   "k": "Born",
+   "h": "Henry Beachell and the ‘miracle rice’",
+   "s": "Henry Beachell was born in Waverly, Nebraska. He became a plant breeder specialising in rice. At the International Rice Research Institute in the Philippines, he developed a new variety called IR8, released in 1966. IR8 was a short, sturdy plant that did not fall over when heavily fertilised, and it could produce far more grain per hectare than traditional varieties. It was nicknamed ‘miracle rice’ and was one of the key developments of the Green Revolution, which greatly increased food production in Asia and helped prevent famines. The Green Revolution also had drawbacks, including greater use of fertilisers and pesticides. Beachell received the World Food Prize in 1996.",
+   "f": "Rice is the main food for more than half of the people in the world.",
+   "u": "https://en.wikipedia.org/wiki/Henry_Beachell",
+   "src": "Wikipedia: Henry Beachell",
+   "co": [
+    [
+     "ag",
+     10,
+     "Applied Plant Genetics"
+    ],
+    [
+     "ag",
+     12,
+     "Principles of Crop Production and Management"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "09-22",
+   "y": 1959,
+   "c": "space",
+   "k": "Born",
+   "h": "Saul Perlmutter and the accelerating universe",
+   "s": "Saul Perlmutter was born in Champaign-Urbana, Illinois. He led the Supernova Cosmology Project, which used a particular type of exploding star as a ‘standard candle’. Because these supernovae all reach about the same brightness, how bright one looks tells you how far away it is. Astronomers expected that gravity would be slowing down the expansion of the universe. But in 1998 Perlmutter’s team and a rival team led by Brian Schmidt and Adam Riess found that very distant supernovae were fainter than expected. The expansion of the universe is actually speeding up. The cause is still unknown and is called dark energy. The three men shared the 2011 Nobel Prize in Physics.",
+   "f": "Dark energy is thought to make up roughly 70% of all the energy in the universe.",
+   "u": "https://en.wikipedia.org/wiki/Saul_Perlmutter",
+   "src": "Wikipedia: Saul Perlmutter",
+   "co": [
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "09-23",
+   "y": 1846,
+   "c": "space",
+   "k": "Discovered",
+   "n": "Galle observed the planet during the night of 23 to 24 September 1846.",
+   "h": "Neptune: the planet found by mathematics",
+   "s": "Astronomers had noticed that Uranus was not quite following its predicted path. The French mathematician Urbain Le Verrier calculated that the pull of an unknown planet farther out could explain this, and worked out where it should be. He sent his prediction to Johann Galle at the Berlin Observatory. That very night, Galle and his assistant Heinrich d’Arrest compared the sky with a star chart and found a faint object that was not on it, less than one degree from where Le Verrier had predicted. It was the planet Neptune. In England, John Couch Adams had made similar calculations, but the search there did not find the planet in time.",
+   "f": "Neptune takes about 165 Earth years to orbit the Sun, so it completed its first full orbit since its discovery in 2011.",
+   "u": "https://en.wikipedia.org/wiki/Discovery_of_Neptune",
+   "src": "Wikipedia: Discovery of Neptune",
+   "co": [
+    [
+     "physics",
+     11,
+     "Circular Motion"
+    ],
+    [
+     "jc",
+     37,
+     "Space and the origin of the universe"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "09-24",
+   "y": 2014,
+   "c": "space",
+   "k": "Arrived",
+   "h": "India reaches Mars on its first attempt",
+   "s": "India’s Mars Orbiter Mission, also called Mangalyaan, fired its engine and successfully entered orbit around Mars. India became the first Asian nation to reach Mars orbit, and the first country to succeed on its very first attempt. Many earlier Mars missions from other countries had failed. The spacecraft carried instruments to study the Martian atmosphere and surface, including a sensor to look for methane. The mission was famous for its low cost, about 73 million US dollars, less than the budget of some Hollywood space films. Its success showed how careful engineering and planning can achieve remarkable results with limited resources. It operated for about eight years.",
+   "f": "A spacecraft travelling to Mars follows a curved path around the Sun that takes several months.",
+   "u": "https://en.wikipedia.org/wiki/Mars_Orbiter_Mission",
+   "src": "Wikipedia: Mars Orbiter Mission",
+   "co": [
+    [
+     "physics",
+     11,
+     "Circular Motion"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "09-25",
+   "y": 1866,
+   "c": "biology",
+   "k": "Born",
+   "h": "Thomas Hunt Morgan and the fruit flies",
+   "s": "Thomas Hunt Morgan was born in Lexington, Kentucky. From 1909, at Columbia University in New York, he and his students bred enormous numbers of tiny fruit flies, Drosophila, which reproduce quickly and are easy to keep. One day they found a male fly with white eyes instead of the usual red. By following how this feature was inherited, Morgan showed that the gene for eye colour was carried on the X chromosome. His team went on to show that genes are arranged in a line along chromosomes, and they made some of the first maps of where genes lie. Morgan received the 1933 Nobel Prize in Physiology or Medicine.",
+   "f": "Fruit flies are still widely used in genetics research, and many of their genes have equivalents in humans.",
+   "u": "https://www.nobelprize.org/prizes/medicine/1933/morgan/biographical/",
+   "src": "The Nobel Prize (nobelprize.org)",
+   "co": [
+    [
+     "jc",
+     10,
+     "Inheritance and variation"
+    ],
+    [
+     "ag",
+     24,
+     "Applied Animal Genetics"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "09-26",
+   "y": 1849,
+   "c": "biology",
+   "k": "Born",
+   "n": "Russia then used the old Julian calendar, which recorded his birth as 14 September 1849.",
+   "h": "Ivan Pavlov and the dogs that drooled at a signal",
+   "s": "Ivan Pavlov was born in Ryazan, Russia, the son of a village priest. He became a physiologist and won the 1904 Nobel Prize in Physiology or Medicine for his research on digestion, the first Russian to receive a Nobel Prize. While studying how dogs produce saliva, he noticed that they began to salivate before any food reached their mouths, when they saw the person who usually fed them. He investigated this carefully, pairing a signal with food. After a while, the signal alone made the dogs salivate. He called this a conditioned reflex. His work became the foundation of an important area of psychology on how animals and people learn.",
+   "f": "A reflex is an automatic response to a stimulus, like pulling your hand away from something hot.",
+   "u": "https://www.nobelprize.org/prizes/medicine/1904/pavlov/biographical/",
+   "src": "The Nobel Prize (nobelprize.org)",
+   "co": [
+    [
+     "jc",
+     4,
+     "The digestive system and nutrition"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "09-27",
+   "y": 1962,
+   "c": "environment",
+   "k": "Published",
+   "h": "Rachel Carson publishes Silent Spring",
+   "s": "The marine biologist Rachel Carson published Silent Spring, a book that changed how people think about the environment. She described how chemical pesticides, especially DDT, were sprayed widely and built up in food chains, harming birds, fish and other wildlife, and potentially people. The title imagined a spring with no birdsong because the birds had been poisoned. Chemical companies attacked the book and Carson personally, but her careful use of scientific evidence persuaded many readers, including government advisers. It helped launch the modern environmental movement. In the United States it led to the creation of the Environmental Protection Agency and a ban on DDT for agricultural use.",
+   "f": "Carson was seriously ill with cancer while writing Silent Spring and died less than two years after it was published.",
+   "u": "https://en.wikipedia.org/wiki/Silent_Spring",
+   "src": "Wikipedia: Silent Spring",
+   "co": [
+    [
+     "jc",
+     15,
+     "Conservation of ecological biodiversity"
+    ],
+    [
+     "ag",
+     32,
+     "Environmental Impact of Agriculture and Markets for Irish Produce"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "09-28",
+   "y": 1889,
+   "c": "physics",
+   "k": "Agreed",
+   "n": "The exact date comes from Wikipedia’s list for 28 September; the Read More article confirms the 1889 decision.",
+   "h": "The world agrees on one metre",
+   "s": "At the first General Conference on Weights and Measures, held near Paris, countries agreed that a special metal bar, made from a hard-wearing alloy of platinum and iridium, would be the international prototype of the metre. Copies were sent to countries around the world so that measurements would agree everywhere. Originally, in the 1790s, the metre had been defined as one ten-millionth of the distance from the North Pole to the equator, through Paris. Today it is defined much more precisely, using the speed of light: one metre is the distance light travels in a vacuum in 1/299,792,458 of a second. Shared units of measurement are essential for science, trade and engineering.",
+   "f": "Ireland officially adopted the metric system for road distances in 2005, when speed limit signs changed to km/h.",
+   "u": "https://en.wikipedia.org/wiki/History_of_the_metre",
+   "src": "Wikipedia: History of the metre; Wikipedia: September 28",
+   "co": [
+    [
+     "jc",
+     29,
+     "Measurement in physics"
+    ],
+    [
+     "physics",
+     1,
+     "The Nature of Science"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "09-29",
+   "y": 1954,
+   "c": "physics",
+   "k": "Founded",
+   "h": "CERN is founded",
+   "s": "The European Organization for Nuclear Research, known as CERN, was officially established when its convention was ratified by twelve founding countries. Set up after the Second World War to rebuild European science and encourage peaceful cooperation, CERN built its laboratory on the border between France and Switzerland, near Geneva. It is now the world’s largest particle physics laboratory, where thousands of scientists from many countries work together. CERN’s discoveries include the particles that carry the weak nuclear force and the Higgs boson, and the World Wide Web was invented there in 1989. Ireland became an associate member of CERN in October 2025, giving Irish scientists and companies new opportunities.",
+   "f": "CERN’s Large Hadron Collider is the most powerful particle accelerator ever built.",
+   "u": "https://en.wikipedia.org/wiki/CERN",
+   "src": "Wikipedia: CERN",
+   "co": [
+    [
+     "physics",
+     31,
+     "Particle Physics"
+    ]
+   ],
+   "img": null
+  },
+  {
+   "d": "09-30",
+   "y": 1968,
+   "c": "tech",
+   "k": "Rolled out",
+   "n": "The aircraft was shown to the public on this day; its first flight was on 9 February 1969.",
+   "h": "The Boeing 747 jumbo jet is unveiled",
+   "s": "The first Boeing 747 was rolled out of its enormous factory at Everett, near Seattle, and shown to the public. It was the first wide-body airliner, with two aisles inside, and it was nicknamed the ‘Jumbo Jet’. It could carry hundreds of passengers, more than twice as many as earlier jets, which helped make long-distance air travel affordable for millions of people. Its engines were high-bypass turbofans, in which a large fan at the front pushes a great deal of air around the core of the engine, producing thrust more efficiently and quietly. To lift such a heavy aircraft, the wings have to generate enormous lift.",
+   "f": "The factory built to make the 747 at Everett is one of the largest buildings in the world by volume.",
+   "u": "https://en.wikipedia.org/wiki/Boeing_747",
+   "src": "Wikipedia: Boeing 747",
+   "co": [
+    [
+     "physics",
+     8,
+     "Force, Mass and Momentum"
+    ]
+   ],
+   "img": null
+  }
+ ]
+}

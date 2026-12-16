@@ -40,7 +40,7 @@
     [
      "jc",
      31,
-     "Speed, velocity and acceleration"
+     "Speed, displacement, velocity and acceleration"
     ]
    ],
    "img": null
@@ -64,7 +64,7 @@
     [
      "jc",
      3,
-     "Cell structure"
+     "The Cell"
     ]
    ],
    "img": null
@@ -107,7 +107,7 @@
     [
      "jc",
      3,
-     "Cell structure"
+     "The Cell"
     ],
     [
      "jc",
@@ -334,7 +334,7 @@
     [
      "jc",
      13,
-     "Microorganisms"
+     "Microorganisms - viruses, bacteria and fungi"
     ]
    ],
    "img": null
@@ -383,7 +383,7 @@
     [
      "ag",
      11,
-     "Plant Classification and Identification"
+     "Plant Classification"
     ]
    ],
    "img": null
@@ -431,7 +431,7 @@
     [
      "jc",
      28,
-     "Sustainability and chemistry"
+     "Sustainability"
     ]
    ],
    "img": null
@@ -451,7 +451,7 @@
     [
      "physics",
      21,
-     "Electric Potential and Potential Difference"
+     "Potential Difference and Electromotive Force"
     ],
     [
      "jc",

@@ -64,7 +64,7 @@
     [
      "jc",
      31,
-     "Speed, velocity and acceleration"
+     "Speed, displacement, velocity and acceleration"
     ]
    ],
    "img": null
@@ -474,12 +474,12 @@
     [
      "ag",
      7,
-     "Soil Biology"
+     "Biological Characteristics of Soil"
     ],
     [
      "jc",
      13,
-     "Microorganisms"
+     "Microorganisms - viruses, bacteria and fungi"
     ]
    ],
    "img": null
@@ -570,7 +570,7 @@
     [
      "jc",
      28,
-     "Sustainability and chemistry"
+     "Sustainability"
     ]
    ],
    "img": null
@@ -614,7 +614,7 @@
     [
      "jc",
      13,
-     "Microorganisms"
+     "Microorganisms - viruses, bacteria and fungi"
     ],
     [
      "jc",
