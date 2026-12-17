@@ -328,7 +328,7 @@ footer .base{border-top:1px solid rgba(255,255,255,.1);padding:14px 20px 26px;te
 @media (max-width:1199px){.rp-strip.on{display:flex;flex-wrap:wrap;gap:6px;padding:10px 16px 12px;background:var(--surface);border-bottom:1px solid var(--line)}
  .rp-strip b{width:100%;font-size:.8rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
  .rp-strip a{display:inline-flex;align-items:center;gap:5px;padding:8px 12px;min-height:40px;border-radius:999px;border:1px solid var(--line);border-left:4px solid var(--rc,var(--accent));background:var(--bg);color:var(--ink);text-decoration:none;font-weight:700;font-size:.92rem}}
-@media (min-width:1200px){#n-res,#n-ws{display:none!important}}
+@media (min-width:1200px){#n-ws{display:none!important}}
 @media (max-width:640px){.rp{padding:14px}.rp-g{grid-template-columns:repeat(2,minmax(0,1fr))}.rp-t{min-height:84px;padding:10px 12px}.rp-r{grid-template-columns:1fr}}
 </style>
 <style>/* a11y contrast Dec 2026 */@media not all and (prefers-color-scheme:dark){.card .n{color:color-mix(in srgb,var(--c) 78%,#000)}.jump a.do{background:color-mix(in srgb,var(--c) 82%,#000);border-color:color-mix(in srgb,var(--c) 82%,#000)}}</style>
@@ -343,14 +343,14 @@ footer .base{border-top:1px solid rgba(255,255,255,.1);padding:14px 20px 26px;te
       <a id="n-home" href="#chapters">Chapters</a>
       <a id="n-res" href="#res">Resources</a>
       <a id="n-ws" href="#res-ws">Worksheets</a>
+      <a id="n-practicals" href="#practicals" title="Scientific inquiry and practical investigations">Experiments</a>
       <a id="n-quiz" href="#quiz">Quizzes</a>
       <a id="n-cards" href="#cards">Flashcards</a>
       <a id="n-games" href="#games">Games</a>
-      <a id="n-practicals" href="#practicals">Inquiry &amp; Practicals</a>
       <a id="n-course" href="#course">Whole course</a>
     </div>
-    <button class="sbtn" id="sbtn" type="button" aria-expanded="false" aria-controls="sbar" aria-label="Search"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
     <a class="chip" id="chip" href="#me" title="Your level and streak">⭐ Lv 1</a>
+    <button class="sbtn" id="sbtn" type="button" aria-expanded="false" aria-controls="sbar" aria-label="Search"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
     <button class="menu-b" id="menu-b" type="button" aria-expanded="false" aria-controls="links" aria-label="Menu">☰</button>
   </div>
   <div class="sbar" id="sbar"><label class="search"><span class="sr">Search keywords and chapters</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input class="qin" id="q" type="search" placeholder="Search a topic or keyword: density, circuit, enzyme…" autocomplete="off"></label></div>

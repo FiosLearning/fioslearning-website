@@ -76,7 +76,7 @@ def page(path, title, desc, h1, kicker, crumbs, body, accent, up):
 <a class="skip" href="#main">Skip to main content</a>
 <header class="top"><div class="w">
 <a class="brand" href="{up}">{LOGO}<span><b>fios</b> learning</span></a>
-<nav aria-label="Site"><a href="{up}find/">Resource Finder</a><a href="{up}jc/">JC Science</a><a href="{up}physics/">LC Physics</a><a href="{up}ag/">LC Ag Science</a><a href="{up}ty/">TY Science</a></nav>
+<nav aria-label="Site"><a href="{up}find/">Resource Finder</a><a href="{up}jc/">JC Science</a><a href="{up}jc-themes/">JC by Theme</a><a href="{up}physics/">LC Physics</a><a href="{up}ag/">LC Ag Science</a><a href="{up}ty/">TY Science</a></nav>
 </div></header>
 <main id="main" class="w">
 <p class="crumbs">{crumb_html}</p>
