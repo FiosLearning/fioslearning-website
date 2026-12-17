@@ -21,6 +21,8 @@ import docx
 from docx.table import Table
 from docx.text.paragraph import Paragraph
 from pptx import Presentation
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import resources
 
 SRC = sys.argv[1] if len(sys.argv) > 1 else "/mnt/project-files/Theme Approach"
 OUT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
@@ -368,7 +370,27 @@ def active_name(card):
     return m.group(1).strip() if m else ""
 
 
-def lesson_card(u, l, colour):
+def fsize(p):
+    return "%d KB" % max(1, round(os.path.getsize(p) / 1024))
+
+
+def rel(p, depth=1):
+    return "../" * depth + os.path.relpath(p, OUT).replace(os.sep, "/")
+
+
+def lesson_files(info, n):
+    li = info["lessons"].get(n, {}) if info else {}
+    out = []
+    if li.get("plan"):
+        out.append(("📘", "Lesson plan", li["plan"], "PDF · %d page%s · %s" % (resources.pages(li["plan"]), "s" if resources.pages(li["plan"]) > 1 else "", fsize(li["plan"]))))
+    if li.get("sheet"):
+        out.append(("📗", "Student sheet", li["sheet"], "PDF · %d page%s · %s" % (resources.pages(li["sheet"]), "s" if resources.pages(li["sheet"]) > 1 else "", fsize(li["sheet"]))))
+    if li.get("slides"):
+        out.append(("📊", "Lesson slides", li["slides"][0], "PowerPoint · %d slides · %s" % (li["slides"][1], fsize(li["slides"][0]))))
+    return out
+
+
+def lesson_card(u, l, colour, info=None):
     c = l["card"]
     lid = "lesson-%d" % l["n"]
     outs = [x.strip() for x in c.get("Outcomes", "").split(",") if x.strip()]
@@ -376,6 +398,8 @@ def lesson_card(u, l, colour):
     kws = [x.strip() for x in c.get("Key words", "").split(",") if x.strip()]
     h = '<details class="lc" id="%s"><summary><span class="n" style="background:%s">%d</span><span class="h"><span class="wk">Lesson %d · Week %d</span><b>%s</b><span class="li">%s</span><span class="act">%s</span></span><span class="tog"><span class="o">Open card ▾</span><span class="c">Close ▴</span></span></summary>' % (
         lid, colour, l["n"], l["n"], l["week"], e(l["title"]), para(c.get("Learning intention", "")), e("★ " + active_name(c)))
+    fl = lesson_files(info, l["n"])
+    h += '<div class="lfiles">%s</div>' % "".join('<a class="file" href="%s"%s><span class="fi" aria-hidden="true">%s</span><span><b>%s</b><span>%s</span></span></a>' % (rel(p), " download" if p.endswith(".pptx") else ' target="_blank" rel="noopener"', ic, t, sub) for ic, t, p, sub in fl)
     h += '<div class="lcb"><div>'
     h += "<h4>Success criteria</h4><ul>" + "".join("<li>%s</li>" % para(x) for x in sc) + "</ul>"
     h += "<h4>Lesson flow</h4>" + flow_html(c.get("Lesson flow", ""))
@@ -501,14 +525,15 @@ def build_index(units, master):
     page("index.html", "FIOS Learning · Junior Cycle Science by Theme", "A free three-year Junior Cycle Science teaching programme in twelve themed units, with %d lesson cards, practicals, equipment lists and editable slides for teachers." % nl, b, on="units", depth=1)
 
 
-def build_unit(units, i, master_links, slides):
+def build_unit(units, i, master_links, slides, info=None):
     u = units[i]
     n = u["n"]
-    ic, col, chapters = UNITS_META[n]
+    ic, col, chapter_slugs = UNITS_META[n]
+    chapters = resources.load_jc()
     b = '<div class="wrap"><p class="crumb"><a href="../">JC Science by Theme</a> › %s › Unit %d</p>' % (e(u["year"]), n)
     b += '<div class="mhead" style="background:%s"><span class="ic" aria-hidden="true">%s</span><div><span class="eyebrow">%s · Unit %d · %s</span><h1>%s</h1><p>%s</p></div></div>' % (col, ic, e(u["year"]), n, e(u["timing"]), e(u["title"]), e(u["overview"]))
     b += '<div class="stats"><div class="stat"><b>%d</b><span>lessons</span></div><div class="stat"><b>%s</b><span>teaching weeks</span></div><div class="stat"><b>%d</b><span>learning outcomes</span></div><div class="stat"><b>%s</b><span>strands</span></div></div>' % (len(u["lessons"]), e(u["weeks"].replace(" weeks", "")), len(u["outcomes"]), e(u["strands"]))
-    b += '<nav class="toc" aria-label="On this page"><a href="#plan">Week-by-week plan</a><a href="#before">Before you start</a><a href="#lessons">Lesson cards</a><a href="#practicals">Practicals</a><a href="#end">End of unit</a></nav>'
+    b += '<nav class="toc" aria-label="On this page"><a href="#resources">All resources</a><a href="#plan">Week-by-week plan</a><a href="#before">Before you start</a><a href="#lessons">Lesson cards</a><a href="#practicals">Practicals</a><a href="#end">End of unit</a></nav>'
     b += '<div class="grid2"><div>'
     # planner
     b += '<h2 class="s" id="plan">Week-by-week plan</h2><p class="lead" style="margin-bottom:12px">Two periods a week. In weeks with one lesson, Period 2 is a ready-made consolidate-and-extend period (see the lesson card). The Flex week is for calendars with extra time.</p>'
@@ -529,13 +554,15 @@ def build_unit(units, i, master_links, slides):
         b += '<p class="note" style="margin-top:14px">%s</p>' % para(u["assess"])
     b += "</div><aside class=\"side\">"
     # side: slides
-    b += '<div class="card"><h3>Teaching slides</h3><div class="files">'
+    b += '<div class="card"><h3>Unit resources</h3><div class="files">'
     if slides:
         _, ns, sz = slides
         b += '<a class="file" href="../slides/unit-%02d-slides.pptx" download><span class="fi" aria-hidden="true">📊</span><span><b>Unit %d slides</b><span>PowerPoint · %d slides · %d KB</span></span></a>' % (n, n, ns, round(sz / 1024))
-    b += '</div><p style="margin:10px 0 0;font-size:.9rem;color:var(--muted)">Editable .pptx. Opens in PowerPoint, Google Slides or Keynote. Speaker notes hold the preparation, teacher notes and expected answers for each lesson.</p></div>'
+    for p, t, ic, sub in (info or {}).get("unit", []):
+        b += '<a class="file" href="%s" target="_blank" rel="noopener"><span class="fi" aria-hidden="true">%s</span><span><b>%s</b><span>%s · PDF · %d pages</span></span></a>' % (rel(p), ic, e(t), e(sub), resources.pages(p))
+    b += '</div><p style="margin:10px 0 0;font-size:.9rem;color:var(--muted)">Slides are editable .pptx files for PowerPoint, Google Slides or Keynote; speaker notes hold the preparation, teacher notes and expected answers. <a href="#resources">Every resource for this unit →</a></p></div>'
     b += '<div class="card"><h3>Learning outcomes in this unit</h3><div class="chips">%s</div><p style="margin:10px 0 0;font-size:.9rem"><a href="../outcomes/">See the full outcome map →</a></p></div>' % "".join(chip(o, "../outcomes/#" + o) for o in u["outcomes"])
-    b += '<div class="card"><h3>Matching FIOS chapters</h3><p style="margin:0 0 8px;font-size:.92rem;color:var(--muted)">Revision notes, key words and Bronze, Silver and Gold worksheets for students.</p><ul>%s</ul></div>' % "".join('<li><a href="../../jc/chapters/%s/">%s</a></li>' % (s, e(chapter_title(s))) for s in chapters)
+    b += '<div class="card"><h3>Matching FIOS chapters</h3><p style="margin:0 0 8px;font-size:.92rem;color:var(--muted)">Revision notes, key words and Bronze, Silver and Gold worksheets for students.</p><ul>%s</ul></div>' % "".join('<li><a href="../../jc/chapters/%s/">%s</a></li>' % (s, e(chapter_title(s))) for s in chapter_slugs)
     lk = master_links.get("U%d" % n)
     if lk:
         b += '<div class="card"><h3>Links beyond science</h3><ul><li><b>Other subjects:</b> %s</li><li><b>Organisations and data:</b> %s</li><li><b>UN Sustainable Development Goal:</b> %s</li></ul></div>' % (e(lk[0]), e(lk[1]), e(lk[2]))
@@ -544,7 +571,7 @@ def build_unit(units, i, master_links, slides):
     b += '<h2 class="s" id="lessons">Lesson cards</h2><p class="lead" style="margin-bottom:10px">Open a card for the full plan. Share the success criteria at the start and check them at the end.</p>'
     b += '<div class="tools"><button class="tbtn" type="button" data-all="open">Open all cards</button><button class="tbtn" type="button" data-all="close">Close all</button><button class="tbtn" type="button" data-print>Print this unit</button></div>'
     for l in u["lessons"]:
-        b += lesson_card(u, l, col)
+        b += lesson_card(u, l, col, info)
     # practicals table
     b += '<h2 class="s" id="practicals">Practicals at a glance</h2><p class="lead" style="margin-bottom:12px">Students record observations or results, then write one conclusion supported by evidence, using the practical record sheet (<a href="../resources/#r1">R1</a>).</p>'
     R = [["Lesson", "★ Active task", "Equipment and materials", "Safety and inclusion"]]
@@ -553,6 +580,7 @@ def build_unit(units, i, master_links, slides):
         saf = c.get("Safety / inclusion", "") + (("\nCare: " + c["Care"]) if c.get("Care") else "")
         R.append(["%d. %s" % (l["n"], l["title"]), active_name(c), c.get("Equipment / materials", ""), saf])
     b += table_html(R)
+    b += resources_section(u, info, chapters, slides)
     # end of unit
     b += '<h2 class="s" id="end">End of unit</h2><div class="g2"><div class="card"><h3 style="margin-top:0">Evidence to collect</h3><p>%s</p><p style="margin-top:8px;color:var(--muted);font-size:.94rem">The end-of-unit assessment (30 marks, about 30 minutes) and its mark scheme are kept for departments and are not published here.</p></div>' % para(u["end"])
     b += '<div class="card"><h3 style="margin-top:0">Teacher review prompts</h3><ul class="qlist">%s</ul></div></div>' % "".join("<li>%s</li>" % para(x) for x in u["review"])
@@ -567,6 +595,43 @@ def build_unit(units, i, master_links, slides):
     b += "</div></div>"
     page("unit-%02d/index.html" % n, "Unit %d: %s · JC Science by Theme · FIOS Learning" % (n, u["title"]),
          "%s Junior Cycle Science, Unit %d: %s. %d lesson cards with practicals, equipment, safety notes and slides." % (u["year"], n, u["title"], len(u["lessons"])), b, on="units", depth=2)
+
+
+KIND_ICON = {"notes": "📖", "plus": "📚", "kw": "🔤", "ws": "📝", "quiz": "🎯", "puz": "🧩", "prac": "🧪", "vis": "🖼️"}
+
+
+def resources_section(u, info, chapters, slides):
+    n = u["n"]
+    b = '<h2 class="s" id="resources">All resources for this unit</h2><p class="lead" style="margin-bottom:12px">Everything you need to teach the unit: whole-unit packs, a lesson plan, student sheet and slides for every lesson, and the student revision resources from the matching FIOS chapters.</p>'
+    b += '<div class="rgrid">'
+    if slides:
+        _, ns, sz = slides
+        b += '<a class="file" href="../slides/unit-%02d-slides.pptx" download><span class="fi" aria-hidden="true">📊</span><span><b>Unit slides</b><span>All lessons · PowerPoint · %d slides · %d KB</span></span></a>' % (n, ns, round(sz / 1024))
+    for p, t, ic, sub in (info or {}).get("unit", []):
+        b += '<a class="file" href="%s" target="_blank" rel="noopener"><span class="fi" aria-hidden="true">%s</span><span><b>%s</b><span>%s · PDF · %d pages · %s</span></span></a>' % (rel(p), ic, e(t), e(sub), resources.pages(p), fsize(p))
+    b += "</div>"
+    b += '<h3 class="s3">Lesson by lesson</h3><div class="tw"><table class="t"><thead><tr><th>Lesson</th><th>Lesson plan</th><th>Student sheet</th><th>Slides</th></tr></thead><tbody>'
+    for l in u["lessons"]:
+        fl = {t: (p, sub) for ic, t, p, sub in lesson_files(info, l["n"])}
+        cell = lambda k, dl=False: ('<a href="%s"%s>%s</a><br><span class="fmt">%s</span>' % (rel(fl[k][0]), " download" if dl else ' target="_blank" rel="noopener"', "Download" if dl else "Open", e(fl[k][1]))) if k in fl else "–"
+        b += '<tr><td><a href="#lesson-%d">%d. %s</a></td><td>%s</td><td>%s</td><td>%s</td></tr>' % (l["n"], l["n"], e(l["title"]), cell("Lesson plan"), cell("Student sheet"), cell("Lesson slides", True))
+    b += "</tbody></table></div>"
+    kinds = ["notes", "plus", "vis", "kw", "ws", "prac", "quiz", "puz"]
+    names = {"notes": "Revision notes", "plus": "Notes plus", "vis": "Visual summary", "kw": "Key words", "ws": "Worksheets", "prac": "Practical", "quiz": "Tests", "puz": "Puzzles"}
+    b += '<h3 class="s3">From the FIOS Junior Cycle Science chapters</h3><p class="lead" style="margin-bottom:10px">Printable student resources for the chapters this unit covers. Worksheets come at Bronze, Silver and Gold levels; quizzes and flashcards also work online.</p><div class="chres">'
+    for slug in UNITS_META[n][2]:
+        cn = int(slug.split("-")[0])
+        c = chapters.get(cn)
+        if not c:
+            continue
+        p2 = "%02d" % cn
+        links = "".join('<a href="../../jc/#pdf-%s-%s">%s %s</a>' % (p2, k, KIND_ICON[k], names[k]) for k in kinds if k in c.get("f", []))
+        if c.get("q"):
+            links += '<a href="../../jc/#quiz-%s">✅ Online quiz</a>' % p2
+        links += '<a href="../../jc/#cards-%s">🃏 Flashcards</a>' % p2
+        b += '<div class="chr"><a class="cht" href="../../jc/chapters/%s/"><span aria-hidden="true">%s</span> Chapter %d: %s</a><div class="chl">%s</div></div>' % (slug, c.get("e", ""), cn, e(c["t"]), links)
+    b += "</div>"
+    return b
 
 
 def build_outcomes(units, master, outcomes):
@@ -789,8 +854,13 @@ def main():
                     OUTCOMES[r[0]] = {"text": r[1]}
     build_index(units, master)
     links = build_teaching(scheme_sections)
+    drawn = 0
     for i, u in enumerate(units):
-        build_unit(units, i, links, clean_slides(u["n"]))
+        sl = clean_slides(u["n"])
+        info, k = resources.make_unit(u, UNITS_META[u["n"]][1], UNITS_META[u["n"]][2], clean, OUTCOMES, sl[0] if sl else None)
+        drawn += k
+        build_unit(units, i, links, sl, info)
+    print("drew", drawn, "PDFs")
     build_outcomes(units, master, outcomes)
     build_practicals(units, master, scheme_sections)
     build_resources()
