@@ -3,6 +3,7 @@
    2. Descriptive browser-tab titles on Physics and Ag Science chapter views.
    3. A simple "Report a problem" form that opens the visitor's email, with no account needed.
    4. A subject switcher on the "← Subjects" button in every subject's top bar.
+   5. A "Back to top" button on phones once the page has been scrolled a long way.
    The reporting address is stored scrambled below and is never displayed on the page. Empty FB hides the button. */
 (function(){
 var FB = "686c316e72726f777872437c68716875696d77"; /* reporting address, scrambled so it is not readable in the code or shown on the page */
@@ -96,7 +97,7 @@ function switcher(){
   var m=document.createElement("ul");m.className="sw-menu";m.id="sw-menu";m.hidden=true;m.setAttribute("aria-label","Subjects");
   m.innerHTML=SUBJECTS.map(function(x,i){return (i===1||i===6?'<li class="sep" role="presentation"></li>':"")+'<li><a href="'+root+x[0]+'"'+(x[0]===cur&&cur?' aria-current="page"':"")+">"+x[1]+"</a></li>"}).join("");
   document.body.appendChild(m);
-  b.setAttribute("title","Switch subject");b.setAttribute("aria-haspopup","true");b.setAttribute("aria-expanded","false");b.setAttribute("aria-controls","sw-menu");
+  b.setAttribute("title","Switch subject");b.setAttribute("aria-label","Subjects: switch subject");b.setAttribute("aria-haspopup","true");b.setAttribute("aria-expanded","false");b.setAttribute("aria-controls","sw-menu");
   function place(){var r=b.getBoundingClientRect();m.style.top=(r.bottom+6)+"px";m.style.left=Math.max(8,Math.min(r.left,innerWidth-m.offsetWidth-8))+"px"}
   function shut(f){if(m.hidden)return;m.hidden=true;b.setAttribute("aria-expanded","false");if(f)b.focus()}
   function open(){m.hidden=false;place();b.setAttribute("aria-expanded","true");var a=m.querySelector("a[aria-current]")||m.querySelector("a");a.focus()}
@@ -107,5 +108,17 @@ function switcher(){
   window.addEventListener("resize",function(){shut()});window.addEventListener("scroll",function(){if(!m.hidden)place()},{passive:true});
 }
 
-ready(function(){skip();titles();feedback();switcher()});
+/* 5. back to top (phones and small tablets, where the Report a problem button is hidden) */
+function totop(){
+  var st=document.createElement("style");
+  st.textContent=".totop{position:fixed;right:14px;bottom:14px;z-index:60;width:48px;height:48px;border-radius:50%;border:1px solid rgba(127,127,127,.45);background:#fff;color:#173a24;font:700 1.3rem/1 system-ui,sans-serif;box-shadow:0 6px 18px rgba(0,0,0,.25);cursor:pointer;display:none}"+
+  "@media(max-width:899px){.totop.on{display:block}}@media print{.totop{display:none!important}}";
+  document.head.appendChild(st);
+  var t=document.createElement("button");t.type="button";t.className="totop";t.setAttribute("aria-label","Back to top");t.textContent="↑";
+  t.onclick=function(){window.scrollTo({top:0,behavior:"smooth"})};document.body.appendChild(t);
+  function chk(){t.classList.toggle("on",window.scrollY>window.innerHeight*2)}
+  window.addEventListener("scroll",chk,{passive:true});chk();
+}
+
+ready(function(){skip();titles();feedback();switcher();totop()});
 })();

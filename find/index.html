@@ -64,6 +64,8 @@ select{font:inherit;padding:8px 10px;border-radius:10px;border:1px solid var(--l
 @media (max-width:640px){body{font-size:16px}.it{grid-template-columns:34px 1fr}.it .e{font-size:1.3rem}.op{grid-column:1/-1;flex-direction:row;flex-wrap:wrap}.op a{flex:1}.fr>b{width:100%}}
 </style>
 <style>/* a11y readability Dec 2026 */.bd{font-size:.82rem}</style>
+<style id="fios-site-footer">/* FIOS site footer, same layout as JC Science, TY and JC by Theme (Dec 2026) */.sitefoot{background:var(--head);color:#cfdcc8;margin-top:24px}.sitefoot .fw{max-width:1040px;margin:0 auto;padding:36px 20px 28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}.sitefoot h4{font-family:var(--font-d,Sora,system-ui,sans-serif);color:#fff;font-size:.95rem;margin:0 0 10px}.sitefoot a{color:#e6f0df;text-decoration:none}.sitefoot a:hover{text-decoration:underline}.sitefoot ul{list-style:none;margin:0;padding:0}.sitefoot li{margin:6px 0}.sitefoot p{margin:0 0 8px;font-size:.94rem}.sitefoot .base{border-top:1px solid rgba(255,255,255,.1);padding:14px 20px 26px;text-align:center;font-size:.86rem;color:#a9bba1}.sitefoot .fx{max-width:1040px;margin:0 auto;padding:0 20px 24px}.sitefoot .fx:empty{display:none}.sitefoot .top-l{display:inline-block;margin-top:6px;font-weight:700}@media print{.sitefoot{display:none!important}}</style>
+<style id="fios-print-find">/* print: the current list of results as a plain list a teacher can hand out (Dec 2026) */@media print{@page{size:A4;margin:14mm}.top,.sbox,.flt,#clr,.more,.op,.fb-btn,.totop,.skip,.note{display:none!important}body{background:#fff;color:#000;font-size:11pt}.hd{background:#fff!important;color:#000!important;padding:0}.hd *{color:#000!important}.it{box-shadow:none!important;border:0;border-bottom:1px solid #bbb;border-radius:0;break-inside:avoid;padding:6px 0}.bd{border:1px solid #999;background:#fff!important;color:#000!important}}</style>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -91,10 +93,11 @@ select{font:inherit;padding:8px 10px;border-radius:10px;border:1px solid var(--l
   <button type="button" class="more" id="more" hidden>Show more results</button>
   <p class="note">The finder reads each subject’s own resource lists, so new resources appear here automatically. PDFs open in your browser; interactive resources open inside the subject site.</p>
 </main>
+<footer class="sitefoot"><div class="fw"><div><h4>FIOS Learning</h4><p>Fios is the Irish word for knowledge. Free science resources for Irish schools, with no sign-up and no ads.</p><p><a href="../">← All subjects</a></p><p><a class="top-l" href="#top" onclick="window.scrollTo(0,0);return false">↑ Back to top</a></p></div><div><h4>Subjects</h4><ul><li><a href="../jc/">Junior Cycle Science</a></li><li><a href="../jc-themes/">JC Science by Theme</a></li><li><a href="../physics/">Leaving Cert Physics</a></li><li><a href="../ag/">Leaving Cert Ag Science</a></li><li><a href="../ty/">TY Science</a></li></ul></div><div><h4>More from FIOS</h4><ul><li><a href="../">All subjects (home)</a></li><li><a href="../this-day/">This Day in Science</a></li></ul></div></div><div class="w fx"></div></footer>
 <script>
 (function(){
 var SUB={
-  jc:{n:"JC Science",y:"jc",c:"#2e8b57",e:"🔬",home:"../jc/"},
+  jc:{n:"JC Science",y:"jc",c:"#23724a",e:"🔬",home:"../jc/"},
   jt:{n:"JC Science by Theme",y:"jc",c:"#2b3f8c",e:"🗂️",home:"../jc-themes/"},
   ph:{n:"LC Physics",y:"lc",c:"#1d4e89",e:"⚛️",home:"../physics/"},
   ag:{n:"LC Ag Science",y:"lc",c:"#4f7d1f",e:"🌾",home:"../ag/"},

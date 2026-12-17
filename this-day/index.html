@@ -52,6 +52,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:'Source Sans 3',
 .note{color:var(--muted);font-size:.9rem;margin:20px 0 40px}
 @media(max-width:600px){.ctl .sp{display:none}.ctl{gap:6px}.mon ol{grid-template-columns:1fr}}
 </style>
+<style id="fios-site-footer">/* FIOS site footer, same layout as JC Science, TY and JC by Theme (Dec 2026) */.sitefoot{background:var(--head);color:#cfdcc8;margin-top:24px}.sitefoot .fw{max-width:1040px;margin:0 auto;padding:36px 20px 28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}.sitefoot h4{font-family:var(--font-d,Sora,system-ui,sans-serif);color:#fff;font-size:.95rem;margin:0 0 10px}.sitefoot a{color:#e6f0df;text-decoration:none}.sitefoot a:hover{text-decoration:underline}.sitefoot ul{list-style:none;margin:0;padding:0}.sitefoot li{margin:6px 0}.sitefoot p{margin:0 0 8px;font-size:.94rem}.sitefoot .base{border-top:1px solid rgba(255,255,255,.1);padding:14px 20px 26px;text-align:center;font-size:.86rem;color:#a9bba1}.sitefoot .fx{max-width:1040px;margin:0 auto;padding:0 20px 24px}.sitefoot .fx:empty{display:none}.sitefoot .top-l{display:inline-block;margin-top:6px;font-weight:700}@media print{.sitefoot{display:none!important}}</style>
+<style id="fios-print-day">@media print{.top,.fb-btn,.totop,.skip{display:none!important}body{background:#fff;color:#000}}</style>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -72,6 +74,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:'Source Sans 3',
   <section class="arch" aria-labelledby="ah"><h2 id="ah">Archive</h2><p>Every story in the calendar, month by month.</p><div id="arch"></div></section>
   <p class="note">Each story links to the source used to check its date. Where a date is uncertain, or where the date of a discovery differs from when it was announced, published or patented, the story says so.</p>
 </main>
+<footer class="sitefoot"><div class="fw"><div><h4>FIOS Learning</h4><p>Fios is the Irish word for knowledge. Free science resources for Irish schools, with no sign-up and no ads.</p><p><a href="../">← All subjects</a></p><p><a class="top-l" href="#top" onclick="window.scrollTo(0,0);return false">↑ Back to top</a></p></div><div><h4>Subjects</h4><ul><li><a href="../jc/">Junior Cycle Science</a></li><li><a href="../jc-themes/">JC Science by Theme</a></li><li><a href="../physics/">Leaving Cert Physics</a></li><li><a href="../ag/">Leaving Cert Ag Science</a></li><li><a href="../ty/">TY Science</a></li></ul></div><div><h4>More from FIOS</h4><ul><li><a href="../">All subjects (home)</a></li><li><a href="../find/">Resource Finder</a></li></ul></div></div><div class="w fx"></div></footer>
 <script src="tdis.js"></script>
 <script>
 (function(){

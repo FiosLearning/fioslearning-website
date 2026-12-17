@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Builds jc-themes/lessons.json, a small list of every JC Science by Theme lesson and its files,
-so the Resource Finder (find/) can search and filter them like the other subjects.
+so the Resource Finder (find/) and the landing page search can list them, and so JC Science
+chapter pages can link to the units that teach each chapter.
 
 It reads the unit pages that jc-themes/_build/build.py has already made, so it needs nothing else.
 Run it from the repository root after rebuilding JC Science by Theme:  python3 tools/build_jct_index.py
@@ -38,8 +39,10 @@ def main():
                 "files": files,
             })
         slides = "jc-themes/slides/%s-slides.pptx" % d
+        # the JC Science chapters this unit links to, so JC chapter pages can link back to the unit
+        chapters = sorted({int(x) for x in re.findall(r'jc/#[a-z]+-(\d\d)"', s)})
         units.append({
-            "n": n, "t": title, "dir": d, "lessons": lessons,
+            "n": n, "t": title, "dir": d, "chapters": chapters, "lessons": lessons,
             "slides": slides if os.path.exists(os.path.join(ROOT, slides)) else "",
         })
     out = os.path.join(JT, "lessons.json")

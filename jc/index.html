@@ -292,7 +292,7 @@ footer ul{list-style:none;margin:0;padding:0}footer li{margin:6px 0}
 footer p{margin:0 0 8px;font-size:.94rem}
 footer .soon{display:inline-block;font-size:.75rem;font-weight:700;padding:2px 8px;border-radius:99px;background:var(--gold);color:var(--gold-ink);margin-left:6px;vertical-align:middle}
 footer .base{border-top:1px solid rgba(255,255,255,.1);padding:14px 20px 26px;text-align:center;font-size:.86rem;color:#a9bba1}
-</style>
+.bytheme{margin:4px 0 14px;padding:10px 14px;border-radius:12px;background:var(--surface,#fff);border:1px solid var(--line,#e3dfd2);font-size:.95rem}.bytheme a{color:var(--accent,#1f6b3a);font-weight:700}@media print{.bytheme{display:none}}</style>
 <link rel="stylesheet" href="game.css">
 <style id="fios-resnav-css">
 /* FIOS "Find a resource" navigation (teacher-first). Added Dec 2026. Uses existing files only. */
@@ -332,12 +332,13 @@ footer .base{border-top:1px solid rgba(255,255,255,.1);padding:14px 20px 26px;te
 @media (max-width:640px){.rp{padding:14px}.rp-g{grid-template-columns:repeat(2,minmax(0,1fr))}.rp-t{min-height:84px;padding:10px 12px}.rp-r{grid-template-columns:1fr}}
 </style>
 <style>/* a11y contrast Dec 2026 */@media not all and (prefers-color-scheme:dark){.card .n{color:color-mix(in srgb,var(--c) 78%,#000)}.jump a.do{background:color-mix(in srgb,var(--c) 82%,#000);border-color:color-mix(in srgb,var(--c) 82%,#000)}}</style>
+<style id="fios-compact-chapters">/* phones: chapter cards as compact rows, so the full chapter list is shorter (Dec 2026) */@media (max-width:600px){.grid>a.card[href^="#ch"]{padding:10px 14px}.grid>a.card[href^="#ch"] .res{display:none}.grid>a.card[href^="#ch"] .em{width:38px;height:38px;font-size:1.25rem}.grid:has(>a.card[href^="#ch"]){gap:8px}}</style>
 </head>
 <body>
 <a class="sr" href="#app">Skip to content</a>
 <nav class="nav" aria-label="Main"><div class="wrap">
   <div class="bar">
-    <a class="back" href="../" title="Back to all FIOS subjects"><span aria-hidden="true">←</span><span class="t">Subjects</span></a>
+    <a class="back" href="../" title="Switch subject"><span aria-hidden="true">←</span><span class="t">Subjects</span></a>
     <a class="brand" href="#" aria-label="FIOS Learning, Junior Cycle Science home"><svg viewBox="0 0 64 64" width="32" height="32" aria-hidden="true" style="flex:none"><rect width="64" height="64" rx="15" fill="#16324F" stroke="rgba(255,255,255,.25)" stroke-width="2"/><path d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/><path d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/><path d="M15 33.5h26" stroke="#4FC3C3" stroke-width="5.5" stroke-linecap="round"/><circle cx="48" cy="33.5" r="3.8" fill="#FFD166"/></svg><span class="bw" style="white-space:nowrap"><span style="font-weight:800">fios</span> <span style="font-family:var(--font-b);font-weight:600;opacity:.8">learning</span></span><span class="tag">Junior Cycle Science</span></a>
     <div class="links" id="links">
       <a id="n-home" href="#chapters">Chapters</a>
@@ -377,7 +378,7 @@ footer .base{border-top:1px solid rgba(255,255,255,.1);padding:14px 20px 26px;te
 </div></header>
 <main><div class="wrap" id="app"><p>Loading resources…</p></div></main>
 <footer><div class="wrap">
-  <div><h4>FIOS Learning</h4><p>Fios is the Irish word for knowledge. Free revision for Irish students, with no sign-up and no ads.</p><p><a href="../">← All FIOS subjects</a></p></div>
+  <div><h4>FIOS Learning</h4><p>Fios is the Irish word for knowledge. Free revision for Irish students, with no sign-up and no ads.</p><p><a href="../">← All subjects</a></p></div>
   <div><h4>For students</h4><ul><li><a href="#chapters">All 37 chapters</a></li><li><a href="#levels">Bronze, Silver and Gold</a></li><li><a href="#practicals">Scientific Inquiry &amp; Practicals</a></li><li><a href="#quiz">Quizzes</a> · <a href="#cards">Flashcards</a> · <a href="#games">Games</a></li></ul></div>
   <div id="teachers"><h4>For teachers</h4><p>Every worksheet, test and practical here is free to print and use in class.</p></div>
 </div><div class="base foot">Print on A4. Resources follow the Junior Cycle Science specification. Printable answer keys are not on this site: answers appear after you finish a quiz. Your progress is saved on this device only.</div><!--chapter-pages--><details class="chx"><summary>Chapter overview pages</summary><p><a href="chapters/03-the-cell/">The Cell</a> <a href="chapters/04-the-digestive-system-and-nutrition/">The digestive system and nutrition</a> <a href="chapters/05-the-circulatory-system/">The circulatory system</a> <a href="chapters/06-the-respiratory-system/">The respiratory system</a> <a href="chapters/07-respiration/">Respiration</a> <a href="chapters/08-photosynthesis/">Photosynthesis</a> <a href="chapters/09-human-reproduction/">Human reproduction</a> <a href="chapters/10-inheritance-and-variation/">Inheritance and variation</a> <a href="chapters/11-evolution/">Evolution</a> <a href="chapters/12-human-health/">Human health</a> <a href="chapters/13-microorganisms-viruses-bacteria-and-fungi/">Microorganisms - viruses, bacteria and fungi</a> <a href="chapters/14-ecology-and-habitat-study/">Ecology and habitat study</a> <a href="chapters/15-conservation-of-ecological-biodiversity/">Conservation of ecological biodiversity</a> <a href="chapters/16-materials/">Materials</a> <a href="chapters/17-elements-compounds-and-mixtures/">Elements, compounds and mixtures</a> <a href="chapters/18-solutions-crystals-and-solubility-curves/">Solutions, crystals and solubility curves</a> <a href="chapters/19-separating-mixtures/">Separating mixtures</a> <a href="chapters/20-acids-and-bases/">Acids and bases</a> <a href="chapters/21-chemical-reactions/">Chemical reactions</a> <a href="chapters/22-rates-of-reactions/">Rates of reactions</a> <a href="chapters/23-reactions-between-acids-and-bases/">Reactions between acids and bases</a> <a href="chapters/24-energy-in-chemical-reactions/">Energy in chemical reactions</a> <a href="chapters/25-structure-of-the-atom/">Structure of the atom</a> <a href="chapters/26-the-periodic-table-and-writing-chemical-formulas/">The Periodic Table and writing chemical formulas</a> <a href="chapters/27-metals-and-non-metals/">Metals and non-metals</a> <a href="chapters/28-sustainability/">Sustainability</a> <a href="chapters/29-measurement-in-physics/">Measurement in physics</a> <a href="chapters/30-density/">Density</a> <a href="chapters/31-speed-displacement-velocity-and-acceleration/">Speed, displacement, velocity and acceleration</a> <a href="chapters/32-forces/">Forces</a> <a href="chapters/33-energy-and-energy-conversions/">Energy and energy conversions</a> <a href="chapters/34-current-electricity/">Current electricity</a> <a href="chapters/35-constructing-electrical-and-electronic-circuits/">Constructing electrical and electronic circuits</a> <a href="chapters/36-a-technological-application-of-physics/">A technological application of physics</a> <a href="chapters/37-space-and-the-origin-of-the-universe/">Space and the origin of the universe</a> <a href="chapters/38-the-earth-sun-and-moon/">The Earth, sun and moon</a> <a href="chapters/39-the-water-cycle-carbon-cycle-and-climate-change/">The water cycle, carbon cycle and climate change</a></p></details><style>.chx{margin:14px 0 0;font-size:.92rem}.chx summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;align-items:center}.chx p{display:flex;flex-wrap:wrap;gap:4px 14px;margin:6px 0 0}.chx a{color:inherit}</style><!--/chapter-pages--></footer>
@@ -467,6 +468,15 @@ function card(c,dn){
 }
 
 /* ---------- chapter ---------- */
+/* teachers: which JC Science by Theme units teach this chapter (from ../jc-themes/lessons.json) */
+var JTU=null;
+function byTheme(n){
+  var el=document.getElementById("bytheme");if(!el)return;
+  (JTU?Promise.resolve(JTU):fetch("../jc-themes/lessons.json").then(function(r){return r.json()}).then(function(d){return JTU=d.units})).then(function(U){
+    var u=U.filter(function(x){return (x.chapters||[]).indexOf(n)>=0});if(!u.length||!document.getElementById("bytheme"))return;
+    el.innerHTML='<span aria-hidden="true">🗂️</span> Teaching by theme? This chapter is in JC Science by Theme: '+u.map(function(x){return '<a href="../jc-themes/'+x.dir+'/">Unit '+x.n+': '+esc(x.t)+'</a>'}).join(" · ")+'.';el.hidden=false;
+  }).catch(function(){});
+}
 function chapter(n){
   var c=CH[n];if(!c)return home();
   hero.style.display="none";setNav("home");document.title=c.t+" · Junior Cycle Science";scrollTo(0,0);
@@ -482,6 +492,7 @@ function chapter(n){
   J.push('<a href="#games">🎮 Games</a>');
   h+='<nav class="jump" aria-label="Jump to a resource in this chapter">'+J.join("")+'</nav>';
   h+='<div class="act"><button class="btn o'+(dn?' on':'')+'" id="dn" type="button">'+(dn?'✓ Chapter finished':'☐ Mark chapter as done')+'</button></div>';
+  h+='<p class="bytheme" id="bytheme" hidden></p>';setTimeout(function(){byTheme(n)},0);
   if(c.lo.length){h+='<div class="sec-t"><h2>By the end of this chapter I can…</h2></div><div class="outc"><ul class="cl">'+c.lo.map(function(x){return "<li>"+esc(x)+"</li>"}).join("")+"</ul></div>"}
   var i=0;
   /* learn */

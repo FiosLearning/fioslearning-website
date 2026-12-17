@@ -16,6 +16,9 @@ a:focus-visible,button:focus-visible{outline:3px solid #b8860b;outline-offset:2p
 .top nav{display:flex;flex-wrap:wrap;gap:4px}
 .top nav a{color:#fff;text-decoration:none;font-weight:600;font-size:.95rem;padding:8px 10px;border-radius:8px;min-height:40px;display:inline-flex;align-items:center}
 .top nav a:hover{background:rgba(255,255,255,.12)}
+.top .mbtn{display:none;align-items:center;justify-content:center;width:44px;height:44px;border-radius:10px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;font-size:1.25rem;cursor:pointer}
+/* phones: the site menu folds behind a menu button (only when JavaScript runs, so the links are never lost) */
+@media(max-width:700px){.js .top .mbtn{display:inline-flex}.js .top nav{display:none;width:100%;flex-direction:column;padding-bottom:6px}.js .top nav.open{display:flex}.js .top nav a{min-height:44px}}
 main{padding-top:18px;padding-bottom:40px}
 .crumbs{font-size:.92rem;color:var(--muted);margin:0 0 14px}
 .crumbs a{color:var(--muted)}

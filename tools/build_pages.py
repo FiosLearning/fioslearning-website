@@ -12,6 +12,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://fioslearning.github.io/fioslearning-website/"
 META = json.load(open(os.path.join(ROOT, "files-meta.json")))
 SEARCH = json.load(open(os.path.join(ROOT, "search.json")))
+# JC Science by Theme units and the JC chapters each one covers (built by tools/build_jct_index.py)
+_JT = os.path.join(ROOT, "jc-themes", "lessons.json")
+JT_UNITS = json.load(open(_JT))["units"] if os.path.exists(_JT) else []
 TODAY = datetime.date.today().isoformat()
 E = lambda s: html.escape(str(s), quote=True)
 
@@ -70,14 +73,17 @@ def page(path, title, desc, h1, kicker, crumbs, body, accent, up):
 <meta name="theme-color" content="#173a24">
 <link rel="icon" href="{up}brand/fios-mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{up}brand/page.css">
+<script>document.documentElement.className+=" js"</script>
 <script type="application/ld+json">{json.dumps(bc, ensure_ascii=False)}</script>
 </head>
 <body style="--acc:{accent}">
 <a class="skip" href="#main">Skip to main content</a>
 <header class="top"><div class="w">
 <a class="brand" href="{up}">{LOGO}<span><b>fios</b> learning</span></a>
-<nav aria-label="Site"><a href="{up}find/">Resource Finder</a><a href="{up}jc/">JC Science</a><a href="{up}jc-themes/">JC by Theme</a><a href="{up}physics/">LC Physics</a><a href="{up}ag/">LC Ag Science</a><a href="{up}ty/">TY Science</a></nav>
+<button class="mbtn" type="button" aria-expanded="false" aria-controls="sitenav" aria-label="Menu">☰</button>
+<nav aria-label="Site" id="sitenav"><a href="{up}find/">Resource Finder</a><a href="{up}jc/">JC Science</a><a href="{up}jc-themes/">JC by Theme</a><a href="{up}physics/">LC Physics</a><a href="{up}ag/">LC Ag Science</a><a href="{up}ty/">TY Science</a></nav>
 </div></header>
+<script>(function(){{var b=document.querySelector(".top .mbtn"),n=document.getElementById("sitenav");b.onclick=function(){{var o=!n.classList.contains("open");n.classList.toggle("open",o);b.setAttribute("aria-expanded",o);b.textContent=o?"✕":"☰"}}}})();</script>
 <main id="main" class="w">
 <p class="crumbs">{crumb_html}</p>
 <p class="kick">{E(kicker)}</p>
@@ -212,6 +218,10 @@ def jc():
         if c.get("lo"):
             body += section("What you should be able to do", '<ul>' + "".join("<li>%s</li>" % E(x) for x in c["lo"]) + "</ul>")
         body += section("Resources for this chapter", res_table(groups, "jc"), "resources")
+        units = [u for u in JT_UNITS if n in u.get("chapters", [])]
+        if units:
+            body += section("Teaching this by theme", '<p>This chapter is taught in JC Science by Theme, the three-year teaching programme with ready-to-teach lesson cards:</p><ul>%s</ul>' % "".join(
+                '<li><a href="%sjc-themes/%s/">Unit %d: %s</a></li>' % (up, u["dir"], u["n"], E(u["t"])) for u in units), "by-theme")
         body += kw_html([(k[0], k[1]) for k in c.get("kw", [])])
         nav = []
         if i > 0: p = chs[i - 1]; nav.append('<a href="../%s-%s/">‹ %s</a>' % (pad(p["n"]), slug(p["t"]), E(p["t"])))
@@ -241,7 +251,7 @@ def ty():
         body += section("Lessons (%d one-hour lessons)" % len(L["lessons"]), h, "lessons")
         desc = "Free Transition Year Science module, %s: %d one-hour lessons with PowerPoint slides, lesson plans, worksheets and activities, plus a teacher guide and answer key." % (m["title"], len(L["lessons"]))
         URLS.append(page(folder, "%s – TY Science module | FIOS Learning" % m["title"], desc, m["title"], "Transition Year Science module",
-                         [("Home", ""), ("TY Science", "ty/"), (m["title"], folder + "/")], body, m.get("colour", "#6a3fa0"), up))
+                         [("Home", ""), ("TY Science", "ty/"), (m["title"], folder + "/")], body, "#6a3fa0", up))  # TY Science accent, the same on every module page
 
 lc("physics"); lc("ag"); jc(); ty()
 
@@ -267,7 +277,9 @@ def footer_links(sub, label):
            '<style>.chx{margin:14px 0 0;font-size:.92rem}.chx summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;align-items:center}.chx p{display:flex;flex-wrap:wrap;gap:4px 14px;margin:6px 0 0}.chx a{color:inherit}</style><!--/chapter-pages-->') % (label, " ".join(items))
     f = os.path.join(ROOT, sub, "index.html"); s = open(f).read()
     s = re.sub(r"<!--chapter-pages-->.*?<!--/chapter-pages-->", "", s, flags=re.S)
-    i = s.rfind("</footer>")
+    # Physics and Ag Science mark the spot, because their scripts also contain "</footer>" (printable sheets)
+    slot = "<!--chapter-pages-slot-->"
+    i = s.index(slot) if slot in s else s.rfind("</footer>")
     s = s[:i] + blk + s[i:]
     open(f, "w").write(s)
 
