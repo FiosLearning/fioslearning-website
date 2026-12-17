@@ -112,8 +112,8 @@ a{color:inherit}button{font:inherit;color:inherit}
 <header class="wrap hero">
   <div class="kicker"><a class="logo" href="./" aria-label="FIOS Learning home"><svg viewBox="0 0 64 64" width="46" height="46" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#16324F"/><path d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/><path d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/><path d="M15 33.5h26" stroke="#4FC3C3" stroke-width="5.5" stroke-linecap="round"/><circle cx="48" cy="33.5" r="3.8" fill="#FFD166"/></svg><span class="wm"><b>fios</b> learning</span></a><span class="tagl">Grow what you know</span></div>
   <div class="hero-main">
-  <h1>What are you revising today?<span>Search all three subjects, or pick one below.</span></h1>
-  <div class="stats" id="stats"><div><b>100</b>chapters</div><div><b>1,278</b>resources</div><div><b>1,982</b>key words</div><div><b>3</b>subjects</div></div>
+  <h1>What are you revising today?<span>Search Ag Science, Physics and JC Science, or pick a subject below.</span></h1>
+  <div class="stats" id="stats"><div><b>100</b>chapters</div><div><b>2,241</b>resources</div><div><b>1,982</b>key words</div><div><b>112</b>lesson cards</div><div><b>4</b>subjects</div></div>
   <div class="tops">
     <div class="count" id="count" aria-live="polite"><b id="days">–</b><span><strong>days to the Leaving Cert</strong><small id="cnote">Written exams expected to start Wed 9 June 2027 (date not yet confirmed by the SEC)</small></span></div>
     <a class="cont" id="cont" hidden href="#"><span class="e" id="cemo"></span><span><small>Pick up where you left off</small><strong id="ctext">Continue</strong></span><span aria-hidden="true">→</span></a>
@@ -375,7 +375,7 @@ a{color:inherit}button{font:inherit;color:inherit}
     <div class="txt">
       <h2>Junior Cycle Science by Theme</h2>
       <p>For teachers: a three-year programme in twelve themed units, with 112 lesson cards, practicals, equipment lists and slides.</p>
-      <ul><li>Teachers</li><li>12 units</li><li>112 lesson cards</li><li>Outcome map</li><li>Slides</li></ul>
+      <ul><li>Teachers</li><li>12 units</li><li>112 lesson cards</li><li>46 outcomes mapped</li><li>Slides</li></ul>
       <span class="go">Open JC Science by Theme <span aria-hidden="true">→</span></span>
     </div>
   </a>
@@ -447,14 +447,14 @@ a{color:inherit}button{font:inherit;color:inherit}
       <h3><span aria-hidden="true">🎓</span> Who it’s for</h3>
       <ul>
         <li><b>Students</b> in 5th and 6th year taking Agricultural Science or Physics for the Leaving Cert, Junior Cycle students studying Science, and Transition Year students.</li>
-        <li><b>Teachers</b> who want ready-to-print notes, worksheets and posters for class, and complete TY Science modules with PowerPoints and lesson plans.</li>
+        <li><b>Teachers</b> who want ready-to-print notes, worksheets and posters for class, complete TY Science modules with PowerPoints and lesson plans, and a three-year Junior Cycle Science programme by theme with 112 lesson cards.</li>
         <li><b>Parents</b> who want to see what their child is studying and help them revise.</li>
       </ul>
     </div>
     <div class="acard">
       <h3><span aria-hidden="true">📚</span> What’s inside</h3>
       <p>Every chapter has <b>revision notes, worksheets, key words and a quiz</b>. On top of that there are games, experiments, practice papers, revision planners and, for Physics, chapter posters and a formulae sheet.</p>
-      <p>Search all three subjects at once from the box at the top of this page.</p>
+      <p>Search Ag Science, Physics and Junior Cycle Science at once from the box at the top of this page.</p>
     </div>
     <div class="acard">
       <h3><span aria-hidden="true">🌱</span> The name and the logo</h3>
@@ -587,11 +587,16 @@ const GC='';
   }).catch(()=>{});
 })();
 
+/* JC Science by Theme is not in the search index, so its totals are added here.
+   files = PDFs and PowerPoints in jc-themes/files/ and jc-themes/slides/; update if units or lessons change. */
+const JT={files:408,lessons:112};
+/* TY Science is not in the search index either: files = PDFs and PowerPoints under ty/. Subjects (4) = Ag, Physics, JC Science, TY Science. */
+const TY={files:555};
 Promise.all([fetch('search.json').then(r=>r.json()),fetch('search-j.json').then(r=>r.json()).catch(()=>({ch:[],r:[]}))]).then(([d,j])=>{
   d.ch.j=j.ch;d.r=d.r.concat(j.r);
   D=d;for(const s of ['a','p','j'])for(const [n,t] of d.ch[s])CH[s][n]=t;
-  const kw=d.r.filter(r=>r[1]===3).length,rs=d.r.filter(r=>r[1]===2).length;
-  $('stats').innerHTML=`<div><b>${d.ch.a.length+d.ch.p.length+d.ch.j.length}</b>chapters</div><div><b>${rs.toLocaleString()}</b>resources</div><div><b>${kw.toLocaleString()}</b>key words</div><div><b>3</b>subjects</div>`;
+  const kw=d.r.filter(r=>r[1]===3).length,rs=d.r.filter(r=>r[1]===2).length+JT.files+TY.files;
+  $('stats').innerHTML=`<div><b>${d.ch.a.length+d.ch.p.length+d.ch.j.length}</b>chapters</div><div><b>${rs.toLocaleString()}</b>resources</div><div><b>${kw.toLocaleString()}</b>key words</div><div><b>${JT.lessons}</b>lesson cards</div><div><b>4</b>subjects</div>`;
   wotd();if(q.value)search(q.value);
 }).catch(()=>{$('stats').insertAdjacentHTML('beforeend','<div>Search is unavailable right now.</div>')});
 }
