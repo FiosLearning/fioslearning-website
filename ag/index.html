@@ -457,7 +457,7 @@ html[data-th=dark] .card .n,html[data-th=dark] .stg b{color:color-mix(in srgb,va
 #cfil{font:inherit;padding:7px 9px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);max-width:100%}
 .idgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px;margin-top:14px}
 .idc{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
-.idsvg{display:block;width:100%;height:auto;aspect-ratio:200/140}.idsvg.big{max-width:420px;margin:0 auto}
+.idsvg{display:block;width:100%;height:auto;aspect-ratio:200/140}.idph{object-fit:cover;border-radius:12px;background:#e6eef3}.idsvg.big{max-width:420px;margin:0 auto}
 .idb{padding:12px 14px 14px}.idb h3{margin:0 0 2px;font-size:1.1rem}.idb ul{margin:4px 0 8px;padding-left:20px}.idb p{margin:6px 0}
 .ids{color:var(--muted);font-size:.88rem}.idl{font-weight:700;margin-top:8px!important}.idt{font-size:.92rem;color:var(--muted)}
 .idkey{margin-top:10px}.idqpic{margin:8px 0 12px;border-radius:12px;overflow:hidden}
@@ -3424,7 +3424,10 @@ function idGroup(k){for(var i=0;i<IDG.length;i++)if(IDG[i].k===k)return IDG[i];r
 function idItem(id){for(var i=0;i<IDS.length;i++)if(IDS[i].id===id)return IDS[i];return null}
 
 /* ---------- drawings (simplified, not to scale) ---------- */
+/* photos from Mr Freney's teaching resources site; drawings are used where there is no photo */
+var IDPH={'aa':1,'bb':1,'bel':1,'bf':1,'bfl':1,'bfm':1,'bl':1,'btx':1,'ch':1,'chl':1,'dur':1,'gal':1,'he':1,'hf':1,'jer':1,'kerry':1,'lm':1,'lr':1,'lw':1,'mont':1,'nr':1,'sb':1,'sim':1,'suf':1,'tex':1,'wch':1,'xb':1};
 function idSvg(it,big){
+  if(IDPH[it.id])return '<img class="idsvg idph'+(big?' big':'')+'" src="img/id/'+it.id+'.jpg" loading="lazy" alt="'+(big?'Photo to identify':'Photo of '+esc(it.n))+'">';
   var d=it.d,o=d[1]||{},s='';
   var W='<svg viewBox="0 0 200 140" class="idsvg'+(big?' big':'')+'" role="img" aria-label="Simplified drawing of '+esc(it.n)+'">';
   var bg='<rect x="0" y="0" width="200" height="140" rx="12" fill="'+(it.g==='grass'||it.g==='crop'||it.g==='weed'?'#e8f1df':'#e6eef3')+'"/>';
@@ -3569,7 +3572,7 @@ function idCard(it){
 function idHub(){
   hero.style.display='none';nav('study');
   var b=idBest();
-  var h='<div class="crumb"><a href="#study">Study</a><span>/</span><span>Identify it</span></div><div class="ban" style="--c:#5b6b2f"><span class="em">🔎</span><div><h2>Identify it: breeds, crops and weeds</h2><p>The spec asks you to describe common breeds of cattle, sheep and one other farm animal (pigs in this course), and to identify grasses, crops and weeds. Learn the ID cards, then test yourself. The drawings are simplified to show the key features (colour, ears, horns, seed heads), not exact likenesses.</p></div></div>';
+  var h='<div class="crumb"><a href="#study">Study</a><span>/</span><span>Identify it</span></div><div class="ban" style="--c:#5b6b2f"><span class="em">🔎</span><div><h2>Identify it: breeds, crops and weeds</h2><p>The spec asks you to describe common breeds of cattle, sheep and one other farm animal (pigs in this course), and to identify grasses, crops and weeds. Learn the ID cards, then test yourself. Cards show a photo where we have one; the rest use simplified drawings that show the key features (colour, ears, horns, seed heads), not exact likenesses.</p></div></div>';
   h+='<section class="sec"><h2>Quizzes</h2><div class="grid">';
   h+='<a class="card" style="--c:#5b6b2f" href="#idq-all"><span class="em">🎯</span><span class="n">Mixed</span><span class="t">Everything</span><span class="m">20 questions from all groups'+(b.all!=null?' · Best '+b.all+'%':'')+'</span></a>';
   h+='<a class="card" style="--c:#8a3b12" href="#idq-animals"><span class="em">🐾</span><span class="n">Animals</span><span class="t">All breeds</span><span class="m">Cattle, sheep, pigs and poultry'+(b.animals!=null?' · Best '+b.animals+'%':'')+'</span></a>';
@@ -3618,7 +3621,7 @@ function idMake(k){
 function idQuiz(k){
   var ttl=k==='all'?'Mixed ID quiz':k==='animals'?'Animal breeds quiz':k==='plants'?'Plant ID quiz':(idGroup(k)||{t:'ID'}).t+' quiz';
   hero.style.display='none';nav('study');
-  app.innerHTML='<div class="crumb"><a href="#study">Study</a><span>/</span><a href="#id">Identify it</a><span>/</span><span>'+esc(ttl)+'</span></div><section class="labbox rqbox" id="idz"></section><p class="hint">Practice questions written for this site, not SEC questions. The drawings are simplified.</p>';
+  app.innerHTML='<div class="crumb"><a href="#study">Study</a><span>/</span><a href="#id">Identify it</a><span>/</span><span>'+esc(ttl)+'</span></div><section class="labbox rqbox" id="idz"></section><p class="hint">Practice questions written for this site, not SEC questions. Drawings (where there is no photo) are simplified.</p>';
   var box=document.getElementById('idz'),qs=idMake(k),i=0,sc=0;
   function show(){
     if(i>=qs.length){var pct=Math.round(sc/qs.length*100),b=idBest(),first=b[k]==null;if(first||pct>(b[k]||0)){b[k]=pct;LS.set('lcp_id',b)}if(first)xp(pct===100?10:5,'ID quiz');if(pct===100&&window.confetti)confetti();
@@ -3646,7 +3649,7 @@ study=function(){_studyI();var g=app.querySelector('.grid');if(!g)return;g.inser
 var IDCH={11:['weed','grass'],12:['crop'],13:['crop'],14:['crop'],15:['crop'],16:['crop'],17:['grass'],25:['dairy'],27:['beef'],28:['sheep'],30:['pig','hen']};
 var _chapterID=chapter;
 chapter=function(n){_chapterID(n);var ks=IDCH[n];if(!ks||document.getElementById('idlink'))return;var b=app.querySelector('.ban')||app.firstElementChild;if(!b)return;
-  b.insertAdjacentHTML('afterend','<div id="idlink" style="display:flex;flex-wrap:wrap;gap:10px;margin:12px 0">'+ks.map(function(k){var g=idGroup(k);return '<a class="tile" style="--c:'+g.c+';flex:1 1 260px" href="#idg-'+k+'"><span class="e">'+g.e+'</span><span><b>Identify it: '+esc(g.t.toLowerCase())+'</b><small>ID cards with drawings, plus a quick quiz</small></span></a>'}).join('')+'</div>')};
+  b.insertAdjacentHTML('afterend','<div id="idlink" style="display:flex;flex-wrap:wrap;gap:10px;margin:12px 0">'+ks.map(function(k){var g=idGroup(k);return '<a class="tile" style="--c:'+g.c+';flex:1 1 260px" href="#idg-'+k+'"><span class="e">'+g.e+'</span><span><b>Identify it: '+esc(g.t.toLowerCase())+'</b><small>ID cards with photos and drawings, plus a quick quiz</small></span></a>'}).join('')+'</div>')};
 
 </script>
 <style id="fios-shared-nav">
