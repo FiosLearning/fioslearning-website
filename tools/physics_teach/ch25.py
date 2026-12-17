@@ -33,6 +33,17 @@ def art():
     ax.add_patch(Circle((0, 0), 0.22, fc="white", ec=INK, lw=2)); ax.plot(0, 0, "o", color=INK, ms=5)
     ax.text(0, -2.45, "current out of the page: field anticlockwise", ha="center", fontsize=12, color=INK)
     save(f, "ch25_wire.png")
+    f, ax = blank(8, 4.4, (0, 10), (0, 5.4))
+    ax.add_patch(Rectangle((2.2, 2.2), 5.6, 1.0, fc="#C9CED6", ec=MUTE, lw=1.5))
+    ax.text(5.0, 3.85, "coil wound on a soft iron core", ha="center", fontsize=12, color=INK)
+    for x in np.linspace(2.4, 7.6, 12): ax.add_patch(Ellipse((x, 2.7), 0.32, 1.7, fc="none", ec="#B8741A", lw=2.2))
+    ax.plot([2.4, 1.6, 1.6], [1.85, 1.85, 0.8], color="#B8741A", lw=2.2); ax.plot([7.6, 8.4, 8.4], [1.85, 1.85, 0.8], color="#B8741A", lw=2.2)
+    ax.text(1.55, 0.45, "to supply", ha="center", fontsize=11, color="#B8741A"); ax.text(8.45, 0.45, "to supply", ha="center", fontsize=11, color="#B8741A")
+    for y in (4.25, 1.15):
+        ax.annotate("", xy=(2.6, y), xytext=(7.4, y), arrowprops=dict(arrowstyle="-|>", color=BLUE, lw=1.8, mutation_scale=15, connectionstyle="arc3,rad=%s" % ("0.35" if y > 3 else "-0.35")))
+    ax.text(8.55, 2.7, "N", ha="center", va="center", fontsize=22, fontweight="bold", color=RED); ax.text(1.45, 2.7, "S", ha="center", va="center", fontsize=22, fontweight="bold", color=BLUE)
+    ax.text(5.0, 5.15, "field outside runs from N to S, like a bar magnet", ha="center", fontsize=12, color=BLUE)
+    save(f, "ch25_solenoid.png")
 
 L1 = dict(
     title="Magnets and magnetic fields",
@@ -80,11 +91,11 @@ L2 = dict(
              note="The FIOS notes say the slides give 1819 on one slide and 1820 on another for Oersted's discovery; check before quoting a date.", plan="Oersted's discovery; compass demonstration."),
         dict(k="image", t="Field around a straight wire", img="ch25_wire.png", m=5, cap="Right-hand grip rule: thumb along the conventional current, fingers curl in the direction of the field.",
              plan="The right-hand grip rule."),
-        dict(k="concept", t="Loops, coils and solenoids", m=7, pts=["Loop: the side where field lines come out acts as N; where they go in, S", "A coil of several loops gives the same shape but a stronger field",
+        dict(k="concept", t="Loops, coils and solenoids", m=7, pts=["Loop: field lines come out of the N side and go in at the S side", "A coil of several loops gives the same shape but a stronger field",
                                                                    "Solenoid: a long coil with a bar-magnet field. Looking at one end: anticlockwise current is N, clockwise is S",
                                                                    "Stronger solenoid: more turns, more current, or a ferrous (soft iron) core"],
              plan="Fields of loops, coils and solenoids."),
-        dict(k="concept", t="Electromagnets", m=4, pts=["A soft iron core inside a solenoid: an electromagnet", "It is magnetised only while current flows: a temporary magnet"],
+        dict(k="concept", t="Electromagnets", m=4, img="ch25_solenoid.png", pts=["A soft iron core inside a solenoid: an electromagnet", "It is magnetised only while current flows: a temporary magnet"],
              note="Wind wire on a nail and pick up paper clips; switch off to drop them.", plan="Electromagnet demonstration."),
         dict(k="table", t="Uses of magnets", m=6, w=[3.0, 9.1], head=["Area", "Example"],
              rows=[["Electrical devices", "Motors, generators, loudspeakers, headphones"], ["Recycling", "Electromagnets separate iron and steel from other materials"],

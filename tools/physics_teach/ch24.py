@@ -133,7 +133,7 @@ L4 = dict(
     prior="Lessons 1–3; Chapter 22 (potential divider).",
     starter=[("LDR in the dark: R?", "High"), ("Thermistor warmed: R?", "Low"), ("In a potential divider, the bigger resistor gets?", "The bigger voltage"), ("Forward bias: + to?", "p side")],
     blocks=[
-        dict(k="concept", t="The npn transistor", m=5, pts=["A thin, lightly doped p-type base between a collector and an emitter (heavily doped n-type)",
+        dict(k="concept", t="The npn transistor", m=5, pts=["A thin, lightly doped p-type base between two thicker, heavily doped n-type pieces: the collector and the emitter",
                                                            "A base–emitter voltage of about 0.6 V is needed for base current to flow",
                                                            "A small base current turns on and controls a much larger collector current (10 to 100 times bigger)"],
              plan="Structure of an npn transistor."),

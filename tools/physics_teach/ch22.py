@@ -147,7 +147,7 @@ L5 = dict(
     starter=[("1 mm² in m²?", "10⁻⁶ m²"), ("Two identical wires in series: R?", "Doubles"), ("Two identical wires in parallel: R?", "Halves"), ("V = IR: 2 A, 4 Ω?", "8 V")],
     blocks=[
         dict(k="formula", t="Resistivity", m=6, f="R = ρl ÷ A", where=[("ρ", "resistivity", "Ω m"), ("l", "length", "m"), ("A", "cross-sectional area", "m²")],
-             pts=["Resistivity: the resistance of 1 m of the material with cross-sectional area 1 m²", "Copper 1.7 × 10⁻⁸ Ω m; nichrome 1.12 × 10⁻⁶ Ω m"],
+             pts=["R ∝ l and R ∝ 1/A", "Resistivity: the resistance of 1 m of the material with cross-sectional area 1 m²", "Copper 1.7 × 10⁻⁸ Ω m; nichrome 1.12 × 10⁻⁶ Ω m"],
              note="R ∝ l (double the length, double R) and R ∝ 1/A (double the area, half R). Good conductors have a small resistivity.",
              plan="Resistivity."),
         dict(k="example", t="Resistance of a wire", m=5, q="Nichrome wire (ρ = 1.12 × 10⁻⁶ Ω m) is 5.0 m long with cross-sectional area 2.0 × 10⁻⁷ m². Find its resistance.",

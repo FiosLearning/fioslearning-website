@@ -30,7 +30,7 @@ def art():
             cx = 0 if t.startswith("Stat") else 2 - 0.7 * (k - 1)
             ax.add_patch(Circle((cx, 0), k * 0.95, fc="none", ec=BLUE, lw=1.8))
         ax.plot(0 if t.startswith("Stat") else 2, 0, "o", color=RED, ms=9)
-    axs[1].text(4.9, -1.2, "shorter λ,\nhigher f", ha="center", fontsize=14, color=GREEN); axs[1].text(-4.9, -4.9, "longer λ,\nlower f", ha="center", fontsize=14, color=RED)
+    axs[1].set_xlim(-6, 7.4); axs[1].text(6.1, -0.6, "shorter λ,\nhigher f", ha="center", fontsize=14, color=GREEN); axs[1].text(-5.7, -4.9, "longer λ,\nlower f", ha="center", fontsize=14, color=RED)
     save(f, "ch15_doppler.png")
 
 L1 = dict(

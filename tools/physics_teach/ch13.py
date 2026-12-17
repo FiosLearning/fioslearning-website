@@ -1,11 +1,17 @@
 """Chapter 13: Temperature and Thermometers. Content follows the FIOS Chapter 13 revision notes and Experiment 11."""
+import numpy as np
+from art import *
 from lab import labfrom, spec as xspec
 
 RES = ["FIOS Chapter 13 Revision Notes (PDF)", "FIOS Chapter 13 Keywords and Definitions (PDF)"]
 SPEC = ["Strand 2.1: The transfer of heat energy and temperature change"]
 
 def art():
-    pass
+    f, ax = graph("temperature θ (°C)", "resistance R", 7, 4.6)
+    t = np.linspace(0, 80, 200); ax.plot(t, np.exp(-t / 30), color=BLUE, lw=3)
+    ax.set_xlim(0, 85); ax.set_ylim(0, 1.1); ax.set_yticks([])
+    ax.set_title("Expected: thermistor calibration curve (shape only)", fontsize=13, color=INK)
+    save(f, "ch13_calibration.png")
 
 L1 = dict(
     title="Temperature and temperature scales",
@@ -66,7 +72,7 @@ L2 = dict(
                                                                    "Two thermometers agree at the fixed points they are calibrated at, but may differ between them",
                                                                    "So a thermistor must be calibrated against a standard thermometer"],
              plan="Why thermometers based on different properties can disagree."),
-        labfrom(11, 28, plan="Experiment 11: groups heat water, recording thermistor resistance against the liquid-in-glass thermometer reading, and draw a calibration curve."),
+        labfrom(11, 28, img="ch13_calibration.png", plan="Experiment 11: groups heat water, recording thermistor resistance against the liquid-in-glass thermometer reading, and draw a calibration curve."),
         dict(k="check", t="Exam practice", m=8, qs=[("Give two features of a good thermometric property.", "Any two from the list: measurable, sensitive, wide range, linear, quick response, small heat capacity"),
                                                     ("Why must a thermistor be calibrated?", "Its resistance does not change linearly with temperature, so it needs a graph against a standard thermometer"),
                                                     ("Why is a platinum resistance thermometer poor at following rapid changes?", "It has a large heat capacity")],

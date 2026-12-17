@@ -250,7 +250,17 @@ class Deck:
         s.rect(sl, 0.6, 1.95, 12.1, 0.95, C["goldsoft"], None, MSO_SHAPE.ROUNDED_RECTANGLE, 0.15)
         s.fitted(sl, 0.85, 2.0, 11.6, 0.85, [(("Aim: ", True, C["navy"]), (b["aim"], False, C["ink"]))], 24, 14, anchor=MSO_ANCHOR.MIDDLE)
         s.text(sl, 0.6, 3.1, 6.0, 0.45, "Apparatus", 22, C["blue"], True)
-        if b.get("img"):
+        if b.get("data"):
+            s.fitted(sl, 0.6, 3.6, 5.6, 3.25, b["apparatus"], 24, 13, bullets=True, gap=0.25)
+            D = b["data"]; rows = D["rows"]; nr, nc = len(rows), len(rows[0])
+            s.text(sl, 6.6, 3.1, 6.1, 0.45, D["cap"], 16, C["blue"], True)
+            shp = sl.shapes.add_table(nr, nc, Inches(6.6), Inches(3.6), Inches(6.1), Inches(min(3.2, 0.5 * nr))); tb = shp.table
+            for i in range(nr):
+                for j in range(nc):
+                    cell = tb.cell(i, j); cell.text = ""; r = cell.text_frame.paragraphs[0].add_run(); r.text = rows[i][j]
+                    r.font.size = Pt(18); r.font.name = FONT; r.font.bold = (i == 0); r.font.color.rgb = rgb("#FFFFFF" if i == 0 else C["ink"])
+                    cell.fill.solid(); cell.fill.fore_color.rgb = rgb(C["blue"] if i == 0 else ("#FFFFFF" if i % 2 else C["soft"]))
+        elif b.get("img"):
             s.fitted(sl, 0.6, 3.6, 5.2, 3.25, b["apparatus"], 24, 13, bullets=True, gap=0.2)
             s.picture(sl, os.path.join(IMG, b["img"]), 6.0, 3.05, 6.7, 3.85)
         else:
@@ -450,6 +460,8 @@ def teaching_notes(d, L):
             para(d, b.get("cap", ""), 10.5, after=2)
         elif k == "lab":
             para(d, [("Aim: ", True), (b["aim"], False)], 10.5, after=2)
+            if b.get("data"):
+                para(d, [("Data (" + b["data"]["cap"] + "): ", True), ("; ".join(", ".join(r) for r in b["data"]["rows"][1:]), False)], 10.5, after=2)
             para(d, "Method:", 10.5, True, after=1)
             for j, m in enumerate(b["method"]): para(d, "%d. %s" % (j + 1, m), 10.5, after=1)
             if b.get("safety"): para(d, [("Safety: ", True), (b["safety"], False)], 10.5, after=2)

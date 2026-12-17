@@ -44,3 +44,20 @@ lesson plans in Word + PDF; go straight through all 31 chapters, pushing each as
 - Builder: every slide now has teacher notes (timing + plan line + prompt); lesson plans gain a "Teaching notes: key content" section; overview cards show each lesson's experiment or first intention; definition cards capped in height. All 31 chapters rebuilt with the new builder.
 - Ch 3: prism diagram (90° and 180°). Ch 4: three-ray diagrams for converging and diverging lenses, rays numbered. Ch 5: rise/run triangle drawn in the wrong place on the slope graph (fixed). Ch 6: new Lesson 5 for Experiment 10 (simple pendulum, HL), which was listed in the spec links but not taught; v-label fix. Ch 8: new slide showing F = ma as a special case of the second law (an intention with no slide); teacher note on the spacecraft example. Ch 9: buoyancy diagram. Ch 10: stretch question no longer needs an electricity price; legend moved.
 - Spec heading wording aligned with the NCCA PDF (Modelling in Physics; Electromagnetic Energy; cross-cutting themes Technology, Health, Sustainability confirmed).
+
+## Review of Chapters 11–31 (2026-12-17)
+
+Every slide in Chapters 11–31 was looked at as a rendered contact sheet; calculations recalculated; wording checked against the FIOS notes.
+
+- Ch 11: geostationary height corrected to about 36 000 km above the equator (4.2 × 10⁷ m from the centre). FIOS notes give 37 000 km: FLAG for review; teacher note added. "4^1.5" rewritten as √(4³) = 8.
+- Ch 13: Experiment 11 now shows the expected calibration-curve shape (shape only, no invented data).
+- Ch 14: worked-example title "Ice to steam" corrected to "Water to steam"; heating-curve labels moved clear of the line.
+- Ch 15: Doppler diagram labels moved clear of the wavefronts.
+- Ch 16: Experiment 36 now shows the expected f against 1/l graph (straight line through the origin).
+- Ch 22: resistivity formula slide now states R ∝ l and R ∝ 1/A (a learning intention had no slide).
+- Ch 24: npn transistor description matched to the notes (two thicker, heavily doped n-type pieces).
+- Ch 25: electromagnet slide now has a solenoid-on-soft-iron diagram; loop pole wording simplified.
+- Ch 29: missing "Th" symbol added to the α-decay answer (²³⁴₉₀Th).
+- Ch 12, 17–21, 23, 26–28, 30, 31: no changes needed. All worked answers recalculated and correct.
+
+Checks after rebuild: 1,553 slides all with speaker notes; 110 lesson-plan PDFs all with "Teaching notes: key content"; manifest lists 251 teaching files, none missing, none unlisted; no feedback email in the repo.

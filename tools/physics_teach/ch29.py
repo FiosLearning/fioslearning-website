@@ -142,7 +142,7 @@ L4 = dict(
                                                             "Solid-state detector: radiation makes electron–hole pairs in the depletion layer of a reverse-biased p-n junction; the pulse is amplified and counted",
                                                             "Artificial radioactivity: stable isotopes bombarded with neutrons in a reactor"],
              plan="GM tube and solid-state detector."),
-        dict(k="check", t="Practice", m=30, qs=[("²³⁸₉₂U emits an α particle. Daughter?", "²³⁴₉₀ (thorium)"), ("¹⁴₆C emits a β particle. Daughter?", "¹⁴₇N"),
+        dict(k="check", t="Practice", m=30, qs=[("²³⁸₉₂U emits an α particle. Daughter?", "²³⁴₉₀Th (thorium)"), ("¹⁴₆C emits a β particle. Daughter?", "¹⁴₇N"),
                                                 ("In β decay, what happens inside the nucleus?", "A neutron becomes a proton and an electron"),
                                                 ("What gas is in a GM tube?", "Argon at low pressure"), ("Why is the GM window made of thin mica?", "So α and β particles can get in")],
              plan="Practice questions.")],

@@ -29,6 +29,10 @@ def art():
     ax.annotate("", xy=(6.5, 0.35), xytext=(3.4, 0.35), arrowprops=dict(arrowstyle="<->", color=INK, lw=1.6)); ax.text(4.95, 0.02, "λ", ha="center", fontsize=16)
     ax.text(0.3, 2.85, "C = compression   R = rarefaction", fontsize=13, color=MUTE)
     save(f, "ch16_sound.png")
+    f, ax = graph("1/l (m⁻¹)", "f (Hz)", 7, 4.6)
+    x = np.linspace(0, 1, 50); ax.plot(x, x, color=BLUE, lw=3); ax.set_xlim(0, 1.05); ax.set_ylim(0, 1.1); ax.set_xticks([]); ax.set_yticks([])
+    ax.set_title("Expected: straight line through the origin", fontsize=13, color=INK)
+    save(f, "ch16_expected.png")
 
 L1 = dict(
     title="Sound as a wave",
@@ -161,7 +165,7 @@ L4 = dict(
                                                       "Put a paper rider at the centre of the wire and the stem of a vibrating fork on a bridge",
                                                       "When the wire's frequency matches the fork, it resonates and the rider jumps off"],
              plan="How the sonometer and paper-rider method work."),
-        labfrom(16, 36, plan="Experiment 16: groups use tuning forks to find the resonant length for each frequency and plot f against 1/l."),
+        labfrom(16, 36, img="ch16_expected.png", plan="Experiment 16: groups use tuning forks to find the resonant length for each frequency and plot f against 1/l."),
         dict(k="check", t="Exam practice", m=6, qs=[("Why does the rider jump off?", "The wire resonates with an antinode at its centre"),
                                                     ("What graph shows f ∝ 1/l?", "f against 1/l: a straight line through the origin"),
                                                     ("Give one precaution.", "For example: keep the tension constant while varying length")],

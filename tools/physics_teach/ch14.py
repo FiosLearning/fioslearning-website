@@ -7,11 +7,10 @@ SPEC = ["Strand 2.1: The transfer of heat energy and temperature change"]
 
 def art():
     f, ax = graph("time (heating at a steady rate)", "temperature (°C)", 8.5, 4.8)
-    t = [0, 1, 3, 5, 6, 12, 13]; T = [-20, 0, 0, 100, 100, 100, 120]
     t = [0, 1, 3, 6, 13, 14]; T = [-20, 0, 0, 100, 100, 120]
-    ax.plot(t, T, color=BLUE, lw=3); ax.set_xticks([]); ax.set_xlim(0, 14.5); ax.set_ylim(-30, 135); ax.axhline(0, color=MUTE, lw=1)
-    ax.text(1.2, 8, "melting:\ntemperature\nconstant", fontsize=13, color=RED); ax.text(7.8, 107, "boiling: temperature constant", fontsize=13, color=RED)
-    ax.text(3.6, 40, "water\nwarms", fontsize=13, color=INK); ax.text(0.15, -27, "ice warms", fontsize=13, color=INK)
+    ax.plot(t, T, color=BLUE, lw=3); ax.set_xticks([]); ax.set_xlim(-0.6, 14.5); ax.set_ylim(-32, 135); ax.axhline(0, color=MUTE, lw=1)
+    ax.text(2.0, 5, "melting:\nconstant θ", fontsize=13, color=RED, ha="center"); ax.text(9.5, 108, "boiling: temperature constant", fontsize=13, color=RED, ha="center")
+    ax.text(5.0, 40, "water warms", fontsize=13, color=INK); ax.text(1.3, -22, "ice warms", fontsize=13, color=INK)
     save(f, "ch14_heating.png")
 
 L1 = dict(
@@ -96,7 +95,7 @@ L3 = dict(
         dict(k="formula", t="Specific latent heat (HL)", kick="Higher Level", m=5, f="Q = ml", where=[("l", "specific latent heat", "J kg⁻¹")],
              pts=["Fusion of ice: 3.3 × 10⁵ J kg⁻¹;  vaporisation of water: 2.3 × 10⁶ J kg⁻¹", "The same energy is given out in the reverse change"],
              plan="HL: specific latent heat and values for water."),
-        dict(k="example", t="Ice to steam (HL)", m=6, q="Find the heat needed to turn 0.20 kg of water at 20 °C into steam at 100 °C.",
+        dict(k="example", t="Water to steam (HL)", m=6, q="Find the heat needed to turn 0.20 kg of water at 20 °C into steam at 100 °C.",
              steps=["Heating: 0.20 × 4180 × 80 = 66 880 J", "Boiling: 0.20 × 2.3 × 10⁶ = 4.6 × 10⁵ J", "Total = 66 880 + 460 000"], ans="5.3 × 10⁵ J", plan="Combined calculation."),
         labfrom(13, 25, plan="Experiment 13: groups add dried ice to warm water in a calorimeter and use heat lost by the water and calorimeter = heat gained by the ice to find l."),
         dict(k="check", t="Practice", m=6, qs=[("Heat to melt 0.50 kg of ice at 0 °C?", "0.50 × 3.3 × 10⁵ = 1.65 × 10⁵ J"),
