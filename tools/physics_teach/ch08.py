@@ -84,19 +84,23 @@ L2 = dict(
     blocks=[
         dict(k="formula", t="Momentum", m=4, f="p = mv", where=[("p", "momentum", "kg m s⁻¹"), ("m", "mass", "kg"), ("v", "velocity", "m s⁻¹")],
              pts=["Momentum is a vector in the direction of the velocity", "A 1500 kg car at 20 m s⁻¹ has p = 30 000 kg m s⁻¹"], plan="Define momentum."),
-        dict(k="define", t="Newton's laws of motion", m=8, items=[
+        dict(k="define", t="Newton's laws of motion", m=6, items=[
             ("First law", "A body stays at rest or at constant velocity unless a net external force acts on it"),
             ("Second law", "The rate of change of a body's momentum is directly proportional to the net force and in the direction of the force"),
             ("Third law", "If body A exerts a force on body B, then B exerts an equal but opposite force on A")],
              note="Second law: F ∝ (mv − mu) ÷ t = m(v − u) ÷ t = ma, so F = ma is a special case (with k = 1).",
-             plan="State Newton's three laws; show F = ma follows from the second law."),
+             plan="State Newton's three laws."),
+        dict(k="formula", t="F = ma from the second law", m=4, f="F ∝ (mv − mu) ÷ t = m(v − u) ÷ t = ma",
+             pts=["Force ∝ rate of change of momentum", "Choosing the newton makes the constant k = 1, so F = ma",
+                  "F = ma is a special case: it applies when the mass stays constant"],
+             plan="Show that F = ma is a special case of the second law."),
         dict(k="concept", t="Action and reaction", m=4, pts=["Forces always come in pairs", "The pair act on different bodies, so they never cancel each other",
                                                              "A rocket pushes gas backwards; the gas pushes the rocket forwards"],
              plan="Third law examples: rocket, walking, recoil."),
         dict(k="image", t="Terminal velocity", img="ch08_skydiver.png", m=5, cap="When weight and air resistance are equal, the resultant force is zero and the velocity is constant.",
              plan="Explain terminal velocity with free-body diagrams of a skydiver."),
         labfrom(4, 22, plan="Experiment 4: groups change F (moving masses from trolley to pan, keeping total mass constant) and measure a; plot a against F."),
-        dict(k="check", t="Check your understanding", m=5, qs=[
+        dict(k="check", t="Check your understanding", m=3, qs=[
             ("Find the momentum of a 0.15 kg ball at 30 m s⁻¹.", "4.5 kg m s⁻¹"), ("Why do action and reaction not cancel?", "They act on different bodies"),
             ("What is the resultant force at terminal velocity?", "Zero")], plan="Quick check questions.")],
     exit=[("State Newton's first law.", "A body stays at rest or at constant velocity unless a net external force acts on it"),
@@ -163,7 +167,7 @@ L4 = dict(
                                                                                                 "Total x-momentum before = total x-momentum after; the same for y",
                                                                                                 "Solve, then combine the components with Pythagoras and tan"],
              plan="HL method for two-dimensional momentum problems."),
-        dict(k="example", t="A spacecraft (HL)", m=8, q="A 400 kg spacecraft at 1000 m s⁻¹ ejects 20 kg of gas at 2000 m s⁻¹ at right angles to its motion. Find its new velocity.",
+        dict(k="example", t="A spacecraft (HL)", note="This follows the FIOS notes (Worked Example 24). It treats the gas as having no momentum in the original direction after ejection, so all the x-momentum stays with the 380 kg craft. Students may ask about this.", m=8, q="A 400 kg spacecraft at 1000 m s⁻¹ ejects 20 kg of gas at 2000 m s⁻¹ at right angles to its motion. Find its new velocity.",
              steps=["x: 400 × 1000 = 380 v(x), so v(x) = 1053 m s⁻¹", "y: 0 = 20 × 2000 + 380 v(y), so v(y) = −105 m s⁻¹", "Speed = √(1053² + 105²) = 1058 m s⁻¹ at tan⁻¹(105 ÷ 1053) = 5.7°"],
              ans="1058 m s⁻¹ at 5.7° to the original direction, away from the ejected gas", plan="HL worked example."),
         dict(k="check", t="Exam practice", m=20, qs=[

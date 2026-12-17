@@ -1,15 +1,39 @@
 """Chapter 4: Lenses. Content follows the FIOS Chapter 4 revision notes and Experiment 15."""
 import optics as o
+from art import *
 from lab import labfrom, spec as xspec
 
 RES = ["FIOS Chapter 4 Revision Notes (PDF)", "FIOS Chapter 4 Keywords and Definitions (PDF)"]
-SPEC = ["Strand 2.3: Wave behaviour caused by the interaction of waves with their environment", "Unifying strand: Modelling in physics"]
+SPEC = ["Strand 2.3: Wave behaviour caused by the interaction of waves with their environment", "Unifying strand: Modelling in Physics"]
 
 def art():
     o.lens_diagram("ch04_beyond2f.png", 6, 2.5)
     o.lens_diagram("ch04_f2f.png", 4, 2.5)
     o.lens_diagram("ch04_insidef.png", 1.5, 2.5, 1.0)
     o.lens_diagram("ch04_diverging.png", 4, -2.5)
+    three_rays("ch04_rays_conv.png", True); three_rays("ch04_rays_div.png", False)
+
+
+def three_rays(name, conv):
+    F = 2.5
+    f, ax = blank(8, 5.2, (-6.6, 6.6), (-3.8, 3.8))
+    ax.plot([-6.6, 6.6], [0, 0], color=MUTE, lw=1.4)
+    if conv: ax.add_patch(Ellipse((0, 0), 0.45, 6.4, fc="#D6E6F5", ec=NAVY, lw=2))
+    else:
+        ax.plot([0, 0], [-3.2, 3.2], color=NAVY, lw=2.5)
+        for yy, d in ((3.2, 1), (-3.2, -1)): ax.plot([-0.3, 0, 0.3], [yy + 0.3 * d, yy, yy + 0.3 * d], color=NAVY, lw=2.5)
+    for x in (-F, F): ax.plot([x, x], [-0.12, 0.12], color=INK, lw=2); ax.text(x, -0.6, "F", ha="center", fontsize=15, color=INK)
+    c1, c2, c3 = BLUE, RED, GREEN
+    o.ray(ax, -6, -2.4, 0, 0, c1); o.ray(ax, 0, 0, 6, 2.4, c1)
+    if conv:
+        o.ray(ax, -6, 2.2, 0, 2.2, c2); o.ray(ax, 0, 2.2, 6, 2.2 - 2.2 / F * 6, c2)
+        o.ray(ax, -6, -1.4, 0, 1.0, c3); o.ray(ax, 0, 1.0, 6, 1.0, c3)
+    else:
+        o.ray(ax, -6, 1.0, 0, 1.0, c2); o.ray(ax, 0, 1.0, 6, 1.0 + 0.4 * 6, c2); ax.plot([0, -F], [1.0, 0], color=c2, ls="--", lw=1.8)
+        o.ray(ax, -6, -3.4, 0, -1.0, c3); o.ray(ax, 0, -1.0, 6, -1.0, c3); ax.plot([0, F], [-1.0, 0], color=c3, ls="--", lw=1.8)
+    for (x, y), c, t in (((-6.3, -2.4), c1, "1"), ((-6.3, 2.2 if conv else 1.0), c2, "2"), ((-6.3, -1.4 if conv else -3.4), c3, "3")):
+        ax.add_patch(Circle((x, y), 0.28, fc=c, ec="none")); ax.text(x, y, t, ha="center", va="center", color="white", fontsize=13, fontweight="bold")
+    save(f, name)
 
 L1 = dict(
     title="Converging and diverging lenses",
@@ -31,16 +55,16 @@ L1 = dict(
             ("Focus F", "Where rays parallel to the axis meet (converging) or appear to come from (diverging) after the lens"),
             ("Focal length f", "The distance from the optic centre to the focus. A lens has a focus on each side, the same distance away")],
              plan="Define optic centre, principal axis, focus and focal length."),
-        dict(k="concept", t="Three rays for a converging lens", m=8, pts=[
-            "A ray through the optic centre passes straight through",
-            "A ray parallel to the axis passes through the focus on the other side",
-            "A ray through the focus emerges parallel to the axis",
+        dict(k="concept", t="Three rays for a converging lens", m=8, img="ch04_rays_conv.png", pts=[
+            "Ray 1: A ray through the optic centre passes straight through",
+            "Ray 2: A ray parallel to the axis passes through the focus on the other side",
+            "Ray 3: A ray through the focus emerges parallel to the axis",
             "Any two of these rays are enough to find an image"],
              plan="Teach the three standard rays for a converging lens; draw each on the board."),
-        dict(k="concept", t="Three rays for a diverging lens", m=6, pts=[
-            "A ray through the optic centre passes straight through",
-            "A ray parallel to the axis is refracted as if it came from the near focus",
-            "A ray heading for the far focus emerges parallel to the axis"],
+        dict(k="concept", t="Three rays for a diverging lens", m=6, img="ch04_rays_div.png", pts=[
+            "Ray 1: A ray through the optic centre passes straight through",
+            "Ray 2: A ray parallel to the axis is refracted as if it came from the near focus",
+            "Ray 3: A ray heading for the far focus emerges parallel to the axis"],
              plan="Teach the three standard rays for a diverging lens."),
         dict(k="check", t="Check your understanding", m=20, qs=[
             ("Which lens is thicker in the middle?", "A convex (converging) lens"),

@@ -135,14 +135,21 @@ class Deck:
 
     def overview(s):
         ch = s.ch; sl = s.new("In this chapter", "Chapter overview", notes="Use this slide to show students where the chapter is going.")
-        y = 2.05
+        n = len(ch["lessons"]); gap = 0.14; h = min(1.12, (4.6 - gap * (n - 1)) / n); y = 2.05
         for i, L in enumerate(ch["lessons"]):
-            s.rect(sl, 0.6, y, 7.6, 0.78, C["card"], C["line"], MSO_SHAPE.ROUNDED_RECTANGLE, 0.12)
-            c = s.rect(sl, 0.78, y + 0.14, 0.5, 0.5, C["blue"], shape=MSO_SHAPE.OVAL)
-            s.text(sl, 0.78, y + 0.14, 0.5, 0.5, str(i + 1), 18, "#FFFFFF", True, PP_ALIGN.CENTER, MSO_ANCHOR.MIDDLE)
-            sz = best([L["title"]], 6.5, 0.7, 22, 14, True)
-            s.text(sl, 1.45, y + 0.04, 6.6, 0.7, L["title"], sz, C["ink"], True, anchor=MSO_ANCHOR.MIDDLE)
-            y += 0.9
+            s.rect(sl, 0.6, y, 7.6, h, C["card"], C["line"], MSO_SHAPE.ROUNDED_RECTANGLE, 0.12)
+            s.rect(sl, 0.78, y + h / 2 - 0.25, 0.5, 0.5, C["blue"], shape=MSO_SHAPE.OVAL)
+            s.text(sl, 0.78, y + h / 2 - 0.25, 0.5, 0.5, str(i + 1), 18, "#FFFFFF", True, PP_ALIGN.CENTER, MSO_ANCHOR.MIDDLE)
+            labs = [b["t"].split(":")[0] for b in L["blocks"] if b["k"] == "lab"]
+            sub = ", ".join(labs) if labs else L["intentions"][0]
+            if h >= 0.85:
+                sz = best([L["title"]], 6.5, h * 0.55, 22, 14, True)
+                s.text(sl, 1.45, y + 0.06, 6.6, h * 0.55, L["title"], sz, C["ink"], True, anchor=MSO_ANCHOR.BOTTOM)
+                s.text(sl, 1.45, y + 0.06 + h * 0.55, 6.6, h * 0.38, sub, best([sub], 6.5, h * 0.38, 14, 10), C["mute"])
+            else:
+                sz = best([L["title"]], 6.5, h - 0.08, 22, 13, True)
+                s.text(sl, 1.45, y + 0.04, 6.6, h - 0.08, L["title"], sz, C["ink"], True, anchor=MSO_ANCHOR.MIDDLE)
+            y += h + gap
         s.rect(sl, 8.6, 2.05, 4.1, 4.6, C["soft"], None, MSO_SHAPE.ROUNDED_RECTANGLE, 0.05)
         s.text(sl, 8.85, 2.2, 3.7, 0.4, "2025 specification links", 16, C["blue"], True)
         s.fitted(sl, 8.85, 2.65, 3.7, 3.9, ch["spec"], 16, 11, bullets=False, gap=0.5)
@@ -186,13 +193,13 @@ class Deck:
 
     def define(s, b):
         sl = s.new(b["t"], b.get("kick", "Definitions to learn"), notes=b.get("note", "Students should learn these word for word: they are asked in the exam."))
-        items = b["items"]; n = len(items); h = (4.85 - 0.15 * (n - 1)) / n; y = 2.0
+        items = b["items"]; n = len(items); h = min(1.7, (4.85 - 0.15 * (n - 1)) / n); y = 2.0
         for term, d in items:
             s.rect(sl, 0.6, y, 12.1, h, C["card"], C["line"], MSO_SHAPE.ROUNDED_RECTANGLE, 0.08)
             s.rect(sl, 0.6, y, 0.12, h, C["gold"])
             sz = best([term], 3.0, h - 0.1, 26, 13, True)
             s.text(sl, 0.9, y + 0.05, 3.0, h - 0.1, term, sz, C["blue"], True, anchor=MSO_ANCHOR.MIDDLE)
-            sz = best([d], 8.4, h - 0.12, 26, 13)
+            sz = best([d], 8.4, h - 0.12, 28, 13)
             s.text(sl, 4.1, y + 0.06, 8.4, h - 0.12, d, sz, C["ink"], anchor=MSO_ANCHOR.MIDDLE)
             y += h + 0.15
 
@@ -275,6 +282,29 @@ class Deck:
         paras.append((("Look back: ", True, C["blue"]), ("can you do everything on the learning intentions slide?", False, C["ink"])))
         s.fitted(sl, 0.6, 2.1, 12.1, 4.7, paras, 28, 16, gap=0.6)
 
+    DEFAULT = {
+        "concept": "Take the points one at a time. After the last one, ask a student to explain the idea back in their own words.",
+        "image": "Ask students what they notice in the diagram before you explain it, then talk it through using the caption.",
+        "define": "Students should learn these word for word: they are asked in the exam.",
+        "formula": "Write the formula on the board with its units. Check that students can rearrange it before moving on.",
+        "example": "Do this live on the board first, then reveal the steps.",
+        "table": "Students copy or annotate the table. Then cover one column and quiz the class on it.",
+        "lab": "Check the apparatus is set out before the lesson. Go through the aim, apparatus and safety before groups start.",
+        "task": "Circulate while students work. Take answers from two or three students before moving on.",
+        "check": "Students answer on mini-whiteboards or in their copies. Answers are on the next slide.",
+    }
+
+    def fill_notes(s, b):
+        """every slide of a block gets teacher notes: the block's plan line, timing and a default prompt"""
+        head = "About %d minutes. %s" % (b["m"], b.get("plan", "").strip())
+        for k in range(b["_slide"], b["_last"] + 1):
+            ns = s.p.slides[k - 1].notes_slide.notes_text_frame
+            cur = ns.text.strip()
+            if k == b["_slide"]:
+                ns.text = (head.strip() + "\n\n" + (cur or s.DEFAULT.get(b["k"], ""))).strip()
+            elif not cur:
+                ns.text = s.DEFAULT.get(b["k"], "")
+
     def build(s, out):
         s.title_slide(); s.overview()
         for i, L in enumerate(s.ch["lessons"]):
@@ -285,6 +315,7 @@ class Deck:
                 b["_slide"] = s.n + 1
                 getattr(s, b["k"])(b)
                 b["_last"] = s.n
+                s.fill_notes(b)
             L["_exit"] = s.n + 1
             s.end(L, s.ch["lessons"][i + 1]["title"] if i + 1 < len(s.ch["lessons"]) else None)
             L["_last"] = s.n
@@ -361,6 +392,7 @@ def plan(ch, i, L, deckname, out_docx):
         t0 += mins
     setwidths(tb, [Cm(2.3), Cm(2.6), Cm(10.6), Cm(1.9)])
     if t0 != 60: raise ValueError("Lesson %d timings add to %d, not 60" % (i + 1, t0))
+    teaching_notes(d, L)
     heading(d, "Questions and answers")
     para(d, "Starter", 11, True, C["navy"], 2)
     for k, (q, a) in enumerate(L["starter"]): para(d, [("%d. %s  " % (k + 1, q), False), ("Answer: " + a, True)], 10.5, after=2)
@@ -382,6 +414,47 @@ def plan(ch, i, L, deckname, out_docx):
     para(d, L["homework"])
     para(d, "Free to use and adapt in your classroom. FIOS Learning: fioslearning.github.io/fioslearning-website", 9, False, C["mute"], 0, True).paragraph_format.space_before = DPt(14)
     d.save(out_docx)
+
+
+def _clean(t):
+    import re
+    return re.sub(r"^\d+\.\s+", "", t)
+
+
+def teaching_notes(d, L):
+    """the key content of each teaching phase, so the plan can be taught from without the slides"""
+    heading(d, "Teaching notes: key content")
+    t0 = L.get("starter_min", 5) + 2
+    for b in L["blocks"]:
+        k = b["k"]
+        if k in ("check", "example"):
+            t0 += b["m"]; continue
+        para(d, [("%d–%d min · " % (t0, t0 + b["m"]), True), (b["t"], True)], 11, col=C["navy"], after=2)
+        if k in ("concept", "task"):
+            bullets(d, [_clean(p) for p in b["pts"]], 10.5)
+        elif k == "define":
+            for term, df in b["items"]: para(d, [(term + ": ", True), (df, False)], 10.5, after=2)
+        elif k == "formula":
+            para(d, b["f"], 11, True, after=2)
+            rows = ["%s = %s%s" % (sym, nm, (" (%s)" % u) if u else "") for sym, nm, u in b.get("where", [])]
+            bullets(d, rows + list(b.get("pts", [])), 10.5)
+        elif k == "table":
+            hd = b["head"]
+            for r in b["rows"]:
+                if not any(r): continue
+                if hd[0] == "" or len(hd) == 2:
+                    para(d, [(str(r[0]) + ": ", True), ("; ".join("%s: %s" % (h, c) if h else str(c) for h, c in zip(hd[1:], r[1:]) if c) if hd[0] == "" else str(r[1]), False)], 10.5, after=2)
+                else:
+                    para(d, "; ".join("%s: %s" % (h, c) for h, c in zip(hd, r) if c), 10.5, after=2)
+        elif k == "image":
+            para(d, b.get("cap", ""), 10.5, after=2)
+        elif k == "lab":
+            para(d, [("Aim: ", True), (b["aim"], False)], 10.5, after=2)
+            para(d, "Method:", 10.5, True, after=1)
+            for j, m in enumerate(b["method"]): para(d, "%d. %s" % (j + 1, m), 10.5, after=1)
+            if b.get("safety"): para(d, [("Safety: ", True), (b["safety"], False)], 10.5, after=2)
+        if b.get("note"): para(d, [("Teacher note: ", True), (b["note"], False)], 10, col=C["mute"], after=4, italic=True)
+        t0 += b["m"]
 
 
 def sequence(L):

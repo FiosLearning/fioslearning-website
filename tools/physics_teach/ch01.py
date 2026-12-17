@@ -49,7 +49,7 @@ def art():
 
 L1 = dict(
     title="How science works",
-    spec=["Unifying strand: Scientific knowledge", "Unifying strand: Science in society", "Unifying strand: Modelling in physics"],
+    spec=["Unifying strand: Scientific knowledge", "Unifying strand: Science in society", "Unifying strand: Modelling in Physics"],
     intentions=["Describe the steps of the scientific method", "Explain what a hypothesis and a model are",
                 "Explain why scientists need clear communication, international conventions and peer review",
                 "Tell the difference between repeatable and reproducible results", "Give benefits of science and ethical issues it raises"],
@@ -219,7 +219,7 @@ L3 = dict(
 
 L4 = dict(
     title="Scientific notation, significant figures and unit analysis",
-    spec=["Unifying strand: Unit analysis", "Unifying strand: Modelling in physics"],
+    spec=["Unifying strand: Unit analysis", "Unifying strand: Modelling in Physics"],
     intentions=["Write numbers in scientific notation", "Count significant figures and round to a given number of them",
                 "Apply the rules for rounding when adding, subtracting, multiplying and dividing",
                 "Use units to check whether an equation or answer makes sense"],
@@ -271,5 +271,5 @@ L4 = dict(
 
 CH = dict(n=1, title="The Nature of Science",
           spec=["Unifying strand: Scientific knowledge", "Unifying strand: Investigating in science", "Unifying strand: Science in society",
-                "Unifying strand: Modelling in physics", "Unifying strand: Unit analysis"],
+                "Unifying strand: Modelling in Physics", "Unifying strand: Unit analysis"],
           lessons=[L1, L2, L3, L4])

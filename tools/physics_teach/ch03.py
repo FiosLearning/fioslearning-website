@@ -1,4 +1,5 @@
 """Chapter 3: Refraction of Light. Content follows the FIOS Chapter 3 revision notes and Experiment 14."""
+from art import *
 import optics as o
 from lab import labfrom, spec as xspec
 
@@ -7,6 +8,21 @@ SPEC = ["Strand 2.3: Wave behaviour caused by the interaction of waves with thei
 
 def art():
     o.refraction("ch03_towards.png"); o.refraction("ch03_away.png", True, 30); o.tir("ch03_tir.png"); o.fibre("ch03_fibre.png")
+    prisms()
+
+
+def prisms():
+    f, axs = plt.subplots(1, 2, figsize=(9, 4.6), dpi=150); f.patch.set_alpha(0)
+    for ax in axs: ax.set_aspect("equal"); ax.axis("off")
+    ax = axs[0]; ax.set_xlim(-1.6, 4.6); ax.set_ylim(-1.8, 4.6); ax.set_title("Turned through 90°", fontsize=15, color=INK, fontweight="bold")
+    ax.add_patch(Polygon([(0, 0), (4, 0), (0, 4)], fc="#DCE9F7", ec=BLUE, lw=2))
+    o.ray(ax, -1.4, 1.5, 0, 1.5); o.ray(ax, 0, 1.5, 2.5, 1.5); o.ray(ax, 2.5, 1.5, 2.5, 0); o.ray(ax, 2.5, 0, 2.5, -1.5)
+    ax.plot([1.6, 3.4], [0.6, 2.4], color=MUTE, lw=1.2, ls="--"); ax.text(3.05, 1.75, "45°", fontsize=13, color=INK)
+    ax = axs[1]; ax.set_xlim(-0.8, 4.8); ax.set_ylim(-2.7, 2.8); ax.set_title("Turned through 180°", fontsize=15, color=INK, fontweight="bold")
+    ax.add_patch(Polygon([(0, 0), (4, 0), (2, 2)], fc="#DCE9F7", ec=BLUE, lw=2))
+    o.ray(ax, 1, -1.5, 1, 0); o.ray(ax, 1, 0, 1, 1); o.ray(ax, 1, 1, 3, 1); o.ray(ax, 3, 1, 3, 0); o.ray(ax, 3, 0, 3, -1.5)
+    ax.text(2, -2.3, "two total internal\nreflections", ha="center", fontsize=12, color=MUTE)
+    save(f, "ch03_prisms.png")
 
 L1 = dict(
     title="What is refraction?",
@@ -142,7 +158,7 @@ L4 = dict(
              ("Critical angle of glass?", "About 42° (41.8°)"), ("n = 1.33. Speed of light?", "About 2.26 × 10⁸ m s⁻¹"),
              ("Give the conditions for TIR.", "Denser to rarer; i greater than C")],
     blocks=[
-        dict(k="concept", t="Prisms", m=8, pts=[
+        dict(k="concept", t="Prisms", m=8, img="ch03_prisms.png", pts=[
             "In a 45°–90°–45° prism, a ray entering a short face hits the long face at 45°",
             "45° is greater than the critical angle of glass (about 42°), so the ray is totally internally reflected",
             "One reflection turns the ray through 90° (periscopes); two reflections turn it through 180° (binoculars)",
@@ -180,4 +196,4 @@ L4 = dict(
     misconceptions=["Saying light 'bounces off' the cladding without mentioning the critical angle."],
 )
 
-CH = dict(n=3, title="Refraction of Light", spec=SPEC + [s for s in [xspec(14)] if s] + ["Cross-cutting themes: Technology, Health"], lessons=[L1, L2, L3, L4])
+CH = dict(n=3, title="Refraction of Light", spec=SPEC + [s for s in [xspec(14)] if s] + ["Cross-cutting theme: Technology", "Cross-cutting theme: Health"], lessons=[L1, L2, L3, L4])

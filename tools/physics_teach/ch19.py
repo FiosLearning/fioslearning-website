@@ -19,7 +19,7 @@ def art():
 
 L1 = dict(
     title="Potential difference",
-    spec=[S2, "Unifying strand: Modelling in physics"],
+    spec=[S2, "Unifying strand: Modelling in Physics"],
     intentions=["Use the gravitational analogy to explain electrical potential energy", "Define potential difference as work per unit charge", "Use V = W ÷ q and W = Vq",
                 "State that work done does not depend on the path"],
     prior="Chapter 7 (work, potential and kinetic energy); Chapter 18 (charge, electric fields).",
@@ -84,4 +84,4 @@ L2 = dict(
     misconceptions=["Thinking the Earth's potential is large.", "Saying there is a field inside a charged conductor."],
 )
 
-CH = dict(n=19, title="Potential Difference", spec=[S2, "Unifying strand: Modelling in physics"], lessons=[L1, L2])
+CH = dict(n=19, title="Potential Difference", spec=[S2, "Unifying strand: Modelling in Physics"], lessons=[L1, L2])

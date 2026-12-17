@@ -4,7 +4,7 @@ from art import *
 from lab import labfrom, spec as xspec
 
 RES = ["FIOS Chapter 7 Revision Notes (PDF)", "FIOS Chapter 7 Keywords and Definitions (PDF)"]
-SPEC = ["Strand 1.2: Forces acting on a particle", "Unifying strand: Modelling in physics"]
+SPEC = ["Strand 1.2: Forces acting on a particle", "Unifying strand: Modelling in Physics"]
 
 def vec(ax, x1, y1, x2, y2, col, lab=None, off=(0, 0), ls="-", lw=3.2):
     ax.add_patch(FancyArrowPatch((x1, y1), (x2, y2), arrowstyle="-|>", mutation_scale=26, color=col, lw=lw, linestyle=ls, shrinkA=0, shrinkB=0, zorder=3))
@@ -131,7 +131,7 @@ L3 = dict(
              plan="Step-by-step method for resolving."),
         dict(k="example", t="Pulling a cart", m=6, q="A 100 N force pulls a cart at 30° above the horizontal. Find the horizontal and vertical components.",
              steps=["Horizontal: x = 100 cos 30° = 86.6 N", "Vertical: y = 100 sin 30° = 50.0 N",
-                    "If the cart weighs less than 50.0 N it lifts off the ground; 86.6 N to the left would stop it moving horizontally"],
+                    "If the cart weighs less than 50.0 N it lifts off the ground; a force of 86.6 N to the left is needed to keep it from moving horizontally"],
              ans="86.6 N horizontal; 50.0 N vertical", plan="Worked example: components of a pulling force."),
         dict(k="check", t="Practice", m=26, qs=[
             ("Resolve 20 N at 40° above the horizontal.", "x = 15.3 N, y = 12.9 N"),

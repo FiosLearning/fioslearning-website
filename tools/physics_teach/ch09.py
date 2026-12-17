@@ -4,9 +4,27 @@ from art import *
 from lab import labfrom, spec as xspec
 
 RES = ["FIOS Chapter 9 Revision Notes (PDF)", "FIOS Chapter 9 Keywords and Definitions (PDF)"]
-SPEC = ["Strand 1.2: Forces acting on a particle (density and pressure)", "Strand 1.5: Forces acting in a gravitational field"]
+SPEC = ["Strand 1.2: Forces acting on a particle", "Strand 1.5: Forces acting in a gravitational field"]
+
+def buoyancy():
+    f, ax = blank(6, 5, (0, 10), (0, 8.4))
+    ax.add_patch(Rectangle((0.4, 0.3), 9.2, 6.6, fc="#D6E9F7", ec="none")); ax.plot([0.4, 9.6], [6.9, 6.9], color=BLUE, lw=2.5)
+    ax.text(0.6, 7.1, "water surface", fontsize=12, color=BLUE)
+    ax.add_patch(Rectangle((3.5, 2.4), 3.0, 2.4, fc="#C9A66B", ec=INK, lw=2))
+    for x in (4.0, 5.0, 6.0):
+        ax.annotate("", xy=(x, 4.85), xytext=(x, 5.75), arrowprops=dict(arrowstyle="-|>", color=RED, lw=2, mutation_scale=14))
+        ax.annotate("", xy=(x, 2.35), xytext=(x, 0.75), arrowprops=dict(arrowstyle="-|>", color=RED, lw=3, mutation_scale=18))
+    for y in (3.0, 4.2):
+        ax.annotate("", xy=(3.45, y), xytext=(2.4, y), arrowprops=dict(arrowstyle="-|>", color=MUTE, lw=1.8, mutation_scale=13))
+        ax.annotate("", xy=(6.55, y), xytext=(7.6, y), arrowprops=dict(arrowstyle="-|>", color=MUTE, lw=1.8, mutation_scale=13))
+    ax.text(8.0, 5.3, "smaller push\non top", fontsize=12, color=RED); ax.text(7.2, 1.2, "bigger push\nunderneath", fontsize=12, color=RED)
+    ax.text(5.0, 3.6, "object", ha="center", va="center", fontsize=13, color=INK, fontweight="bold")
+    ax.text(5.0, 7.7, "net upward force = buoyancy force", ha="center", fontsize=14, color=GREEN, fontweight="bold")
+    save(f, "ch09_buoyancy.png")
+
 
 def art():
+    buoyancy()
     f, ax = graph("depth h (m)", "gauge pressure (Pa)", 7.5, 4.6)
     h = np.linspace(0, 0.25, 50); ax.plot(h, h * 1000 * 9.8, color=BLUE, lw=3)
     ax.set_xlim(0, 0.27); ax.set_ylim(0, 2700); ax.text(0.01, 2200, "Expected: P = hρg, a straight\nline through the origin (water)", fontsize=15, color=INK)
@@ -91,7 +109,7 @@ L3 = dict(
     starter=[("P = hρg: what is h?", "Depth"), ("Atmospheric pressure at sea level?", "About 1 × 10⁵ Pa"), ("Does pressure increase or decrease with depth?", "Increase"),
              ("2² = ? and 3² = ?", "4 and 9")],
     blocks=[
-        dict(k="concept", t="Buoyancy force (upthrust)", m=6, pts=["The overall upward force on an object in a fluid", "Caused by the greater pressure on the deeper parts of the object",
+        dict(k="concept", t="Buoyancy force (upthrust)", m=6, img="ch09_buoyancy.png", pts=["The overall upward force on an object in a fluid", "Caused by the greater pressure on the deeper parts of the object",
                                                                    "A floating ship: buoyancy force = weight, so the resultant force is zero"],
              plan="Buoyancy as a consequence of pressure increasing with depth."),
         dict(k="concept", t="Pressure in gases and the atmosphere", m=5, pts=["Gas pressure behaves like liquid pressure, but gas density is very small",

@@ -39,3 +39,8 @@ lesson plans in Word + PDF; go straight through all 31 chapters, pushing each as
 - Ch 19: E = V ÷ d is marked "extra" in the FIOS notes; it appears only as an optional point.
 - Ch 24 and Ch 31: tagged "No 2025 sub-strand heading matches … check against your scheme". Experiment 19 keeps its exps.json outcome (3.3).
 - Expected-result graphs (Ch 22, 24, 29, 30) are labelled "Expected" or "Schematic"; the curve shapes follow the FIOS notes and exps.json, not measured data.
+
+## Review of Chapters 1–10 (17 Dec 2026)
+- Builder: every slide now has teacher notes (timing + plan line + prompt); lesson plans gain a "Teaching notes: key content" section; overview cards show each lesson's experiment or first intention; definition cards capped in height. All 31 chapters rebuilt with the new builder.
+- Ch 3: prism diagram (90° and 180°). Ch 4: three-ray diagrams for converging and diverging lenses, rays numbered. Ch 5: rise/run triangle drawn in the wrong place on the slope graph (fixed). Ch 6: new Lesson 5 for Experiment 10 (simple pendulum, HL), which was listed in the spec links but not taught; v-label fix. Ch 8: new slide showing F = ma as a special case of the second law (an intention with no slide); teacher note on the spacecraft example. Ch 9: buoyancy diagram. Ch 10: stretch question no longer needs an electricity price; legend moved.
+- Spec heading wording aligned with the NCCA PDF (Modelling in Physics; Electromagnetic Energy; cross-cutting themes Technology, Health, Sustainability confirmed).

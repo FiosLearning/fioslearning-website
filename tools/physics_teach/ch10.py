@@ -10,7 +10,7 @@ def art():
     import numpy as np
     h = np.linspace(0, 5, 40); ax.plot(h, 0.5 * 9.8 * h, color=BLUE, lw=3, label="potential energy mgh")
     ax.plot(h, 24.5 - 0.5 * 9.8 * h, color=RED, lw=3, label="kinetic energy ½mv²"); ax.plot(h, 24.5 + 0 * h, color=GREEN, lw=3, ls="--", label="total")
-    ax.legend(fontsize=13, loc="center right"); ax.set_xlim(0, 5.2); ax.set_ylim(0, 27)
+    ax.legend(fontsize=13, loc="center left", bbox_to_anchor=(0.02, 0.5), framealpha=0.95); ax.set_xlim(0, 5.2); ax.set_ylim(0, 27)
     ax.set_title("0.50 kg ball dropped from 5.0 m (no air resistance)", fontsize=14, color=INK)
     save(f, "ch10_energy.png")
 
@@ -106,7 +106,7 @@ L3 = dict(
     homework="FIOS Chapter 10 Chapter Test.",
     resources=RES + ["Stopwatch, metre stick and stairs for a student power activity (optional)", "FIOS Chapter 10 Examination Questions (PDF)", "FIOS Chapter 10 Chapter Test (PDF)"],
     support="Give a power formula triangle.",
-    stretch="Compare the running cost of a 60 W filament bulb and a 9 W LED bulb used for 1000 hours.",
+    stretch="Compare the energy used by a 60 W filament bulb and a 9 W LED bulb in 1000 hours (2.16 × 10⁸ J and 3.24 × 10⁷ J).",
     misconceptions=["Mixing up work (J), power (W) and energy (J).", "Efficiency above 100%."],
 )
 

@@ -2,7 +2,7 @@
 import optics as o
 
 RES = ["FIOS Chapter 2 Revision Notes (PDF)", "FIOS Chapter 2 Keywords and Definitions (PDF)"]
-SPEC = ["Strand 2.3: Wave behaviour caused by the interaction of waves with their environment", "Strand 2.4: Electromagnetic energy"]
+SPEC = ["Strand 2.3: Wave behaviour caused by the interaction of waves with their environment", "Strand 2.4: Electromagnetic Energy"]
 
 def art():
     o.reflection_law("ch02_law.png"); o.plane_mirror_image("ch02_image.png"); o.diffuse_regular("ch02_diffuse.png")

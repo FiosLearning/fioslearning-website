@@ -20,7 +20,7 @@ def art():
     for ax, (t, x, y) in zip(axs, shapes):
         ax.plot(x, y, color=BLUE, lw=3); ax.set_xlim(0, 6.3); ax.set_ylim(0, 6); ax.set_xticks([]); ax.set_yticks([])
         ax.spines["top"].set_visible(False); ax.spines["right"].set_visible(False)
-        ax.set_xlabel("t", fontsize=15); ax.set_ylabel("v", fontsize=15); ax.set_title(t, fontsize=15, color=INK, fontweight="bold")
+        ax.set_xlabel("t", fontsize=15); ax.set_ylabel("v", fontsize=15, rotation=0, labelpad=10); ax.set_title(t, fontsize=15, color=INK, fontweight="bold")
     save(f, "ch06_vt_shapes.png")
 
 L1 = dict(
@@ -32,8 +32,7 @@ L1 = dict(
     starter=[("Define velocity.", "Rate of change of displacement with respect to time"), ("Unit of velocity?", "m s⁻¹"),
              ("What does the slope of a displacement–time graph give?", "Velocity"), ("Is velocity a scalar or vector?", "Vector")],
     blocks=[
-        dict(k="concept", t="What is acceleration?", m=6, pts=["An object accelerates if its velocity changes in any way:",
-                                                               "speeding up, slowing down, or changing direction",
+        dict(k="concept", t="What is acceleration?", m=6, pts=["An object accelerates if its velocity changes in any way: speeding up, slowing down, or changing direction",
                                                                "A car going round a bend at a steady speed is accelerating, because its direction changes"],
              plan="Introduce acceleration as any change in velocity."),
         dict(k="formula", t="Acceleration", m=5, f="a = (v − u) ÷ t",
@@ -158,14 +157,44 @@ L4 = dict(
             ("A stone falls from rest for 3 s. How fast is it going?", "9.8 × 3 = 29.4 m s⁻¹"),
             ("How far does it fall in that time?", "½ × 9.8 × 9 = 44.1 m"),
             ("Why do we plot s against t² in Experiment 9?", "s = ½gt² is a straight line through the origin; the slope is g ÷ 2")],
-             plan="Free-fall calculations. Mention Experiment 10 (simple pendulum) as a second method for g.")],
+             plan="Free-fall calculations.")],
     exit=[("Value of g near the Earth's surface?", "About 9.8 m s⁻²"), ("Ball thrown up: velocity at the top?", "Zero"),
           ("Slope of the s against t² graph is 4.9 m s⁻². Find g.", "9.8 m s⁻²")],
-    homework="FIOS Chapter 6 Chapter Test. Write up Experiment 9.",
-    resources=RES + ["Free-fall apparatus with timer (or two light gates), steel ball, metre stick", "FIOS Experiment lab: Experiments 9 and 10", "FIOS Chapter 6 Chapter Test (PDF)"],
+    homework="Write up Experiment 9.",
+    resources=RES + ["Free-fall apparatus with timer (or two light gates), steel ball, metre stick", "FIOS Experiment lab: Experiment 9"],
     support="Give the free-fall data table with t² column added.",
     stretch="Explain why the trapdoor method gives a slightly wrong time if the electromagnet releases the ball late.",
     misconceptions=["Saying heavier objects fall faster.", "Ignoring the sign of g when upwards is positive."],
 )
 
-CH = dict(n=6, title="Acceleration", spec=SPEC + [s for s in [xspec(2), xspec(9), xspec(10)] if s], lessons=[L1, L2, L3, L4])
+L5 = dict(
+    title="HL: measuring g with a simple pendulum",
+    level="Higher Level",
+    spec=["Strand 1.5: Forces acting in a gravitational field"] + [s for s in [xspec(10)] if s],
+    intentions=["Describe a simple pendulum and define its period", "Use T = 2π√(l ÷ g) to find g", "Carry out Experiment 10 to measure g with a simple pendulum",
+                "Find g from the slope of a graph of T² against l"],
+    prior="Lesson 4 (g and Experiment 9).",
+    starter=[("Value of g?", "About 9.8 m s⁻²"), ("In Experiment 9, what graph gives g?", "s against t²; g = 2 × slope"), ("√(1.00 ÷ 9.8) = ?", "0.32"), ("2.0² = ?", "4.0")],
+    blocks=[
+        dict(k="concept", t="The simple pendulum", m=6, pts=["A small heavy bob on a light string, swinging through a small angle (no more than about 10°)",
+                                                            "The period T is the time for one complete oscillation", "The period depends on the length l, not on the mass of the bob",
+                                                            "Time 20 oscillations and divide by 20 to reduce the timing error"],
+             note="Swing a pendulum at the front: change the mass, then the length, and ask students what changes the period.", plan="Introduce the simple pendulum with a demonstration."),
+        dict(k="formula", t="Period of a simple pendulum", m=5, f="T = 2π√(l ÷ g)", where=[("T", "period", "s"), ("l", "length to the centre of the bob", "m"), ("g", "acceleration due to gravity", "m s⁻²")],
+             pts=["Squaring: T² = (4π² ÷ g) l, so a graph of T² against l is a straight line through the origin", "Slope = 4π² ÷ g, so g = 4π² ÷ slope"], plan="T = 2π√(l ÷ g) and the T² against l graph."),
+        dict(k="example", t="g from one length", m=5, q="A pendulum of length 1.00 m makes 20 oscillations in 40.0 s. Find g.",
+             steps=["T = 40.0 ÷ 20 = 2.00 s", "g = 4π²l ÷ T² = 4π² × 1.00 ÷ 2.00²"], ans="9.87 m s⁻²", plan="Worked example."),
+        labfrom(10, 26, plan="Experiment 10: groups time 20 oscillations for six lengths from 1.00 m to 0.30 m and plot T² against l."),
+        dict(k="check", t="Exam practice", m=6, qs=[("The slope of T² against l is 4.0 s² m⁻¹. Find g.", "4π² ÷ 4.0 = 9.87 m s⁻²"),
+                                                    ("Why time 20 oscillations rather than one?", "To reduce the percentage error from reaction time"),
+                                                    ("Where is l measured to?", "The centre of the bob")],
+             plan="Exam-style questions; then FIOS Chapter 6 Chapter Test.")],
+    exit=[("Write the formula for the period.", "T = 2π√(l ÷ g)"), ("What graph do you plot in Experiment 10?", "T² against l"), ("How is g found from the slope?", "g = 4π² ÷ slope")],
+    homework="Write up Experiment 10 and complete the FIOS Chapter 6 Chapter Test. Optional: the FIOS Chapter 6 simulation, Pendulum Lab (PhET).",
+    resources=RES + ["Pendulum bob, string, split cork, retort stand, stopwatch, metre stick", "FIOS Experiment lab: Experiment 10", "FIOS Chapter 6 Simulation: Pendulum Lab (PDF)", "FIOS Chapter 6 Chapter Test (PDF)"],
+    support="Give a results table with columns for l, time for 20, T and T².",
+    stretch="Predict the period of a 1.00 m pendulum on the Moon (g = 1.7 m s⁻²) and explain the change (about 4.8 s).",
+    misconceptions=["Measuring l to the top or bottom of the bob.", "Timing one oscillation only.", "Using large angles."],
+)
+
+CH = dict(n=6, title="Acceleration", spec=SPEC + [s for s in [xspec(2), xspec(9), xspec(10)] if s], lessons=[L1, L2, L3, L4, L5])

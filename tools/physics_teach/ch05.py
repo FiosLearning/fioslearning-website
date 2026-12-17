@@ -8,10 +8,10 @@ SPEC = ["Strand 1.1: Particle motion in a straight line"]
 def art():
     f, ax = graph("time (s)", "displacement (m)", 8, 4.8)
     t = [0, 1, 2, 3, 4, 5, 6, 7]; s = [0, 3, 6, 9, 12, 15, 18, 21]
-    ax.plot(t, s, "o-", color=BLUE, lw=3, ms=8); ax.set_xlim(0, 7.5); ax.set_ylim(0, 23)
-    ax.annotate("", xy=(6, 18), xytext=(2, 18), arrowprops=dict(arrowstyle="-", color=RED, lw=2, ls="--"))
+    ax.plot(t, s, "o-", color=BLUE, lw=3, ms=8); ax.set_xlim(0, 8.4); ax.set_ylim(0, 23)
+    ax.annotate("", xy=(6, 6), xytext=(2, 6), arrowprops=dict(arrowstyle="-", color=RED, lw=2, ls="--"))
     ax.annotate("", xy=(6, 18), xytext=(6, 6), arrowprops=dict(arrowstyle="-", color=RED, lw=2, ls="--"))
-    ax.text(4, 19.2, "run = 4 s", ha="center", color=RED, fontsize=15); ax.text(6.15, 11.5, "rise = 12 m", color=RED, fontsize=15)
+    ax.text(4, 4.0, "run = 4 s", ha="center", color=RED, fontsize=15); ax.text(6.15, 11.5, "rise = 12 m", color=RED, fontsize=15)
     ax.text(0.3, 20, "slope = 12 ÷ 4 = 3 m s⁻¹", fontsize=16, color=INK, fontweight="bold")
     save(f, "ch05_st_line.png")
     # the A-G journey from the notes
@@ -19,7 +19,7 @@ def art():
     T = [0, 5, 9, 12, 17, 23, 26]; S = [3, 3, 6, 6, -4, 0, 0]; lab = ["A", "B", "C", "D", "F", "G", ""]
     ax.plot(T, S, "-", color=BLUE, lw=3); ax.axhline(0, color=INK, lw=1.4)
     for x, y, l in zip(T, S, lab):
-        ax.plot(x, y, "o", color=NAVY, ms=7); ax.text(x, y + (0.7 if y >= 0 else -1.3), l, ha="center", fontsize=15, color=NAVY, fontweight="bold")
+        ax.plot(x, y, "o", color=NAVY, ms=7); ax.text(x + (0.6 if x == 0 else 0), y + (0.7 if y >= 0 else -1.3), l, ha="center", fontsize=15, color=NAVY, fontweight="bold")
     ax.set_xlim(0, 27); ax.set_ylim(-6, 8.5)
     save(f, "ch05_journey.png")
     # curved graph and tangent
