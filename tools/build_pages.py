@@ -267,7 +267,9 @@ def footer_links(sub, label):
            '<style>.chx{margin:14px 0 0;font-size:.92rem}.chx summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;align-items:center}.chx p{display:flex;flex-wrap:wrap;gap:4px 14px;margin:6px 0 0}.chx a{color:inherit}</style><!--/chapter-pages-->') % (label, " ".join(items))
     f = os.path.join(ROOT, sub, "index.html"); s = open(f).read()
     s = re.sub(r"<!--chapter-pages-->.*?<!--/chapter-pages-->", "", s, flags=re.S)
-    i = s.rfind("</footer>")
+    # Physics and Ag Science mark the spot, because their scripts also contain "</footer>" (printable sheets)
+    slot = "<!--chapter-pages-slot-->"
+    i = s.index(slot) if slot in s else s.rfind("</footer>")
     s = s[:i] + blk + s[i:]
     open(f, "w").write(s)
 
