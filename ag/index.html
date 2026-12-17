@@ -2996,7 +2996,7 @@ study=function(){
 
 /* ===================== NEWS CASE STUDIES ===================== */
 var CASES=null/* loaded from cases.json when needed (same data that used to be embedded here) */;
-function loadC(cb,quiet){if(CASES)return cb();fetch('cases.json').then(function(r){return r.json()}).then(function(j){CASES=j;cb()}).catch(function(){if(!quiet)app.innerHTML='<p>The case studies could not be loaded. Please refresh the page.</p>'})}
+function loadC(cb,quiet){if(CASES)return cb();fetch('cases.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(j){CASES=j;cb()}).catch(function(){if(!quiet)app.innerHTML='<p>The case studies could not be loaded. Please refresh the page.</p>'})}
 function caseCh(x){return x.c.concat(x.also)}
 function caseTile(x,k,done){return '<a class="tile" style="--c:'+k+'" href="#case-'+x.id+'"><span class="e">📰</span><span><b>'+esc(x.title)+(done[x.id]!=null?' ✓':'')+'</b><small>'+esc(x.src.split(' (')[0])+' · '+esc(x.date.split(' (')[0])+'</small></span></a>'}
 function casesPage(){
@@ -3058,7 +3058,7 @@ var _studyC=study;
 study=function(){
   _studyC();
   var g=app.querySelector('.grid');if(!g)return;
-  g.insertAdjacentHTML('afterbegin','<a class="card" style="--c:#2F5D2A" href="#cases"><span class="em">📰</span><span class="n">In the news</span><span class="t">Case studies</span><span class="m">'+(CASES?CASES.length:31)+' real Irish farming stories with exam questions</span></a>');
+  g.insertAdjacentHTML('afterbegin','<a class="card" style="--c:#2F5D2A" href="#cases"><span class="em">📰</span><span class="n">In the news</span><span class="t">Case studies</span><span class="m">'+(CASES?CASES.length:250)+' real Irish farming stories with exam questions</span></a>');
 };
 var _routeC=route;
 route=function(){
