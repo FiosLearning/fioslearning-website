@@ -56,6 +56,10 @@ tr.star td{background:#fff4d1}
 .q{margin:0 0 6px;break-inside:avoid}
 .q .o{display:flex;flex-wrap:wrap;gap:2px 16px;margin:2px 0 0 16px;font-size:9.5pt}
 .small{font-size:8.5pt;color:#5c6a5f}
+.big{font-size:12pt;line-height:1.5}
+.starter{font-style:italic;color:#4a574d;margin:5px 0 0}
+.write td{height:8mm}
+.tw{margin:0 0 6px}
 """
 # Static (not variable) font files, so Chromium embeds real fonts rather than bulky Type 3 outlines.
 FD = "file://" + os.path.join(HERE, "fonts") + "/"
