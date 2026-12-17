@@ -12,6 +12,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://fioslearning.github.io/fioslearning-website/"
 META = json.load(open(os.path.join(ROOT, "files-meta.json")))
 SEARCH = json.load(open(os.path.join(ROOT, "search.json")))
+# JC Science by Theme units and the JC chapters each one covers (built by tools/build_jct_index.py)
+_JT = os.path.join(ROOT, "jc-themes", "lessons.json")
+JT_UNITS = json.load(open(_JT))["units"] if os.path.exists(_JT) else []
 TODAY = datetime.date.today().isoformat()
 E = lambda s: html.escape(str(s), quote=True)
 
@@ -212,6 +215,10 @@ def jc():
         if c.get("lo"):
             body += section("What you should be able to do", '<ul>' + "".join("<li>%s</li>" % E(x) for x in c["lo"]) + "</ul>")
         body += section("Resources for this chapter", res_table(groups, "jc"), "resources")
+        units = [u for u in JT_UNITS if n in u.get("chapters", [])]
+        if units:
+            body += section("Teaching this by theme", '<p>This chapter is taught in JC Science by Theme, the three-year teaching programme with ready-to-teach lesson cards:</p><ul>%s</ul>' % "".join(
+                '<li><a href="%sjc-themes/%s/">Unit %d: %s</a></li>' % (up, u["dir"], u["n"], E(u["t"])) for u in units), "by-theme")
         body += kw_html([(k[0], k[1]) for k in c.get("kw", [])])
         nav = []
         if i > 0: p = chs[i - 1]; nav.append('<a href="../%s-%s/">‹ %s</a>' % (pad(p["n"]), slug(p["t"]), E(p["t"])))

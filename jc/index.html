@@ -292,7 +292,7 @@ footer ul{list-style:none;margin:0;padding:0}footer li{margin:6px 0}
 footer p{margin:0 0 8px;font-size:.94rem}
 footer .soon{display:inline-block;font-size:.75rem;font-weight:700;padding:2px 8px;border-radius:99px;background:var(--gold);color:var(--gold-ink);margin-left:6px;vertical-align:middle}
 footer .base{border-top:1px solid rgba(255,255,255,.1);padding:14px 20px 26px;text-align:center;font-size:.86rem;color:#a9bba1}
-</style>
+.bytheme{margin:4px 0 14px;padding:10px 14px;border-radius:12px;background:var(--surface,#fff);border:1px solid var(--line,#e3dfd2);font-size:.95rem}.bytheme a{color:var(--accent,#1f6b3a);font-weight:700}@media print{.bytheme{display:none}}</style>
 <link rel="stylesheet" href="game.css">
 <style id="fios-resnav-css">
 /* FIOS "Find a resource" navigation (teacher-first). Added Dec 2026. Uses existing files only. */
@@ -467,6 +467,15 @@ function card(c,dn){
 }
 
 /* ---------- chapter ---------- */
+/* teachers: which JC Science by Theme units teach this chapter (from ../jc-themes/lessons.json) */
+var JTU=null;
+function byTheme(n){
+  var el=document.getElementById("bytheme");if(!el)return;
+  (JTU?Promise.resolve(JTU):fetch("../jc-themes/lessons.json").then(function(r){return r.json()}).then(function(d){return JTU=d.units})).then(function(U){
+    var u=U.filter(function(x){return (x.chapters||[]).indexOf(n)>=0});if(!u.length||!document.getElementById("bytheme"))return;
+    el.innerHTML='<span aria-hidden="true">🗂️</span> Teaching by theme? This chapter is in JC Science by Theme: '+u.map(function(x){return '<a href="../jc-themes/'+x.dir+'/">Unit '+x.n+': '+esc(x.t)+'</a>'}).join(" · ")+'.';el.hidden=false;
+  }).catch(function(){});
+}
 function chapter(n){
   var c=CH[n];if(!c)return home();
   hero.style.display="none";setNav("home");document.title=c.t+" · Junior Cycle Science";scrollTo(0,0);
@@ -482,6 +491,7 @@ function chapter(n){
   J.push('<a href="#games">🎮 Games</a>');
   h+='<nav class="jump" aria-label="Jump to a resource in this chapter">'+J.join("")+'</nav>';
   h+='<div class="act"><button class="btn o'+(dn?' on':'')+'" id="dn" type="button">'+(dn?'✓ Chapter finished':'☐ Mark chapter as done')+'</button></div>';
+  h+='<p class="bytheme" id="bytheme" hidden></p>';setTimeout(function(){byTheme(n)},0);
   if(c.lo.length){h+='<div class="sec-t"><h2>By the end of this chapter I can…</h2></div><div class="outc"><ul class="cl">'+c.lo.map(function(x){return "<li>"+esc(x)+"</li>"}).join("")+"</ul></div>"}
   var i=0;
   /* learn */
