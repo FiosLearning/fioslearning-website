@@ -71,7 +71,7 @@ button{font-family:inherit}
 <style>/* a11y contrast Dec 2026 */html[data-th=light] .card .n{color:color-mix(in srgb,var(--c) 78%,#000)}@media not all and (prefers-color-scheme:dark){html:not([data-th=dark]) .card .n{color:color-mix(in srgb,var(--c) 78%,#000)}}.bro small,.fw small{font-size:.8rem}</style>
 <style id="fios-site-footer">/* FIOS site footer, same layout as JC Science, TY and JC by Theme (Dec 2026) */.sitefoot{background:var(--head);color:#cfdcc8;margin-top:24px}.sitefoot .fw{max-width:1040px;margin:0 auto;padding:36px 20px 28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}.sitefoot h4{font-family:var(--font-d,Sora,system-ui,sans-serif);color:#fff;font-size:.95rem;margin:0 0 10px}.sitefoot a{color:#e6f0df;text-decoration:none}.sitefoot a:hover{text-decoration:underline}.sitefoot ul{list-style:none;margin:0;padding:0}.sitefoot li{margin:6px 0}.sitefoot p{margin:0 0 8px;font-size:.94rem}.sitefoot .base{border-top:1px solid rgba(255,255,255,.1);padding:14px 20px 26px;text-align:center;font-size:.86rem;color:#a9bba1}.sitefoot .fx{max-width:1040px;margin:0 auto;padding:0 20px 24px}.sitefoot .fx:empty{display:none}.sitefoot .top-l{display:inline-block;margin-top:6px;font-weight:700}@media print{.sitefoot{display:none!important}}</style>
 <style id="fios-compact-chapters">/* phones: chapter cards as compact rows, so the full chapter list is shorter (Dec 2026) */@media (max-width:600px){.grid>a.card[href^="#ch"]{display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:12px;row-gap:1px;padding:10px 14px;align-items:center}.grid>a.card[href^="#ch"] .em{grid-row:1/4;font-size:1.6rem;margin:0;text-align:center}.grid>a.card[href^="#ch"] .t{font-size:1rem}.grid>a.card[href^="#ch"] .m{font-size:.82rem}.grid:has(>a.card[href^="#ch"]){gap:8px}}</style>
-</head>
+<style>.hltag{display:inline-block;font-size:.72em;font-weight:800;letter-spacing:.04em;padding:1px 6px;border-radius:6px;background:#5B3E96;color:#fff;vertical-align:2px}</style></head>
 <body>
 <script>(function(){function go(){var m=/^#pdf-(\d{3})$/.exec(location.hash);if(m)location.replace('f/'+m[1]+'.pdf')}go();window.addEventListener('hashchange',go)})();</script>
 <style>
@@ -2989,20 +2989,20 @@ function sheetPage(arg){
 
 /* ---------- physics in the news: case studies ---------- */
 var CASES=null;
-function loadC(cb){if(CASES)return cb();fetch('cases.json').then(function(r){return r.json()}).then(function(j){CASES=j;cb()}).catch(function(){app.innerHTML=crumb2('Physics in the news')+'<p>The case studies could not be loaded. Please refresh the page.</p>'})}
+function loadC(cb){if(CASES)return cb();fetch('cases.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(j){CASES=j;cb()}).catch(function(){app.innerHTML=crumb2('Physics in the news')+'<p>The case studies could not be loaded. Please refresh the page.</p>'})}
 function cdone(){var o=LS.get('lcp_case',{});return o&&typeof o==='object'?o:{}}
 function casesPage(){
   hero.style.display='none';nav('study');
   loadC(function(){
     var done=cdone(),nd=CASES.filter(function(c){return done[c.id]}).length;
-    var h=crumb2('Physics in the news')+'<div class="ban" style="--c:#0b6e6e"><span class="em">📰</span><div><h2>Physics in the news</h2><p>Real stories from 2025 and 2026, each linked to the chapters they connect to. Read the story, look at the data, then answer the questions and check them against the marking scheme. '+nd+' of '+CASES.length+' done.</p></div></div>';
+    var h=crumb2('Physics in the news')+'<div class="ban" style="--c:#0b6e6e"><span class="em">📰</span><div><h2>Physics in the news</h2><p>Real stories, from the latest news to famous moments in physics, each linked to the chapters they connect to. Irish stories come first where there is a good one. Read the story, look at the data, then answer the questions and check them against the marking scheme. '+nd+' of '+CASES.length+' done.</p></div></div>';
     h+='<div class="labbox"><div class="axsel"><label>Chapter <select id="cfl"><option value="0">All chapters</option>'+D.chapters.map(function(c){return '<option value="'+c.n+'">'+c.n+'. '+esc(ttl(c))+'</option>'}).join('')+'</select></label></div><p class="hint" id="cc" style="margin:6px 0 0"></p></div><div class="grid" id="cl" style="margin-top:14px"></div>';
     h+='<p class="hint" style="margin-top:14px">Summaries are written in our own words from the source named on each story, and figures are as that source reported them. The questions are original practice questions made for this site. They are not official examination questions.</p>';
     app.innerHTML=h;
     function draw(){
       var n=+document.getElementById('cfl').value,l=CASES.filter(function(c){return !n||c.c.indexOf(n)>-1||c.also.indexOf(n)>-1});
       document.getElementById('cc').textContent=l.length+' stor'+(l.length===1?'y':'ies')+(n?' for chapter '+n:'');
-      document.getElementById('cl').innerHTML=l.map(function(c){var d=done[c.id],mx=c.qs.reduce(function(a,q){return a+q.m},0);
+      document.getElementById('cl').innerHTML=l.map(function(c){var d=done[c.id],mx=c.qs.filter(function(q){return lv()==='hl'||!q.hl}).reduce(function(a,q){return a+q.m},0);
         return '<a class="card" style="--c:'+col(c.c[0])+'" href="#case-'+c.id+'"><span class="em">'+(d?'✅':EMO[c.c[0]])+'</span><span class="n">Chapter '+c.c.join(', ')+'</span><span class="t">'+esc(c.title)+'</span><span class="m">'+esc(c.src.split(' (')[0].split(',')[0])+' · '+(d?'your score '+d.s+'/'+d.m:mx+' marks')+'</span></a>'}).join('');
     }
     document.getElementById('cfl').onchange=draw;draw();
@@ -3013,21 +3013,21 @@ function casePage(id){
   loadC(function(){
     var k=-1;CASES.forEach(function(c,i){if(c.id===id)k=i});
     if(k<0){casesPage();return}
-    var c=CASES[k],done=cdone(),mx=c.qs.reduce(function(a,q){return a+q.m},0),cl=col(c.c[0]);
+    var c=CASES[k],done=cdone(),QS=c.qs.filter(function(q){return lv()==='hl'||!q.hl}),nh=c.qs.length-QS.length,mx=QS.reduce(function(a,q){return a+q.m},0),cl=col(c.c[0]);
     var h='<div class="crumb"><a href="#study">Study</a><span>/</span><a href="#cases">Physics in the news</a><span>/</span><span>'+esc(c.title.length>38?c.title.slice(0,36)+'…':c.title)+'</span></div>';
     h+='<div class="ban" style="--c:'+cl+'"><span class="em">'+EMO[c.c[0]]+'</span><div><h2>'+esc(c.title)+'</h2><p>'+esc(c.src)+' · '+esc(c.date)+'</p><div class="chips">'+c.c.map(function(x){return '<span>Chapter '+x+'</span>'}).join('')+c.also.map(function(x){return '<span style="opacity:.8">Also ch '+x+'</span>'}).join('')+'</div></div></div>';
     h+='<h3>The story</h3>'+c.summary.map(function(p){return '<p>'+esc(p)+'</p>'}).join('');
     h+='<p class="noprint"><a class="qbtn alt" style="display:inline-block;text-decoration:none" href="'+esc(c.url)+'" target="_blank" rel="noopener">Read the original story ↗</a> <button class="qbtn alt" id="cp" type="button">Copy link</button></p><p class="hint" id="cpm" style="word-break:break-all;display:none"></p>';
     h+='<h3>Key data</h3><table class="tb">'+c.facts.map(function(f){return '<tr><td><b>'+esc(f[0])+'</b></td><td>'+esc(f[1])+'</td></tr>'}).join('')+'</table>';
-    h+='<h3>Questions <small style="font-weight:600">('+mx+' marks)</small></h3><p class="hint">Answer on paper or type here, then open the marking scheme and give yourself marks.</p>';
-    c.qs.forEach(function(q,i){
-      h+='<div class="labbox cq" data-i="'+i+'"><p style="margin:0 0 8px"><b>'+esc(q.q)+'</b> <span class="hint">['+q.m+' mark'+(q.m>1?'s':'')+']</span></p><textarea class="ta" rows="3" aria-label="Your answer to question '+(i+1)+'"></textarea><div style="margin-top:8px"><button class="qbtn alt cm" type="button" aria-expanded="false">Show marking scheme</button> <label class="cb" style="display:inline-flex"><span>My mark&nbsp;</span><select class="cs" aria-label="My mark for question '+(i+1)+'">';
+    h+='<h3>Questions <small style="font-weight:600">('+mx+' marks)</small></h3>'+lvBar()+'<p class="hint">Answer on paper or type here, then open the marking scheme and give yourself marks.'+(nh?' '+nh+' Higher Level question'+(nh>1?'s are':' is')+' hidden at Ordinary Level.':'')+'</p>';
+    QS.forEach(function(q,i){
+      h+='<div class="labbox cq" data-i="'+i+'"><p style="margin:0 0 8px">'+(q.hl?'<span class="hltag" title="Higher Level">HL</span> ':'')+'<b>'+esc(q.q)+'</b> <span class="hint">['+q.m+' mark'+(q.m>1?'s':'')+']</span></p><textarea class="ta" rows="3" aria-label="Your answer to question '+(i+1)+'"></textarea><div style="margin-top:8px"><button class="qbtn alt cm" type="button" aria-expanded="false">Show marking scheme</button> <label class="cb" style="display:inline-flex"><span>My mark&nbsp;</span><select class="cs" aria-label="My mark for question '+(i+1)+'">';
       for(var m=0;m<=q.m;m++)h+='<option value="'+m+'">'+m+'</option>';
       h+='</select><span>&nbsp;/ '+q.m+'</span></label></div><div class="ms" hidden><b>Marking scheme</b><ul style="margin:6px 0 0 18px;padding:0">'+q.ms.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul></div></div>';
     });
     h+='<div class="labbox"><p style="margin:0 0 8px"><b>Total: <span id="ct">0</span> / '+mx+'</b>'+(done[c.id]?' <span class="hint">· saved score '+done[c.id].s+'/'+done[c.id].m+'</span>':'')+'</p><button class="qbtn" id="csv" type="button">Save my score</button> <span class="hint" id="csm"></span></div>';
     h+='<p class="noprint" style="margin-top:14px">'+(k>0?'<a class="qbtn alt" style="display:inline-block;text-decoration:none" href="#case-'+CASES[k-1].id+'">← Previous</a>':'')+(k<CASES.length-1?'<a class="qbtn alt" style="display:inline-block;text-decoration:none" href="#case-'+CASES[k+1].id+'">Next →</a>':'')+'<a class="qbtn alt" style="display:inline-block;text-decoration:none" href="#cases">All stories</a></p>';
-    app.innerHTML=h;
+    app.innerHTML=h;lvWire();
     function tot(){var t=0;[].forEach.call(app.querySelectorAll('.cs'),function(s){t+=+s.value});document.getElementById('ct').textContent=t;return t}
     [].forEach.call(app.querySelectorAll('.cq'),function(b){
       var bt=b.querySelector('.cm'),ms=b.querySelector('.ms');
