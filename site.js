@@ -3,6 +3,7 @@
    2. Descriptive browser-tab titles on Physics and Ag Science chapter views.
    3. A simple "Report a problem" form that opens the visitor's email, with no account needed.
    4. A subject switcher on the "← Subjects" button in every subject's top bar.
+   5. A "Back to top" button on phones once the page has been scrolled a long way.
    The reporting address is stored scrambled below and is never displayed on the page. Empty FB hides the button. */
 (function(){
 var FB = "686c316e72726f777872437c68716875696d77"; /* reporting address, scrambled so it is not readable in the code or shown on the page */
@@ -107,5 +108,17 @@ function switcher(){
   window.addEventListener("resize",function(){shut()});window.addEventListener("scroll",function(){if(!m.hidden)place()},{passive:true});
 }
 
-ready(function(){skip();titles();feedback();switcher()});
+/* 5. back to top (phones and small tablets, where the Report a problem button is hidden) */
+function totop(){
+  var st=document.createElement("style");
+  st.textContent=".totop{position:fixed;right:14px;bottom:14px;z-index:60;width:48px;height:48px;border-radius:50%;border:1px solid rgba(127,127,127,.45);background:#fff;color:#173a24;font:700 1.3rem/1 system-ui,sans-serif;box-shadow:0 6px 18px rgba(0,0,0,.25);cursor:pointer;display:none}"+
+  "@media(max-width:899px){.totop.on{display:block}}@media print{.totop{display:none!important}}";
+  document.head.appendChild(st);
+  var t=document.createElement("button");t.type="button";t.className="totop";t.setAttribute("aria-label","Back to top");t.textContent="↑";
+  t.onclick=function(){window.scrollTo({top:0,behavior:"smooth"})};document.body.appendChild(t);
+  function chk(){t.classList.toggle("on",window.scrollY>window.innerHeight*2)}
+  window.addEventListener("scroll",chk,{passive:true});chk();
+}
+
+ready(function(){skip();titles();feedback();switcher();totop()});
 })();
