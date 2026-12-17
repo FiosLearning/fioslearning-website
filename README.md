@@ -13,6 +13,25 @@
 - `search.json` and `search-j.json`: the landing page's search index (Leaving Cert subjects, and Junior Cycle Science)
 - `brand/`: the FIOS Learning logo files (mark, flat mark for small sizes, lockups for light and dark backgrounds)
 
+## Colours
+
+Every subject shares one base, so the site feels like one product:
+
+- Top bar and footer: dark green `#173a24`. Page background: cream `#f7f5ee`. Text: navy `#14263f`.
+- Subject label in the top bar and main buttons: gold `#ffd166`.
+
+Each subject then has one accent colour, used for its badges in the Resource Finder, the kicker and buttons on its chapter or module pages, and its artwork:
+
+| Subject | Accent |
+| --- | --- |
+| Junior Cycle Science | green `#23724a` |
+| JC Science by Theme | indigo `#2b3f8c` |
+| Leaving Cert Physics | blue `#1d4e89` |
+| Leaving Cert Ag Science | olive `#4f7d1f` |
+| TY Science | purple `#6a3fa0` |
+
+Chapter strand colours (for example Physics' "Modern physics" in red) are only for telling chapters apart inside a subject.
+
 ## Publishing with GitHub Pages
 
 In the repo on GitHub, go to **Settings → Pages**, set the source to **Deploy from a branch**, pick the `main` branch and the `/ (root)` folder, and save. After a minute or two the site appears at `https://<your-username>.github.io/<repo-name>/`.

@@ -251,7 +251,7 @@ def ty():
         body += section("Lessons (%d one-hour lessons)" % len(L["lessons"]), h, "lessons")
         desc = "Free Transition Year Science module, %s: %d one-hour lessons with PowerPoint slides, lesson plans, worksheets and activities, plus a teacher guide and answer key." % (m["title"], len(L["lessons"]))
         URLS.append(page(folder, "%s – TY Science module | FIOS Learning" % m["title"], desc, m["title"], "Transition Year Science module",
-                         [("Home", ""), ("TY Science", "ty/"), (m["title"], folder + "/")], body, m.get("colour", "#6a3fa0"), up))
+                         [("Home", ""), ("TY Science", "ty/"), (m["title"], folder + "/")], body, "#6a3fa0", up))  # TY Science accent, the same on every module page
 
 lc("physics"); lc("ag"); jc(); ty()
 
