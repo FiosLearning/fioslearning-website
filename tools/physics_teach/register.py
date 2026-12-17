@@ -30,6 +30,7 @@ def run(nums):
         print("registered chapter", n, len(new), "files")
     json.dump(M, open(mp, "w"), ensure_ascii=False, separators=(",", ":"))
     json.dump(FM, open(fm_p, "w"), separators=(",", ":"))
+    subprocess.run([sys.executable, os.path.join(ROOT, "tools", "physics_teach", "search_sync.py")], check=True, cwd=ROOT)
     subprocess.run([sys.executable, os.path.join(ROOT, "tools", "build_pages.py")], check=True, cwd=ROOT)
 
 if __name__ == "__main__":
