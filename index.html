@@ -112,7 +112,7 @@ a{color:inherit}button{font:inherit;color:inherit}
 <header class="wrap hero">
   <div class="kicker"><a class="logo" href="./" aria-label="FIOS Learning home"><svg viewBox="0 0 64 64" width="46" height="46" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#16324F"/><path d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/><path d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/><path d="M15 33.5h26" stroke="#4FC3C3" stroke-width="5.5" stroke-linecap="round"/><circle cx="48" cy="33.5" r="3.8" fill="#FFD166"/></svg><span class="wm"><b>fios</b> learning</span></a><span class="tagl">Grow what you know</span></div>
   <div class="hero-main">
-  <h1>What are you revising today?<span>Search Ag Science, Physics and JC Science, or pick a subject below.</span></h1>
+  <h1>What are you revising today?<span>Search every FIOS subject, or pick one below.</span></h1>
   <div class="stats" id="stats"><div><b>100</b>chapters</div><div><b>2,241</b>resources</div><div><b>1,982</b>key words</div><div><b>112</b>lesson cards</div><div><b>4</b>subjects</div></div>
   <div class="tops">
     <div class="count" id="count" aria-live="polite"><b id="days">–</b><span><strong>days to the Leaving Cert</strong><small id="cnote">Written exams expected to start Wed 9 June 2027 (date not yet confirmed by the SEC)</small></span></div>
@@ -152,7 +152,7 @@ a{color:inherit}button{font:inherit;color:inherit}
   <form class="search" id="sf" role="search">
     <div class="sbox">
       <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-      <input id="q" type="search" placeholder="Try: osmosis, lenses, barley, density…" aria-label="Search Ag Science, Physics and Junior Cycle Science" autocomplete="off">
+      <input id="q" type="search" placeholder="Try: osmosis, lenses, barley, density…" aria-label="Search every FIOS Learning subject" autocomplete="off">
       <button type="button" id="lucky" title="Open a random topic">Surprise me</button>
     </div>
     <div class="filt" role="group" aria-label="Subject filter">
@@ -160,6 +160,8 @@ a{color:inherit}button{font:inherit;color:inherit}
       <button type="button" class="chip" data-s="a" aria-pressed="false">🌾 Ag Science (LC)</button>
       <button type="button" class="chip" data-s="p" aria-pressed="false">⚛️ Physics (LC)</button>
       <button type="button" class="chip" data-s="j" aria-pressed="false">🔬 Junior Cycle Science</button>
+      <button type="button" class="chip" data-s="h" aria-pressed="false">🗂️ JC Science by Theme</button>
+      <button type="button" class="chip" data-s="t" aria-pressed="false">🚀 TY Science</button>
       <span class="hint" style="margin-left:10px">Popular:</span>
       <button type="button" class="chip try">soil</button>
       <button type="button" class="chip try">energy</button>
@@ -454,7 +456,7 @@ a{color:inherit}button{font:inherit;color:inherit}
     <div class="acard">
       <h3><span aria-hidden="true">📚</span> What’s inside</h3>
       <p>Every chapter has <b>revision notes, worksheets, key words and a quiz</b>. On top of that there are games, experiments, practice papers, revision planners and, for Physics, chapter posters and a formulae sheet.</p>
-      <p>Search Ag Science, Physics and Junior Cycle Science at once from the box at the top of this page.</p>
+      <p>Search every subject at once from the box at the top of this page, or use the <a href="find/" style="color:var(--gold)">Resource Finder</a> to filter by year group, subject and resource type.</p>
     </div>
     <div class="acard">
       <h3><span aria-hidden="true">🌱</span> The name and the logo</h3>
@@ -475,51 +477,56 @@ a{color:inherit}button{font:inherit;color:inherit}
 
 <script>
 {
-const URL={a:'ag/',p:'physics/',j:'jc/'};
-const NAME={a:'Ag Science',p:'Physics',j:'Junior Cycle Science'},KIND=['Chapter','Topic','Resource','Key word'];
+const URL={a:'ag/',p:'physics/',j:'jc/',h:'jc-themes/',t:'ty/'};
+const NAME={a:'Ag Science',p:'Physics',j:'Junior Cycle Science',h:'JC Science by Theme',t:'TY Science'},KIND=['Chapter','Topic','Resource','Key word'];
+const ICON={a:'🌾',p:'⚛️',j:'🔬',h:'🗂️',t:'🚀'},GROUPS=['a','p','j','h','t'];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pad=n=>String(n).padStart(2,'0');
 const link=(s,n)=>URL[s]+(n?'#ch'+pad(n):'#course');
 const $=id=>document.getElementById(id);
 const q=$('q'),res=$('res');
-let D=null,CH={a:{},p:{},j:{}},subj='';
+let D=null,CH={a:{},p:{},j:{},h:{},t:{}},subj='';
 
 /* stars */
 const st=$('stars');let sv='';for(let i=0;i<90;i++){const x=(i*397)%1600,y=(i*211)%560,r=((i*7)%3)*.5+.6;sv+=`<circle class="${i%3?'':'tw'}" cx="${x}" cy="${y}" r="${r}" opacity="${.3+((i*13)%7)/10}" style="animation-delay:-${i%5}s"/>`}st.innerHTML=sv;
 
-const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+/* lower case, no accents, no apostrophes ("Ohm's" matches "ohms"), other punctuation becomes a space */
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/['’]/g,'').replace(/[^a-z0-9\s]+/g,' ');
+/* a plain word ending, so "worksheets" finds "worksheet" and "forces" finds "force" */
+const stem=x=>x.length>4?x.replace(/(ing|es|s)$/,''):x;
 const hl=(t,w)=>{let h=esc(t);for(const x of w){if(x.length<2)continue;h=h.replace(new RegExp('('+x.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','ig'),'<mark>$1</mark>')}return h};
 
 function search(raw){
   const w=norm(raw).split(/\s+/).filter(Boolean);
   if(!w.length){res.classList.remove('on');res.innerHTML='';return}
   if(!D){res.classList.add('on');res.innerHTML='<div class="none">Loading the index…</div>';return}
-  const out={a:[],p:[],j:[]};
+  const out={a:[],p:[],j:[],h:[],t:[]};
   for(const r of D.r){
     if(subj&&r[0]!==subj)continue;
     const t=norm(r[2]),d=norm(r[3]);let sc=0,ok=true;
-    for(const x of w){if(t.includes(x))sc+=t.startsWith(x)||t.includes(' '+x)?6:4;else if(d.includes(x))sc+=1;else{ok=false;break}}
+    for(const x0 of w){const x=t.includes(x0)||d.includes(x0)?x0:stem(x0);if(t.includes(x))sc+=t.startsWith(x)||t.includes(' '+x)?6:4;else if(d.includes(x))sc+=1;else{ok=false;break}}
     if(!ok)continue;
     if(t===w.join(' '))sc+=10;
     sc+=[5,3,0,2][r[1]];
     out[r[0]].push([sc,r]);
   }
-  const total=out.a.length+out.p.length+out.j.length;
+  const total=GROUPS.reduce((n,s)=>n+out[s].length,0);
   const col=s=>{
     if(subj&&subj!==s)return '';
+    if(!subj&&!out[s].length&&(total||s==='h'||s==='t'))return '';
     const L=out[s].sort((x,y)=>y[0]-x[0]),show=L.slice(0,7);
-    let h=`<div class="col ${s}"><h3>${({a:'🌾',p:'⚛️',j:'🔬'})[s]} ${NAME[s]}<small>${L.length} match${L.length===1?'':'es'}</small></h3>`;
+    let h=`<div class="col ${s}"><h3>${ICON[s]} ${NAME[s]}<small>${L.length} match${L.length===1?'':'es'}</small></h3>`;
     if(!show.length)h+=`<div class="none">Nothing in ${NAME[s]} for that.</div>`;
     for(const [,r] of show){
-      const n=r[4],ct=n?`Ch ${n} · ${CH[s][n]||''}`:'Whole course';
-      const d=r[1]===3?r[3]:(r[1]===0?`Chapter ${n}`:ct+(r[3]?' · '+r[3]:''));
+      const n=r[4],ct=s==='h'?`Unit ${n} · ${CH[s][n]||''}`:s==='t'?`Module · ${CH[s][n]||''}`:n?`Ch ${n} · ${CH[s][n]||''}`:'Whole course';
+      const d=r[1]===3?r[3]:(r[1]===0?(s==='h'?`Unit ${n}`:s==='t'?'TY module':`Chapter ${n}`):ct+(r[3]?' · '+r[3]:''));
       const pdf=r[1]===2&&r[5];
-      h+=`<a class="hit" data-s="${s}" href="${pdf?URL[s]+'#pdf-'+r[5]:link(s,n)}"><span class="k">${pdf?'📄 PDF':KIND[r[1]]}</span><span class="t">${hl(r[2],w)}</span><span class="d">${r[1]===3?esc(ct)+' — ':''}${hl(d,w)}</span></a>`;
+      h+=`<a class="hit" data-s="${s}" href="${r[6]||(pdf?URL[s]+'#pdf-'+r[5]:link(s,n))}"><span class="k">${r[7]||(pdf?'📄 PDF':KIND[r[1]])}</span><span class="t">${hl(r[2],w)}</span><span class="d">${r[1]===3?esc(ct)+' — ':''}${hl(d,w)}</span></a>`;
     }
-    if(L.length>7)h+=`<a class="more" href="${URL[s]}">Search all ${L.length} in ${NAME[s]} →</a>`;
+    if(L.length>7)h+=`<a class="more" href="${s==='h'||s==='t'?'find/?s='+(s==='h'?'jt':'ty')+'&q='+encodeURIComponent(raw.trim()):URL[s]}">Search all ${L.length} in ${NAME[s]} →</a>`;
     return h+'</div>';
   };
-  res.innerHTML=`<div class="rhead"><span><b>${total}</b> result${total===1?'':'s'} for “${esc(raw.trim())}”</span><span>PDFs open straight away; other results open their chapter</span></div><div class="cols"${subj?' style="grid-template-columns:minmax(0,1fr)"':''}>${col('a')}${col('p')}${col('j')}</div>`;
+  res.innerHTML=`<div class="rhead"><span><b>${total}</b> result${total===1?'':'s'} for “${esc(raw.trim())}”</span><span>PDFs open straight away; other results open their chapter or lesson. <a href="find/?q=${encodeURIComponent(raw.trim())}" style="color:var(--gold)">Filter these in the Resource Finder →</a></span></div><div class="cols"${subj?' style="grid-template-columns:minmax(0,1fr)"':''}>${GROUPS.map(col).join('')}</div>`;
   res.classList.add('on');
 }
 
@@ -534,7 +541,7 @@ try{const s=localStorage.getItem('hub-subj');if(s!==null){const b=document.query
 
 $('lucky').addEventListener('click',()=>{
   if(!D)return;
-  const pool=D.r.filter(r=>r[1]===1&&(!subj||r[0]===subj)),r=pool[Math.floor(Math.random()*pool.length)];
+  let pool=D.r.filter(r=>r[1]===1&&(!subj||r[0]===subj));if(!pool.length)pool=D.r.filter(r=>r[1]===1);const r=pool[Math.floor(Math.random()*pool.length)];
   q.value=r[2];search(r[2]);
 });
 
@@ -587,6 +594,21 @@ const GC='';
   }).catch(()=>{});
 })();
 
+/* JC Science by Theme and TY Science come from their own lesson lists, in the same row format as search.json:
+   [subject, kind, title, description, unit or module number, pdf key, link, label] */
+function loadExtra(){
+  const J=u=>fetch(u).then(r=>r.ok?r.json():Promise.reject(u));
+  const jt=J('jc-themes/lessons.json').then(d=>{for(const u of d.units){
+    CH.h[u.n]=u.t;D.r.push(['h',0,u.t,'',u.n,'','jc-themes/'+u.dir+'/','Unit']);
+    for(const l of u.lessons){const pl=l.files.find(f=>f.k==='Lesson plan');
+      D.r.push(['h',1,'Lesson '+l.n+': '+l.t,l.li+' '+l.kw,u.n,'','jc-themes/'+u.dir+'/#lesson-'+l.n,'Lesson card']);
+      if(pl)D.r.push(['h',2,'Lesson plan: '+l.t,'Lesson '+l.n+' · '+pl.f,u.n,'',pl.p,'📄 PDF']);}}});
+  const ty=J('ty/modules.json').then(M=>Promise.all(M.modules.filter(m=>m.status==='ready'&&m.folder).map((m,i)=>{
+    CH.t[i+1]=m.title;D.r.push(['t',0,m.title,m.blurb||'',i+1,'','ty/'+m.folder+'/','Module']);
+    return J('ty/'+m.folder+'/lessons.json').then(L=>{for(const l of L.lessons)
+      D.r.push(['t',1,'Lesson '+l.n+': '+l.title,(l.aim||'')+' '+(l.activity||''),i+1,'','ty/'+m.folder+'/','Lesson'])}).catch(()=>{});})));
+  return Promise.all([jt,ty].map(p=>p.catch(e=>console.error(e))));
+}
 /* JC Science by Theme is not in the search index, so its totals are added here.
    files = PDFs and PowerPoints in jc-themes/files/ and jc-themes/slides/; update if units or lessons change. */
 const JT={files:408,lessons:112};
@@ -598,6 +620,7 @@ Promise.all([fetch('search.json').then(r=>r.json()),fetch('search-j.json').then(
   const kw=d.r.filter(r=>r[1]===3).length,rs=d.r.filter(r=>r[1]===2).length+JT.files+TY.files;
   $('stats').innerHTML=`<div><b>${d.ch.a.length+d.ch.p.length+d.ch.j.length}</b>chapters</div><div><b>${rs.toLocaleString()}</b>resources</div><div><b>${kw.toLocaleString()}</b>key words</div><div><b>${JT.lessons}</b>lesson cards</div><div><b>4</b>subjects</div>`;
   wotd();if(q.value)search(q.value);
+  loadExtra().then(()=>{if(q.value)search(q.value)});
 }).catch(()=>{$('stats').insertAdjacentHTML('beforeend','<div>Search is unavailable right now.</div>')});
 }
 </script>
