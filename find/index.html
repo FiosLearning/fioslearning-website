@@ -95,6 +95,7 @@ select{font:inherit;padding:8px 10px;border-radius:10px;border:1px solid var(--l
 (function(){
 var SUB={
   jc:{n:"JC Science",y:"jc",c:"#2e8b57",e:"🔬",home:"../jc/"},
+  jt:{n:"JC Science by Theme",y:"jc",c:"#2b3f8c",e:"🗂️",home:"../jc-themes/"},
   ph:{n:"LC Physics",y:"lc",c:"#1d4e89",e:"⚛️",home:"../physics/"},
   ag:{n:"LC Ag Science",y:"lc",c:"#4f7d1f",e:"🌾",home:"../ag/"},
   ty:{n:"TY Science",y:"ty",c:"#6a3fa0",e:"🚀",home:"../ty/"}
@@ -186,6 +187,22 @@ function loadTY(){
     }));
   });
 }
+/* JC Science by Theme: lesson cards and their files, listed in jc-themes/lessons.json (built by tools/build_jct_index.py) */
+function loadJT(){
+  return J("../jc-themes/lessons.json").then(function(D){
+    var KIND={"Lesson plan":"plan","Student sheet":"ws","Lesson slides":"ppt"};
+    CHS.jt=D.units.map(function(u){return [u.n,u.t]});
+    D.units.forEach(function(u){
+      var dir="../jc-themes/"+u.dir+"/";
+      if(u.slides)add({s:"jt",t:"ppt",title:"Unit "+u.n+" slides: "+u.t,url:"../"+u.slides,fmt:"PowerPoint (.pptx)",ch:u.n,ctl:"Unit "+u.n+": "+u.t,extra:"",sec:dir});
+      u.lessons.forEach(function(l){
+        var b={s:"jt",ch:u.n,ctl:"Unit "+u.n+": "+u.t+" · Lesson "+l.n,extra:l.li+" "+l.kw,sec:dir+"#lesson-"+l.n};
+        add(Object.assign({t:"plan",title:"Lesson "+l.n+" card: "+l.t,url:dir+"#lesson-"+l.n,fmt:"Lesson card: success criteria, lesson flow, equipment and safety"},b));
+        l.files.forEach(function(f){var t=KIND[f.k];if(t)add(Object.assign({t:t,title:"Lesson "+l.n+" "+f.k.toLowerCase()+": "+l.t,url:"../"+f.p,fmt:f.f},b))});
+      });
+    });
+  });
+}
 /* ---------- state ---------- */
 var S={q:"",y:"",s:"",t:"",c:""},LIM=40,shown=LIM;
 function readURL(){var p=new URLSearchParams(location.search);["q","y","s","t","c"].forEach(function(k){S[k]=p.get(k)||""})}
@@ -205,14 +222,14 @@ function render(){
   var present={};base.forEach(function(o){present[o.t]=1});
   chips("f-t",Object.keys(TYP).filter(function(k){return present[k]}).map(function(k){return [k,TYP[k][1]+" "+TYP[k][0]]}),"t");
   var fc=document.getElementById("f-c"),sel=document.getElementById("chs");
-  if(S.s&&CHS[S.s]){fc.hidden=false;var lab=S.s==="ty"?"module":"chapter";sel.innerHTML='<option value="">All '+lab+'s</option>'+CHS[S.s].map(function(c){return '<option value="'+c[0]+'"'+(String(c[0])===S.c?" selected":"")+'>'+(S.s==="ty"?"":c[0]+". ")+esc(c[1])+'</option>'}).join("");fc.querySelector("label").textContent=S.s==="ty"?"Module":"Chapter"}else{fc.hidden=true;S.c=""}
+  if(S.s&&CHS[S.s]){fc.hidden=false;var lab=S.s==="ty"?"module":S.s==="jt"?"unit":"chapter";sel.innerHTML='<option value="">All '+lab+'s</option>'+CHS[S.s].map(function(c){return '<option value="'+c[0]+'"'+(String(c[0])===S.c?" selected":"")+'>'+(S.s==="ty"?"":c[0]+". ")+esc(c[1])+'</option>'}).join("");fc.querySelector("label").textContent=S.s==="ty"?"Module":S.s==="jt"?"Unit":"Chapter"}else{fc.hidden=true;S.c=""}
   var toks=S.q.toLowerCase().split(/[\s,]+/).filter(function(w){return w.length>1});
   var L=base.filter(function(o){return (!S.t||o.t===S.t)&&(!S.c||o.ch===+S.c||(o.chs&&o.chs.indexOf(+S.c)>=0))&&match(o,toks)});
   if(toks.length){L.forEach(function(o,i){var n=0;toks.forEach(function(w){if(o.prim.indexOf(w)>=0)n+=2;else if(o.prim.indexOf(stem(w))>=0)n++});o.sc=n*100000-i});L.sort(function(a,b){return b.sc-a.sc})}
   document.getElementById("cnt").textContent=L.length?L.length+" resource"+(L.length===1?"":"s")+" found":"";
   var h="";
   L.slice(0,shown).forEach(function(o){var sb=SUB[o.s],ty=TYP[o.t];
-    h+='<article class="it" style="--c:'+sb.c+'"><span class="e" aria-hidden="true">'+ty[1]+'</span><div><h3>'+esc(o.title)+'</h3><p><span class="bd">'+esc(sb.n)+'</span><span class="bd">'+esc(ty[0])+'</span>'+esc(o.ctl||"")+' · '+esc(fm(o))+'</p></div><div class="op"><a class="go" href="'+esc(o.url)+'">Open</a>'+(o.sec?'<a class="sec" href="'+esc(o.sec)+'">'+(o.s==="ty"?"Lesson page":"Chapter page")+'</a>':"")+'</div></article>'});
+    h+='<article class="it" style="--c:'+sb.c+'"><span class="e" aria-hidden="true">'+ty[1]+'</span><div><h3>'+esc(o.title)+'</h3><p><span class="bd">'+esc(sb.n)+'</span><span class="bd">'+esc(ty[0])+'</span>'+esc(o.ctl||"")+' · '+esc(fm(o))+'</p></div><div class="op"><a class="go" href="'+esc(o.url)+'">Open</a>'+(o.sec?'<a class="sec" href="'+esc(o.sec)+'">'+(o.s==="ty"?"Lesson page":o.s==="jt"?"Unit page":"Chapter page")+'</a>':"")+'</div></article>'});
   if(!L.length)h='<div class="empty"><b>No resources match.</b> Try fewer words, a different spelling, or clear a filter.</div>';
   document.getElementById("res").innerHTML=h;
   document.getElementById("more").hidden=L.length<=shown;
@@ -225,7 +242,7 @@ document.getElementById("clr").onclick=function(){S={q:"",y:"",s:"",t:"",c:""};q
 readURL();qi.value=S.q;
 var KW={};
 function loadKW(u){return J(u).then(function(d){var m={a:"ag",p:"ph",j:"jc"};d.r.forEach(function(r){var s=m[r[0]];if(!s||!r[4]||r[1]!==3)return;KW[s]=KW[s]||{};KW[s][r[4]]=(KW[s][r[4]]||"")+" "+String(r[2]).toLowerCase()})})}
-Promise.all([J("../files-meta.json").then(function(m){FM=m}),loadJC(),loadLC("ph","../physics/",PH_SEC,PH_BANDS),loadLC("ag","../ag/",AG_SEC,AG_BANDS),loadTY(),loadKW("../search.json"),loadKW("../search-j.json")].map(function(p){return p.catch(function(e){console.error(e)})})).then(function(){
+Promise.all([J("../files-meta.json").then(function(m){FM=m}),loadJC(),loadLC("ph","../physics/",PH_SEC,PH_BANDS),loadLC("ag","../ag/",AG_SEC,AG_BANDS),loadTY(),loadJT(),loadKW("../search.json"),loadKW("../search-j.json")].map(function(p){return p.catch(function(e){console.error(e)})})).then(function(){
   /* add each chapter's key-word list to its resources, so topic words (e.g. osmosis) find the right chapter */
   R.forEach(function(o){o.prim=o.hay;var k=KW[o.s]&&o.ch&&KW[o.s][o.ch];if(k)o.hay+=" "+k});
   var ord={jc:0,ph:1,ag:2,ty:3},to=Object.keys(TYP);
