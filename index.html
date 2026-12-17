@@ -219,7 +219,7 @@ a{color:inherit}button{font:inherit;color:inherit}
     <div class="rt">
       <h2><span aria-hidden="true">🧑‍🏫</span> Teachers: classroom resources</h2>
       <p>Go straight to experiments, worksheets, tests, PowerPoints and more, with no student features in the way.</p>
-      <div class="rt-go"><a class="rt-main" href="find/">🔎 Resource Finder</a><a href="ty/">📊 TY lessons &amp; PowerPoints</a></div>
+      <div class="rt-go"><a class="rt-main" href="find/">🔎 Resource Finder</a><a href="ty/">📊 TY lessons &amp; PowerPoints</a><a href="jc-themes/">🗂️ JC Science by Theme</a></div>
       <div class="rt-row"><b>🧪 Experiments</b><a href="jc/#res-exp">JC Science</a><a href="physics/#res-exp">LC Physics</a><a href="ag/#res-exp">LC Ag Science</a></div>
       <div class="rt-row"><b>📝 Worksheets</b><a href="jc/#res-ws">JC Science</a><a href="physics/#res-ws">LC Physics</a><a href="ag/#res-ws">LC Ag Science</a></div>
       <div class="rt-row"><b>✅ Tests</b><a href="jc/#res-quiz">JC Science</a><a href="physics/#res-tests">LC Physics</a><a href="ag/#res-tests">LC Ag Science</a></div>
@@ -247,6 +247,8 @@ a{color:inherit}button{font:inherit;color:inherit}
 .jc{background:#17304f}.jc .go{background:#ff8a65;color:#2a1208}
 .ty{background:#173a24}.ty .go{background:#ffd166;color:#173a24}
 .door.ty:hover{transform:translateY(-6px) rotate(.4deg)}
+.jt{background:#1d3557;grid-column:1/-1;min-height:clamp(280px,38vh,380px)}.jt .go{background:#ffd166;color:#1d3557}
+.door.jt:hover{transform:translateY(-6px)}
 </style>
 <main class="wrap doors" id="subjects">
   <a class="door ag" href="ag/" aria-label="Open Agricultural Science resources">
@@ -355,6 +357,26 @@ a{color:inherit}button{font:inherit;color:inherit}
       <p>Ten-week mini modules for Transition Year: CSI, brain games, space, escape rooms, extreme weather and more.</p>
       <ul><li>Transition Year</li><li>10 modules</li><li>1-hour lessons</li><li>Slides and lesson plans</li></ul>
       <span class="go">Open TY Science <span aria-hidden="true">→</span></span>
+    </div>
+  </a>
+  <a class="door jt" href="jc-themes/" aria-label="Open Junior Cycle Science by Theme, the teacher planning site">
+    <svg class="scene" viewBox="0 0 1200 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <radialGradient id="jtv" cx=".75" cy=".3" r="1.1"><stop offset="0" stop-color="#2b4f7f"/><stop offset=".6" stop-color="#1d3557"/><stop offset="1" stop-color="#122239"/></radialGradient>
+        <pattern id="jtgrid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".06"/></pattern>
+      </defs>
+      <rect width="1200" height="400" fill="url(#jtv)"/><rect width="1200" height="400" fill="url(#jtgrid)"/>
+      <g transform="translate(930 190)">
+        <circle r="120" fill="none" stroke="#ffffff" stroke-opacity=".25" stroke-width="2" stroke-dasharray="4 8"/>
+        <g stroke="#fff" stroke-width="2"><circle cx="0" cy="-120" r="17" fill="#2b3f8c"/><circle cx="60" cy="-104" r="17" fill="#9c4a1a"/><circle cx="104" cy="-60" r="17" fill="#2e6b30"/><circle cx="120" cy="0" r="17" fill="#1d3557"/><circle cx="104" cy="60" r="17" fill="#8a5a00"/><circle cx="60" cy="104" r="17" fill="#7a2e3a"/><circle cx="0" cy="120" r="17" fill="#9b2f4b"/><circle cx="-60" cy="104" r="17" fill="#1f6f5c"/><circle cx="-104" cy="60" r="17" fill="#4a3c8c"/><circle cx="-120" cy="0" r="17" fill="#0f5e8a"/><circle cx="-104" cy="-60" r="17" fill="#6b3f7a"/><circle cx="-60" cy="-104" r="17" fill="#3d6b1f"/></g>
+        <circle r="52" fill="#ffd166"/>
+      </g>
+    </svg>
+    <div class="txt">
+      <h2>Junior Cycle Science by Theme</h2>
+      <p>For teachers: a three-year programme in twelve themed units, with 112 lesson cards, practicals, equipment lists and slides.</p>
+      <ul><li>Teachers</li><li>12 units</li><li>112 lesson cards</li><li>Outcome map</li><li>Slides</li></ul>
+      <span class="go">Open JC Science by Theme <span aria-hidden="true">→</span></span>
     </div>
   </a>
 </main>

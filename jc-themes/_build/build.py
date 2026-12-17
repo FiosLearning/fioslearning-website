@@ -13,8 +13,6 @@ Writes jc-themes/index.html, one page per unit, the planning pages and cleaned c
 
 The site is public, so the build deliberately leaves out:
   - the Unit Assessments and Mark Schemes document (not read at all)
-  - each lesson card's "Expected results / model answer" row, and the matching EXPECTED ANSWER
-    paragraphs in the slides' speaker notes
   - the school's name, its 2026-27 calendar dates, trial logs, sign-off boxes and the
     department's internal review appendices
 """
@@ -92,10 +90,7 @@ def clean(s):
     """Remove internal references that do not belong on a public page."""
     s = re.sub(r"\s*\((?:see )?Audit §[^)]*\)", "", s)
     s = re.sub(r"\s*\(see Unit Assessments with Mark Schemes\)", "", s)
-    s = s.replace("check against the expected answer above", "check against the success criteria")
-    s = s.replace("check against the expected result above", "check against the success criteria")
-    s = s.replace("swap and mark with the expected answer", "swap and peer-mark against the success criteria")
-    s = s.replace("Swap and mark with the expected answer", "Swap and peer-mark against the success criteria")
+    s = s.replace("expected answer above", "expected answer on the card").replace("expected result above", "expected result on the card")
     s = s.replace("Also needed (added in this scheme):", "Also needed:")
     s = s.replace("Bailieborough Community School", "").replace("(BCS)", "")
     return s.strip()
@@ -386,6 +381,8 @@ def lesson_card(u, l, colour):
     h += "<h4>Lesson flow</h4>" + flow_html(c.get("Lesson flow", ""))
     if c.get("Teacher note"):
         h += "<h4>Teacher note: the science and common misconceptions</h4><p>%s</p>" % para(c["Teacher note"])
+    if c.get("Expected results / model answer"):
+        h += '<div class="p2" style="margin-top:12px"><h4>Expected results and model answer</h4><p>%s</p></div>' % para(c["Expected results / model answer"])
     if c.get("Period 2 plan"):
         h += '<div class="p2"><h4>Period 2 plan: consolidate and extend</h4>' + flow_html(c["Period 2 plan"].replace("Retrieval quiz (", "Retrieval quiz: (")) + "</div>"
     h += '</div><div>'
@@ -416,9 +413,7 @@ def clean_slides(n):
             continue
         tf = s.notes_slide.notes_text_frame
         txt = tf.text
-        new = re.sub(r"EXPECTED ANSWER:.*?(?=\n\n|$)", "", txt, flags=re.S)
-        new = new.replace("teacher notes, expected answers and preparation", "teacher notes and preparation")
-        new = re.sub(r"\n{3,}", "\n\n", new).strip()
+        new = clean(txt)
         if new != txt:
             tf.text = new
     for s in p.slides:  # slide text that points at the expected answers or the private assessment document
@@ -473,9 +468,9 @@ def build_index(units, master):
     b += "</section>"
 
     b += '<section class="sec wrap" id="how"><h2>How the programme works</h2><p class="lead">Each unit is planned at two 58-minute periods a week. A numbered lesson is a teaching sequence rather than a single fixed period, and every teaching week contains at least one ★ active learning task.</p><div class="g4">'
-    for ic, t, p in [("🗂️", "Lesson cards", "Learning intention, outcomes, three “I can” success criteria, key words, pacing, preparation, equipment, a timed lesson flow, teacher notes, safety, evidence of learning, support, stretch and homework."),
+    for ic, t, p in [("🗂️", "Lesson cards", "Learning intention, outcomes, three “I can” success criteria, key words, pacing, preparation, equipment, a timed lesson flow, teacher notes, expected answers, safety, evidence of learning, support, stretch and homework."),
                      ("★", "Active every week", "Every lesson is built around something students do: a practical, a model, fieldwork, a card sort, a debate or a data task. Desk-based tasks were given an active format."),
-                     ("📊", "Slides for every unit", "An editable PowerPoint for each unit, with a title, success-criteria, starter, active-learning and plenary slide for every lesson. Speaker notes hold the preparation and teacher notes."),
+                     ("📊", "Slides for every unit", "An editable PowerPoint for each unit, with a title, success-criteria, starter, active-learning and plenary slide for every lesson. Speaker notes hold the preparation, teacher notes and expected answers."),
                      ("🧭", "Outcomes that spiral", "The 46 learning outcomes are introduced, developed and revisited across the three years. The outcome map shows exactly which units teach each one.")]:
         b += '<div class="card"><div class="e" aria-hidden="true">%s</div><h3>%s</h3><p>%s</p></div>' % (ic, t, p)
     b += "</div>"
@@ -538,7 +533,7 @@ def build_unit(units, i, master_links, slides):
     if slides:
         _, ns, sz = slides
         b += '<a class="file" href="../slides/unit-%02d-slides.pptx" download><span class="fi" aria-hidden="true">📊</span><span><b>Unit %d slides</b><span>PowerPoint · %d slides · %d KB</span></span></a>' % (n, n, ns, round(sz / 1024))
-    b += '</div><p style="margin:10px 0 0;font-size:.9rem;color:var(--muted)">Editable .pptx. Opens in PowerPoint, Google Slides or Keynote. Speaker notes hold the preparation and teacher notes for each lesson.</p></div>'
+    b += '</div><p style="margin:10px 0 0;font-size:.9rem;color:var(--muted)">Editable .pptx. Opens in PowerPoint, Google Slides or Keynote. Speaker notes hold the preparation, teacher notes and expected answers for each lesson.</p></div>'
     b += '<div class="card"><h3>Learning outcomes in this unit</h3><div class="chips">%s</div><p style="margin:10px 0 0;font-size:.9rem"><a href="../outcomes/">See the full outcome map →</a></p></div>' % "".join(chip(o, "../outcomes/#" + o) for o in u["outcomes"])
     b += '<div class="card"><h3>Matching FIOS chapters</h3><p style="margin:0 0 8px;font-size:.92rem;color:var(--muted)">Revision notes, key words and Bronze, Silver and Gold worksheets for students.</p><ul>%s</ul></div>' % "".join('<li><a href="../../jc/chapters/%s/">%s</a></li>' % (s, e(chapter_title(s))) for s in chapters)
     lk = master_links.get("U%d" % n)
@@ -660,7 +655,7 @@ def build_teaching(scheme_sections):
     b += '<nav class="toc"><a href="#cards">Lesson cards</a><a href="#approach">Approach</a><a href="#inclusion">Inclusion</a><a href="#assessment">Assessment</a><a href="#nos">Nature of Science</a><a href="#cba">CBAs</a><a href="#big">Big Ideas and Key Skills</a><a href="#revision">Revision plan</a><a href="#links">Links and enrichment</a></nav>'
     s1 = S.get("1. How to use this scheme", [])
     tabs1 = [x for x in s1 if x[0] == "t"]
-    R = [r for r in tabs1[0][2] if r[0] not in ("Expected results / model answer",)] if tabs1 else []
+    R = tabs1[0][2] if tabs1 else []
     R = [[r[0], r[1].replace("A red “Care” box marks specialist practicals (Section 6). A checkbox line reminds you to check the risk assessment.", "A red Care box marks specialist practicals.")] for r in R]
     b += '<h2 class="s" id="cards">Reading a lesson card</h2>' + table_html([["Part of the card", "What it gives you"]] + R)
     # active learning + before every practical
@@ -685,7 +680,7 @@ def build_teaching(scheme_sections):
     t7 = [x for x in s7 if x[0] == "t"]
     p7 = [x[2] for x in s7 if x[0] == "p"]
     intro = p7[0]
-    bullets = [x.replace(", with expected answers so any teacher can mark", "").replace("End-of-unit assessments with mark schemes are provided in the companion Unit Assessments document; rubrics", "Rubrics") for x in p7[1:6]]
+    bullets = [x.replace("End-of-unit assessments with mark schemes are provided in the companion Unit Assessments document; rubrics", "Rubrics") for x in p7[1:6]]
     b += '<h2 class="s" id="assessment">Assessment</h2><div class="card prose"><p>%s</p><ul>%s</ul></div>' % (para(intro), "".join("<li>%s</li>" % para(x) for x in bullets))
     b += '<h3 style="margin:18px 0 8px">Assessment emphasis by year</h3>' + table_html(t7[0][2])
     b += '<h2 class="s" id="nos">Nature of Science progression</h2>' + table_html(t7[1][2])
