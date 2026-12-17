@@ -73,14 +73,17 @@ def page(path, title, desc, h1, kicker, crumbs, body, accent, up):
 <meta name="theme-color" content="#173a24">
 <link rel="icon" href="{up}brand/fios-mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{up}brand/page.css">
+<script>document.documentElement.className+=" js"</script>
 <script type="application/ld+json">{json.dumps(bc, ensure_ascii=False)}</script>
 </head>
 <body style="--acc:{accent}">
 <a class="skip" href="#main">Skip to main content</a>
 <header class="top"><div class="w">
 <a class="brand" href="{up}">{LOGO}<span><b>fios</b> learning</span></a>
-<nav aria-label="Site"><a href="{up}find/">Resource Finder</a><a href="{up}jc/">JC Science</a><a href="{up}jc-themes/">JC by Theme</a><a href="{up}physics/">LC Physics</a><a href="{up}ag/">LC Ag Science</a><a href="{up}ty/">TY Science</a></nav>
+<button class="mbtn" type="button" aria-expanded="false" aria-controls="sitenav" aria-label="Menu">☰</button>
+<nav aria-label="Site" id="sitenav"><a href="{up}find/">Resource Finder</a><a href="{up}jc/">JC Science</a><a href="{up}jc-themes/">JC by Theme</a><a href="{up}physics/">LC Physics</a><a href="{up}ag/">LC Ag Science</a><a href="{up}ty/">TY Science</a></nav>
 </div></header>
+<script>(function(){{var b=document.querySelector(".top .mbtn"),n=document.getElementById("sitenav");b.onclick=function(){{var o=!n.classList.contains("open");n.classList.toggle("open",o);b.setAttribute("aria-expanded",o);b.textContent=o?"✕":"☰"}}}})();</script>
 <main id="main" class="w">
 <p class="crumbs">{crumb_html}</p>
 <p class="kick">{E(kicker)}</p>
