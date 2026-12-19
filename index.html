@@ -523,7 +523,7 @@ function search(raw){
       const pdf=r[1]===2&&r[5];
       h+=`<a class="hit" data-s="${s}" href="${r[6]||(pdf?URL[s]+'#pdf-'+r[5]:link(s,n))}"><span class="k">${r[7]||(pdf?'📄 PDF':KIND[r[1]])}</span><span class="t">${hl(r[2],w)}</span><span class="d">${r[1]===3?esc(ct)+' — ':''}${hl(d,w)}</span></a>`;
     }
-    if(L.length>7)h+=`<a class="more" href="${s==='h'||s==='t'?'find/?s='+(s==='h'?'jt':'ty')+'&q='+encodeURIComponent(raw.trim()):URL[s]}">Search all ${L.length} in ${NAME[s]} →</a>`;
+    if(L.length>7)h+=`<a class="more" href="${s==='h'||s==='t'?'find/?s='+(s==='h'?'jt':'ty')+'&q='+encodeURIComponent(raw.trim()):URL[s]+'?q='+encodeURIComponent(raw.trim())}">Search all ${L.length} in ${NAME[s]} →</a>`;
     return h+'</div>';
   };
   res.innerHTML=`<div class="rhead"><span><b>${total}</b> result${total===1?'':'s'} for “${esc(raw.trim())}”</span><span>PDFs open straight away; other results open their chapter or lesson. <a href="find/?q=${encodeURIComponent(raw.trim())}" style="color:var(--gold)">Filter these in the Resource Finder →</a></span></div><div class="cols"${subj?' style="grid-template-columns:minmax(0,1fr)"':''}>${GROUPS.map(col).join('')}</div>`;

@@ -36,7 +36,7 @@ button{font-family:inherit}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
 </style>
-<style>/* a11y contrast Dec 2026 */html[data-th=light] .card .n{color:color-mix(in srgb,var(--c) 78%,#000)}@media not all and (prefers-color-scheme:dark){html:not([data-th=dark]) .card .n{color:color-mix(in srgb,var(--c) 78%,#000)}}.bro small,.fw small{font-size:.8rem}</style>
+<style>/* a11y contrast Dec 2026 */html[data-th=light] .card .n{color:color-mix(in srgb,var(--c) 78%,#000)}@media not all and (prefers-color-scheme:dark){html:not([data-th=dark]) .card .n{color:color-mix(in srgb,var(--c) 78%,#000)}}.bro small,.fwc small{font-size:.8rem}</style>
 <style id="fios-site-footer">/* FIOS site footer, same layout as JC Science, TY and JC by Theme (Dec 2026) */.sitefoot{background:var(--head);color:#cfdcc8;margin-top:24px}.sitefoot .fw{max-width:1040px;margin:0 auto;padding:36px 20px 28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}.sitefoot h4{font-family:var(--font-d,Sora,system-ui,sans-serif);color:#fff;font-size:.95rem;margin:0 0 10px}.sitefoot a{color:#e6f0df;text-decoration:none}.sitefoot a:hover{text-decoration:underline}.sitefoot ul{list-style:none;margin:0;padding:0}.sitefoot li{margin:6px 0}.sitefoot p{margin:0 0 8px;font-size:.94rem}.sitefoot .base{border-top:1px solid rgba(255,255,255,.1);padding:14px 20px 26px;text-align:center;font-size:.86rem;color:#a9bba1}.sitefoot .fx{max-width:1040px;margin:0 auto;padding:0 20px 24px}.sitefoot .fx:empty{display:none}.sitefoot .top-l{display:inline-block;margin-top:6px;font-weight:700}@media print{.sitefoot{display:none!important}}</style>
 <style id="fios-compact-chapters">/* phones: chapter cards as compact rows, so the full chapter list is shorter (Dec 2026) */@media (max-width:600px){.grid>a.card[href^="#ch"]{display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:12px;row-gap:1px;padding:10px 14px;align-items:center}.grid>a.card[href^="#ch"] .em{grid-row:1/4;font-size:1.6rem;margin:0;text-align:center}.grid>a.card[href^="#ch"] .t{font-size:1rem}.grid>a.card[href^="#ch"] .m{font-size:.82rem}.grid:has(>a.card[href^="#ch"]){gap:8px}}</style>
 </head>
@@ -447,10 +447,10 @@ html[data-th=dark] .card .n,html[data-th=dark] .stg b{color:color-mix(in srgb,va
 .qo{display:grid;gap:8px;grid-template-columns:1fr 1fr}.qo button{font:inherit;text-align:left;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}.qo button:hover:not(:disabled){border-color:var(--accent)}.qo button.ok{background:#e3f4e1;border-color:#2e7d32;color:#1b4d1f;font-weight:700}.qo button.bad{background:#fbe4e2;border-color:#b3261e;color:#7a1a14}
 @media (max-width:480px){.qo{grid-template-columns:1fr}}
 .fw-l{display:grid;gap:10px;grid-template-columns:1fr 1fr;align-content:start}@media (max-width:480px){.fw-l{grid-template-columns:1fr}}
-.fw{display:flex;gap:10px;align-items:flex-start;text-decoration:none;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px;transition:transform .15s,box-shadow .15s}.fw:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.08)}
-.fw-e{font-style:normal;font-size:1.6rem;line-height:1}.fw small{display:block;font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--accent)}.fw b{display:block;color:var(--ink);line-height:1.2}.fw em{display:block;font-style:normal;font-size:.82rem;color:var(--muted)}
+.fwc{display:flex;gap:10px;align-items:flex-start;text-decoration:none;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px;transition:transform .15s,box-shadow .15s}.fwc:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.08)}
+.fw-e{font-style:normal;font-size:1.6rem;line-height:1}.fwc small{display:block;font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--accent)}.fwc b{display:block;color:var(--ink);line-height:1.2}.fwc em{display:block;font-style:normal;font-size:.82rem;color:var(--muted)}
 @media (max-width:759px){.nav a.l{padding:5px 6px;font-size:.82rem;order:2;white-space:nowrap}.nav #chip{order:1}.nav .wrap{gap:4px 2px}.hero svg{max-height:130px}}
-@media (prefers-reduced-motion:reduce){.fw{transition:none}.fw:hover{transform:none}}
+@media (prefers-reduced-motion:reduce){.fwc{transition:none}.fwc:hover{transform:none}}
 .secq{white-space:pre-wrap;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.82rem;line-height:1.45;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;overflow-x:auto;margin-top:10px;color:var(--ink)}
 .rqbox{border-left:4px solid #2e7d32}.rq-s{font-size:1.4rem;margin:6px 0}.rq-q{margin:8px 0 10px}.rq-x{margin:10px 0}
 :root{--tgc:#fff6dc}[data-th=dark]{--tgc:#3a3320}@media (prefers-color-scheme:dark){html:not([data-th=light]){--tgc:#3a3320}html:not([data-th=light]) .tgt{color:#e8c860}}.tguide{background:var(--bg);border:1px solid var(--line);border-left:4px solid #c9a227;border-radius:10px;padding:10px 14px;margin:8px 0 12px}.tguide h4{margin:2px 0 6px}.tguide ol{margin:0;padding-left:20px}.tguide li{margin:4px 0}.tgl{margin:4px 0;padding-left:18px}.tgt{display:block;font-size:.72rem;font-weight:600;color:#8a6d00;text-transform:none}[data-th=dark] .tgt{color:#e8c860}
@@ -488,7 +488,7 @@ html[data-th=dark] .card .n,html[data-th=dark] .stg b{color:color-mix(in srgb,va
 .sgh{margin:22px 0 8px;font-size:1.1rem}.sgh small{color:var(--muted);font-weight:400}
 </style>
 <div id="viewer" role="dialog" aria-label="Document viewer"><div id="vbar"><span id="vt"></span><small id="vn"></small><button id="vc" type="button">Back to site</button></div><div id="vpages"></div></div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="../vendor/pdfjs-3.11.174/pdf.min.js"></script>
 <script>
 var COLS=[[1,3,'#5B3E96'],[4,8,'#8A5A00'],[9,16,'#2E7D32'],[17,20,'#558B2F'],[21,24,'#9B1C31'],[25,31,'#B5441A'],[32,32,'#1D4E89']];
 var BANDS=[['Scientific practices',1,3,'Hypothesising and experimenting, evaluating evidence and communicating, and working safely'],['Soils',4,8,'Soil formation and classification, physical, chemical and biological characteristics, and soil management'],['Plants and crops',9,16,'Plant physiology, genetics and classification, crop production, barley, potatoes, kale and miscanthus'],['Grassland',17,20,'Grass growth, grazing management, reseeding and conservation of grass'],['Animal science',21,24,'Animal nutrition, physiology, reproduction and genetics'],['Livestock production',25,31,'Dairy, beef, sheep, lambs, pigs, and animal health and disease'],['Environment and markets',32,32,'The environmental impact of agriculture and markets for Irish produce']];
@@ -2338,11 +2338,13 @@ function route(){
 }
 q.addEventListener('input',function(){route()});
 window.addEventListener('hashchange',function(){q.value='';route()});
-fetch('manifest.json').then(function(r){return r.json()}).then(function(j){D=j;route()}).catch(function(){app.innerHTML='<p>The resource list could not be loaded. Please refresh the page.</p>'});
+/* ?q=term from the landing page's 'Search all' link opens this site's search */
+function fromQ(){try{var v=(new URLSearchParams(location.search).get('q')||'').trim();if(v.length<2)return;history.replaceState(null,'',location.pathname+location.hash);q.value=v;var n=document.querySelector('.nav'),b=document.getElementById('sbtn');if(n)n.classList.add('sopen');if(b)b.setAttribute('aria-expanded','true')}catch(e){}}
+fetch('manifest.json').then(function(r){return r.json()}).then(function(j){D=j;fromQ();route()}).catch(function(){app.innerHTML='<p>The resource list could not be loaded. Please refresh the page.</p>'});
 
 (function(){
 var V=document.getElementById('viewer'),P=document.getElementById('vpages'),T=document.getElementById('vt'),N=document.getElementById('vn'),tok=0;
-if(window.pdfjsLib)pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+if(window.pdfjsLib)pdfjsLib.GlobalWorkerOptions.workerSrc='../vendor/pdfjs-3.11.174/pdf.worker.min.js';
 function close(){V.classList.remove('on');P.innerHTML='';tok++;document.body.style.overflow=''}
 document.getElementById('vc').onclick=close;
 document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
@@ -2747,7 +2749,9 @@ function benchInit(e,st,save,draw,graph){
   if(!M){box.style.display='none';return}
   if(M.none){box.innerHTML='<h3>1. Gather your results</h3><p class="hint">'+esc(M.none)+'</p>';return}
   var key='lcp_labans',AN=LS.get(key,{});
-  if(!st.P||st.PN!==e.n){st.P=M.P();st.PN=e.n;save()}
+  /* Ag Science and Physics share one web address, so saved lab state can come from the other subject's experiment with the same number: new equipment if it is not ours */
+  var P0=M.P(),bad=!st.P||typeof st.P!=='object'||st.PN!==e.n||(st.PW&&st.PW!=='ag')||Object.keys(P0).some(function(k){return !(k in st.P)});
+  if(bad){st.P=P0;st.PN=e.n;st.PW='ag';save()}else if(!st.PW){st.PW='ag';save()}
   var cur={};M.i.forEach(function(x){cur[x.k]=x.v});
   var h='<h3>1. Gather your results (virtual bench)</h3><p class="hint">'+(M.hint?esc(M.hint):'Choose what to test, press <b>'+esc(M.btn||'Take reading')+'</b>, and the results are added to your table. The simulator adds realistic variation, so a repeat is never exactly the same. Your samples are different from every other student’s, so work out your own results.')+'</p>'+(M.note?'<p class="bnote">'+esc(M.note)+'</p>':'')+(M.info?'<p class="bnote" id="binfo"></p>':'')+'<div class="bgrid"><div class="bctl">';
   M.i.forEach(function(x){
@@ -2773,7 +2777,7 @@ function benchInit(e,st,save,draw,graph){
   var bn=document.getElementById('bn'),bt0=null;if(bn)bn.onclick=function(){
     if(!bt0){bn.textContent='Click again to confirm (clears your table)';bt0=setTimeout(function(){bt0=null;bn.textContent='New samples'},4000);return}
     clearTimeout(bt0);bt0=null;bn.textContent='New samples';
-    st.P=M.P();st.t=st.t.map(function(r){return r.map(function(){return ''})});save();if(info)info.textContent=M.info(st.P);rv();draw();graph();document.getElementById('blast').innerHTML='';toast('New samples. Your table has been cleared.')};
+    st.P=M.P();st.PW='ag';st.t=st.t.map(function(r){return r.map(function(){return ''})});save();if(info)info.textContent=M.info(st.P);rv();draw();graph();document.getElementById('blast').innerHTML='';toast('New samples. Your table has been cleared.')};
   var bc=document.getElementById('bac');
   if(bc){var inp=document.getElementById('bav');inp.addEventListener('keydown',function(ev){ev.stopPropagation();if(ev.key==='Enter')bc.click()});
     bc.onclick=function(){
@@ -3101,7 +3105,7 @@ home=function(){
   qw+='<div class="qotd" id="qotd"><div class="tg">❓ Question of the day</div><div id="qbody" class="hint">Loading…</div></div>';
   var bestL=LS.get('lcp_best',{}),weak=D.chapters.filter(function(c){return bestL[pad(c.n)]!=null&&bestL[pad(c.n)]<7}).map(function(c){return c.n}),nxt=D.chapters.filter(function(c){return bestL[pad(c.n)]==null})[0];
   var tq=weak.length?weak[hstr(td)%weak.length]:(nxt?nxt.n:1);
-  qw+='<div class="fw-l">'+[['#quiz-'+pad(tq),'🎯','3 min','Quiz: Chapter '+tq,weak.length?'Beat your last score':'One you have not tried yet'],['#cases','📰','10 min','Read a farming news story','Real Irish cases with exam questions'],['#cards','🗂️','5 min','Flip some flashcards','Key words, spaced out'],['#game-punnett','🧬','2 min','Punnett Power','Quick genetics game']].map(function(x){return '<a class="fw" href="'+x[0]+'"><i class="fw-e">'+x[1]+'</i><div><small>'+x[2]+'</small><b>'+x[3]+'</b><em>'+x[4]+'</em></div></a>'}).join('')+'</div></div>';
+  qw+='<div class="fw-l">'+[['#quiz-'+pad(tq),'🎯','3 min','Quiz: Chapter '+tq,weak.length?'Beat your last score':'One you have not tried yet'],['#cases','📰','10 min','Read a farming news story','Real Irish cases with exam questions'],['#cards','🗂️','5 min','Flip some flashcards','Key words, spaced out'],['#game-punnett','🧬','2 min','Punnett Power','Quick genetics game']].map(function(x){return '<a class="fwc" href="'+x[0]+'"><i class="fw-e">'+x[1]+'</i><div><small>'+x[2]+'</small><b>'+x[3]+'</b><em>'+x[4]+'</em></div></a>'}).join('')+'</div></div>';
   var qk=app.querySelector('.quick');if(qk)qk.insertAdjacentHTML('afterend',qw);else app.insertAdjacentHTML('afterbegin',qw);
   qotd();
   app.querySelectorAll('.card .badge').forEach(function(bd){var m=/Quiz (\d+)\/(\d+)/.exec(bd.textContent);if(m){var sc=+m[1],st=sc>=9?3:sc>=7?2:sc>=5?1:0;bd.textContent='★★★'.slice(0,st)+'☆☆☆'.slice(0,3-st)+' '+sc+'/'+m[2];bd.title='Best quiz score '+sc+' out of '+m[2]}});

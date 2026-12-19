@@ -159,7 +159,7 @@ a.lvc:hover{border-color:var(--lc);box-shadow:var(--sh-2)}
 .fchip{display:inline-flex;align-items:center;gap:6px;font:inherit;font-weight:700;font-size:.93rem;min-height:42px;padding:8px 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;text-decoration:none;white-space:nowrap}
 .fchip:hover{border-color:var(--fc,var(--accent))}
 .fchip.on{background:var(--fc,var(--accent));border-color:var(--fc,var(--accent));color:#fff}
-.fchip .ct{font-weight:600;opacity:.75;font-size:.85rem}
+.fchip .ct{font-weight:600;font-size:.85rem}
 .ffind{flex:1 1 220px;max-width:320px;margin-left:auto}
 .ffind input{width:100%;min-height:42px;padding:8px 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font:inherit;font-size:.95rem}
 @media (max-width:640px){.filters{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;margin-right:-14px;scrollbar-width:none}.filters::-webkit-scrollbar{display:none}.ffind{display:none}}
@@ -760,7 +760,9 @@ var tm;document.querySelectorAll(".qin").forEach(function(inp){inp.addEventListe
 $("#sbtn").onclick=function(){var n=$(".nav"),o=!n.classList.contains("sopen");n.classList.toggle("sopen",o);this.setAttribute("aria-expanded",o);if(o)$("#q").focus()};
 $("#menu-b").onclick=function(){var l=$("#links"),o=!l.classList.contains("open");l.classList.toggle("open",o);this.setAttribute("aria-expanded",o);this.textContent=o?"✕":"☰"};
 document.addEventListener("keydown",function(e){if(e.key==="Escape")closeMenu()});
-fetch("data.json").then(function(r){return r.json()}).then(function(d){D=d;d.chapters.forEach(function(c){CH[c.n]=c});JCG.init(D,{app:app,hero:hero,esc:esc,shuf:shuf,store:store,toast:toast,setNav:setNav});route()}).catch(function(){app.innerHTML="<p>Sorry, the resources could not load. Please refresh.</p>"});
+/* ?q=term from the landing page's "Search all" link opens this site's search */
+function fromQ(){try{var v=(new URLSearchParams(location.search).get("q")||"").trim();if(v.length<2)return false;history.replaceState(null,"",location.pathname+location.hash);document.querySelectorAll(".qin").forEach(function(x){x.value=v});var n=$(".nav"),b=$("#sbtn");if(n)n.classList.add("sopen");if(b)b.setAttribute("aria-expanded","true");search(v);return true}catch(e){return false}}
+fetch("data.json").then(function(r){return r.json()}).then(function(d){D=d;d.chapters.forEach(function(c){CH[c.n]=c});JCG.init(D,{app:app,hero:hero,esc:esc,shuf:shuf,store:store,toast:toast,setNav:setNav});fromQ()||route()}).catch(function(){app.innerHTML="<p>Sorry, the resources could not load. Please refresh.</p>"});
 })();
 </script>
 <script src="../site.js" defer></script>

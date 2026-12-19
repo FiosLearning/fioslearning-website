@@ -256,6 +256,12 @@ def ty():
 lc("physics"); lc("ag"); jc(); ty()
 
 top = ["", "find/", "this-day/", "jc/", "physics/", "ag/", "ty/"]
+# JC Science by Theme is hand-built, not generated here, so list its home page and every sub-page on disk
+_JTD = os.path.join(ROOT, "jc-themes")
+if os.path.exists(os.path.join(_JTD, "index.html")):
+    top.append("jc-themes/")
+    top += ["jc-themes/%s/" % d for d in sorted(os.listdir(_JTD))
+            if not d.startswith(("_", ".")) and os.path.isfile(os.path.join(_JTD, d, "index.html"))]
 sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 for u in [BASE + t for t in top] + URLS:
     sm.append("<url><loc>%s</loc><lastmod>%s</lastmod></url>" % (u, TODAY))

@@ -258,7 +258,7 @@ mark{background:#ffe58a;color:inherit;border-radius:3px}
 .pu span{display:inline-block!important;width:12px;height:12px;border-radius:4px;margin:0!important}
 .pwk{display:flex;flex-wrap:wrap;gap:4px}
 .pw{display:inline-flex!important;align-items:center;gap:4px;margin:0!important;font-size:.84rem;font-weight:600;padding:3px 8px;border-radius:8px;border:1px solid var(--line);background:var(--bg)}
-.pw.off{opacity:.55;text-decoration:line-through}
+.pw.off{color:#5f6661;text-decoration:line-through}
 .note.ok{background:#e3efdf;border-color:#c8e0c0;color:#1f4a22}
 .note.warn{background:#fdecea;border-color:#f0b8b0;color:#7a1d14}
 .ptab td:first-child{white-space:nowrap}
