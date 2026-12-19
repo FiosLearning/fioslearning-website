@@ -488,7 +488,7 @@ html[data-th=dark] .card .n,html[data-th=dark] .stg b{color:color-mix(in srgb,va
 .sgh{margin:22px 0 8px;font-size:1.1rem}.sgh small{color:var(--muted);font-weight:400}
 </style>
 <div id="viewer" role="dialog" aria-label="Document viewer"><div id="vbar"><span id="vt"></span><small id="vn"></small><button id="vc" type="button">Back to site</button></div><div id="vpages"></div></div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="../vendor/pdfjs-3.11.174/pdf.min.js"></script>
 <script>
 var COLS=[[1,3,'#5B3E96'],[4,8,'#8A5A00'],[9,16,'#2E7D32'],[17,20,'#558B2F'],[21,24,'#9B1C31'],[25,31,'#B5441A'],[32,32,'#1D4E89']];
 var BANDS=[['Scientific practices',1,3,'Hypothesising and experimenting, evaluating evidence and communicating, and working safely'],['Soils',4,8,'Soil formation and classification, physical, chemical and biological characteristics, and soil management'],['Plants and crops',9,16,'Plant physiology, genetics and classification, crop production, barley, potatoes, kale and miscanthus'],['Grassland',17,20,'Grass growth, grazing management, reseeding and conservation of grass'],['Animal science',21,24,'Animal nutrition, physiology, reproduction and genetics'],['Livestock production',25,31,'Dairy, beef, sheep, lambs, pigs, and animal health and disease'],['Environment and markets',32,32,'The environmental impact of agriculture and markets for Irish produce']];
@@ -2344,7 +2344,7 @@ fetch('manifest.json').then(function(r){return r.json()}).then(function(j){D=j;f
 
 (function(){
 var V=document.getElementById('viewer'),P=document.getElementById('vpages'),T=document.getElementById('vt'),N=document.getElementById('vn'),tok=0;
-if(window.pdfjsLib)pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+if(window.pdfjsLib)pdfjsLib.GlobalWorkerOptions.workerSrc='../vendor/pdfjs-3.11.174/pdf.worker.min.js';
 function close(){V.classList.remove('on');P.innerHTML='';tok++;document.body.style.overflow=''}
 document.getElementById('vc').onclick=close;
 document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
@@ -2749,7 +2749,9 @@ function benchInit(e,st,save,draw,graph){
   if(!M){box.style.display='none';return}
   if(M.none){box.innerHTML='<h3>1. Gather your results</h3><p class="hint">'+esc(M.none)+'</p>';return}
   var key='lcp_labans',AN=LS.get(key,{});
-  if(!st.P||st.PN!==e.n){st.P=M.P();st.PN=e.n;save()}
+  /* Ag Science and Physics share one web address, so saved lab state can come from the other subject's experiment with the same number: new equipment if it is not ours */
+  var P0=M.P(),bad=!st.P||typeof st.P!=='object'||st.PN!==e.n||(st.PW&&st.PW!=='ag')||Object.keys(P0).some(function(k){return !(k in st.P)});
+  if(bad){st.P=P0;st.PN=e.n;st.PW='ag';save()}else if(!st.PW){st.PW='ag';save()}
   var cur={};M.i.forEach(function(x){cur[x.k]=x.v});
   var h='<h3>1. Gather your results (virtual bench)</h3><p class="hint">'+(M.hint?esc(M.hint):'Choose what to test, press <b>'+esc(M.btn||'Take reading')+'</b>, and the results are added to your table. The simulator adds realistic variation, so a repeat is never exactly the same. Your samples are different from every other student’s, so work out your own results.')+'</p>'+(M.note?'<p class="bnote">'+esc(M.note)+'</p>':'')+(M.info?'<p class="bnote" id="binfo"></p>':'')+'<div class="bgrid"><div class="bctl">';
   M.i.forEach(function(x){
@@ -2775,7 +2777,7 @@ function benchInit(e,st,save,draw,graph){
   var bn=document.getElementById('bn'),bt0=null;if(bn)bn.onclick=function(){
     if(!bt0){bn.textContent='Click again to confirm (clears your table)';bt0=setTimeout(function(){bt0=null;bn.textContent='New samples'},4000);return}
     clearTimeout(bt0);bt0=null;bn.textContent='New samples';
-    st.P=M.P();st.t=st.t.map(function(r){return r.map(function(){return ''})});save();if(info)info.textContent=M.info(st.P);rv();draw();graph();document.getElementById('blast').innerHTML='';toast('New samples. Your table has been cleared.')};
+    st.P=M.P();st.PW='ag';st.t=st.t.map(function(r){return r.map(function(){return ''})});save();if(info)info.textContent=M.info(st.P);rv();draw();graph();document.getElementById('blast').innerHTML='';toast('New samples. Your table has been cleared.')};
   var bc=document.getElementById('bac');
   if(bc){var inp=document.getElementById('bav');inp.addEventListener('keydown',function(ev){ev.stopPropagation();if(ev.key==='Enter')bc.click()});
     bc.onclick=function(){

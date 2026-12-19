@@ -497,7 +497,7 @@ html[data-th=dark] .card .n,html[data-th=dark] .stg b{color:color-mix(in srgb,va
 @media print{.nav,.noprint,.foot,#viewer,.crumb{display:none!important}body{background:#fff!important}.sheet{border:0;margin:0;padding:0;max-width:none;box-shadow:none}@page{size:A4;margin:10mm}.sheet{font-size:8.3pt;line-height:1.22}.sheet header{font-size:10pt;padding-bottom:3px;margin-bottom:4px}.sheet h3{margin:6px 0 3px;font-size:9.5pt}.sheet .sg{column-gap:10px}.sheet .sg div{margin-bottom:2px}.sheet .sf td,.sheet .sf th{font-size:7.8pt;padding:2px 5px;line-height:1.2}.sheet footer{margin-top:5px;font-size:7pt}.sheet.dense{font-size:7.3pt;line-height:1.18}.sheet.dense .sf td,.sheet.dense .sf th{font-size:7pt;padding:1px 4px}.sheet.dense h3{margin:4px 0 2px}}
 </style>
 <div id="viewer" role="dialog" aria-label="Document viewer"><div id="vbar"><span id="vt"></span><small id="vn"></small><button id="vc" type="button">Back to site</button></div><div id="vpages"></div></div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="../vendor/pdfjs-3.11.174/pdf.min.js"></script>
 <script>
 var COLS=[[1,1,'#1F3A6E'],[2,4,'#0B6E6E'],[5,12,'#1D4E89'],[13,14,'#B5441A'],[15,17,'#5B3E96'],[18,24,'#8A5A00'],[25,27,'#1B6B3A'],[28,31,'#9B1C31']];
 var BANDS=[['Getting started and light',1,4,'Measurement, mirrors, refraction and lenses'],['Forces and motion',5,12,'Speed, acceleration, forces, energy and gravity'],['Heat, waves and sound',13,17,'Temperature, heat transfer, waves, sound and the nature of light'],['Electricity and magnetism',18,27,'Charge, circuits, semiconductors, magnetism and induction'],['Modern physics',28,31,'Electrons, the nucleus, nuclear energy and particles']];
@@ -2431,7 +2431,7 @@ fetch('manifest.json').then(function(r){return r.json()}).then(function(j){D=j;f
 
 (function(){
 var V=document.getElementById('viewer'),P=document.getElementById('vpages'),T=document.getElementById('vt'),N=document.getElementById('vn'),tok=0;
-if(window.pdfjsLib)pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+if(window.pdfjsLib)pdfjsLib.GlobalWorkerOptions.workerSrc='../vendor/pdfjs-3.11.174/pdf.worker.min.js';
 function close(){V.classList.remove('on');P.innerHTML='';tok++;document.body.style.overflow=''}
 document.getElementById('vc').onclick=close;
 document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});
@@ -2784,7 +2784,9 @@ function benchInit(e,st,save,draw,graph){
   var M=MOD[e.n],box=document.getElementById('bench');if(!box)return;
   if(!M){box.style.display='none';return}
   var key='lcp_labans',AN=LS.get(key,{});
-  if(!st.P||st.PN!==e.n){st.P=M.P();st.PN=e.n;save()}
+  /* Ag Science and Physics share one web address, so saved lab state can come from the other subject's experiment with the same number: new equipment if it is not ours */
+  var P0=M.P(),bad=!st.P||typeof st.P!=='object'||st.PN!==e.n||(st.PW&&st.PW!=='ph')||Object.keys(P0).some(function(k){return !(k in st.P)});
+  if(bad){st.P=P0;st.PN=e.n;st.PW='ph';save()}else if(!st.PW){st.PW='ph';save()}
   var cur={};M.i.forEach(function(x){cur[x.k]=x.v});
   var h='<h3>1. Gather your results (virtual bench)</h3><p class="hint">Set the variable, press <b>Take reading</b>, and the measured values are added to your table. The simulator adds realistic measurement error, so a repeat reading is never exactly the same. Your equipment is different from every other student’s, so work out your own results.</p>'+(M.note?'<p class="bnote">'+esc(M.note)+'</p>':'')+(M.info?'<p class="bnote" id="binfo"></p>':'')+'<div class="bgrid"><div class="bctl">';
   M.i.forEach(function(x){
@@ -2810,7 +2812,7 @@ function benchInit(e,st,save,draw,graph){
   var bn=document.getElementById('bn'),bt0=null;bn.onclick=function(){
     if(!bt0){bn.textContent='Click again to confirm (clears your table)';bt0=setTimeout(function(){bt0=null;bn.textContent='New equipment'},4000);return}
     clearTimeout(bt0);bt0=null;bn.textContent='New equipment';
-    st.P=M.P();st.t=st.t.map(function(r){return r.map(function(){return ''})});save();if(info)info.textContent=M.info(st.P);rv();draw();graph();document.getElementById('blast').innerHTML='';toast('New equipment. Your table has been cleared.')};
+    st.P=M.P();st.PW='ph';st.t=st.t.map(function(r){return r.map(function(){return ''})});save();if(info)info.textContent=M.info(st.P);rv();draw();graph();document.getElementById('blast').innerHTML='';toast('New equipment. Your table has been cleared.')};
   var bc=document.getElementById('bac');
   if(bc){var inp=document.getElementById('bav');inp.addEventListener('keydown',function(ev){ev.stopPropagation();if(ev.key==='Enter')bc.click()});
     bc.onclick=function(){
