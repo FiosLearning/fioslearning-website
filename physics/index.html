@@ -2425,7 +2425,9 @@ function route(){
 }
 q.addEventListener('input',function(){route()});
 window.addEventListener('hashchange',function(){q.value='';route()});
-fetch('manifest.json').then(function(r){return r.json()}).then(function(j){D=j;route()}).catch(function(){app.innerHTML='<p>The resource list could not be loaded. Please refresh the page.</p>'});
+/* ?q=term from the landing page's 'Search all' link opens this site's search */
+function fromQ(){try{var v=(new URLSearchParams(location.search).get('q')||'').trim();if(v.length<2)return;history.replaceState(null,'',location.pathname+location.hash);q.value=v;var n=document.querySelector('.nav'),b=document.getElementById('sbtn');if(n)n.classList.add('sopen');if(b)b.setAttribute('aria-expanded','true')}catch(e){}}
+fetch('manifest.json').then(function(r){return r.json()}).then(function(j){D=j;fromQ();route()}).catch(function(){app.innerHTML='<p>The resource list could not be loaded. Please refresh the page.</p>'});
 
 (function(){
 var V=document.getElementById('viewer'),P=document.getElementById('vpages'),T=document.getElementById('vt'),N=document.getElementById('vn'),tok=0;
