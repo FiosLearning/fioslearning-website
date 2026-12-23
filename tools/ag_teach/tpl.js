@@ -74,7 +74,7 @@ module.exports = async function build(meta, content) {
       if (o.foot) slab(s, o.foot, 0.6, 6.18, XW, 0.62, 'gold', { bold: true, max: 20 }); return s; },
     steps: (title, tag, list, notes, o = {}) => { const s = slide('Content', title, tag, notes), n = list.length, g = 0.1, w = (XW - g * (n - 1)) / n;
       list.forEach(([i, a, b], k) => { const x = 0.6 + k * (w + g), c = k % 2 ? 'dg' : 'ol'; s.addText('', { shape: k ? S.chevron : S.homePlate, x, y: Y0, w, h: 1.15, fill: { color: K[c] } }); d.glyph(s, ic(i), x + w / 2 - 0.26, Y0 + 0.27, 0.62);
-        d.box(s, x, 3.05, w, (o.foot ? 6.0 : 6.8) - 3.05, K.pale); T(s, `${k + 1}  ${a}`, x + 0.13, 3.12, w - 0.2, 0.75, { bold: true, max: 20, min: 14 }); T(s, b, x + 0.13, 3.92, w - 0.22, (o.foot ? 6.0 : 6.8) - 4.0, { valign: 'top', max: 19, min: 14, objectName: o.reveal ? `Reveal ${k + 1} text` : 'Text' }); });
+        d.box(s, x, 3.05, w, (o.foot ? 6.0 : 6.8) - 3.05, K.pale); T(s, `${k + 1}  ${a}`, x + 0.13, 3.12, w - 0.2, 0.75, { bold: true, max: 20, min: 14 }); T(s, b, x + 0.13, 3.92, w - 0.22, (o.foot ? 6.0 : 6.8) - 4.0, { valign: 'top', max: 23, min: 14, objectName: o.reveal ? `Reveal ${k + 1} text` : 'Text' }); });
       if (o.foot) slab(s, o.foot, 0.6, 6.15, XW, 0.65, 'gold', { bold: true }); return s; },
     /* ring of boxes, clockwise from top left; nodes [heading, text] */
     cycle: (title, tag, nodes, notes, o = {}) => { const s = slide('Content', title, tag, notes), n = nodes.length, top = Math.ceil(n / 2), bot = n - top, H = 2.0;
