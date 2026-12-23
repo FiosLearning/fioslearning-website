@@ -51,10 +51,11 @@ function g(k,d){try{var v=localStorage.getItem(k);return v==null?d:JSON.parse(v)
 function s(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
 function esc(x){return String(x).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 var $=function(i){return document.getElementById(i)};
-/* first day of the exams (months count from 0, so 5 is June), and the papers from the SEC's Leaving Certificate timetable 2027.
-   That timetable does not cover Junior Cycle, so 3rd Years see an expected date. Update all of this each year. */
-var EXAM=[2027,5,9],EXAMTXT={"3":"Expected to start Wed 9 June 2027. Check the date with your school.","6":"Starts Wed 9 June 2027"},
-  PAPERS=[["Ag Science","Mon 21 June","2:00 to 4:30"],["Chemistry","Tue 22 June","2:00 to 4:30"],["Physics","Wed 23 June","9:30 to 12:00"]];
+/* first day of the exams (months count from 0, so 5 is June; both exams start that day) and the papers for each exam year,
+   from the SEC's Leaving Certificate and Junior Cycle timetables for 2027. Update all of this each year. */
+var EXAM=[2027,5,9],EXAMTXT="Starts Wed 9 June 2027",PAPERS={
+  "3":[["Science","Mon 14 June","9:30 to 11:30"]],
+  "6":[["Ag Science","Mon 21 June","2:00 to 4:30"],["Chemistry","Tue 22 June","2:00 to 4:30"],["Physics","Wed 23 June","9:30 to 12:00"]]};
 var SUB={
   jc:{n:"Junior Cycle Science",c:"var(--jc)",u:"../junior/",d:"By chapter or by theme",q:[["Take a quiz","Self-marking, any chapter","../jc/#quiz"],["Flashcards","Learn the key words","../jc/#cards"],["Games","Bingo, crosswords, card sorts","../jc/#games"],["Worksheets","Bronze, Silver and Gold","../jc/#res-ws"]]},
   ty:{n:"TY Science",c:"var(--ty)",u:"../ty/",d:"10 modules and 11 missions",q:[["All modules","Pick a module","../ty/#modules"],["Missions","Eleven physics challenges","../ty/#missions"],["Missed a mission?","Do it at home","../ty/#missions-home"],["Resource Finder","Search every printable","../find/?s=ty"]]},
@@ -75,7 +76,7 @@ function render(){
   $("next").innerHTML=nx;
   /* exam years: countdown and revision first */
   if(exam){var t=new Date(),d=Math.round((new Date(EXAM[0],EXAM[1],EXAM[2])-new Date(t.getFullYear(),t.getMonth(),t.getDate()))/864e5),w=y==="6"?"the Leaving Cert":"the Junior Cycle exams";
-    $("count").innerHTML='<div class="card count"><b>'+(d>0?d.toLocaleString():"🍀")+'</b><span><strong>'+(d>0?"days to "+w:"Exams are here. Good luck!")+'</strong><small>'+EXAMTXT[y]+'</small></span></div>'+(y==="6"?'<dl class="card papers">'+PAPERS.map(function(p){return '<div><dt>'+p[0]+'</dt><dd>'+p[1]+', '+p[2]+'</dd></div>'}).join("")+'</dl>':"");
+    $("count").innerHTML='<div class="card count"><b>'+(d>0?d.toLocaleString():"🍀")+'</b><span><strong>'+(d>0?"days to "+w:"Exams are here. Good luck!")+'</strong><small>'+EXAMTXT+'</small></span></div>'+'<dl class="card papers">'+PAPERS[y].map(function(p){return '<div><dt>'+p[0]+'</dt><dd>'+p[1]+', '+p[2]+'</dd></div>'}).join("")+'</dl>';
     var R=y==="6"?[["Weakest topics first","Physics: from your quiz scores","../physics/#weak"],["Weakest topics first","Chemistry: from your quiz scores","../chemistry/#weak"],["Weakest topics first","Ag Science: from your quiz scores","../ag/#weak"],["Exam questions by chapter","Physics","../physics/#res-tests"],["Exam questions by chapter","Chemistry","../chemistry/#res-tests"],["Exam questions by chapter","Ag Science","../ag/#res-tests"]]
       :[["Whole course revision","Revision notes and key words for every chapter","../jc/#course"],["Quizzes","Self-marking, every chapter","../jc/#quiz"],["Flashcards","Every key word","../jc/#cards"]];
     $("rev").innerHTML='<h2 class="sh">Revision for your exam year</h2><div class="list">'+R.map(function(r){return '<a class="card row" href="'+r[2]+'"><span class="t"><b>'+r[0]+'</b><span>'+r[1]+'</span></span><span aria-hidden="true">›</span></a>'}).join("")+'</div>'}

@@ -26,7 +26,7 @@ The homepage asks "I'm a teacher" or "I'm a student". The choice is saved on the
 - `site.js` carries the choice into every course page. Teacher view hides XP, levels and games, and adds Teacher tools (Share with class with a QR code, Pin to My classes, Projector mode). Student view hides marking schemes, answer keys, lesson plans and teacher guides, including in search results. Ag's real SEC past exam questions stay visible to students as questions only: the marking scheme panel is removed. A shared link ends in `?as=student`, which opens it in the student view.
 - The QR codes use `lib/qrcode.js` (qrcode-generator by Kazuhiko Arase, MIT licence).
 - Hiding is not security: the site is public, so a student can still switch to the teacher view.
-- The exam date for the student countdown is `EXAM` in `learn/index.html`. The Leaving Cert paper dates are in `PAPERS` beside it. Both are from the SEC's 2027 timetable: update them each year, and `EXAMTXT` for 3rd Years once the Junior Cycle date is confirmed.
+- The exam date for the student countdown is `EXAM` in `learn/index.html`. The paper dates for 3rd and 6th Years are in `PAPERS` beside it. Both are from the SEC's 2027 timetables: update them each year.
 
 ## Colours
 
