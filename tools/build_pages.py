@@ -133,7 +133,7 @@ LC = {
     "ag": dict(code="a", name="LC Ag Science", long="Leaving Cert Agricultural Science", accent="#4f7d1f",
                order=["Student Notes", "Revision Notes", "Key Words", "Diagrams", "Worksheets", "Practical Activities",
                       "Case Studies", "Multiple Choice Questions", "Examination Questions", "Marking Schemes", "Exam Preparation",
-                      "Exam preparation", "Flashcards"]),
+                      "Exam preparation", "Flashcards", "Teaching PowerPoints"]),
 }
 WORDS = {"Revision Notes": "revision notes", "Student Notes": "notes", "Student Worksheets": "worksheets", "Worksheets": "worksheets",
          "Chapter Tests": "a chapter test", "Examination Questions": "exam questions", "Marking Schemes": "marking schemes",
