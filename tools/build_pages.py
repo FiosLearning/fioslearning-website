@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds one plain, fast, indexable page per chapter (JC, LC Physics, LC Ag) and per TY module,
+"""Builds one plain, fast, indexable page per chapter (JC, LC Physics, LC Chemistry, LC Ag) and per TY module,
 plus sitemap.xml. Everything comes from the data files the subject apps already use, so nothing
 here is new content: it is the same chapters, sections, key words and files, laid out so search
 engines and busy teachers can see what each chapter contains before opening anything.
@@ -85,7 +85,7 @@ def page(path, title, desc, h1, kicker, crumbs, body, accent, up):
 <header class="top"><div class="w">
 <a class="brand" href="{up}">{LOGO}<span><b>fios</b> learning</span></a>
 <button class="mbtn" type="button" aria-expanded="false" aria-controls="sitenav" aria-label="Menu">☰</button>
-<nav aria-label="Site" id="sitenav"><a href="{up}find/">Resource Finder</a><a href="{up}jc/">JC Science</a><a href="{up}jc-themes/">JC by Theme</a><a href="{up}physics/">LC Physics</a><a href="{up}ag/">LC Ag Science</a><a href="{up}ty/">TY Science</a></nav>
+<nav aria-label="Site" id="sitenav"><a href="{up}find/">Resource Finder</a><a href="{up}jc/">JC Science</a><a href="{up}jc-themes/">JC by Theme</a><a href="{up}physics/">LC Physics</a><a href="{up}chemistry/">LC Chemistry</a><a href="{up}ag/">LC Ag Science</a><a href="{up}ty/">TY Science</a></nav>
 </div></header>
 <script>(function(){{var b=document.querySelector(".top .mbtn"),n=document.getElementById("sitenav");b.onclick=function(){{var o=!n.classList.contains("open");n.classList.toggle("open",o);b.setAttribute("aria-expanded",o);b.textContent=o?"✕":"☰"}}}})();</script>
 <main id="main" class="w">
@@ -134,12 +134,16 @@ def res_table(groups, up_subject):
 
 URLS = []
 
-# ---------------- Leaving Cert Physics and Ag Science ----------------
+# ---------------- Leaving Cert Physics, Chemistry and Ag Science ----------------
 LC = {
     "physics": dict(code="p", name="LC Physics", long="Leaving Cert Physics", accent="#1d4e89",
                     order=["Revision Notes", "Keywords and Definitions", "Worked Examples", "Common mistakes", "A3 Poster",
                            "Student Worksheets", "Numerical practice", "Chapter Tests", "Examination Questions", "Exam preparation",
                            "Flashcards", "Games", "Crosswords and Word Searches", "Simulation", "Teaching PowerPoints", "Lesson Plans"]),
+    "chemistry": dict(code="c", name="LC Chemistry", long="Leaving Cert Chemistry", accent="#a83a17",
+                    order=["Revision Notes", "Keywords and Definitions", "Worked Examples", "Common mistakes", "A3 Poster",
+                           "Student Worksheets", "Numerical practice", "Chapter Tests", "Examination Questions", "Exam preparation",
+                           "Flashcards", "Games", "Crosswords and Word Searches", "Simulation"]),
     "ag": dict(code="a", name="LC Ag Science", long="Leaving Cert Agricultural Science", accent="#4f7d1f",
                order=["Student Notes", "Revision Notes", "Key Words", "Diagrams", "Worksheets", "Practical Activities",
                       "Case Studies", "Multiple Choice Questions", "Examination Questions", "Marking Schemes", "Exam Preparation",
@@ -194,7 +198,7 @@ def lc(sub):
             spec = re.split(r"\s*Facts checked", c["spec"])[0].strip()
             if spec: body += '<p class="spec"><b>Specification links:</b> %s</p>' % E(spec)
         body += section("Resources for this chapter", res_table(groups, sub), "resources")
-        body += kw_html(kws, simple_for("ag", n) if sub == "ag" else {})
+        body += kw_html(kws, simple_for(sub, n) if sub in ("ag", "chemistry") else {})
         nav = []
         prev_c = next((x for x in man["chapters"] if int(x["n"]) == n - 1), None)
         next_c = next((x for x in man["chapters"] if int(x["n"]) == n + 1), None)
@@ -288,9 +292,9 @@ def missions():
     URLS.append(page(folder, "TY Physics Missions | FIOS Learning", desc, "TY Physics Missions", "Transition Year Science",
                      [("Home", ""), ("TY Science", "ty/"), ("TY Physics Missions", folder + "/")], body, "#6a3fa0", up))
 
-lc("physics"); lc("ag"); jc(); ty(); missions()
+lc("physics"); lc("chemistry"); lc("ag"); jc(); ty(); missions()
 
-top = ["", "find/", "this-day/", "jc/", "physics/", "ag/", "ty/"]
+top = ["", "find/", "this-day/", "jc/", "physics/", "chemistry/", "ag/", "ty/"]
 # JC Science by Theme is hand-built, not generated here, so list its home page and every sub-page on disk
 _JTD = os.path.join(ROOT, "jc-themes")
 if os.path.exists(os.path.join(_JTD, "index.html")):
@@ -325,6 +329,7 @@ def footer_links(sub, label):
     open(f, "w").write(s)
 
 footer_links("physics", "Chapter overview pages")
+footer_links("chemistry", "Chapter overview pages")
 footer_links("ag", "Chapter overview pages")
 footer_links("jc", "Chapter overview pages")
 footer_links("ty", "Module and mission overview pages")

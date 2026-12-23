@@ -2,16 +2,17 @@
 
 <img src="brand/fios-lockup-light.svg" alt="FIOS Learning" width="300">
 
-**Grow what you know.** Free revision sites for Leaving Certificate Agricultural Science and Physics and Junior Cycle Science, plus Transition Year Science modules, with a landing page where students pick their subject. *Fios* is the Irish word for knowledge.
+**Grow what you know.** Free revision sites for Leaving Certificate Agricultural Science, Physics and Chemistry and Junior Cycle Science, plus Transition Year Science modules, with a landing page where students pick their subject. *Fios* is the Irish word for knowledge.
 
 - `index.html`: landing page with the teacher or student choice, search across every subject and key words of the day
 - `ag/`: Agricultural Science site (32 chapters)
 - `physics/`: Physics site (31 chapters)
+- `chemistry/`: Chemistry site (26 chapters)
 - `jc/`: Junior Cycle Science site (37 chapters); printable pages live in `jc/q/`
 - `ty/`: TY Science site. `ty/modules.json` holds the ten module plans; `ty/csi/` holds Module 2 (CSI: Forensic Science)'s lessons (PowerPoint, lesson plan, worksheet and activity for each) and teacher resources; `ty/_build/` has the scripts that generate them. `ty/missions/` holds the 11 one-off TY Physics Missions: `missions.json` has the text for every mission page and the list of whole-programme files, and each `m01` to `m11` folder has its slides, worksheet, teacher guide, answers, at-home sheet and A3 poster
 - `jc-themes/`: Junior Cycle Science by Theme, the teacher planning site (12 units, 112 lesson cards). The landing page adds its totals to the hero stats from `const JT` near the end of `index.html` (TY Science files are added the same way from `const TY`)
 - `search.json` and `search-j.json`: the landing page's search index (Leaving Cert subjects, and Junior Cycle Science)
-- `vendor/`: third-party code hosted on the site itself, so it still works when a school network blocks a CDN (pdf.js for the Ag Science and Physics document viewer)
+- `vendor/`: third-party code hosted on the site itself, so it still works when a school network blocks a CDN (pdf.js for the Ag Science, Physics and Chemistry document viewer)
 - `brand/`: the FIOS Learning logo files (mark, flat mark for small sizes, lockups for light and dark backgrounds)
 
 ## Teacher and student views
@@ -41,6 +42,7 @@ Each subject then has one accent colour, used for its badges in the Resource Fin
 | Junior Cycle Science | green `#23724a` |
 | JC Science by Theme | indigo `#2b3f8c` |
 | Leaving Cert Physics | blue `#1d4e89` |
+| Leaving Cert Chemistry | ember `#a83a17` |
 | Leaving Cert Ag Science | olive `#4f7d1f` |
 | TY Science | purple `#6a3fa0` |
 
@@ -54,7 +56,7 @@ In the repo on GitHub, go to **Settings → Pages**, set the source to **Deploy 
 
 The exam countdown date is set in `learn/index.html` (`var EXAM=[2027,5,9]`, where the month counts from 0, so 5 is June). Change it when the SEC publishes the 2027 timetable.
 
-If you add or rename chapters, resources or key words in either subject, `search.json` needs rebuilding from the subject's `manifest.json` and `defs.json` so the landing page search picks them up.
+If you add or rename chapters, resources or key words in any Leaving Cert subject, `search.json` needs rebuilding from the subject's `manifest.json` and `defs.json` so the landing page search picks them up.
 
 ## Visitor counter
 
