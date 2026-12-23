@@ -21,7 +21,7 @@ The homepage asks "I'm a teacher" or "I'm a student". The choice is saved on the
 - `teach/` is the teacher page: My classes (pins saved on the device), pick your course, search, classroom tools.
 - `learn/` is the student page: year picker, Study this next (the last chapter opened), the exam countdown and revision for 3rd and 6th Year, chapters first for other years.
 - `junior/` lets anyone choose Junior Cycle Science by chapter (`jc/`) or by theme (`jc-themes/`).
-- `site.js` carries the choice into every course page. Teacher view hides XP, levels and games, and adds Teacher tools (Share with class with a QR code, Pin to My classes, Projector mode). Student view hides marking schemes, answer keys, lesson plans and teacher guides, including in search results. A shared link ends in `?as=student`, which opens it in the student view.
+- `site.js` carries the choice into every course page. Teacher view hides XP, levels and games, and adds Teacher tools (Share with class with a QR code, Pin to My classes, Projector mode). Student view hides marking schemes, answer keys, lesson plans and teacher guides, including in search results. Ag's real SEC past exam questions stay visible to students as questions only: the marking scheme panel is removed. A shared link ends in `?as=student`, which opens it in the student view.
 - The QR codes use `lib/qrcode.js` (qrcode-generator by Kazuhiko Arase, MIT licence).
 - Hiding is not security: the site is public, so a student can still switch to the teacher view.
 - The exam date for the student countdown is `EXAM` in `learn/index.html`. Change it when the SEC publishes the 2027 timetable.

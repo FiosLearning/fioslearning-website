@@ -166,12 +166,27 @@ function sweep(root){
     var box=t.parentNode;if(box&&box.children.length&&[].every.call(box.children,function(c){return c.classList.contains("fios-tonly")})){var sec=box.closest("section.stage,details,.fios-group");(sec||box).classList.add("fios-tonly")}
   });
 }
+/* Ag's real SEC past exam questions: students get the questions only. The marking scheme panel and its button are
+   removed, and the wording that promises a marking scheme is changed, so the questions themselves stay visible. */
+var QONLY=[[/questions and marking schemes/g,"questions"],[/ with the official SEC marking schemes/g,""],
+  [/Try a question, reveal the marking scheme and mark yourself\./g,"Try a question on paper, then check it with your teacher."],
+  [/Try them and mark yourself with the SEC scheme/g,"Questions only: check your answers with your teacher"],
+  [/Official questions and marking schemes/g,"Official questions only"]];
+function questionsOnly(root){
+  if(!root.querySelectorAll)return;
+  [].forEach.call(root.querySelectorAll("#pqr,#pqm"),function(e){e.remove()});
+  if(root.id==="pqr"||root.id==="pqm"){root.remove();return}
+  var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,null),n;
+  while((n=w.nextNode())){var v=n.nodeValue;if(v.indexOf("SEC")<0&&v.indexOf("marking scheme")<0&&v.indexOf("Official questions")<0)continue;
+    var o=v;QONLY.forEach(function(r){v=v.replace(r[0],r[1])});if(v!==o)n.nodeValue=v}
+}
 function studentView(){
   if(mode()!=="student")return;
-  sweep(document.body);
+  questionsOnly(document.body);sweep(document.body);
+  [].forEach.call(document.querySelectorAll("input[placeholder]"),function(i){i.placeholder=i.placeholder.replace(/,? ?marking scheme/i,"")});
   var pend=[],raf=0;
   new MutationObserver(function(ms){ms.forEach(function(m){[].forEach.call(m.addedNodes,function(n){if(n.nodeType===1)pend.push(n)})});
-    if(!raf)raf=requestAnimationFrame(function(){raf=0;var p=pend;pend=[];p.forEach(sweep)})}).observe(document.body,{childList:true,subtree:true});
+    if(!raf)raf=requestAnimationFrame(function(){raf=0;var p=pend;pend=[];p.forEach(function(x){if(x.isConnected){questionsOnly(x);sweep(x)}})})}).observe(document.body,{childList:true,subtree:true});
 }
 
 /* remember the last chapter or module opened, for "Study this next" on the student page */
