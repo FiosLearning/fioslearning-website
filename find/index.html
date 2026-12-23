@@ -206,6 +206,16 @@ function loadTY(){
           add(Object.assign({t:f[0],title:t+f[1]+x.title,url:p+f[2],tonly:f[0]==="ppt"||f[0]==="plan",fmt:/pptx$/.test(f[2])?"PowerPoint (.pptx)":"PDF"},b))});
       });
       (D.programme||[]).forEach(function(f){add({s:"ty",t:f.teacher?"plan":"act",title:"Missions: "+f.title,url:"../ty/missions/programme/"+f.file,tonly:!!f.teacher,fmt:/zip$/.test(f.file)?"Zip, 15 MB":"PDF",ch:MN,ctl:"Missions: whole programme",extra:"mission missions physics "+f.note,sec:"../ty/#missions-pack"})});
+    }).catch(function(){})).concat(J("../ty/bank/index.json").then(function(B){
+      B.sets.forEach(function(s,i){
+        var no=MN+1+i,dir="../ty/bank/"+s.id+"/",home="../ty/#m-bank-"+s.id;CHS.ty.push([no,s.title]);
+        (s.shared||[]).forEach(function(f){add({s:"ty",t:f.teacher?"plan":"act",tonly:!!f.teacher,title:f.title+": "+s.title,url:dir+"shared/"+f.file,fmt:"PDF",ch:no,ctl:s.title,extra:(f.note||"")+" "+s.blurb,sec:home})});
+        s.lessons.forEach(function(l){
+          var b={s:"ty",ch:no,ctl:s.title+" · Lesson "+l.n,extra:l.topic+" "+l.big+" "+l.blurb+" "+s.title,sec:home+"-"+l.n},p=dir+l.folder+"/";
+          [["ppt","Slides","slides.pptx"],["plan","Teacher guide","teacher-guide.pdf"],["plan","Answer key","answer-key.pdf"],["ws","Worksheet","worksheet.pdf"],["act","At-home version","at-home.pdf"]].concat((l.extras||[]).map(function(e){return [e.teacher?"plan":"act",e.title,e.file]})).forEach(function(f){
+            add(Object.assign({t:f[0],tonly:f[0]==="ppt"||f[0]==="plan",title:f[1]+": "+l.title,url:p+f[2],fmt:/pptx$/.test(f[2])?"PowerPoint (.pptx)":"PDF"},b))});
+        });
+      });
     }).catch(function(){})));
   });
 }

@@ -1,0 +1,460 @@
+{
+ "id": "bad-science",
+ "title": "Bad Science Busters",
+ "kind": "one-off",
+ "icon": "🕵️",
+ "blurb": "Three lessons in spotting rip-offs, dodgy graphs and fake proof. Students learn the tricks, then try them out on each other.",
+ "big_idea": "Before you believe it, buy it or share it, ask for the evidence.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Teacher guide",
+   "note": "Which lesson to pick, how they run and how to assess",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Kit for all 3 lessons, class of 24",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print and how many",
+   "teacher": true
+  },
+  {
+   "file": "portfolio.pdf",
+   "title": "Student portfolio",
+   "note": "Cover, tracker, best work pages and a final reflection",
+   "teacher": false
+  },
+  {
+   "file": "certificates.pdf",
+   "title": "Certificates",
+   "note": "3 awards to print",
+   "teacher": false
+  },
+  {
+   "file": "nonsense-detector-poster.pdf",
+   "title": "Nonsense detector poster",
+   "note": "Seven questions for the classroom wall",
+   "teacher": false
+  },
+  {
+   "file": "claim-checker.pdf",
+   "title": "Claim checker sheet",
+   "note": "One page to test any claim you meet, at home or in class",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "folder": "L01",
+   "title": "The Rip-off Radar",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 5,
+   "laptops": true,
+   "big": "How do you spot a health claim that is trying to rip you off?",
+   "blurb": "Moon water, magic bracelets and brown foot patches. Teams tear apart six fake adverts, then sort real health claims into fact and fiction.",
+   "learn": [
+    "Spot eight common tricks in adverts.",
+    "Ask the right questions about evidence.",
+    "Rewrite a bad claim so that it is honest."
+   ],
+   "hook": [
+    "The world's most dangerous chemical",
+    "Read this in a very serious voice: \"We must ban dihydrogen monoxide. It is in our rivers and in our food. Breathing it in can kill. It is found in every tumour. It rusts metal. And schools give it to children every day.\"",
+    "Ask: \"Hands up: who would sign my petition to ban it?\" Count the hands.",
+    "Reveal: dihydrogen monoxide is H₂O. Water. Say: \"Every word was true. That is how good people get fooled.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Starter",
+     "Show slide 2. Students write their answer and a reason on the worksheet. No wrong answers yet."
+    ],
+    [
+     "5–12",
+     "Hook: The world's most dangerous chemical",
+     "Read this in a very serious voice: \"We must ban dihydrogen monoxide. It is in our rivers and in our food. Breathing it in can kill. It is found in every tumour. It rusts metal. And schools give it to children every day.\" Ask: \"Hands up: who would sign my petition to ban it?\" Count the hands. Reveal: dihydrogen monoxide is H₂O. Water. Say: \"Every word was true. That is how good people get fooled.\""
+    ],
+    [
+     "12–15",
+     "Set up",
+     "Go through how to win, the set-up and the safety points. Hand out the kit."
+    ],
+    [
+     "15–20",
+     "Learn the tricks",
+     "Look at the eight tricks on the slide. Can your team think of a real advert for each one? Teacher: Go fast. Ask for one example of each from the class."
+    ],
+    [
+     "20–31",
+     "Tear them apart",
+     "Take the six adverts. Mark every trick you find. Write the trick numbers in your table. Give each advert a Rip-off Score from 1 to 10. Teacher: Each advert has at least three tricks. Do not collect answers until the end."
+    ],
+    [
+     "31–37",
+     "Make it honest",
+     "Pick the worst advert. Rewrite it so that every word is true. Keep it short. Read it out in your best TV voice. Teacher: Example: \"Moon Water. It is water. It costs €12. Your tap has the same stuff.\""
+    ],
+    [
+     "37–45",
+     "Myth or fact?",
+     "Your teacher reads a claim. Hold up M or F. Write down one reason. See what the evidence really says. Teacher: Pause for the vote before you show the answers."
+    ],
+    [
+     "45–53",
+     "Share and explain",
+     "Which advert got the highest Rip-off Score? Which trick works best on you? What question will you ask the next time you see a claim like this? Reveal the key idea on the slides."
+    ],
+    [
+     "53–60",
+     "Exit ticket and tidy up",
+     "Three exit questions, then the portfolio box on the worksheet. Tidy up and announce the winners."
+    ]
+   ],
+   "equipment": [
+    [
+     "Advert cards",
+     "6 sets",
+     "Print one page per team"
+    ],
+    [
+     "Highlighters or coloured pens",
+     "6",
+     ""
+    ],
+    [
+     "Laptops",
+     "6",
+     "Optional"
+    ]
+   ],
+   "before": [
+    "Print the advert cards.",
+    "Practise the water petition with a straight face."
+   ],
+   "safety": [
+    "All the products are made up. Do not mock products that students or their families use.",
+    "If a student has a health worry, point them to a parent, GP or pharmacist.",
+    "Remind students never to stop a medicine because of something they saw online."
+   ],
+   "explain": "Health claims should be backed by fair tests: many people, split at random, with a comparison group. Stories and celebrities are not evidence. People often feel better because they expect to (the placebo effect) or because they would have got better anyway. Vague or scary words are a warning sign.",
+   "expect": "Most classes vote to ban water: often more than half of the hands go up. Teams usually find 15 to 25 tricks across the six adverts.",
+   "tips": [
+    "Commit to the water speech. If someone works it out, wink at them to stay quiet.",
+    "Offer to swap in an advert from this week that you have screened yourself.",
+    "Keep the tone kind. Clever people get fooled too."
+   ],
+   "extension": "Write three questions you would ask the company behind BrainBoost Gum.",
+   "home": "Find three health or beauty claims and score them with the Rip-off Radar.",
+   "keywords": [
+    [
+     "Claim",
+     "Something that a person says is true."
+    ],
+    [
+     "Evidence",
+     "Facts from tests that support or go against a claim."
+    ],
+    [
+     "Placebo",
+     "A fake treatment. People may feel better just because they expect to."
+    ],
+    [
+     "Comparison group",
+     "People in a test who do not get the real product."
+    ],
+    [
+     "Anecdote",
+     "One person's story."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "advert-cards.pdf",
+     "title": "Advert cards",
+     "note": "Six fake adverts. One page per team.",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "folder": "L02",
+   "title": "Graph Crimes",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 5,
+   "laptops": false,
+   "big": "Can a graph lie to you, even if every number in it is true?",
+   "blurb": "Detectives arrest six guilty graphs, then cross to the dark side and use honest numbers to tell an outrageous lie.",
+   "learn": [
+    "Spot six ways that graphs mislead.",
+    "Redraw a bad graph honestly.",
+    "Explain why \"linked\" does not mean \"caused by\"."
+   ],
+   "hook": [
+    "Same numbers, two stories",
+    "Show the two graphs on the slide. Say: \"A school tried a new study plan. Graph A or Graph B: which one would the principal put on the website?\"",
+    "Then: \"Which one would a grumpy parent put online?\"",
+    "Reveal: \"They are the same numbers: 74 and 78. Nobody lied. But somebody was fooled.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Starter",
+     "Show slide 2. Students write their answer and a reason on the worksheet. No wrong answers yet."
+    ],
+    [
+     "5–12",
+     "Hook: Same numbers, two stories",
+     "Show the two graphs on the slide. Say: \"A school tried a new study plan. Graph A or Graph B: which one would the principal put on the website?\" Then: \"Which one would a grumpy parent put online?\" Reveal: \"They are the same numbers: 74 and 78. Nobody lied. But somebody was fooled.\""
+    ],
+    [
+     "12–15",
+     "Set up",
+     "Go through how to win, the set-up and the safety points. Hand out the kit."
+    ],
+    [
+     "15–25",
+     "Arrest the graphs",
+     "Look at the six exhibits. Each one is guilty of a crime. Write down what is misleading. Decide who would want people to believe it. Teacher: Walk around as the chief inspector. Ask: \"What would this look like if it were honest?\""
+    ],
+    [
+     "25–31",
+     "Graph Court",
+     "Your teacher picks a team for each exhibit. Read out the charge and suggest a fix. Other teams can add evidence for a bonus point. Teacher: One minute for each exhibit. Show the charge sheet as you go."
+    ],
+    [
+     "31–45",
+     "The Lying Contest",
+     "Use the real data on your sheet: average scores in a school, month by month. Half the teams must \"prove\" that scores are soaring. The other half must \"prove\" that they are crashing. Rule: every number must be true. Everything else is up to you. Add a headline. Then swap and name each other's crimes. Teacher: Soaring: June to August, with the axis from 59 to 68. Crashing: August to September only. Honest: the whole year from 0 to 100 is almost flat."
+    ],
+    [
+     "45–53",
+     "Share and explain",
+     "Which graph would have fooled you? What was the best lie in the contest? What will you check first from now on? Reveal the key idea on the slides."
+    ],
+    [
+     "53–60",
+     "Exit ticket and tidy up",
+     "Three exit questions, then the portfolio box on the worksheet. Tidy up and announce the winners."
+    ]
+   ],
+   "equipment": [
+    [
+     "Exhibit sheets",
+     "6 to 12",
+     "One per team or pair"
+    ],
+    [
+     "Squared or graph paper",
+     "30 sheets",
+     "A maths copy will do"
+    ],
+    [
+     "Rulers and coloured pencils",
+     "12 sets",
+     ""
+    ]
+   ],
+   "before": [
+    "Print the exhibits.",
+    "Put up a sign saying \"Graph Court\" if you want to go all in."
+   ],
+   "safety": [
+    "No special risks."
+   ],
+   "explain": "A graph can mislead even with true numbers. Common tricks are cutting the axis, showing only some of the data, using pictures that grow in two directions, asking the wrong people, and giving percentages without real numbers. Two things that rise together are correlated, but that does not mean that one causes the other.",
+   "expect": "Most teams find exhibits 1, 5 and 6 quickly. Exhibits 2 and 3 are harder. In the contest, the same 12 numbers produce opposite headlines, which always gets a laugh.",
+   "tips": [
+    "Give the Lying Contest winner a \"Most Dangerous Mind\" title.",
+    "Collect misleading graphs from the news through the year for a wall of shame.",
+    "Finish by saying: \"Use your powers for good.\""
+   ],
+   "extension": "A study finds that students who eat breakfast get better marks. Give two other reasons for the link.",
+   "home": "Draw one misleading and one honest graph from the same numbers, then check a graph from the news.",
+   "keywords": [
+    [
+     "Axis",
+     "The line with the scale at the side or bottom of a graph."
+    ],
+    [
+     "Biased sample",
+     "A group that does not represent everyone."
+    ],
+    [
+     "Cherry picking",
+     "Showing only the data that suits you."
+    ],
+    [
+     "Correlation",
+     "When two things change together."
+    ],
+    [
+     "Cause",
+     "What makes something happen."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "exhibits.pdf",
+     "title": "The six exhibits",
+     "note": "Six misleading graphs. One page per team or pair.",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "folder": "L03",
+   "title": "Con Artists",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "Could you sell a jar of air for €45?",
+   "blurb": "First the class gets conned by a \"personality test\". Then teams use every trick in the book to sell rubbish, while Science Police hunt the lies.",
+   "learn": [
+    "Explain why vague claims feel true.",
+    "Use persuasion tricks and spot them in others.",
+    "Design a fair test that would catch a con."
+   ],
+   "hook": [
+    "The profile that knows you",
+    "Say: \"I put your birth months into a personality program. Read your profile. Tell nobody.\" Ask for a show of fingers: how accurate is it, 0 to 5? Most give 4 or 5.",
+    "Now say: \"Swap with the person beside you and read theirs.\"",
+    "Wait for the noise. Every profile is the same. Say: \"You have just been conned. Today you learn how it is done.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Starter",
+     "While students write, hand out the \"personal profiles\" face down, one each, as if each one is different. Say that you matched them by month of birth. Students keep them private and circle a score from 0 to 5."
+    ],
+    [
+     "5–12",
+     "Hook: The profile that knows you",
+     "Say: \"I put your birth months into a personality program. Read your profile. Tell nobody.\" Ask for a show of fingers: how accurate is it, 0 to 5? Most give 4 or 5. Now say: \"Swap with the person beside you and read theirs.\" Wait for the noise. Every profile is the same. Say: \"You have just been conned. Today you learn how it is done.\""
+    ],
+    [
+     "12–15",
+     "Set up",
+     "Go through how to win, the set-up and the safety points. Hand out the kit."
+    ],
+    [
+     "15–26",
+     "Build the con",
+     "Take your product card. It does nothing special. Sell it as something amazing. Use at least four tricks: miracle words, star power, a story, sciencey words, fear or rush, missing numbers, \"natural\", or a vague promise. Make a poster and a 60 second TV advert. Teacher: The best adverts sound almost believable. Challenge them: no outright lies that a customer could check in one second."
+    ],
+    [
+     "26–36",
+     "Showtime",
+     "Each team performs its advert. Everyone else is the Science Police. Write down each trick you spot. After each advert, call out the tricks for €50 each. Teacher: About 90 seconds per team including the police. Take three tricks at most for each advert."
+    ],
+    [
+     "36–39",
+     "Spend your money",
+     "Which product do you almost want? Split your €100 between the other teams. Add up the sales. Teacher: Ask: \"Why did you pay for a jar of air?\""
+    ],
+    [
+     "39–45",
+     "Catch the con",
+     "Pick the best-selling product. Plan a fair test to find out if it really works. Use a fake version so that nobody knows who has the real one. Teacher: A good plan has many people, random groups, a fake version, and something you can measure."
+    ],
+    [
+     "45–53",
+     "Share and explain",
+     "Which advert almost got your real money? Which trick was used the most? How would you test the winning product? Reveal the key idea on the slides."
+    ],
+    [
+     "53–60",
+     "Exit ticket and tidy up",
+     "Three exit questions, then the portfolio box on the worksheet. Tidy up and announce the winners."
+    ]
+   ],
+   "equipment": [
+    [
+     "Personal profile sheets",
+     "24",
+     "All the same! Hand out face down"
+    ],
+    [
+     "Product cards",
+     "1 set",
+     "One per team"
+    ],
+    [
+     "Real props",
+     "6",
+     "Optional: elastic band, stone, paper cup, pencil, sock, empty jar"
+    ],
+    [
+     "A3 paper and markers",
+     "6 sets",
+     ""
+    ]
+   ],
+   "before": [
+    "Print 24 profiles. Write a different first name on each one if you have time.",
+    "Collect the props if you are using them.",
+    "Do not leave a spare profile lying around."
+   ],
+   "safety": [
+    "Tell the class clearly at the end that the profile was a trick and that everyone falls for it.",
+    "Do not single out anyone who gave a low or a high score.",
+    "Adverts must not make jokes about real students or real illnesses."
+   ],
+   "explain": "The profile trick is called the Barnum or Forer effect. Vague statements feel personal, and we remember the parts that fit. Horoscopes and online quizzes use it. Adverts also use stories, fear and hope. A blind test, in which nobody knows who has the real product, stops our expectations from fooling us.",
+   "expect": "The average profile score is usually about 4 out of 5. In the first study in 1949 it was 4.3. Jars of air and stones often outsell the more useful products.",
+   "tips": [
+    "Play it straight during the starter. The reveal is worth it.",
+    "Do this lesson before students can warn the next class.",
+    "Give a trophy for the best jar of air."
+   ],
+   "extension": "Write a horoscope that could be true for anyone in the world today.",
+   "home": "Read someone the wrong horoscope, score how well it fits and explain why.",
+   "keywords": [
+    [
+     "Vague",
+     "Not clear or exact."
+    ],
+    [
+     "Blind test",
+     "A test where people do not know if they got the real thing."
+    ],
+    [
+     "Placebo",
+     "A fake version used in a test."
+    ],
+    [
+     "Random",
+     "Decided by chance, so the groups are fair."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "personal-profile.pdf",
+     "title": "Personal profile",
+     "note": "The trick for the starter. Every copy is the same.",
+     "teacher": true
+    },
+    {
+     "file": "product-cards.pdf",
+     "title": "Product cards",
+     "note": "One card per team.",
+     "teacher": false
+    }
+   ]
+  }
+ ]
+}
