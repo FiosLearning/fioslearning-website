@@ -1883,6 +1883,577 @@
      ]
     }
    ]
+  },
+  {
+   "id": "one-off-lessons",
+   "title": "One-off Lessons",
+   "kind": "one-off",
+   "icon": "⚡",
+   "blurb": "Ten single 60-minute lessons built around a contest, a mystery or a surprise. Pick any one, any week.",
+   "shared": [
+    {
+     "file": "teacher-guide.pdf",
+     "title": "Teacher guide",
+     "note": "Which lesson to pick and how they all run",
+     "teacher": true
+    },
+    {
+     "file": "equipment-lists.pdf",
+     "title": "Equipment lists",
+     "note": "Kit for all ten lessons, class of 24",
+     "teacher": true
+    },
+    {
+     "file": "printing-checklist.pdf",
+     "title": "Printing checklist",
+     "note": "What to print and how many",
+     "teacher": true
+    },
+    {
+     "file": "role-cards.pdf",
+     "title": "Role cards",
+     "note": "Four roles for each lesson",
+     "teacher": false
+    },
+    {
+     "file": "portfolio.pdf",
+     "title": "Student portfolio",
+     "note": "Cover, tracker and all ten portfolio pages",
+     "teacher": false
+    },
+    {
+     "file": "certificates.pdf",
+     "title": "Certificates",
+     "note": "Five awards to print",
+     "teacher": false
+    }
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "folder": "L01",
+     "title": "Fool Your Brain",
+     "topic": "Biology",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 20,
+     "laptops": false,
+     "big": "Can you trust what you see, smell and feel?",
+     "blurb": "Six stations where students trick each other: wrong-colour smells, lying lines and a false hand that starts to feel real.",
+     "extras": [
+      {
+       "file": "station-cards.pdf",
+       "title": "Station cards",
+       "note": "Put one on each table",
+       "teacher": false
+      },
+      {
+       "file": "colour-cards.pdf",
+       "title": "Colour cards A and B",
+       "note": "Print in colour for station 1",
+       "teacher": false
+      },
+      {
+       "file": "illusions.pdf",
+       "title": "Illusion sheets",
+       "note": "Print in colour for station 3",
+       "teacher": false
+      },
+      {
+       "file": "smell-answers.pdf",
+       "title": "Smell answer card",
+       "note": "Teacher only. Turn over at the end",
+       "teacher": true
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, steps and sentence starters",
+       "teacher": false
+      },
+      {
+       "file": "quick-quiz.pdf",
+       "title": "Quick quiz",
+       "note": "Six questions. Answers are in the answer key",
+       "teacher": false
+      },
+      {
+       "file": "portfolio-page.pdf",
+       "title": "Portfolio page",
+       "note": "One page to keep or assess",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Group results sheet",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "folder": "L02",
+     "title": "Who Stole the Biscuits?",
+     "topic": "Chemistry",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 20,
+     "laptops": false,
+     "big": "Three clues, six suspects. Who took the staff room biscuits?",
+     "blurb": "A lab whodunnit. Groups split ink, sort fingerprints and test a white powder to name the thief.",
+     "extras": [
+      {
+       "file": "suspect-cards.pdf",
+       "title": "Suspect cards",
+       "note": "One set per group",
+       "teacher": false
+      },
+      {
+       "file": "print-guide.pdf",
+       "title": "Fingerprint guide and scene print",
+       "note": "One per group",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, steps and sentence starters",
+       "teacher": false
+      },
+      {
+       "file": "quick-quiz.pdf",
+       "title": "Quick quiz",
+       "note": "Six questions. Answers are in the answer key",
+       "teacher": false
+      },
+      {
+       "file": "portfolio-page.pdf",
+       "title": "Portfolio page",
+       "note": "One page to keep or assess",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Group results sheet",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "folder": "L03",
+     "title": "The Great Crisp Packet Challenge",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 10,
+     "laptops": false,
+     "big": "Can you post a single crisp without breaking it?",
+     "blurb": "One crisp, one tiny parcel and a very rough courier. The lightest parcel with an unbroken crisp wins.",
+     "extras": [
+      {
+       "file": "courier-cards.pdf",
+       "title": "Courier cards",
+       "note": "One set for the class. Shuffle and turn over three",
+       "teacher": false
+      },
+      {
+       "file": "parcel-labels.pdf",
+       "title": "Parcel labels",
+       "note": "One label per group. Cut out and stick on",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, steps and sentence starters",
+       "teacher": false
+      },
+      {
+       "file": "quick-quiz.pdf",
+       "title": "Quick quiz",
+       "note": "Six questions. Answers are in the answer key",
+       "teacher": false
+      },
+      {
+       "file": "portfolio-page.pdf",
+       "title": "Portfolio page",
+       "note": "One page to keep or assess",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Group results sheet",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "folder": "L04",
+     "title": "Slime Lab",
+     "topic": "Chemistry",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 15,
+     "laptops": false,
+     "big": "What recipe makes the stretchiest slime?",
+     "blurb": "Change one ingredient, make three slimes, then enter the best one in the Slime Olympics.",
+     "extras": [
+      {
+       "file": "olympics-cards.pdf",
+       "title": "Slime Olympics cards",
+       "note": "One set per group",
+       "teacher": false
+      },
+      {
+       "file": "medal-cards.pdf",
+       "title": "Medal cards",
+       "note": "One sheet for the class. Print on card if you can",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, steps and sentence starters",
+       "teacher": false
+      },
+      {
+       "file": "quick-quiz.pdf",
+       "title": "Quick quiz",
+       "note": "Six questions. Answers are in the answer key",
+       "teacher": false
+      },
+      {
+       "file": "portfolio-page.pdf",
+       "title": "Portfolio page",
+       "note": "One page to keep or assess",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Group results sheet",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "folder": "L05",
+     "title": "Extract Your DNA",
+     "topic": "Biology",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 20,
+     "laptops": false,
+     "big": "Can you see your own DNA with things from a kitchen?",
+     "blurb": "Students pull DNA out of fruit, then out of their own cheek cells, and fish it out as white threads.",
+     "extras": [
+      {
+       "file": "step-cards.pdf",
+       "title": "Step cards",
+       "note": "One set per group. Keep them dry",
+       "teacher": false
+      },
+      {
+       "file": "debate-cards.pdf",
+       "title": "DNA debate cards",
+       "note": "One set for the class",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, steps and sentence starters",
+       "teacher": false
+      },
+      {
+       "file": "quick-quiz.pdf",
+       "title": "Quick quiz",
+       "note": "Six questions. Answers are in the answer key",
+       "teacher": false
+      },
+      {
+       "file": "portfolio-page.pdf",
+       "title": "Portfolio page",
+       "note": "One page to keep or assess",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Group results sheet",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "folder": "L06",
+     "title": "Paper Bridge Showdown",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 5,
+     "laptops": false,
+     "big": "How many coins can one sheet of paper hold?",
+     "blurb": "One sheet of A4, a 20 cm gap and a cup of coins. Teams fold, test and bet on the winner.",
+     "extras": [
+      {
+       "file": "shape-cards.pdf",
+       "title": "Shape cards",
+       "note": "One set per group",
+       "teacher": false
+      },
+      {
+       "file": "betting-slips.pdf",
+       "title": "Betting slips",
+       "note": "Cut out one per group. You have 100 points",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, steps and sentence starters",
+       "teacher": false
+      },
+      {
+       "file": "quick-quiz.pdf",
+       "title": "Quick quiz",
+       "note": "Six questions. Answers are in the answer key",
+       "teacher": false
+      },
+      {
+       "file": "portfolio-page.pdf",
+       "title": "Portfolio page",
+       "note": "One page to keep or assess",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Group results sheet",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "folder": "L07",
+     "title": "Zombie Outbreak",
+     "topic": "Biology",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 20,
+     "laptops": false,
+     "big": "How fast can one zombie infect the whole class?",
+     "blurb": "One cup is secretly infected. After three swaps, the class finds out who turned, then hunts for patient zero.",
+     "extras": [
+      {
+       "file": "contact-lists.pdf",
+       "title": "Contact lists",
+       "note": "One slip per student",
+       "teacher": false
+      },
+      {
+       "file": "sticker-cards.pdf",
+       "title": "Badge cards",
+       "note": "Print once. Cut out and tape on. 12 protected and 12 survivor",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, steps and sentence starters",
+       "teacher": false
+      },
+      {
+       "file": "quick-quiz.pdf",
+       "title": "Quick quiz",
+       "note": "Six questions. Answers are in the answer key",
+       "teacher": false
+      },
+      {
+       "file": "portfolio-page.pdf",
+       "title": "Portfolio page",
+       "note": "One page to keep or assess",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Group results sheet",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "folder": "L08",
+     "title": "Fake or Fact?",
+     "topic": "Science skills",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 10,
+     "laptops": true,
+     "big": "Can you tell a real science clip from a fake one?",
+     "blurb": "Teams bet points on 12 viral science claims, test three of them at their desks, and learn how to spot a fake.",
+     "extras": [
+      {
+       "file": "bet-cards.pdf",
+       "title": "Bet cards",
+       "note": "One set per group. Cut out",
+       "teacher": false
+      },
+      {
+       "file": "clip-cards.pdf",
+       "title": "Clip cards",
+       "note": "For a version with no projector. No answers on these",
+       "teacher": false
+      },
+      {
+       "file": "clip-answers.pdf",
+       "title": "Clip answers",
+       "note": "All 12 verdicts on one page",
+       "teacher": true
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, steps and sentence starters",
+       "teacher": false
+      },
+      {
+       "file": "quick-quiz.pdf",
+       "title": "Quick quiz",
+       "note": "Six questions. Answers are in the answer key",
+       "teacher": false
+      },
+      {
+       "file": "portfolio-page.pdf",
+       "title": "Portfolio page",
+       "note": "One page to keep or assess",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Group results sheet",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "folder": "L09",
+     "title": "Survive the Crash",
+     "topic": "Earth and space",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 5,
+     "laptops": false,
+     "big": "Your plane is down in the snow. What do you save first?",
+     "blurb": "Four survivors, twelve items and a frozen forest. Rank them, defend them, then see what the science says.",
+     "extras": [
+      {
+       "file": "item-cards.pdf",
+       "title": "Item cards",
+       "note": "One set per group. Cut out and shuffle",
+       "teacher": false
+      },
+      {
+       "file": "story-twist-cards.pdf",
+       "title": "Story and twist cards",
+       "note": "One set for the class",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, steps and sentence starters",
+       "teacher": false
+      },
+      {
+       "file": "quick-quiz.pdf",
+       "title": "Quick quiz",
+       "note": "Six questions. Answers are in the answer key",
+       "teacher": false
+      },
+      {
+       "file": "portfolio-page.pdf",
+       "title": "Portfolio page",
+       "note": "One page to keep or assess",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Group results sheet",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "folder": "L10",
+     "title": "Film Science Fails",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 10,
+     "laptops": false,
+     "big": "Could that film stunt really happen?",
+     "blurb": "Eight classic film stunts go on trial. Groups give a verdict, test the science at their desks, then rewrite one scene so it works.",
+     "extras": [
+      {
+       "file": "scene-cards.pdf",
+       "title": "Scene cards",
+       "note": "One set per group",
+       "teacher": false
+      },
+      {
+       "file": "storyboard.pdf",
+       "title": "Storyboard",
+       "note": "One per group",
+       "teacher": false
+      },
+      {
+       "file": "scene-verdicts.pdf",
+       "title": "Scene verdicts",
+       "note": "All eight answers on one page",
+       "teacher": true
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, steps and sentence starters",
+       "teacher": false
+      },
+      {
+       "file": "quick-quiz.pdf",
+       "title": "Quick quiz",
+       "note": "Six questions. Answers are in the answer key",
+       "teacher": false
+      },
+      {
+       "file": "portfolio-page.pdf",
+       "title": "Portfolio page",
+       "note": "One page to keep or assess",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Group results sheet",
+       "teacher": false
+      }
+     ]
+    }
+   ]
   }
  ]
 }
