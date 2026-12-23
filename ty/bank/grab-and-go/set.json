@@ -1,0 +1,2723 @@
+{
+ "id": "grab-and-go",
+ "title": "Grab-and-Go Lessons",
+ "kind": "one-off",
+ "icon": "🎒",
+ "blurb": "Twenty single lessons that need little or no equipment. Great for a free class, a wet Friday or a cover teacher.",
+ "big_idea": "Great science can start with a coin, a cup or a good question.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Teacher guide",
+   "note": "Which lesson to pick, how they run and how to assess",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Kit for all 20 lessons, class of 24",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print and how many",
+   "teacher": true
+  },
+  {
+   "file": "portfolio.pdf",
+   "title": "Student portfolio",
+   "note": "Cover, tracker, best work pages and a final reflection",
+   "teacher": false
+  },
+  {
+   "file": "certificates.pdf",
+   "title": "Certificates",
+   "note": "4 awards to print",
+   "teacher": false
+  },
+  {
+   "file": "team-role-cards.pdf",
+   "title": "Team role cards",
+   "note": "Four jobs for each team. Works with any lesson.",
+   "teacher": false
+  },
+  {
+   "file": "score-sheet.pdf",
+   "title": "Team score sheet",
+   "note": "Keep a running score over the term",
+   "teacher": true
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "folder": "L01",
+   "title": "Program Your Teacher",
+   "topic": "Technology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 5,
+   "laptops": false,
+   "big": "Could you write instructions so clear that even a robot could not get them wrong?",
+   "blurb": "The teacher becomes a very stupid robot that does exactly what it is told. Teams learn to write code that works, with no computers.",
+   "learn": [
+    "Write clear instructions in the right order.",
+    "Find and fix bugs in a program.",
+    "Use a loop to make a program shorter."
+   ],
+   "hook": [
+    "The world's worst robot",
+    "Put the jam jar, bread, plate and spoon (or a school jacket) on the desk. Say: \"I am a robot. I do exactly what I am told, and nothing else.\"",
+    "Ask students to call out instructions. Follow them literally. \"Put the jam on the bread\" means the closed jar goes on top of the loaf.",
+    "Freeze after 3 minutes, usually in a mess. Ask: \"Whose fault is that? The robot, or the programmer?\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Starter",
+     "Show slide 2. Students write their answer and a reason on the worksheet. No wrong answers yet."
+    ],
+    [
+     "5–12",
+     "Hook: The world's worst robot",
+     "Put the jam jar, bread, plate and spoon (or a school jacket) on the desk. Say: \"I am a robot. I do exactly what I am told, and nothing else.\" Ask students to call out instructions. Follow them literally. \"Put the jam on the bread\" means the closed jar goes on top of the loaf. Freeze after 3 minutes, usually in a mess. Ask: \"Whose fault is that? The robot, or the programmer?\""
+    ],
+    [
+     "12–15",
+     "Set up",
+     "Go through how to win, the set-up and the safety points. Hand out the kit."
+    ],
+    [
+     "15–25",
+     "Secret Picture",
+     "Work in pairs, back to back. One is the programmer and one is the robot. Programmer: describe your card. Say \"circle\", \"line\" or \"square\", but never say what the picture is. Robot: draw exactly what you hear. No questions allowed. Compare, then swap jobs with a new card. Teacher: Give each pair two different cards. In the second go, let the robot ask yes or no questions and see how much better it gets."
+    ],
+    [
+     "25–37",
+     "Beat the Maze",
+     "Look at the maze on your sheet. The robot starts facing right. Write a program to reach the EXIT using only FORWARD, LEFT and RIGHT. Swap with another team. They act as the robot and trace your program. Now make it shorter using REPEAT. Teacher: Let one team walk its program on the classroom floor. The class calls \"Crash!\" if a step is wrong."
+    ],
+    [
+     "37–45",
+     "Bug Hunt",
+     "Read the three broken programs on your sheet. Trace each one with your finger or draw it. Fix each bug by changing as little as possible. Teacher: If a team is stuck, tell them to draw what the program does, not what it should do."
+    ],
+    [
+     "45–53",
+     "Share and explain",
+     "What was the funniest mistake your robot made? Which team had the shortest maze program? What makes an instruction clear? Reveal the key idea on the slides."
+    ],
+    [
+     "53–60",
+     "Exit ticket and tidy up",
+     "Three exit questions, then the portfolio box on the worksheet. Tidy up and announce the winners."
+    ]
+   ],
+   "equipment": [
+    [
+     "Bread, jam, plate and spoon",
+     "1 of each",
+     "Teacher demo only. A school jacket works just as well (\"Put on the jacket\")."
+    ],
+    [
+     "Blank A4 paper",
+     "24 sheets",
+     "For the secret picture"
+    ],
+    [
+     "Pencils",
+     "24",
+     ""
+    ]
+   ],
+   "before": [
+    "Put the demo items on the front desk.",
+    "Print and cut the secret picture cards.",
+    "Clear a floor space of about 3 m by 3 m if you want to walk the maze."
+   ],
+   "safety": [
+    "Nobody eats the sandwich.",
+    "Keep bags out of the walking space.",
+    "Use a plastic or blunt knife, or just a spoon."
+   ],
+   "explain": "A computer follows an algorithm, a list of exact steps in order. It cannot guess what you mean, so a missing or misplaced step is a bug. Programmers test, find the bug and fix it, and use loops so they do not have to write the same steps again.",
+   "expect": "The first drawings are usually wrong in size and position. The maze needs 15 commands without a loop. With a loop it is one line: REPEAT 4 [ FORWARD 1, LEFT, FORWARD 1, RIGHT ].",
+   "tips": [
+    "The more literal you are in the hook, the better the lesson goes. Do not help.",
+    "Ask teams to read their program aloud while another student points at the maze.",
+    "No jam or bread needed: \"Program me to put on this jacket\" is just as funny."
+   ],
+   "extension": "Write a program that makes a robot draw a triangle with three equal sides. What angle must it turn?",
+   "home": "Write instructions for a simple job, test them on someone who follows them exactly, then fix the bugs.",
+   "keywords": [
+    [
+     "Algorithm",
+     "A list of steps, in order, to do a job."
+    ],
+    [
+     "Program",
+     "An algorithm written so a computer can follow it."
+    ],
+    [
+     "Bug",
+     "A mistake in a program."
+    ],
+    [
+     "Loop",
+     "Steps that repeat."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "secret-picture-cards.pdf",
+     "title": "Secret picture cards",
+     "note": "One sheet per 6 pairs. Cut into 6 cards.",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "folder": "L02",
+   "title": "The Great Dinosaur Whodunnit",
+   "topic": "Earth and space",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "Who, or what, killed the dinosaurs?",
+   "blurb": "Four suspects, twelve clues and one very big crime scene. Detective teams change their minds as each round of evidence arrives.",
+   "learn": [
+    "Use evidence to compare ideas.",
+    "Change your mind when new evidence arrives.",
+    "Explain the best theory for how the dinosaurs died out."
+   ],
+   "hook": [
+    "The biggest cold case ever",
+    "Dim the lights. Say: \"Victim: every dinosaur except the birds. Time of death: 66 million years ago. Case status: you decide.\"",
+    "Show the four suspects. Teams have 60 seconds to pick one on gut feeling alone.",
+    "Say: \"Real scientists argued about this for decades. Today you get the evidence in the order you need it, and you may change your mind.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Starter",
+     "Show slide 2. Students write their answer and a reason on the worksheet. No wrong answers yet."
+    ],
+    [
+     "5–12",
+     "Hook: The biggest cold case ever",
+     "Dim the lights. Say: \"Victim: every dinosaur except the birds. Time of death: 66 million years ago. Case status: you decide.\" Show the four suspects. Teams have 60 seconds to pick one on gut feeling alone. Say: \"Real scientists argued about this for decades. Today you get the evidence in the order you need it, and you may change your mind.\""
+    ],
+    [
+     "12–15",
+     "Set up",
+     "Go through how to win, the set-up and the safety points. Hand out the kit."
+    ],
+    [
+     "15–23",
+     "Round 1: the crime scene",
+     "Read the four clues aloud in your team. Which suspect does each clue point to? Some fit more than one. Split 100% between the suspects and write it down. Teacher: Do not hint. Expect a wide spread after round 1."
+    ],
+    [
+     "23–31",
+     "Round 2: the lab report",
+     "Read the four new clues. Cross out any suspect that cannot explain the clues. Split your 100% again. Changing your mind is good science. Teacher: Ask: \"Which suspect can put a space metal all over the world?\""
+    ],
+    [
+     "31–38",
+     "Round 3: the smoking gun",
+     "Read the last four clues. Make your final split. Decide if the main culprit had any help. Teacher: Ask: \"Did it act alone?\" Scientists still debate how much the volcanoes added."
+    ],
+    [
+     "38–45",
+     "Closing speeches",
+     "Choose one speaker. You have 30 seconds: \"Our culprit is... Our three best clues are...\" The class votes for the best speech, but not for its own team. Teacher: Keep it fast. Use a visible timer."
+    ],
+    [
+     "45–53",
+     "Share and explain",
+     "How did your percentages change? Which clue was the strongest? Did the asteroid have an accomplice? Reveal the key idea on the slides."
+    ],
+    [
+     "53–60",
+     "Exit ticket and tidy up",
+     "Three exit questions, then the portfolio box on the worksheet. Tidy up and announce the winners."
+    ]
+   ],
+   "equipment": [
+    [
+     "Clue cards",
+     "6 sets",
+     "Print, cut and sort into rounds 1, 2 and 3"
+    ]
+   ],
+   "before": [
+    "Print and cut 6 sets of clue cards.",
+    "Clip each set into its three rounds.",
+    "Do not tell anyone the answer early!"
+   ],
+   "safety": [
+    "No special risks. Keep walkways clear when teams move."
+   ],
+   "explain": "An asteroid about 10 km wide struck Mexico 66 million years ago. Dust, soot and sulfur blocked the Sun and cooled the Earth. Plants died and food chains collapsed. Huge volcanoes in India may have added stress, but the asteroid is the main culprit. Birds are living dinosaurs.",
+   "expect": "After round 1 the votes are spread out. After round 2 most teams move strongly to the asteroid, and after round 3 most are above 70%. Asteroid is the main culprit. Volcanoes are a fair choice for \"accomplice\".",
+   "tips": [
+    "Use a detective voice and a slow reveal. It works even on tired classes.",
+    "Praise teams that change their percentages. That is the main skill of the lesson.",
+    "If time is short, skip the speeches and go straight to the scores."
+   ],
+   "extension": "Write the front page headline for the day the asteroid hit.",
+   "home": "Drop a ball into flour from three heights and measure the craters.",
+   "keywords": [
+    [
+     "Evidence",
+     "Facts that help to show if an idea is true."
+    ],
+    [
+     "Extinction",
+     "When every member of a species has died."
+    ],
+    [
+     "Asteroid",
+     "A large rock that orbits the Sun."
+    ],
+    [
+     "Iridium",
+     "A metal that is rare on Earth but common in asteroids."
+    ],
+    [
+     "Fossil",
+     "The remains or trace of something that lived long ago."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "clue-cards.pdf",
+     "title": "Clue cards",
+     "note": "One set per team. Give them out in three rounds.",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "folder": "L03",
+   "title": "Impossible Balances",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "Why can't you stand up from a chair without leaning forward?",
+   "blurb": "Six body tricks that look easy and are impossible, then a contest to build a stack that hangs right off the edge of the desk.",
+   "learn": [
+    "Find the centre of mass of an object.",
+    "Explain why things topple.",
+    "Use the idea to build a daring stack."
+   ],
+   "hook": [
+    "I bet you can't stand up",
+    "Ask a confident volunteer to sit up straight on a chair, feet flat, arms crossed.",
+    "Say: \"Stand up without leaning forward or moving your feet.\" They cannot do it.",
+    "Let everyone try at once. The room gets loud. Ask: \"You are strong enough. So what is stopping you?\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Starter",
+     "Show slide 2. Students write their answer and a reason on the worksheet. No wrong answers yet."
+    ],
+    [
+     "5–12",
+     "Hook: I bet you can't stand up",
+     "Ask a confident volunteer to sit up straight on a chair, feet flat, arms crossed. Say: \"Stand up without leaning forward or moving your feet.\" They cannot do it. Let everyone try at once. The room gets loud. Ask: \"You are strong enough. So what is stopping you?\""
+    ],
+    [
+     "12–15",
+     "Set up",
+     "Go through how to win, the set-up and the safety points. Hand out the kit."
+    ],
+    [
+     "15–35",
+     "The impossible tour",
+     "Start at the station with your team number. You have 3 minutes at each one. Everyone who wants to can try. Write what happened and draw an X where you think the weight is centred. Move on when the teacher calls. Teacher: Six stations at about 3 minutes each, plus moving time. Call \"Move!\" and keep the pace up."
+    ],
+    [
+     "35–45",
+     "Showdown: hang off the edge",
+     "Use 4 equal books or rulers. Stack them so the top one sticks out as far as possible past the desk edge. No tape, no holding and no weights. Measure from the desk edge to the furthest point. Test, adjust and beat your record. Teacher: With 4 equal items the top one can end up completely past the edge of the desk. Do not tell them until the end."
+    ],
+    [
+     "45–53",
+     "Share and explain",
+     "Which trick surprised you the most? What was your best overhang, and how did you get it? Where in sport do people use this? Reveal the key idea on the slides."
+    ],
+    [
+     "53–60",
+     "Exit ticket and tidy up",
+     "Three exit questions, then the portfolio box on the worksheet. Tidy up and announce the winners."
+    ]
+   ],
+   "equipment": [
+    [
+     "Metre stick",
+     "1 or 2",
+     "Station 4. A sweeping brush also works, and meets nearer the heavy end."
+    ],
+    [
+     "Empty drinks can and water",
+     "1 can, 100 ml",
+     "Station 5"
+    ],
+    [
+     "Card, scissors, tape and 2 cent coins",
+     "2 coins per bird",
+     "Station 6"
+    ],
+    [
+     "Chairs and clear wall space",
+     "2 walls",
+     "Stations 1, 2 and 3"
+    ],
+    [
+     "Equal books, copies or rulers",
+     "24 (4 per team)",
+     "Showdown. Use the same item in every team."
+    ],
+    [
+     "30 cm rulers",
+     "6",
+     "To measure the overhang"
+    ]
+   ],
+   "before": [
+    "Stick a station card at six places around the room.",
+    "Clear two areas of wall.",
+    "Test the tilting can: about 100 ml works for a 330 ml can."
+   ],
+   "safety": [
+    "Anyone with an injury or balance problem can be timekeeper or judge instead.",
+    "One person tries and one person stands ready to catch.",
+    "Mop up spilled water at Station 5 at once."
+   ],
+   "explain": "Every object has a centre of mass, where its weight seems to act. It balances while that point is above its base. In the wall and chair tricks you cannot lean, so you cannot bring your centre of mass over your feet. In the stack, each book must balance on the one below.",
+   "expect": "Stations 1, 2 and 3 are impossible for nearly everyone. The fingers always meet at the middle of the metre stick. The can balances with about 100 ml, but not when empty or full. Best possible overhang with 4 equal items is about the full length of one item (1.04 times).",
+   "tips": [
+    "Let students dare you to try. You will fail too, and they will love it.",
+    "Film nothing: phones stay away. Use a student as commentator instead.",
+    "Give out the \"no hands for 5 seconds\" rule early or there will be arguments."
+   ],
+   "extension": "Can you balance a pencil on its point? What could you add to make it work?",
+   "home": "Try the chair and wall tricks at home and find the balance point of a brush.",
+   "keywords": [
+    [
+     "Centre of mass",
+     "The point where the weight of an object seems to act."
+    ],
+    [
+     "Base",
+     "The area an object stands on."
+    ],
+    [
+     "Stable",
+     "Hard to knock over."
+    ],
+    [
+     "Topple",
+     "To fall over."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "station-cards.pdf",
+     "title": "Station cards",
+     "note": "Stick one card at each station.",
+     "teacher": false
+    },
+    {
+     "file": "balancing-bird.pdf",
+     "title": "Balancing bird template",
+     "note": "For Station 6. Print on card.",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "folder": "L04",
+   "title": "The Fishing Game",
+   "topic": "Environment",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 5,
+   "laptops": false,
+   "big": "If everyone takes what they want, what happens to the sea?",
+   "blurb": "Four fishers share one sea of pasta fish. Get greedy and it is empty in two years. Can your team make a deal that lasts?",
+   "learn": [
+    "Model how a fish population grows and shrinks.",
+    "Explain overfishing.",
+    "Design rules that keep a resource going."
+   ],
+   "hook": [
+    "Free money",
+    "Put 10 pieces of pasta on a desk and pick 4 volunteers. Say: \"Each piece is worth €10 of pretend money. When I say go, take what you want.\"",
+    "It is gone in one second. Then say: \"If you had waited, I would have doubled what was left every minute.\"",
+    "Ask: \"Why did nobody wait?\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Starter",
+     "Show slide 2. Students write their answer and a reason on the worksheet. No wrong answers yet."
+    ],
+    [
+     "5–12",
+     "Hook: Free money",
+     "Put 10 pieces of pasta on a desk and pick 4 volunteers. Say: \"Each piece is worth €10 of pretend money. When I say go, take what you want.\" It is gone in one second. Then say: \"If you had waited, I would have doubled what was left every minute.\" Ask: \"Why did nobody wait?\""
+    ],
+    [
+     "12–15",
+     "Set up",
+     "Go through how to win, the set-up and the safety points. Hand out the kit."
+    ],
+    [
+     "15–24",
+     "Game 1: every fisher for themselves",
+     "Put 40 fish in the sea. No talking! Each year, everyone fishes at the same time for 5 seconds, using one hand. Record your catch and count what is left. Then double what is left, up to 40. Play 5 years, or until the sea is empty. Teacher: Call each year yourself: \"Fish! Stop! Count! Double!\" Most seas crash in year 1 or 2. Let it happen."
+    ],
+    [
+     "24–35",
+     "Game 2: make a deal",
+     "Reset the sea to 40 fish. You now have 2 minutes to talk and agree rules. Write your rules down. What happens to someone who breaks them? Play 5 years again. Teacher: Do not tell them the number of years is 5 until it is over, or they will empty the sea in the last year."
+    ],
+    [
+     "35–45",
+     "Game 3: the cheat",
+     "Your teacher secretly picks one cheat in some teams. Play again with your rules. Stop after 5 years. Vote: who was the cheat? Teacher: Ask everyone to close their eyes. Tap one person in four of the six teams. The cheat tries to catch extra without being noticed."
+    ],
+    [
+     "45–53",
+     "Share and explain",
+     "How long did your sea last in each game? What was your best rule? How did it feel when someone cheated? Reveal the key idea on the slides."
+    ],
+    [
+     "53–60",
+     "Exit ticket and tidy up",
+     "Three exit questions, then the portfolio box on the worksheet. Tidy up and announce the winners."
+    ]
+   ],
+   "equipment": [
+    [
+     "Dry pasta (penne or similar)",
+     "2 bags of 500 g",
+     "About 100 pieces per team. Dry beans or paper scraps also work."
+    ],
+    [
+     "Bowls, trays or A3 sheets",
+     "6",
+     "One sea per team"
+    ],
+    [
+     "Cups",
+     "24",
+     "To hold each catch (optional)"
+    ]
+   ],
+   "before": [
+    "Count or scoop about 100 pieces of pasta for each team.",
+    "Practise the doubling rule once so you can explain it quickly."
+   ],
+   "safety": [
+    "Do not eat the pasta. It has been handled.",
+    "Pick up dropped pasta straight away. It is slippery."
+   ],
+   "explain": "Fish are renewable only if enough are left to breed. In the game, taking 20 of 40 leaves 20, which double back to 40, so 20 a year can last for ever. When each person acts alone, the sea is soon empty. This is called the tragedy of the commons. Agreed rules that people can check fix it.",
+   "expect": "In Game 1 most seas are empty within 1 or 2 years. In Game 2 many teams find the safe limit of 5 fish each. That gives 100 fish over 5 years, compared with about 40 in a crash.",
+   "tips": [
+    "Hands move fast. Say \"gentle hands\" or give each person a spoon.",
+    "The silence in Game 1 matters. It stops them solving the problem too soon.",
+    "Link to real life: EU ministers agree fishing quotas for Irish waters every December."
+   ],
+   "extension": "What if a disease meant that only half of the fish left had a baby? What is the new safe catch?",
+   "home": "Play a mini version with 20 pieces of pasta, with and without a deal.",
+   "keywords": [
+    [
+     "Resource",
+     "Something useful that people take from nature."
+    ],
+    [
+     "Overfishing",
+     "Catching fish faster than they can breed."
+    ],
+    [
+     "Quota",
+     "A limit on how much can be caught."
+    ],
+    [
+     "Sustainable",
+     "Can keep going without running out."
+    ]
+   ]
+  },
+  {
+   "n": 5,
+   "folder": "L05",
+   "title": "Element Speed Dating",
+   "topic": "Chemistry",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "Why do some elements bond at first sight, while others never bond at all?",
+   "blurb": "Every student becomes an element with electrons to give or take. Ninety-second dates, instant rejections and one big chemical wedding.",
+   "learn": [
+    "Explain why atoms bond.",
+    "Match metals and non-metals using outer electrons.",
+    "Write simple formulas such as NaCl and MgF₂."
+   ],
+   "hook": [
+    "The most dangerous couple in chemistry",
+    "Say: \"Partner one explodes in water. Partner two is a poisonous gas. They meet, and they bond. What do they become?\"",
+    "Take guesses. Then hold up a salt shaker: sodium + chlorine = table salt.",
+    "Say: \"Today you are the elements. Find your match before the bell.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Starter",
+     "Show slide 2. Students write their answer and a reason on the worksheet. No wrong answers yet."
+    ],
+    [
+     "5–12",
+     "Hook: The most dangerous couple in chemistry",
+     "Say: \"Partner one explodes in water. Partner two is a poisonous gas. They meet, and they bond. What do they become?\" Take guesses. Then hold up a salt shaker: sodium + chlorine = table salt. Say: \"Today you are the elements. Find your match before the bell.\""
+    ],
+    [
+     "12–15",
+     "Set up",
+     "Go through how to win, the set-up and the safety points. Hand out the kit."
+    ],
+    [
+     "15–19",
+     "Get into character",
+     "Read your card. Do you give or take electrons? How many? Prepare one line about yourself: \"Hi, I am...\" Metals stand in one line, non-metals in a line facing them. Noble gases are the judges. Teacher: Check that everyone can say the number on their card. The extra non-metal can form a pair with a friend."
+    ],
+    [
+     "19–33",
+     "Speed dates",
+     "You have 90 seconds with each partner. Say who you are and what you need. Decide together: Perfect match, Need a third, or No chance. Write down the result and the formula. When the teacher calls \"Next!\", the metals move one place. Teacher: About 8 dates. Judges walk behind the lines and check formulas. Call \"Next!\" loudly."
+    ],
+    [
+     "33–45",
+     "The big wedding",
+     "Everyone moves around. Form groups where every electron given is taken. Groups can be 2 people or more. Nobody should be left over! Write your formula on a page and hold it up for a judge. Can the whole class be matched at the same time? Teacher: There is a way for all 19 metals and non-metals to be matched. If they are stuck, ask Al to find N first."
+    ],
+    [
+     "45–53",
+     "Share and explain",
+     "Who had the easiest time finding a match? Why? Which match needed three people? Could we match the whole class? Reveal the key idea on the slides."
+    ],
+    [
+     "53–60",
+     "Exit ticket and tidy up",
+     "Three exit questions, then the portfolio box on the worksheet. Tidy up and announce the winners."
+    ]
+   ],
+   "equipment": [
+    [
+     "Element cards",
+     "24",
+     "Print on card and cut out"
+    ],
+    [
+     "Periodic tables",
+     "Optional",
+     "In journals or on the wall"
+    ],
+    [
+     "Table salt",
+     "1 shaker",
+     "For the hook. No tasting."
+    ]
+   ],
+   "before": [
+    "Print and cut out the element cards.",
+    "Push desks back to make two facing lines, or use the corridor.",
+    "Write \"Metals GIVE, non-metals TAKE\" on the board."
+   ],
+   "safety": [
+    "Do not taste the salt.",
+    "Keep bags away from the moving lines.",
+    "Nobody has to act romantic. \"Business meeting\" works too."
+   ],
+   "explain": "Atoms are stable with a full outer shell. Metals give electrons away and become positive ions. Non-metals take them and become negative ions. The opposite charges attract, and this is an ionic bond. Noble gases already have full shells. Non-metals can also share electrons with each other (covalent bonds), but that is a different game.",
+   "expect": "Group 1 metals pair easily with F, Cl, Br and I. Mg and Ca pair with O and S, or need two of F, Cl, Br or I. Everyone can be matched: 15 electrons are given and 15 are needed.",
+   "tips": [
+    "Smaller class? Remove judges first. Then remove whole matched sets, such as Na with I, or Mg with O, so everyone can still be matched.",
+    "Play quiet music during dates and stop it to call \"Next!\".",
+    "Let the class name the couples. \"Magnox\" always gets a laugh."
+   ],
+   "extension": "Write a dating profile for an element that is not in the game.",
+   "home": "Find three compounds on labels at home and write a dating profile for an element.",
+   "keywords": [
+    [
+     "Outer shell",
+     "The last layer of electrons in an atom."
+    ],
+    [
+     "Ion",
+     "An atom that has gained or lost electrons."
+    ],
+    [
+     "Ionic bond",
+     "The pull between positive and negative ions."
+    ],
+    [
+     "Compound",
+     "Two or more elements joined chemically."
+    ],
+    [
+     "Noble gas",
+     "An element with a full outer shell."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "element-cards.pdf",
+     "title": "Element cards",
+     "note": "24 cards, one per student.",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "folder": "L06",
+   "title": "Coin-Flip Aliens",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 5,
+   "laptops": false,
+   "big": "Why don't brothers and sisters look exactly the same?",
+   "blurb": "Pairs become alien parents and flip coins to find out which genes their baby gets. The babies are strange, and no two are alike.",
+   "learn": [
+    "Explain how genes pass from parents to children.",
+    "Use the words dominant and recessive.",
+    "Use chance to predict what babies look like."
+   ],
+   "hook": [
+    "The family photo",
+    "Draw two alien parents on the board, both with three eyes. Ask: \"Can they have a baby with only one eye?\"",
+    "Take a vote. Ask someone from each side to explain.",
+    "Say: \"Let's find out. Congratulations, you are all about to become parents.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Starter",
+     "Show slide 2. Students write their answer and a reason on the worksheet. No wrong answers yet."
+    ],
+    [
+     "5–12",
+     "Hook: The family photo",
+     "Draw two alien parents on the board, both with three eyes. Ask: \"Can they have a baby with only one eye?\" Take a vote. Ask someone from each side to explain. Say: \"Let's find out. Congratulations, you are all about to become parents.\""
+    ],
+    [
+     "12–15",
+     "Set up",
+     "Go through how to win, the set-up and the safety points. Hand out the kit."
+    ],
+    [
+     "15–24",
+     "Make a baby",
+     "Work in pairs. Each of you is one parent. You both have Ee, Hh and so on for every trait. For each trait, each parent flips a coin. Heads = the capital letter. Tails = the small letter. Write the two letters, then use the guide to see what the baby looks like. Teacher: Remind them: one capital is enough. Only two small letters show the hidden trait. For colour, B and Y blend."
+    ],
+    [
+     "24–31",
+     "Draw and name it",
+     "Draw your baby with all 8 traits. Give it a name. Put it on the wall or desk edge for everyone to see. Teacher: While they draw, collect a tally of one-eyed babies."
+    ],
+    [
+     "31–36",
+     "Class prediction",
+     "We have 12 babies. How many will have one eye? Predict first. Count the real number. Repeat for no horns and flat teeth. Teacher: Expected is 1 in 4, which is about 3 out of 12. Real results will vary. That is the point."
+    ],
+    [
+     "36–45",
+     "Next generation",
+     "Your alien has grown up. Meet another pair's alien. Now each alien uses its own letters. EE always gives E. For Ee, flip a coin. Make the grandchild for the first 4 traits. Did a hidden trait come back? Teacher: Look for a grandchild with a trait that neither parent shows. Share it with the class."
+    ],
+    [
+     "45–53",
+     "Share and explain",
+     "How close was our prediction? Did a hidden trait come back in a grandchild? Whose baby is the strangest? Reveal the key idea on the slides."
+    ],
+    [
+     "53–60",
+     "Exit ticket and tidy up",
+     "Three exit questions, then the portfolio box on the worksheet. Tidy up and announce the winners."
+    ]
+   ],
+   "equipment": [
+    [
+     "Coins",
+     "24",
+     "Counters marked H and T also work"
+    ],
+    [
+     "Alien trait guide",
+     "12",
+     "One per pair"
+    ],
+    [
+     "Colouring pencils",
+     "A few sets",
+     ""
+    ]
+   ],
+   "before": [
+    "Print one trait guide per pair.",
+    "Draw a tally table on the board: \"One eye\" and \"Three eyes\"."
+   ],
+   "safety": [
+    "Flip coins low, over the desk.",
+    "Keep to aliens. Do not ask students to compare themselves with their own parents. Families come in many forms."
+   ],
+   "explain": "Genes come in pairs, one from each parent. A dominant gene shows with one copy, and a recessive gene needs two. Which copy is passed on is chance, like a coin flip, so two Ee parents have a 1 in 4 chance of an ee baby. Real human traits, such as height and eye colour, are controlled by many genes at once.",
+   "expect": "For each recessive trait, expect about 3 of 12 babies, but anywhere from 1 to 6 is normal. Colours: about 3 blue, 6 green and 3 yellow.",
+   "tips": [
+    "Put all the drawings on the wall. It makes a great display.",
+    "If the class is small, ask pairs to make two babies so the tally still works.",
+    "Use the word \"copy\" if \"allele\" feels too much. Give \"allele\" to those who are ready."
+   ],
+   "extension": "Can a one-eyed alien and a three-eyed alien have a one-eyed baby? Show how.",
+   "home": "Flip a coin to make and draw three alien babies.",
+   "keywords": [
+    [
+     "Gene",
+     "An instruction for one feature, made of DNA."
+    ],
+    [
+     "Dominant",
+     "Shows even with one copy."
+    ],
+    [
+     "Recessive",
+     "Shows only with two copies."
+    ],
+    [
+     "Inherit",
+     "To get something from your parents through genes."
+    ],
+    [
+     "Allele",
+     "One version of a gene."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "alien-trait-guide.pdf",
+     "title": "Alien trait guide",
+     "note": "One per pair. Reusable.",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "folder": "L07",
+   "title": "Crazy Estimates",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 2,
+   "laptops": false,
+   "big": "How many tennis balls would fill this room?",
+   "blurb": "No books, no internet, no exact answers. Teams use clever guessing to solve questions that sound impossible.",
+   "learn": [
+    "Break a big problem into small steps.",
+    "Make sensible estimates.",
+    "Judge if an answer is reasonable."
+   ],
+   "hook": [
+    "The number that sounds impossible",
+    "Write \"HOW MANY TENNIS BALLS WOULD FILL THIS ROOM?\" on the board. Collect one guess from each team, with no working.",
+    "Write up the lowest and the highest. The gap is usually huge.",
+    "Say: \"Scientists and big companies use a trick to get close in five minutes. You are about to learn it.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Starter",
+     "Show slide 2. Students write their answer and a reason on the worksheet. No wrong answers yet."
+    ],
+    [
+     "5–12",
+     "Hook: The number that sounds impossible",
+     "Write \"HOW MANY TENNIS BALLS WOULD FILL THIS ROOM?\" on the board. Collect one guess from each team, with no working. Write up the lowest and the highest. The gap is usually huge. Say: \"Scientists and big companies use a trick to get close in five minutes. You are about to learn it.\""
+    ],
+    [
+     "12–15",
+     "Set up",
+     "Go through how to win, the set-up and the safety points. Hand out the kit."
+    ],
+    [
+     "15–20",
+     "Learn the trick",
+     "Look at the example: how many breaths in a day? What small facts do we need? Guess each one. Multiply round numbers. Close is good enough. Teacher: Do this one together. Count breaths for 30 seconds and double it to get breaths per minute."
+    ],
+    [
+     "20–36",
+     "The estimate race",
+     "You get about 3 minutes for each question. Agree the small facts, then multiply. Write your answer and hold it up when time is called. Decide when to use your double or nothing. Teacher: Five questions. Show each question, wait, get all answers up, then show the reveal slide."
+    ],
+    [
+     "36–45",
+     "Stump the class",
+     "Write your own crazy question about school, sport or food. Work out your answer in secret. Two teams swap questions and try to beat each other. Teacher: Good starters: slices of toast eaten in Ireland each morning, or steps walked by the class in a week."
+    ],
+    [
+     "45–53",
+     "Share and explain",
+     "Which answer surprised you the most? Which small fact was hardest to guess? Where could you use this trick outside school? Reveal the key idea on the slides."
+    ],
+    [
+     "53–60",
+     "Exit ticket and tidy up",
+     "Three exit questions, then the portfolio box on the worksheet. Tidy up and announce the winners."
+    ]
+   ],
+   "equipment": [
+    [
+     "Calculators",
+     "6",
+     "Optional, for round 2 only"
+    ],
+    [
+     "Metre stick or tape",
+     "1",
+     "To measure the room for question 4 (optional)"
+    ],
+    [
+     "Tennis ball",
+     "1",
+     "Optional prop"
+    ]
+   ],
+   "before": [
+    "Check that you are happy with the example on the slide."
+   ],
+   "safety": [
+    "No special risks. Do not stand on furniture to measure the room."
+   ],
+   "explain": "These are called Fermi problems, after the physicist Enrico Fermi. You break a hard question into smaller facts you can guess, use round numbers and multiply. High and low guesses partly cancel out, so the answer is usually the right size.",
+   "expect": "First guesses are often wrong by 100 times. With the trick, most teams get within 10 times and some within double.",
+   "tips": [
+    "Keep it fast and loud. Give a 10 second countdown for every question.",
+    "Never say \"wrong\". Say \"too big\" or \"too small\" and ask why.",
+    "Need a 5 minute filler any day? Use one question from this lesson."
+   ],
+   "extension": "How many hours will you spend asleep in your life?",
+   "home": "Estimate how many cups of tea are drunk in Ireland each day, then try a question of your own.",
+   "keywords": [
+    [
+     "Estimate",
+     "A sensible guess based on facts."
+    ],
+    [
+     "Order of magnitude",
+     "The size of a number to the nearest power of 10, such as hundreds or thousands."
+    ],
+    [
+     "Assumption",
+     "Something you accept as true so that you can keep going."
+    ],
+    [
+     "Reasonable",
+     "Could be true. Makes sense."
+    ]
+   ]
+  },
+  {
+   "n": 8,
+   "folder": "L08",
+   "title": "The Mystery Tube",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "How can scientists know what is inside something they can never open?",
+   "blurb": "A sealed tube, four strings and one infuriating puzzle. Teams must work out what is inside without ever opening it.",
+   "learn": [
+    "Make a model to explain what you see.",
+    "Test a model and improve it.",
+    "Explain why scientists can be confident without being certain."
+   ],
+   "hook": [
+    "The tube that breaks the rules",
+    "Hold up the tube. Pull string A: string B gets shorter. Everyone nods. That is easy, they are joined.",
+    "Now pull string C. It pulls in another string too. Pull D. Wait, what?",
+    "Say: \"Nobody is allowed to open it. Ever. Your job is to tell me what is inside.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Starter",
+     "Show slide 2. Students write their answer and a reason on the worksheet. No wrong answers yet."
+    ],
+    [
+     "5–12",
+     "Hook: The tube that breaks the rules",
+     "Hold up the tube. Pull string A: string B gets shorter. Everyone nods. That is easy, they are joined. Now pull string C. It pulls in another string too. Pull D. Wait, what? Say: \"Nobody is allowed to open it. Ever. Your job is to tell me what is inside.\""
+    ],
+    [
+     "12–15",
+     "Set up",
+     "Go through how to win, the set-up and the safety points. Hand out the kit."
+    ],
+    [
+     "15–21",
+     "Watch closely",
+     "Watch each string being pulled. Ask for any pull you like. Write down what happens each time. Now predict: what will happen if we pull B, then C? Teacher: Pass the tube around if you like, but no peeping, shaking hard or squeezing. Ask for a prediction before each pull."
+    ],
+    [
+     "21–27",
+     "Draw your model",
+     "Draw what you think is inside. Trace each string with your finger. Does your drawing explain every pull? Find a second idea that also works. Teacher: Common first ideas: one knot, a ring, or crossed strings. Ask: \"Would that explain the D pull?\""
+    ],
+    [
+     "27–41",
+     "Build and test",
+     "Build your model using a toilet roll tube and string. Test it with the same pulls. If it does something different, change your design and try again. Teacher: Do not fix their models. Ask: \"What did yours do that the real one did not?\""
+    ],
+    [
+     "41–45",
+     "Conference",
+     "Show your model to another team. Can both be right? How could you tell? Teacher: Teams usually have different designs that both work. That is the big idea of the lesson."
+    ],
+    [
+     "45–53",
+     "Share and explain",
+     "What did your first model get wrong? How many different designs worked? How sure are you, out of 10, that you are right? Reveal the key idea on the slides."
+    ],
+    [
+     "53–60",
+     "Exit ticket and tidy up",
+     "Three exit questions, then the portfolio box on the worksheet. Tidy up and announce the winners."
+    ]
+   ],
+   "equipment": [
+    [
+     "Mystery tube, already made",
+     "1 (or 6, one per team)",
+     "See the teacher-only build sheet. Takes 10 minutes for the first."
+    ],
+    [
+     "Toilet roll tubes",
+     "6 or more",
+     "For the teams' models. Start a collection box."
+    ],
+    [
+     "String or wool",
+     "About 10 m",
+     "Cut into 25 cm lengths, 4 per team, plus spares"
+    ],
+    [
+     "Scissors, tape and hole punch",
+     "6 sets",
+     "A sharp pencil can make holes"
+    ],
+    [
+     "Paper clips or rings",
+     "12",
+     "Spare parts for clever designs"
+    ]
+   ],
+   "before": [
+    "Build and test the mystery tube using the build sheet.",
+    "Cut the string for the teams.",
+    "Decide on your poker face. You will never tell them the answer."
+   ],
+   "safety": [
+    "Make holes by pushing away from your hand, onto a rubber or modelling clay.",
+    "Keep scissors on the desk when not in use."
+   ],
+   "explain": "Scientists often study things they cannot open, such as atoms or the centre of the Earth. They observe, build a model that explains what they see, use it to predict and then test it. More than one model can fit the evidence, so science gets more confident over time but stays open to change.",
+   "expect": "Pulling any end draws in the string on that side and can pull on the other side too. Most teams get a working model in two or three tries. Common designs: two strings looped around each other, strings through a ring, or a knot in the middle.",
+   "tips": [
+    "Your acting makes this lesson. Look puzzled, never smug.",
+    "Resist telling them. Students will talk about it for weeks.",
+    "Keep the tube on your shelf and bring it back for a rematch."
+   ],
+   "extension": "Design a mystery box for next year's class. What is inside, and what tests are allowed?",
+   "home": "Have someone seal an object in a box, then test it and work out what it is before opening it.",
+   "keywords": [
+    [
+     "Observe",
+     "To watch carefully and note what happens."
+    ],
+    [
+     "Model",
+     "A picture or idea that explains how something works."
+    ],
+    [
+     "Prediction",
+     "What you expect to happen, with a reason."
+    ],
+    [
+     "Evidence",
+     "Facts that support or go against an idea."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "mystery-tube-build-sheet.pdf",
+     "title": "Mystery tube build sheet",
+     "note": "How to make the tube. Contains the answer.",
+     "teacher": true
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "folder": "L09",
+   "title": "Crack the Code",
+   "topic": "Technology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 5,
+   "laptops": false,
+   "big": "How does your phone keep your messages secret?",
+   "blurb": "Three secret messages, each harder than the last. Teams make a code wheel, break in, then send their own unbreakable message.",
+   "learn": [
+    "Use a shift cipher to hide a message.",
+    "Break a code by looking for patterns.",
+    "Explain why long keys keep data safe."
+   ],
+   "hook": [
+    "Intercepted!",
+    "Write this on the board without a word: PHHW PH DW. Wait.",
+    "Say: \"I took this note from a student. It is in code. Julius Caesar used the same trick 2,000 years ago.\"",
+    "Say: \"First team to read the whole message gets 5 points. Here is your tool.\" Hand out the wheels."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Starter",
+     "Show slide 2. Students write their answer and a reason on the worksheet. No wrong answers yet."
+    ],
+    [
+     "5–12",
+     "Hook: Intercepted!",
+     "Write this on the board without a word: PHHW PH DW. Wait. Say: \"I took this note from a student. It is in code. Julius Caesar used the same trick 2,000 years ago.\" Say: \"First team to read the whole message gets 5 points. Here is your tool.\" Hand out the wheels."
+    ],
+    [
+     "12–15",
+     "Set up",
+     "Go through how to win, the set-up and the safety points. Hand out the kit."
+    ],
+    [
+     "15–21",
+     "Level 1: Caesar's secret",
+     "Cut out the wheel. Turn the inner wheel so D is under A. This is a shift of 3. Find each coded letter on the inner wheel and read the real letter outside it. Write the message on your sheet. Teacher: Do the first word together: PHHW = MEET."
+    ],
+    [
+     "21–30",
+     "Level 2: the shift is a secret",
+     "Now nobody tells you the shift. E is the most common letter in English. Which coded letter appears the most? Line that letter up with E. Does the message make sense? Teacher: The most common coded letter is P (17 times). It stands for E, so the shift is 11. Another way: guess that the three-letter word that appears again and again is THE."
+    ],
+    [
+     "30–39",
+     "Level 3: the shift keeps changing",
+     "The key is a word. Each letter tells you the shift for one letter of the message. Clue: the key is a small furry pet with 3 letters. Letter 1 uses key letter 1, letter 2 uses key letter 2, and so on. Then repeat. To decode: put the key letter under A, find the coded letter on the inner wheel and read outwards. Teacher: Key: CAT. C is a shift of 2, A is 0 and T is 19. Hint for 2 points: tell them the key."
+    ],
+    [
+     "39–45",
+     "Your turn",
+     "Pick a key and code a message of 3 or 4 words. Swap with another team. Do not give the key. Can they break it? Teacher: Keep messages kind and school-safe. Ask teams to show you before they swap."
+    ],
+    [
+     "45–53",
+     "Share and explain",
+     "How did you break Level 2? Whose message survived? What would make a code almost impossible to break? Reveal the key idea on the slides."
+    ],
+    [
+     "53–60",
+     "Exit ticket and tidy up",
+     "Three exit questions, then the portfolio box on the worksheet. Tidy up and announce the winners."
+    ]
+   ],
+   "equipment": [
+    [
+     "Code wheels",
+     "12",
+     "One per pair. Print on card if you can."
+    ],
+    [
+     "Scissors",
+     "12",
+     ""
+    ],
+    [
+     "Split pins",
+     "12",
+     "Optional. A pencil point through the centre works too."
+    ]
+   ],
+   "before": [
+    "Print the code wheels.",
+    "Cut one out so you can show how it works."
+   ],
+   "safety": [
+    "Take care with scissors and split pins."
+   ],
+   "explain": "Encryption uses a key to scramble a message. A shift code has only 25 useful keys and leaves letter patterns, so it is easy to break. Changing the shift for each letter hides the patterns. Modern apps use very long number keys, so trying them all would take longer than the age of the universe.",
+   "expect": "Most teams finish Level 1 in 5 minutes and Level 2 in 8. About half finish Level 3. Letter counts in Level 2: P = 17, E = 9, C = 7, Y = 6.",
+   "tips": [
+    "Change Level 1 to something about your own school.",
+    "Let fast teams sell hints to slow teams for points.",
+    "Do not worry if nobody finishes Level 3. Show them the first word and move on."
+   ],
+   "extension": "How many different shifts are possible? What about a 3-letter keyword?",
+   "home": "Make a sliding code strip, send a coded message and decode one from us.",
+   "keywords": [
+    [
+     "Encrypt",
+     "To turn a message into code."
+    ],
+    [
+     "Decrypt",
+     "To turn it back again."
+    ],
+    [
+     "Key",
+     "The secret needed to lock or unlock a code."
+    ],
+    [
+     "Cipher",
+     "A method for writing in code."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "code-wheel.pdf",
+     "title": "Code wheel",
+     "note": "One per pair. Cut out both circles.",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "folder": "L10",
+   "title": "The Candle Mystery",
+   "topic": "Chemistry",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 10,
+   "laptops": false,
+   "big": "What is really happening when a candle burns?",
+   "blurb": "A tea light, a jar and a dish of water hide three mysteries. The explanation most people give for one of them is wrong.",
+   "learn": [
+    "Observe closely and separate facts from ideas.",
+    "Test how air affects a flame.",
+    "Challenge a popular but wrong explanation."
+   ],
+   "hook": [
+    "The candle that jumps",
+    "Light a candle and let it burn for a minute. Hold a second flame ready.",
+    "Blow the candle out. Bring the flame to the smoke trail, 2 cm above the wick. The candle relights without being touched.",
+    "Do it again. Say: \"The flame just jumped. How?\" Take ideas but give no answer."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Starter",
+     "Show slide 2. Students write their answer and a reason on the worksheet. No wrong answers yet."
+    ],
+    [
+     "5–12",
+     "Hook: The candle that jumps",
+     "Light a candle and let it burn for a minute. Hold a second flame ready. Blow the candle out. Bring the flame to the smoke trail, 2 cm above the wick. The candle relights without being touched. Do it again. Say: \"The flame just jumped. How?\" Take ideas but give no answer."
+    ],
+    [
+     "12–15",
+     "Set up",
+     "Go through how to win, the set-up and the safety points. Hand out the kit."
+    ],
+    [
+     "15–21",
+     "Look closer",
+     "Your teacher lights one candle for each team. Watch for 3 minutes in silence. List everything you can see, smell or feel (warmth from the side only). Read out one observation nobody else has. Mark each one as fact or idea. Teacher: \"The wax is melting\" is a fact. \"The oxygen is being used\" is an idea. Michael Faraday gave six whole lectures about one candle."
+    ],
+    [
+     "21–30",
+     "Test 1: the jar race",
+     "Predict how long the candle will burn under each jar. Put the smallest jar over the candle and time it. Lift the jar and let fresh air in for 30 seconds. Repeat with the other two jars. Plot or describe the pattern. Teacher: Wave the jar to swap the air between tests. Old air inside gives short times."
+    ],
+    [
+     "30–37",
+     "Test 2: the rising water",
+     "Pour 1 cm of coloured water into the dish. Stand the lit candle in it. Put the medium jar over the candle. Watch the whole time. When exactly does the water rise the most? Are there any bubbles? Teacher: Most of the rise comes just after the flame goes out. Early on you may see bubbles escape at the rim."
+    ],
+    [
+     "37–45",
+     "Test 3: bust the myth",
+     "Many people say: \"The water rises because the oxygen is used up.\" Predict: if that is true, will 3 candles raise the water more than 1? Try it with 3 candles under your biggest jar, then with 1. Which idea fits the evidence? Teacher: The air in the jar has the same amount of oxygen each time. If the myth were true, the rise would be the same. It is clearly higher with 3 candles, because they heat the air more."
+    ],
+    [
+     "45–53",
+     "Share and explain",
+     "What is the best observation you heard? What was the pattern for jar size? What did you believe at the start that you do not believe now? Reveal the key idea on the slides."
+    ],
+    [
+     "53–60",
+     "Exit ticket and tidy up",
+     "Three exit questions, then the portfolio box on the worksheet. Tidy up and announce the winners."
+    ]
+   ],
+   "equipment": [
+    [
+     "Tea lights",
+     "24 (4 per team)",
+     ""
+    ],
+    [
+     "Matches or a lighter",
+     "1",
+     "Teacher keeps this"
+    ],
+    [
+     "Beakers or glass jars, 3 sizes",
+     "6 of each",
+     "For example 100 ml, 250 ml and 600 ml"
+    ],
+    [
+     "Shallow dish or tray",
+     "6",
+     "For the water"
+    ],
+    [
+     "Water and food colouring",
+     "2 litres",
+     "A few drops of colour"
+    ],
+    [
+     "Stopwatches or a wall clock",
+     "6",
+     ""
+    ],
+    [
+     "Heatproof mats",
+     "6",
+     ""
+    ],
+    [
+     "Safety glasses",
+     "24",
+     ""
+    ]
+   ],
+   "before": [
+    "Try the smoke trick a few times. Keep away from draughts.",
+    "Colour 2 litres of water.",
+    "Set out one tray of kit for each team."
+   ],
+   "safety": [
+    "Tie back long hair and tuck in ties and sleeves. Wear safety glasses.",
+    "Only the teacher lights candles. Use a heatproof mat.",
+    "Glass gets hot. Wait 1 minute before touching the top of a jar.",
+    "Keep paper and bags away from flames. Know where the fire blanket is."
+   ],
+   "explain": "Heat turns wax to vapour, and the vapour burns with oxygen to make carbon dioxide and water. Under a jar, the flame goes out when the oxygen gets too low. The water rises mainly because the hot air cools and its pressure drops, so the air outside pushes water in. It is not simply that oxygen is used up, because carbon dioxide is made in its place.",
+   "expect": "Bigger jars give longer times. Rough guide: 100 ml about 3 to 6 s, 250 ml about 8 to 15 s, 600 ml about 20 to 35 s. Times vary with draughts and candle size. Water rises clearly more with 3 candles.",
+   "tips": [
+    "Dim the lights for the hook. It looks far better.",
+    "Use a long lighter so you can reach the smoke quickly.",
+    "Remind the class: a wrong idea that is tested well is good science."
+   ],
+   "extension": "Design a test to show that a candle makes water when it burns.",
+   "home": "Turn a warmed glass upside down in water and watch the level. No flames needed.",
+   "keywords": [
+    [
+     "Observation",
+     "Something you notice with your senses."
+    ],
+    [
+     "Combustion",
+     "Burning: a fuel reacting with oxygen."
+    ],
+    [
+     "Vapour",
+     "A gas made from something that is usually liquid or solid."
+    ],
+    [
+     "Air pressure",
+     "The push of the air on everything around it."
+    ]
+   ]
+  },
+  {
+   "n": 11,
+   "folder": "L11",
+   "title": "Build a Beast",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 2,
+   "laptops": false,
+   "big": "Could you design an animal that survives anything?",
+   "blurb": "Roll the dice, get a brutal habitat and design a creature to survive it. Then disaster strikes, and only the best adapted beasts live.",
+   "learn": [
+    "Explain what an adaptation is.",
+    "Link body features to survival.",
+    "Explain how natural selection works."
+   ],
+   "hook": [
+    "Real or fake?",
+    "Read these out one by one. Students stand for \"real\" and sit for \"fake\".",
+    "\"An animal that can survive in space.\" (Real: the tardigrade.) \"A shrimp whose punch is so fast it makes the water flash.\" (Real: the mantis shrimp.) \"A lizard that squirts blood from its eyes.\" (Real: the horned lizard.)",
+    "\"A frog with see-through skin on its belly.\" (Real: the glass frog.) Say: \"All real. Nature is weirder than you. Prove me wrong.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Starter",
+     "Show slide 2. Students write their answer and a reason on the worksheet. No wrong answers yet."
+    ],
+    [
+     "5–12",
+     "Hook: Real or fake?",
+     "Read these out one by one. Students stand for \"real\" and sit for \"fake\". \"An animal that can survive in space.\" (Real: the tardigrade.) \"A shrimp whose punch is so fast it makes the water flash.\" (Real: the mantis shrimp.) \"A lizard that squirts blood from its eyes.\" (Real: the horned lizard.) \"A frog with see-through skin on its belly.\" (Real: the glass frog.) Say: \"All real. Nature is weirder than you. Prove me wrong.\""
+    ],
+    [
+     "12–15",
+     "Set up",
+     "Go through how to win, the set-up and the safety points. Hand out the kit."
+    ],
+    [
+     "15–18",
+     "Roll your world",
+     "Roll the dice four times. Use the table to find your habitat, food, danger and weird rule. Write them down. No swapping! Teacher: If a combination is truly impossible, allow one re-roll."
+    ],
+    [
+     "18–31",
+     "Design it",
+     "Draw your beast. Make it big and clear. Add at least 5 adaptations. Label each one with its job. Include one behaviour, such as sleeping in winter or hunting in groups. Give it a name. Teacher: Keep asking: \"What is that for?\" Laser eyes are not allowed, unless a real animal could do it."
+    ],
+    [
+     "31–37",
+     "Meet the beasts",
+     "You have 45 seconds to introduce your beast. Say where it lives and name its three best adaptations. Teacher: Keep strict time. Pin each drawing to the board."
+    ],
+    [
+     "37–45",
+     "Disaster!",
+     "Your teacher picks a disaster card. You have 30 seconds to argue why your beast lives. The class votes. Dead beasts sit down. Repeat until one or two are left. Teacher: Use 3 or 4 cards. Teams must use features they already drew. No new ones!"
+    ],
+    [
+     "45–53",
+     "Share and explain",
+     "Which adaptation saved the most beasts? Did specialists or all-rounders do better? Which real animal is most like yours? Reveal the key idea on the slides."
+    ],
+    [
+     "53–60",
+     "Exit ticket and tidy up",
+     "Three exit questions, then the portfolio box on the worksheet. Tidy up and announce the winners."
+    ]
+   ],
+   "equipment": [
+    [
+     "Dice",
+     "6",
+     "No dice? Pick numbers from a hat"
+    ],
+    [
+     "A3 or A4 paper",
+     "6 sheets plus spares",
+     ""
+    ],
+    [
+     "Colouring pencils or markers",
+     "6 sets",
+     ""
+    ]
+   ],
+   "before": [
+    "Put the dice table on the board (slide 8).",
+    "Keep the disaster cards secret."
+   ],
+   "safety": [
+    "No special risks."
+   ],
+   "explain": "An adaptation is a feature or behaviour that helps survival. Animals do not choose or design adaptations. Individuals vary, the better suited ones survive and have more young, and their genes spread. This is natural selection. When the environment changes, yesterday's best feature can become a problem.",
+   "expect": "Beasts with several general skills, such as eating many foods, usually outlast specialists. This matches real life: rats, foxes and seagulls do well around people.",
+   "tips": [
+    "Artists and talkers both shine here, so mix them.",
+    "Play dramatic music before each disaster card.",
+    "Keep the drawings for a wall display or an open night."
+   ],
+   "extension": "Your habitat slowly changes to the next one on the table. What might your beast look like after a million years?",
+   "home": "Roll for a habitat, design a beast with four adaptations and test it against a disaster.",
+   "keywords": [
+    [
+     "Adaptation",
+     "A feature or behaviour that helps survival."
+    ],
+    [
+     "Habitat",
+     "The place where a living thing lives."
+    ],
+    [
+     "Natural selection",
+     "When the best suited individuals survive and pass on their genes."
+    ],
+    [
+     "Variation",
+     "Differences between members of a species."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "disaster-cards.pdf",
+     "title": "Disaster cards",
+     "note": "Keep these secret until the last round.",
+     "teacher": true
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "folder": "L12",
+   "title": "Walk Through a Postcard",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 5,
+   "laptops": false,
+   "big": "Could you cut a hole in a postcard big enough to walk through?",
+   "blurb": "Scissors, paper and a string of impossible challenges. Loops that have one side, cuts that never separate and a card you can climb through.",
+   "learn": [
+    "Solve problems by testing ideas.",
+    "Investigate loops with twists.",
+    "Predict, test and look for a pattern."
+   ],
+   "hook": [
+    "The €50 bet",
+    "Hold up an A5 sheet or postcard. Say: \"I bet I can walk through this.\"",
+    "Let the class laugh, and let two teams try for 1 minute. They usually cut a head-sized hole.",
+    "Say: \"I will show you at the end, if you can't beat me to it.\" Do not show it yet."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Starter",
+     "Show slide 2. Students write their answer and a reason on the worksheet. No wrong answers yet."
+    ],
+    [
+     "5–12",
+     "Hook: The €50 bet",
+     "Hold up an A5 sheet or postcard. Say: \"I bet I can walk through this.\" Let the class laugh, and let two teams try for 1 minute. They usually cut a head-sized hole. Say: \"I will show you at the end, if you can't beat me to it.\" Do not show it yet."
+    ],
+    [
+     "12–15",
+     "Set up",
+     "Go through how to win, the set-up and the safety points. Hand out the kit."
+    ],
+    [
+     "15–22",
+     "Loop lab: one side only",
+     "Make a plain loop from a strip. Draw a line along the middle until you get back to the start. Now make a loop with one half twist before you tape it. Draw the line again. How many sides does each loop have? Teacher: The Möbius strip has only one side and one edge. The pen line covers \"both sides\" without being lifted."
+    ],
+    [
+     "22–33",
+     "Cut it!",
+     "Predict first, every time. Then cut along the middle line of each loop. Loop 1: no twist. Loop 2: one half twist. Loop 3: one full twist (two half twists). Loop 4: one half twist, but cut one third of the way in from the edge. Keep going round. Teacher: Expect gasps at Loop 2. Teams should write a prediction before each cut to earn points."
+    ],
+    [
+     "33–45",
+     "The card challenge",
+     "Use one A5 sheet. Cut it so that a whole person can pass through. It must stay in one piece. No tape and no joining. Sketch your plan first. Then test it. Hint cards cost 2 points each. Teacher: Hint 1: a zigzag. Hint 2: fold it in half. Hint 3: cut from both sides in turn. Show the finished trick when 2 minutes are left."
+    ],
+    [
+     "45–53",
+     "Share and explain",
+     "Which result shocked you the most? Who got through the card, and what was the breakthrough? What did your team do when it got stuck? Reveal the key idea on the slides."
+    ],
+    [
+     "53–60",
+     "Exit ticket and tidy up",
+     "Three exit questions, then the portfolio box on the worksheet. Tidy up and announce the winners."
+    ]
+   ],
+   "equipment": [
+    [
+     "Scissors",
+     "12 or more",
+     ""
+    ],
+    [
+     "Sticky tape",
+     "6 rolls",
+     ""
+    ],
+    [
+     "A4 paper",
+     "About 60 sheets",
+     "Scrap paper is fine. Cut some into strips 3 cm wide and 30 cm long, 6 per pair."
+    ],
+    [
+     "Markers",
+     "12",
+     "To draw along the loops"
+    ]
+   ],
+   "before": [
+    "Cut the paper strips, or let the first students in do it.",
+    "Practise the card trick once with the teacher sheet."
+   ],
+   "safety": [
+    "Cut away from your hand and pass scissors handle first.",
+    "One person at a time steps through. Mind your balance."
+   ],
+   "explain": "A half twist joins the front of the strip to the back, so a Möbius strip has one side and one edge. That is why cutting it gives one long loop. In the card trick, zigzag cuts turn a small area into a very long, thin loop. The maths of shapes like these is called topology.",
+   "expect": "Loop 1: two separate loops. Loop 2: one long loop, twice as long, with twists. Loop 3: two loops linked like a chain. Loop 4: two linked loops, one twice as long as the other.",
+   "tips": [
+    "Longer strips make better loops. Tape two together if you can.",
+    "Have spare strips ready. Somebody will always cut the wrong loop.",
+    "Keep the finished card loop as a wall display."
+   ],
+   "extension": "Tape two plain loops together at right angles. Cut both down the middle. What shape do you get?",
+   "home": "Make a Möbius strip, cut it down the middle, then cut it again.",
+   "keywords": [
+    [
+     "Möbius strip",
+     "A loop with a half twist. It has one side and one edge."
+    ],
+    [
+     "Topology",
+     "The maths of shapes that are bent, twisted or stretched."
+    ],
+    [
+     "Perimeter",
+     "The distance around the outside of a shape."
+    ],
+    [
+     "Prediction",
+     "What you expect to happen, with a reason."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "card-trick-sheet.pdf",
+     "title": "Card trick sheet",
+     "note": "How the card trick works. Contains the answer.",
+     "teacher": true
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "folder": "L13",
+   "title": "Toilet Roll Time Machine",
+   "topic": "Earth and space",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 5,
+   "laptops": false,
+   "big": "If the whole history of the Earth were a toilet roll, how much of it would have humans?",
+   "blurb": "Teams roll out 4.6 billion years down the corridor and place the big moments of life. Nearly everyone gets it wildly wrong.",
+   "learn": [
+    "Use a scale to show very long times.",
+    "Put key events in Earth's history in order.",
+    "Compare human history with Earth's history."
+   ],
+   "hook": [
+    "Who had it first?",
+    "Read out three pairs. Students point left or right for \"came first\".",
+    "\"Sharks or trees?\" (Sharks.) \"T. rex or Stegosaurus?\" (Stegosaurus. T. rex lived closer in time to us than to it.) \"Newgrange or the Great Pyramid?\" (Newgrange, by about 600 years.)",
+    "Hold up a toilet roll: \"Our brains are terrible at deep time. This will fix it.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Starter",
+     "Show slide 2. Students write their answer and a reason on the worksheet. No wrong answers yet."
+    ],
+    [
+     "5–12",
+     "Hook: Who had it first?",
+     "Read out three pairs. Students point left or right for \"came first\". \"Sharks or trees?\" (Sharks.) \"T. rex or Stegosaurus?\" (Stegosaurus. T. rex lived closer in time to us than to it.) \"Newgrange or the Great Pyramid?\" (Newgrange, by about 600 years.) Hold up a toilet roll: \"Our brains are terrible at deep time. This will fix it.\""
+    ],
+    [
+     "12–15",
+     "Set up",
+     "Go through how to win, the set-up and the safety points. Hand out the kit."
+    ],
+    [
+     "15–23",
+     "Guess first",
+     "Roll out 46 sheets. The first sheet is when the Earth formed. The last is today. One sheet is 100 million years. Shuffle the event cards. Place them where your team thinks they belong. Write your guesses in the table. Teacher: The cards do not show dates. Do not correct anyone. Take a slow walk past all the timelines."
+    ],
+    [
+     "23–33",
+     "Do the maths",
+     "Your teacher shows the real dates. Divide each date by 100 million to get the number of sheets back from today. Move your cards to the right place and score your guesses. Teacher: Example: dinosaurs died out 66 million years ago. 66 ÷ 100 = 0.66 of a sheet from the end."
+    ],
+    [
+     "33–39",
+     "Walk through time",
+     "Walk slowly from the start with your team. One step for each sheet. Say what is alive at each point. Stop at the last sheet. How much of it is human? Teacher: Point out how long nothing but tiny cells existed: from about sheet 35 to sheet 6."
+    ],
+    [
+     "39–45",
+     "Quick quiz",
+     "Teams line up at their timelines. Your teacher calls a question. Run a finger along the roll to find the answer. Teacher: 1. How many sheets had no animals? (About 40.) 2. How many sheets did dinosaurs last? (About 1.7.) 3. Did flowers and dinosaurs live at the same time? (Yes.) 4. How thick is all of modern human history? (About a third of a millimetre.)"
+    ],
+    [
+     "45–53",
+     "Share and explain",
+     "What was your worst guess? What was happening for most of the roll? How does this make you feel about humans? Reveal the key idea on the slides."
+    ],
+    [
+     "53–60",
+     "Exit ticket and tidy up",
+     "Three exit questions, then the portfolio box on the worksheet. Tidy up and announce the winners."
+    ]
+   ],
+   "equipment": [
+    [
+     "Toilet rolls",
+     "6",
+     "At least 46 sheets each. The cheapest one works well."
+    ],
+    [
+     "Event cards",
+     "6 sets",
+     "Print and cut"
+    ],
+    [
+     "Markers",
+     "6",
+     "Soft tips do not tear the paper"
+    ],
+    [
+     "Masking tape",
+     "2 rolls",
+     "To hold the ends down"
+    ],
+    [
+     "Calculators",
+     "6",
+     "Optional"
+    ]
+   ],
+   "before": [
+    "Book a corridor, hall or outdoor space. Each roll needs about 5 metres.",
+    "Cut the event cards and shuffle each set.",
+    "Not enough space? Fold the paper back and forth on the desks, or use a 4.6 m string where 10 cm = 100 million years."
+   ],
+   "safety": [
+    "Keep corridors clear for others to pass. Tape down loose paper.",
+    "No sliding or running on the paper."
+   ],
+   "explain": "The Earth is about 4.54 billion years old. On this scale, 1 sheet is 100 million years. Single cells had the planet to themselves for about 30 sheets. Animals appear in the last 6 sheets, dinosaurs die out in the last sheet, and modern humans fill about a third of a millimetre at the very end.",
+   "expect": "Teams usually put dinosaurs far too early and give humans several sheets. Most are shocked by how late animals appear.",
+   "tips": [
+    "Outdoors is great on a still day. Wind is your enemy.",
+    "Take the class slowly along one roll as a tour if space is tight.",
+    "Reuse the paper: roll it back up for another class."
+   ],
+   "extension": "Work out how many sheets back these are: the first trees (385 million years ago) and the end of the last ice age in Ireland (about 12,000 years ago).",
+   "home": "Make a 4.6 metre string timeline of the Earth and mark five events.",
+   "keywords": [
+    [
+     "Scale",
+     "A rule for making something bigger or smaller, such as 1 sheet = 100 million years."
+    ],
+    [
+     "Billion",
+     "1,000 million."
+    ],
+    [
+     "Geological time",
+     "The very long history of the Earth."
+    ],
+    [
+     "Species",
+     "One kind of living thing."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "event-cards.pdf",
+     "title": "Event cards",
+     "note": "One set per team. No dates on the cards.",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "folder": "L14",
+   "title": "The Deadliest Animal on Earth",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 5,
+   "laptops": false,
+   "big": "Which animal kills the most people every year?",
+   "blurb": "Sharks? Snakes? Hippos? Teams bet on the world's deadliest animals, then find out why our fears are so wrong.",
+   "learn": [
+    "Compare risks using data.",
+    "Explain how mosquitoes spread disease.",
+    "Explain why people fear the wrong things."
+   ],
+   "hook": [
+    "Would you get in the water?",
+    "Ask: \"Who would swim in the sea if one shark had been seen 5 km away?\" Then: \"Who would sit outside on a warm evening with a few mosquitoes?\"",
+    "Most hands go up for the second one.",
+    "Say: \"One of those choices is far more dangerous in much of the world. Let's see if your fears are any good.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Starter",
+     "Show slide 2. Students write their answer and a reason on the worksheet. No wrong answers yet."
+    ],
+    [
+     "5–12",
+     "Hook: Would you get in the water?",
+     "Ask: \"Who would swim in the sea if one shark had been seen 5 km away?\" Then: \"Who would sit outside on a warm evening with a few mosquitoes?\" Most hands go up for the second one. Say: \"One of those choices is far more dangerous in much of the world. Let's see if your fears are any good.\""
+    ],
+    [
+     "12–15",
+     "Set up",
+     "Go through how to win, the set-up and the safety points. Hand out the kit."
+    ],
+    [
+     "15–21",
+     "Rank them",
+     "Put the 7 cards in order, from the fewest deaths each year to the most. Agree as a team. Write your order down. Send one spy to look at another team's order for 10 seconds. Teacher: Collect each team's number 1 on the board before the reveal."
+    ],
+    [
+     "21–28",
+     "The countdown",
+     "Your teacher reveals the answers from 7 to 1. Score 2 points for each animal in the right place. Write the numbers in your table. Teacher: Go slowly from 7 to 1. Pause before number 1. These are estimates, and the smaller ones are very rough."
+    ],
+    [
+     "28–36",
+     "Bet on it",
+     "You have 20 points. Before each question, bet from 1 to 5. Hold up A or B when time is called. Right: win your bet. Wrong: lose it. Teacher: Read out each question and its options. Give 15 seconds to bet and 15 seconds to answer."
+    ],
+    [
+     "36–45",
+     "Wanted: dead, not alive",
+     "Make a \"Wanted\" poster for the mosquito. Include: its crime, how it does it, and two ways to stop it. Vote for the best one, but not your own. Teacher: Good facts: bed nets, draining still water, insect repellent, medicines and malaria vaccines for children."
+    ],
+    [
+     "45–53",
+     "Share and explain",
+     "Which animal shocked you the most? Why did we get it so wrong? What else do people fear too much, or too little? Reveal the key idea on the slides."
+    ],
+    [
+     "53–60",
+     "Exit ticket and tidy up",
+     "Three exit questions, then the portfolio box on the worksheet. Tidy up and announce the winners."
+    ]
+   ],
+   "equipment": [
+    [
+     "Animal cards",
+     "6 sets",
+     "Print and cut"
+    ],
+    [
+     "A4 or A3 paper",
+     "6 sheets",
+     "For the poster"
+    ],
+    [
+     "Colouring pencils",
+     "6 sets",
+     ""
+    ]
+   ],
+   "before": [
+    "Print and cut the cards.",
+    "Check if any student has lived in or travelled to a place with malaria. They may have a story to share, only if they wish."
+   ],
+   "safety": [
+    "Deaths are discussed. Keep the tone respectful.",
+    "Watch for anyone who has lost someone or who has a strong fear of an animal."
+   ],
+   "explain": "Mosquitoes kill more people than any other animal because they spread diseases such as malaria and dengue. Risk is a mix of how harmful something is and how often people meet it. Sharks are scary but rarely meet us. Our brains judge risk by how easily we can picture it, so films and news mislead us.",
+   "expect": "Many teams put sharks, hippos or crocodiles too high and dogs and snails too low. Mosquito is often number 1 for one or two teams.",
+   "tips": [
+    "Ham up the countdown like a chart show.",
+    "There is no malaria in Ireland, but people who travel need to take care.",
+    "Link to maths: what fraction of the total is the mosquito? (More than 80%.)"
+   ],
+   "extension": "Which is riskier for you today: a shark, a dog or a car? Use both parts of risk in your answer.",
+   "home": "Survey three people on the deadliest animal, then explain why people get it wrong.",
+   "keywords": [
+    [
+     "Risk",
+     "The chance that something will cause harm."
+    ],
+    [
+     "Parasite",
+     "A living thing that lives on or in another and harms it."
+    ],
+    [
+     "Vector",
+     "An animal that carries a disease from one living thing to another."
+    ],
+    [
+     "Estimate",
+     "A careful guess when we cannot count exactly."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "animal-cards.pdf",
+     "title": "Animal cards",
+     "note": "One set per team. No numbers on the cards.",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "folder": "L15",
+   "title": "Irish Science Dragons' Den",
+   "topic": "Technology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 5,
+   "laptops": true,
+   "big": "If a wild new idea came to you today, would you spot that it could change the world?",
+   "blurb": "Teams step into the shoes of real Irish inventors and pitch for millions. The Dragons must decide who is a genius and who is mad.",
+   "learn": [
+    "Find out about scientists and inventors from Ireland.",
+    "Pitch an idea so that others believe in it.",
+    "Judge an idea using evidence."
+   ],
+   "hook": [
+    "Worst idea ever",
+    "Read this out in a bored voice: \"I would like money to strap a pilot to a chair with a bomb under it.\"",
+    "Then: \"I would like money to put car batteries and electric shocks into an ambulance.\"",
+    "Ask for thumbs up or down. Then say: \"Both were invented by people from Co. Down. Both have saved thousands of lives. You just said no.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Starter",
+     "Students write their answer. Take a few and do not correct them. Many will not know a single one. That is the reason for the lesson."
+    ],
+    [
+     "5–12",
+     "Hook: Worst idea ever",
+     "Read this out in a bored voice: \"I would like money to strap a pilot to a chair with a bomb under it.\" Then: \"I would like money to put car batteries and electric shocks into an ambulance.\" Ask for thumbs up or down. Then say: \"Both were invented by people from Co. Down. Both have saved thousands of lives. You just said no.\""
+    ],
+    [
+     "12–15",
+     "Set up",
+     "Go through how to win, the set-up and the safety points. Hand out the kit."
+    ],
+    [
+     "15–25",
+     "Become the inventor",
+     "Read your card. It is that year. Nobody knows if the idea will work. Plan a 2 minute pitch: the problem, the idea, why it will work, and how much you want. Make one prop or poster. Everyone must speak at least once. Teacher: They must stay in the past. \"In the future everyone uses this\" is not allowed."
+    ],
+    [
+     "25–40",
+     "The pitches",
+     "Each team has 2 minutes to pitch. The Dragons have 30 seconds to ask one tough question. Write a note about each pitch on your sheet. Teacher: Six pitches at about 2.5 minutes each. Keep a visible timer and cut people off politely, like on TV."
+    ],
+    [
+     "40–45",
+     "Invest and reveal",
+     "Split your €10 million between the other teams. Collect the totals. Your teacher reveals what really happened. Teacher: Read out \"What happened next\" for each inventor. Pause after each one."
+    ],
+    [
+     "45–53",
+     "Share and explain",
+     "Which \"crazy\" idea turned out to be the best? Did the best idea win, or the best performance? What problem would you like to solve? Reveal the key idea on the slides."
+    ],
+    [
+     "53–60",
+     "Exit ticket and tidy up",
+     "Three exit questions, then the portfolio box on the worksheet. Tidy up and announce the winners."
+    ]
+   ],
+   "equipment": [
+    [
+     "Inventor cards",
+     "1 set of 8",
+     "Use 6 of the 8. Pick at least one woman scientist."
+    ],
+    [
+     "A3 or A4 paper",
+     "6 sheets",
+     "For a poster or prop"
+    ],
+    [
+     "Markers",
+     "6 sets",
+     ""
+    ],
+    [
+     "Laptops",
+     "6",
+     "Optional"
+    ]
+   ],
+   "before": [
+    "Print the inventor cards and choose six.",
+    "Keep the \"What happened next\" sheet for yourself.",
+    "Set out three chairs at the front for guest Dragons (optional)."
+   ],
+   "safety": [
+    "No special risks. Props must be paper only."
+   ],
+   "explain": "New ideas start with a problem. Inventors build prototypes, test them, collect evidence and improve them. People often reject new ideas because they seem strange or risky. Ireland has a long record in science, from the hypodermic needle to pulsars.",
+   "expect": "The best performers often win, not the best ideas. Use that: good science also needs good communication. Ask who was fooled by style.",
+   "tips": [
+    "Speak like a TV host. Give each team a dramatic introduction.",
+    "Quiet students can be the inventor's bank manager and hold the prop and figures.",
+    "Invite another teacher in as a guest Dragon."
+   ],
+   "extension": "Write a pitch for something that does not exist yet, but should.",
+   "home": "Research one Irish scientist and write a one minute pitch in their voice.",
+   "keywords": [
+    [
+     "Inventor",
+     "A person who creates something new."
+    ],
+    [
+     "Prototype",
+     "An early version made for testing."
+    ],
+    [
+     "Pitch",
+     "A short talk to win support."
+    ],
+    [
+     "Investor",
+     "A person who gives money to help an idea grow."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "inventor-cards.pdf",
+     "title": "Inventor cards",
+     "note": "One card per team. Choose 6 of the 8.",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "folder": "L16",
+   "title": "Periodic Table Battleships",
+   "topic": "Chemistry",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 2,
+   "laptops": false,
+   "big": "Can you find your way around the periodic table faster than your opponent?",
+   "blurb": "The classic game, played on the most famous chart in science. Sink the enemy fleet by group, period and clue.",
+   "learn": [
+    "Use group and period to find an element.",
+    "Link element names and symbols.",
+    "Spot patterns in the periodic table."
+   ],
+   "hook": [
+    "Beat the clock",
+    "Say: \"There is a metal in this room that once cost more than gold.\" (Aluminium, in the 1850s, before there was a cheap way to make it.)",
+    "Then: \"There is one that was made inside a star, and you are breathing it.\" (Oxygen.) Ask students to name as many elements in the room as they can in 60 seconds.",
+    "Count them on the board. Say: \"All of them live on one chart, and today it is a battlefield.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Starter",
+     "Show slide 2. Students write their answer and a reason on the worksheet. No wrong answers yet."
+    ],
+    [
+     "5–12",
+     "Hook: Beat the clock",
+     "Say: \"There is a metal in this room that once cost more than gold.\" (Aluminium, in the 1850s, before there was a cheap way to make it.) Then: \"There is one that was made inside a star, and you are breathing it.\" (Oxygen.) Ask students to name as many elements in the room as they can in 60 seconds. Count them on the board. Say: \"All of them live on one chart, and today it is a battlefield.\""
+    ],
+    [
+     "12–15",
+     "Set up",
+     "Go through how to win, the set-up and the safety points. Hand out the kit."
+    ],
+    [
+     "15–19",
+     "Hide your fleet",
+     "Sit facing a partner with a book standing between you. Draw your ships on MY FLEET: one of 4 squares, two of 3 and one of 2. Ships go across or down. They must stay on real elements and must not touch. Teacher: Show the example on the slide. The gaps at the top of the table are not allowed."
+    ],
+    [
+     "19–31",
+     "Round 1: group and period",
+     "Take turns. Call the group first, then the period: \"Group 2, Period 3.\" Say the name of the element for 2 points: \"Magnesium!\" Your partner says \"hit\", \"miss\" or \"sunk\". Mark your enemy waters. Teacher: Allow a periodic table with names, in the journal or on the wall. Stop after 12 minutes even if ships are left."
+    ],
+    [
+     "31–40",
+     "Round 2: clue shots",
+     "Your teacher shows a clue. Write down the symbol. Everyone who is right takes one free shot. Keep playing until all the ships are sunk or time is up. Teacher: Show one clue at a time. About 1 minute each, including the shot."
+    ],
+    [
+     "40–45",
+     "Pattern hunters",
+     "Look at the table with your partner. Answer the three pattern questions on your sheet. Teacher: Group 1 react violently with water, Group 17 form salts, Group 18 barely react."
+    ],
+    [
+     "45–53",
+     "Share and explain",
+     "What was your best tactic? Which elements do you know now that you did not know before? What pattern did you spot? Reveal the key idea on the slides."
+    ],
+    [
+     "53–60",
+     "Exit ticket and tidy up",
+     "Three exit questions, then the portfolio box on the worksheet. Tidy up and announce the winners."
+    ]
+   ],
+   "equipment": [
+    [
+     "Battleship grids",
+     "24",
+     "One page each: my fleet and enemy waters"
+    ],
+    [
+     "Folders or books",
+     "12",
+     "To stand up between the players"
+    ]
+   ],
+   "before": [
+    "Print one grid page per student.",
+    "Put the clue slide aside for round 2."
+   ],
+   "safety": [
+    "No special risks."
+   ],
+   "explain": "The periodic table puts elements in order of atomic number. Rows are periods and columns are groups. Elements in a group have the same number of outer electrons, so they react in similar ways. Mendeleev used the pattern to predict elements that nobody had found.",
+   "expect": "Most pairs sink 2 or 3 ships in the time. Students begin slowly and are much faster at finding elements by the end.",
+   "tips": [
+    "Laminate the grids and use whiteboard markers. You will play this again.",
+    "For a final, project the grid and play the whole class against the teacher.",
+    "Rare earth elements (the two rows underneath) are left out to keep the game simple."
+   ],
+   "extension": "Spell your name, or any word, using only element symbols.",
+   "home": "Find six elements at home, look up their group and period, and spell words with symbols.",
+   "keywords": [
+    [
+     "Element",
+     "A substance made of only one kind of atom."
+    ],
+    [
+     "Group",
+     "A column in the periodic table."
+    ],
+    [
+     "Period",
+     "A row in the periodic table."
+    ],
+    [
+     "Symbol",
+     "A short code for an element, such as Mg."
+    ],
+    [
+     "Atomic number",
+     "The number of protons in an atom."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "battleship-grids.pdf",
+     "title": "Battleship grids",
+     "note": "One page per student.",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "folder": "L17",
+   "title": "How Many Drops?",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 5,
+   "laptops": false,
+   "big": "How many drops of water can you fit on a 5 cent coin?",
+   "blurb": "Everyone says five or six. The real answer makes the whole class crowd around the desk. Then add a tiny bit of soap and ruin it.",
+   "learn": [
+    "Explain surface tension.",
+    "Do a fair test with repeats.",
+    "Explain how soap changes water."
+   ],
+   "hook": [
+    "The pepper that runs away",
+    "Float ground pepper on a dish of water. Ask a student to touch the water with a finger. Nothing happens.",
+    "Dip your own finger in washing-up liquid (secretly) and touch the water. The pepper races to the edge.",
+    "Say: \"I have magic hands. Or do I? By the end of class you will know my secret.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Starter",
+     "Show slide 2. Students write their answer and a reason on the worksheet. No wrong answers yet."
+    ],
+    [
+     "5–12",
+     "Hook: The pepper that runs away",
+     "Float ground pepper on a dish of water. Ask a student to touch the water with a finger. Nothing happens. Dip your own finger in washing-up liquid (secretly) and touch the water. The pepper races to the edge. Say: \"I have magic hands. Or do I? By the end of class you will know my secret.\""
+    ],
+    [
+     "12–15",
+     "Set up",
+     "Go through how to win, the set-up and the safety points. Hand out the kit."
+    ],
+    [
+     "15–25",
+     "The record attempt",
+     "Work in pairs. Put a dry coin on a flat paper towel. Hold the dropper 1 cm above the coin. Count every drop until the water spills over. Dry the coin completely. Do it three times and find the average. Teacher: Hold the dropper straight up and squeeze gently. Get them to look from the side: the dome is the best part."
+    ],
+    [
+     "25–35",
+     "Add the secret",
+     "Predict: what will soapy water do? Use the beaker marked S. Do three tries and find the average. Rinse the coin well afterwards. Teacher: Change only the liquid. Same dropper type, same height, same coin."
+    ],
+    [
+     "35–45",
+     "Float the metal",
+     "Metal sinks in water, right? Try to float a paper clip on clean water. Tip: lay it flat on a bit of tissue, or lower it with a bent clip. How many can you float at once? Now add one drop of soapy water at the edge. Watch! Teacher: Use a very clean dish. A trace of soap ruins it. The clip is held up by the surface, not by floating like a boat."
+    ],
+    [
+     "45–53",
+     "Share and explain",
+     "How far off were our first guesses? What was the teacher's secret in the pepper trick? Which team had the closest results each time? How did they do it? Reveal the key idea on the slides."
+    ],
+    [
+     "53–60",
+     "Exit ticket and tidy up",
+     "Three exit questions, then the portfolio box on the worksheet. Tidy up and announce the winners."
+    ]
+   ],
+   "equipment": [
+    [
+     "Droppers (pipettes)",
+     "12",
+     "All the same type"
+    ],
+    [
+     "5 cent coins",
+     "12",
+     "Clean and dry"
+    ],
+    [
+     "Small beakers or cups",
+     "24",
+     "One of plain water and one of soapy water per pair"
+    ],
+    [
+     "Washing-up liquid",
+     "1 bottle",
+     "2 drops in each cup of soapy water"
+    ],
+    [
+     "Paper clips (small)",
+     "60",
+     "Plain metal ones"
+    ],
+    [
+     "Paper towels",
+     "2 rolls",
+     ""
+    ],
+    [
+     "Ground pepper and a wide dish",
+     "1 of each",
+     "For the hook"
+    ]
+   ],
+   "before": [
+    "Fill 12 beakers with plain water. Mix 12 beakers of soapy water and label them \"S\".",
+    "Practise the pepper trick with a clean dish.",
+    "Rinse and dry all the coins."
+   ],
+   "safety": [
+    "Wipe up spills at once so nobody slips.",
+    "Keep soapy fingers away from eyes.",
+    "Do not drink the water."
+   ],
+   "explain": "Water molecules attract each other. Those at the surface are pulled inwards and sideways, so the surface acts like a stretched skin. This is surface tension. Soap weakens it. That is why a soapy dome collapses early and why pepper rushes away from a soapy finger.",
+   "expect": "A 5 cent coin (21 mm wide) usually holds about 25 to 45 drops of plain water, and roughly half to two thirds as many of soapy water. It depends on the dropper, so compare within a team, not between different droppers.",
+   "tips": [
+    "Let everyone gather around the record holder for the last few drops. The tension is real!",
+    "Mark S clearly. One mix-up spoils the results.",
+    "No droppers? Dip a straw, cover the top with a finger and lift it off gently."
+   ],
+   "extension": "Would warm water or salty water hold more drops? Plan a fair test.",
+   "home": "Count drops of plain and soapy water on a coin, using a straw as a dropper.",
+   "keywords": [
+    [
+     "Surface tension",
+     "The pull at the surface of a liquid that makes it act like a stretchy skin."
+    ],
+    [
+     "Molecule",
+     "A tiny group of atoms joined together."
+    ],
+    [
+     "Attract",
+     "To pull together."
+    ],
+    [
+     "Average",
+     "Add the readings and divide by how many there are."
+    ]
+   ]
+  },
+  {
+   "n": 18,
+   "folder": "L18",
+   "title": "Half-Life Toss-Up",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 5,
+   "laptops": false,
+   "big": "How can anyone know that Newgrange is over 5,000 years old?",
+   "blurb": "Shake a cup of radioactive sweets, watch half of them vanish each time, then use the pattern to catch an ancient fake.",
+   "learn": [
+    "Model how radioactive atoms decay.",
+    "Explain half-life.",
+    "Use a graph to find the age of an object."
+   ],
+   "hook": [
+    "Real or fake?",
+    "Say: \"A man walks into the National Museum with four objects. He says all of them are ancient. He wants €1 million.\"",
+    "\"One of them is a fake that is only a few years old. They all look old. How can you tell?\"",
+    "Take ideas. Then say: \"The answer is inside a cup of sweets.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Starter",
+     "Show slide 2. Students write their answer and a reason on the worksheet. No wrong answers yet."
+    ],
+    [
+     "5–12",
+     "Hook: Real or fake?",
+     "Say: \"A man walks into the National Museum with four objects. He says all of them are ancient. He wants €1 million.\" \"One of them is a fake that is only a few years old. They all look old. How can you tell?\" Take ideas. Then say: \"The answer is inside a cup of sweets.\""
+    ],
+    [
+     "12–15",
+     "Set up",
+     "Go through how to win, the set-up and the safety points. Hand out the kit."
+    ],
+    [
+     "15–26",
+     "Shake and decay",
+     "Put 40 \"atoms\" in the cup. Predict how many will be left after 3 shakes. Shake and tip them out. Every one that lands letter up (or heads) has decayed. Take it out. Count what is left and write it down. Put those back in the cup. Keep going until there are none left, or for 7 shakes. Teacher: Nobody can say WHICH sweet will decay next, but everybody can say HOW MANY, roughly."
+    ],
+    [
+     "26–34",
+     "See the pattern",
+     "Send your numbers to the board. Add up the whole class. Draw a graph of the class total against the number of shakes. Join the points with a smooth curve. Teacher: With 240 atoms the class curve is much smoother than one team's. Expect about 240, 120, 60, 30, 15, 8, 4."
+    ],
+    [
+     "34–45",
+     "Catch the fake",
+     "Living things take in carbon-14. When they die, it slowly decays. Half is gone every 5,730 years. Use the graph on the slide or your sheet to find the age of each object. Which one is the fake? Write your evidence. Teacher: Read across from the percentage to the curve, then down to the age."
+    ],
+    [
+     "45–53",
+     "Share and explain",
+     "How many shakes until your last atom went? Which object was the fake? What is your evidence? What would you say to the man with the \"Viking\" bowl? Reveal the key idea on the slides."
+    ],
+    [
+     "53–60",
+     "Exit ticket and tidy up",
+     "Three exit questions, then the portfolio box on the worksheet. Tidy up and announce the winners."
+    ]
+   ],
+   "equipment": [
+    [
+     "Skittles, M&Ms or 1 cent coins",
+     "240 (40 per team)",
+     "Sweets need a letter on one side. Check for nut allergies, or use coins."
+    ],
+    [
+     "Paper or plastic cups",
+     "6",
+     ""
+    ],
+    [
+     "Trays or A3 paper",
+     "6",
+     "To tip them onto"
+    ],
+    [
+     "Rulers and pencils",
+     "24",
+     "For the graph"
+    ]
+   ],
+   "before": [
+    "Count 40 pieces into each cup.",
+    "Test one shake: roughly half should land letter up."
+   ],
+   "safety": [
+    "Nothing is really radioactive. No eating: the sweets are lab equipment now.",
+    "Pick up dropped sweets so nobody slips.",
+    "Check for nut allergies before you choose the sweets."
+   ],
+   "explain": "Radioactive atoms decay at random, but in a large group the pattern is steady. The half-life is the time for half to decay. Living things contain carbon-14, and after death it decays with a half-life of about 5,730 years. Measuring what is left gives the age, up to about 50,000 years.",
+   "expect": "From 40, a typical run is 40, 20, 10, 5, 2, 1, 0, but it often differs by a few. Sweets are not perfectly fair, so a little more or less than half may go each time.",
+   "tips": [
+    "Play a drum roll for the last atom standing. Teams will cheer for it.",
+    "Give \"last atom standing\" a name.",
+    "If you allow sweets as a prize, use a fresh sealed bag after class, not the lab ones."
+   ],
+   "extension": "How would the curve change if you used dice and took out only the sixes?",
+   "home": "Toss 30 coins, take out the heads and track how many are left each time.",
+   "keywords": [
+    [
+     "Radioactive",
+     "Having atoms that break down and give out radiation."
+    ],
+    [
+     "Decay",
+     "When a radioactive atom changes into a different one."
+    ],
+    [
+     "Half-life",
+     "The time for half of the atoms to decay."
+    ],
+    [
+     "Carbon dating",
+     "Finding an age by measuring carbon-14."
+    ]
+   ]
+  },
+  {
+   "n": 19,
+   "folder": "L19",
+   "title": "Air Is Stronger Than You",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 15,
+   "laptops": false,
+   "big": "The air is pushing on you right now. How strong is it?",
+   "blurb": "Upside-down water, a can that crushes itself and a ruler that will not budge. Six stations prove that air is a bully.",
+   "learn": [
+    "Explain what air pressure is.",
+    "Use air pressure to explain six surprising tricks.",
+    "Know why we do not feel the air pushing."
+   ],
+   "hook": [
+    "The can that crushes itself",
+    "Wear safety glasses. Put 2 tablespoons of water in an empty drinks can. Heat it on a hotplate or over a Bunsen burner until steam pours out for 30 seconds.",
+    "Use tongs to turn it upside down quickly into a bowl of cold water, so the opening is under the surface.",
+    "BANG. The can is crushed. Ask: \"I didn't touch it. So what did?\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Starter",
+     "Show slide 2. Students write their answer and a reason on the worksheet. No wrong answers yet."
+    ],
+    [
+     "5–12",
+     "Hook: The can that crushes itself",
+     "Wear safety glasses. Put 2 tablespoons of water in an empty drinks can. Heat it on a hotplate or over a Bunsen burner until steam pours out for 30 seconds. Use tongs to turn it upside down quickly into a bowl of cold water, so the opening is under the surface. BANG. The can is crushed. Ask: \"I didn't touch it. So what did?\""
+    ],
+    [
+     "12–15",
+     "Set up",
+     "Go through how to win, the set-up and the safety points. Hand out the kit."
+    ],
+    [
+     "15–39",
+     "The air tour",
+     "Start at the station with your team number. You have 3 to 4 minutes. Read the card, try the trick and draw arrows to show where the air pushes. Write one sentence to explain it. The word \"suck\" is banned. Reset the station for the next team. Teacher: Six stations at about 4 minutes each. Listen for the word \"suck\" and enjoy taking points."
+    ],
+    [
+     "39–45",
+     "Solve the can",
+     "Talk in your team: what was in the can before, during and after? Write your best explanation of why it was crushed. Read it out. The class votes. Teacher: Steam pushes the air out. The steam turns back to water when it cools, so there is almost nothing inside to push back."
+    ],
+    [
+     "45–53",
+     "Share and explain",
+     "Which station was the hardest to explain? Who can explain the can without saying \"suck\"? Where will you notice air pressure on the way home? Reveal the key idea on the slides."
+    ],
+    [
+     "53–60",
+     "Exit ticket and tidy up",
+     "Three exit questions, then the portfolio box on the worksheet. Tidy up and announce the winners."
+    ]
+   ],
+   "equipment": [
+    [
+     "Empty drinks cans",
+     "3",
+     "Hook. Have spares."
+    ],
+    [
+     "Hotplate or Bunsen burner, tongs, bowl of cold water",
+     "1 set",
+     "Teacher only"
+    ],
+    [
+     "Plastic cups and stiff card",
+     "4",
+     "Station 1"
+    ],
+    [
+     "Old wooden ruler or thin strip of wood, newspaper",
+     "2 rulers, 4 sheets",
+     "Station 2. Rulers may break."
+    ],
+    [
+     "Plastic bottles (500 ml)",
+     "4",
+     "Stations 3 and 4. Make a small hole in two of them."
+    ],
+    [
+     "Balloons",
+     "24",
+     "Station 4. One each. Check for latex allergy."
+    ],
+    [
+     "Plastic syringes (no needles), mini marshmallows",
+     "4 syringes",
+     "Station 5"
+    ],
+    [
+     "Clear straws or droppers, coloured water",
+     "6",
+     "Station 6"
+    ],
+    [
+     "Basins and towels",
+     "4",
+     "For the wet stations"
+    ],
+    [
+     "Safety glasses",
+     "24",
+     ""
+    ]
+   ],
+   "before": [
+    "Practise the can crush. It works best with lots of steam and very cold water.",
+    "Make a 4 mm hole near the bottom of one bottle (Station 3) and in the side of another (Station 4).",
+    "Put a card and the kit at each station."
+   ],
+   "safety": [
+    "Can crush: teacher only, with tongs and safety glasses. Steam and the can will burn.",
+    "Everyone wears safety glasses for the hook and at Station 2.",
+    "One balloon each, straight into the bin afterwards. Check for latex allergy.",
+    "Hit the ruler from the side with everyone well back. Mop up water at once."
+   ],
+   "explain": "We live at the bottom of an ocean of air. It pushes on every surface with about 10 newtons on each square centimetre. On an A4 page that is about 6,300 N, the weight of about 640 kg. We do not notice because it pushes equally from all sides. When one side has less pressure, the other side wins.",
+   "expect": "Stations 1, 3, 4 and 5 work nearly every time. Station 2 needs flat, smooth paper and a fast hit. A slow push lifts the paper because air gets in underneath.",
+   "tips": [
+    "Save a spare can and do it again at the very end, once they can explain it.",
+    "Put wet stations near the sinks.",
+    "No Bunsen? Pour hot water from a kettle into a 2 litre plastic bottle, swirl, pour out and put the lid on. It crumples slowly."
+   ],
+   "extension": "Work out how hard the air pushes on your desk. Use 10 N for each square centimetre.",
+   "home": "Do the upside-down cup and straw tricks and explain them without the word \"suck\".",
+   "keywords": [
+    [
+     "Pressure",
+     "How much push there is on each bit of area."
+    ],
+    [
+     "Air pressure",
+     "The push of the air all around us."
+    ],
+    [
+     "Vacuum",
+     "A space with almost nothing in it, not even air."
+    ],
+    [
+     "Condense",
+     "To change from a gas to a liquid."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "station-cards.pdf",
+     "title": "Station cards",
+     "note": "Stick one card at each station.",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "folder": "L20",
+   "title": "Fizz Race",
+   "topic": "Chemistry",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 10,
+   "laptops": false,
+   "big": "What is the fastest way to make a tablet disappear?",
+   "blurb": "One fizzy tablet, one stopwatch, one winner. Teams test their way to the fastest reaction in the room, then race for the title.",
+   "learn": [
+    "Name things that change the speed of a reaction.",
+    "Test one variable at a time.",
+    "Use particles to explain the results."
+   ],
+   "hook": [
+    "The secret of the big bang",
+    "Put half a fizzy tablet and 10 ml of water in a small pot with a push-on lid (a film pot or mini sauce pot). Put the lid on, turn it upside down on the floor and step back 3 metres.",
+    "Pop! It jumps into the air. Do it again if they beg.",
+    "Ask: \"How could I make it go off sooner?\" Collect ideas. \"You are going to find out.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Starter",
+     "Show slide 2. Students write their answer and a reason on the worksheet. No wrong answers yet."
+    ],
+    [
+     "5–12",
+     "Hook: The secret of the big bang",
+     "Put half a fizzy tablet and 10 ml of water in a small pot with a push-on lid (a film pot or mini sauce pot). Put the lid on, turn it upside down on the floor and step back 3 metres. Pop! It jumps into the air. Do it again if they beg. Ask: \"How could I make it go off sooner?\" Collect ideas. \"You are going to find out.\""
+    ],
+    [
+     "12–15",
+     "Set up",
+     "Go through how to win, the set-up and the safety points. Hand out the kit."
+    ],
+    [
+     "15–25",
+     "Test 1: temperature",
+     "Put 100 ml of cold water in a beaker. Measure the temperature. Drop in a whole tablet. Time it until the last bit is gone. Repeat with room temperature water and with warm water. Teacher: Agree on the finish line: when the last solid piece has gone, not when the last bubble has gone."
+    ],
+    [
+     "25–34",
+     "Test 2: your choice",
+     "Pick one: crushed or whole, stirred or still, more or less water. Change only that one thing. Keep the temperature the same. Record two times and compare. Teacher: Try to have two teams on each choice so results can be compared."
+    ],
+    [
+     "34–45",
+     "The Grand Fizz-Off",
+     "Use all your evidence to plan the fastest fizz. You have one tablet left. Write down your method and predict your time. All teams start together on the teacher's signal. Hands up when it is gone. Teacher: Rules: 100 ml of water, up to 50 °C, and one tablet. The teacher judges the finish."
+    ],
+    [
+     "45–53",
+     "Share and explain",
+     "Which change made the biggest difference? What did the winning team do? Where do people want a reaction to go slowly? Reveal the key idea on the slides."
+    ],
+    [
+     "53–60",
+     "Exit ticket and tidy up",
+     "Three exit questions, then the portfolio box on the worksheet. Tidy up and announce the winners."
+    ]
+   ],
+   "equipment": [
+    [
+     "Fizzy (effervescent) vitamin C tablets",
+     "48 (8 per team)",
+     "Supermarket own brand is fine. All the same type."
+    ],
+    [
+     "Beakers or clear cups, 250 ml",
+     "12",
+     ""
+    ],
+    [
+     "Thermometers",
+     "6",
+     ""
+    ],
+    [
+     "Stopwatches",
+     "6",
+     ""
+    ],
+    [
+     "Warm water, up to 50 °C",
+     "2 litres",
+     "From a kettle mixed with cold water"
+    ],
+    [
+     "Cold water with ice",
+     "2 litres",
+     ""
+    ],
+    [
+     "Spoons and paper",
+     "6",
+     "To crush a tablet inside folded paper"
+    ],
+    [
+     "Small pots with push-on lids",
+     "2",
+     "For the hook"
+    ],
+    [
+     "Safety glasses",
+     "24",
+     ""
+    ]
+   ],
+   "before": [
+    "Mix the warm water and check it is under 50 °C.",
+    "Test the popping pot in your room. Stand it in a tray.",
+    "Count out 8 tablets for each team."
+   ],
+   "safety": [
+    "Wear safety glasses all through this lesson.",
+    "Never use a sealed screw-top bottle. Only the teacher does the popping pot.",
+    "Water must be 50 °C or less.",
+    "Nobody eats the tablets or drinks the water."
+   ],
+   "explain": "A fizzy tablet contains an acid and a carbonate. When water dissolves them, they react and make carbon dioxide gas. Particles must collide to react. Heat makes them move faster and collide more often with more energy. Crushing gives more surface for the water to reach.",
+   "expect": "Rough guide for a whole tablet in 100 ml: ice cold 2 to 4 minutes, room temperature 60 to 120 seconds, 50 °C 25 to 45 seconds. A crushed tablet in warm water with stirring can finish in about 10 to 20 seconds. Brands differ, so test yours first.",
+   "tips": [
+    "Ham up the Fizz-Off like a grand final with lanes and a commentator.",
+    "Buy the cheapest tablets. Two tubes of 20 and one more will do.",
+    "If time is tight, have different teams test different temperatures and share results."
+   ],
+   "extension": "Can you make the slowest fizz? It must still be fully covered in water.",
+   "home": "Time sugar cubes dissolving in cold, warm, crushed and stirred tests.",
+   "keywords": [
+    [
+     "Rate of reaction",
+     "How fast a reaction happens."
+    ],
+    [
+     "Surface area",
+     "How much of the outside of something is showing."
+    ],
+    [
+     "Collision",
+     "When particles hit each other."
+    ],
+    [
+     "Variable",
+     "Something you can change, measure or keep the same in a test."
+    ]
+   ]
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds one plain, fast, indexable page per chapter (JC, LC Physics, LC Chemistry, LC Ag) and per TY module,
+"""Builds one plain, fast, indexable page per chapter (JC, LC Physics, LC Chemistry, LC Ag, LC Biology) and per TY module,
 plus sitemap.xml. Everything comes from the data files the subject apps already use, so nothing
 here is new content: it is the same chapters, sections, key words and files, laid out so search
 engines and busy teachers can see what each chapter contains before opening anything.
@@ -85,7 +85,7 @@ def page(path, title, desc, h1, kicker, crumbs, body, accent, up):
 <header class="top"><div class="w">
 <a class="brand" href="{up}">{LOGO}<span><b>fios</b> learning</span></a>
 <button class="mbtn" type="button" aria-expanded="false" aria-controls="sitenav" aria-label="Menu">☰</button>
-<nav aria-label="Site" id="sitenav"><a href="{up}find/">Resource Finder</a><a href="{up}jc/">JC Science</a><a href="{up}jc-themes/">JC by Theme</a><a href="{up}physics/">LC Physics</a><a href="{up}chemistry/">LC Chemistry</a><a href="{up}ag/">LC Ag Science</a><a href="{up}ty/">TY Science</a></nav>
+<nav aria-label="Site" id="sitenav"><a href="{up}find/">Resource Finder</a><a href="{up}jc/">JC Science</a><a href="{up}jc-themes/">JC by Theme</a><a href="{up}physics/">LC Physics</a><a href="{up}chemistry/">LC Chemistry</a><a href="{up}ag/">LC Ag Science</a><a href="{up}biology/">LC Biology</a><a href="{up}ty/">TY Science</a></nav>
 </div></header>
 <script>(function(){{var b=document.querySelector(".top .mbtn"),n=document.getElementById("sitenav");b.onclick=function(){{var o=!n.classList.contains("open");n.classList.toggle("open",o);b.setAttribute("aria-expanded",o);b.textContent=o?"✕":"☰"}}}})();</script>
 <main id="main" class="w">
@@ -134,7 +134,7 @@ def res_table(groups, up_subject):
 
 URLS = []
 
-# ---------------- Leaving Cert Physics, Chemistry and Ag Science ----------------
+# ---------------- Leaving Cert Physics, Chemistry, Ag Science and Biology ----------------
 LC = {
     "physics": dict(code="p", name="LC Physics", long="Leaving Cert Physics", accent="#1d4e89",
                     order=["Revision Notes", "Keywords and Definitions", "Worked Examples", "Common mistakes", "A3 Poster",
@@ -144,14 +144,13 @@ LC = {
                     order=["Revision Notes", "Keywords and Definitions", "Worked Examples", "Common mistakes", "A3 Poster",
                            "Student Worksheets", "Numerical practice", "Chapter Tests", "Examination Questions", "Exam preparation",
                            "Flashcards", "Games", "Crosswords and Word Searches", "Simulation"]),
-    "biology": dict(code="b", name="LC Biology", long="Leaving Cert Biology", accent="#9c2a5f",  # built once biology/manifest.json exists
-                    order=["Revision Notes", "Keywords and Definitions", "Worked Examples", "Common mistakes", "A3 Poster",
-                           "Student Worksheets", "Chapter Tests", "Examination Questions", "Exam preparation",
-                           "Flashcards", "Games", "Crosswords and Word Searches", "Simulation"]),
     "ag": dict(code="a", name="LC Ag Science", long="Leaving Cert Agricultural Science", accent="#4f7d1f",
                order=["Student Notes", "Revision Notes", "Key Words", "Diagrams", "Worksheets", "Practical Activities",
                       "Case Studies", "Multiple Choice Questions", "Examination Questions", "Marking Schemes", "Exam Preparation",
                       "Exam preparation", "Flashcards", "Teaching PowerPoints"]),
+    "biology": dict(code="b", name="LC Biology", long="Leaving Cert Biology", accent="#8a2a62",
+               order=["Student Notes", "Key Words", "Worksheets", "Practical Activities", "Multiple Choice Questions",
+                      "Examination Questions", "Marking Schemes", "Flashcards", "Teaching PowerPoints"]),
 }
 WORDS = {"Revision Notes": "revision notes", "Student Notes": "notes", "Student Worksheets": "worksheets", "Worksheets": "worksheets",
          "Chapter Tests": "a chapter test", "Examination Questions": "exam questions", "Marking Schemes": "marking schemes",
@@ -182,7 +181,7 @@ def lc(sub):
                 m = re.search(r"Chapter\s+(\d+)(?:\s*[–-]\s*(\d+))?", e.get("ref") or "")
                 if m: ns = list(range(int(m.group(1)), int(m.group(2) or m.group(1)) + 1))
             if n in ns:
-                t = re.sub(r"^Classroom activity:\s*", "", e["title"]) + (" (SPA)" if e.get("kind") == "SPA" else "") + (" (HL only)" if e.get("lvl") == "HL" else "")
+                t = re.sub(r"^Classroom activity:\s*", "", e["title"]) + (" (SPA)" if e.get("kind") == "SPA" and sub != "biology" else "") + (" (HL only)" if e.get("lvl") == "HL" else "")
                 labs.append((t, up + sub + "/#lab-%s" % e["n"], "Interactive: aim, method, results table and graph"))
         if labs: groups.insert(1, ("Experiments and practical activities", labs))
         kws = defs_for(cfg["code"], n)
@@ -199,7 +198,7 @@ def lc(sub):
         if c.get("secs"):
             body += section("What this chapter covers", '<ul class="cols">' + "".join("<li>%s</li>" % E(s) for s in c["secs"]) + "</ul>")
         if c.get("spec"):
-            spec = re.split(r"\s*Facts checked", c["spec"])[0].strip()
+            spec = re.split(r"\s*Facts checked", c["spec"])[0].strip().removeprefix("Specification: ")
             if spec: body += '<p class="spec"><b>Specification links:</b> %s</p>' % E(spec)
         body += section("Resources for this chapter", res_table(groups, sub), "resources")
         body += kw_html(kws, simple_for(sub, n) if sub in ("ag", "chemistry", "biology") else {})
@@ -322,11 +321,10 @@ def bank():
         URLS.append(page(folder, "%s – TY Science %s | FIOS Learning" % (s["title"], kind), desc, s["title"], "Transition Year Science " + kind,
                          [("Home", ""), ("TY Science", "ty/"), (s["title"], folder + "/")], body, "#6a3fa0", up))
 
-BIO = ["biology"] if os.path.exists(os.path.join(ROOT, "biology", "manifest.json")) else []
-for _s in ["physics", "chemistry"] + BIO + ["ag"]: lc(_s)
-jc(); ty(); missions(); bank()
+lc("physics"); lc("chemistry"); lc("ag"); lc("biology"); jc(); ty(); missions()
+bank()
 
-top = ["", "find/", "this-day/", "jc/", "physics/", "chemistry/"] + [b + "/" for b in BIO] + ["ag/", "ty/"]
+top = ["", "find/", "this-day/", "jc/", "physics/", "chemistry/", "ag/", "biology/", "ty/"]
 # JC Science by Theme is hand-built, not generated here, so list its home page and every sub-page on disk
 _JTD = os.path.join(ROOT, "jc-themes")
 if os.path.exists(os.path.join(_JTD, "index.html")):
@@ -362,27 +360,29 @@ def footer_links(sub, label):
 
 footer_links("physics", "Chapter overview pages")
 footer_links("chemistry", "Chapter overview pages")
-for _b in BIO: footer_links(_b, "Chapter overview pages")
 footer_links("ag", "Chapter overview pages")
+footer_links("biology", "Chapter overview pages")
 footer_links("jc", "Chapter overview pages")
 footer_links("ty", "Module and mission overview pages")
 print("footer links added")
 
-# ---------------- homepage totals, and the TY module and mission counts on the home, teacher and student pages ----------------
+# ---------------- homepage totals and the TY counts on the homepage card, so nobody has to edit them by hand ----------------
 def totals():
     J = lambda *p: json.load(open(os.path.join(ROOT, *p)))
     def count(*dirs):
         return sum(1 for d in dirs for r, _, fs in os.walk(os.path.join(ROOT, d)) if "_build" not in r for f in fs if f.endswith((".pdf", ".pptx")))
     jt, ty = count("jc-themes/files", "jc-themes/slides"), count("ty")
     lessons = sum(len(u["lessons"]) for u in J("jc-themes", "lessons.json")["units"])
-    mods = len(J("ty", "modules.json")["modules"]) + sum(1 for s in J("ty", "bank", "index.json")["sets"] if s["kind"] == "module")
+    bank = J("ty", "bank", "index.json")["sets"]
+    mods = len(J("ty", "modules.json")["modules"]) + sum(1 for s in bank if s["kind"] == "module")
+    oneoff = sum(len(s["lessons"]) for s in bank if s["kind"] == "one-off")
     miss = len(J("ty", "missions", "missions.json")["missions"])
     S, SJ = J("search.json"), J("search-j.json"); rows = S["r"] + SJ["r"]
     chs = sum(len(v) for v in S["ch"].values()) + len(SJ["ch"])
     res = sum(1 for r in rows if r[1] == 2) + jt + ty
     kw = sum(1 for r in rows if r[1] == 3)
     stats = ('<div class="stats" id="stats"><div><b>%d</b>chapters</div><div><b>{:,}</b>resources</div><div><b>{:,}</b>key words</div>'
-             '<div><b>%d</b>lesson cards</div><div><b>%d</b>courses</div></div>' % (chs, lessons, 5 + len(BIO))).format(res, kw)
+             '<div><b>%d</b>lesson cards</div><div><b>%d</b>courses</div></div>' % (chs, lessons, len(S["ch"]) + 2)).format(res, kw)
     def put(page, *subs):
         f = os.path.join(ROOT, page); s = open(f).read()
         for pat, new in subs:
@@ -391,8 +391,7 @@ def totals():
         open(f, "w").write(s)
     put("index.html", (r"const JT=\{files:\d+,lessons:\d+\}", "const JT={files:%d,lessons:%d}" % (jt, lessons)),
         (r"const TY=\{files:\d+\}", "const TY={files:%d}" % ty), (r'<div class="stats" id="stats">.*?</div></div>', stats),
-        (r"\d+ modules</a>", "%d modules</a>" % mods), (r"\d+ missions</a>", "%d missions</a>" % miss))
-    put("teach/index.html", (r"\d+ modules and \d+ one-off missions", "%d modules and %d one-off missions" % (mods, miss)))
-    put("learn/index.html", (r"\d+ modules and \d+ missions", "%d modules and %d missions" % (mods, miss)))
-    print("totals: %d chapters, %d resources, %d key words, %d TY modules" % (chs, res, kw, mods))
+        (r"</span> (\d+ )?[Mm]odules</a>", "</span> %d modules</a>" % mods), (r"</span> \d+ missions</a>", "</span> %d missions</a>" % miss),
+        (r"</span> (\d+ )?[Oo]ne-off lessons</a>", "</span> %d one-off lessons</a>" % oneoff))
+    print("totals: %d chapters, %d resources, %d key words, %d TY modules, %d one-off lessons" % (chs, res, kw, mods, oneoff))
 totals()
