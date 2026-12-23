@@ -612,7 +612,7 @@ function loadExtra(){
    files = PDFs and PowerPoints in jc-themes/files/ and jc-themes/slides/; update if units or lessons change. */
 const JT={files:408,lessons:112};
 /* TY Science is not in the search index either: files = PDFs and PowerPoints under ty/. Subjects (7) = Ag, Physics, Chemistry, Biology, JC Science, JC Science by Theme, TY Science. */
-const TY={files:1353};
+const TY={files:1468};
 Promise.all([fetch('search.json').then(r=>r.json()),fetch('search-j.json').then(r=>r.json()).catch(()=>({ch:[],r:[]}))]).then(([d,j])=>{
   d.ch.j=j.ch;d.r=d.r.concat(j.r);
   D=d;for(const s of ['a','p','c','b','j'])for(const [n,t] of d.ch[s])CH[s][n]=t;

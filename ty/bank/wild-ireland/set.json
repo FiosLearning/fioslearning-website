@@ -1,0 +1,1935 @@
+{
+ "id": "wild-ireland",
+ "title": "Wild Ireland",
+ "kind": "module",
+ "icon": "🦊",
+ "blurb": "Can your class find 100 wild species without leaving the school grounds? Twelve hands-on lessons of surveys, bird counts, footprint traps and worm charming, ending with a real habitat project.",
+ "big_idea": "Good conservation starts with evidence: find out what lives here, then make it better.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Module teacher guide",
+   "note": "Overview, six and eight week plans, seasons and assessment",
+   "teacher": true
+  },
+  {
+   "file": "field-journal.pdf",
+   "title": "Field Journal",
+   "note": "Student portfolio booklet: one box per lesson and a 100-species log",
+   "teacher": false
+  },
+  {
+   "file": "species-guide.pdf",
+   "title": "Photo ID guide",
+   "note": "74 Irish species with spotting tips",
+   "teacher": false
+  },
+  {
+   "file": "species-chart-a3.pdf",
+   "title": "100 Species wall chart",
+   "note": "A3 class tracker",
+   "teacher": false
+  },
+  {
+   "file": "wild-cards.pdf",
+   "title": "Wild Cards game",
+   "note": "24 photo cards to compare and collect",
+   "teacher": false
+  },
+  {
+   "file": "role-cards.pdf",
+   "title": "Team role cards",
+   "note": "Four roles that rotate each lesson",
+   "teacher": false
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "One shopping list, then lesson by lesson",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print, for a class of 24",
+   "teacher": true
+  },
+  {
+   "file": "safety-notes.pdf",
+   "title": "Safety notes",
+   "note": "Site walk checklist and hazards for each lesson",
+   "teacher": true
+  },
+  {
+   "file": "all-answers.pdf",
+   "title": "All answers",
+   "note": "Every answer key in one file",
+   "teacher": true
+  },
+  {
+   "file": "rubric.pdf",
+   "title": "Assessment rubric",
+   "note": "For the journal and the project",
+   "teacher": false
+  },
+  {
+   "file": "wild-quiz.pdf",
+   "title": "Wild Quiz",
+   "note": "Five rounds with answers",
+   "teacher": true
+  },
+  {
+   "file": "quiz-answer-sheet.pdf",
+   "title": "Quiz answer sheet",
+   "note": "One per team",
+   "teacher": false
+  },
+  {
+   "file": "careers.pdf",
+   "title": "Wild careers",
+   "note": "Eight jobs that work with nature",
+   "teacher": false
+  },
+  {
+   "file": "portfolio-reflection.pdf",
+   "title": "Portfolio reflection",
+   "note": "End-of-module reflection",
+   "teacher": false
+  },
+  {
+   "file": "certificates.pdf",
+   "title": "Certificates and awards",
+   "note": "A certificate and six awards",
+   "teacher": false
+  },
+  {
+   "file": "letter-home.pdf",
+   "title": "Letter home",
+   "note": "Kit list and allergy check",
+   "teacher": true
+  },
+  {
+   "file": "photo-credits.pdf",
+   "title": "Photo and sound credits",
+   "note": "Sources and licences",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "folder": "L01",
+   "title": "The 100 Species Challenge",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "How many different living things share our school grounds?",
+   "blurb": "Students play Native or Not, then race around the school grounds to log as many species as they can. It starts a class challenge that runs all module: can we find 100?",
+   "learn": [
+    "Say what biodiversity means, using our own school.",
+    "Sort Irish species into native and introduced.",
+    "Find, name and record species outdoors."
+   ],
+   "hook": [
+    "Native or Not?",
+    "Show eight photos one at a time.",
+    "Students stand on the left for native and on the right for introduced.",
+    "Anyone who is wrong sits down. Last one standing wins a point for their team."
+   ],
+   "plan": [
+    [
+     "0–8",
+     "Native or Not",
+     "Run the photo quiz on slides 2 and 3. Students move left or right for each one, then you reveal the answer."
+    ],
+    [
+     "8–18",
+     "Teach",
+     "Explain biodiversity, species, native and introduced. Hand out journals, give out role cards and set the rules of the 100 Species Challenge."
+    ],
+    [
+     "18–43",
+     "Species Dash",
+     "Walk out, set the boundary, then give teams 15 minutes to log as many wild species as they can. Allow 5 minutes each way."
+    ],
+    [
+     "43–53",
+     "Species Count",
+     "Teams claim species for the wall chart. One team reads its list; the others add only what is new."
+    ],
+    [
+     "53–60",
+     "Exit ticket",
+     "Three questions, then predict the class total for the end of the module."
+    ]
+   ],
+   "equipment": [
+    [
+     "Field Journal",
+     "24",
+     "One each, kept all module"
+    ],
+    [
+     "100 Species wall chart (A3)",
+     "1",
+     "Put it up where everyone can see it"
+    ],
+    [
+     "Clipboards and pencils",
+     "6",
+     "Pencil still writes on damp paper"
+    ],
+    [
+     "Photo ID guide",
+     "6",
+     "One per team"
+    ],
+    [
+     "Hand lenses",
+     "6 to 12",
+     ""
+    ],
+    [
+     "Timer or whistle",
+     "1",
+     "To call teams back"
+    ],
+    [
+     "Team role cards",
+     "6 sets",
+     ""
+    ]
+   ],
+   "before": [
+    "Walk the route the day before with the site walk checklist and choose clear boundaries.",
+    "Put up the 100 Species wall chart.",
+    "Make six mixed teams of four. They stay together all module.",
+    "Ask students to bring a coat and suitable shoes for every lesson."
+   ],
+   "safety": [
+    "Do the site walk first: check for traffic, water, broken glass and nettles.",
+    "Set clear boundaries. Teams stay together and in sight.",
+    "Cover cuts. Wash hands with soap afterwards, before eating.",
+    "Look, don't pick. Leave nests, webs and burrows alone.",
+    "Check for allergies to stings and pollen. Keep medication with the group."
+   ],
+   "explain": "Biodiversity is the variety of life in a place. A place with many species, and a good spread of each, usually copes better with change, because if one species struggles another can do a similar job. Some species reached Ireland on their own and are native. Others were brought by people. Most introduced species do no harm, but a few spread quickly and crowd out native wildlife. Those are called invasive.",
+   "expect": "Most classes log 15 to 35 species in a first dash, and mostly plants, trees and birds. Expect fewer in winter. The Native or Not answers are: native: red squirrel, holly, Irish hare, hawthorn. Introduced: grey squirrel (1911), sycamore, bank vole (first recorded in Ireland in 1964), beech.",
+   "tips": [
+    "Count wild things only. Garden bedding plants and pets don't count, but planted native trees do.",
+    "If nobody can name it, log it by group with a short description, such as 'orange lichen on the wall'. Each type counts once.",
+    "Aim for 60 in a winter run and 100 in spring or autumn. Tell the class which target you're using."
+   ],
+   "extension": "Find the species with the best story. Use the ID guide to write a 30-second 'why this one matters' pitch.",
+   "home": "Do a 10-minute species hunt from a window, garden, footpath or park and log at least ten living things.",
+   "keywords": [
+    [
+     "Biodiversity",
+     "The variety of living things in a place."
+    ],
+    [
+     "Species",
+     "One particular kind of living thing, such as a robin or a daisy."
+    ],
+    [
+     "Native",
+     "Reached Ireland naturally, without help from people."
+    ],
+    [
+     "Introduced",
+     "Brought here by people, on purpose or by accident."
+    ],
+    [
+     "Invasive",
+     "An introduced species that spreads and causes harm."
+    ],
+    [
+     "Field sign",
+     "A clue that an animal was there, such as a track, a feather or droppings."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "field-sheet.pdf",
+     "title": "Field sheet: Species Dash",
+     "note": "Record results here",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Extra help with words, pictures and sentence starters",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "folder": "L02",
+   "title": "Wild Estate Agents",
+   "topic": "Environment",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "If you were a hedgehog, would you move in here?",
+   "blurb": "Teams become estate agents for wildlife. They survey six patches of the school grounds, measure conditions and match each one to an animal looking for a home.",
+   "learn": [
+    "Explain what a habitat gives an animal.",
+    "Measure conditions in different patches.",
+    "Score and map our school's habitats."
+   ],
+   "hook": [
+    "Meet the clients",
+    "Read out one client card in a dramatic estate agent voice.",
+    "Teams have 30 seconds to say where in the school they would send that animal.",
+    "Don't give answers yet. They'll come back with evidence."
+   ],
+   "plan": [
+    [
+     "0–7",
+     "Meet the clients",
+     "Read two client cards aloud. Teams guess where each animal would live and write it down."
+    ],
+    [
+     "7–15",
+     "Teach",
+     "Food, water, shelter and space. Abiotic and biotic factors. Show how to take each measurement and use the 0 to 3 scores."
+    ],
+    [
+     "15–42",
+     "Patch survey",
+     "Teams visit at least three patches, about 6 minutes each, and take turns at every job. Allow 4 minutes each way."
+    ],
+    [
+     "42–53",
+     "Sell it",
+     "Each team matches one client to one patch and gives a 45-second sales pitch using at least two measurements."
+    ],
+    [
+     "53–60",
+     "Species Count and exit",
+     "Claim any new species, then do the exit ticket."
+    ]
+   ],
+   "equipment": [
+    [
+     "Thermometers",
+     "6",
+     "One per team"
+    ],
+    [
+     "Tape measures or metre sticks",
+     "6",
+     ""
+    ],
+    [
+     "Strip of ribbon or wool, 20 cm",
+     "6",
+     "A simple wind gauge"
+    ],
+    [
+     "Wooden skewer or pencil",
+     "6",
+     "To test how hard the soil is"
+    ],
+    [
+     "Client cards",
+     "6 sets",
+     "Cut out"
+    ],
+    [
+     "Outline map of the school grounds",
+     "24",
+     "See 'before the lesson'"
+    ],
+    [
+     "Clipboards, pencils, colouring pencils",
+     "6 sets",
+     ""
+    ]
+   ],
+   "before": [
+    "Print a simple outline map of the school grounds, or use the blank grid on the field sheet.",
+    "Choose six patches, such as short lawn, hedge, long grass edge, wall or paving, flower bed, and a damp shady corner. Mark each with a number.",
+    "Cut out the client cards."
+   ],
+   "safety": [
+    "Do the site walk first: check for traffic, water, broken glass and nettles.",
+    "Set clear boundaries. Teams stay together and in sight.",
+    "Cover cuts. Wash hands with soap afterwards, before eating.",
+    "Keep thermometers in their cases while walking. Report any breakage and don't touch it.",
+    "Hold skewers point down, and collect and count them at the end."
+   ],
+   "explain": "A habitat has to supply food, water, shelter and space. Small differences matter. The soil under a hedge can be several degrees cooler and much damper than a lawn a few metres away, so different species live there. Joining habitats together matters too: hedges and long grass edges let animals travel without crossing open ground.",
+   "expect": "Hedges, long grass and damp corners normally score highest. Short lawn and paving score lowest. Shaded ground is usually cooler and damper than open ground, though the gap is small on a cloudy winter day. Good matches: wren to a dense hedge or ivy; hedgehog to a hedge bottom next to long grass; common frog to the damp shady corner or a pond; woodlouse under logs in shade; mining bee to a sunny, bare, south-facing bank; house sparrow to a thick hedge near buildings.",
+   "tips": [
+    "Shade the thermometer with your body and wait a full minute for each reading.",
+    "If time is short, give each team two patches and pool the results on the board.",
+    "Keep the scores. Teams use them again in Lessons 10 and 11."
+   ],
+   "extension": "Draw the safest route a hedgehog could take across the school. Mark every gap or barrier.",
+   "home": "Write an estate agent advert for a wild animal's home near you.",
+   "keywords": [
+    [
+     "Habitat",
+     "The place where an animal or plant lives."
+    ],
+    [
+     "Microhabitat",
+     "A small habitat with its own conditions, such as under a log."
+    ],
+    [
+     "Abiotic factor",
+     "A non-living condition, such as temperature, light or moisture."
+    ],
+    [
+     "Biotic factor",
+     "A living part of the habitat, such as food plants or predators."
+    ],
+    [
+     "Wildlife corridor",
+     "A strip of habitat, such as a hedge, that lets animals move safely between places."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "field-sheet.pdf",
+     "title": "Field sheet: Patch Survey",
+     "note": "Record results here",
+     "teacher": false
+    },
+    {
+     "file": "client-cards.pdf",
+     "title": "Client cards",
+     "note": "One set per team",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Extra help with words, pictures and sentence starters",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "folder": "L03",
+   "title": "Lawn Detectives",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "How can you count every daisy on the pitch without counting them all?",
+   "blurb": "Teams bet on how many daisies are in the lawn, then use quadrats to find out. The closest estimate wins, and the lawn turns out to be far more than grass.",
+   "learn": [
+    "Sample fairly using random quadrats.",
+    "Identify common lawn plants.",
+    "Estimate the size of a population."
+   ],
+   "hook": [
+    "Guess the daisies",
+    "Show the photo of a lawn, or stand at the window.",
+    "Every team writes a secret bet: how many daisies (or clover leaves, in winter) are in the 10 m square?",
+    "Bets go in an envelope until the end. Closest to the final estimate wins 5 points."
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Guess the daisies",
+     "Teams place their secret bets. Ask why nobody would want to count them all."
+    ],
+    [
+     "6–18",
+     "Teach and practise",
+     "Show random sampling and the estimate method. Teams try two quadrats on the Paper Lawn."
+    ],
+    [
+     "18–43",
+     "Quadrat survey",
+     "Outside, each team places five quadrats using random coordinates. They count the target plant and tick every species."
+    ],
+    [
+     "43–53",
+     "Crunch it",
+     "Work out the mean, scale up to 100 m² and open the bets."
+    ],
+    [
+     "53–60",
+     "Species Count and exit",
+     "Claim new species, then do the exit ticket."
+    ]
+   ],
+   "equipment": [
+    [
+     "Quadrats, 0.5 m × 0.5 m",
+     "6",
+     "Or four metre sticks, or a string square"
+    ],
+    [
+     "Long tape measures",
+     "2",
+     "To lay out the sampling area"
+    ],
+    [
+     "Pair of 10-sided dice, or number cards 0 to 9",
+     "6",
+     "For random coordinates"
+    ],
+    [
+     "Lawn plant ID page",
+     "6",
+     "In the photo ID guide"
+    ],
+    [
+     "Calculators",
+     "6",
+     ""
+    ],
+    [
+     "Paper Lawn sheet",
+     "24",
+     "For practice, or a wet day"
+    ]
+   ],
+   "before": [
+    "Choose a lawn area of 10 m × 10 m and lay two tapes along its edges.",
+    "No quadrats? Tie string into a loop and peg it around four pencils, 50 cm apart.",
+    "Print the Paper Lawn sheets so a shower doesn't end the lesson."
+   ],
+   "safety": [
+    "Do the site walk first: check for traffic, water, broken glass and nettles.",
+    "Set clear boundaries. Teams stay together and in sight.",
+    "Cover cuts. Wash hands with soap afterwards, before eating.",
+    "Never throw quadrats. Place them on the ground.",
+    "Check the grass for dog dirt and litter before kneeling."
+   ],
+   "explain": "You can't count every plant, so you take a fair sample. Random coordinates stop you choosing the best patches. Find the mean number per quadrat. A 0.5 m square quadrat covers 0.25 m², so there are 4 quadrats in every square metre and 400 in a 10 m by 10 m lawn. Multiply the mean by 400 to estimate the total. More quadrats give a more reliable estimate.",
+   "expect": "Estimates vary a lot between teams, because lawns are patchy and five quadrats is a small sample. The mean of all teams is the best class estimate. A mown school lawn normally has 6 to 12 plant species. The Paper Lawn has exactly 236 daisies in 100 squares, so the true mean is 2.36 per square. Estimates from 10 squares usually fall between about 180 and 290.",
+   "tips": [
+    "No daisies in winter? Count daisy leaf rosettes, dandelion or clover instead. The rosettes stay all year.",
+    "Agree a rule for plants on the edge: count any plant touching the top or left side, but not the bottom or right.",
+    "Ask the caretaker not to mow for two weeks before, if you can."
+   ],
+   "extension": "Compare a mown patch with a patch under trees. Which has more species, and why?",
+   "home": "Estimate the number of daisies in the Paper Lawn using ten random squares.",
+   "keywords": [
+    [
+     "Quadrat",
+     "A square frame used to sample plants in an area."
+    ],
+    [
+     "Sample",
+     "A small part studied to learn about the whole."
+    ],
+    [
+     "Random sampling",
+     "Choosing places by chance, so nobody can pick the 'good' spots."
+    ],
+    [
+     "Population",
+     "All the members of one species in an area."
+    ],
+    [
+     "Percentage cover",
+     "How much of the quadrat a plant fills, from 0 to 100%."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "field-sheet.pdf",
+     "title": "Field sheet: Quadrat Survey",
+     "note": "Record results here",
+     "teacher": false
+    },
+    {
+     "file": "paper-lawn.pdf",
+     "title": "Paper Lawn",
+     "note": "For practice or a wet day",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Extra help with words, pictures and sentence starters",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "folder": "L04",
+   "title": "Minibeast Safari",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "Who is running the school grounds while nobody is looking?",
+   "blurb": "Teams check pitfall traps, shake branches and lift logs, then bring their catch to the lab for a close look under lenses and microscopes. Everything goes home again.",
+   "learn": [
+    "Catch minibeasts safely using three methods.",
+    "Identify them with a branching key.",
+    "Explain what jobs minibeasts do."
+   ],
+   "hook": [
+    "Who's in the trap?",
+    "Bring in one covered pitfall trap.",
+    "Teams guess: how many legs in total are in this cup?",
+    "Tip it into a white tray under the visualiser, count the legs and give the closest team 2 points."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Who's in the trap?",
+     "Open one trap and count the legs. Handle with a brush."
+    ],
+    [
+     "5–12",
+     "Teach",
+     "Insects, spiders, woodlice, centipedes and millipedes. Show the three methods and the rules for handling."
+    ],
+    [
+     "12–32",
+     "Safari",
+     "Teams empty their traps, shake branches over a tray and search one log or stone. Collect no more than six animals."
+    ],
+    [
+     "32–50",
+     "Lab ID",
+     "Use the key and lenses. Draw one animal and record its group and job. Teams swap pots."
+    ],
+    [
+     "50–60",
+     "Release, count and exit",
+     "Claim species, return every animal and wash hands. Do the exit ticket."
+    ]
+   ],
+   "equipment": [
+    [
+     "Plastic cups for pitfall traps",
+     "12",
+     "Two per team, set the day before"
+    ],
+    [
+     "Trowels",
+     "2 to 6",
+     ""
+    ],
+    [
+     "Flat stones or tiles and pebbles",
+     "12",
+     "To make raised lids"
+    ],
+    [
+     "White trays or sheets",
+     "6",
+     ""
+    ],
+    [
+     "Soft paintbrushes and plastic spoons",
+     "12",
+     "For moving animals gently"
+    ],
+    [
+     "Clear pots with lids or petri dishes",
+     "24",
+     ""
+    ],
+    [
+     "Hand lenses and stereo microscopes",
+     "As available",
+     ""
+    ],
+    [
+     "Minibeast key",
+     "12",
+     "One per pair"
+    ]
+   ],
+   "before": [
+    "The day before, sink cups level with the soil in sheltered spots. Prop a stone lid 1 cm above. Leave them dry.",
+    "Mark each trap and count them, so every one is collected.",
+    "Check traps within 24 hours. If the lesson is cancelled, empty them anyway.",
+    "Set out lenses, trays and pots in the lab."
+   ],
+   "safety": [
+    "Do the site walk first: check for traffic, water, broken glass and nettles.",
+    "Set clear boundaries. Teams stay together and in sight.",
+    "Cover cuts. Wash hands with soap afterwards, before eating.",
+    "Roll logs towards you, so anything underneath can escape away from you. Put them back exactly.",
+    "Don't handle bees, wasps or hairy caterpillars. Move animals with a brush, not fingers.",
+    "Return every animal to where it was found by the end of class."
+   ],
+   "explain": "Most animals are invertebrates. Counting legs gets you most of the way to a name: insects have 6, spiders and harvestmen have 8, and woodlice have 14. Many legs in single pairs means centipede; two pairs on most segments means millipede. They do vital jobs. Woodlice, millipedes and springtails break down dead leaves. Ground beetles and spiders eat other minibeasts, and nearly everything else eats them.",
+   "expect": "Pitfall traps usually catch ground beetles, woodlice, spiders, harvestmen and springtails. Beating branches gives small spiders, bugs and flies. In winter catches are small, and logs and leaf litter work best. An empty trap is a real result and should be recorded as zero.",
+   "tips": [
+    "Pencil a dot on the base of each cup so you know it is yours.",
+    "Never add water or liquid to traps in school. These are live catches.",
+    "Keep ground beetles apart from everything else, or they'll eat the evidence."
+   ],
+   "extension": "Set up a choice chamber with 10 woodlice: damp against dry. Count where they are each minute for 5 minutes.",
+   "home": "Look under one plant pot or stone and sort what you find by counting legs.",
+   "keywords": [
+    [
+     "Invertebrate",
+     "An animal with no backbone."
+    ],
+    [
+     "Arthropod",
+     "An invertebrate with jointed legs and a hard outer skin, such as an insect or spider."
+    ],
+    [
+     "Insect",
+     "An arthropod with six legs and a body in three parts."
+    ],
+    [
+     "Pitfall trap",
+     "A cup sunk into the ground that crawling animals fall into."
+    ],
+    [
+     "Key",
+     "A set of questions that leads you to a name."
+    ],
+    [
+     "Decomposer",
+     "A living thing that breaks down dead material."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "field-sheet.pdf",
+     "title": "Field sheet: Safari Log",
+     "note": "Record results here",
+     "teacher": false
+    },
+    {
+     "file": "minibeast-key.pdf",
+     "title": "Minibeast key",
+     "note": "Follow the questions to a name",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Extra help with words, pictures and sentence starters",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "folder": "L05",
+   "title": "Name That Tune: Bird Count",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "Can you name a bird without even seeing it?",
+   "blurb": "Teams learn four real bird songs in a quick music round, then head out for a silent ten-minute bird count using the same kind of method as the national surveys.",
+   "learn": [
+    "Recognise common birds by sight and sound.",
+    "Carry out a timed bird count.",
+    "Explain why birds sing and why we count them."
+   ],
+   "hook": [
+    "Name that tune",
+    "Play each of the four songs with its photo.",
+    "Then play them in a different order with no photos.",
+    "Teams write their answers. One point for each correct bird."
+   ],
+   "plan": [
+    [
+     "0–12",
+     "Name that tune",
+     "Play the four songs with photos, then play the mystery round without them. Swap sheets and score. Finish with the bonus round: each team performs one song for the others to name."
+    ],
+    [
+     "12–18",
+     "Teach",
+     "Song and call, territory, and how a point count works. Agree rules to avoid counting a bird twice."
+    ],
+    [
+     "18–40",
+     "Bird count",
+     "Walk out quietly. Teams count for 10 silent minutes from one spot, with bingo cards as a guide. Allow 6 minutes each way."
+    ],
+    [
+     "40–52",
+     "Pool the data",
+     "Add up the class count. Rank the top five and compare them with the national garden survey."
+    ],
+    [
+     "52–60",
+     "Species Count and exit",
+     "Claim new species, then do the exit ticket."
+    ]
+   ],
+   "equipment": [
+    [
+     "Speaker connected to the board",
+     "1",
+     "The songs are on slides 2 and 4"
+    ],
+    [
+     "Bird Bingo cards",
+     "24",
+     "Six different cards"
+    ],
+    [
+     "Bird ID pages",
+     "6",
+     "In the photo ID guide"
+    ],
+    [
+     "Binoculars",
+     "If available",
+     "Not essential"
+    ],
+    [
+     "Clipboards and pencils",
+     "6",
+     ""
+    ],
+    [
+     "Stopwatch",
+     "1",
+     ""
+    ]
+   ],
+   "before": [
+    "Test the sound on the slides before class. Click a yellow button to play each song.",
+    "Pick six counting spots with a view of trees, a hedge, a roof or a pitch.",
+    "If you can, hang a feeder two weeks before. Birds need time to find it."
+   ],
+   "safety": [
+    "Do the site walk first: check for traffic, water, broken glass and nettles.",
+    "Set clear boundaries. Teams stay together and in sight.",
+    "Cover cuts. Wash hands with soap afterwards, before eating.",
+    "Never look at the Sun through binoculars.",
+    "Keep back from nests. It is an offence to disturb a nesting wild bird on purpose.",
+    "If you use feeders, clean them every week and wash your hands. Never touch a sick or dead bird."
+   ],
+   "explain": "Birds sing mainly to defend a territory and attract a mate, so song is loudest in spring. Robins are unusual: they hold territories in winter too, so they sing all year. To count birds fairly, surveyors stand still for a fixed time and record the largest number of each species seen at once. That stops them counting the same bird again and again. In the 2025/26 Irish Garden Bird Survey, robins turned up in 98% of gardens.",
+   "expect": "Mystery round answers, buttons 1 to 4: 1 blackbird, 2 robin, 3 great tit, 4 wren. School counts are often led by jackdaws, rooks, magpies, woodpigeons, starlings and gulls, because open pitches suit them. Robins, blackbirds and wrens are more common near hedges.",
+   "tips": [
+    "Early morning is best, but just after break works well: birds come down for dropped food.",
+    "Silence is the hard part. Make it a contest: a team that talks loses a point.",
+    "A count with few birds is still good data. Record zero honestly."
+   ],
+   "extension": "Write a memory phrase for each song, in the style of the woodpigeon's 'take two cows, Taffy'.",
+   "home": "Watch one place for 10 minutes and record every bird you see or hear.",
+   "keywords": [
+    [
+     "Song",
+     "Longer, often musical sounds, used to hold a territory or attract a mate."
+    ],
+    [
+     "Call",
+     "Short sounds, often used as an alarm or to keep in touch."
+    ],
+    [
+     "Territory",
+     "An area an animal defends."
+    ],
+    [
+     "Citizen science",
+     "Real research where the public collects the data."
+    ],
+    [
+     "Red List",
+     "A list of species that are most at risk."
+    ],
+    [
+     "Point count",
+     "Counting every bird seen or heard from one spot in a set time."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "field-sheet.pdf",
+     "title": "Field sheet: Ten-Minute Bird Count",
+     "note": "Record results here",
+     "teacher": false
+    },
+    {
+     "file": "bird-bingo.pdf",
+     "title": "Bird Bingo cards",
+     "note": "Six different cards",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Extra help with words, pictures and sentence starters",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "folder": "L06",
+   "title": "Pollinator Stakeout",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 15,
+   "laptops": false,
+   "big": "Who is doing the pollinating around here, and are they getting enough to eat?",
+   "blurb": "Students take a flower apart to see how it works, then become bees in the Nectar Run game. From April to September, swap the game for a real ten-minute insect count.",
+   "learn": [
+    "Name the parts of a flower and their jobs.",
+    "Explain how pollinators move pollen.",
+    "Show why flower-rich places matter."
+   ],
+   "hook": [
+    "Breakfast without bees",
+    "Show the breakfast slide.",
+    "Teams cross out everything they'd lose without animal pollinators.",
+    "Reveal the answers, then ask what a day's menu would look like."
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Breakfast without bees",
+     "Teams decide what disappears from the table. Reveal and discuss."
+    ],
+    [
+     "6–13",
+     "Teach",
+     "Flower parts, pollination, and who does it: bees, hoverflies, butterflies, moths and beetles."
+    ],
+    [
+     "13–33",
+     "Flower autopsy",
+     "Pairs take a flower apart from the outside in, tape down each part and label it."
+    ],
+    [
+     "33–50",
+     "Nectar Run",
+     "Play two rounds: a flower-rich meadow, then a mown lawn. Record how many bees survive. From April to September, do a real insect count instead."
+    ],
+    [
+     "50–60",
+     "Species Count and exit",
+     "Discuss what the game shows, claim new species and do the exit ticket."
+    ]
+   ],
+   "equipment": [
+    [
+     "Simple open flowers, such as alstroemeria, tulip or freesia",
+     "12 to 24",
+     "Supermarket bunches work well"
+    ],
+    [
+     "Tweezers and small scissors",
+     "12 sets",
+     ""
+    ],
+    [
+     "Hand lenses",
+     "12",
+     ""
+    ],
+    [
+     "White tile or paper",
+     "12",
+     ""
+    ],
+    [
+     "Clear sticky tape",
+     "6",
+     "To mount the parts"
+    ],
+    [
+     "Paper cups",
+     "24",
+     "The game flowers"
+    ],
+    [
+     "Counters or dried beans",
+     "About 100",
+     "The nectar"
+    ],
+    [
+     "Timer",
+     "1",
+     ""
+    ]
+   ],
+   "before": [
+    "Buy flowers with big, clear parts. Avoid lilies, whose pollen stains. Tulip and alstroemeria sap can irritate a few people's skin, so have gloves ready.",
+    "For the game, set out 24 cups on desks or the floor. Hide one counter under 18 cups.",
+    "From April to September, choose a flower patch for the insect count and read the note below."
+   ],
+   "safety": [
+    "Check for pollen and plant allergies first. Offer gloves, and seat students with hay fever near fresh air.",
+    "Tweezers and scissors: cut away from your fingers.",
+    "No tasting. Wash hands after handling plants.",
+    "Outdoors: stay calm near bees and don't touch insects. Know who carries an adrenaline pen.",
+    "Nectar Run: walk, don't run. Clear bags off the floor."
+   ],
+   "explain": "Pollen has to travel from a stamen to a stigma of the same kind of flower before seeds can form. Many plants pay animals to carry it, using nectar and extra pollen as food. Bees are the best known, but hoverflies, butterflies, moths and beetles help too. Pollinators need flowers from early spring to late autumn. When lawns are mown every week there is far less to eat, so mowing less often is one of the simplest ways to help.",
+   "expect": "Breakfast: oats, bread and milk stay. Berries, apples, almonds and most jam go or become scarce. In the meadow round most bees survive. In the lawn round most don't, because there are too few flowers for the same number of bees. Alstroemeria usually has 6 petals (strictly, tepals), 6 stamens and 1 stigma with 3 lobes. On a warm day an insect count of a good patch might give 0 to 15 visits. Zero is a valid result.",
+   "tips": [
+    "Real count rules: 1 April to 30 September, dry, at least 13 °C if sunny or 15 °C if cloudy. Watch a 50 cm × 50 cm patch for 10 minutes and count each insect that lands on a flower.",
+    "Flower-Insect Timed Counts can be sent to the National Biodiversity Data Centre from a laptop, so no phone is needed.",
+    "Let a student who can't move easily be the Queen, who checks the counters and keeps the data."
+   ],
+   "extension": "Design a flower for a night-flying moth. What colour, shape and smell would it have?",
+   "home": "Draw and label a flower, then make a pollinator menu for each season.",
+   "keywords": [
+    [
+     "Pollination",
+     "Moving pollen from a stamen to a stigma."
+    ],
+    [
+     "Pollinator",
+     "An animal that carries pollen between flowers."
+    ],
+    [
+     "Nectar",
+     "Sugary liquid that flowers make to attract visitors."
+    ],
+    [
+     "Stamen",
+     "The male part of a flower, which makes pollen."
+    ],
+    [
+     "Stigma",
+     "The sticky tip of the female part, where pollen lands."
+    ],
+    [
+     "Solitary bee",
+     "A bee that nests alone and has no hive or queen."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "field-sheet.pdf",
+     "title": "Field sheet: Flower Autopsy and Nectar Run",
+     "note": "Record results here",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Extra help with words, pictures and sentence starters",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "folder": "L07",
+   "title": "Who Raided the Hen House?",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "Six suspects, five clues. Who came in the night?",
+   "blurb": "A wildlife whodunnit. Teams use tracks, gaps and droppings to catch the culprit, then build a footprint tunnel to find out who really visits the school after dark.",
+   "learn": [
+    "Identify Irish mammals from their tracks and signs.",
+    "Use evidence to rule suspects in or out.",
+    "Build a trap that records footprints, not animals."
+   ],
+   "hook": [
+    "The crime scene",
+    "Read the 7 a.m. phone call from Mrs Daly: two hens gone.",
+    "Show the six suspects.",
+    "Each team makes a first guess, before any clues."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "The crime scene",
+     "Read the phone call on slide 2. Teams write a first guess."
+    ],
+    [
+     "5–25",
+     "Crack the case",
+     "Open one clue every 3 minutes. Teams cross out suspects and must say why. Reveal at the end."
+    ],
+    [
+     "25–32",
+     "Teach",
+     "Night-time mammals, how tracks differ, and how a footprint tunnel works."
+    ],
+    [
+     "32–52",
+     "Build a tunnel",
+     "Each team builds, inks and labels a tunnel. Two students place it at the end of class or after school."
+    ],
+    [
+     "52–60",
+     "Species Count and exit",
+     "Log any mammal signs already seen, then do the exit ticket."
+    ]
+   ],
+   "equipment": [
+    [
+     "Case file and suspect cards",
+     "6 sets",
+     "Cut out the clue cards"
+    ],
+    [
+     "Large cardboard sheets, about 90 cm × 60 cm",
+     "6",
+     "Cut from boxes"
+    ],
+    [
+     "White paper, A4",
+     "24",
+     ""
+    ],
+    [
+     "Masking tape and string",
+     "6 sets",
+     ""
+    ],
+    [
+     "Vegetable oil and food-grade charcoal powder",
+     "50 ml of each",
+     "Mix 1 to 1 for the ink"
+    ],
+    [
+     "Paintbrushes and small pots",
+     "6",
+     ""
+    ],
+    [
+     "Cat food (dry)",
+     "Small bag",
+     "Bait. Fish-free if you have allergies"
+    ],
+    [
+     "Disposable gloves",
+     "1 box",
+     ""
+    ]
+   ],
+   "before": [
+    "Cut out the clue cards and put each clue in its own envelope, numbered 1 to 5.",
+    "Mix the ink and cover the tables.",
+    "Find sheltered places beside walls or hedges for the tunnels, away from paths and bins.",
+    "Check the forecast. Cardboard tunnels need a dry night."
+   ],
+   "safety": [
+    "Wear gloves when handling used tunnels, and wash hands. Animal droppings and urine can carry disease, including leptospirosis.",
+    "Never touch droppings. Look, measure and leave them.",
+    "Charcoal stains: wear old shirts or lab coats and cover the tables.",
+    "Remove bait and tunnels after one or two nights, so you don't attract rats.",
+    "Never touch or move a bat, hedgehog or other wild mammal."
+   ],
+   "explain": "Most Irish mammals come out at night, so we look for the signs they leave. Foxes, cats and dogs show four toes. Badgers, otters, pine martens and mink show five. Size, claw marks and where the track is found narrow it down further. A footprint tunnel uses bait and a pad of charcoal and oil. The visitor walks across the pad, leaves prints on the paper and goes home unharmed.",
+   "expect": "The culprit is the PINE MARTEN. Clue 1 (five toes) rules out the fox and cat. Clue 2 (a gap only 5 cm wide) rules out the badger, and the otter too. Clue 3 (the gap is 2 m up, with claw marks on the post) rules out the hedgehog and points to a climber. Clue 4 (scat with berry seeds, on top of a wall) rules out the mink, whose droppings smell of fish and are left near water. Clue 5 (photo of a cream throat patch) confirms it. In real tunnels expect cats, wood mice, birds and hedgehogs (April to October).",
+   "tips": [
+    "Pine martens are protected by law. Finish with the fair solution: a well-built hen house with small mesh and no gaps.",
+    "Leave tunnels for one night if you can, two at most, and swap the paper after the first night.",
+    "Prints appear better if the ink is thin. Test it with your own finger."
+   ],
+   "extension": "Write Mrs Daly a letter: who did it, how you know, and how to protect both the hens and the wild animal.",
+   "home": "Solve three track puzzles and check a place near home for signs.",
+   "keywords": [
+    [
+     "Nocturnal",
+     "Active at night."
+    ],
+    [
+     "Track",
+     "A footprint left by an animal."
+    ],
+    [
+     "Scat",
+     "Animal droppings, a useful field sign."
+    ],
+    [
+     "Mammal",
+     "A warm-blooded animal with fur that feeds its young on milk."
+    ],
+    [
+     "Omnivore",
+     "An animal that eats both plants and animals."
+    ],
+    [
+     "Hibernation",
+     "A deep winter sleep that saves energy when food is scarce."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "field-sheet.pdf",
+     "title": "Field sheet: Case File",
+     "note": "Record results here",
+     "teacher": false
+    },
+    {
+     "file": "case-cards.pdf",
+     "title": "Case file cards",
+     "note": "Suspects and five clues",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Extra help with words, pictures and sentence starters",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "folder": "L08",
+   "title": "Worm Charmers",
+   "topic": "Environment",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "Can you persuade a worm to come out of the ground?",
+   "blurb": "Teams compete in the school's first Worm Charming Championship, then dig a small soil pit and hunt through leaf litter under the lens to see what is living beneath their feet.",
+   "learn": [
+    "Explain why soil is a living habitat.",
+    "Count earthworms in a fair, measured sample.",
+    "Describe what worms do for soil."
+   ],
+   "hook": [
+    "World Worm Charming Championship",
+    "Read the 2009 record. How did she do it?",
+    "Teams get 60 seconds to invent a worm-charming method: tapping, wiggling a fork, watering or music.",
+    "No digging, no chemicals and no pulling worms."
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Championship briefing",
+     "Share the record and rules. Teams plan their charming method."
+    ],
+    [
+     "6–18",
+     "Worm charming",
+     "Outside, each team has 7 minutes to charm worms from a 1 m square. Count, then keep worms in a damp tray."
+    ],
+    [
+     "18–33",
+     "Soil pit",
+     "Dig 20 cm × 20 cm × 10 cm deep onto a tray. Sort by hand, count worms and replace the soil and turf."
+    ],
+    [
+     "33–50",
+     "Lab: life in the litter",
+     "Look at leaf litter and the Tullgren catch under lenses. Teach what worms and decomposers do."
+    ],
+    [
+     "50–60",
+     "Count, awards and exit",
+     "Scale up the worm count, crown the champions, release all animals and do the exit ticket."
+    ]
+   ],
+   "equipment": [
+    [
+     "Garden forks or spades",
+     "3 to 6",
+     "One between two teams is fine"
+    ],
+    [
+     "String squares, 1 m × 1 m",
+     "6",
+     "Pegged with pencils"
+    ],
+    [
+     "Rulers or 20 cm card squares",
+     "6",
+     ""
+    ],
+    [
+     "White trays and a damp cloth",
+     "6",
+     "To keep worms cool and moist"
+    ],
+    [
+     "Watering can of tap water",
+     "2",
+     ""
+    ],
+    [
+     "Leaf litter",
+     "1 bag",
+     "Collect it that morning"
+    ],
+    [
+     "Tullgren funnel: cut bottle, mesh, desk lamp",
+     "1 or 2",
+     "Set up the day before"
+    ],
+    [
+     "Hand lenses and microscopes",
+     "As available",
+     ""
+    ],
+    [
+     "Gloves",
+     "24 pairs",
+     ""
+    ]
+   ],
+   "before": [
+    "Ask the caretaker where you may dig, and check no cables or pipes run there.",
+    "The day before, set up the Tullgren funnel: cut the top off a 2 litre bottle, turn it upside down in the base, add mesh and leaf litter, put damp paper in the base and shine a lamp from 25 cm above.",
+    "Use an LED or low-power lamp. Keep it clear of the leaves and switch it off if nobody is there."
+   ],
+   "safety": [
+    "Do the site walk first: check for traffic, water, broken glass and nettles.",
+    "Set clear boundaries. Teams stay together and in sight.",
+    "Cover cuts. Wash hands with soap afterwards, before eating.",
+    "Forks and spades: carry them low, wear closed shoes and only one person digs at a time.",
+    "Wear gloves. Soil can contain glass and germs.",
+    "Lamp: keep it 25 cm from the leaves and never leave it on unattended."
+   ],
+   "explain": "A handful of healthy soil contains more living things than there are people on Earth, mostly bacteria and fungi. Earthworms pull dead leaves down, digest them and leave rich droppings. Their tunnels let in air and drain water. Vibrations probably bring worms up because they feel like a digging mole or like rain. Ireland has no moles, but the worms still respond.",
+   "expect": "Charming brings up 0 to 10 worms per plot, and more on warm, damp days. A 20 cm square pit in grassland usually gives 5 to 20 worms. Multiply by 25 to scale up to 1 m², so that is about 125 to 500 per m². Dry, sandy, compacted or frozen soil gives far fewer. The Tullgren funnel usually gives springtails and mites.",
+   "tips": [
+    "Water the plots 30 minutes beforehand if the ground is dry.",
+    "Keep turf in one piece, green side up, and tread it back in at the end.",
+    "If a team gets no worms, praise the result: it tells you about that soil."
+   ],
+   "extension": "Dig one pit in a flower bed and one on a trampled path. Compare the counts and explain the difference.",
+   "home": "Test the soil near home in a jam jar and see its layers.",
+   "keywords": [
+    [
+     "Topsoil",
+     "The dark upper layer, rich in roots and life."
+    ],
+    [
+     "Humus",
+     "Dark material made from rotted plants and animals."
+    ],
+    [
+     "Leaf litter",
+     "Dead leaves lying on the ground."
+    ],
+    [
+     "Saddle",
+     "The thick band on an adult earthworm, used in breeding."
+    ],
+    [
+     "Aeration",
+     "Letting air into the soil, for example through worm tunnels."
+    ],
+    [
+     "Tullgren funnel",
+     "A funnel and lamp that drive tiny animals out of leaf litter."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "field-sheet.pdf",
+     "title": "Field sheet: Worm Charming and Soil Pit",
+     "note": "Record results here",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Extra help with words, pictures and sentence starters",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "folder": "L09",
+   "title": "Squirrel Wars",
+   "topic": "Environment",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "How did one shy animal help red squirrels win back their woods?",
+   "blurb": "The class becomes a living food web, then teams play ten years in an Irish wood. Grey squirrels take over, until the pine marten returns.",
+   "learn": [
+    "Show how species in a food web depend on each other.",
+    "Explain why some introduced species become invasive.",
+    "Use a model, and say what it leaves out."
+   ],
+   "hook": [
+    "The living web",
+    "Each student holds a role card in a circle, from oak tree to sparrowhawk.",
+    "Pass the wool between species that eat or are eaten by each other.",
+    "Take one species out. Everyone who feels a tug puts a hand up."
+   ],
+   "plan": [
+    [
+     "0–12",
+     "The living web",
+     "Build the web with wool. Remove the oak, then an insect, and watch who feels it."
+    ],
+    [
+     "12–18",
+     "Teach",
+     "Competition, invasive species, and the story of the red squirrel, the grey squirrel and the pine marten."
+    ],
+    [
+     "18–43",
+     "Squirrel Wars",
+     "Teams play ten years on the board, one step at a time, and record the numbers each year."
+    ],
+    [
+     "43–53",
+     "Graph and debate",
+     "Plot both squirrels. Discuss the turning point and what the model leaves out."
+    ],
+    [
+     "53–60",
+     "Species Count and exit",
+     "Claim new species, then do the exit ticket."
+    ]
+   ],
+   "equipment": [
+    [
+     "Ball of wool or string",
+     "1",
+     "About 60 m"
+    ],
+    [
+     "Food web role cards",
+     "24",
+     "One per student"
+    ],
+    [
+     "Squirrel Wars board",
+     "6",
+     "A4 or A3"
+    ],
+    [
+     "Counters: red, grey (or white) and black",
+     "16, 20 and 4 per team",
+     "Coins or beans also work"
+    ],
+    [
+     "Dice",
+     "6",
+     ""
+    ],
+    [
+     "Ruler and two coloured pencils",
+     "6 sets",
+     ""
+    ]
+   ],
+   "before": [
+    "Cut out the 24 role cards.",
+    "Count the counters into six bags.",
+    "Clear a space for a circle, or use the hall."
+   ],
+   "safety": [
+    "Let go of the wool when told to. Never put it round anyone's neck or wrist.",
+    "Keep bags and chairs clear of the circle.",
+    "Counters are small: pick up any that fall."
+   ],
+   "explain": "Grey squirrels were brought to Ireland in 1911. They compete with reds for food and carry squirrelpox, which rarely harms greys but kills reds. The pine marten nearly died out here, but recovered once it was protected by law. Where martens returned in the midlands, greys almost vanished and reds came back. Scientists think greys don't recognise the marten as a danger, while reds have lived alongside it for thousands of years.",
+   "expect": "In most games greys climb to about 10 by year 4 while reds fall from about 13 to 9. After martens arrive in year 5, greys drop to nearly none by years 8 to 10 and reds climb back to about 12 to 14. Teams vary because of the dice, which is worth discussing. Limits of the model: no food supply, no weather, no disease in greys, a fixed wood size, and in real life martens do sometimes eat red squirrels.",
+   "tips": [
+    "Run year 1 together on the board so everyone learns the order: greys, reds, pox, martens.",
+    "Stress that the grey squirrel isn't 'bad'. People moved it.",
+    "Greys still do well in cities such as Dublin and Belfast, where there are few martens."
+   ],
+   "extension": "Change one rule, such as starting with no pox. Play five years and compare.",
+   "home": "Draw a food web for your garden or street and predict what one change would do.",
+   "keywords": [
+    [
+     "Food web",
+     "Linked food chains that show who eats whom."
+    ],
+    [
+     "Producer",
+     "A plant that makes its own food using light."
+    ],
+    [
+     "Predator",
+     "An animal that hunts other animals."
+    ],
+    [
+     "Competition",
+     "When species need the same food or space."
+    ],
+    [
+     "Invasive species",
+     "An introduced species that spreads and causes harm."
+    ],
+    [
+     "Model",
+     "A simple version of something real, used to test ideas."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "field-sheet.pdf",
+     "title": "Field sheet: Squirrel Wars",
+     "note": "Record results here",
+     "teacher": false
+    },
+    {
+     "file": "food-web-cards.pdf",
+     "title": "Food web role cards",
+     "note": "24 role cards",
+     "teacher": false
+    },
+    {
+     "file": "squirrel-board.pdf",
+     "title": "Squirrel Wars board",
+     "note": "One per team",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Extra help with words, pictures and sentence starters",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "folder": "L10",
+   "title": "Data Detectives",
+   "topic": "Technology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": true,
+   "big": "Which patch of our school is really the wildest?",
+   "blurb": "Teams put their survey results into a spreadsheet, calculate a biodiversity score and make one honest graph. The class ends with a report card for the school.",
+   "learn": [
+    "Organise survey data in a spreadsheet.",
+    "Calculate a biodiversity index.",
+    "Make a clear graph and spot a misleading one."
+   ],
+   "hook": [
+    "Two truths and a lie",
+    "Show three graphs of the same bird counts.",
+    "Teams have 60 seconds to find the misleading one and say how it tricks you.",
+    "One point for the answer, two for the reason."
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Two truths and a lie",
+     "Teams find the misleading graph."
+    ],
+    [
+     "6–16",
+     "Teach",
+     "Richness, evenness and the biodiversity index. Work one example together."
+    ],
+    [
+     "16–41",
+     "Spreadsheet lab",
+     "Pairs enter data for two patches, calculate the index and make one graph."
+    ],
+    [
+     "41–53",
+     "School report card",
+     "Teams pool results and grade the school on plants, minibeasts, birds and habitats."
+    ],
+    [
+     "53–60",
+     "Species Count and exit",
+     "Submit or list the class records, then do the exit ticket."
+    ]
+   ],
+   "equipment": [
+    [
+     "Laptops with a spreadsheet program",
+     "12",
+     "One per pair"
+    ],
+    [
+     "Team field sheets from Lessons 1 to 8",
+     "All",
+     ""
+    ],
+    [
+     "Ballyglas data sheet",
+     "24",
+     "Backup data, invented for practice"
+    ],
+    [
+     "School report card",
+     "6",
+     "A3 if you can"
+    ]
+   ],
+   "before": [
+    "Book the laptops and check that the spreadsheet program opens.",
+    "Choose the best data set you have: quadrats, minibeasts or birds.",
+    "To send records, set up a class account at records.biodiversityireland.ie yourself. Don't enter student names."
+   ],
+   "safety": [
+    "Never enter students' full names or home addresses online.",
+    "Keep laptop leads clear of walkways."
+   ],
+   "explain": "Counting species isn't enough. A patch with 100 plants made up of 96 grass and four others isn't very varied. The biodiversity index (Simpson's index) looks at both how many species there are and how evenly they are shared. It runs from 0 to 1. Close to 0 means one species dominates. Close to 1 means many species share the space. You can only compare patches that were surveyed in the same way.",
+   "expect": "Ballyglas answers: short lawn richness 5, index 0.41. Long grass edge richness 8, index 0.84. Hedge bottom richness 7, index 0.78. The long grass edge is the most biodiverse. The misleading graph is C, because its axis starts at 40, which makes a small difference look huge.",
+   "tips": [
+    "Formula tip: with counts in B2 to B9, use =1-SUMSQ(B2:B9)/SUM(B2:B9)^2. It works in Excel and Google Sheets.",
+    "If laptops fail, the field sheet has a table to do it with a calculator.",
+    "Records of common species are just as useful as rare ones."
+   ],
+   "extension": "Test the index: what is it if all 100 plants are one species? What if ten species have ten plants each?",
+   "home": "Calculate a biodiversity index by hand and fix a misleading graph.",
+   "keywords": [
+    [
+     "Species richness",
+     "The number of different species."
+    ],
+    [
+     "Evenness",
+     "How equally the individuals are shared among species."
+    ],
+    [
+     "Biodiversity index",
+     "One number that combines richness and evenness."
+    ],
+    [
+     "Formula",
+     "An instruction that makes a spreadsheet calculate."
+    ],
+    [
+     "Record",
+     "What, where, when and who: the four parts of a useful wildlife sighting."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "field-sheet.pdf",
+     "title": "Field sheet: Spreadsheet Lab",
+     "note": "Record results here",
+     "teacher": false
+    },
+    {
+     "file": "ballyglas-data.pdf",
+     "title": "Ballyglas data sheet",
+     "note": "Practice data from an invented school",
+     "teacher": false
+    },
+    {
+     "file": "report-card.pdf",
+     "title": "School report card",
+     "note": "Grade the school's wildlife",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Extra help with words, pictures and sentence starters",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "folder": "L11",
+   "title": "The Wild Den",
+   "topic": "Environment",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": true,
+   "big": "You have €100. How will you bring wildlife back to our school?",
+   "blurb": "Teams design a habitat project on a €100 budget and pitch it to the Den. The winning idea gets built next lesson.",
+   "learn": [
+    "Choose a habitat project that fits our data.",
+    "Plan costs, timing and care.",
+    "Pitch an idea with evidence."
+   ],
+   "hook": [
+    "The worst pitch ever",
+    "Read out the terrible pitch on slide 2: plastic grass, a 4 metre bug hotel and imported wildflower seed.",
+    "Teams spot as many mistakes as they can in 2 minutes.",
+    "One point for each mistake with a reason."
+   ],
+   "plan": [
+    [
+     "0–6",
+     "The worst pitch ever",
+     "Teams find the mistakes. Use them to agree what a good project looks like."
+    ],
+    [
+     "6–12",
+     "Teach",
+     "The rules of the Den, the budget and the four tests: evidence, cost, care and safety."
+    ],
+    [
+     "12–32",
+     "Plan it",
+     "Teams choose from the catalogue or invent an idea, cost it and make a one-page poster."
+    ],
+    [
+     "32–52",
+     "The Den",
+     "Six pitches of 2 minutes, plus one question each. Judges score with the rubric."
+    ],
+    [
+     "52–60",
+     "Decision and exit",
+     "Announce the winning project, share jobs for build day and do the exit ticket."
+    ]
+   ],
+   "equipment": [
+    [
+     "Project catalogue",
+     "6",
+     "One per team"
+    ],
+    [
+     "Pitch planner (field sheet)",
+     "24",
+     ""
+    ],
+    [
+     "Large paper and markers",
+     "6 sets",
+     "For the poster"
+    ],
+    [
+     "Den judging sheets (rubric)",
+     "4",
+     "For the judges"
+    ],
+    [
+     "Laptops",
+     "6",
+     "Optional, for checking prices"
+    ],
+    [
+     "School report card from Lesson 10",
+     "1",
+     ""
+    ]
+   ],
+   "before": [
+    "Ask the principal and caretaker which areas are available, and whether there is any budget.",
+    "Invite judges: the caretaker, a Green-Schools teacher, a parent or a local Tidy Towns member.",
+    "Check prices in the catalogue. They are guide prices only."
+   ],
+   "safety": [
+    "Plans must say how the building will be done safely.",
+    "Digging, drilling and work at height need an adult, and permission from the school."
+   ],
+   "explain": "Good conservation starts with evidence: what lives here, and what is missing? The cheapest action is often to do less, such as mowing less often. Native plants usually support more Irish wildlife than imported ones, and local plants are better than packets of wildflower seed, which can contain the wrong species. Small bee boxes work better than giant ones, which spread disease and attract predators. Any project fails if nobody looks after it.",
+   "expect": "Strong pitches use a number from the class data, name the species that will benefit, stay under €100 and include a care plan. Mistakes in the worst pitch: plastic grass feeds nothing; a giant bug hotel spreads disease and attracts predators; imported seed may be non-native; cutting the hedge in May disturbs nesting birds and may break the law; weedkiller harms insects and soil life; nobody is named to look after it; and it is over budget.",
+   "tips": [
+    "Keep strict time: 2 minutes and a bell.",
+    "The best projects are often the cheapest. A reduced-mowing patch costs almost nothing.",
+    "If the winning idea can't be finished in one lesson, build the first stage."
+   ],
+   "extension": "Write a letter to a local business or Tidy Towns group asking for support.",
+   "home": "Design a €20 wildlife makeover for a balcony, garden or street.",
+   "keywords": [
+    [
+     "Conservation",
+     "Protecting and looking after nature."
+    ],
+    [
+     "Restoration",
+     "Bringing a damaged habitat back to health."
+    ],
+    [
+     "Native planting",
+     "Using species that belong in Ireland and support local wildlife."
+    ],
+    [
+     "Maintenance",
+     "The regular care a project needs."
+    ],
+    [
+     "Stakeholder",
+     "Anyone affected by a decision, such as the caretaker or sports teams."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "field-sheet.pdf",
+     "title": "Field sheet: Pitch Planner",
+     "note": "Record results here",
+     "teacher": false
+    },
+    {
+     "file": "project-catalogue.pdf",
+     "title": "Project catalogue",
+     "note": "Ten projects with guide prices",
+     "teacher": false
+    },
+    {
+     "file": "judging-sheet.pdf",
+     "title": "Den judging sheet",
+     "note": "For the judges",
+     "teacher": true
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Extra help with words, pictures and sentence starters",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "folder": "L12",
+   "title": "Build Day and BioBlitz",
+   "topic": "Environment",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 30,
+   "laptops": false,
+   "big": "Can we leave our school wilder than we found it?",
+   "blurb": "The class builds the winning habitat, runs one last BioBlitz to push the species total towards 100, and hands over to next year's students.",
+   "learn": [
+    "Work as a team to build a real habitat.",
+    "Compare our final count with our first.",
+    "Plan how the project will be looked after."
+   ],
+   "hook": [
+    "The final target",
+    "Show the species total and how far it is from the target.",
+    "Each team predicts the final number.",
+    "Closest team wins the first award."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "The final target",
+     "Show the total and take predictions. Hand out jobs."
+    ],
+    [
+     "5–33",
+     "Build",
+     "Teams work on their jobs: building, planting, signs, photos by the teacher and baseline survey. Swap after 14 minutes."
+    ],
+    [
+     "33–43",
+     "BioBlitz sprint",
+     "Every team has 8 minutes to find species not yet on the chart."
+    ],
+    [
+     "43–55",
+     "Awards and handover",
+     "Update the total, present certificates and fill in the care calendar."
+    ],
+    [
+     "55–60",
+     "Exit ticket",
+     "Last reflections for the journal."
+    ]
+   ],
+   "equipment": [
+    [
+     "Materials for the winning project",
+     "As planned",
+     "See the project build cards"
+    ],
+    [
+     "Gloves",
+     "24 pairs",
+     ""
+    ],
+    [
+     "Spades, trowels and tools",
+     "As planned",
+     "An adult uses any power tools"
+    ],
+    [
+     "Clipboards and BioBlitz sheets",
+     "6",
+     ""
+    ],
+    [
+     "Certificates and awards",
+     "24",
+     "Fill in names beforehand"
+    ],
+    [
+     "Care calendar",
+     "1",
+     "Laminate it if you can"
+    ]
+   ],
+   "before": [
+    "Buy or collect materials and lay them out by job.",
+    "Pre-cut and pre-drill any wood. Students assemble only.",
+    "Invite the principal, judges and a younger class to see the result.",
+    "Fill in the certificates."
+   ],
+   "safety": [
+    "Do the site walk first: check for traffic, water, broken glass and nettles.",
+    "Set clear boundaries. Teams stay together and in sight.",
+    "Cover cuts. Wash hands with soap afterwards, before eating.",
+    "One job, one team, one set of tools. Tools go back to the tool table.",
+    "Wear gloves for soil, logs and thorny plants. Wear eye protection when hammering.",
+    "An adult does all drilling, sawing and work above head height."
+   ],
+   "explain": "A habitat project is an experiment. You recorded what lived here first, which is your baseline. Now you have changed one thing. If the same survey is repeated next season in the same way, the results can show whether the change worked. That is how conservation scientists decide what to do next.",
+   "expect": "Expect the final sprint to add 5 to 15 species. Don't expect wildlife to move in at once: nest boxes may take a year or two, and hedges take several years. Log piles and unmown patches can show results within weeks.",
+   "tips": [
+    "Split the class: three teams build while three do the baseline and signs, then swap.",
+    "Take a photo of the site before and after, without students' faces.",
+    "Put the care calendar in the TY coordinator's folder, so next year's class inherits it."
+   ],
+   "extension": "Design a permanent sign for the project, with one fact and one request to visitors.",
+   "home": "Write a postcard to next year's TY class and set your own wild goal.",
+   "keywords": [
+    [
+     "BioBlitz",
+     "A race to record as many species as possible in a set time."
+    ],
+    [
+     "Baseline",
+     "The first measurement, used to compare with later ones."
+    ],
+    [
+     "Monitoring",
+     "Checking something regularly to see how it changes."
+    ],
+    [
+     "Legacy",
+     "Something useful left for the people who come next."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "field-sheet.pdf",
+     "title": "Field sheet: Build Log and Final BioBlitz",
+     "note": "Record results here",
+     "teacher": false
+    },
+    {
+     "file": "build-cards.pdf",
+     "title": "Build cards",
+     "note": "Step-by-step builds",
+     "teacher": false
+    },
+    {
+     "file": "care-calendar.pdf",
+     "title": "Care calendar",
+     "note": "Hand it to next year's class",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Extra help with words, pictures and sentence starters",
+     "teacher": false
+    }
+   ]
+  }
+ ]
+}
