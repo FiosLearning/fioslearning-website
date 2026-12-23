@@ -12,6 +12,8 @@ TEXT = [
     # safety
     (None, "two sealed jars with a thermometer in each –", "two vacuum flasks or insulated jars with a thermometer in each, plugged loosely with cotton wool so that gas can escape (never sealed) –"),
     (None, "Resistors (e.g. 10 Ω, 20 Ω, 50 Ω), low-voltage supply fixed at 3–6 V, ammeter,", "Resistors (e.g. 47 Ω, 100 Ω, 220 Ω, rated 0.25 W or more), low-voltage supply fixed at 3 V, milliammeter (or ammeter that reads mA),"),
+    (None, "Resistors (10, 20, 50 Ω), meters", "Resistors (47, 100, 220 Ω, 0.25 W or more), milliammeter, voltmeter"),
+    (None, "Two jars with thermometers, germinating", "Two vacuum flasks or insulated jars with thermometers, cotton wool, germinating"),
     (None, "V = I × R. Components may warm; switch off between readings.", "V = I × R. At 3 V a 47 Ω resistor gives off about 0.2 W. Lower values or a higher voltage can overheat a small resistor (10 Ω at 6 V gives off 3.6 W). Components may warm; switch off between readings."),
     (None, "Test the pH of three household liquids safely at home (no tasting).", "With an adult, test the pH of three of these at home: lemon juice, vinegar, milk, tap water, or a pinch of bread soda in water. Do not taste or mix them, and never test bleach or any cleaning product. No pH paper? Predict acid, neutral or alkali instead."),
     # Assessment Task (Circular 0062/2026)
