@@ -69,7 +69,7 @@ module.exports = async function build(meta, content) {
       const file = key.startsWith('id:') ? path.join(__dirname, '../../ag/img/id', key.slice(3) + '.jpg') : path.join(ROOT, /^\d/.test(key) ? key.slice(0, 2) : '19', key + '.jpg'), m = await sharp(file).metadata();
       if (m.width >= 900) await photo(s, key, 7.35, 0, 5.983, 7.5, alt, { bare: 1, pos: o.pos }); else await photo(s, key, 7.35, 1.55, 5.38, 4.2, alt, { dark: 1, pos: o.pos }); }
       const lab = `Chapter ${meta.n}  |  ${strand}`; d.pill(s, lab, 0.75, 1.35, Math.min(6.3, 0.5 + lab.length * 0.122), 0.45, K.gold, K.ink, { fontSize: 17 });
-      s.addText(meta.title, { placeholder: 'title', fontSize: meta.title.length > 62 ? 34 : meta.title.length > 40 ? 40 : 48 }); s.addText(hook, { placeholder: 'body' });
+      s.addText(meta.title.length > 45 ? [{ text: meta.title, options: { fontSize: 34 } }] : meta.title, { placeholder: 'title' }); s.addText(hook, { placeholder: 'body' });
       d.text(s, 'FIOS Learning  |  Leaving Cert Agricultural Science', 0.75, 6.75, 6, 0.3, { fontSize: 14, color: K.wh });
       s.addNotes('TEACHER NOTES\n' + notes + '\nAnswers are hidden in Slide Show view and appear when you click. In Normal view everything is visible.'); },
     starter: async (title, key, alt, lead, qs, notes, o = {}) => {
