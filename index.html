@@ -381,8 +381,8 @@ a{color:inherit}button{font:inherit;color:inherit}
     </svg>
     <div class="txt">
       <h2>TY Science</h2>
-      <p>Ten-week modules such as CSI, space and escape rooms, plus one-off physics missions that fill a single class.</p>
-      <ul class="tyo" aria-label="TY Science options"><li><a href="ty/#modules"><span aria-hidden="true">🚀</span> 10 modules</a></li><li><a href="ty/#missions"><span aria-hidden="true">🎯</span> 11 missions</a></li><li><a href="find/?s=ty&amp;t=ppt"><span aria-hidden="true">📊</span> PowerPoints</a></li><li><a href="find/?s=ty&amp;t=ws"><span aria-hidden="true">✏️</span> Worksheets</a></li><li><a href="find/?s=ty&amp;t=act"><span aria-hidden="true">🧪</span> Activities</a></li><li><a href="find/?s=ty&amp;t=plan"><span aria-hidden="true">📝</span> Lesson plans</a></li><li><a href="ty/#missions-easy"><span aria-hidden="true">⚡</span> Quick classes</a></li><li><a href="ty/#missions-pack"><span aria-hidden="true">🏅</span> Certificates</a></li><li><a href="ty/#missions-home"><span aria-hidden="true">🏠</span> Missed a class?</a></li><li><a href="ty/#plan"><span aria-hidden="true">🗓️</span> Plan your year</a></li></ul>
+      <p>Ten-week modules such as CSI, space and escape rooms, plus one-off lessons and physics missions that fill a single class.</p>
+      <ul class="tyo" aria-label="TY Science options"><li><a href="ty/#modules"><span aria-hidden="true">🚀</span> Modules</a></li><li><a href="ty/#missions"><span aria-hidden="true">🎯</span> 11 missions</a></li><li><a href="ty/#bank"><span aria-hidden="true">🧲</span> One-off lessons</a></li><li><a href="find/?s=ty&amp;t=ppt"><span aria-hidden="true">📊</span> PowerPoints</a></li><li><a href="find/?s=ty&amp;t=ws"><span aria-hidden="true">✏️</span> Worksheets</a></li><li><a href="find/?s=ty&amp;t=act"><span aria-hidden="true">🧪</span> Activities</a></li><li><a href="find/?s=ty&amp;t=plan"><span aria-hidden="true">📝</span> Lesson plans</a></li><li><a href="ty/#missions-easy"><span aria-hidden="true">⚡</span> Quick classes</a></li><li><a href="ty/#missions-pack"><span aria-hidden="true">🏅</span> Certificates</a></li><li><a href="ty/#missions-home"><span aria-hidden="true">🏠</span> Missed a class?</a></li><li><a href="ty/#plan"><span aria-hidden="true">🗓️</span> Plan your year</a></li></ul>
       <a class="go" href="ty/">Open TY Science <span aria-hidden="true">→</span></a>
     </div>
   </div>
@@ -602,15 +602,17 @@ function loadExtra(){
     CH.t[i+1]=m.title;D.r.push(['t',0,m.title,m.blurb||'',i+1,'','ty/'+m.folder+'/','Module']);
     return J('ty/'+m.folder+'/lessons.json').then(L=>{for(const l of L.lessons)
       D.r.push(['t',1,'Lesson '+l.n+': '+l.title,(l.aim||'')+' '+(l.activity||''),i+1,'','ty/'+m.folder+'/','Lesson'])}).catch(()=>{});})));
+  const bk=J('ty/bank/index.json').then(B=>B.sets.forEach((s,i)=>{const n=12+i,u='ty/#m-bank-'+s.id;CH.t[n]=s.title;D.r.push(['t',0,s.title,s.blurb,n,'',u,s.kind==='module'?'Module':s.kind==='unit'?'Short unit':'One-off lessons']);
+    for(const l of s.lessons)D.r.push(['t',1,l.title,l.big+' '+l.blurb+' '+l.topic,n,'',u+'-'+l.n,'Lesson'])}));
   const mi=J('ty/missions/missions.json').then(M=>{const n=11;CH.t[n]='TY Missions';D.r.push(['t',0,'TY Physics Missions','One-off 50-minute missions with a PowerPoint, worksheet and teacher guide',n,'','ty/#missions','Missions']);
     for(const x of M.missions)D.r.push(['t',1,'Mission '+x.n+': '+x.title,x.big+' '+x.blurb+' '+x.strand,n,'','ty/#m-missions-'+x.n,'Mission'])});
-  return Promise.all([jt,ty,mi].map(p=>p.catch(e=>console.error(e))));
+  return Promise.all([jt,ty,mi,bk].map(p=>p.catch(e=>console.error(e))));
 }
 /* JC Science by Theme is not in the search index, so its totals are added here.
    files = PDFs and PowerPoints in jc-themes/files/ and jc-themes/slides/; update if units or lessons change. */
 const JT={files:408,lessons:112};
 /* TY Science is not in the search index either: files = PDFs and PowerPoints under ty/. Subjects (7) = Ag, Physics, Chemistry, Biology, JC Science, JC Science by Theme, TY Science. */
-const TY={files:629};
+const TY={files:1353};
 Promise.all([fetch('search.json').then(r=>r.json()),fetch('search-j.json').then(r=>r.json()).catch(()=>({ch:[],r:[]}))]).then(([d,j])=>{
   d.ch.j=j.ch;d.r=d.r.concat(j.r);
   D=d;for(const s of ['a','p','c','b','j'])for(const [n,t] of d.ch[s])CH[s][n]=t;

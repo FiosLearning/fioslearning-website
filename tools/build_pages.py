@@ -295,7 +295,34 @@ def missions():
     URLS.append(page(folder, "TY Physics Missions | FIOS Learning", desc, "TY Physics Missions", "Transition Year Science",
                      [("Home", ""), ("TY Science", "ty/"), ("TY Physics Missions", folder + "/")], body, "#6a3fa0", up))
 
+# ---------------- TY resource bank: one page per set ----------------
+def bank():
+    f = os.path.join(ROOT, "ty", "bank", "index.json")
+    if not os.path.exists(f): return
+    for s in json.load(open(f))["sets"]:
+        folder = "ty/bank/" + s["id"]; up = "../../../"; app = up + "ty/#m-bank-" + s["id"]
+        def links(rows):
+            out = ""
+            for t, u, teacher in rows:
+                c = " fios-tonly" if teacher else ""
+                out += '<a class="%s" href="%s">%s</a><span class="fmt%s">%s</span>' % (c.strip(), E(u), E(t), c, E(fmeta(folder + "/" + u)))
+            return out
+        body = '<p class="lead">%s</p>' % E(s["blurb"]) + actions([("Open the lessons", app)])
+        h = '<ol class="lessons">'
+        for l in s["lessons"]:
+            p = l["folder"] + "/"
+            rows = [("Slides", p + "slides.pptx", 1), ("Worksheet", p + "worksheet.pdf", 0), ("Teacher guide", p + "teacher-guide.pdf", 1), ("Answer key", p + "answer-key.pdf", 1), ("At-home version", p + "at-home.pdf", 0)]
+            rows += [(x["title"], p + x["file"], x.get("teacher")) for x in l["extras"]]
+            h += '<li><h3><a href="%s-%d">%s</a></h3><p>%s</p><div class="lf">%s</div></li>' % (app, l["n"], E(l["title"]), E(l["big"]), links(rows))
+        body += section("Lessons (%d)" % len(s["lessons"]), h + "</ol>", "lessons")
+        if s["shared"]: body += section("Whole set", '<div class="lf">%s</div>' % links([(x["title"], "shared/" + x["file"], x.get("teacher")) for x in s["shared"]]), "shared")
+        kind = {"module": "module", "unit": "short unit", "one-off": "one-off lessons"}[s["kind"]]
+        desc = "Free Transition Year Science %s, %s: %d lessons with PowerPoint slides, worksheets, teacher guides, answer keys and at-home versions." % (kind, s["title"], len(s["lessons"]))
+        URLS.append(page(folder, "%s – TY Science %s | FIOS Learning" % (s["title"], kind), desc, s["title"], "Transition Year Science " + kind,
+                         [("Home", ""), ("TY Science", "ty/"), (s["title"], folder + "/")], body, "#6a3fa0", up))
+
 lc("physics"); lc("chemistry"); lc("ag"); lc("biology"); jc(); ty(); missions()
+bank()
 
 top = ["", "find/", "this-day/", "jc/", "physics/", "chemistry/", "ag/", "biology/", "ty/"]
 # JC Science by Theme is hand-built, not generated here, so list its home page and every sub-page on disk

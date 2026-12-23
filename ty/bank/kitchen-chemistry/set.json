@@ -1,0 +1,1972 @@
+{
+ "id": "kitchen-chemistry",
+ "title": "Kitchen Chemistry",
+ "kind": "module",
+ "icon": "🧁",
+ "blurb": "A café called The Soggy Scone is in trouble, and only science can save it. Every lesson, crews get an urgent order from Chef Mossy, run a real kitchen experiment, compete for stars and send back a fix.",
+ "big_idea": "Cooking is chemistry you can control. If you know why a recipe works, you can fix it when it goes wrong.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Teacher guide",
+   "note": "How to run the module, with weekly plans",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Shopping and equipment lists",
+   "note": "One shopping list for the module, then a list for each lesson",
+   "teacher": true
+  },
+  {
+   "file": "safety-and-allergens.pdf",
+   "title": "Safety and allergens",
+   "note": "Allergens, swaps and hazards for each lesson",
+   "teacher": true
+  },
+  {
+   "file": "allergy-note-home.pdf",
+   "title": "Allergy check note",
+   "note": "Send home before Lesson 1",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print and how many",
+   "teacher": true
+  },
+  {
+   "file": "recipe-rescue-notebook.pdf",
+   "title": "Recipe Rescue notebook",
+   "note": "Student booklet and portfolio: one page per lesson, plus a reflection",
+   "teacher": false
+  },
+  {
+   "file": "role-cards.pdf",
+   "title": "Role cards",
+   "note": "Four roles, one set per crew",
+   "teacher": false
+  },
+  {
+   "file": "star-board.pdf",
+   "title": "Star Board",
+   "note": "A3 class scoreboard",
+   "teacher": false
+  },
+  {
+   "file": "order-tickets.pdf",
+   "title": "Order tickets",
+   "note": "Chef Mossy’s ten tickets to pin up",
+   "teacher": false
+  },
+  {
+   "file": "key-word-cards.pdf",
+   "title": "Key word cards",
+   "note": "55 words and meanings to match",
+   "teacher": false
+  },
+  {
+   "file": "module-quiz.pdf",
+   "title": "The big kitchen quiz",
+   "note": "20 questions, two per lesson",
+   "teacher": false
+  },
+  {
+   "file": "module-quiz-answers.pdf",
+   "title": "Quiz answers",
+   "note": "For the teacher",
+   "teacher": true
+  },
+  {
+   "file": "certificate.pdf",
+   "title": "Certificate",
+   "note": "Certified Recipe Rescuer",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "folder": "L01",
+   "title": "Fizz Factory",
+   "topic": "Chemistry",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 15,
+   "laptops": false,
+   "big": "Which recipe makes the most fizz?",
+   "blurb": "The café's sherbet has gone flat. Crews react acid with bicarbonate of soda, trap the gas in balloons and find the recipe with the biggest fizz.",
+   "learn": [
+    "Students will explain that sherbet fizzes because an acid and a base react and make carbon dioxide.",
+    "Students will compare four recipes fairly by trapping the gas in balloons.",
+    "Students will use results to explain why the ratio of ingredients matters."
+   ],
+   "hook": [
+    "The cup that goes cold",
+    "Put 50 ml of water in a large beaker on a tray, with a thermometer in it.",
+    "Stir in 5 g of citric acid, then 6 g of bicarbonate of soda.",
+    "Pass the beaker around. Watch the thermometer.",
+    "It is fizzing like mad. So why is it getting colder?"
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Order in",
+     "Read out the ticket (slide 2). Students write a prediction and a reason on the worksheet."
+    ],
+    [
+     "5–10",
+     "Hook",
+     "The cup that goes cold. Take guesses, but do not explain it yet."
+    ],
+    [
+     "10–15",
+     "Set up",
+     "Form crews of four and give out roles. Go through the method and safety points."
+    ],
+    [
+     "15–40",
+     "Test",
+     "10 minutes to load the bottles, then 15 minutes to release and measure. Every crew runs all four recipes."
+    ],
+    [
+     "40–48",
+     "Share and explain",
+     "Fill in the class table. Reveal the science slides and do the quick vote."
+    ],
+    [
+     "48–55",
+     "Rescue reply",
+     "Crews write their advice to Chef Mossy and get their stars."
+    ],
+    [
+     "55–60",
+     "Clean down and exit ticket",
+     "Rinse the bottles, bin the balloons and wipe up any powder. Hand in the exit ticket."
+    ]
+   ],
+   "equipment": [
+    [
+     "Small plastic bottles, 500 ml",
+     "24",
+     "Empty water bottles are ideal. 4 per crew"
+    ],
+    [
+     "Balloons (latex-free if anyone is allergic)",
+     "30",
+     "4 per crew, plus spares and the demo"
+    ],
+    [
+     "Citric acid",
+     "100 g",
+     "Baking aisle, home-brew shop or pharmacy"
+    ],
+    [
+     "Bicarbonate of soda",
+     "100 g",
+     "Baking aisle. Not baking powder"
+    ],
+    [
+     "Electronic balances (0.1 g)",
+     "3 to 6",
+     ""
+    ],
+    [
+     "Small funnels, or paper to roll into one",
+     "6",
+     "Must be dry"
+    ],
+    [
+     "Measuring cylinders, 100 ml",
+     "6",
+     ""
+    ],
+    [
+     "String and rulers",
+     "6 of each",
+     "To measure around the balloon"
+    ],
+    [
+     "Large beaker, thermometer and tray",
+     "1 of each",
+     "For the demo"
+    ],
+    [
+     "Safety glasses",
+     "24",
+     ""
+    ]
+   ],
+   "before": [
+    "Set out one tray per crew: 4 bottles, 4 balloons, funnel, string and ruler.",
+    "Stretch the balloons a few times so they inflate easily.",
+    "Weigh out 5 g of citric acid and 6 g of bicarbonate for the demo.",
+    "Label one bottle set A, B, C and D to show the class."
+   ],
+   "safety": [
+    "Wear safety glasses. Citric acid powder stings eyes. Rinse with plenty of water if any gets in.",
+    "Never put a bung or lid on a bottle that is fizzing.",
+    "Balloons can burst, so keep faces back. Use latex-free balloons if anyone has a latex allergy.",
+    "This is a lab, so nothing here gets tasted."
+   ],
+   "explain": "Citric acid is an acid and bicarbonate of soda is a base. When water lets them mix, they react and make carbon dioxide gas, which is the fizz. The reaction stops when either one runs out, so a balanced recipe beats a lopsided one. It also takes in heat, which is why the cup gets cold and why sherbet feels cool.",
+   "expect": "B gives the biggest balloon, A is next, then C. D barely lifts. Balloon stretch varies, so expect differences of 1 to 3 cm between crews. In the demo the water drops by roughly 5 to 10 °C.",
+   "tips": [
+    "Ask crews to line up their four bottles in order. It makes a brilliant living bar chart.",
+    "Weighing is the bottleneck. With 3 balances, let half the crews fill the water first."
+   ],
+   "extension": "Test 1.7 g of acid with 2.3 g of bicarbonate and see if it beats recipe B.",
+   "home": "Make a small batch of real sherbet at home and design the packet.",
+   "keywords": [
+    [
+     "Acid",
+     "A sour substance, such as citric acid or vinegar."
+    ],
+    [
+     "Base",
+     "A substance that reacts with an acid, such as bicarbonate of soda."
+    ],
+    [
+     "Carbon dioxide",
+     "The gas that makes the fizz."
+    ],
+    [
+     "Reaction",
+     "A change that makes new substances."
+    ],
+    [
+     "Ratio",
+     "How much of one thing there is compared with another."
+    ],
+    [
+     "Endothermic",
+     "Takes in heat, so the surroundings get colder."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "practice-sheet.pdf",
+     "title": "Practice sheet",
+     "note": "Key word match and extra questions. Good for homework",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters and a word bank",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 crew poster",
+     "note": "Print on A3. One per crew, optional",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "folder": "L02",
+   "title": "Rise Up",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "What makes bread rise, and can you speed it up?",
+   "blurb": "The café's bread could stop a door. Crews race three doughs at three temperatures, then pull stretchy gluten out of flour with their bare hands.",
+   "learn": [
+    "Students will explain that yeast is a living thing that makes carbon dioxide as it feeds on sugar.",
+    "Students will measure how temperature changes the speed that dough rises.",
+    "Students will show that gluten is the stretchy protein that traps the gas."
+   ],
+   "hook": [
+    "Dead or alive?",
+    "Show two cups of dough made before class. One has risen. One is flat.",
+    "They have the same flour, sugar, water and yeast.",
+    "Reveal the secret: the yeast in the flat one was mixed with boiling water.",
+    "What did the boiling water do to the yeast?"
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Order in",
+     "Read out the ticket. Students write a prediction."
+    ],
+    [
+     "5–10",
+     "Hook",
+     "Dead or alive? Show the two demo cups and take ideas."
+    ],
+    [
+     "10–15",
+     "Set up",
+     "Give out roles. Go through the method and safety points."
+    ],
+    [
+     "15–40",
+     "Test",
+     "10 minutes to start the dough race, then 15 minutes to wash out the gluten. The timer calls a height reading every 5 minutes."
+    ],
+    [
+     "40–50",
+     "Share and explain",
+     "Take the 20-minute reading. Hold the gluten stretch-off. Fill in the class table and reveal the science."
+    ],
+    [
+     "50–55",
+     "Rescue reply",
+     "Crews write to Chef Mossy and get their stars."
+    ],
+    [
+     "55–60",
+     "Clean down and exit ticket",
+     "Dough and gluten go in the bin, never the sink. Wipe the benches with a damp cloth."
+    ]
+   ],
+   "equipment": [
+    [
+     "Strong white flour",
+     "1 kg",
+     "90 g per crew, plus demo"
+    ],
+    [
+     "Fast-action dried yeast",
+     "80 g",
+     "3 level teaspoons per crew, plus the demo"
+    ],
+    [
+     "Sugar",
+     "50 g",
+     ""
+    ],
+    [
+     "Clear straight-sided plastic cups",
+     "20",
+     "3 per crew, plus 2 for the demo"
+    ],
+    [
+     "Tubs or basins for water baths",
+     "18",
+     "Ice-cream tubs work. 3 per crew"
+    ],
+    [
+     "Ice",
+     "2 kg",
+     ""
+    ],
+    [
+     "Kettle",
+     "1 or 2",
+     "Teacher pours"
+    ],
+    [
+     "Thermometers",
+     "6",
+     ""
+    ],
+    [
+     "Mixing bowls and spoons",
+     "6",
+     ""
+    ],
+    [
+     "Basins of water for the gluten wash",
+     "6",
+     "Keeps dough out of the sinks"
+    ],
+    [
+     "Masking tape, rulers, timers",
+     "6 of each",
+     ""
+    ],
+    [
+     "Balances and 100 ml measuring cylinders",
+     "3 to 6",
+     ""
+    ]
+   ],
+   "before": [
+    "About 30 minutes before class, make the two demo cups. Use the recipe in step 1, quartered. For the flat one, stir the yeast into 15 ml of boiling water and let it cool first.",
+    "Boil the kettle just before the test starts.",
+    "Fill 6 basins with cold water for the gluten wash.",
+    "Put flour, yeast, sugar and kit on six trays."
+   ],
+   "safety": [
+    "Flour dust can trigger asthma. Spoon it gently and wipe up spills with a damp cloth.",
+    "Flour contains wheat (gluten). Anyone with coeliac disease or a wheat allergy should not handle it. They can take the timing or recording role away from the flour.",
+    "Only the teacher pours from the kettle. The warm bath should be 40 °C, not hotter.",
+    "Wash hands afterwards. Raw dough is not for tasting."
+   ],
+   "explain": "Yeast is a living fungus. It feeds on sugar and gives out carbon dioxide, a process called fermentation. Warmth speeds it up and boiling water kills it. Kneading wet flour builds gluten, a stretchy protein net that traps the gas, so the dough rises.",
+   "expect": "The warm dough clearly wins and often gets close to double its height in 20 minutes. The room dough rises a little and the ice dough hardly moves. Results depend on the yeast, so check the date on the packet. Gluten usually stretches 10 to 30 cm.",
+   "tips": [
+    "The recipe has far more yeast than normal bread. That is so students see a result in 20 minutes.",
+    "Start the dough race first. Every minute counts."
+   ],
+   "extension": "Draw a line graph of all three doughs and find when the warm one rose fastest.",
+   "home": "Test yeast in warm and cold water, or compare two breads in the kitchen.",
+   "keywords": [
+    [
+     "Yeast",
+     "A tiny living fungus used in baking."
+    ],
+    [
+     "Fermentation",
+     "Yeast feeding on sugar and making carbon dioxide."
+    ],
+    [
+     "Gluten",
+     "Stretchy protein that forms in wet wheat flour."
+    ],
+    [
+     "Knead",
+     "To squash and fold dough so gluten forms."
+    ],
+    [
+     "Water bath",
+     "A container of water that keeps something at a steady temperature."
+    ],
+    [
+     "Coeliac disease",
+     "A condition where eating gluten damages the gut."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "practice-sheet.pdf",
+     "title": "Practice sheet",
+     "note": "Key word match and extra questions. Good for homework",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters and a word bank",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 crew poster",
+     "note": "Print on A3. One per crew, optional",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "folder": "L03",
+   "title": "Curds and Whey",
+   "topic": "Chemistry",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 15,
+   "laptops": false,
+   "big": "How do you turn a liquid into a solid in five minutes?",
+   "blurb": "The café needs cheese for tonight's pizzas. Crews split three kinds of milk with vinegar and find out which one gives the most cheese.",
+   "learn": [
+    "Students will explain that acid makes milk proteins clump together into curds.",
+    "Students will make curds from three liquids and compare the mass.",
+    "Students will work out how much milk it takes to make cheese."
+   ],
+   "hook": [
+    "Milk magic trick",
+    "Pour 100 ml of warm milk into a beaker. Ask what is in it besides water.",
+    "Add two tablespoons of vinegar and swirl once.",
+    "Tip it through a cloth. A liquid went in and a solid came out.",
+    "Where was that solid hiding?"
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Order in",
+     "Read out the ticket. Students predict the winner and guess the mass of curds from whole milk."
+    ],
+    [
+     "5–10",
+     "Hook",
+     "Milk magic trick."
+    ],
+    [
+     "10–15",
+     "Set up",
+     "Give out roles. Go through the method. Teacher fills the water baths."
+    ],
+    [
+     "15–40",
+     "Test",
+     "12 minutes to split the milk and 13 minutes to strain and weigh."
+    ],
+    [
+     "40–50",
+     "Share and explain",
+     "Fill in the class table, reveal the science and do the quick vote."
+    ],
+    [
+     "50–55",
+     "Rescue reply",
+     "Crews work out how much milk Chef Mossy needs, write the reply and get their stars."
+    ],
+    [
+     "55–60",
+     "Clean down and exit ticket",
+     "Curds go in the bin, whey goes down the sink with plenty of water. Wash the beakers in hot soapy water."
+    ]
+   ],
+   "equipment": [
+    [
+     "Whole milk",
+     "1 litre",
+     "100 ml per crew, plus demo and spare"
+    ],
+    [
+     "Skimmed milk",
+     "1 litre",
+     "100 ml per crew"
+    ],
+    [
+     "Oat drink",
+     "1 litre",
+     "100 ml per crew"
+    ],
+    [
+     "White vinegar",
+     "300 ml",
+     "10 ml per beaker, plus demo"
+    ],
+    [
+     "Beakers, 250 ml",
+     "18",
+     "Or heatproof glasses"
+    ],
+    [
+     "Beakers or jugs to strain into",
+     "6",
+     ""
+    ],
+    [
+     "Thin clean cloths, such as J-cloths",
+     "20",
+     "Cut into squares. 3 per crew"
+    ],
+    [
+     "Basins or tubs for hot water baths",
+     "6",
+     ""
+    ],
+    [
+     "Kettle",
+     "2",
+     "Teacher pours"
+    ],
+    [
+     "Thermometers and stirring rods",
+     "6 of each",
+     ""
+    ],
+    [
+     "Measuring cylinders, 100 ml and 10 ml",
+     "6 of each",
+     ""
+    ],
+    [
+     "Balances",
+     "3 to 6",
+     ""
+    ],
+    [
+     "Safety glasses",
+     "24",
+     ""
+    ]
+   ],
+   "before": [
+    "Take the milk out of the fridge an hour early so it warms faster.",
+    "Cut the cloths into 20 cm squares.",
+    "Label jugs whole, skimmed and oat.",
+    "Boil the kettles just before the class arrives."
+   ],
+   "safety": [
+    "Only the teacher pours from the kettle. The water baths are hot.",
+    "Allergies: whole and skimmed milk contain milk, and oat drink may contain gluten. Students with these allergies should not handle them.",
+    "Wear safety glasses when using vinegar.",
+    "Lab beakers are not clean enough for food, so this cheese goes in the bin."
+   ],
+   "explain": "Milk contains a protein called casein, in tiny balls that push each other apart. Acid stops them pushing, so they clump into solid curds and leave watery whey behind. The curds also trap fat, so whole milk gives more. Oat drink has no casein, so it cannot make cheese this way.",
+   "expect": "Whole milk gives soft white curds in clear yellowish whey. Skimmed milk gives fewer, more rubbery curds. Oat drink stays cloudy and leaves only a thin smear. The curds hold a lot of water, so the mass depends on how hard they are squeezed.",
+   "tips": [
+    "Have crews write their guess for the contest before any vinegar is added.",
+    "The smell of warm milk and vinegar is strong. Open a window."
+   ],
+   "extension": "Work out the cost of the milk for 1 kg of curds and compare it with the price of shop mozzarella.",
+   "home": "Make a spoonful of soft cheese, or be a label detective in the fridge.",
+   "keywords": [
+    [
+     "Protein",
+     "A large molecule that living things are built from. Milk has lots."
+    ],
+    [
+     "Casein",
+     "The main protein in milk."
+    ],
+    [
+     "Curds",
+     "Solid lumps of clumped protein and fat."
+    ],
+    [
+     "Whey",
+     "The watery liquid left behind."
+    ],
+    [
+     "Coagulate",
+     "To clump together and turn from liquid to solid."
+    ],
+    [
+     "Yield",
+     "How much product you get."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "practice-sheet.pdf",
+     "title": "Practice sheet",
+     "note": "Key word match and extra questions. Good for homework",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters and a word bank",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 crew poster",
+     "note": "Print on A3. One per crew, optional",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "folder": "L04",
+   "title": "The Jelly Wars",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": false,
+   "big": "Why does one fruit destroy jelly and another leave it alone?",
+   "blurb": "The birthday jelly turned to soup. Crews put four fruits on trial, then become enzymes in a paper-clip race against the clock.",
+   "learn": [
+    "Students will explain that gelatine is a protein net that holds water.",
+    "Students will test which fruits contain enzymes that break the net.",
+    "Students will explain why heating a fruit stops its enzymes working."
+   ],
+   "hook": [
+    "Wobble test",
+    "Turn a set jelly out onto a plate and wobble it.",
+    "Ask what is holding all that water in a solid shape.",
+    "Reveal the fact: gelatine is a protein, the same type of stuff as skin and tendons.",
+    "If jelly is made of protein, what could cut it up?"
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Order in",
+     "Read out the ticket. Students write a prediction."
+    ],
+    [
+     "5–10",
+     "Hook",
+     "Wobble test."
+    ],
+    [
+     "10–15",
+     "Set up",
+     "Give out roles. Go through the method and the allergy check."
+    ],
+    [
+     "15–40",
+     "Test",
+     "8 minutes to start the fruit trial. Then play the enzyme race while it works. Pour off the liquid at 20 minutes."
+    ],
+    [
+     "40–50",
+     "Share and explain",
+     "Fill in the class table. Link the gloves to tinned fruit. Do the quick vote."
+    ],
+    [
+     "50–55",
+     "Rescue reply",
+     "Crews write to Chef Mossy and get their stars."
+    ],
+    [
+     "55–60",
+     "Clean down and exit ticket",
+     "Jelly and fruit go in the food waste. Wipe sticky desks with warm soapy water."
+    ]
+   ],
+   "equipment": [
+    [
+     "Packets of jelly (gelatine-based)",
+     "2",
+     "Makes about 1.1 litres. Check the label"
+    ],
+    [
+     "Small clear plastic cups",
+     "26",
+     "4 per crew, plus spares"
+    ],
+    [
+     "Fresh pineapple",
+     "1",
+     ""
+    ],
+    [
+     "Tinned pineapple in juice",
+     "1 tin",
+     "Drain and pat dry"
+    ],
+    [
+     "Kiwis",
+     "3",
+     ""
+    ],
+    [
+     "Apples",
+     "2",
+     "The comparison fruit"
+    ],
+    [
+     "Small knives and chopping boards",
+     "6 of each",
+     "Or cut the fruit before class"
+    ],
+    [
+     "Measuring cylinders, 10 ml",
+     "6",
+     "Or 5 ml syringes"
+    ],
+    [
+     "Kitchen paper",
+     "1 roll",
+     ""
+    ],
+    [
+     "Paper clips",
+     "200",
+     "30 per crew"
+    ],
+    [
+     "Thick gloves or oven mitts",
+     "6",
+     ""
+    ],
+    [
+     "Balance or kitchen scales",
+     "1 or 2",
+     ""
+    ]
+   ],
+   "before": [
+    "The day before: make the jelly at normal strength. Pour 40 ml into each of 26 cups and chill overnight.",
+    "Keep the jelly cold until the class starts.",
+    "Drain the tinned pineapple and pat it dry.",
+    "Link 30 paper clips into a chain for each crew."
+   ],
+   "safety": [
+    "Allergies: check for kiwi and pineapple allergy. Students who are allergic should not touch or sit close to the fruit.",
+    "Fresh pineapple and kiwi juice can sting broken skin. Wash hands afterwards.",
+    "Cut on a board, with the knife pointing away from you. Count the knives back in.",
+    "Most jelly is made from animals. Offer a recording role to anyone who prefers not to handle it.",
+    "Nothing is tasted."
+   ],
+   "explain": "Jelly is a net of gelatine, a protein, with water trapped inside. Fresh pineapple and kiwi contain enzymes that cut protein, so the net falls apart and the water runs out. Tinned pineapple was heated in the factory. Heat changes the shape of the enzyme permanently, so it can no longer cut.",
+   "expect": "Fresh pineapple makes a clear dip and a pool of liquid. Kiwi does the same, often a little less. Tinned pineapple and apple leave only a drop or two. The amounts depend on how ripe the fruit is and how warm the room is.",
+   "tips": [
+    "Do a trial cup yourself the day before. It tells you how fast your pineapple works.",
+    "Play some music for the enzyme race. It lifts the whole room."
+   ],
+   "extension": "Plan a test to find the temperature that stops the pineapple enzyme.",
+   "home": "Watch an enzyme attack jelly at home, or hunt for enzymes on washing powder labels.",
+   "keywords": [
+    [
+     "Gelatine",
+     "The protein that makes jelly set."
+    ],
+    [
+     "Enzyme",
+     "A protein that speeds up one particular job in living things."
+    ],
+    [
+     "Bromelain",
+     "The protein-cutting enzyme in pineapple."
+    ],
+    [
+     "Denature",
+     "To change an enzyme's shape, for example with heat, so it stops working."
+    ],
+    [
+     "Control",
+     "The part of a test you compare everything else with."
+    ],
+    [
+     "Gel",
+     "A net of long molecules that holds liquid in place."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "practice-sheet.pdf",
+     "title": "Practice sheet",
+     "note": "Key word match and extra questions. Good for homework",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters and a word bank",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 crew poster",
+     "note": "Print on A3. One per crew, optional",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "folder": "L05",
+   "title": "Stop the Split",
+   "topic": "Chemistry",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "How do you make oil and vinegar stay friends?",
+   "blurb": "The café's salad dressing keeps splitting. Crews test kitchen emulsifiers, then enter their own dressing in a last-one-standing showdown.",
+   "learn": [
+    "Students will explain why oil and water-based liquids do not stay mixed.",
+    "Students will test which foods work as emulsifiers.",
+    "Students will design and test a dressing that stays mixed."
+   ],
+   "hook": [
+    "The impossible mix",
+    "Pour oil and coloured water into a clear jar with a lid. Shake it hard.",
+    "Count out loud until the layers come back.",
+    "Shake again with a squirt of washing-up liquid, and count again.",
+    "What did the washing-up liquid do?"
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Order in",
+     "Read out the ticket. Students write a prediction."
+    ],
+    [
+     "5–10",
+     "Hook",
+     "The impossible mix."
+    ],
+    [
+     "10–15",
+     "Set up",
+     "Give out roles. Go through the method, allergies and spill rules."
+    ],
+    [
+     "15–40",
+     "Test",
+     "13 minutes to test four tubes, then 12 minutes to design and run the showdown."
+    ],
+    [
+     "40–50",
+     "Share and explain",
+     "Fill in the class table and reveal the science. Check which showdown tube is still standing."
+    ],
+    [
+     "50–55",
+     "Rescue reply",
+     "Crews write to Chef Mossy and get their stars."
+    ],
+    [
+     "55–60",
+     "Clean down and exit ticket",
+     "Pour oily waste into a lined bin or a container, not the sink. Wash the tubes with hot soapy water."
+    ]
+   ],
+   "equipment": [
+    [
+     "Sunflower or vegetable oil",
+     "1 litre",
+     ""
+    ],
+    [
+     "Vinegar (malt vinegar is easier to see)",
+     "500 ml",
+     ""
+    ],
+    [
+     "Mustard",
+     "1 jar",
+     ""
+    ],
+    [
+     "Runny honey",
+     "1 squeezy bottle",
+     ""
+    ],
+    [
+     "Mayonnaise",
+     "1 jar",
+     "Contains egg yolk"
+    ],
+    [
+     "Boiling tubes with bungs, or small jars with lids",
+     "30",
+     "5 per crew. All the same size"
+    ],
+    [
+     "Racks or mugs to hold the tubes",
+     "6",
+     ""
+    ],
+    [
+     "Measuring cylinders, 25 ml",
+     "6",
+     "Or syringes"
+    ],
+    [
+     "Teaspoons and rulers",
+     "6 of each",
+     ""
+    ],
+    [
+     "Timers",
+     "6",
+     "Or use the board clock"
+    ],
+    [
+     "Clear jar with lid and washing-up liquid",
+     "1 of each",
+     "For the demo"
+    ]
+   ],
+   "before": [
+    "Check that every tube and bung seals. Test one with water.",
+    "Pour oil and vinegar into a small cup for each crew to save queues.",
+    "Cover the desks with newspaper.",
+    "Colour some water for the demo jar."
+   ],
+   "safety": [
+    "Allergies: mustard and egg (in mayonnaise) are on the EU list of 14 allergens. Leave out any that affect your class.",
+    "Hold the bung on firmly with your thumb and shake over the desk.",
+    "Wipe up oil spills straight away. Oily floors are very slippery.",
+    "Nothing is tasted."
+   ],
+   "explain": "Oil and vinegar separate because water molecules stick to each other and shut the oil out. Shaking makes tiny drops, but they soon join up again. An emulsifier has one end that likes water and one that likes oil, so it coats the drops and keeps them apart. Egg yolk and mustard both do this job.",
+   "expect": "Tube A splits within a minute or two. Honey slows it a little, mainly because it is thick. Mustard and mayonnaise stay cloudy for much longer. The showdown can last beyond the lesson, so agree a finish time.",
+   "tips": [
+    "Line the showdown tubes up on a windowsill with crew names. Students cannot stop checking them.",
+    "Let the class vote for the best dressing name."
+   ],
+   "extension": "Work out the percentage of oil in the super dressing and compare it with mayonnaise.",
+   "home": "Make a salad dressing at home and time how long it stays mixed.",
+   "keywords": [
+    [
+     "Emulsion",
+     "Tiny drops of one liquid spread through another."
+    ],
+    [
+     "Emulsifier",
+     "A substance that stops the drops joining up."
+    ],
+    [
+     "Lecithin",
+     "The emulsifier in egg yolk."
+    ],
+    [
+     "Density",
+     "How heavy something is for its size."
+    ],
+    [
+     "Droplet",
+     "A very small drop."
+    ],
+    [
+     "Separate",
+     "To split back into layers."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "practice-sheet.pdf",
+     "title": "Practice sheet",
+     "note": "Key word match and extra questions. Good for homework",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters and a word bank",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 crew poster",
+     "note": "Print on A3. One per crew, optional",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "folder": "L06",
+   "title": "Foam Fight",
+   "topic": "Chemistry",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "Can you turn bean water into meringue?",
+   "blurb": "No eggs left at the café. Crews whisk the water from a tin of chickpeas into a stiff white foam, then prove it by holding the bowl upside down.",
+   "learn": [
+    "Students will explain that a foam is gas bubbles trapped in a liquid or solid.",
+    "Students will test what helps and what harms a foam.",
+    "Students will describe how protein holds the bubbles in place."
+   ],
+   "hook": [
+    "Would you throw this out?",
+    "Drain a tin of chickpeas and hold up a glass of the cloudy water.",
+    "Ask who would pour it down the sink.",
+    "Say that by the end of class a bowl of it will be held over somebody's head.",
+    "Who is brave enough to sit under it?"
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Order in",
+     "Read out the ticket. Students write a prediction."
+    ],
+    [
+     "5–10",
+     "Hook",
+     "Would you throw this out? Recruit a volunteer for the finale."
+    ],
+    [
+     "10–15",
+     "Set up",
+     "Give out roles and tell each crew its additive. Go through whisk safety."
+    ],
+    [
+     "15–40",
+     "Test",
+     "12 minutes for Round 1. Share results quickly, then 13 minutes for Round 2 and the upside-down test."
+    ],
+    [
+     "40–50",
+     "Share and explain",
+     "Best bowl goes over the volunteer's head. Reveal the science and do the quick vote."
+    ],
+    [
+     "50–55",
+     "Rescue reply",
+     "Crews write to Chef Mossy and get their stars."
+    ],
+    [
+     "55–60",
+     "Clean down and exit ticket",
+     "Unplug the whisks first. Foam goes in the bin. Wash the bowls in hot soapy water."
+    ]
+   ],
+   "equipment": [
+    [
+     "Tins of chickpeas in water, 400 g",
+     "6",
+     "No added salt if you can. About 120 ml of liquid in each"
+    ],
+    [
+     "Electric hand whisks",
+     "3 to 6",
+     "Borrow from Home Economics. Balloon whisks work, but take 10 minutes or more"
+    ],
+    [
+     "Large clean mixing bowls (metal or glass)",
+     "6",
+     "Must be free of grease"
+    ],
+    [
+     "Cream of tartar",
+     "1 small tub",
+     "Baking aisle"
+    ],
+    [
+     "Caster sugar",
+     "500 g",
+     ""
+    ],
+    [
+     "Vegetable oil",
+     "50 ml",
+     ""
+    ],
+    [
+     "Measuring jugs or cylinders",
+     "6",
+     ""
+    ],
+    [
+     "Teaspoons, dessertspoons and rulers",
+     "6 of each",
+     ""
+    ],
+    [
+     "Sieves or funnels, and clear cups",
+     "6 of each",
+     "For the drip test"
+    ],
+    [
+     "Trays or newspaper",
+     "6",
+     ""
+    ],
+    [
+     "Shower cap or bin bag",
+     "1",
+     "For the brave volunteer"
+    ]
+   ],
+   "before": [
+    "Drain the chickpeas and collect the liquid in a jug. Chill it if you can.",
+    "Keep the chickpeas in a clean tub in the fridge. They are still good for lunch.",
+    "Wipe the bowls with kitchen paper and a little vinegar to remove grease.",
+    "Check the whisks, plugs and leads. Keep them away from sinks."
+   ],
+   "safety": [
+    "Unplug electric whisks before touching the beaters. Tie back long hair and loose sleeves.",
+    "Keep plugs, leads and hands dry.",
+    "Allergies: anyone with a chickpea or other legume allergy should not handle the liquid. Check peanut and lupin allergies too.",
+    "Nothing is tasted. Classroom bowls are not food-safe."
+   ],
+   "explain": "A foam is lots of gas bubbles trapped in a liquid. Whisking adds air and unfolds the proteins from the chickpeas, which link up into walls around the bubbles. Oil gets in the way of those walls. A little acid and some sugar make the walls stronger and slower to drip.",
+   "expect": "With an electric whisk, plain chickpea water turns white in 2 to 3 minutes and thick by about 5. Cream of tartar gives a slightly firmer foam that drips less. Oil usually gives a thin, bubbly liquid or a weak foam. Most Round 2 foams pass the upside-down test.",
+   "tips": [
+    "Test your volunteer's bowl over a tray first. Tilt slowly.",
+    "Swap two crews if the class wants a proper head-to-head of cream of tartar against nothing."
+   ],
+   "extension": "Calculate how many times the liquid expanded when it turned into foam.",
+   "home": "Whisk up a foam at home and test how long it lasts.",
+   "keywords": [
+    [
+     "Foam",
+     "Gas bubbles trapped in a liquid or solid."
+    ],
+    [
+     "Aquafaba",
+     "The liquid from a tin of chickpeas. The name means bean water."
+    ],
+    [
+     "Protein",
+     "Large molecules that can unfold and link together."
+    ],
+    [
+     "Stable",
+     "Lasts without breaking down."
+    ],
+    [
+     "Additive",
+     "Something added to change how a food behaves."
+    ],
+    [
+     "Vegan",
+     "Made with no animal products."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "practice-sheet.pdf",
+     "title": "Practice sheet",
+     "note": "Key word match and extra questions. Good for homework",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters and a word bank",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 crew poster",
+     "note": "Print on A3. One per crew, optional",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "folder": "L07",
+   "title": "The Unlabelled Jars",
+   "topic": "Chemistry",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "Five white powders. No labels. Which is which?",
+   "blurb": "The labels fell off the café's jars. Crews run four chemical tests on five mystery powders and crack the case before the next delivery.",
+   "learn": [
+    "Students will use an indicator to tell acids from bases.",
+    "Students will test for starch, and for fizzing with acid.",
+    "Students will combine evidence from several tests to identify a substance."
+   ],
+   "hook": [
+    "Purple to pink to green",
+    "Pour purple red-cabbage water into three glasses.",
+    "Add vinegar to the first and a pinch of bicarbonate of soda to the last.",
+    "Hold them up side by side.",
+    "Same purple juice in every glass. What is it telling us?"
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Order in",
+     "Read out the ticket. Students write a prediction."
+    ],
+    [
+     "5–10",
+     "Hook",
+     "Purple to pink to green."
+    ],
+    [
+     "10–15",
+     "Set up",
+     "Give out roles. Show the grid layout and explain why every powder needs a clean stick."
+    ],
+    [
+     "15–40",
+     "Test",
+     "5 minutes to set up the grid and 20 minutes to test and decide. Do not say if an answer is right until every crew has handed in its card."
+    ],
+    [
+     "40–50",
+     "Share and explain",
+     "Fill in the class table. Crews defend their answers, then reveal the jars."
+    ],
+    [
+     "50–55",
+     "Rescue reply",
+     "Crews write to Chef Mossy and get their stars."
+    ],
+    [
+     "55–60",
+     "Clean down and exit ticket",
+     "Rinse the tiles in the sink with plenty of water. Wipe up iodine at once."
+    ]
+   ],
+   "equipment": [
+    [
+     "Baking powder",
+     "50 g",
+     ""
+    ],
+    [
+     "Table salt",
+     "50 g",
+     ""
+    ],
+    [
+     "Citric acid",
+     "50 g",
+     ""
+    ],
+    [
+     "Cornflour",
+     "50 g",
+     ""
+    ],
+    [
+     "Bicarbonate of soda",
+     "50 g",
+     ""
+    ],
+    [
+     "Red cabbage",
+     "1 small",
+     "For the indicator"
+    ],
+    [
+     "White vinegar",
+     "100 ml",
+     ""
+    ],
+    [
+     "Iodine solution, dilute (0.01 M)",
+     "50 ml",
+     "In dropper bottles"
+    ],
+    [
+     "Spotting tiles, or white ice-cube trays or egg boxes in plastic film",
+     "12",
+     "2 per crew. At least 20 wells"
+    ],
+    [
+     "Droppers",
+     "24",
+     "4 per crew"
+    ],
+    [
+     "Small spatulas or cocktail sticks",
+     "30",
+     "5 per crew. One for each powder"
+    ],
+    [
+     "Small labelled cups A to E",
+     "30",
+     "One set per crew"
+    ],
+    [
+     "Safety glasses",
+     "24",
+     ""
+    ]
+   ],
+   "before": [
+    "Chop the cabbage, cover it with boiling water for 10 minutes, then strain. Cool the purple liquid. It keeps for 2 days in the fridge, or freeze it.",
+    "Put 2 teaspoons of each powder in cups labelled A to E for each crew. The jar list is under “What to expect”. Keep it secret.",
+    "Give each crew small bottles of water, cabbage water, vinegar and iodine.",
+    "Print one powder guide per crew."
+   ],
+   "safety": [
+    "Wear safety glasses. Citric acid and iodine both irritate eyes.",
+    "Iodine stains skin and clothes. Use it in drops and wipe up spills.",
+    "Never taste a powder to identify it, even in a kitchen.",
+    "Use a clean stick and dropper for each powder and liquid."
+   ],
+   "explain": "Different substances react in different ways, so a set of tests can work like a fingerprint. Red cabbage contains a pigment that changes colour with acids and bases. Bicarbonate fizzes with acid, and iodine turns starch blue-black. No single test identifies all five powders, but together they do.",
+   "expect": "The answers are A baking powder, B salt, C citric acid, D cornflour, E bicarbonate of soda. The mix-up to watch for is A with E, because both fizz with vinegar. Water and iodine tell them apart.",
+   "tips": [
+    "Hand out one clue per crew if they get stuck: “Only one powder fizzes in plain water.”",
+    "Do not let the crews see your shopping. The packets give the game away."
+   ],
+   "extension": "Plan tests to prove that a mixture contains two of the powders.",
+   "home": "Make a kitchen indicator and test safe foods and drinks at home.",
+   "keywords": [
+    [
+     "Indicator",
+     "A substance that changes colour with acids and bases."
+    ],
+    [
+     "Acid",
+     "Turns red-cabbage water pink. Vinegar is one."
+    ],
+    [
+     "Base",
+     "Turns red-cabbage water blue or green. Bicarbonate is one."
+    ],
+    [
+     "Starch",
+     "A carbohydrate that turns iodine blue-black."
+    ],
+    [
+     "Contamination",
+     "When something unwanted gets into a sample."
+    ],
+    [
+     "Evidence",
+     "Results that support an answer."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "powder-guide.pdf",
+     "title": "Powder guide and answer cards",
+     "note": "One guide and one answer card per crew",
+     "teacher": false
+    },
+    {
+     "file": "practice-sheet.pdf",
+     "title": "Practice sheet",
+     "note": "Key word match and extra questions. Good for homework",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters and a word bank",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 crew poster",
+     "note": "Print on A3. One per crew, optional",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "folder": "L08",
+   "title": "Stop the Brown",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "Why does food go brown, and when is that a good thing?",
+   "blurb": "The café's fruit salad looks tired by noon. Crews test four ways to stop apples browning, then judge whether each brown food got there by enzyme, heat or sugar.",
+   "learn": [
+    "Students will explain that cut apples go brown because of an enzyme and oxygen.",
+    "Students will compare ways to stop the browning.",
+    "Students will tell enzyme browning apart from the browning made by heat."
+   ],
+   "hook": [
+    "Good brown, bad brown",
+    "Show a brown apple slice and a slice of golden toast side by side.",
+    "Ask students to stand on the left if it is the same kind of brown, and on the right if it is different.",
+    "Ask two people on each side to defend their choice.",
+    "Same colour. Is it the same chemistry?"
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Order in",
+     "Read out the ticket. Students write a prediction."
+    ],
+    [
+     "5–10",
+     "Hook",
+     "Good brown, bad brown."
+    ],
+    [
+     "10–15",
+     "Set up",
+     "Give out roles. Go through the method, knives and boiling water."
+    ],
+    [
+     "15–40",
+     "Test",
+     "10 minutes to cut, dip and start scoring, then 15 minutes of scoring while crews do the card sort."
+    ],
+    [
+     "40–50",
+     "Share and explain",
+     "Fill in the class table. Reveal the card answers with the science slides and the toast ladder."
+    ],
+    [
+     "50–55",
+     "Rescue reply",
+     "Crews write to Chef Mossy and get their stars."
+    ],
+    [
+     "55–60",
+     "Clean down and exit ticket",
+     "Apple and toast go in the food waste. Count the knives back in."
+    ]
+   ],
+   "equipment": [
+    [
+     "Apples that brown fast (Golden Delicious or Gala)",
+     "8",
+     "1 per crew, plus demo and spare"
+    ],
+    [
+     "Lemon juice",
+     "200 ml",
+     ""
+    ],
+    [
+     "Salt",
+     "50 g",
+     "1 level teaspoon in 200 ml of water per crew"
+    ],
+    [
+     "Kettle",
+     "1",
+     "Teacher pours"
+    ],
+    [
+     "Cups or beakers",
+     "18",
+     "3 per crew"
+    ],
+    [
+     "White plates or paper",
+     "6",
+     ""
+    ],
+    [
+     "Knives, chopping boards and tongs or forks",
+     "6 of each",
+     ""
+    ],
+    [
+     "Toaster and sliced white pan",
+     "1 of each",
+     "For the toast ladder"
+    ],
+    [
+     "Browning scale",
+     "6",
+     "Print in colour (extras)"
+    ],
+    [
+     "Brown foods cards",
+     "6 sets",
+     "Cut out before class (extras)"
+    ],
+    [
+     "Timers",
+     "6",
+     "Or use the board clock"
+    ]
+   ],
+   "before": [
+    "Cut one apple an hour before class so you have a brown slice to show.",
+    "Make a toast ladder: toast four slices for different times, from white to dark.",
+    "Print and cut the brown foods cards. Print the browning scale in colour.",
+    "Mix the salt water: 1 level teaspoon in 200 ml."
+   ],
+   "safety": [
+    "Cut on a board with the knife pointing away from you. Count the knives back in.",
+    "Only the teacher pours boiling water. Lift the slices out with tongs or a fork.",
+    "Allergies: toast contains gluten. Some people with a birch pollen allergy react to raw apple.",
+    "Keep the toaster away from water and paper. Nothing is tasted."
+   ],
+   "explain": "Cutting an apple opens its cells, so an enzyme meets oxygen from the air and makes a brown pigment. Lemon juice slows the enzyme and boiling water destroys it. Toast goes brown for another reason: heat makes protein and sugar react, which is called the Maillard reaction. Caramel is sugar broken down by heat.",
+   "expect": "Slice A goes clearly brown, often scoring 3 or more by 20 minutes. Lemon juice and boiling water stay near 0 or 1. Salt water sits in between. Some apple varieties hardly brown at all, so test yours beforehand.",
+   "tips": [
+    "Take the first score straight after dipping. It matters for a fair comparison.",
+    "The smell of toast at the start is a great hook on its own."
+   ],
+   "extension": "Work out the cheapest good way to treat 5 kg of sliced apples.",
+   "home": "Test ways to stop an apple, banana or potato going brown.",
+   "keywords": [
+    [
+     "Enzyme",
+     "A protein that speeds up one job in living things."
+    ],
+    [
+     "Oxygen",
+     "The gas in air that browning needs."
+    ],
+    [
+     "Oxidation",
+     "A reaction with oxygen."
+    ],
+    [
+     "Maillard reaction",
+     "Protein and sugar browning together with heat."
+    ],
+    [
+     "Caramelisation",
+     "Sugar breaking down and browning with heat."
+    ],
+    [
+     "Pigment",
+     "A substance that gives colour."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "brown-foods-cards.pdf",
+     "title": "Brown foods cards",
+     "note": "12 cut-out cards. One set per crew",
+     "teacher": false
+    },
+    {
+     "file": "browning-scale.pdf",
+     "title": "Browning scale",
+     "note": "One per crew. Print in colour",
+     "teacher": false
+    },
+    {
+     "file": "practice-sheet.pdf",
+     "title": "Practice sheet",
+     "note": "Key word match and extra questions. Good for homework",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters and a word bank",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 crew poster",
+     "note": "Print on A3. One per crew, optional",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "folder": "L09",
+   "title": "Ice Cream Emergency",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": false,
+   "big": "How can you freeze ice cream without a freezer?",
+   "blurb": "The café's freezer has died in a heatwave. Crews use ice and salt to get far below zero, then race to freeze a bag of ice cream by hand.",
+   "learn": [
+    "Students will explain that salt lowers the freezing point of water.",
+    "Students will measure how the amount of salt changes the temperature of ice.",
+    "Students will use the results to freeze a bag of ice cream mix."
+   ],
+   "hook": [
+    "Ice fishing",
+    "Float an ice cube in a glass of water and rest a piece of string on top.",
+    "Bet a volunteer they cannot lift the ice cube with the string. No knots and no fingers.",
+    "Sprinkle a little salt on the string. Wait one minute, then lift.",
+    "The salt melted some ice. So why did the string freeze on?"
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Order in",
+     "Read out the ticket. Students write a prediction."
+    ],
+    [
+     "5–10",
+     "Hook",
+     "Ice fishing."
+    ],
+    [
+     "10–15",
+     "Set up",
+     "Give out roles. Go through the method. Stress the cold-burn rule."
+    ],
+    [
+     "15–40",
+     "Test",
+     "12 minutes to find the coldest recipe and 13 minutes to freeze the mix."
+    ],
+    [
+     "40–50",
+     "Share and explain",
+     "Judge the bags. Fill in the class table and reveal the science."
+    ],
+    [
+     "50–55",
+     "Rescue reply",
+     "Crews write to Chef Mossy and get their stars. Give out the brief cards for the finale so crews can start planning."
+    ],
+    [
+     "55–60",
+     "Clean down and exit ticket",
+     "Pour salty ice down the sink with lots of water. Keep it off the grass. Bin the bags unopened."
+    ]
+   ],
+   "equipment": [
+    [
+     "Bags of ice",
+     "8 kg",
+     "About 1.2 kg per crew, plus spare"
+    ],
+    [
+     "Table salt",
+     "2 kg",
+     "The cheapest you can find"
+    ],
+    [
+     "Whole milk",
+     "1 litre",
+     "100 ml per crew"
+    ],
+    [
+     "Cream",
+     "500 ml",
+     "50 ml per crew"
+    ],
+    [
+     "Sugar and vanilla essence",
+     "150 g and 1 bottle",
+     ""
+    ],
+    [
+     "Zip-lock bags, small",
+     "15",
+     "Double-bag the mix"
+    ],
+    [
+     "Zip-lock bags, large (3 litre or more)",
+     "8",
+     "Thick freezer bags are best"
+    ],
+    [
+     "Thermometers that read below −20 °C",
+     "6 or more",
+     "Check the scale before class"
+    ],
+    [
+     "Cups or beakers, 250 ml",
+     "24",
+     "4 per crew"
+    ],
+    [
+     "Oven gloves, tea towels or thick gloves",
+     "12",
+     ""
+    ],
+    [
+     "Rolling pins, trays and scales",
+     "3 to 6 of each",
+     "For crushing and weighing"
+    ],
+    [
+     "String and a glass of water",
+     "1 of each",
+     "For the hook"
+    ]
+   ],
+   "before": [
+    "Collect the ice as late as you can. Keep it in a cool box.",
+    "Crush the ice in a tea towel with a rolling pin, or let the first crews to arrive do it.",
+    "Mix the milk, cream, sugar (1 tablespoon per crew) and vanilla in a jug.",
+    "Practise the string trick once."
+   ],
+   "safety": [
+    "Salty ice can reach −15 °C or lower. It can injure skin in seconds. Never hold it with bare hands. Use gloves or a thick towel.",
+    "Never put salt and ice on skin as a dare. It causes real burns.",
+    "Allergies: milk. Students with a milk allergy should not handle the mix.",
+    "Wipe up water and ice at once so nobody slips.",
+    "Nothing is tasted. The bags and bowls are not food-safe."
+   ],
+   "explain": "Salt lowers the freezing point of water, so ice melts even below 0 °C. Melting takes in heat from everything around it, so the salty ice gets much colder than plain ice. That is cold enough to freeze ice cream mix. Shaking keeps the ice crystals small, so it turns out smooth.",
+   "expect": "Plain ice sits at about 0 °C. Adding salt drops it quickly, often to between −10 and −18 °C. Finely crushed ice and good stirring get closest to the limit of about −21 °C. The bags usually reach soft-serve thickness in 8 to 10 minutes.",
+   "tips": [
+    "Put on a song that lasts 4 minutes and play it twice for the shake.",
+    "Do this lesson on a warm day if you can. It feels like magic."
+   ],
+   "extension": "Predict whether sugar would work as well as salt, then test it.",
+   "home": "Try the ice-fishing trick, or test salty and plain water in the freezer.",
+   "keywords": [
+    [
+     "Freezing point",
+     "The temperature at which a liquid turns solid."
+    ],
+    [
+     "Dissolve",
+     "To mix into a liquid until you cannot see it."
+    ],
+    [
+     "Melting",
+     "Changing from solid to liquid. It takes in heat."
+    ],
+    [
+     "Ice crystal",
+     "A tiny solid piece of frozen water."
+    ],
+    [
+     "Mixture",
+     "Two or more things together, not joined chemically."
+    ],
+    [
+     "Overrun",
+     "The air whipped into ice cream."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "practice-sheet.pdf",
+     "title": "Practice sheet",
+     "note": "Key word match and extra questions. Good for homework",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters and a word bank",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 crew poster",
+     "note": "Print on A3. One per crew, optional",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "folder": "L10",
+   "title": "Reopening Night",
+   "topic": "Technology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": true,
+   "big": "Can your crew invent a product good enough to save the café?",
+   "blurb": "The big finale. Each crew draws a customer brief, invents a new product using the science from the module and pitches it to the judges.",
+   "learn": [
+    "Students will use at least three science ideas from the module to design a product.",
+    "Students will write a clear ingredients list with the allergens shown.",
+    "Students will present and defend an idea in a short pitch."
+   ],
+   "hook": [
+    "Sixty-second pitch",
+    "The teacher pitches the worst product ever: hot sherbet soup in a paper cup.",
+    "Students call out every science mistake they can hear.",
+    "List the mistakes on the board. Good pitches avoid them.",
+    "What would make you believe a pitch?"
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Order in",
+     "Read out the last ticket. Crews open their brief cards."
+    ],
+    [
+     "5–10",
+     "Hook",
+     "Sixty-second pitch: hot sherbet soup."
+    ],
+    [
+     "10–35",
+     "Design and build",
+     "12 minutes to design and 13 minutes to build the pitch. Call the time every 5 minutes."
+    ],
+    [
+     "35–53",
+     "Reopening Night",
+     "Six pitches, three minutes each: two to present and one for a question. Judges fill in the score sheets."
+    ],
+    [
+     "53–60",
+     "Awards and exit ticket",
+     "Announce the winner, count the stars, hand out certificates and collect the reflection."
+    ]
+   ],
+   "equipment": [
+    [
+     "Customer brief cards",
+     "1 set",
+     "One card per crew (extras)"
+    ],
+    [
+     "Judge's score sheet",
+     "2 to 6",
+     "Extras"
+    ],
+    [
+     "Laptops",
+     "6",
+     "One per crew. Optional: posters work too"
+    ],
+    [
+     "A3 paper, markers and scissors",
+     "6 sets",
+     ""
+    ],
+    [
+     "Projector or board space",
+     "1",
+     ""
+    ],
+    [
+     "Notebooks from the module",
+     "24",
+     "For the science"
+    ],
+    [
+     "Certificates",
+     "24",
+     "Shared file"
+    ],
+    [
+     "Timer or bell",
+     "1",
+     "Two minutes per pitch"
+    ]
+   ],
+   "before": [
+    "Print the brief cards and score sheets. Fill in the names on the certificates.",
+    "Invite a guest judge: another teacher, the principal or the canteen staff.",
+    "Charge the laptops and set up one shared slide deck.",
+    "Arrange the tables like a café. A tablecloth and a menu go a long way."
+   ],
+   "safety": [
+    "No cooking or tasting today. Products are designs only.",
+    "Remind students that a missed allergen can harm a real person, so labels matter.",
+    "Keep leads out of walkways."
+   ],
+   "explain": "Food products work because of science. Fizz, rise, setting, mixing, foaming, browning and freezing can all be controlled if you know what causes them. Product developers use the same ideas you tested in this module, and they must list allergens so that everyone can eat safely.",
+   "expect": "Pitches range from fizzy ice cream floats to vegan meringue towers. The best ones explain why the product works, not just what is in it. Check for correct science, a complete allergen list and a link to the brief.",
+   "tips": [
+    "Give out the brief cards at the end of Lesson 9. Crews arrive with ideas.",
+    "Film nothing on phones. If you want a record, use a school device and check your school's photo policy."
+   ],
+   "extension": "Work out the cost of one portion and set a sensible price.",
+   "home": "Invent a product at home and write its label and pitch.",
+   "keywords": [
+    [
+     "Product development",
+     "Inventing and testing new products."
+    ],
+    [
+     "Brief",
+     "A short description of what a customer needs."
+    ],
+    [
+     "Prototype",
+     "An early version made to test an idea."
+    ],
+    [
+     "Allergen",
+     "A food that causes an allergic reaction in some people."
+    ],
+    [
+     "Pitch",
+     "A short talk to win people over."
+    ],
+    [
+     "Evidence",
+     "Results that support a claim."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "brief-cards.pdf",
+     "title": "Customer brief cards",
+     "note": "Six briefs. One per crew",
+     "teacher": false
+    },
+    {
+     "file": "judges-score-sheet.pdf",
+     "title": "Judge's score sheet",
+     "note": "Rubric for the pitches",
+     "teacher": false
+    },
+    {
+     "file": "allergen-guide.pdf",
+     "title": "Allergen guide",
+     "note": "The 14 allergens and where they hide. One per crew",
+     "teacher": false
+    },
+    {
+     "file": "practice-sheet.pdf",
+     "title": "Practice sheet",
+     "note": "Key word match and extra questions. Good for homework",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters and a word bank",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 crew poster",
+     "note": "Print on A3. One per crew, optional",
+     "teacher": false
+    }
+   ]
+  }
+ ]
+}

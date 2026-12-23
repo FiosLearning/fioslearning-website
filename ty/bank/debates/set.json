@@ -1,0 +1,726 @@
+{
+ "id": "debates",
+ "title": "Big Science Debates",
+ "kind": "one-off",
+ "icon": "🎙️",
+ "blurb": "Four debates where every student plays a part: designer babies, nuclear power, animal testing and Mars. Role cards, fact cards and surprise twists are all included.",
+ "big_idea": "Science can tell us what we can do. We have to decide what we should do.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Teacher guide",
+   "note": "Which lesson to pick, how they run and how to assess",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Kit for all 4 lessons, class of 24",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print and how many",
+   "teacher": true
+  },
+  {
+   "file": "portfolio.pdf",
+   "title": "Student portfolio",
+   "note": "Cover, tracker, best work pages and a final reflection",
+   "teacher": false
+  },
+  {
+   "file": "certificates.pdf",
+   "title": "Certificates",
+   "note": "4 awards to print",
+   "teacher": false
+  },
+  {
+   "file": "opinion-line-signs.pdf",
+   "title": "Opinion line signs",
+   "note": "Put 0 and 10 at each end of the room, and 5 in the middle",
+   "teacher": false
+  },
+  {
+   "file": "debate-rules-poster.pdf",
+   "title": "Debate rules poster",
+   "note": "Five rules and helpful sentence starters",
+   "teacher": false
+  },
+  {
+   "file": "score-sheet.pdf",
+   "title": "Judge's score sheet",
+   "note": "For the teacher or a student judge, one per debate",
+   "teacher": false
+  },
+  {
+   "file": "my-view-planner.pdf",
+   "title": "Write your view planner",
+   "note": "Turn the debate into a one-page opinion piece",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "folder": "L01",
+   "title": "Designer Babies?",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": true,
+   "big": "If we can rewrite human DNA, should we?",
+   "blurb": "An ethics committee has three cases on the table: cure a sick child, edit an embryo, or design a taller one. Where will your class draw the line?",
+   "learn": [
+    "Explain what gene editing is.",
+    "Compare editing body cells with editing embryos.",
+    "Weigh up benefits, risks and fairness."
+   ],
+   "hook": [
+    "The baby menu",
+    "Say: \"Welcome to the clinic of 2060. Here is the menu for your baby.\" Read slowly: \"No cystic fibrosis: yes or no? No asthma? Perfect eyesight? Taller? Better at maths? Always cheerful?\"",
+    "Students stand for yes and sit for no after each one.",
+    "Say: \"Look around. You all stopped at different places. Today you decide where the line is.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Starter",
+     "Read the statement aloud. Students write a number from 0 (totally disagree) to 10 (totally agree) and a reason. Then they stand on an imaginary line across the room at their number. Ask two or three people from different places to say why."
+    ],
+    [
+     "5–12",
+     "Hook: The baby menu",
+     "Say: \"Welcome to the clinic of 2060. Here is the menu for your baby.\" Read slowly: \"No cystic fibrosis: yes or no? No asthma? Perfect eyesight? Taller? Better at maths? Always cheerful?\" Students stand for yes and sit for no after each one. Say: \"Look around. You all stopped at different places. Today you decide where the line is.\""
+    ],
+    [
+     "12–15",
+     "Set up",
+     "Go through how to win, the set-up and the safety points. Hand out the kit."
+    ],
+    [
+     "15–23",
+     "Role teams: get ready",
+     "Read your role card together. You are now that person. Pick your best two points. Find a fact card to back up each one. Write your 30 second opening line. Number yourselves 1 to 4. Teacher: Remind them: they are acting. They do not need to agree with the role. Give shy students the first line to read out."
+    ],
+    [
+     "23–29",
+     "Ethics committees: opening statements",
+     "Move to your number: all the 1s together, all the 2s together, and so on. Each role has 30 seconds. Nobody interrupts. Write one good point from each person. Teacher: Six people × 30 seconds, plus time to move. Use a timer that everyone can see."
+    ],
+    [
+     "29–36",
+     "Crossfire",
+     "Ask your tough question. Answer with a fact, not just a feeling. Use the sentence starters if you get stuck. Teacher: Walk around with the score sheet. If one person takes over, hand out 3 paper tokens each: one token per turn."
+    ],
+    [
+     "36–39",
+     "Twist!",
+     "Stop! Breaking news. Your teacher reads out a twist card. Does it help your side or hurt it? Say why. Teacher: Read one twist, wait 60 seconds, then read a second one. Choose the ones that shake things up the most."
+    ],
+    [
+     "39–45",
+     "Make a deal",
+     "Now find an answer that most of you can live with. For each decision, choose: Yes, Yes with rules, or No. Write one rule or condition for each. Pick a speaker. Teacher: A split vote is fine, as long as they can explain both sides."
+    ],
+    [
+     "45–53",
+     "Share and explain",
+     "Stand on the line again. Who moved? What moved you? What did your group decide, and why? Whose view did you understand better by the end? Reveal the key idea on the slides."
+    ],
+    [
+     "53–60",
+     "Exit ticket and tidy up",
+     "Three exit questions, then the portfolio box on the worksheet. Tidy up and announce the winners."
+    ]
+   ],
+   "equipment": [
+    [
+     "Role cards",
+     "4 copies of each page",
+     "6 roles, so 24 pages"
+    ],
+    [
+     "Fact cards",
+     "6 sets",
+     "One per role team. Share them out in the mixed groups."
+    ],
+    [
+     "Twist cards",
+     "1 set",
+     "Teacher only"
+    ],
+    [
+     "Opinion line signs",
+     "1 set",
+     "In the shared folder. Put 0 and 10 at each end of the room."
+    ],
+    [
+     "Timer",
+     "1",
+     "On the board if you can"
+    ]
+   ],
+   "before": [
+    "Print 4 copies of the role cards, the fact cards and one set of twist cards.",
+    "Put up the 0 and 10 signs and clear a line across the room.",
+    "Check the news for changes. Science and laws move fast.",
+    "Plan the mixed groups: number each role team 1 to 4."
+   ],
+   "safety": [
+    "Some students may have a personal link to this topic. Let them know the topic beforehand and let anyone swap roles or act as timekeeper.",
+    "Attack ideas, never people. Stop the clock if it gets personal.",
+    "Remind everyone that role cards are a part to play, not the student's own view."
+   ],
+   "explain": "CRISPR lets scientists cut DNA at a chosen place and change a gene. Editing body cells can treat a patient and is already used for some blood diseases. Editing embryos would change every cell and pass to future generations, so the risks and the ethics are very different. Traits such as height or intelligence involve thousands of genes.",
+   "expect": "Opinions usually move towards the middle. Expect strong support for curing sick children and strong doubts about \"upgrades\". Listen for a line drawn between treating and improving.",
+   "tips": [
+    "Fewer than 24? Drop role F first, then role E. More roles than people? One student can hold two.",
+    "The best moment is when students stand on the line again. Leave time for it.",
+    "Never say which side you are on until the end, if at all.",
+    "Keep this group's deals. Compare them with the next class."
+   ],
+   "extension": "Write a law of no more than 30 words that says when gene editing is allowed.",
+   "home": "Interview two people about three gene editing cases and explain where you draw the line.",
+   "keywords": [
+    [
+     "Gene",
+     "A piece of DNA that carries an instruction."
+    ],
+    [
+     "CRISPR",
+     "A tool for cutting DNA at a chosen place."
+    ],
+    [
+     "Embryo",
+     "The first stage of a developing baby."
+    ],
+    [
+     "Ethics",
+     "Deciding what is right and wrong."
+    ],
+    [
+     "Consent",
+     "Agreeing to something when you understand it."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "role-cards.pdf",
+     "title": "Role cards",
+     "note": "Six roles, one page each. Print 4 copies.",
+     "teacher": false
+    },
+    {
+     "file": "fact-cards.pdf",
+     "title": "Fact cards",
+     "note": "One set per role team.",
+     "teacher": false
+    },
+    {
+     "file": "twist-cards.pdf",
+     "title": "Twist cards",
+     "note": "Breaking news for the middle of the debate. Keep them secret.",
+     "teacher": true
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "folder": "L02",
+   "title": "Nuclear Ireland?",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": true,
+   "big": "Should Ireland go nuclear to keep the lights on?",
+   "blurb": "The Government wants to build a reactor beside the town of Portglas (it is not real, but the arguments are). Will the town say yes?",
+   "learn": [
+    "Explain how a nuclear power station makes electricity.",
+    "Compare energy sources using data.",
+    "Weigh up cost, safety and climate."
+   ],
+   "hook": [
+    "The letter in the post",
+    "Read this out as if you just opened it: \"Dear resident of Portglas. We are pleased to tell you that your town has been chosen as the site for Ireland's first nuclear power station. It will bring 700 jobs. Building starts 2 km from the school.\"",
+    "Say nothing for 5 seconds. Then ask: \"First feeling? One word each.\"",
+    "Say: \"You have one town meeting to decide. Everyone gets a voice.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Starter",
+     "Read the statement aloud. Students write a number from 0 (totally disagree) to 10 (totally agree) and a reason. Then they stand on an imaginary line across the room at their number. Ask two or three people from different places to say why."
+    ],
+    [
+     "5–12",
+     "Hook: The letter in the post",
+     "Read this out as if you just opened it: \"Dear resident of Portglas. We are pleased to tell you that your town has been chosen as the site for Ireland's first nuclear power station. It will bring 700 jobs. Building starts 2 km from the school.\" Say nothing for 5 seconds. Then ask: \"First feeling? One word each.\" Say: \"You have one town meeting to decide. Everyone gets a voice.\""
+    ],
+    [
+     "12–15",
+     "Set up",
+     "Go through how to win, the set-up and the safety points. Hand out the kit."
+    ],
+    [
+     "15–23",
+     "Role teams: get ready",
+     "Read your role card together. You are now that person. Pick your best two points. Find a fact card to back up each one. Write your 30 second opening line. Number yourselves 1 to 4. Teacher: Remind them: they are acting. They do not need to agree with the role. Give shy students the first line to read out."
+    ],
+    [
+     "23–29",
+     "Town meetings: opening statements",
+     "Move to your number: all the 1s together, all the 2s together, and so on. Each role has 30 seconds. Nobody interrupts. Write one good point from each person. Teacher: Six people × 30 seconds, plus time to move. Use a timer that everyone can see."
+    ],
+    [
+     "29–36",
+     "Crossfire",
+     "Ask your tough question. Answer with a fact, not just a feeling. Use the sentence starters if you get stuck. Teacher: Walk around with the score sheet. If one person takes over, hand out 3 paper tokens each: one token per turn."
+    ],
+    [
+     "36–39",
+     "Twist!",
+     "Stop! Breaking news. Your teacher reads out a twist card. Does it help your side or hurt it? Say why. Teacher: Read one twist, wait 60 seconds, then read a second one. Choose the ones that shake things up the most."
+    ],
+    [
+     "39–45",
+     "Make a deal",
+     "Now find an answer that most of you can live with. For each decision, choose: Yes, Yes with rules, or No. Write one rule or condition for each. Pick a speaker. Teacher: A split vote is fine, as long as they can explain both sides."
+    ],
+    [
+     "45–53",
+     "Share and explain",
+     "Stand on the line again. Who moved? What moved you? What did your group decide, and why? Whose view did you understand better by the end? Reveal the key idea on the slides."
+    ],
+    [
+     "53–60",
+     "Exit ticket and tidy up",
+     "Three exit questions, then the portfolio box on the worksheet. Tidy up and announce the winners."
+    ]
+   ],
+   "equipment": [
+    [
+     "Role cards",
+     "4 copies of each page",
+     "6 roles, so 24 pages"
+    ],
+    [
+     "Fact cards",
+     "6 sets",
+     "One per role team. Share them out in the mixed groups."
+    ],
+    [
+     "Twist cards",
+     "1 set",
+     "Teacher only"
+    ],
+    [
+     "Opinion line signs",
+     "1 set",
+     "In the shared folder. Put 0 and 10 at each end of the room."
+    ],
+    [
+     "Timer",
+     "1",
+     "On the board if you can"
+    ]
+   ],
+   "before": [
+    "Print 4 copies of the role cards, the fact cards and one set of twist cards.",
+    "Put up the 0 and 10 signs and clear a line across the room.",
+    "Check the news for changes. Science and laws move fast.",
+    "Plan the mixed groups: number each role team 1 to 4."
+   ],
+   "safety": [
+    "Some students may have a personal link to this topic. Let them know the topic beforehand and let anyone swap roles or act as timekeeper.",
+    "Attack ideas, never people. Stop the clock if it gets personal.",
+    "Remind everyone that role cards are a part to play, not the student's own view."
+   ],
+   "explain": "Nuclear power stations split uranium atoms to make heat. The heat makes steam to spin a turbine. Lifetime carbon dioxide is about as low as wind, and deaths per unit of electricity are far lower than for fossil fuels. The problems are high cost, long building times, public trust and waste that must be kept safe for thousands of years.",
+   "expect": "The first vote is usually against, often for reasons of fear. After the facts, arguments shift to cost and time. Expect many groups to say \"lift the ban, but do not build yet\".",
+   "tips": [
+    "Fewer than 24? Drop role F first, then role E. More roles than people? One student can hold two.",
+    "The best moment is when students stand on the line again. Leave time for it.",
+    "Never say which side you are on until the end, if at all.",
+    "Keep this group's deals. Compare them with the next class."
+   ],
+   "extension": "Design an electricity mix for Ireland in 2040. The parts must add up to 100%. What happens on a still night?",
+   "home": "Ask two people if they would live near a reactor, sort facts from feelings and write your view.",
+   "keywords": [
+    [
+     "Fission",
+     "Splitting the centre of an atom to release energy."
+    ],
+    [
+     "Uranium",
+     "A metal used as nuclear fuel."
+    ],
+    [
+     "Renewable",
+     "A source that does not run out, such as wind."
+    ],
+    [
+     "Grid",
+     "The network of wires and stations that carries electricity."
+    ],
+    [
+     "Radioactive waste",
+     "Used fuel and materials that give out radiation."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "role-cards.pdf",
+     "title": "Role cards",
+     "note": "Six roles, one page each. Print 4 copies.",
+     "teacher": false
+    },
+    {
+     "file": "fact-cards.pdf",
+     "title": "Fact cards",
+     "note": "One set per role team.",
+     "teacher": false
+    },
+    {
+     "file": "twist-cards.pdf",
+     "title": "Twist cards",
+     "note": "Breaking news for the middle of the debate. Keep them secret.",
+     "teacher": true
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "folder": "L03",
+   "title": "Animal Testing on Trial",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": true,
+   "big": "Is it ever right to test on animals?",
+   "blurb": "Order in court. Four cases are on trial, from a cancer medicine to a lipstick. Every jury hears all six witnesses before it gives a verdict.",
+   "learn": [
+    "Explain why animals are used in research.",
+    "Describe the 3 Rs: replace, reduce, refine.",
+    "Judge different cases on their own merits."
+   ],
+   "hook": [
+    "Two photos",
+    "Say: \"Picture a mouse in a cage, about to be given a drug that will make it ill.\" Pause.",
+    "\"Now picture a six-year-old girl in a hospital bed. The drug from the mouse is the reason she is going home on Friday.\" Pause.",
+    "Ask: \"You can keep only one of these pictures. Which one?\" Then say: \"The court is now in session.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Starter",
+     "Read the statement aloud. Students write a number from 0 (totally disagree) to 10 (totally agree) and a reason. Then they stand on an imaginary line across the room at their number. Ask two or three people from different places to say why."
+    ],
+    [
+     "5–12",
+     "Hook: Two photos",
+     "Say: \"Picture a mouse in a cage, about to be given a drug that will make it ill.\" Pause. \"Now picture a six-year-old girl in a hospital bed. The drug from the mouse is the reason she is going home on Friday.\" Pause. Ask: \"You can keep only one of these pictures. Which one?\" Then say: \"The court is now in session.\""
+    ],
+    [
+     "12–15",
+     "Set up",
+     "Go through how to win, the set-up and the safety points. Hand out the kit."
+    ],
+    [
+     "15–23",
+     "Role teams: get ready",
+     "Read your role card together. You are now that person. Pick your best two points. Find a fact card to back up each one. Write your 30 second opening line. Number yourselves 1 to 4. Teacher: Remind them: they are acting. They do not need to agree with the role. Give shy students the first line to read out."
+    ],
+    [
+     "23–29",
+     "Juries: opening statements",
+     "Move to your number: all the 1s together, all the 2s together, and so on. Each role has 30 seconds. Nobody interrupts. Write one good point from each person. Teacher: Six people × 30 seconds, plus time to move. Use a timer that everyone can see."
+    ],
+    [
+     "29–36",
+     "Crossfire",
+     "Ask your tough question. Answer with a fact, not just a feeling. Use the sentence starters if you get stuck. Teacher: Walk around with the score sheet. If one person takes over, hand out 3 paper tokens each: one token per turn."
+    ],
+    [
+     "36–39",
+     "Twist!",
+     "Stop! Breaking news. Your teacher reads out a twist card. Does it help your side or hurt it? Say why. Teacher: Read one twist, wait 60 seconds, then read a second one. Choose the ones that shake things up the most."
+    ],
+    [
+     "39–45",
+     "Make a deal",
+     "Now find an answer that most of you can live with. For each decision, choose: Allow, Allow with rules, or Ban. Write one rule or condition for each. Pick a speaker. Teacher: A split vote is fine, as long as they can explain both sides."
+    ],
+    [
+     "45–53",
+     "Share and explain",
+     "Stand on the line again. Who moved? What moved you? What did your group decide, and why? Whose view did you understand better by the end? Reveal the key idea on the slides."
+    ],
+    [
+     "53–60",
+     "Exit ticket and tidy up",
+     "Three exit questions, then the portfolio box on the worksheet. Tidy up and announce the winners."
+    ]
+   ],
+   "equipment": [
+    [
+     "Role cards",
+     "4 copies of each page",
+     "6 roles, so 24 pages"
+    ],
+    [
+     "Fact cards",
+     "6 sets",
+     "One per role team. Share them out in the mixed groups."
+    ],
+    [
+     "Twist cards",
+     "1 set",
+     "Teacher only"
+    ],
+    [
+     "Opinion line signs",
+     "1 set",
+     "In the shared folder. Put 0 and 10 at each end of the room."
+    ],
+    [
+     "Timer",
+     "1",
+     "On the board if you can"
+    ]
+   ],
+   "before": [
+    "Print 4 copies of the role cards, the fact cards and one set of twist cards.",
+    "Put up the 0 and 10 signs and clear a line across the room.",
+    "Check the news for changes. Science and laws move fast.",
+    "Plan the mixed groups: number each role team 1 to 4."
+   ],
+   "safety": [
+    "Some students may have had a serious illness in the family, or feel strongly about animals. Tell the class the topic beforehand.",
+    "Do not show graphic images.",
+    "Attack ideas, never people. Let anyone swap roles or keep time."
+   ],
+   "explain": "Animals are used to study disease and to check safety because a whole living body is hard to copy. Results do not always match humans, and animals can suffer. EU law requires the 3 Rs: replace, reduce and refine. Cosmetics tests are banned in the EU, and human cells on chips are starting to replace some other tests.",
+   "expect": "Expect most juries to allow the cancer medicine with rules, to ban the lipstick and to split on the other two. Many students find that their view depends on the purpose.",
+   "tips": [
+    "Fewer than 24? Drop role F first, then role E. More roles than people? One student can hold two.",
+    "The best moment is when students stand on the line again. Leave time for it.",
+    "Never say which side you are on until the end, if at all.",
+    "Keep this group's deals. Compare them with the next class."
+   ],
+   "extension": "Write a closing speech of 60 words for the side you do NOT agree with.",
+   "home": "Check four products at home for animal testing labels and write your verdict.",
+   "keywords": [
+    [
+     "3 Rs",
+     "Replace, Reduce and Refine the use of animals."
+    ],
+    [
+     "Clinical trial",
+     "A careful test of a medicine in people."
+    ],
+    [
+     "Cosmetics",
+     "Make-up, shampoo and similar products."
+    ],
+    [
+     "Organ on a chip",
+     "A small device with human cells that acts like part of an organ."
+    ],
+    [
+     "Welfare",
+     "The health and well-being of an animal."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "role-cards.pdf",
+     "title": "Role cards",
+     "note": "Six roles, one page each. Print 4 copies.",
+     "teacher": false
+    },
+    {
+     "file": "fact-cards.pdf",
+     "title": "Fact cards",
+     "note": "One set per role team.",
+     "teacher": false
+    },
+    {
+     "file": "twist-cards.pdf",
+     "title": "Twist cards",
+     "note": "Breaking news for the middle of the debate. Keep them secret.",
+     "teacher": true
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "folder": "L04",
+   "title": "Mission to Mars or Mission to Earth?",
+   "topic": "Earth and space",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": true,
+   "big": "Should we spend billions to put people on Mars?",
+   "blurb": "The world has €100 billion to spend. Astronauts, nurses, robots and aliens (sort of) all want it. Your council must decide.",
+   "learn": [
+    "Describe the main dangers of a trip to Mars.",
+    "Compare human and robot missions.",
+    "Decide how to share out limited money."
+   ],
+   "hook": [
+    "One-way ticket",
+    "Say: \"I have one ticket to Mars. You leave next month. You will be the first person to stand there. Your name will be remembered for a thousand years.\" Pause. \"You are not coming back.\"",
+    "Ask those who would go to stand up. Ask two of them why.",
+    "Then ask the ones sitting: \"If it cost the same as ten new children's hospitals, would you let them go?\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Starter",
+     "Read the statement aloud. Students write a number from 0 (totally disagree) to 10 (totally agree) and a reason. Then they stand on an imaginary line across the room at their number. Ask two or three people from different places to say why."
+    ],
+    [
+     "5–12",
+     "Hook: One-way ticket",
+     "Say: \"I have one ticket to Mars. You leave next month. You will be the first person to stand there. Your name will be remembered for a thousand years.\" Pause. \"You are not coming back.\" Ask those who would go to stand up. Ask two of them why. Then ask the ones sitting: \"If it cost the same as ten new children's hospitals, would you let them go?\""
+    ],
+    [
+     "12–15",
+     "Set up",
+     "Go through how to win, the set-up and the safety points. Hand out the kit."
+    ],
+    [
+     "15–23",
+     "Role teams: get ready",
+     "Read your role card together. You are now that person. Pick your best two points. Find a fact card to back up each one. Write your 30 second opening line. Number yourselves 1 to 4. Teacher: Remind them: they are acting. They do not need to agree with the role. Give shy students the first line to read out."
+    ],
+    [
+     "23–29",
+     "World councils: opening statements",
+     "Move to your number: all the 1s together, all the 2s together, and so on. Each role has 30 seconds. Nobody interrupts. Write one good point from each person. Teacher: Six people × 30 seconds, plus time to move. Use a timer that everyone can see."
+    ],
+    [
+     "29–36",
+     "Crossfire",
+     "Ask your tough question. Answer with a fact, not just a feeling. Use the sentence starters if you get stuck. Teacher: Walk around with the score sheet. If one person takes over, hand out 3 paper tokens each: one token per turn."
+    ],
+    [
+     "36–39",
+     "Twist!",
+     "Stop! Breaking news. Your teacher reads out a twist card. Does it help your side or hurt it? Say why. Teacher: Read one twist, wait 60 seconds, then read a second one. Choose the ones that shake things up the most."
+    ],
+    [
+     "39–45",
+     "Make a deal",
+     "Now find an answer that most of you can live with. For each decision, choose: Billions of euro (total 100). Write one rule or condition for each. Pick a speaker. Teacher: A split vote is fine, as long as they can explain both sides."
+    ],
+    [
+     "45–53",
+     "Share and explain",
+     "Stand on the line again. Who moved? What moved you? What did your group decide, and why? Whose view did you understand better by the end? Reveal the key idea on the slides."
+    ],
+    [
+     "53–60",
+     "Exit ticket and tidy up",
+     "Three exit questions, then the portfolio box on the worksheet. Tidy up and announce the winners."
+    ]
+   ],
+   "equipment": [
+    [
+     "Role cards",
+     "4 copies of each page",
+     "6 roles, so 24 pages"
+    ],
+    [
+     "Fact cards",
+     "6 sets",
+     "One per role team. Share them out in the mixed groups."
+    ],
+    [
+     "Twist cards",
+     "1 set",
+     "Teacher only"
+    ],
+    [
+     "Opinion line signs",
+     "1 set",
+     "In the shared folder. Put 0 and 10 at each end of the room."
+    ],
+    [
+     "Timer",
+     "1",
+     "On the board if you can"
+    ]
+   ],
+   "before": [
+    "Print 4 copies of the role cards, the fact cards and one set of twist cards.",
+    "Put up the 0 and 10 signs and clear a line across the room.",
+    "Check the news for changes. Science and laws move fast.",
+    "Plan the mixed groups: number each role team 1 to 4."
+   ],
+   "safety": [
+    "Some students may have a personal link to this topic. Let them know the topic beforehand and let anyone swap roles or act as timekeeper.",
+    "Attack ideas, never people. Stop the clock if it gets personal.",
+    "Remind everyone that role cards are a part to play, not the student's own view."
+   ],
+   "explain": "Mars is months away. A crew would face radiation, thin carbon dioxide air, cold, low gravity and long delays in talking to Earth. Robots are cheaper and risk no lives, but humans can explore faster. Money is limited, so every choice has a cost: whatever you give up to pay for it.",
+   "expect": "Many students would love to go but would not pay for it. Typical deals put the most into Earth and hospitals, some into robots and a little into people on Mars.",
+   "tips": [
+    "Fewer than 24? Drop role F first, then role E. More roles than people? One student can hold two.",
+    "The best moment is when students stand on the line again. Leave time for it.",
+    "Never say which side you are on until the end, if at all.",
+    "Keep this group's deals. Compare them with the next class."
+   ],
+   "extension": "You can bring only five people to start a town on Mars. Which jobs do they have, and why?",
+   "home": "Split €100 billion between Mars and Earth, then make a deal with someone at home.",
+   "keywords": [
+    [
+     "Rover",
+     "A robot vehicle that explores a planet."
+    ],
+    [
+     "Radiation",
+     "Energy that can damage cells in the body."
+    ],
+    [
+     "Launch window",
+     "A time when the planets line up well for a trip."
+    ],
+    [
+     "Trade-off",
+     "Giving up one thing to get another."
+    ],
+    [
+     "Microbe",
+     "A living thing too small to see."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "role-cards.pdf",
+     "title": "Role cards",
+     "note": "Six roles, one page each. Print 4 copies.",
+     "teacher": false
+    },
+    {
+     "file": "fact-cards.pdf",
+     "title": "Fact cards",
+     "note": "One set per role team.",
+     "teacher": false
+    },
+    {
+     "file": "twist-cards.pdf",
+     "title": "Twist cards",
+     "note": "Breaking news for the middle of the debate. Keep them secret.",
+     "teacher": true
+    }
+   ]
+  }
+ ]
+}
