@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>For teachers · FIOS Learning</title>
+<meta name="description" content="Free science teaching resources for Irish schools: lesson plans, slides, worksheets, tests and schemes of work.">
+<link rel="icon" href="../brand/fios-mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../brand/hub.css">
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="back" href="../"><span aria-hidden="true">←</span> Home</a>
+  <a class="brand" href="../" aria-label="FIOS Learning home"><svg viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" style="flex:none"><rect width="64" height="64" rx="15" fill="#16324F" stroke="rgba(255,255,255,.25)" stroke-width="2"/><path d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/><path d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/><path d="M15 33.5h26" stroke="#4FC3C3" stroke-width="5.5" stroke-linecap="round"/><circle cx="48" cy="33.5" r="3.8" fill="#FFD166"/></svg>fios <span>learning</span></a>
+  <span class="pill">Teacher</span>
+</div></header>
+<main id="main">
+<div class="lead"><h1>For teachers</h1><p>Free to print, project and use in class. No sign-up.</p></div>
+
+<h2 class="sh">My classes <small>saved on this device</small></h2>
+<div class="list" id="pins"></div>
+
+<h2 class="sh">Pick your course</h2>
+<div class="grid">
+  <a class="card course" style="--c:var(--jc)" href="../junior/?for=teacher"><b>Junior Cycle Science</b><span>37 chapters or 12 themed units: worksheets, practicals, lesson cards with slides and plans, year planner, CBA support</span></a>
+  <a class="card course" style="--c:var(--ty)" href="../ty/"><b>TY Science</b><span>10 ten-week modules: slides, lesson plan, worksheet and activity for every lesson, plus teacher guides</span></a>
+  <a class="card course" style="--c:var(--ph)" href="../physics/#teach"><b>Leaving Cert Physics</b><span>31 chapters: pick a chapter to see its slides, lesson plans, worksheets, tests and experiments together</span></a>
+  <a class="card course" style="--c:var(--ag)" href="../ag/#res"><b>Leaving Cert Ag Science</b><span>32 chapters: scheme of work, exam questions with marking schemes, practicals, SPAs and the IIS</span></a>
+</div>
+
+<form id="tf" action="../find/" role="search">
+  <label class="lb" for="tq">Or search all resources</label>
+  <div class="card search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#56635A" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+  <input id="tq" name="q" type="search" placeholder="Try: Ohm's law worksheet" autocomplete="off"><button type="submit">Search</button></div>
+</form>
+
+<h2 class="sh">For your classroom</h2>
+<div class="grid2 w4">
+  <div class="card tile"><b>Share with class</b><span>Open any chapter, then Teacher tools: a QR code and link that open in the student view</span></div>
+  <div class="card tile"><b>Projector mode</b><span>Teacher tools on any page: bigger text, no menus. Press Esc to leave</span></div>
+  <a class="card tile" href="../this-day/"><b>This Day in Science</b><span>A ready-made starter for every school day</span></a>
+  <a class="card tile" href="../find/"><b>Resource Finder</b><span>Every printable, filtered by course, type and chapter</span></a>
+</div>
+
+<div class="note"><b>No XP, levels or games anywhere on the teacher side, including inside each course.</b><span>Students see their own version, without marking schemes, answer keys or lesson plans.</span><button type="button" id="sw">Switch to the student page</button></div>
+</main>
+<footer class="foot"><div class="w">FIOS Learning: free science resources for Irish schools, with no sign-up and no ads. Your choices on this page are saved on this device only.</div></footer>
+<script>
+(function(){
+/* opening this page sets the teacher view only if no view has been chosen yet; the switch button below changes it */
+try{if(!localStorage.getItem("fios-mode")){localStorage.setItem("fios-mode",JSON.stringify("teacher"));document.documentElement.classList.add("fios-teacher")}}catch(e){}
+function get(){try{return JSON.parse(localStorage.getItem("fios-pins"))||[]}catch(e){return []}}
+function put(p){try{localStorage.setItem("fios-pins",JSON.stringify(p))}catch(e){}}
+var C={"Junior Cycle Science":"var(--jc)","JC Science by Theme":"var(--jt)","TY Science":"var(--ty)","Leaving Cert Physics":"var(--ph)","Leaving Cert Ag Science":"var(--ag)"};
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function draw(){var p=get(),b=document.getElementById("pins");
+  if(!p.length){b.innerHTML='<div class="empty">Nothing pinned yet. Open a chapter, unit or module you are teaching, then choose <b>Teacher tools</b> and <b>Pin to My classes</b>. It will appear here next time.</div>';return}
+  b.innerHTML=p.map(function(x,i){return '<div class="card row" style="--c:'+(C[x.c]||"var(--line)")+'"><a class="t" href="'+esc(x.u)+'" style="text-decoration:none;color:inherit"><b>'+esc(x.t)+'</b><span>'+esc(x.c||"")+'</span></a><button type="button" data-i="'+i+'" aria-label="Unpin '+esc(x.t)+'">✕</button></div>'}).join("");
+  [].forEach.call(b.querySelectorAll("button[data-i]"),function(k){k.onclick=function(){var q=get();q.splice(+k.dataset.i,1);put(q);draw()}})}
+draw();
+document.getElementById("sw").onclick=function(){try{localStorage.setItem("fios-mode",JSON.stringify("student"))}catch(e){}location.href="../learn/"};
+})();
+</script>
+<script src="../site.js" defer></script>
+</body>
+</html>

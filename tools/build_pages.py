@@ -39,6 +39,10 @@ def defs_for(code, n):
     """key words with definitions from the shared search index (type 3 rows)"""
     return [(r[2], r[3]) for r in SEARCH["r"] if r[0] == code and r[1] == 3 and len(r) > 4 and r[4] == n and r[3]]
 
+def simple_for(sub, n):
+    """simple English meanings (field p in the subject's defs.json), keyed by key word"""
+    return {d["t"]: d["p"] for d in json.load(open(os.path.join(ROOT, sub, "defs.json"))) if d["c"] == n and d.get("p")}
+
 LOGO = ('<svg viewBox="0 0 64 64" width="34" height="34" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#16324F"/>'
         '<path d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/>'
         '<path d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/>'
@@ -109,9 +113,15 @@ def section(title, inner, sid=None):
 def actions(items):
     return '<div class="acts">' + "".join('<a class="act%s" href="%s">%s</a>' % (" pri" if i == 0 else "", E(u), E(t)) for i, (t, u) in enumerate(items)) + "</div>"
 
-def kw_html(pairs):
+def kw_html(pairs, simple=None):
+    """simple: optional {key word: simple English meaning}, shown under the definition"""
     if not pairs: return ""
-    return section("Key words (%d)" % len(pairs), '<dl class="kw">' + "".join("<div><dt>%s</dt><dd>%s</dd></div>" % (E(t), E(d)) for t, d in pairs) + "</dl>", "key-words")
+    simple = simple or {}
+    lab = "<b>Scientific definition:</b> " if simple else ""
+    def one(t, d):
+        se = '<dd class="se"><b>Simple English:</b> %s</dd>' % E(simple[t]) if t in simple else ""
+        return "<div><dt>%s</dt><dd>%s%s</dd>%s</div>" % (E(t), lab, E(d), se)
+    return section("Key words (%d)" % len(pairs), '<dl class="kw">' + "".join(one(t, d) for t, d in pairs) + "</dl>", "key-words")
 
 def res_table(groups, up_subject):
     """one tidy list; the type is shown as a label unless the title already says it"""
@@ -133,7 +143,7 @@ LC = {
     "ag": dict(code="a", name="LC Ag Science", long="Leaving Cert Agricultural Science", accent="#4f7d1f",
                order=["Student Notes", "Revision Notes", "Key Words", "Diagrams", "Worksheets", "Practical Activities",
                       "Case Studies", "Multiple Choice Questions", "Examination Questions", "Marking Schemes", "Exam Preparation",
-                      "Exam preparation", "Flashcards"]),
+                      "Exam preparation", "Flashcards", "Teaching PowerPoints"]),
 }
 WORDS = {"Revision Notes": "revision notes", "Student Notes": "notes", "Student Worksheets": "worksheets", "Worksheets": "worksheets",
          "Chapter Tests": "a chapter test", "Examination Questions": "exam questions", "Marking Schemes": "marking schemes",
@@ -184,7 +194,7 @@ def lc(sub):
             spec = re.split(r"\s*Facts checked", c["spec"])[0].strip()
             if spec: body += '<p class="spec"><b>Specification links:</b> %s</p>' % E(spec)
         body += section("Resources for this chapter", res_table(groups, sub), "resources")
-        body += kw_html(kws)
+        body += kw_html(kws, simple_for("ag", n) if sub == "ag" else {})
         nav = []
         prev_c = next((x for x in man["chapters"] if int(x["n"]) == n - 1), None)
         next_c = next((x for x in man["chapters"] if int(x["n"]) == n + 1), None)

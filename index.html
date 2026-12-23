@@ -112,27 +112,34 @@ a{color:inherit}button{font:inherit;color:inherit}
 <header class="wrap hero">
   <div class="kicker"><a class="logo" href="./" aria-label="FIOS Learning home"><svg viewBox="0 0 64 64" width="46" height="46" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#16324F"/><path d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/><path d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/><path d="M15 33.5h26" stroke="#4FC3C3" stroke-width="5.5" stroke-linecap="round"/><circle cx="48" cy="33.5" r="3.8" fill="#FFD166"/></svg><span class="wm"><b>fios</b> learning</span></a><span class="tagl">Grow what you know</span></div>
   <div class="hero-main">
-  <h1>What are you revising today?<span>Search every FIOS subject, or pick one below.</span></h1>
-  <div class="stats" id="stats"><div><b>100</b>chapters</div><div><b>2,258</b>resources</div><div><b>1,982</b>key words</div><div><b>113</b>lesson cards</div><div><b>5</b>subjects</div></div>
-  <div class="tops">
-    <div class="count" id="count" aria-live="polite"><b id="days">–</b><span><strong>days to the Leaving Cert</strong><small id="cnote">Written exams expected to start Wed 9 June 2027 (date not yet confirmed by the SEC)</small></span></div>
-    <a class="cont" id="cont" hidden href="#"><span class="e" id="cemo"></span><span><small>Pick up where you left off</small><strong id="ctext">Continue</strong></span><span aria-hidden="true">→</span></a>
+  <h1>Free science resources for Irish schools<span>Tell us who you are and we&#8217;ll show you what you need.</span></h1>
+  <div class="stats" id="stats"><div><b>100</b>chapters</div><div><b>2,258</b>resources</div><div><b>1,982</b>key words</div><div><b>113</b>lesson cards</div><div><b>4</b>courses</div></div>
+  <div class="who" id="who">
+    <a class="pick" href="teach/" data-m="teacher"><span class="pe" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0B1A2B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M7 9h6M7 12h4"/></svg></span><span class="pt"><strong>I&#8217;m a teacher</strong><small>Lesson plans, slides, worksheets, tests and schemes of work. No games or points.</small></span><span class="pa" aria-hidden="true">→</span></a>
+    <a class="pick st" href="learn/" data-m="student"><span class="pe" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0B1A2B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg></span><span class="pt"><strong>I&#8217;m a student</strong><small>Revise chapter by chapter with notes, quizzes, flashcards and games.</small></span><span class="pa" aria-hidden="true">→</span></a>
   </div>
+  <a class="par" href="parents/"><span><b>I&#8217;m a parent.</b> How can I help at home?</span><span class="pa" aria-hidden="true">→</span></a>
+  <p class="whon" id="whon">You can switch any time. We&#8217;ll remember your choice on this device.</p>
   </div>
   <aside class="hero-td" id="tdis-hero" aria-label="This Day in Science"><div id="tdis" data-root="" data-mode="compact" hidden></div></aside>
 </header>
 <style>
-.tops{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
-.count,.cont{display:flex;align-items:center;gap:14px;padding:12px 18px;border-radius:18px;background:var(--glass);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line)}
-.count b{font-family:'Sora',sans-serif;font-size:clamp(30px,4vw,40px);color:var(--gold);line-height:1;font-variant-numeric:tabular-nums}
-.count span,.cont span{display:flex;flex-direction:column}
-.count small,.cont small{color:var(--muted);font-size:.85rem;max-width:34ch}
-.cont{text-decoration:none;min-height:64px;transition:background .2s}
-.cont:hover{background:rgba(255,255,255,.14)}
-.cont[hidden]{display:none}
-.cont .e{font-size:1.8rem}
-.cont strong{font-size:1.08rem}
-.cont>span:last-child{font-size:1.3rem;color:var(--gold)}
+.who{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:24px;max-width:820px}
+@media(max-width:640px){.who{grid-template-columns:minmax(0,1fr)}}
+.pick{display:flex;align-items:center;gap:14px;padding:18px;border-radius:22px;background:var(--glass);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:2px solid var(--line);color:var(--ink);text-decoration:none;transition:border-color .2s,background .2s}
+.pick:hover,.pick:focus-visible{border-color:var(--gold);background:rgba(255,255,255,.12)}
+.pick .pe{flex:none;width:48px;height:48px;border-radius:14px;background:var(--gold);display:grid;place-items:center}
+.pick.st .pe{background:#8CC152}
+.pick .pt{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
+.pick strong{font-family:'Sora',sans-serif;font-size:1.35rem;font-weight:800}
+.pick small{color:var(--muted);font-size:.95rem;line-height:1.4}
+.pick .pa{font-size:1.4rem;color:var(--gold)}
+.pick.mine{border-color:var(--gold)}
+.pick.mine strong::after{content:"Your page";display:inline-block;white-space:nowrap;margin-left:10px;vertical-align:middle;font:700 .75rem 'Source Sans 3',sans-serif;padding:3px 10px;border-radius:999px;background:var(--gold);color:#1b2a1a}
+.par{display:flex;align-items:center;gap:10px;max-width:820px;min-height:54px;margin-top:12px;padding:8px 20px;border-radius:16px;background:var(--glass);border:1px solid rgba(255,255,255,.3);color:var(--ink);text-decoration:none}
+.par:hover,.par:focus-visible{border-color:var(--gold)}
+.par span:first-child{flex:1}.par .pa{font-size:1.3rem;color:var(--gold)}
+.whon{margin:12px 0 0;color:var(--muted);font-size:.95rem}
 </style>
 
 <style>
@@ -195,39 +202,8 @@ a{color:inherit}button{font:inherit;color:inherit}
 
 <script src="this-day/tdis.js" defer></script>
 
-<style>
-/* Two clear routes: students pick a subject below; teachers go straight to classroom resources (added Dec 2026) */
-.rts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:14px;margin-top:22px}
-@media(max-width:860px){.rts{grid-template-columns:minmax(0,1fr)}}
-.rt{background:var(--glass);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:18px;padding:14px 16px}
-.rt h2{font-size:1.05rem;margin:0 0 4px;display:flex;align-items:center;gap:8px}
-.rt p{margin:0 0 10px;color:var(--muted);font-size:.95rem}
-.rt .rt-go{display:flex;flex-wrap:wrap;gap:8px}
-.rt a{display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:8px 14px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.08);color:var(--ink);text-decoration:none;font-weight:700;font-size:.95rem}
-.rt a:hover,.rt a:focus-visible{background:rgba(255,255,255,.16)}
-.rt a.rt-main{background:var(--gold);color:#1b2a1a;border-color:var(--gold)}
-.rt .rt-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:8px}
-.rt .rt-row b{font-size:.85rem;color:var(--muted);min-width:96px}
-.rt .rt-row a{min-height:38px;padding:6px 12px;font-size:.9rem}
-@media(max-width:480px){.rt .rt-row b{width:100%}}
-</style>
-<section class="wrap" aria-label="Choose your route">
-  <div class="rts">
-    <div class="rt">
-      <h2><span aria-hidden="true">🎒</span> Students</h2>
-      <p>Revising? Search above, or pick your subject below and choose a chapter.</p>
-      <div class="rt-go"><a href="#subjects">Choose a subject ↓</a></div>
-    </div>
-    <div class="rt">
-      <h2><span aria-hidden="true">🧑‍🏫</span> Teachers: classroom resources</h2>
-      <p>Go straight to experiments, worksheets, tests, PowerPoints and more, with no student features in the way.</p>
-      <div class="rt-go"><a class="rt-main" href="find/">🔎 Resource Finder</a><a href="ty/">📊 TY lessons &amp; PowerPoints</a><a href="jc-themes/">🗂️ JC Science by Theme</a></div>
-      <div class="rt-row"><b>🧪 Experiments</b><a href="jc/#res-exp">JC Science</a><a href="physics/#res-exp">LC Physics</a><a href="ag/#res-exp">LC Ag Science</a></div>
-      <div class="rt-row"><b>📝 Worksheets</b><a href="jc/#res-ws">JC Science</a><a href="physics/#res-ws">LC Physics</a><a href="ag/#res-ws">LC Ag Science</a></div>
-      <div class="rt-row"><b>✅ Tests</b><a href="jc/#res-quiz">JC Science</a><a href="physics/#res-tests">LC Physics</a><a href="ag/#res-tests">LC Ag Science</a></div>
-    </div>
-  </div>
-</section>
+
+
 
 <style>
 .doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.8vw,22px);padding-top:clamp(28px,4vw,48px)}
@@ -249,8 +225,6 @@ a{color:inherit}button{font:inherit;color:inherit}
 .jc{background:#17304f}.jc .go{background:#ffd166;color:#173a24}
 .ty{background:#173a24}.ty .go{background:#ffd166;color:#173a24}
 .door.ty:hover{transform:translateY(-6px) rotate(.4deg)}
-.jt{background:#1d3557;grid-column:1/-1;min-height:clamp(280px,38vh,380px)}.jt .go{background:#ffd166;color:#173a24}
-.door.jt:hover{transform:translateY(-6px)}
 </style>
 <main class="wrap doors" id="subjects">
   <a class="door ag" href="ag/" aria-label="Open Agricultural Science resources">
@@ -312,7 +286,7 @@ a{color:inherit}button{font:inherit;color:inherit}
       <span class="go">Open Physics <span aria-hidden="true">→</span></span>
     </div>
   </a>
-  <a class="door jc" href="jc/" aria-label="Open Junior Cycle Science resources">
+  <a class="door jc" href="junior/" aria-label="Open Junior Cycle Science: by chapter or by theme">
     <svg class="scene" viewBox="0 0 600 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
       <defs>
         <radialGradient id="jv" cx=".3" cy=".2" r="1.1"><stop offset="0" stop-color="#2a6f6f"/><stop offset=".55" stop-color="#1b4a6b"/><stop offset="1" stop-color="#17304f"/></radialGradient>
@@ -333,8 +307,8 @@ a{color:inherit}button{font:inherit;color:inherit}
     <div class="txt">
       <h2>Junior Cycle Science</h2>
       <p>Biology, chemistry, physics and Earth and space, with Bronze, Silver and Gold worksheets, practicals and puzzles.</p>
-      <ul><li>Junior Cycle</li><li>37 chapters</li><li>Practicals</li><li>Quizzes and flashcards</li></ul>
-      <span class="go">Open Junior Cycle Science <span aria-hidden="true">→</span></span>
+      <ul><li>Junior Cycle</li><li>37 chapters</li><li>12 themed units</li><li>Practicals</li><li>Lesson cards and slides</li></ul>
+      <span class="go">By chapter or by theme <span aria-hidden="true">→</span></span>
     </div>
   </a>
   <a class="door ty" href="ty/" aria-label="Open Transition Year Science modules">
@@ -359,26 +333,6 @@ a{color:inherit}button{font:inherit;color:inherit}
       <p>Ten-week mini modules for Transition Year: CSI, brain games, space, escape rooms, extreme weather and more.</p>
       <ul><li>Transition Year</li><li>10 modules</li><li>1-hour lessons</li><li>Slides and lesson plans</li></ul>
       <span class="go">Open TY Science <span aria-hidden="true">→</span></span>
-    </div>
-  </a>
-  <a class="door jt" href="jc-themes/" aria-label="Open Junior Cycle Science by Theme, the teacher planning site">
-    <svg class="scene" viewBox="0 0 1200 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-      <defs>
-        <radialGradient id="jtv" cx=".75" cy=".3" r="1.1"><stop offset="0" stop-color="#2b4f7f"/><stop offset=".6" stop-color="#1d3557"/><stop offset="1" stop-color="#122239"/></radialGradient>
-        <pattern id="jtgrid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".06"/></pattern>
-      </defs>
-      <rect width="1200" height="400" fill="url(#jtv)"/><rect width="1200" height="400" fill="url(#jtgrid)"/>
-      <g transform="translate(930 190)">
-        <circle r="120" fill="none" stroke="#ffffff" stroke-opacity=".25" stroke-width="2" stroke-dasharray="4 8"/>
-        <g stroke="#fff" stroke-width="2"><circle cx="0" cy="-120" r="17" fill="#2b3f8c"/><circle cx="60" cy="-104" r="17" fill="#9c4a1a"/><circle cx="104" cy="-60" r="17" fill="#2e6b30"/><circle cx="120" cy="0" r="17" fill="#1d3557"/><circle cx="104" cy="60" r="17" fill="#8a5a00"/><circle cx="60" cy="104" r="17" fill="#7a2e3a"/><circle cx="0" cy="120" r="17" fill="#9b2f4b"/><circle cx="-60" cy="104" r="17" fill="#1f6f5c"/><circle cx="-104" cy="60" r="17" fill="#4a3c8c"/><circle cx="-120" cy="0" r="17" fill="#0f5e8a"/><circle cx="-104" cy="-60" r="17" fill="#6b3f7a"/><circle cx="-60" cy="-104" r="17" fill="#3d6b1f"/></g>
-        <circle r="52" fill="#ffd166"/>
-      </g>
-    </svg>
-    <div class="txt">
-      <h2>Junior Cycle Science by Theme</h2>
-      <p>For teachers: a three-year programme in twelve themed units, with 113 lesson cards, practicals, equipment lists and slides.</p>
-      <ul><li>Teachers</li><li>12 units</li><li>113 lesson cards</li><li>46 outcomes mapped</li><li>Slides</li></ul>
-      <span class="go">Open JC Science by Theme <span aria-hidden="true">→</span></span>
     </div>
   </a>
 </main>
@@ -449,7 +403,7 @@ a{color:inherit}button{font:inherit;color:inherit}
       <h3><span aria-hidden="true">🎓</span> Who it’s for</h3>
       <ul>
         <li><b>Students</b> in 5th and 6th year taking Agricultural Science or Physics for the Leaving Cert, Junior Cycle students studying Science, and Transition Year students.</li>
-        <li><b>Teachers</b> who want ready-to-print notes, worksheets and posters for class, complete TY Science modules with PowerPoints and lesson plans, and a three-year Junior Cycle Science programme by theme with 113 lesson cards.</li>
+        <li><b>Teachers</b> who want ready-to-print notes, worksheets and posters for class, complete TY Science modules with PowerPoints and lesson plans, and a three-year Junior Cycle Science programme by theme with 112 lesson cards.</li>
         <li><b>Parents</b> who want to see what their child is studying and help them revise.</li>
       </ul>
     </div>
@@ -559,24 +513,12 @@ function wotd(){
   }
 }
 
-/* countdown: change EXAM when the SEC publishes the 2027 timetable */
-const EXAM=[2027,5,9];
+/* teacher or student: highlight the visitor's own page and remember a new choice */
 (function(){
-  const t=new Date(),today=new Date(t.getFullYear(),t.getMonth(),t.getDate()),ex=new Date(EXAM[0],EXAM[1],EXAM[2]);
-  const d=Math.round((ex-today)/864e5);
-  if(d>0)$('days').textContent=d.toLocaleString();
-  else{$('days').textContent='🍀';$('count').querySelector('strong').textContent=d===0?'Exams start today. Good luck!':'Exams are under way. Good luck!'}
+  let m='';try{m=JSON.parse(localStorage.getItem('fios-mode'))||''}catch(e){}
+  document.querySelectorAll('.pick').forEach(a=>{if(a.dataset.m===m)a.classList.add('mine');a.addEventListener('click',()=>{try{localStorage.setItem('fios-mode',JSON.stringify(a.dataset.m))}catch(e){}})});
+  if(m)$('whon').textContent='Welcome back. Your page is marked. You can switch any time.';
 })();
-
-/* remember the last subject opened */
-const LAST={a:['🌾','Continue with Ag Science'],p:['⚛️','Continue with Physics'],j:['🔬','Continue with Junior Cycle Science']};
-function remember(s){try{localStorage.setItem('hub-last',s)}catch(e){}}
-document.querySelector('.door.ag').addEventListener('click',()=>remember('a'));
-document.querySelector('.door.ph').addEventListener('click',()=>remember('p'));
-document.querySelector('.door.jc').addEventListener('click',()=>remember('j'));
-res.addEventListener('click',e=>{const a=e.target.closest('a[data-s]');if(a)remember(a.dataset.s)});
-document.addEventListener('click',e=>{const a=e.target.closest('.word a');if(a)remember(['a','p','j'].find(x=>a.closest('.word').classList.contains(x)))});
-try{const s=localStorage.getItem('hub-last');if(LAST[s]){const c=$('cont');c.href=URL[s];$('cemo').textContent=LAST[s][0];$('ctext').textContent=LAST[s][1];c.hidden=false;c.addEventListener('click',()=>remember(s))}}catch(e){}
 
 /* visitor counter: set GC to your GoatCounter code (the "fios" in fios.goatcounter.com).
    Works on the public site only; claude.ai pages block outside services, so it stays hidden there. */
@@ -618,7 +560,7 @@ Promise.all([fetch('search.json').then(r=>r.json()),fetch('search-j.json').then(
   d.ch.j=j.ch;d.r=d.r.concat(j.r);
   D=d;for(const s of ['a','p','j'])for(const [n,t] of d.ch[s])CH[s][n]=t;
   const kw=d.r.filter(r=>r[1]===3).length,rs=d.r.filter(r=>r[1]===2).length+JT.files+TY.files;
-  $('stats').innerHTML=`<div><b>${d.ch.a.length+d.ch.p.length+d.ch.j.length}</b>chapters</div><div><b>${rs.toLocaleString()}</b>resources</div><div><b>${kw.toLocaleString()}</b>key words</div><div><b>${JT.lessons}</b>lesson cards</div><div><b>5</b>subjects</div>`;
+  $('stats').innerHTML=`<div><b>${d.ch.a.length+d.ch.p.length+d.ch.j.length}</b>chapters</div><div><b>${rs.toLocaleString()}</b>resources</div><div><b>${kw.toLocaleString()}</b>key words</div><div><b>${JT.lessons}</b>lesson cards</div><div><b>4</b>courses</div>`;
   wotd();if(q.value)search(q.value);
   loadExtra().then(()=>{if(q.value)search(q.value)});
 }).catch(()=>{$('stats').insertAdjacentHTML('beforeend','<div>Search is unavailable right now.</div>')});

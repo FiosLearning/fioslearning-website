@@ -61,3 +61,11 @@ Every slide in Chapters 11–31 was looked at as a rendered contact sheet; calcu
 - Ch 12, 17–21, 23, 26–28, 30, 31: no changes needed. All worked answers recalculated and correct.
 
 Checks after rebuild: 1,553 slides all with speaker notes; 110 lesson-plan PDFs all with "Teaching notes: key content"; manifest lists 251 teaching files, none missing, none unlisted; no feedback email in the repo.
+
+## Worked-example upgrade (December 2026)
+- Each chapter has `weNN.py`: `art()` draws original labelled diagrams (img/weNN_*.png) and `WE` lists the worked examples.
+- `pt.py` merges them with `merge_we()`: `rep=` replaces an existing example, `after=` inserts after a block, `L=0` puts it in the "Extra practice" section at the end of the deck.
+- Minutes come out of practice blocks so every lesson still totals 60 minutes; the lesson plans are rebuilt to match.
+- Each worked example reveals one step per click, then a "Your turn" slide with the answer on click. HL examples carry a gold "Higher Level" badge.
+- 190 worked examples across 31 chapters (5 to 8 each). All calculations re-checked by script.
+- Rebuild: `python3 pt.py all && python3 register.py all`.
