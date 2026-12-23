@@ -275,6 +275,7 @@ SENSES = {
 (4, "gravity"): ("A force of attraction between all objects with mass; bigger masses pull more strongly", "The pull between objects with mass."),
 (6, "nucleus"): ("The centre of an atom, containing protons and neutrons", "The centre of the atom."),
 (11, "reliable"): ("A reliable source gives evidence, is up to date and agrees with other trusted sources", "You can trust it, because it has evidence."),
+(9, "impact"): ("A collision in which one object hits another, exerting a force on it", "One thing hitting another."),
 (12, "community"): ("The people who live in an area and share its services", "The people living in a place."),
 (12, "adaptation"): ("Changes people make to cope with the effects of climate change, such as flood defences", "Changing how we live to cope with climate change."),
 (None, "variable"): ("Anything in an experiment that can change: you change one, measure one and keep the others the same", "Anything in a test that can change."),

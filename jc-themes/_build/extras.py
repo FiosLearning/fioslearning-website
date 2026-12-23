@@ -8,7 +8,7 @@ Called from build.py. Uses the same print stylesheet and PDF renderer as resourc
 """
 import os, re
 import resources
-from resources import band, doc, e, steps, plenary, is_practical
+from resources import band, doc, e, steps, plenary, is_practical, kw_table, results_table
 
 # ---------------------------------------------------------------- support and stretch sheets
 STARTERS = {
@@ -18,24 +18,6 @@ STARTERS = {
     "limit": "One thing that could have made our results less accurate was …",
     "improve": "Next time we could … so that …",
 }
-
-
-def simple_defs(words, chapters, unit=None):
-    """Student-friendly meaning for each key word: FIOS 'simple' meaning first, then the full one, then DEFS."""
-    g = {}
-    for c in chapters.values():
-        for k in c["kw"]:
-            g.setdefault(k[0].lower().strip(), k[2] if len(k) > 2 and k[2] else k[1])
-    out = []
-    for w in words:
-        lw = w.lower().strip()
-        sense = resources.sense(unit, lw)
-        if sense:
-            out.append((w, sense[1]))
-            continue
-        d = next((g[x] for x in (lw, lw.rstrip("s"), lw + "s") if x in g), "") or resources.find_def({}, w)
-        out.append((w, d))
-    return out
 
 
 def split_ss(card):
@@ -59,15 +41,13 @@ def task_name(card):
     return m.group(1) if m else ""
 
 
-def support_body(u, l, colour, clean, chapters):
+def support_body(u, l, colour, clean):
     c = l["card"]
     sc = [re.sub(r"^I can\s*", "", x.strip().lstrip("•").strip()) for x in c.get("Success criteria", "").split("\n") if x.strip()]
-    words = [w.strip() for w in c.get("Key words", "").split(",") if w.strip()]
     b = band(colour, "Unit %d · Lesson %d · Support version" % (u["n"], l["n"]), l["title"], "Student sheet<br>with extra help")
     b += '<p class="meta"><span>Name: ______________________________</span><span>Date: ____________</span></p>'
     b += '<div class="box soft big"><b>Today I am learning to:</b> %s</div>' % e(clean(c.get("Learning intention", "")))
-    b += '<h2>Word bank</h2><table class="kwt big"><tbody>%s</tbody></table>' % "".join(
-        "<tr><td>%s</td><td>%s</td></tr>" % (e(w), e(d) if d else "") for w, d in simple_defs(words, chapters, u["n"]))
+    b += '<h2>Word bank</h2>' + kw_table(c, u["n"], "kwt big")
     b += '<h2>★ %s</h2>' % e(task_name(c))
     st = steps(c)
     if st:
@@ -75,8 +55,8 @@ def support_body(u, l, colour, clean, chapters):
         b += "".join('<p class="big"><span class="tick"></span><b>Step %d.</b> %s</p>' % (i, e(clean(x))) for i, x in enumerate(st, 1))
     b += '<div class="box care big" style="background:#fff7f5"><b>Stay safe:</b> %s</div>' % e(clean(c.get("Safety / inclusion", "")))
     if is_practical(c):
-        b += '<h3>Results</h3><table class="grid big"><thead><tr><th>What we changed or looked at</th><th>What we saw or measured (with unit)</th></tr></thead><tbody>%s</tbody></table>' % (
-            "<tr><td></td><td></td></tr>" * 4)
+        b += '<h3>Results</h3>' + (results_table(c) or '<table class="grid big"><thead><tr><th>What we changed or looked at</th><th>What we saw or measured (with unit)</th></tr></thead><tbody>%s</tbody></table>' % (
+            "<tr><td></td><td></td></tr>" * 4))
         b += '<h3>What I found out</h3>'
         for k in ("claim", "evidence", "reason"):
             b += '<p class="big starter">%s</p><div class="lines"><div></div></div>' % e(STARTERS[k])
@@ -96,7 +76,8 @@ def stretch_body(u, l, colour, clean):
     ext = extend_task(c)
     b = band(colour, "Unit %d · Lesson %d · Stretch version" % (u["n"], l["n"]), l["title"], "Student sheet<br>challenge")
     b += '<p class="meta"><span>Name: ______________________________</span><span>Class: __________</span><span>Date: ____________</span></p>'
-    b += '<div class="box soft"><b>Learning intention:</b> %s<br><b>Key words:</b> %s</div>' % (e(clean(c.get("Learning intention", ""))), e(c.get("Key words", "")))
+    b += '<div class="box soft"><b>Learning intention:</b> %s</div>' % e(clean(c.get("Learning intention", "")))
+    b += "<h2>Key words</h2>" + kw_table(c, u["n"])
     b += '<p class="small">Do the main task (★ %s) with the class, then work through these challenges. Use the key words in every answer.</p>' % e(task_name(c))
     tasks = []
     if st:
@@ -364,7 +345,6 @@ CBA_DOCS = [
 # ---------------------------------------------------------------- build everything here
 def make(units, metas, clean):
     """Draw all extra PDFs. Returns ({(unit, lesson): {...paths}}, [cba docs], jobs drawn)."""
-    chapters = resources.load_jc()
     jobs, info = [], {}
     for u in units:
         colour = metas[u["n"]][1]
@@ -373,7 +353,7 @@ def make(units, metas, clean):
         for l in u["lessons"]:
             sp = os.path.join(d, "L%02d-student-sheet-support.pdf" % l["n"])
             xp = os.path.join(d, "L%02d-student-sheet-stretch.pdf" % l["n"])
-            jobs.append((doc("Support sheet: %s" % l["title"], colour, support_body(u, l, colour, clean, chapters), "Unit %d · Lesson %d · Support sheet" % (u["n"], l["n"])), sp))
+            jobs.append((doc("Support sheet: %s" % l["title"], colour, support_body(u, l, colour, clean), "Unit %d · Lesson %d · Support sheet" % (u["n"], l["n"])), sp))
             jobs.append((doc("Stretch sheet: %s" % l["title"], colour, stretch_body(u, l, colour, clean), "Unit %d · Lesson %d · Stretch sheet" % (u["n"], l["n"])), xp))
             info[(u["n"], l["n"])] = {"support": sp, "stretch": xp}
     for u, l in risk_lessons(units):

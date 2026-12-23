@@ -26,6 +26,8 @@ import resources
 import extras
 import links as LK
 import corrections
+import keywords
+import new_lessons
 
 SRC = sys.argv[1] if len(sys.argv) > 1 else "/mnt/project-files/Theme Approach"
 OUT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
@@ -39,7 +41,7 @@ UNITS_META = {
     4: ("🌍", "#1d3557", ["37-space-and-the-origin-of-the-universe", "38-the-earth-sun-and-moon"]),
     5: ("⚡", "#8a5a00", ["33-energy-and-energy-conversions", "29-measurement-in-physics"]),
     6: ("⚗️", "#7a2e3a", ["25-structure-of-the-atom", "26-the-periodic-table-and-writing-chemical-formulas", "17-elements-compounds-and-mixtures", "27-metals-and-non-metals", "20-acids-and-bases", "21-chemical-reactions", "22-rates-of-reactions", "23-reactions-between-acids-and-bases", "24-energy-in-chemical-reactions", "28-sustainability"]),
-    7: ("❤️", "#9b2f4b", ["04-the-digestive-system-and-nutrition", "05-the-circulatory-system", "06-the-respiratory-system", "07-respiration", "12-human-health", "13-microorganisms-viruses-bacteria-and-fungi"]),
+    7: ("❤️", "#9b2f4b", ["04-the-digestive-system-and-nutrition", "05-the-circulatory-system", "06-the-respiratory-system", "07-respiration", "08-photosynthesis", "12-human-health", "13-microorganisms-viruses-bacteria-and-fungi"]),
     8: ("🐝", "#1f6f5c", ["14-ecology-and-habitat-study", "08-photosynthesis", "15-conservation-of-ecological-biodiversity", "39-the-water-cycle-carbon-cycle-and-climate-change"]),
     9: ("🚀", "#4a3c8c", ["29-measurement-in-physics", "30-density", "31-speed-displacement-velocity-and-acceleration", "32-forces", "36-a-technological-application-of-physics"]),
     10: ("💡", "#0f5e8a", ["34-current-electricity", "35-constructing-electrical-and-electronic-circuits", "36-a-technological-application-of-physics", "28-sustainability"]),
@@ -205,7 +207,7 @@ def parse_scheme():
                 u["strands"] = x.split(":", 1)[1].split(".")[0].strip()
             if x.startswith("Outcomes addressed"):
                 u["outcomes"] = [c.strip(" .") for c in x.split(":", 1)[1].split(",")]
-    return corrections.units(units), sections
+    return new_lessons.units(corrections.units(units)), sections
 
 
 # ---------------------------------------------------------------- parse the master programme
@@ -413,12 +415,15 @@ def lesson_files(info, n, un=None):
     return out
 
 
+def lesson(u, n):
+    return next(l for l in u["lessons"] if l["n"] == n)
+
+
 def lesson_card(u, l, colour, info=None):
     c = l["card"]
     lid = "lesson-%d" % l["n"]
     outs = [x.strip() for x in c.get("Outcomes", "").split(",") if x.strip()]
     sc = [x.strip().lstrip("•").strip() for x in c.get("Success criteria", "").split("\n") if x.strip()]
-    kws = [x.strip() for x in c.get("Key words", "").split(",") if x.strip()]
     h = '<details class="lc" id="%s"><summary><span class="n" style="background:%s">%d</span><span class="h"><span class="wk">Lesson %d · Week %d</span><b>%s</b><span class="li">%s</span><span class="act">%s</span></span><span class="tog"><span class="o">Open card ▾</span><span class="c">Close ▴</span></span></summary>' % (
         lid, colour, l["n"], l["n"], l["week"], e(l["title"]), para(c.get("Learning intention", "")), e("★ " + active_name(c)))
     fl = lesson_files(info, l["n"], u["n"])
@@ -432,9 +437,9 @@ def lesson_card(u, l, colour, info=None):
         h += '<div class="p2" style="margin-top:12px"><h4>Expected results and model answer</h4><p>%s</p></div>' % para(c["Expected results / model answer"])
     if c.get("Period 2 plan"):
         h += '<div class="p2"><h4>Period 2 plan: consolidate and extend</h4>' + flow_html(c["Period 2 plan"].replace("Retrieval quiz (", "Retrieval quiz: (")) + "</div>"
+    h += "<h4>Key words</h4><div class=\"tw\">%s</div>" % resources.kw_table(c, u["n"], "t kw3")
     h += '</div><div>'
     h += '<div class="kv"><b>Outcomes</b><div class="chips">%s</div></div>' % "".join(chip(o, "../outcomes/#" + o) for o in outs)
-    h += '<div class="kv"><b>Key words</b><p>%s</p></div>' % e(", ".join(kws))
     h += kv("Pacing", c.get("Pacing"))
     h += kv("Prepare beforehand", c.get("Prepare beforehand"))
     h += kv("Equipment and materials", c.get("Equipment / materials"))
@@ -461,12 +466,15 @@ def sim_html(un, ln):
 
 
 # ---------------------------------------------------------------- slides (cleaned public copies)
-def clean_slides(n):
+def clean_slides(u):
+    n = u["n"]
     src = os.path.join(SRC, "Slides for Units", "Slides_Unit_%02d.pptx" % n)
     if not os.path.exists(src):
         return None
     p = Presentation(src)
     corrections.slides(p, n)
+    new_lessons.lesson_slides(p, n)
+    new_lessons.keyword_slides(p, u, resources.load_jc())
     for s in p.slides:
         if not s.has_notes_slide:
             continue
@@ -742,7 +750,7 @@ def build_practicals(units, master, scheme_sections):
                 b += '<a class="file" href="%s" target="_blank" rel="noopener"><span class="fi" aria-hidden="true">⚠️</span><span><b>Unit %d, Lesson %d: %s</b><span>%s · %s</span></span></a>' % (rel(rp), u["n"], l["n"], e(l["title"]), e(active_name(l["card"])), pdf_sub(rp))
     b += "</div>"
     # every practical
-    b += '<h2 class="s" id="all">Every practical, unit by unit</h2><p class="lead">The ★ active task for each of the 112 lessons, with equipment and safety. Open the unit for the full lesson card.</p>'
+    b += '<h2 class="s" id="all">Every practical, unit by unit</h2><p class="lead">The ★ active task for each of the %d lessons, with equipment and safety. Open the unit for the full lesson card.</p>' % sum(len(u["lessons"]) for u in units)
     for u in units:
         ic, col, _ = UNITS_META[u["n"]]
         R = [["Lesson", "★ Active task", "Equipment and materials", "Safety and inclusion"]]
@@ -760,7 +768,8 @@ def build_practicals(units, master, scheme_sections):
     b += '<h2 class="s" id="equipment">Core equipment (highest priority)</h2><p class="lead">Quantities are practical starting estimates, not a requirement to buy everything new. Audit current stock first: mark each item available, low stock or missing, and check expiry dates.</p>' + tab("10.1 Core equipment (highest priority)")
     b += '<h2 class="s">Low-cost consumables and model materials</h2>' + tab("10.2 Low-cost consumables and model materials")
     b += '<h2 class="s" id="chemicals">Chemicals and biological materials</h2><p class="lead">Start with small, school-approved quantities. Use labelled containers, follow the school chemical inventory and safety data sheets, and do not buy a chemical just because it is listed if a safe model or demonstration meets the learning goal.</p>' + tab("10.3 Chemicals and biological materials")
-    b += '<h2 class="s">Items the lesson practicals also need</h2>' + tab("10.5 Items the lesson practicals need that the audit does not list")
+    also = tab("10.5 Items the lesson practicals need that the audit does not list").replace("</tbody>", "".join("<tr>%s</tr>" % "".join("<td>%s</td>" % e(x) for x in r) for r in new_lessons.ITEMS) + "</tbody>")
+    b += '<h2 class="s">Items the lesson practicals also need</h2>' + also
     buy = master.get((sec, "10.6 What to buy first if the lab is basic"), [])
     b += '<h2 class="s" id="buy">What to buy first if the lab is basic</h2><div class="card prose">%s</div>' % section_html(buy)
     before = master.get((sec, "10.7 Before ordering"), [])
@@ -832,9 +841,10 @@ def build_teaching(scheme_sections):
     return links
 
 
-def build_resources():
+def build_resources(units):
     d = corrections.document(os.path.join(SRC, "Student_Resource_Pack.docx"), "pack")
     out, cur, inlist = [], None, False
+    walls = False
     toc = []
     intro_table = None
     for b in blocks(d):
@@ -878,6 +888,13 @@ def build_resources():
             if inlist:
                 cur.append("</ul>")
                 inlist = False
+            if R[0][0] == "Unit" and R[0][1].startswith("Key words"):  # word walls: every word with both meanings
+                chapters = resources.load_jc()
+                for u in units:
+                    cur.append("<h3>Unit %d: %s</h3>" % (u["n"], e(u["title"])))
+                    cur.append('<div class="tw">%s</div>' % keywords.table(keywords.entries(keywords.unit_words(u), u["n"], chapters), "t kw3 kwt"))
+                walls = True
+                continue
             if R[0][0] == "Year" and "CO₂" in R[0][1]:
                 R.append(["2025", "427"])  # NOAA annual mean 427.35 ppm
             blanks = sum(1 for r in R for c in r if not c.strip())
@@ -889,6 +906,7 @@ def build_resources():
         if inlist:
             cur.append("</ul>")
         out.append(cur)
+    assert walls, "R15 word walls table not found"
     out.sort(key=lambda c: int(re.search(r'id="r(\d+)"', c[0]).group(1)))
     toc.sort(key=lambda x: int(x[0][1:]))
     # one printable PDF per sheet, plus the whole set
@@ -925,7 +943,7 @@ def build_resources():
 # ---------------------------------------------------------------- CBA support
 def build_cba(units, cba_docs):
     def lk(un, ln):
-        l = units[un - 1]["lessons"][ln - 1]
+        l = lesson(units[un - 1], ln)
         return '<a href="../unit-%02d/#lesson-%d">Unit %d, Lesson %d: %s</a>' % (un, ln, un, ln, e(l["title"]))
     b = '<div class="wrap"><p class="crumb"><a href="../">JC Science by Theme</a> › Classroom-Based Assessments</p><h1 style="font-size:clamp(26px,4vw,38px);margin-bottom:8px">Classroom-Based Assessments</h1>'
     b += '<p class="lead">Guidance, sample timelines and planning templates for the two Junior Cycle Science CBAs, and where this programme prepares students for each one. Planning support only: judge student work against the official Features of Quality.</p>'
@@ -992,7 +1010,7 @@ def lesson_index(units):
                 "u": u["n"], "n": l["n"], "w": l["week"], "t": l["title"], "y": u["year"][0], "ut": u["title"], "c": col, "i": ic,
                 "li": clean(c.get("Learning intention", "")), "a": active_name(c), "ty": act_type(c), "o": outs,
                 "s": sorted({re.match(r"[A-Z]+", o).group(0) for o in outs if re.match(r"[A-Z]+", o)}),
-                "k": [w.strip() for w in c.get("Key words", "").split(",") if w.strip()], "care": bool(c.get("Care")),
+                "k": keywords.entries(keywords.split(c.get("Key words", "")), u["n"], resources.load_jc()), "care": bool(c.get("Care")),
                 "sim": [[t, url] for t, url, src, isim in sims],
                 "f": {"plan": rel(info_path(u["n"], l["n"], "plan"), 1), "sheet": rel(info_path(u["n"], l["n"], "sheet"), 1),
                       "sup": rel(x["support"], 1) if x.get("support") else "", "str": rel(x["stretch"], 1) if x.get("stretch") else "", "risk": rel(x["risk"], 1) if x.get("risk") else ""},
@@ -1021,14 +1039,14 @@ function run(){
  D.forEach(function(d){
   if(fy.value&&d.y!=fy.value)return;if(fu.value&&d.u!=fu.value)return;if(fs.value&&d.s.indexOf(fs.value)<0)return;
   if(fo.value&&d.o.indexOf(fo.value)<0)return;if(ft.value&&d.ty!=ft.value)return;if(fc.checked&&!d.care)return;if(fsim.checked&&!d.sim.length)return;
-  if(w){var hay=[d.t,d.ut,d.li,d.a,d.k.join(" "),d.o.join(" ")].join(" ").toLowerCase();if(w.split(/\s+/).some(function(x){return hay.indexOf(x)<0}))return}
+  if(w){var hay=[d.t,d.ut,d.li,d.a,d.k.map(function(k){return k[0]}).join(" "),d.o.join(" ")].join(" ").toLowerCase();if(w.split(/\s+/).some(function(x){return hay.indexOf(x)<0}))return}
   n++;
   var f=d.f,files='<a href="'+f.plan+'" target="_blank" rel="noopener">Plan</a><a href="'+f.sheet+'" target="_blank" rel="noopener">Sheet</a>'+(f.sup?'<a href="'+f.sup+'" target="_blank" rel="noopener">Support</a>':'')+(f.str?'<a href="'+f.str+'" target="_blank" rel="noopener">Stretch</a>':'')+(f.risk?'<a href="'+f.risk+'" target="_blank" rel="noopener">⚠️ Risk assessment</a>':'');
   d.sim.forEach(function(s){files+='<a href="'+esc(s[1])+'" target="_blank" rel="noopener">🖥️ '+esc(s[0])+'</a>'});
   h+='<article class="fl"><a class="flh" href="../unit-'+("0"+d.u).slice(-2)+'/#lesson-'+d.n+'"><span class="n" style="background:'+d.c+'">'+d.n+'</span><span><span class="wk">'+d.i+' '+d.y+(d.y=="1"?"st":d.y=="2"?"nd":"rd")+' Year · Unit '+d.u+': '+esc(d.ut)+' · Week '+d.w+'</span><b>'+hl(d.t,w)+'</b></span></a>'+
    '<p>'+hl(d.li,w)+'</p><p class="fa">★ '+hl(d.a,w)+' <span class="tag2">'+esc(d.ty)+'</span>'+(d.care?' <span class="tag2 care2">Care</span>':'')+'</p>'+
    '<div class="chips">'+d.o.map(function(o){return'<a class="chip '+o.replace(/\d+/,"").toLowerCase().replace("nos","ns")+'" href="../outcomes/#'+o+'">'+o+'</a>'}).join("")+'</div>'+
-   '<p class="fk"><b>Key words:</b> '+hl(d.k.join(", "),w)+'</p><div class="ff">'+files+'</div></article>'});
+   '<details class="fk"><summary><b>Key words:</b> '+hl(d.k.map(function(k){return k[0]}).join(", "),w)+'</summary><div class="tw"><table class="t kw3"><thead><tr><th>Key word</th><th>Scientific definition</th><th>Simple English</th></tr></thead><tbody>'+d.k.map(function(k){return'<tr><td>'+esc(k[0])+'</td><td>'+esc(k[1])+'</td><td>'+esc(k[2])+'</td></tr>'}).join("")+'</tbody></table></div></details><div class="ff">'+files+'</div></article>'});
  res.innerHTML=h||'<p class="lead">No lessons match. Try fewer filters.</p>';cnt.textContent=n+" of "+D.length+" lessons";
  var s=new URLSearchParams();[["q",q],["y",fy],["u",fu],["s",fs],["o",fo],["t",ft]].forEach(function(p){if(p[1].value)s.set(p[0],p[1].value)});if(fc.checked)s.set("care",1);if(fsim.checked)s.set("sim",1);
  history.replaceState(null,"",location.pathname+(s.toString()?"?"+s:""));
@@ -1056,7 +1074,7 @@ def build_finder(units):
         '<option value="%s">%s</option>' % (k, e(v)) for k, v in STRAND_NAMES.items())
     b += '<p class="fcount" id="fcount" aria-live="polite"></p><div id="fres" class="fres"></div></div>'
     b += "<script>window.LESSONS=%s;</script><script>%s</script>" % (json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"), FINDER_JS)
-    page("finder/index.html", "Find a lesson · JC Science by Theme · FIOS Learning", "Search and filter all 112 Junior Cycle Science lessons by topic, key word, learning outcome, strand and activity type.", b, on="finder", depth=2)
+    page("finder/index.html", "Find a lesson · JC Science by Theme · FIOS Learning", "Search and filter all %d Junior Cycle Science lessons by topic, key word, learning outcome, strand and activity type." % len(data), b, on="finder", depth=2)
     return data
 
 
@@ -1077,7 +1095,7 @@ def planner_data(units):
                 if m:
                     ln = int(m.group(1))
                     last = ln
-                    title = m.group(2) or (units[u["n"] - 1]["lessons"][ln - 1]["title"] + " (continued)")
+                    title = m.group(2) or (lesson(u, ln)["title"] + " (continued)")
                     items.append({"t": title, "l": ln, "k": "cont" if "continued" in cell else "lesson"})
                 elif cell.startswith("Consolidate"):
                     items.append({"t": "L%d consolidate and extend (Period 2 plan)" % last if last else "Consolidate and extend", "l": last or 0, "k": "p2"})
@@ -1159,7 +1177,7 @@ STUDENT_JS = r"""
 [].forEach.call(document.querySelectorAll(".ican input"),function(c){c.checked=!!s[c.value];c.addEventListener("change",function(){s[c.value]=c.checked;localStorage.setItem(k,JSON.stringify(s));count()})});
 function count(){var a=document.querySelectorAll(".ican input"),n=[].filter.call(a,function(c){return c.checked}).length;var e=document.getElementById("icount");if(e)e.textContent=n+" of "+a.length+" ticked"}count();
 var t=document.getElementById("kwtoggle");if(t)t.addEventListener("click",function(){var h=document.getElementById("kwl").classList.toggle("hide");t.textContent=h?"Show the meanings":"Hide the meanings to test yourself"});
-[].forEach.call(document.querySelectorAll("#kwl dd"),function(d){d.addEventListener("click",function(){d.classList.toggle("show")})});
+[].forEach.call(document.querySelectorAll("#kwl td+td"),function(d){d.addEventListener("click",function(){d.classList.toggle("show")})});
 })();
 """
 
@@ -1176,6 +1194,8 @@ def build_student_unit(units, i, info, chapters):
     b += '<a class="file" href="%s" target="_blank" rel="noopener"><span class="fi" aria-hidden="true">📝</span><span><b>Revision notes</b><span>“I can” checklist, key words and what to know · %s</span></span></a>' % (rel(rev, 2), pdf_sub(rev))
     if quiz:
         b += '<a class="file" href="%s" target="_blank" rel="noopener"><span class="fi" aria-hidden="true">✅</span><span><b>Revision quiz</b><span>Multiple-choice questions to print · %s</span></span></a>' % (rel(quiz, 2), pdf_sub(quiz))
+    kwp = os.path.join(OUT, "files", "unit-%02d" % n, "key-words.pdf")
+    b += '<a class="file" href="%s" target="_blank" rel="noopener"><span class="fi" aria-hidden="true">🔤</span><span><b>Key words</b><span>Scientific definitions and simple English to print · %s</span></span></a>' % (rel(kwp, 2), pdf_sub(kwp))
     b += '<a class="file" href="#practise"><span class="fi" aria-hidden="true">🎯</span><span><b>Practise online</b><span>Self-marking quizzes and flashcards for each chapter</span></span></a>'
     b += "</div>"
     b += '<nav class="toc"><a href="#ican">I can checklist</a><a href="#keywords">Key words</a><a href="#practise">Practise online</a></nav>'
@@ -1187,17 +1207,9 @@ def build_student_unit(units, i, info, chapters):
         b += "".join('<label><input type="checkbox" value="%d-%d"> I can %s</label>' % (l["n"], j, e(x)) for j, x in enumerate(sc))
     b += "</div>"
     # key words
-    words, seen = [], set()
-    for l in u["lessons"]:
-        for w in l["card"].get("Key words", "").split(","):
-            w = w.strip()
-            if w and w.lower() not in seen:
-                seen.add(w.lower())
-                words.append(w)
-    defs = extras.simple_defs(words, chapters, n)
-    b += '<h2 class="s" id="keywords">Key words</h2><p class="lead" style="margin-bottom:10px">%d words for this unit. Hide the meanings and test yourself: tap a word to check.</p>' % len(defs)
-    b += '<p><button class="tbtn" id="kwtoggle" type="button">Hide the meanings to test yourself</button></p><dl class="skw" id="kwl">%s</dl>' % "".join(
-        "<div><dt>%s</dt><dd>%s</dd></div>" % (e(w), e(d) if d else "Write your own meaning in your copy.") for w, d in defs)
+    rows = keywords.entries(keywords.unit_words(u), n, chapters)
+    b += '<h2 class="s" id="keywords">Key words</h2><p class="lead" style="margin-bottom:10px">%d words for this unit, each with a scientific definition and a simple English meaning. Hide the meanings and test yourself: tap a meaning to check it.</p>' % len(rows)
+    b += '<p><button class="tbtn" id="kwtoggle" type="button">Hide the meanings to test yourself</button></p><div class="tw" id="kwl">%s</div>' % keywords.table(rows, "t kw3")
     # practise
     b += '<h2 class="s" id="practise">Practise online and print more</h2><p class="lead" style="margin-bottom:10px">This unit uses these chapters from FIOS Junior Cycle Science.</p><div class="chres">'
     for slug in slugs:
@@ -1245,13 +1257,13 @@ def build_students(units, infos):
 
 
 # ---------------------------------------------------------------- getting started guide (one printable page)
-def build_getting_started():
+def build_getting_started(nl):
     b = resources.band("#173a24", "FIOS Learning · Junior Cycle Science by Theme", "Getting started: moving from chapters to themes", "For science<br>departments")
     b = "<style>body{font-size:9.6pt;line-height:1.36}li{margin:0}</style>" + b
     b += '<p>The programme teaches the same 46 learning outcomes, CBAs and final exam as any Junior Cycle Science plan. What changes is the order: twelve themed units (four a year) connect ideas from different chapters, so students meet each idea in context and return to it later.</p>'
     b += '<div class="two"><div class="box"><h3>What the site gives you</h3><ul>'
     b += "".join("<li>%s</li>" % x for x in [
-        "<b>12 unit pages</b>: week-by-week plans, 112 lesson cards with expected answers, slides.",
+        "<b>12 unit pages</b>: week-by-week plans, %d lesson cards with expected answers, slides." % nl,
         "<b>For every lesson</b>: a lesson plan, a student sheet, support and stretch versions, slides.",
         "<b>For every unit</b>: revision notes, a quiz, a student booklet and a preparation list.",
         "<b>Find a lesson</b>: search by topic, key word, outcome, strand or activity.",
@@ -1289,7 +1301,7 @@ def main():
                 for r in x[2][1:]:
                     OUTCOMES[r[0]] = {"text": r[1]}
     global GETTING_STARTED
-    GETTING_STARTED = build_getting_started()
+    GETTING_STARTED = build_getting_started(sum(len(u["lessons"]) for u in units))
     build_index(units, master)
     links = build_teaching(scheme_sections)
     global EXTRA
@@ -1298,7 +1310,7 @@ def main():
     drawn = 0
     infos = {}
     for i, u in enumerate(units):
-        sl = clean_slides(u["n"])
+        sl = clean_slides(u)
         info, k = resources.make_unit(u, UNITS_META[u["n"]][1], UNITS_META[u["n"]][2], clean, OUTCOMES, sl[0] if sl else None)
         drawn += k
         infos[u["n"]] = info
@@ -1306,7 +1318,7 @@ def main():
     print("drew", drawn, "PDFs")
     build_outcomes(units, master, outcomes)
     build_practicals(units, master, scheme_sections)
-    build_resources()
+    build_resources(units)
     build_cba(units, cba_docs)
     build_finder(units)
     build_planner(units)
