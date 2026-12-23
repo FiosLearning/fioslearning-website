@@ -20,7 +20,7 @@ STARTERS = {
 }
 
 
-def simple_defs(words, chapters):
+def simple_defs(words, chapters, unit=None):
     """Student-friendly meaning for each key word: FIOS 'simple' meaning first, then the full one, then DEFS."""
     g = {}
     for c in chapters.values():
@@ -29,6 +29,10 @@ def simple_defs(words, chapters):
     out = []
     for w in words:
         lw = w.lower().strip()
+        sense = resources.sense(unit, lw)
+        if sense:
+            out.append((w, sense[1]))
+            continue
         d = next((g[x] for x in (lw, lw.rstrip("s"), lw + "s") if x in g), "") or resources.find_def({}, w)
         out.append((w, d))
     return out
@@ -63,7 +67,7 @@ def support_body(u, l, colour, clean, chapters):
     b += '<p class="meta"><span>Name: ______________________________</span><span>Date: ____________</span></p>'
     b += '<div class="box soft big"><b>Today I am learning to:</b> %s</div>' % e(clean(c.get("Learning intention", "")))
     b += '<h2>Word bank</h2><table class="kwt big"><tbody>%s</tbody></table>' % "".join(
-        "<tr><td>%s</td><td>%s</td></tr>" % (e(w), e(d) if d else "") for w, d in simple_defs(words, chapters))
+        "<tr><td>%s</td><td>%s</td></tr>" % (e(w), e(d) if d else "") for w, d in simple_defs(words, chapters, u["n"]))
     b += '<h2>★ %s</h2>' % e(task_name(c))
     st = steps(c)
     if st:
@@ -83,9 +87,6 @@ def support_body(u, l, colour, clean, chapters):
     q = plenary(c)
     if q:
         b += '<div class="box soft big"><b>Exit question:</b> %s<p class="starter">I think … because …</p><div class="lines"><div></div><div></div></div></div>' % e(clean(q))
-    sup, _ = split_ss(c)
-    if sup:
-        b += '<p class="small"><b>Teacher:</b> the lesson card suggests this support: %s</p>' % e(clean(sup))
     return b
 
 
@@ -126,7 +127,7 @@ RISK = {
             ("Broken glass (beakers, funnels)", "Students", "Medium", "Check glassware for chips; use plastic funnels where possible; broken-glass procedure and dustpan ready.", "Low"),
             ("Spilled water and sand causing slips", "Everyone", "Low", "Trays for each group; wipe spills straight away.", "Low"),
         ],
-        first_aid="Burns: cool under cool running water for at least 20 minutes and report. Particle in the eye: do not rub; irrigate with the eyewash for at least 10 minutes and get help.",
+        first_aid="Burns: cool under cool running water for at least 20 minutes and report. Particle in the eye: do not rub; irrigate with the eyewash for at least 20 minutes, keep rinsing while you wait, and get medical help.",
         disposal="Sand in the bin, never the sink. Collect filings with the covered magnet and keep for reuse. Salt solution can go down the sink with plenty of water.",
         alternative="Students do the magnet and filtering steps; show the evaporation as a teacher demonstration, a video, or supplied results.",
     ),
@@ -148,7 +149,7 @@ RISK = {
             ("Broken slides and coverslips", "Students", "Medium", "Lower coverslips with a mounted needle; broken-glass container ready.", "Low"),
             ("Electrical microscope lamps", "Students", "Low", "Check cables and plugs; keep away from water.", "Low"),
         ],
-        first_aid="Iodine in the eye: irrigate with the eyewash for at least 10 minutes and get help. On skin: wash with soap and water.",
+        first_aid="Iodine in the eye: irrigate with the eyewash for at least 20 minutes, keep rinsing while you wait, and get medical help. On skin: wash with soap and water.",
         disposal="Used slides and coverslips into the slide-disposal container. Small amounts of dilute iodine: follow the school chemical procedure.",
         alternative="Prepared plant-cell slides (no stain needed), or photomicrographs.",
     ),
@@ -171,7 +172,7 @@ RISK = {
             ("Glass thermometers breaking", "Students", "Medium", "Spirit or digital thermometers only; do not stir with the thermometer.", "Low"),
             ("Spills", "Everyone", "Low", "Trays; wipe up spills straight away; wash hands after.", "Low"),
         ],
-        first_aid="Chemical in the eye: irrigate with the eyewash for at least 10 minutes and get help; bring the safety data sheet. On skin: rinse with plenty of water.",
+        first_aid="Chemical in the eye: irrigate with the eyewash for at least 20 minutes, keep rinsing while you wait, and get medical help; bring the safety data sheet. On skin: rinse with plenty of water.",
         disposal="Follow the safety data sheet and school procedure. Most dilute solutions used here can go down the sink with plenty of water, but check first.",
         alternative="Use the temperature data in the supplied table: the energy-change idea is not lost if the practical is omitted.",
     ),
@@ -182,14 +183,14 @@ RISK = {
             ("Splashes in the eye from droppers", "Students", "Low", "Goggles on throughout; droppers pointed down at the tile.", "Low"),
             ("Saliva", "Students", "Medium", "Not used. Commercial amylase only.", "Removed"),
         ],
-        first_aid="Solution in the eye: irrigate with the eyewash for at least 10 minutes and get help. Wheezing or breathing difficulty: get first aid straight away and follow the student's care plan.",
+        first_aid="Solution in the eye: irrigate with the eyewash for at least 20 minutes, keep rinsing while you wait, and get medical help. Wheezing or breathing difficulty: get first aid straight away and follow the student's care plan.",
         disposal="Rinse spotting tiles; dilute solutions can go down the sink with plenty of water unless the school procedure says otherwise.",
         alternative="Teacher demonstration, prepared results or a simulation, with the same results table and CER task.",
     ),
     (7, 6): dict(
         hazards=[
             ("Mould growing on seeds (spores can trigger allergy)", "Students, teacher", "Medium", "Set up no more than 24 to 48 hours ahead; rinse seeds before use; do not open jars that show mould; check for known allergies.", "Low"),
-            ("Pressure building in sealed rigid containers", "Students", "Medium", "Do not use rigid sealed containers for gas collection; teacher handles any glass respirometer.", "Low"),
+            ("Pressure building if a jar or flask is sealed", "Students", "Medium", "Plug flasks or jars loosely with cotton wool so gas can escape; never seal them; teacher handles any glass respirometer.", "Low"),
             ("Glass jars and thermometers", "Students", "Medium", "Teacher sets up and moves the jars; spirit or digital thermometers; jars on a tray.", "Low"),
             ("Ingesting seeds or yeast mixtures", "Students", "Low", "Never taste; wash hands after the lesson.", "Low"),
         ],

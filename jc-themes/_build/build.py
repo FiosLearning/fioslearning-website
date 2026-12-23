@@ -25,6 +25,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import resources
 import extras
 import links as LK
+import corrections
 
 SRC = sys.argv[1] if len(sys.argv) > 1 else "/mnt/project-files/Theme Approach"
 OUT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
@@ -126,7 +127,7 @@ def chip(code, href=None):
 
 # ---------------------------------------------------------------- parse the detailed scheme
 def parse_scheme():
-    d = docx.Document(os.path.join(SRC, "Detailed_Scheme_to_Match_Themes.docx"))
+    d = corrections.document(os.path.join(SRC, "Detailed_Scheme_to_Match_Themes.docx"), "scheme")
     units, u, mode, lesson, sub = [], None, None, None, None
     sections = {}  # generic capture of sections 1 and 5-11 by heading
     cur = None
@@ -204,12 +205,12 @@ def parse_scheme():
                 u["strands"] = x.split(":", 1)[1].split(".")[0].strip()
             if x.startswith("Outcomes addressed"):
                 u["outcomes"] = [c.strip(" .") for c in x.split(":", 1)[1].split(",")]
-    return units, sections
+    return corrections.units(units), sections
 
 
 # ---------------------------------------------------------------- parse the master programme
 def parse_master():
-    d = docx.Document(os.path.join(SRC, "Junior_Cycle_Science_Master_Programme_2026-27_UPDATED.docx"))
+    d = corrections.document(os.path.join(SRC, "Junior_Cycle_Science_Master_Programme_2026-27_UPDATED.docx"), "master")
     sec, h3, out = None, None, {}
     outcomes = {}
     for b in blocks(d):
@@ -465,6 +466,7 @@ def clean_slides(n):
     if not os.path.exists(src):
         return None
     p = Presentation(src)
+    corrections.slides(p, n)
     for s in p.slides:
         if not s.has_notes_slide:
             continue
@@ -673,14 +675,22 @@ def resources_section(u, info, chapters, slides):
     return b
 
 
+def year_units(cell, year, taught):
+    """Units for one year of the outcome map: taught in a lesson first, then those that only touch it, in brackets."""
+    named = {int(x) for x in re.findall(r"U(\d+)", cell)}
+    plain = [x for x in taught if (x - 1) // 4 == year]
+    touch = sorted(named - set(plain))
+    return ", ".join(["U%d" % x for x in plain] + ["(U%d)" % x for x in touch]) or "–"
+
+
 def build_outcomes(units, master, outcomes):
     taught = {}
     for u in units:
-        for o in u["outcomes"]:
+        for o in {x.strip() for l in u["lessons"] for x in l["card"].get("Outcomes", "").split(",") if x.strip()}:
             taught.setdefault(o, []).append(u["n"])
     b = '<div class="wrap"><p class="crumb"><a href="../">JC Science by Theme</a> › Learning outcomes</p><h1 style="font-size:clamp(26px,4vw,38px);margin-bottom:8px">Learning-outcome map</h1>'
     b += '<p class="lead">The specification has 46 learning outcomes: Nature of Science 10, Earth &amp; Space 8, Chemical World 10, Physical World 8 and Biological World 10. They are three-year outcomes, so they are introduced, developed and revisited rather than completed in one unit. The unit columns show where each outcome is taught; a unit in brackets touches the outcome without teaching it directly.</p>'
-    b += '<p class="note">Outcomes taught in one year only, or with no 3rd-Year unit, need regular retrieval to stay secure for the June examination and the Assessment Task. They are flagged below. See the <a href="../teaching/#revision">retrieval and revision plan</a>.</p>'
+    b += '<p class="note">Outcomes taught in one year only, or with no 3rd-Year unit, need regular retrieval to stay secure for the June examination. They are flagged below. See the <a href="../teaching/#revision">retrieval and revision plan</a>.</p>'
     b += '<nav class="toc">' + "".join('<a href="#%s">%s</a>' % (k.lower(), v) for k, v in STRAND_NAMES.items()) + "</nav>"
     for key in ("Nature of Science", "Earth & Space", "Chemical World", "Physical World", "Biological World"):
         items = master.get(("5. Learning-outcome coverage map", key), [])
@@ -695,6 +705,7 @@ def build_outcomes(units, master, outcomes):
             cols = r[2:-1]
             while len(cols) < 3:
                 cols.append("")
+            cols = [year_units(s, k, taught.get(oc, [])) for k, s in enumerate(cols[:3])]
             flag = r[-1]
             flag = re.sub(r"\s*(Now covered by|The Unit \d+ tag was removed|Taught in Unit \d+ Lesson \d+; the).*", "", flag)
             flag = "" if flag.startswith("Spirals") else flag
@@ -781,15 +792,16 @@ def build_teaching(scheme_sections):
             befs.append(x[2])
     b += '<div class="card prose"><h3 style="margin-top:0">Before every practical</h3><ul>%s</ul></div></div>' % "".join("<li>%s</li>" % para(x.replace(", and record the result in the unit Trial Log", "")) for x in befs)
     s8 = S.get("8. Differentiation, inclusion, literacy and numeracy", [])
-    approach = [x for x in s8 if x[0] == "p"][:5]
+    s8p = [x for x in s8 if x[0] == "p" and not x[1].startswith("Heading")]  # sub-headings are added below
+    approach = s8p[:5]
     b += '<h2 class="s" id="approach">Teaching and learning approach (all units)</h2><div class="card prose"><ul>%s</ul></div>' % "".join("<li>%s</li>" % para(x[2]) for x in approach)
     t8 = [x for x in s8 if x[0] == "t"]
     b += '<h2 class="s" id="inclusion">Differentiation and inclusion</h2>' + (table_html(t8[0][2]) if t8 else "")
-    lit = [x[2] for x in s8 if x[0] == "p"][5:8]
+    lit = [x[2] for x in s8p[5:8]]
     b += '<div class="card prose" style="margin-top:14px"><h3 style="margin-top:0">Literacy and numeracy across the programme</h3><ul>%s</ul></div>' % "".join("<li>%s</li>" % para(x) for x in lit)
     s7 = S.get("7. Assessment and Classroom-Based Assessment", [])
     t7 = [x for x in s7 if x[0] == "t"]
-    p7 = [x[2] for x in s7 if x[0] == "p"]
+    p7 = [x[2] for x in s7 if x[0] == "p" and not x[1].startswith("Heading")]
     intro = p7[0]
     bullets = [x.replace("End-of-unit assessments with mark schemes are provided in the companion Unit Assessments document; rubrics", "Rubrics") for x in p7[1:6]]
     b += '<h2 class="s" id="assessment">Assessment</h2><div class="card prose"><p>%s</p><ul>%s</ul></div>' % (para(intro), "".join("<li>%s</li>" % para(x) for x in bullets))
@@ -821,7 +833,7 @@ def build_teaching(scheme_sections):
 
 
 def build_resources():
-    d = docx.Document(os.path.join(SRC, "Student_Resource_Pack.docx"))
+    d = corrections.document(os.path.join(SRC, "Student_Resource_Pack.docx"), "pack")
     out, cur, inlist = [], None, False
     toc = []
     intro_table = None
@@ -866,6 +878,8 @@ def build_resources():
             if inlist:
                 cur.append("</ul>")
                 inlist = False
+            if R[0][0] == "Year" and "CO₂" in R[0][1]:
+                R.append(["2025", "427"])  # NOAA annual mean 427.35 ppm
             blanks = sum(1 for r in R for c in r if not c.strip())
             write = blanks > 0
             twocol_form = all(len(r) <= 2 for r in R) and write
@@ -916,8 +930,8 @@ def build_cba(units, cba_docs):
     b = '<div class="wrap"><p class="crumb"><a href="../">JC Science by Theme</a> › Classroom-Based Assessments</p><h1 style="font-size:clamp(26px,4vw,38px);margin-bottom:8px">Classroom-Based Assessments</h1>'
     b += '<p class="lead">Guidance, sample timelines and planning templates for the two Junior Cycle Science CBAs, and where this programme prepares students for each one. Planning support only: judge student work against the official Features of Quality.</p>'
     b += '<nav class="toc"><a href="#check">Check this year</a><a href="#eei">CBA 1: EEI</a><a href="#ssi">CBA 2: SSI</a><a href="#timelines">Timelines</a><a href="#support">Reasonable support</a><a href="#templates">Templates</a><a href="#after">After the CBA</a></nav>'
-    b += ('<div class="note" id="check" style="margin:6px 0 22px"><b>Check this year\'s arrangements first.</b> Junior Cycle assessment arrangements have changed in recent years. For example, students in the 2023–2026 cohort did not complete the Assessment Task, and schools could choose to complete one or both CBAs in a subject. '
-          'Before you plan dates, read Circular 0062/2026 (Junior Cycle arrangements for 2026/27) and the current key dates from <a href="https://www.oide.ie/" target="_blank" rel="noopener">Oide</a> and the NCCA on <a href="https://www.curriculumonline.ie/junior-cycle/junior-cycle-subjects/science/" target="_blank" rel="noopener">curriculumonline.ie</a>.</div>')
+    b += ('<div class="note" id="check" style="margin:6px 0 22px"><b>Check this year\'s arrangements first.</b> Junior Cycle assessment arrangements have changed in recent years. Under Circular 0062/2026, students in third year in 2026/27 or 2027/28 do not complete the Assessment Task and the final examination carries 100% of the marks. Schools choose one or two CBAs in each subject, with a minimum of one. '
+          'Before you plan dates, read <a href="https://assets.gov.ie/static/documents/c55b45ac/JC_Circular_2026_20-05-26_Eng_clean.pdf" target="_blank" rel="noopener">Circular 0062/2026</a> (Junior Cycle arrangements for 2026/27) and the current key dates from <a href="https://www.oide.ie/" target="_blank" rel="noopener">Oide</a> and the NCCA on <a href="https://www.curriculumonline.ie/junior-cycle/junior-cycle-subjects/science/" target="_blank" rel="noopener">curriculumonline.ie</a>.</div>')
     b += '<div class="g2">'
     b += ('<div class="card prose" id="eei"><h2 style="margin-top:0">🔬 CBA 1: Extended Experimental Investigation</h2>'
           '<p><b>When:</b> 2nd Year, completed by the end of the year, over about three weeks of class time.</p>'
@@ -928,7 +942,7 @@ def build_cba(units, cba_docs):
           '<p><b>When:</b> 3rd Year, usually at the end of the first term or early in the second term, over about three weeks.</p>'
           '<p><b>What students do:</b> research a science-related issue in society, use and evaluate secondary sources, separate evidence from opinion, consider different points of view and reach an evidence-based conclusion. They present it as a report, multimodal presentation, webpage, model or podcast.</p>'
           '<p><b>Where this programme prepares for it:</b> source and claims work in 2nd Year Units 5 and 8, then 3rd Year Units 9 and 10. Good rehearsals:</p><ul>'
-          '<li>%s</li><li>%s</li><li>%s</li><li>%s (direct preparation)</li><li>%s</li></ul></div>') % (lk(7, 9), lk(5, 8), lk(10, 8), lk(10, 9), lk(12, 9))
+          '<li>%s</li><li>%s</li><li>%s</li><li>%s (direct preparation)</li></ul></div>') % (lk(7, 9), lk(5, 8), lk(10, 8), lk(10, 9))
     b += "</div>"
     b += '<h2 class="s" id="timelines">Sample three-week timelines</h2><p class="lead">Assumes four class periods a week. Move the weeks to fit your timetable and the dates in your school calendar.</p>'
     for name, rows in (("CBA 1: Extended Experimental Investigation (2nd Year)", extras.TIMELINE_EEI), ("CBA 2: Science in Society Investigation (3rd Year)", extras.TIMELINE_SSI)):
@@ -1180,7 +1194,7 @@ def build_student_unit(units, i, info, chapters):
             if w and w.lower() not in seen:
                 seen.add(w.lower())
                 words.append(w)
-    defs = extras.simple_defs(words, chapters)
+    defs = extras.simple_defs(words, chapters, n)
     b += '<h2 class="s" id="keywords">Key words</h2><p class="lead" style="margin-bottom:10px">%d words for this unit. Hide the meanings and test yourself: tap a word to check.</p>' % len(defs)
     b += '<p><button class="tbtn" id="kwtoggle" type="button">Hide the meanings to test yourself</button></p><dl class="skw" id="kwl">%s</dl>' % "".join(
         "<div><dt>%s</dt><dd>%s</dd></div>" % (e(w), e(d) if d else "Write your own meaning in your copy.") for w, d in defs)
@@ -1297,6 +1311,7 @@ def main():
     build_finder(units)
     build_planner(units)
     build_students(units, infos)
+    corrections.check()
     print("built", len(units), "units,", sum(len(u["lessons"]) for u in units), "lesson cards ->", OUT)
 
 

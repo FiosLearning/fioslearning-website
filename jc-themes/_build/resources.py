@@ -199,8 +199,17 @@ def glossary(chapters):
     return g
 
 
-def find_def(g, w):
+def sense(unit, w):
+    """(full, simple) meaning when a word needs a different one from the first chapter that defines it."""
+    from definitions import SENSES
+    w = w.lower().strip()
+    return SENSES.get((unit, w)) or SENSES.get((None, w))
+
+
+def find_def(g, w, unit=None):
     from definitions import DEFS
+    if sense(unit, w):
+        return sense(unit, w)[0]
     lo = {k.lower(): v for k, v in DEFS.items()}
     w = w.lower().strip()
     for cand in (w, w.rstrip("s"), w + "s", w.rstrip("es")):
@@ -225,7 +234,7 @@ def revision_body(u, colour, slugs, chapters, clean):
             if w and w.lower() not in seen:
                 seen.add(w.lower())
                 words.append(w)
-    defined = [(w, find_def(g, w)) for w in words]
+    defined = [(w, find_def(g, w, u["n"])) for w in words]
     b += '<h2>Key words for this unit</h2><table class="kwt"><tbody>%s</tbody></table>' % "".join("<tr><td>%s</td><td>%s</td></tr>" % (e(w), e(d) if d else '<span class="small">Write your own definition: ____________________________________________</span>') for w, d in defined)
     for s in slugs:
         n = int(s.split("-")[0])
@@ -249,7 +258,9 @@ def quiz_body(u, colour, slugs, chapters, answers=True):
             qs = [q for q in c["q"] if q.get("o")]
             mc = [q for q in qs if len(q["o"]) > 2]
             pool.append(mc + [q for q in qs if len(q["o"]) <= 2])
-    picked, i = [], 0
+    from quiz_fixes import EXTRA_QUESTIONS, prepare
+    pool = prepare(u["n"], pool)
+    picked, i = list(EXTRA_QUESTIONS.get(u["n"], [])), 0
     while len(picked) < 20 and any(pool):
         p = pool[i % len(pool)]
         if p:
