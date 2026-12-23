@@ -1,6 +1,6 @@
 /* FIOS Learning: small shared helpers loaded on every page.
    1. A "Skip to main content" link for keyboard and screen-reader users.
-   2. Descriptive browser-tab titles on Physics and Ag Science chapter views.
+   2. Descriptive browser-tab titles on Physics, Chemistry and Ag Science chapter views.
    3. A simple "Report a problem" form that opens the visitor's email, with no account needed.
    4. A subject switcher on the "← Subjects" button in every subject's top bar.
    5. A "Back to top" button on phones once the page has been scrolled a long way.
@@ -31,7 +31,7 @@ function skip(){
 /* 2. tab titles for hash routes that do not set their own */
 function titles(){
   var base=document.title;
-  if(!/Leaving Cert (Physics|Agricultural Science)/.test(base))return;
+  if(!/Leaving Cert (Physics|Chemistry|Agricultural Science)/.test(base))return;
   var subj=base.split("·").pop().trim();
   function upd(){
     setTimeout(function(){
@@ -86,7 +86,7 @@ function feedback(){
 
 /* 4. subject switcher: the "← Subjects" button opens a short list of every FIOS subject.
    The button is still a plain link to the landing page if this script does not run. */
-var SUBJECTS=[["","All subjects (home)"],["jc/","Junior Cycle Science"],["jc-themes/","JC Science by Theme"],["physics/","Leaving Cert Physics"],["ag/","Leaving Cert Ag Science"],["ty/","TY Science"],["find/","Resource Finder"]];
+var SUBJECTS=[["","All subjects (home)"],["jc/","Junior Cycle Science"],["jc-themes/","JC Science by Theme"],["physics/","Leaving Cert Physics"],["chemistry/","Leaving Cert Chemistry"],["ag/","Leaving Cert Ag Science"],["ty/","TY Science"],["find/","Resource Finder"]];
 function switcher(){
   var b=document.querySelector("a.back");if(!b)return;
   var root=ROOT||b.href,here=location.href.split("#")[0].split("?")[0];
@@ -195,7 +195,7 @@ function track(){
   function rec(){
     var c=courseOf(),h=location.hash,p=location.pathname;if(!c)return;
     if(!(/^#ch\d+$/.test(h)||/\/(chapters|unit-\d+)\//.test(p)||/^#m-[\w-]+$/.test(h)))return;
-    setTimeout(function(){var el=document.querySelector("main h1,#app h2,#app h1,h1"),t=el?el.textContent.replace(/\s+/g," ").trim():pageTitle();
+    setTimeout(function(){var el=[].filter.call(document.querySelectorAll("main h1,#app h2,#app h1,h1"),function(x){return x.offsetParent})[0],t=el?el.textContent.replace(/\s+/g," ").trim():pageTitle();
       lset(LK,{c:c,t:t.slice(0,90),u:location.href.replace(/[?&]as=\w+/,""),ts:Date.now()})},900);
   }
   window.addEventListener("hashchange",rec);rec();

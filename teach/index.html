@@ -28,6 +28,7 @@
   <a class="card course" style="--c:var(--jc)" href="../junior/?for=teacher"><b>Junior Cycle Science</b><span>37 chapters or 12 themed units: worksheets, practicals, lesson cards with slides and plans, year planner, CBA support</span></a>
   <a class="card course" style="--c:var(--ty)" href="../ty/"><b>TY Science</b><span>Modules, one-off lessons and 11 physics missions: slides, worksheet and teacher plan for every class</span></a>
   <a class="card course" style="--c:var(--ph)" href="../physics/#teach"><b>Leaving Cert Physics</b><span>31 chapters: pick a chapter to see its slides, lesson plans, worksheets, tests and experiments together</span></a>
+  <a class="card course" style="--c:var(--ch)" href="../chemistry/#teach"><b>Leaving Cert Chemistry</b><span>26 chapters: pick a chapter to see its notes, worksheets, tests, A3 poster and experiments together</span></a>
   <a class="card course" style="--c:var(--ag)" href="../ag/#res"><b>Leaving Cert Ag Science</b><span>32 chapters: scheme of work, exam questions with marking schemes, practicals, SPAs and the IIS</span></a>
 </div>
 
@@ -54,7 +55,7 @@
 try{if(!localStorage.getItem("fios-mode")){localStorage.setItem("fios-mode",JSON.stringify("teacher"));document.documentElement.classList.add("fios-teacher")}}catch(e){}
 function get(){try{return JSON.parse(localStorage.getItem("fios-pins"))||[]}catch(e){return []}}
 function put(p){try{localStorage.setItem("fios-pins",JSON.stringify(p))}catch(e){}}
-var C={"Junior Cycle Science":"var(--jc)","JC Science by Theme":"var(--jt)","TY Science":"var(--ty)","Leaving Cert Physics":"var(--ph)","Leaving Cert Ag Science":"var(--ag)"};
+var C={"Junior Cycle Science":"var(--jc)","JC Science by Theme":"var(--jt)","TY Science":"var(--ty)","Leaving Cert Physics":"var(--ph)","Leaving Cert Chemistry":"var(--ch)","Leaving Cert Ag Science":"var(--ag)"};
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function draw(){var p=get(),b=document.getElementById("pins");
   if(!p.length){b.innerHTML='<div class="empty">Nothing pinned yet. Open a chapter, unit or module you are teaching, then choose <b>Teacher tools</b> and <b>Pin to My classes</b>. It will appear here next time.</div>';return}
