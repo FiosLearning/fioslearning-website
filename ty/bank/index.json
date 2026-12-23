@@ -2144,14 +2144,14 @@
     {
      "n": 5,
      "folder": "L05",
-     "title": "Extract Your DNA",
+     "title": "Extract Fruit DNA",
      "topic": "Biology",
      "minutes": 60,
      "room": "lab",
      "prep": 20,
      "laptops": false,
-     "big": "Can you see your own DNA with things from a kitchen?",
-     "blurb": "Students pull DNA out of fruit, then out of their own cheek cells, and fish it out as white threads.",
+     "big": "Can you pull DNA out of a fruit with things from a kitchen?",
+     "blurb": "Students pull DNA out of fruit, fish it out as white threads, and test if the recipe still works without soap.",
      "extras": [
       {
        "file": "step-cards.pdf",

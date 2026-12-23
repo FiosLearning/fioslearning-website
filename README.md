@@ -5,6 +5,7 @@
 **Grow what you know.** Free revision sites for Leaving Certificate Agricultural Science, Physics, Chemistry and Biology, and Junior Cycle Science, plus Transition Year Science modules, with a landing page where students pick their subject. *Fios* is the Irish word for knowledge.
 
 - `index.html`: landing page with the teacher or student choice, search across every subject and key words of the day
+  - Its "Just added" row under the search box is typed by hand in `index.html`: update or remove it when those links are no longer new
 - `ag/`: Agricultural Science site (32 chapters)
 - `physics/`: Physics site (31 chapters)
 - `chemistry/`: Chemistry site (26 chapters)

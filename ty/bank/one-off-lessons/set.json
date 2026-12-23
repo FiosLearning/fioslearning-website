@@ -878,30 +878,30 @@
   {
    "n": 5,
    "folder": "L05",
-   "title": "Extract Your DNA",
+   "title": "Extract Fruit DNA",
    "topic": "Biology",
    "minutes": 60,
    "room": "lab",
    "prep": 20,
    "laptops": false,
-   "big": "Can you see your own DNA with things from a kitchen?",
-   "blurb": "Students pull DNA out of fruit, then out of their own cheek cells, and fish it out as white threads.",
+   "big": "Can you pull DNA out of a fruit with things from a kitchen?",
+   "blurb": "Students pull DNA out of fruit, fish it out as white threads, and test if the recipe still works without soap.",
    "learn": [
     "Take DNA out of a fruit using soap, salt and cold alcohol.",
-    "See your own DNA, if you choose to.",
+    "Run a fair test to find out if soap matters.",
     "Explain what each ingredient does."
    ],
    "hook": [
     "What is in this tube?",
     "Hold up a tube of strawberry DNA that you made before class. Do not say what it is. Take guesses.",
     "Cut a 2 metre piece of thread and scrunch it between finger and thumb. Say: \"This much is squashed into a cell too small to see.\"",
-    "Say: \"By the end of class you can have your own in a tube.\""
+    "Say: \"By the end of class you will have fished some out yourself.\""
    ],
    "plan": [
     [
      "0–5",
      "Hook: What is in this tube?",
-     "Hold up a tube of strawberry DNA that you made before class. Do not say what it is. Take guesses. Cut a 2 metre piece of thread and scrunch it between finger and thumb. Say: \"This much is squashed into a cell too small to see.\" Say: \"By the end of class you can have your own in a tube.\""
+     "Hold up a tube of strawberry DNA that you made before class. Do not say what it is. Take guesses. Cut a 2 metre piece of thread and scrunch it between finger and thumb. Say: \"This much is squashed into a cell too small to see.\" Say: \"By the end of class you will have fished some out yourself.\""
     ],
     [
      "5–9",
@@ -915,23 +915,23 @@
     ],
     [
      "14–26",
-     "Do it: Make fruit soup",
-     "Put the fruit in the double bag. Push out the air, seal it and mash for 2 minutes. Add 30 ml of the soapy salt mix. Mash gently for 1 minute. Try not to make foam. Pour it into the filter. Leave it to drip into a clear cup."
+     "Do it: Tube A: with soap",
+     "Put the fruit in a double bag. Push out the air, seal it and mash for 2 minutes. Add 30 ml of the soap mix. Mash gently for 1 minute. Try not to make foam. Pour it into the filter. Leave it to drip into a clear cup."
     ],
     [
      "26–38",
-     "Do it: Your own cells (your choice)",
-     "In the clean area, swirl the salt water around your mouth for 30 seconds. Rub your cheeks with your teeth. Spit it back into your own cup. Pour it into your tube. Add 1 teaspoon (5 ml) of the diluted soap. Rock it gently for 2 minutes. Do not shake."
+     "Do it: Tube B: no soap",
+     "Predict: what will happen if you leave out the soap? Do it all again with the same amount of fruit and 30 ml of the no-soap mix. Keep the mashing time the same. Label two tubes A and B. Put 15 ml (3 teaspoons) of the matching juice in each."
     ],
     [
      "38–46",
      "Do it: Cold alcohol",
-     "Tilt the tube. Your teacher or the Pourer adds the same amount of cold alcohol, slowly, down the side. Do not move it for 3 minutes. Watch the line where the layers meet. Turn a skewer slowly in the white threads. Lift some out and measure the clump."
+     "Tilt each tube. Your teacher or the Pourer adds 15 ml of cold alcohol, slowly, down the side. Do not move them for 3 minutes. Watch the line where the layers meet. Turn a skewer slowly in the white threads. Measure the clump in A and in B."
     ],
     [
      "46–55",
      "Share and explain",
-     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"Which fruit gave the biggest clump?\" Ask: \"Was your own DNA easier or harder to see?\" Explain the science, then students do section 5."
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"Which fruit gave the biggest clump?\" Ask: \"What changed when you left out the soap?\" Explain the science, then students do section 5."
     ],
     [
      "55–60",
@@ -942,52 +942,57 @@
    "equipment": [
     [
      "Strawberries, kiwis and ripe bananas",
-     "4, 2 and 1",
-     "2 groups do each fruit. Use 2 strawberries, half a kiwi or a quarter banana per group"
+     "10, 2 and 1",
+     "2 groups do each fruit. For each bag use 2 strawberries, half a kiwi or a quarter banana. 2 strawberries are for the hook"
     ],
     [
      "Freezer bags with a seal",
-     "12",
-     "2 per group, one inside the other"
+     "26",
+     "4 per group (2 double bags), plus 2 for the hook"
     ],
     [
      "Washing-up liquid",
-     "60 ml",
-     ""
+     "20 ml",
+     "4 teaspoons"
     ],
     [
      "Table salt",
-     "20 g",
+     "15 g",
+     "2 teaspoons, plus spare"
+    ],
+    [
+     "Tap water",
+     "500 ml",
      ""
     ],
     [
-     "Drinking water",
-     "1.5 litres",
-     "Tap water is fine"
-    ],
-    [
      "Ethanol, 90% or stronger",
-     "500 ml",
+     "300 ml",
      "Ice cold. Methylated spirits or 90% isopropyl alcohol also work"
     ],
     [
      "Coffee filters and funnels",
-     "6 of each",
-     ""
+     "13 of each",
+     "2 per group, plus 1 for the hook"
     ],
     [
-     "Clear cups or boiling tubes",
-     "36",
-     "1 per group and 1 per student, plus spares"
+     "Clear cups",
+     "13",
+     "To catch the juice"
     ],
     [
-     "New paper cups",
-     "24",
-     "For the cheek rinse"
+     "Boiling tubes or narrow clear cups",
+     "13",
+     "Tube A and tube B for each group, plus 1 for the hook"
+    ],
+    [
+     "Labels or a marker",
+     "6",
+     "To mark A and B"
     ],
     [
      "Wooden skewers, blunt end",
-     "30",
+     "15",
      "Or cocktail sticks"
     ],
     [
@@ -1003,33 +1008,30 @@
    ],
    "before": [
     "Chill the alcohol: stand the closed, labelled bottle in ice for at least 30 minutes. Do not put it in an ordinary freezer or fridge, because the vapour can catch fire.",
-    "Fruit mix: 200 ml water + 4 teaspoons washing-up liquid + 1 teaspoon salt. Stir gently.",
-    "Cheek rinse: 500 ml drinking water + 1 level teaspoon salt, in a clean jug. Pour 10 ml into each new paper cup.",
-    "Soap for cheek cells: 1 part washing-up liquid to 3 parts water.",
-    "Make one tube for the hook. Pick a clean place away from the benches for the cheek rinse, such as the corridor."
+    "Soap mix: 220 ml water + 4 teaspoons washing-up liquid + 1 teaspoon salt. Stir gently. Label it.",
+    "No-soap mix: 220 ml water + 1 teaspoon salt. Label it.",
+    "Make one strawberry tube for the hook, using the soap mix."
    ],
    "safety": [
     "The alcohol is highly flammable. No flames, no hot plates and good air flow. Keep the bottle with the teacher.",
     "Wear eye protection. Do not drink or taste anything in this lesson.",
-    "Using your own cells is your choice. You do not have to give a reason. Only touch your own cup and tube.",
-    "Do the rinse in the clean area with a new cup. Swirl and spit. Do not swallow.",
+    "Use fruit only. Do not test anything from a person.",
     "Check for fruit allergies, especially kiwi and strawberry.",
     "Never let bleach touch the alcohol tubes, or a sink you have just poured alcohol into. Bleach and alcohol can make harmful fumes.",
-    "Teacher clears up the tubes, wearing gloves. Pour them down the sink a few at a time with plenty of running water, away from flames. Rinse the empty tubes, then bag and bin them, or soak them in a lab disinfectant that has no chlorine or bleach.",
-    "Cheek rinse cups hold no alcohol. Bag and bin them. If you want to disinfect them first, do it in a separate basin, well away from the alcohol."
+    "Teacher clears up the tubes, wearing gloves. Pour them down the sink a few at a time with plenty of running water, away from flames. Rinse the empty tubes, then bag and bin them, or soak them in a lab disinfectant that has no chlorine or bleach."
    ],
    "explain": "Soap opens cells: It breaks up the fatty membranes and the DNA spills out. Salt helps it clump: DNA strands push each other away. Salt lets them come together. Alcohol shows it: DNA does not dissolve in cold alcohol, so it comes out as threads. All life uses it: A strawberry, a banana and you all store instructions in DNA.",
-   "expect": "Strawberry: Usually the biggest and easiest clump. White threads and bubbles appear within a few minutes. Kiwi: Good clump, often a little slower. Banana: Works, but the mix is thick and slow to filter. Cheek cells: Much less: thin, cloudy wisps where the layers meet. Some students will see very little. That is normal. The white stuff is DNA with some protein stuck to it.",
+   "expect": "Strawberry: Usually the biggest and easiest clump. White threads and bubbles appear within a few minutes. Kiwi: Good clump, often a little slower. Banana: Works, but the mix is thick and slow to filter. Tube B: no soap: Usually a smaller or cloudier clump. Some white jelly can still appear, because mashing breaks some cells and pectin also comes out in alcohol. Results vary, so compare all six groups. The white stuff is DNA mixed with some protein and pectin (the jelly in fruit).",
    "tips": [
-    "Hand out the tubes like they are precious. Nobody drops their own DNA.",
+    "Hand out the tubes like they are precious. Nobody drops the DNA.",
     "Fishing contest: the longest thread that stays on the skewer for 5 seconds wins.",
     "End with the \"who owns your DNA?\" vote. Every student has a view on it.",
     "No threads appear: The alcohol is not cold or strong enough, or the layers were mixed. Pour a new sample more slowly.",
     "The filter is blocked: Use a sieve, or give the bag 2 more minutes to settle and pour off the top.",
     "Too much foam: Wait for it to settle. Mash more gently next time.",
-    "Nothing from the cheek cells: Rub harder with the teeth next time, or rinse for a full 60 seconds. Share a neighbour's result."
+    "Tubes A and B look the same: That is a real result. Ask what else might have changed, then look at the class table."
    ],
-   "extension": "Strawberry cells have 8 copies of each chromosome. You have 2. How might that change your results?",
+   "extension": "Strawberry cells have 8 copies of each chromosome. Bananas have 3. How might that change your results?",
    "home": "Pick one colour for each letter: A, T, C and G. Write any 10 letters using only A, T, C and G. This is your first strand. Make the second strand. A pairs with T, and C pairs with G. Join the two strands as a chain or bracelet. Twist it.",
    "keywords": [
     [
