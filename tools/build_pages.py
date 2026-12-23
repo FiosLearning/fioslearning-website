@@ -263,7 +263,28 @@ def ty():
         URLS.append(page(folder, "%s – TY Science module | FIOS Learning" % m["title"], desc, m["title"], "Transition Year Science module",
                          [("Home", ""), ("TY Science", "ty/"), (m["title"], folder + "/")], body, "#6a3fa0", up))  # TY Science accent, the same on every module page
 
-lc("physics"); lc("ag"); jc(); ty()
+# ---------------- TY Missions: one page that lists all the missions ----------------
+def missions():
+    f = os.path.join(ROOT, "ty", "missions", "missions.json")
+    if not os.path.exists(f): return
+    D = json.load(open(f)); M = D["missions"]; folder = "ty/missions"; up = "../../"
+    def links(rows):
+        return "".join('<a href="%s">%s</a><span class="fmt">%s</span>' % (E(u), E(t), E(fmeta(folder + "/" + u))) for t, u in rows if os.path.exists(os.path.join(ROOT, folder, u)))
+    body = '<p class="lead">%d one-off physics missions for Transition Year. Each one fills a 50-minute class, uses basic equipment and stands alone, so students can join in any week.</p>' % len(M)
+    body += actions([("Open the missions", up + "ty/#missions")])
+    h = '<ol class="lessons">'
+    for x in M:
+        p = x["folder"] + "/"
+        h += '<li><h3><a href="%s">Mission %d: %s</a></h3><p>%s</p><div class="lf">%s</div></li>' % (up + "ty/#m-missions-%d" % x["n"], x["n"], E(x["title"]), E(x["big"]), links(
+            [("Slides", p + "slides.pptx"), ("Worksheet", p + "worksheet.pdf"), ("Teacher guide", p + "teacher-guide.pdf"), ("Answer key", p + "answer-key.pdf"), ("At-home version", p + "missed-it.pdf"), ("A3 poster", p + "poster.pdf")]))
+    body += section("Missions (%d)" % len(M), h + "</ol>", "missions")
+    if D.get("programme"):
+        body += section("Whole programme", '<div class="lf">%s</div>' % links([(f["title"], "programme/" + f["file"]) for f in D["programme"]]), "programme")
+    desc = "Free Transition Year physics missions: %d one-off 50-minute classes with PowerPoint slides, worksheets, teacher guides and at-home versions, plus a passport and certificates." % len(M)
+    URLS.append(page(folder, "TY Physics Missions | FIOS Learning", desc, "TY Physics Missions", "Transition Year Science",
+                     [("Home", ""), ("TY Science", "ty/"), ("TY Physics Missions", folder + "/")], body, "#6a3fa0", up))
+
+lc("physics"); lc("ag"); jc(); ty(); missions()
 
 top = ["", "find/", "this-day/", "jc/", "physics/", "ag/", "ty/"]
 # JC Science by Theme is hand-built, not generated here, so list its home page and every sub-page on disk
@@ -302,5 +323,5 @@ def footer_links(sub, label):
 footer_links("physics", "Chapter overview pages")
 footer_links("ag", "Chapter overview pages")
 footer_links("jc", "Chapter overview pages")
-footer_links("ty", "Module overview pages")
+footer_links("ty", "Module and mission overview pages")
 print("footer links added")
