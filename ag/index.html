@@ -3002,7 +3002,8 @@ study=function(){
 var CASES=null/* loaded from cases.json when needed (same data that used to be embedded here) */;
 function loadC(cb,quiet){if(CASES)return cb();fetch('cases.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(j){CASES=j;cb()}).catch(function(){if(!quiet)app.innerHTML='<p>The case studies could not be loaded. Please refresh the page.</p>'})}
 function caseCh(x){return x.c.concat(x.also)}
-function caseTile(x,k,done){return '<a class="tile" style="--c:'+k+'" href="#case-'+x.id+'"><span class="e">📰</span><span><b>'+esc(x.title)+(done[x.id]!=null?' ✓':'')+'</b><small>'+esc(x.src.split(' (')[0])+' · '+esc(x.date.split(' (')[0])+'</small></span></a>'}
+function isAud(x){return x.kind==='audio'}
+function caseTile(x,k,done){return '<a class="tile" style="--c:'+k+'" href="#case-'+x.id+'"><span class="e">'+(isAud(x)?'🎧':'📰')+'</span><span><b>'+esc(x.title)+(done[x.id]!=null?' ✓':'')+'</b><small>'+(isAud(x)?'Podcast · '+esc(x.len)+' · ':'')+esc(x.src.split(' (')[0])+' · '+esc(x.date.split(' (')[0])+'</small></span></a>'}
 function casesPage(){
   hero.style.display='none';nav('study');
   loadC(function(){
@@ -3023,17 +3024,23 @@ function casePage(id){
     var i=-1;CASES.forEach(function(x,j){if(x.id===id)i=j});if(i<0){casesPage();return}
     var x=CASES[i],k=col(x.c[0]),tot=x.qs.reduce(function(a,q){return a+q.m},0),done=LS.get('lcp_case',{});
     var h='<div class="crumb"><a href="#study">Study</a><span>/</span><a href="#cases">Case studies</a><span>/</span><span>Case '+x.n+'</span></div>';
-    h+='<div class="ban" style="--c:'+k+'"><span class="em">📰</span><div><h2>'+esc(x.title)+'</h2><p>Source: '+esc(x.src)+' · '+esc(x.date)+'</p><div class="chips">'+caseCh(x).map(function(n){return '<a href="#ch'+pad(n)+'" style="color:inherit;text-decoration:none"><span>Chapter '+n+': '+esc(ttl(D.chapters[n-1]))+'</span></a>'}).join('')+'</div></div></div>';
+    h+='<div class="ban" style="--c:'+k+'"><span class="em">'+(isAud(x)?'🎧':'📰')+'</span><div><h2>'+esc(x.title)+'</h2><p>'+(isAud(x)?'Podcast: ':'Source: ')+esc(x.src)+' · '+esc(x.date)+'</p><div class="chips">'+caseCh(x).map(function(n){return '<a href="#ch'+pad(n)+'" style="color:inherit;text-decoration:none"><span>Chapter '+n+': '+esc(ttl(D.chapters[n-1]))+'</span></a>'}).join('')+'</div></div></div>';
+    if(isAud(x)){
+      h+='<div class="labbox"><h3>Listen to the episode</h3><audio controls preload="none" style="width:100%;margin:6px 0 4px" src="'+esc(x.audio)+'">Your browser cannot play this audio. Use the link below.</audio><p><small class="hint">'+esc(x.len)+'. The audio plays from the publisher\'s own site. Each question says where in the episode to listen.</small></p><p><a href="'+esc(x.url)+'" target="_blank" rel="noopener" style="color:var(--accent);font-weight:700">Open the episode page ↗</a></p>';
+      if(x.guide)h+='<h3 style="margin-top:14px">What is covered</h3><table class="tb" style="width:100%">'+x.guide.map(function(g){return '<tr><th style="white-space:nowrap">'+'<button type="button" class="seek" data-seek="'+esc(g[0])+'" style="font:inherit;font-weight:700;color:var(--accent);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline">'+('▶ ')+esc(g[0])+'</button>'+'</th><td>'+esc(g[1])+'</td></tr>'}).join('')+'</table>';
+      h+='<h3 style="margin-top:14px">Summary</h3>'+x.summary.map(function(p){return '<p>'+esc(p)+'</p>'}).join('')+'<p><small class="hint">The summary is written in our own words from a transcript of the episode. Figures are as stated by the speakers.</small></p></div>';
+    }else
     h+='<div class="labbox"><h3>The story</h3>'+x.summary.map(function(p){return '<p>'+esc(p)+'</p>'}).join('')+'<p><a href="'+esc(x.url)+'" style="color:var(--accent);font-weight:700">Read the original article ↗</a> <button type="button" class="qbtn alt" id="cpy" style="margin:0 0 0 6px;padding:6px 12px;font-size:.85rem">Copy link</button><br><small class="hint" style="overflow-wrap:anywhere">'+esc(x.url)+'</small><br><small class="hint">The summary is written in our own words; figures are as reported in the article. If the link does not open, copy it into a new browser tab.</small></p></div>';
     h+='<div class="labbox"><h3>Key data</h3><table class="tb" style="width:100%">'+x.facts.map(function(f){return '<tr><th>'+esc(f[0])+'</th><td>'+esc(f[1])+'</td></tr>'}).join('')+'</table></div>';
     h+='<div class="labbox"><h3>Questions ('+tot+' marks)</h3><p class="hint">Original practice questions, not official SEC questions. Write your answer, then reveal the marking scheme and give yourself marks.</p>';
     x.qs.forEach(function(q,j){
-      h+='<div style="border-top:1px solid var(--line);padding-top:10px;margin-top:10px"><p><b>'+String.fromCharCode(97+j)+')</b> '+esc(q.q)+' <b>['+q.m+']</b></p><textarea id="ca'+j+'" rows="3" style="width:100%;font:inherit;padding:8px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)"></textarea>';
+      h+='<div style="border-top:1px solid var(--line);padding-top:10px;margin-top:10px"><p><b>'+String.fromCharCode(97+j)+')</b> '+esc(q.q)+' <b>['+q.m+']</b>'+(q.t?' <small class="hint">🎧 listen from '+'<button type="button" class="seek" data-seek="'+esc(q.t)+'" style="font:inherit;font-weight:700;color:var(--accent);background:none;border:0;padding:0;cursor:pointer;text-decoration:underline">'+('')+esc(q.t)+'</button>'+'</small>':'')+'</p><textarea id="ca'+j+'" rows="3" style="width:100%;font:inherit;padding:8px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)"></textarea>';
       h+='<div style="margin-top:6px"><button type="button" class="qbtn alt" style="margin:0;padding:8px 14px" data-r="'+j+'">Show marking scheme</button></div><div id="cm'+j+'" hidden style="margin-top:8px"><ul>'+q.ms.map(function(m){return '<li>'+esc(m)+'</li>'}).join('')+'</ul><label>My mark <select id="cs'+j+'" data-s="1">'+Array.apply(null,Array(q.m+1)).map(function(_,v){return '<option value="'+v+'">'+v+'</option>'}).join('')+'</select> / '+q.m+'</label></div></div>';
     });
     h+='<div style="margin-top:14px"><button type="button" class="qbtn" id="csv" style="margin:0">Save my score</button> <span class="hint" id="ctot">'+(done[x.id]!=null?'Last score: '+done[x.id]+' / '+tot:'')+'</span></div></div>';
     h+='<div class="pn">'+(i>0?'<a href="#case-'+CASES[i-1].id+'">← Case '+(i)+'</a>':'<span></span>')+(i<CASES.length-1?'<a href="#case-'+CASES[i+1].id+'">Case '+(i+2)+' →</a>':'<span></span>')+'</div>';
     app.innerHTML=h;
+    app.querySelectorAll('[data-seek]').forEach(function(b){b.onclick=function(){var a=app.querySelector('audio');if(!a)return;var p=b.getAttribute('data-seek').split(':'),t=(+p[0])*60+(+p[1]);function go(){a.currentTime=t;var r=a.play();if(r&&r.catch)r.catch(function(){})}if(a.readyState>0)go();else{a.addEventListener('loadedmetadata',go,{once:true});a.load()}}});
     var cp=document.getElementById('cpy');if(cp)cp.onclick=function(){var ok=function(){cp.textContent='Copied ✓'},no=function(){cp.textContent='Select the link below to copy'};try{navigator.clipboard.writeText(x.url).then(ok,no)}catch(e){no()}};
     app.querySelectorAll('[data-r]').forEach(function(b){b.onclick=function(){var m=document.getElementById('cm'+b.getAttribute('data-r'));m.hidden=!m.hidden;b.textContent=m.hidden?'Show marking scheme':'Hide marking scheme'}});
     function sum(){var s=0;x.qs.forEach(function(q,j){s+=+document.getElementById('cs'+j).value});return s}
@@ -3054,7 +3061,7 @@ chapter=function(n){
     if(location.hash!=='#ch'+pad(n))return;
     var l=CASES.filter(function(x){return caseCh(x).indexOf(n)>-1});if(!l.length)return;
     var k=col(n),done=LS.get('lcp_case',{}),pn=app.querySelector('.pn');
-    var s='<section class="stage" style="--c:'+k+'"><h3><i>📰</i>In the news: case studies</h3><p class="sec-s" style="margin-top:-4px">Real Irish farming stories linked to this chapter, with exam-style questions.</p><div class="tiles">'+l.map(function(x){return caseTile(x,k,done)}).join('')+'</div></section>';
+    var s='<section class="stage" style="--c:'+k+'"><h3><i>📰</i>In the news: case studies</h3><p class="sec-s" style="margin-top:-4px">Real Irish farming stories'+(l.some(isAud)?' and podcasts':'')+' linked to this chapter, with exam-style questions.</p><div class="tiles">'+l.slice().sort(function(a,b){return isAud(b)-isAud(a)}).map(function(x){return caseTile(x,k,done)}).join('')+'</div></section>';
     if(pn)pn.insertAdjacentHTML('beforebegin',s);else app.insertAdjacentHTML('beforeend',s);
   },true);
 };
@@ -3075,7 +3082,7 @@ search=function(t){
   _searchC(t);
   loadC(function(){
     if(q.value.trim().toLowerCase()!==t.toLowerCase().trim())return;
-    var w=t.toLowerCase().trim().split(/\s+/),hits=CASES.filter(function(x){var hay=(x.title+' '+x.src+' '+x.summary.join(' ')+' '+x.facts.map(function(f){return f.join(' ')}).join(' ')+' '+caseCh(x).map(function(n){return 'chapter '+n+' '+ttl(D.chapters[n-1])}).join(' ')).toLowerCase();return w.every(function(v){return hay.indexOf(v)>-1})});
+    var w=t.toLowerCase().trim().split(/\s+/),hits=CASES.filter(function(x){var hay=(x.title+' '+x.src+' '+(isAud(x)?'podcast audio listen ':'')+x.summary.join(' ')+' '+x.facts.map(function(f){return f.join(' ')}).join(' ')+' '+caseCh(x).map(function(n){return 'chapter '+n+' '+ttl(D.chapters[n-1])}).join(' ')).toLowerCase();return w.every(function(v){return hay.indexOf(v)>-1})});
     if(!hits.length)return;
     var done=LS.get('lcp_case',{}),h='<h2 style="margin-top:22px">'+hits.length+' case stud'+(hits.length===1?'y':'ies')+'</h2><div class="tiles" style="margin-top:12px">'+hits.map(function(x){return caseTile(x,col(x.c[0]),done)}).join('')+'</div>';
     app.insertAdjacentHTML('beforeend',h);
