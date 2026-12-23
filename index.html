@@ -113,7 +113,7 @@ a{color:inherit}button{font:inherit;color:inherit}
   <div class="kicker"><a class="logo" href="./" aria-label="FIOS Learning home"><svg viewBox="0 0 64 64" width="46" height="46" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#16324F"/><path d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/><path d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/><path d="M15 33.5h26" stroke="#4FC3C3" stroke-width="5.5" stroke-linecap="round"/><circle cx="48" cy="33.5" r="3.8" fill="#FFD166"/></svg><span class="wm"><b>fios</b> learning</span></a><span class="tagl">Grow what you know</span></div>
   <div class="hero-main">
   <h1>Free science resources for Irish schools<span>Tell us who you are and we&#8217;ll show you what you need.</span></h1>
-  <div class="stats" id="stats"><div><b>161</b>chapters</div><div><b>3,023</b>resources</div><div><b>2,659</b>key words</div><div><b>112</b>lesson cards</div><div><b>6</b>courses</div></div>
+  <div class="stats" id="stats"><div><b>161</b>chapters</div><div><b>4,015</b>resources</div><div><b>2,659</b>key words</div><div><b>112</b>lesson cards</div><div><b>6</b>courses</div></div>
   <div class="who" id="who">
     <a class="pick" href="teach/" data-m="teacher"><span class="pe" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0B1A2B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M7 9h6M7 12h4"/></svg></span><span class="pt"><strong>I&#8217;m a teacher</strong><small>Lesson plans, slides, worksheets, tests and schemes of work. No games or points.</small></span><span class="pa" aria-hidden="true">→</span></a>
     <a class="pick st" href="learn/" data-m="student"><span class="pe" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0B1A2B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg></span><span class="pt"><strong>I&#8217;m a student</strong><small>Revise chapter by chapter with notes, quizzes, flashcards and games.</small></span><span class="pa" aria-hidden="true">→</span></a>
@@ -208,8 +208,10 @@ a{color:inherit}button{font:inherit;color:inherit}
 
 
 <style>
-.doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.8vw,22px);padding-top:clamp(28px,4vw,48px)}
+.doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.8vw,22px)}
+.lvl{font-size:clamp(22px,2.4vw,28px);font-weight:800;margin:clamp(28px,3.6vw,44px) 0 14px}
 @media(max-width:700px){.doors{grid-template-columns:minmax(0,1fr)}}
+@media(min-width:1080px){.doors.lc{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .door{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:clamp(360px,54vh,540px);border-radius:26px;overflow:hidden;text-decoration:none;color:#fff;isolation:isolate;border:1px solid var(--line);box-shadow:0 18px 50px rgba(0,0,0,.4);transition:transform .25s ease,box-shadow .25s ease}
 .door:hover{transform:translateY(-6px) rotate(-.4deg);box-shadow:0 26px 60px rgba(0,0,0,.5)}
 .door.ph:hover{transform:translateY(-6px) rotate(.4deg)}
@@ -217,7 +219,7 @@ a{color:inherit}button{font:inherit;color:inherit}
 .door:hover svg.scene{transform:scale(1.05)}
 @media(max-width:700px){.door.bi .cell{opacity:.3}}
 .door .txt{padding:clamp(20px,3vw,34px);background:linear-gradient(to top,rgba(0,0,0,.65),rgba(0,0,0,0))}
-.door h2{font-size:clamp(28px,3.6vw,40px);font-weight:800}
+.door h3{font-size:clamp(28px,3.6vw,40px);font-weight:800}
 .door p{margin:10px 0 16px;font-size:1.06rem;max-width:42ch;opacity:.94}
 .door ul{list-style:none;padding:0;margin:0 0 18px;display:flex;flex-wrap:wrap;gap:8px}
 .door li{font-size:.9rem;font-weight:600;padding:5px 12px;border-radius:999px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);white-space:nowrap}
@@ -235,8 +237,19 @@ a{color:inherit}button{font:inherit;color:inherit}
 .door .tyo li{position:relative;z-index:1;padding:0;background:none;border:0}
 .door .tyo a{display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 12px;border-radius:12px;font-size:.98rem;line-height:1.2;white-space:normal;color:#fff;text-decoration:none;background:rgba(10,30,18,.55);border:1px solid rgba(255,255,255,.32)}
 .door .tyo a:hover,.door .tyo a:focus-visible{background:#ffd166;border-color:#ffd166;color:#173a24}
+.door.jc svg.scene>g{transform:translate(150px,-25px) scale(.62)}
+.doors.lc .door{min-height:clamp(340px,50vh,440px)}
+/* four across: the picture sits above the words, on the card's own colour */
+@media(min-width:1080px){.doors.lc .door{justify-content:flex-start}.doors.lc svg.scene{height:auto;bottom:auto;aspect-ratio:600/640}.doors.lc .txt{flex:1;margin-top:150px;padding:34px 20px 20px;display:flex;flex-direction:column;align-items:flex-start;background:linear-gradient(to bottom,transparent,var(--bg) 34px)}.doors.lc .ag{--bg:#1f3a17}.doors.lc .bi{--bg:#34123a}.doors.lc .ch{--bg:#35110a}.doors.lc .ph{--bg:#0f2038}.doors.lc .door{background:var(--bg)}.doors.lc h3{font-size:25px}.doors.lc p{font-size:1rem;margin:8px 0 14px}.doors.lc .go{margin-top:auto;padding:12px 18px}}
+.new{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-top:26px}
+.new b{color:var(--gold);margin-right:4px}
+.new a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;border-radius:14px;background:var(--glass);border:1px solid var(--line);text-decoration:none;font-weight:600}
+.new a:hover,.new a:focus-visible{border-color:var(--gold)}
 </style>
-<main class="wrap doors" id="subjects">
+<main class="wrap" id="subjects">
+  <div class="new"><b>Just added</b><a href="biology/"><span aria-hidden="true">🧬</span> Leaving Cert Biology</a><a href="chemistry/"><span aria-hidden="true">⚗️</span> Leaving Cert Chemistry</a><a href="ty/#bank"><span aria-hidden="true">🧲</span> TY one-off lessons</a></div>
+  <h2 class="lvl" id="lvl-lc">Leaving Cert</h2>
+  <section class="doors lc" aria-labelledby="lvl-lc">
   <a class="door ag" href="ag/" aria-label="Open Agricultural Science resources">
     <svg class="scene" viewBox="0 0 600 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
       <defs>
@@ -261,10 +274,51 @@ a{color:inherit}button{font:inherit;color:inherit}
       <g fill="#f2d377"><ellipse cx="66" cy="522" rx="5" ry="12"/><ellipse cx="95" cy="538" rx="4" ry="11"/><ellipse cx="124" cy="514" rx="5" ry="12"/><ellipse cx="155" cy="532" rx="4" ry="11"/><ellipse cx="506" cy="530" rx="5" ry="12"/><ellipse cx="535" cy="516" rx="4" ry="12"/><ellipse cx="566" cy="538" rx="5" ry="11"/></g>
     </svg>
     <div class="txt">
-      <h2>Agricultural Science</h2>
+      <h3>Agricultural Science</h3>
       <p>Soils, crops, animals and ecology, with the practicals and IIS coursework you need.</p>
-      <ul><li>Leaving Cert</li><li>32 chapters</li><li>Experiment lab</li><li>Case studies</li><li>Quizzes and games</li></ul>
+      <ul><li>32 chapters</li><li>PowerPoints</li><li>Exam questions</li></ul>
       <span class="go">Open Ag Science <span aria-hidden="true">→</span></span>
+    </div>
+  </a>
+  <a class="door bi" href="biology/" aria-label="Open Biology resources">
+    <svg class="scene" viewBox="0 0 600 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs><radialGradient id="bv" cx=".7" cy=".2" r="1.1"><stop offset="0" stop-color="#b14583"/><stop offset=".55" stop-color="#6b2157"/><stop offset="1" stop-color="#34123a"/></radialGradient><pattern id="bgrid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".06"/></pattern></defs>
+<rect width="600" height="640" fill="url(#bv)"/><rect width="600" height="640" fill="url(#bgrid)"/>
+<linearGradient id="bfade" x1="0" y1="0" x2="0" y2="1"><stop offset=".3" stop-color="#fff"/><stop offset=".62" stop-color="#fff" stop-opacity=".22"/></linearGradient><mask id="bhm" maskUnits="userSpaceOnUse" x="0" y="0" width="600" height="640"><rect width="600" height="640" fill="url(#bfade)"/></mask><g mask="url(#bhm)"><g fill="none" stroke-linecap="round"><path d="M520 26H460" stroke="#ff9a5c" stroke-width="6" opacity=".85"/><path d="M535 46H439" stroke="#8cc152" stroke-width="6" opacity=".85"/><path d="M544 66H426" stroke="#ffd166" stroke-width="6" opacity=".85"/><path d="M544 86H421" stroke="#4fc3c3" stroke-width="6" opacity=".85"/><path d="M536 106H425" stroke="#ff9a5c" stroke-width="6" opacity=".85"/><path d="M519 126H437" stroke="#8cc152" stroke-width="6" opacity=".85"/><path d="M496 146H455" stroke="#ffd166" stroke-width="6" opacity=".85"/><path d="M444 186H497" stroke="#ff9a5c" stroke-width="6" opacity=".85"/><path d="M423 206H514" stroke="#8cc152" stroke-width="6" opacity=".85"/><path d="M408 226H524" stroke="#ffd166" stroke-width="6" opacity=".85"/><path d="M401 246H525" stroke="#4fc3c3" stroke-width="6" opacity=".85"/><path d="M404 266H518" stroke="#ff9a5c" stroke-width="6" opacity=".85"/><path d="M415 286H502" stroke="#8cc152" stroke-width="6" opacity=".85"/><path d="M432 306H480" stroke="#ffd166" stroke-width="6" opacity=".85"/><path d="M474 346H429" stroke="#ff9a5c" stroke-width="6" opacity=".85"/><path d="M491 366H406" stroke="#8cc152" stroke-width="6" opacity=".85"/><path d="M503 386H390" stroke="#ffd166" stroke-width="6" opacity=".85"/><path d="M506 406H382" stroke="#4fc3c3" stroke-width="6" opacity=".85"/><path d="M500 426H383" stroke="#ff9a5c" stroke-width="6" opacity=".85"/><path d="M486 446H393" stroke="#8cc152" stroke-width="6" opacity=".85"/><path d="M465 466H409" stroke="#ffd166" stroke-width="6" opacity=".85"/><path d="M414 506H451" stroke="#ff9a5c" stroke-width="6" opacity=".85"/><path d="M390 526H469" stroke="#8cc152" stroke-width="6" opacity=".85"/><path d="M373 546H482" stroke="#ffd166" stroke-width="6" opacity=".85"/><path d="M363 566H487" stroke="#4fc3c3" stroke-width="6" opacity=".85"/><path d="M363 586H482" stroke="#ff9a5c" stroke-width="6" opacity=".85"/><path d="M371 606H469" stroke="#8cc152" stroke-width="6" opacity=".85"/><path d="M387 626H449" stroke="#ffd166" stroke-width="6" opacity=".85"/><path d="M484 -8 L493 0 L501 8 L510 16 L518 24 L525 32 L531 40 L537 48 L541 56 L544 64 L545 72 L545 80 L544 88 L541 96 L537 104 L531 112 L524 120 L517 128 L508 136 L498 144 L488 152 L478 160 L467 168 L457 176 L447 184 L437 192 L429 200 L421 208 L414 216 L409 224 L405 232 L402 240 L401 248 L402 256 L403 264 L406 272 L411 280 L416 288 L423 296 L430 304 L438 312 L447 320 L455 328 L464 336 L472 344 L480 352 L487 360 L493 368 L498 376 L502 384 L505 392 L506 400 L506 408 L504 416 L501 424 L497 432 L491 440 L484 448 L476 456 L467 464 L457 472 L447 480 L437 488 L426 496 L416 504 L406 512 L397 520 L388 528 L381 536 L374 544 L369 552 L365 560 L363 568 L362 576 L363 584 L364 592 L368 600 L372 608 L378 616 L385 624 L392 632 L400 640 L409 648" stroke="#ffd166" stroke-width="10"/><path d="M503 -8 L493 0 L482 8 L472 16 L462 24 L453 32 L445 40 L438 48 L432 56 L427 64 L423 72 L421 80 L421 88 L422 96 L424 104 L428 112 L433 120 L439 128 L445 136 L453 144 L461 152 L470 160 L478 168 L487 176 L495 184 L502 192 L509 200 L515 208 L520 216 L523 224 L525 232 L526 240 L525 248 L523 256 L519 264 L514 272 L508 280 L500 288 L492 296 L483 304 L473 312 L462 320 L452 328 L442 336 L431 344 L422 352 L413 360 L405 368 L397 376 L392 384 L387 392 L384 400 L382 408 L382 416 L383 424 L385 432 L389 440 L394 448 L400 456 L407 464 L415 472 L423 480 L432 488 L440 496 L449 504 L457 512 L464 520 L471 528 L476 536 L481 544 L484 552 L486 560 L487 568 L486 576 L483 584 L479 592 L474 600 L467 608 L460 616 L451 624 L442 632 L432 640 L422 648" stroke="#f7cfe2" stroke-width="10"/></g></g>
+<g class="cell" transform="translate(170 172) scale(.76)"><path d="M-128 6C-132-70-66-118 8-114S134-72 130 8 66 118-6 116-122 74-128 6z" fill="#f7cfe2" fill-opacity=".92" stroke="#ffd166" stroke-width="6"/><circle cx="-8" cy="4" r="46" fill="#8a4fa3" stroke="#5a2a73" stroke-width="4"/><circle cx="2" cy="-4" r="15" fill="#4a1d60"/><g fill="#ff9a5c" stroke="#c4541a" stroke-width="3"><rect x="48" y="-62" width="58" height="26" rx="13" transform="rotate(28 77 -49)"/><rect x="-86" y="54" width="54" height="25" rx="12" transform="rotate(16 -59 66)"/><rect x="-92" y="-62" width="50" height="23" rx="11" transform="rotate(-34 -67 -50)"/></g><g fill="#2b7a78"><circle cx="66" cy="24" r="5"/><circle cx="82" cy="40" r="5"/><circle cx="62" cy="52" r="5"/><circle cx="16" cy="78" r="5"/><circle cx="8" cy="-80" r="5"/></g></g>
+</svg>
+    <div class="txt">
+      <h3>Biology</h3>
+      <p>Cells, genetics, ecology and the human body, with teaching slides, practicals and labelled diagrams.</p>
+      <ul><li>35 chapters</li><li>PowerPoints</li><li>Practicals</li></ul>
+      <span class="go">Open Biology <span aria-hidden="true">→</span></span>
+    </div>
+  </a>
+  <a class="door ch" href="chemistry/" aria-label="Open Chemistry resources">
+    <svg class="scene" viewBox="0 0 600 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <radialGradient id="cv" cx=".7" cy=".25" r="1"><stop offset="0" stop-color="#c9531f"/><stop offset=".5" stop-color="#8f3014"/><stop offset="1" stop-color="#35110a"/></radialGradient>
+        <radialGradient id="cgl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd166" stop-opacity=".55"/><stop offset="1" stop-color="#ffd166" stop-opacity="0"/></radialGradient>
+        <linearGradient id="cliq" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd166"/><stop offset="1" stop-color="#ff8a4c"/></linearGradient>
+      </defs>
+      <rect width="600" height="640" fill="url(#cv)"/>
+      <g fill="none" stroke="#fff" stroke-opacity=".09" stroke-width="2"><path id="chx" d="M60 40l35 20v40l-35 20-35-20V60z"/><use href="#chx" x="70"/><use href="#chx" x="140"/><use href="#chx" x="35" y="60"/><use href="#chx" x="105" y="60"/><use href="#chx" x="0" y="120"/><use href="#chx" x="70" y="120"/><use href="#chx" x="35" y="180"/></g>
+      <circle cx="370" cy="190" r="190" fill="url(#cgl)"/>
+      <g transform="translate(150 12) scale(.66)">
+      <g stroke="#fbe3d8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M278 252 L250 304 Q240 330 268 330 H392 Q420 330 410 304 L382 252Z" fill="url(#cliq)" stroke="none"/>
+        <path d="M300 90 V205 L246 306 Q236 332 266 332 H394 Q424 332 414 306 L360 205 V90" fill="#ffffff" fill-opacity=".1"/><path d="M288 90 H372"/>
+      </g>
+      <g fill="#fff3c4"><circle cx="305" cy="300" r="8"/><circle cx="345" cy="282" r="6"/><circle cx="370" cy="306" r="9"/><circle cx="326" cy="236" r="6" opacity=".8"/><circle cx="342" cy="190" r="5" opacity=".7"/><circle cx="322" cy="140" r="7" opacity=".6"/><circle cx="338" cy="62" r="6" opacity=".5"/></g>
+      </g>
+      <g transform="translate(500 96)" stroke="#fbe3d8" stroke-width="7"><path d="M0 0 L-42 34 M0 0 L42 34"/><circle r="26" fill="#ff6b4a" stroke="none"/><circle cx="-44" cy="36" r="17" fill="#fdf6ec" stroke="none"/><circle cx="44" cy="36" r="17" fill="#fdf6ec" stroke="none"/></g>
+      <g font-family="Sora,sans-serif" font-weight="800" fill="#fff"><g transform="translate(466 150)"><rect width="74" height="80" rx="10" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".5" stroke-width="2"/><text x="10" y="22" font-size="14">29</text><text x="37" y="60" font-size="32" text-anchor="middle">Cu</text></g><g transform="translate(150 84)"><rect width="74" height="80" rx="10" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".5" stroke-width="2"/><text x="10" y="22" font-size="14">6</text><text x="37" y="60" font-size="32" text-anchor="middle">C</text></g></g>
+    </svg>
+    <div class="txt">
+      <h3>Chemistry</h3>
+      <p>Atoms, bonding, titrations and organic chemistry, with calculations, posters and planners.</p>
+      <ul><li>26 chapters</li><li>Calculations</li><li>Experiment lab</li></ul>
+      <span class="go">Open Chemistry <span aria-hidden="true">→</span></span>
     </div>
   </a>
   <a class="door ph" href="physics/" aria-label="Open Physics resources">
@@ -290,53 +344,15 @@ a{color:inherit}button{font:inherit;color:inherit}
       <path d="M330 520 q20 -40 40 0 t40 0 t40 0 t40 0" fill="none" stroke="#ff8a65" stroke-width="3" opacity=".75"/>
     </svg>
     <div class="txt">
-      <h2>Physics</h2>
+      <h3>Physics</h3>
       <p>Mechanics, light, electricity and modern physics, with formulae, practice papers and planners.</p>
-      <ul><li>Leaving Cert</li><li>31 chapters</li><li>Formulae</li><li>Practice papers</li><li>Quizzes and games</li></ul>
+      <ul><li>31 chapters</li><li>PowerPoints</li><li>Practice papers</li></ul>
       <span class="go">Open Physics <span aria-hidden="true">→</span></span>
     </div>
   </a>
-  <a class="door ch" href="chemistry/" aria-label="Open Chemistry resources">
-    <svg class="scene" viewBox="0 0 600 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-      <defs>
-        <radialGradient id="cv" cx=".7" cy=".25" r="1"><stop offset="0" stop-color="#c9531f"/><stop offset=".5" stop-color="#8f3014"/><stop offset="1" stop-color="#35110a"/></radialGradient>
-        <radialGradient id="cgl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd166" stop-opacity=".55"/><stop offset="1" stop-color="#ffd166" stop-opacity="0"/></radialGradient>
-        <linearGradient id="cliq" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd166"/><stop offset="1" stop-color="#ff8a4c"/></linearGradient>
-      </defs>
-      <rect width="600" height="640" fill="url(#cv)"/>
-      <g fill="none" stroke="#fff" stroke-opacity=".09" stroke-width="2"><path id="chx" d="M60 40l35 20v40l-35 20-35-20V60z"/><use href="#chx" x="70"/><use href="#chx" x="140"/><use href="#chx" x="35" y="60"/><use href="#chx" x="105" y="60"/><use href="#chx" x="0" y="120"/><use href="#chx" x="70" y="120"/><use href="#chx" x="35" y="180"/></g>
-      <circle cx="370" cy="190" r="190" fill="url(#cgl)"/>
-      <g transform="translate(150 12) scale(.66)">
-      <g stroke="#fbe3d8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M278 252 L250 304 Q240 330 268 330 H392 Q420 330 410 304 L382 252Z" fill="url(#cliq)" stroke="none"/>
-        <path d="M300 90 V205 L246 306 Q236 332 266 332 H394 Q424 332 414 306 L360 205 V90" fill="#ffffff" fill-opacity=".1"/><path d="M288 90 H372"/>
-      </g>
-      <g fill="#fff3c4"><circle cx="305" cy="300" r="8"/><circle cx="345" cy="282" r="6"/><circle cx="370" cy="306" r="9"/><circle cx="326" cy="236" r="6" opacity=".8"/><circle cx="342" cy="190" r="5" opacity=".7"/><circle cx="322" cy="140" r="7" opacity=".6"/><circle cx="338" cy="62" r="6" opacity=".5"/></g>
-      </g>
-      <g transform="translate(500 96)" stroke="#fbe3d8" stroke-width="7"><path d="M0 0 L-42 34 M0 0 L42 34"/><circle r="26" fill="#ff6b4a" stroke="none"/><circle cx="-44" cy="36" r="17" fill="#fdf6ec" stroke="none"/><circle cx="44" cy="36" r="17" fill="#fdf6ec" stroke="none"/></g>
-      <g font-family="Sora,sans-serif" font-weight="800" fill="#fff"><g transform="translate(466 150)"><rect width="74" height="80" rx="10" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".5" stroke-width="2"/><text x="10" y="22" font-size="14">29</text><text x="37" y="60" font-size="32" text-anchor="middle">Cu</text></g><g transform="translate(150 84)"><rect width="74" height="80" rx="10" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".5" stroke-width="2"/><text x="10" y="22" font-size="14">6</text><text x="37" y="60" font-size="32" text-anchor="middle">C</text></g></g>
-    </svg>
-    <div class="txt">
-      <h2>Chemistry</h2>
-      <p>Atoms, bonding, titrations and organic chemistry, with calculations, posters and planners.</p>
-      <ul><li>Leaving Cert</li><li>26 chapters</li><li>Calculations</li><li>Experiment lab</li><li>Quizzes and games</li></ul>
-      <span class="go">Open Chemistry <span aria-hidden="true">→</span></span>
-    </div>
-  </a>
-  <a class="door bi" href="biology/" aria-label="Open Biology resources">
-    <svg class="scene" viewBox="0 0 600 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-<defs><radialGradient id="bv" cx=".7" cy=".2" r="1.1"><stop offset="0" stop-color="#b14583"/><stop offset=".55" stop-color="#6b2157"/><stop offset="1" stop-color="#34123a"/></radialGradient><pattern id="bgrid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".06"/></pattern></defs>
-<rect width="600" height="640" fill="url(#bv)"/><rect width="600" height="640" fill="url(#bgrid)"/>
-<linearGradient id="bfade" x1="0" y1="0" x2="0" y2="1"><stop offset=".3" stop-color="#fff"/><stop offset=".62" stop-color="#fff" stop-opacity=".22"/></linearGradient><mask id="bhm" maskUnits="userSpaceOnUse" x="0" y="0" width="600" height="640"><rect width="600" height="640" fill="url(#bfade)"/></mask><g mask="url(#bhm)"><g fill="none" stroke-linecap="round"><path d="M520 26H460" stroke="#ff9a5c" stroke-width="6" opacity=".85"/><path d="M535 46H439" stroke="#8cc152" stroke-width="6" opacity=".85"/><path d="M544 66H426" stroke="#ffd166" stroke-width="6" opacity=".85"/><path d="M544 86H421" stroke="#4fc3c3" stroke-width="6" opacity=".85"/><path d="M536 106H425" stroke="#ff9a5c" stroke-width="6" opacity=".85"/><path d="M519 126H437" stroke="#8cc152" stroke-width="6" opacity=".85"/><path d="M496 146H455" stroke="#ffd166" stroke-width="6" opacity=".85"/><path d="M444 186H497" stroke="#ff9a5c" stroke-width="6" opacity=".85"/><path d="M423 206H514" stroke="#8cc152" stroke-width="6" opacity=".85"/><path d="M408 226H524" stroke="#ffd166" stroke-width="6" opacity=".85"/><path d="M401 246H525" stroke="#4fc3c3" stroke-width="6" opacity=".85"/><path d="M404 266H518" stroke="#ff9a5c" stroke-width="6" opacity=".85"/><path d="M415 286H502" stroke="#8cc152" stroke-width="6" opacity=".85"/><path d="M432 306H480" stroke="#ffd166" stroke-width="6" opacity=".85"/><path d="M474 346H429" stroke="#ff9a5c" stroke-width="6" opacity=".85"/><path d="M491 366H406" stroke="#8cc152" stroke-width="6" opacity=".85"/><path d="M503 386H390" stroke="#ffd166" stroke-width="6" opacity=".85"/><path d="M506 406H382" stroke="#4fc3c3" stroke-width="6" opacity=".85"/><path d="M500 426H383" stroke="#ff9a5c" stroke-width="6" opacity=".85"/><path d="M486 446H393" stroke="#8cc152" stroke-width="6" opacity=".85"/><path d="M465 466H409" stroke="#ffd166" stroke-width="6" opacity=".85"/><path d="M414 506H451" stroke="#ff9a5c" stroke-width="6" opacity=".85"/><path d="M390 526H469" stroke="#8cc152" stroke-width="6" opacity=".85"/><path d="M373 546H482" stroke="#ffd166" stroke-width="6" opacity=".85"/><path d="M363 566H487" stroke="#4fc3c3" stroke-width="6" opacity=".85"/><path d="M363 586H482" stroke="#ff9a5c" stroke-width="6" opacity=".85"/><path d="M371 606H469" stroke="#8cc152" stroke-width="6" opacity=".85"/><path d="M387 626H449" stroke="#ffd166" stroke-width="6" opacity=".85"/><path d="M484 -8 L493 0 L501 8 L510 16 L518 24 L525 32 L531 40 L537 48 L541 56 L544 64 L545 72 L545 80 L544 88 L541 96 L537 104 L531 112 L524 120 L517 128 L508 136 L498 144 L488 152 L478 160 L467 168 L457 176 L447 184 L437 192 L429 200 L421 208 L414 216 L409 224 L405 232 L402 240 L401 248 L402 256 L403 264 L406 272 L411 280 L416 288 L423 296 L430 304 L438 312 L447 320 L455 328 L464 336 L472 344 L480 352 L487 360 L493 368 L498 376 L502 384 L505 392 L506 400 L506 408 L504 416 L501 424 L497 432 L491 440 L484 448 L476 456 L467 464 L457 472 L447 480 L437 488 L426 496 L416 504 L406 512 L397 520 L388 528 L381 536 L374 544 L369 552 L365 560 L363 568 L362 576 L363 584 L364 592 L368 600 L372 608 L378 616 L385 624 L392 632 L400 640 L409 648" stroke="#ffd166" stroke-width="10"/><path d="M503 -8 L493 0 L482 8 L472 16 L462 24 L453 32 L445 40 L438 48 L432 56 L427 64 L423 72 L421 80 L421 88 L422 96 L424 104 L428 112 L433 120 L439 128 L445 136 L453 144 L461 152 L470 160 L478 168 L487 176 L495 184 L502 192 L509 200 L515 208 L520 216 L523 224 L525 232 L526 240 L525 248 L523 256 L519 264 L514 272 L508 280 L500 288 L492 296 L483 304 L473 312 L462 320 L452 328 L442 336 L431 344 L422 352 L413 360 L405 368 L397 376 L392 384 L387 392 L384 400 L382 408 L382 416 L383 424 L385 432 L389 440 L394 448 L400 456 L407 464 L415 472 L423 480 L432 488 L440 496 L449 504 L457 512 L464 520 L471 528 L476 536 L481 544 L484 552 L486 560 L487 568 L486 576 L483 584 L479 592 L474 600 L467 608 L460 616 L451 624 L442 632 L432 640 L422 648" stroke="#f7cfe2" stroke-width="10"/></g></g>
-<g class="cell" transform="translate(170 172) scale(.76)"><path d="M-128 6C-132-70-66-118 8-114S134-72 130 8 66 118-6 116-122 74-128 6z" fill="#f7cfe2" fill-opacity=".92" stroke="#ffd166" stroke-width="6"/><circle cx="-8" cy="4" r="46" fill="#8a4fa3" stroke="#5a2a73" stroke-width="4"/><circle cx="2" cy="-4" r="15" fill="#4a1d60"/><g fill="#ff9a5c" stroke="#c4541a" stroke-width="3"><rect x="48" y="-62" width="58" height="26" rx="13" transform="rotate(28 77 -49)"/><rect x="-86" y="54" width="54" height="25" rx="12" transform="rotate(16 -59 66)"/><rect x="-92" y="-62" width="50" height="23" rx="11" transform="rotate(-34 -67 -50)"/></g><g fill="#2b7a78"><circle cx="66" cy="24" r="5"/><circle cx="82" cy="40" r="5"/><circle cx="62" cy="52" r="5"/><circle cx="16" cy="78" r="5"/><circle cx="8" cy="-80" r="5"/></g></g>
-</svg>
-    <div class="txt">
-      <h2>Biology</h2>
-      <p>Cells, genetics, ecology and the human body, with teaching slides, practicals and labelled diagrams.</p>
-      <ul><li>Leaving Cert</li><li>35 chapters</li><li>PowerPoints</li><li>Practicals</li><li>Quizzes and games</li></ul>
-      <span class="go">Open Biology <span aria-hidden="true">→</span></span>
-    </div>
-  </a>
+  </section>
+  <h2 class="lvl" id="lvl-jt">Junior Cycle and Transition Year</h2>
+  <section class="doors" aria-labelledby="lvl-jt">
   <a class="door jc" href="junior/" aria-label="Open Junior Cycle Science: by chapter or by theme">
     <svg class="scene" viewBox="0 0 600 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
       <defs>
@@ -350,15 +366,15 @@ a{color:inherit}button{font:inherit;color:inherit}
         <circle cx="250" cy="300" r="8" stroke="#fff" stroke-width="2.5" opacity=".8"/><circle cx="290" cy="270" r="5" stroke="#fff" stroke-width="2.5" opacity=".8"/><circle cx="320" cy="316" r="4" stroke="#fff" stroke-width="2.5" opacity=".8"/>
         <g transform="translate(480 150)" stroke="#fff" stroke-opacity=".8" stroke-width="2.5"><ellipse rx="56" ry="20"/><ellipse rx="56" ry="20" transform="rotate(60)"/><ellipse rx="56" ry="20" transform="rotate(120)"/></g>
         <circle cx="480" cy="150" r="9" fill="#ff8fa3" stroke="none"/>
-        <path d="M90 520 C80 470 120 430 170 430 C182 482 142 524 90 520Z" fill="#8CC152" stroke="none"/><path d="M92 518 C116 488 142 462 166 438" stroke="#2f6b1a" stroke-width="3.5"/>
-        <path d="M380 520 q22 -44 44 0 t44 0 t44 0" stroke="#ff8a65" stroke-width="3.5" opacity=".8"/>
+        <path transform="translate(-90 -190)" d="M90 520 C80 470 120 430 170 430 C182 482 142 524 90 520Z" fill="#8CC152" stroke="none"/><path transform="translate(-90 -190)" d="M92 518 C116 488 142 462 166 438" stroke="#2f6b1a" stroke-width="3.5"/>
+        <path transform="translate(70 -190)" d="M380 520 q22 -44 44 0 t44 0 t44 0" stroke="#ff8a65" stroke-width="3.5" opacity=".8"/>
         <path d="M70 200 l16 -24 l16 24 l-16 24z" stroke="#ffd166" stroke-width="3"/>
       </g>
     </svg>
     <div class="txt">
-      <h2>Junior Cycle Science</h2>
+      <h3>Junior Cycle Science</h3>
       <p>Biology, chemistry, physics and Earth and space, with Bronze, Silver and Gold worksheets, practicals and puzzles.</p>
-      <ul><li>Junior Cycle</li><li>37 chapters</li><li>12 themed units</li><li>Practicals</li><li>Lesson cards and slides</li></ul>
+      <ul><li>37 chapters</li><li>12 themed units</li><li>Practicals</li><li>Lesson cards and slides</li></ul>
       <span class="go">By chapter or by theme <span aria-hidden="true">→</span></span>
     </div>
   </a>
@@ -380,12 +396,13 @@ a{color:inherit}button{font:inherit;color:inherit}
       <circle cx="470" cy="140" r="10" fill="#ff8a65"/>
     </svg>
     <div class="txt">
-      <h2>TY Science</h2>
-      <p>Ten-week modules such as CSI, space and escape rooms, plus one-off lessons and physics missions that fill a single class.</p>
-      <ul class="tyo" aria-label="TY Science options"><li><a href="ty/#modules"><span aria-hidden="true">🚀</span> Modules</a></li><li><a href="ty/#missions"><span aria-hidden="true">🎯</span> 11 missions</a></li><li><a href="ty/#bank"><span aria-hidden="true">🧲</span> One-off lessons</a></li><li><a href="find/?s=ty&amp;t=ppt"><span aria-hidden="true">📊</span> PowerPoints</a></li><li><a href="find/?s=ty&amp;t=ws"><span aria-hidden="true">✏️</span> Worksheets</a></li><li><a href="find/?s=ty&amp;t=act"><span aria-hidden="true">🧪</span> Activities</a></li><li><a href="find/?s=ty&amp;t=plan"><span aria-hidden="true">📝</span> Lesson plans</a></li><li><a href="ty/#missions-easy"><span aria-hidden="true">⚡</span> Quick classes</a></li><li><a href="ty/#missions-pack"><span aria-hidden="true">🏅</span> Certificates</a></li><li><a href="ty/#missions-home"><span aria-hidden="true">🏠</span> Missed a class?</a></li><li><a href="ty/#plan"><span aria-hidden="true">🗓️</span> Plan your year</a></li></ul>
+      <h3>TY Science</h3>
+      <p>Full modules such as CSI, Medical Detectives and space, plus one-off lessons, short units and physics missions for when you need a single class.</p>
+      <ul class="tyo" aria-label="TY Science options"><li><a href="ty/#modules"><span aria-hidden="true">🚀</span> 14 modules</a></li><li><a href="ty/#missions"><span aria-hidden="true">🎯</span> 11 missions</a></li><li><a href="ty/#bank"><span aria-hidden="true">🧲</span> 37 one-off lessons</a></li><li><a href="ty/#bank-units"><span aria-hidden="true">🗂️</span> Short units</a></li><li><a href="find/?s=ty&amp;t=ppt"><span aria-hidden="true">📊</span> PowerPoints</a></li><li><a href="find/?s=ty&amp;t=ws"><span aria-hidden="true">✏️</span> Worksheets</a></li><li><a href="find/?s=ty&amp;t=act"><span aria-hidden="true">🧪</span> Activities</a></li><li><a href="find/?s=ty&amp;t=plan"><span aria-hidden="true">📝</span> Lesson plans</a></li><li><a href="ty/#missions-easy"><span aria-hidden="true">⚡</span> Quick classes</a></li><li><a href="ty/#missions-pack"><span aria-hidden="true">🏅</span> Certificates</a></li><li><a href="ty/#missions-home"><span aria-hidden="true">🏠</span> Missed a class?</a></li><li><a href="ty/#plan"><span aria-hidden="true">🗓️</span> Plan your year</a></li></ul>
       <a class="go" href="ty/">Open TY Science <span aria-hidden="true">→</span></a>
     </div>
   </div>
+  </section>
 </main>
 <section class="wrap tdis-m" id="tdis-low" aria-label="This Day in Science"></section>
 <script>
@@ -456,13 +473,13 @@ a{color:inherit}button{font:inherit;color:inherit}
       <h3><span aria-hidden="true">🎓</span> Who it’s for</h3>
       <ul>
         <li><b>Students</b> in 5th and 6th year taking Agricultural Science, Physics, Chemistry or Biology for the Leaving Cert, Junior Cycle students studying Science, and Transition Year students.</li>
-        <li><b>Teachers</b> who want ready-to-print notes, worksheets and posters for class, complete TY Science modules with PowerPoints and lesson plans, and a three-year Junior Cycle Science programme by theme with 112 lesson cards.</li>
+        <li><b>Teachers</b> who want ready-to-print notes, worksheets and posters for class, TY Science modules and one-off lessons with PowerPoints and teacher guides, and a three-year Junior Cycle Science programme by theme with 112 lesson cards.</li>
         <li><b>Parents</b> who want to see what their child is studying and help them revise.</li>
       </ul>
     </div>
     <div class="acard">
       <h3><span aria-hidden="true">📚</span> What’s inside</h3>
-      <p>Every chapter has <b>revision notes, worksheets, key words and a quiz</b>. On top of that there are games, experiments, practice papers, revision planners and, for Physics and Chemistry, chapter posters and a formulae sheet.</p>
+      <p>Every chapter has <b>revision notes, worksheets, key words and a quiz</b>. On top of that there are games, experiments, practice papers, revision planners and, for Physics and Chemistry, chapter posters and a formulae sheet. Physics, Biology and Ag Science have <b>teaching PowerPoints</b> for class.</p>
       <p>Search every subject at once from the box at the top of this page, or use the <a href="find/" style="color:var(--gold)">Resource Finder</a> to filter by year group, subject and resource type.</p>
     </div>
     <div class="acard">
@@ -609,8 +626,8 @@ function loadExtra(){
   return Promise.all([jt,ty,mi,bk].map(p=>p.catch(e=>console.error(e))));
 }
 /* JC Science by Theme is not in the search index, so its totals are added here.
-   files = PDFs and PowerPoints in jc-themes/files/ and jc-themes/slides/; update if units or lessons change. */
-const JT={files:408,lessons:112};
+   files = PDFs and PowerPoints in jc-themes/files/ and jc-themes/slides/; tools/build_pages.py refreshes them. */
+const JT={files:676,lessons:112};
 /* TY Science is not in the search index either: files = PDFs and PowerPoints under ty/. Subjects (7) = Ag, Physics, Chemistry, Biology, JC Science, JC Science by Theme, TY Science. */
 const TY={files:1468};
 Promise.all([fetch('search.json').then(r=>r.json()),fetch('search-j.json').then(r=>r.json()).catch(()=>({ch:[],r:[]}))]).then(([d,j])=>{

@@ -6,7 +6,7 @@ engines and busy teachers can see what each chapter contains before opening anyt
 
 Run from the repository root:  python3 tools/build_pages.py
 """
-import json, os, re, html, shutil, datetime
+import json, os, re, html, shutil, datetime, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://fioslearning.github.io/fioslearning-website/"
@@ -365,3 +365,33 @@ footer_links("biology", "Chapter overview pages")
 footer_links("jc", "Chapter overview pages")
 footer_links("ty", "Module and mission overview pages")
 print("footer links added")
+
+# ---------------- homepage totals and the TY counts on the homepage card, so nobody has to edit them by hand ----------------
+def totals():
+    J = lambda *p: json.load(open(os.path.join(ROOT, *p)))
+    def count(*dirs):
+        return sum(1 for d in dirs for r, _, fs in os.walk(os.path.join(ROOT, d)) if "_build" not in r for f in fs if f.endswith((".pdf", ".pptx")))
+    jt, ty = count("jc-themes/files", "jc-themes/slides"), count("ty")
+    lessons = sum(len(u["lessons"]) for u in J("jc-themes", "lessons.json")["units"])
+    bank = J("ty", "bank", "index.json")["sets"]
+    mods = len(J("ty", "modules.json")["modules"]) + sum(1 for s in bank if s["kind"] == "module")
+    oneoff = sum(len(s["lessons"]) for s in bank if s["kind"] == "one-off")
+    miss = len(J("ty", "missions", "missions.json")["missions"])
+    S, SJ = J("search.json"), J("search-j.json"); rows = S["r"] + SJ["r"]
+    chs = sum(len(v) for v in S["ch"].values()) + len(SJ["ch"])
+    res = sum(1 for r in rows if r[1] == 2) + jt + ty
+    kw = sum(1 for r in rows if r[1] == 3)
+    stats = ('<div class="stats" id="stats"><div><b>%d</b>chapters</div><div><b>{:,}</b>resources</div><div><b>{:,}</b>key words</div>'
+             '<div><b>%d</b>lesson cards</div><div><b>%d</b>courses</div></div>' % (chs, lessons, len(S["ch"]) + 2)).format(res, kw)
+    def put(page, *subs):
+        f = os.path.join(ROOT, page); s = open(f).read()
+        for pat, new in subs:
+            s, n = re.subn(pat, lambda m: new, s)
+            if n != 1: sys.exit("%s: expected one match for %s, found %d" % (page, pat, n))
+        open(f, "w").write(s)
+    put("index.html", (r"const JT=\{files:\d+,lessons:\d+\}", "const JT={files:%d,lessons:%d}" % (jt, lessons)),
+        (r"const TY=\{files:\d+\}", "const TY={files:%d}" % ty), (r'<div class="stats" id="stats">.*?</div></div>', stats),
+        (r"</span> (\d+ )?[Mm]odules</a>", "</span> %d modules</a>" % mods), (r"</span> \d+ missions</a>", "</span> %d missions</a>" % miss),
+        (r"</span> (\d+ )?[Oo]ne-off lessons</a>", "</span> %d one-off lessons</a>" % oneoff))
+    print("totals: %d chapters, %d resources, %d key words, %d TY modules, %d one-off lessons" % (chs, res, kw, mods, oneoff))
+totals()
