@@ -41,7 +41,14 @@ module.exports = async function build(meta, content) {
     ICO(s, names[0], cx - big / 2, cy - big / 2, big, 'gold'); [[-1, -1], [1, 1], [1, -1], [-1, 1]].slice(0, names.length - 1).forEach(([a, b], i) => ICO(s, names[i + 1], cx + a * (w / 2 - sm * 0.72) - sm / 2, cy + b * (h / 2 - sm * 0.72) - sm / 2, sm, cl[i])); };
   const Y0 = 1.75, YH = 5.05, XW = 12.1;
 
-  const t = { d, p, C, S, K, T, slab, bul, ICO, photo, art, scene, slide, fit, on,
+  /* soil column: layers [label, share, hex colour, mark] where mark is stones, mottles, roots, rock or pan */
+  const profile = (s, layers, x, y, w, h) => { const tot = layers.reduce((a, l) => a + l[1], 0); let yy = y; const rnd = ((q) => () => (q = (q * 16807) % 2147483647) / 2147483647)(layers.length * 97 + 11), mid = [];
+    layers.forEach(([lab, sh, col, mark]) => { const H = h * sh / tot, dark = parseInt(col.slice(0, 2), 16) + parseInt(col.slice(2, 4), 16) + parseInt(col.slice(4), 16) < 400; s.addShape(S.rect, { x, y: yy, w, h: H, fill: { color: col }, line: { color: K.ink, width: 1 }, objectName: 'Horizon ' + lab });
+      const n = mark === 'stones' ? 9 : mark === 'mottles' ? 16 : 0; for (let i = 0; i < n; i++) { const a = mark === 'stones' ? 0.12 + rnd() * 0.12 : 0.08 + rnd() * 0.08, u = x + 0.08 + rnd() * (w - a * 1.5 - 0.16), v = yy + 0.05 + rnd() * Math.max(0.01, H - a - 0.1); if (Math.abs(u + a / 2 - x - w / 2) < 0.32 && Math.abs(v + a / 2 - yy - H / 2) < 0.26) continue; s.addShape(S.ellipse, { x: u, y: v, w: a * 1.4, h: a, fill: { color: mark === 'stones' ? '8D8F92' : 'C8641E' } }); }
+      if (mark === 'roots') for (let i = 0; i < 7; i++) s.addShape(S.line, { x: x + 0.12 + i * (w - 0.24) / 6, y: yy, w: 0.04, h: H * (0.35 + rnd() * 0.5), line: { color: 'D9C39A', width: 1.25 } });
+      if (mark === 'rock') for (let i = 1; i < 3; i++) s.addShape(S.line, { x, y: yy + H * i / 3, w, h: 0, line: { color: '5F6265', width: 1.5 } });
+      if (H > 0.24) t.T(s, lab, x + w / 2 - 0.4, yy + H / 2 - 0.16, 0.8, 0.32, { bold: true, align: 'center', max: 18, color: dark ? 'FFFFFF' : K.ink }); mid.push(yy + H / 2); yy += H; }); return mid; };
+  const t = { profile, d, p, C, S, K, T, slab, bul, ICO, photo, art, scene, slide, fit, on,
     section: (n) => d.section(n),
     cover: async (key, alt, hook, strand, notes, o = {}) => {
       cur = 'cover'; d.section('Start'); const s = p.addSlide({ masterName: 'Cover', sectionTitle: 'Start' });
