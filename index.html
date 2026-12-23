@@ -554,9 +554,11 @@ function loadExtra(){
     CH.t[i+1]=m.title;D.r.push(['t',0,m.title,m.blurb||'',i+1,'','ty/'+m.folder+'/','Module']);
     return J('ty/'+m.folder+'/lessons.json').then(L=>{for(const l of L.lessons)
       D.r.push(['t',1,'Lesson '+l.n+': '+l.title,(l.aim||'')+' '+(l.activity||''),i+1,'','ty/'+m.folder+'/','Lesson'])}).catch(()=>{});})));
+  const bk=J('ty/bank/index.json').then(B=>B.sets.forEach((s,i)=>{const n=12+i,u='ty/#m-bank-'+s.id;CH.t[n]=s.title;D.r.push(['t',0,s.title,s.blurb,n,'',u,s.kind==='module'?'Module':s.kind==='unit'?'Short unit':'One-off lessons']);
+    for(const l of s.lessons)D.r.push(['t',1,l.title,l.big+' '+l.blurb+' '+l.topic,n,'',u+'-'+l.n,'Lesson'])}));
   const mi=J('ty/missions/missions.json').then(M=>{const n=11;CH.t[n]='TY Missions';D.r.push(['t',0,'TY Physics Missions','One-off 50-minute missions with a PowerPoint, worksheet and teacher guide',n,'','ty/#missions','Missions']);
     for(const x of M.missions)D.r.push(['t',1,'Mission '+x.n+': '+x.title,x.big+' '+x.blurb+' '+x.strand,n,'','ty/#m-missions-'+x.n,'Mission'])});
-  return Promise.all([jt,ty,mi].map(p=>p.catch(e=>console.error(e))));
+  return Promise.all([jt,ty,mi,bk].map(p=>p.catch(e=>console.error(e))));
 }
 /* JC Science by Theme is not in the search index, so its totals are added here.
    files = PDFs and PowerPoints in jc-themes/files/ and jc-themes/slides/; update if units or lessons change. */

@@ -1,0 +1,44 @@
+"""Adds or updates one TY resource bank set on the site.
+   python3 tools/add_ty_set.py <folder holding set.json, L01/, L02/ ... and shared/>
+Copies the files into ty/bank/<id>/, refreshes ty/bank/index.json (the short list the TY page and search load first)
+and files-meta.json. Then run: python3 tools/build_pages.py"""
+import json, os, re, shutil, subprocess, sys, zipfile
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+STD = ["slides.pptx", "worksheet.pdf", "teacher-guide.pdf", "answer-key.pdf", "at-home.pdf"]
+LIGHT = ["n", "folder", "title", "topic", "minutes", "room", "prep", "laptops", "big", "blurb"]
+KINDS = ["module", "unit", "one-off"]
+
+def pages(p):
+    if p.endswith(".pptx"):
+        return sum(1 for n in zipfile.ZipFile(p).namelist() if re.fullmatch(r"ppt/slides/slide\d+\.xml", n))
+    return int(re.search(r"Pages:\s+(\d+)", subprocess.run(["pdfinfo", p], capture_output=True, text=True, check=True).stdout)[1])
+
+def main(src):
+    D = json.load(open(os.path.join(src, "set.json")))
+    if not re.fullmatch(r"[a-z]+(-[a-z]+)*", D["id"]): sys.exit("set id must be lower-case words joined by hyphens")
+    files = ["shared/" + x["file"] for x in D.get("shared", [])]
+    for l in D["lessons"]:
+        files += [l["folder"] + "/" + f for f in STD + [x["file"] for x in l.get("extras", [])]]
+    bad = [f for f in files if not re.fullmatch(r"[A-Za-z0-9_-]+/[A-Za-z0-9._-]+\.(pdf|pptx)", f) or ".." in f or not os.path.isfile(os.path.join(src, f))]
+    if bad: sys.exit("missing or not allowed: " + ", ".join(bad))
+    dst = os.path.join(ROOT, "ty", "bank", D["id"])
+    if os.path.isdir(dst): shutil.rmtree(dst)
+    mp = os.path.join(ROOT, "files-meta.json"); FM = json.load(open(mp)); pre = "ty/bank/%s/" % D["id"]
+    FM = {k: v for k, v in FM.items() if not k.startswith(pre)}
+    for f in files:
+        out = os.path.join(dst, f); os.makedirs(os.path.dirname(out), exist_ok=True)
+        shutil.copyfile(os.path.join(src, f), out)
+        FM[pre + f] = [pages(out), max(1, round(os.path.getsize(out) / 1024))]
+    json.dump(D, open(os.path.join(dst, "set.json"), "w"), ensure_ascii=False, indent=1)
+    json.dump(FM, open(mp, "w"), separators=(",", ":"))
+    ip = os.path.join(ROOT, "ty", "bank", "index.json"); I = json.load(open(ip))
+    row = {k: D.get(k) for k in ("id", "title", "kind", "icon", "blurb")}
+    row["shared"] = D.get("shared", []); row["lessons"] = [{**{k: l.get(k) for k in LIGHT}, "extras": l.get("extras", [])} for l in D["lessons"]]
+    ids = [s["id"] for s in I["sets"]]
+    if D["id"] in ids: I["sets"][ids.index(D["id"])] = row
+    else: I["sets"].append(row)
+    I["sets"].sort(key=lambda s: KINDS.index(s["kind"]))
+    json.dump(I, open(ip, "w"), ensure_ascii=False, indent=1)
+    print("%s: %d lessons, %d files" % (D["title"], len(D["lessons"]), len(files)))
+
+main(sys.argv[1])
