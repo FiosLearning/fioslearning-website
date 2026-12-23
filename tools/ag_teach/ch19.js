@@ -51,7 +51,7 @@ const G = '173A24';
     const x = 0.6 + i * 4.1; d.box(s, x, 1.75, 3.9, 2.1, f); d.text(s, a, x + 0.2, 1.9, 3.5, 1.0, { fontSize: 48, bold: true, color: c, valign: 'middle' }); d.text(s, b, x + 0.2, 2.95, 3.5, 0.75, { fontSize: 18, color: c }); });
   [['GiHighGrass', 'Better quality: higher digestibility (DMD)'], ['GiMilkCarton', 'More milk and meat, higher stocking rate'], ['GiCalendar', 'Longer grazing season'], ['GiFertilizerBag', 'Better response to nitrogen'], ['GiThreeLeaves', 'Easier to establish clover'], ['GiSprout', 'Better silage']].forEach(([ic, t], i) => {
     const x = 0.6 + (i % 2) * 6.2, y = 4.2 + Math.floor(i / 2) * 0.88; d.icon(s, ic, x, y, 0.65, ol); d.text(s, t, x + 0.85, y, 5.1, 0.65, { fontSize: 20, valign: 'middle' }); });
-  d.text(s, 'Source: Teagasc reseeding guidance', 8.7, 6.76, 4.0, 0.24, { fontSize: 11, align: 'right' });
+  d.text(s, 'Teagasc reseeding guidance', 8.7, 6.76, 4.0, 0.24, { fontSize: 11, align: 'right' });
 
   s = d.slide('Content', 'Wanted: scutch grass', 'Know your enemy', 'TEACHER NOTES (6 minutes)\nScutch is also called couch grass (Elymus repens, listed in many books as Agropyron repens or Elytrigia repens).\nTrace the rhizome on the diagram. Each node can grow a new shoot and roots.\nKey idea: ploughing alone cuts the rhizome into pieces and spreads them. A translocated (systemic) herbicide such as glyphosate, sprayed on actively growing leaves, moves down and kills the rhizomes.\nThe photo shows a mass of scutch rhizomes.');
   await d.photo(s, 'scutch.jpg', 0.6, 1.75, 4.5, 3.0, 'A tangled mass of pale scutch grass rhizomes', 'Rasbak, CC BY-SA 3.0');
