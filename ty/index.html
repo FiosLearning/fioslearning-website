@@ -190,7 +190,7 @@ footer a{color:var(--gold)}
 .steps h3 small{font:700 .88rem var(--font-b);color:var(--muted)}
 .steps p{margin:6px 0 0}
 .steps ol{margin:8px 0 0;padding-left:22px}
-.steps ol li{margin:6px 0}
+.steps ol li{margin:6px 0}.steps ul{margin:6px 0 0;padding-left:22px}.steps ul li{margin:4px 0}
 .tbl{overflow-x:auto;margin-top:12px}
 .tbl table{border-collapse:collapse;font-size:.95rem;width:100%}
 .tbl th,.tbl td{border:1px solid var(--line);padding:6px 9px;text-align:center}
@@ -228,7 +228,7 @@ footer a{color:var(--gold)}
   <div><h4>FIOS Learning</h4><p>Fios is the Irish word for knowledge. Free science resources for Irish schools, with no sign-up and no ads.</p><p><a href="../">← All subjects</a></p></div>
   <div><h4>TY Science</h4><p>Ten-week mini modules, each with ten one-hour lessons. Every lesson has a PowerPoint, a lesson plan, a worksheet and an activity.</p><p>The 11 missions are single 50-minute classes, each with a PowerPoint, a worksheet, a teacher guide and an at-home version.</p></div>
   <div id="teachers"><h4>For teachers</h4><p>Everything here is free to download, edit and use in class. PowerPoints are .pptx files that open in PowerPoint, Google Slides or Keynote. Check practicals against your school's safety procedures.</p></div>
-</div><!--chapter-pages--><details class="chx"><summary>Module overview pages</summary><p><a href="brain/">Brain Games and Psychology</a> <a href="csi/">CSI: Forensic Science</a> <a href="sport/">Sports Science: The Human Machine</a> <a href="impossible/">Science of the Impossible</a> <a href="space/">Space: The Final Frontier</a> <a href="how-stuff-works/">How Stuff Works</a> <a href="escape-room/">Science Escape Room</a> <a href="consumer-science/">Consumer Science: Are We Being Fooled?</a> <a href="extreme-weather/">Extreme Weather and Natural Disasters</a> <a href="science-challenges/">Science Challenges</a></p></details><style>.chx{margin:14px 0 0;font-size:.92rem}.chx summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;align-items:center}.chx p{display:flex;flex-wrap:wrap;gap:4px 14px;margin:6px 0 0}.chx a{color:inherit}</style><!--/chapter-pages--></footer>
+</div><!--chapter-pages--><details class="chx"><summary>Module and mission overview pages</summary><p><a href="brain/">Brain Games and Psychology</a> <a href="csi/">CSI: Forensic Science</a> <a href="sport/">Sports Science: The Human Machine</a> <a href="impossible/">Science of the Impossible</a> <a href="space/">Space: The Final Frontier</a> <a href="how-stuff-works/">How Stuff Works</a> <a href="escape-room/">Science Escape Room</a> <a href="consumer-science/">Consumer Science: Are We Being Fooled?</a> <a href="extreme-weather/">Extreme Weather and Natural Disasters</a> <a href="science-challenges/">Science Challenges</a> <a href="missions/">TY Physics Missions</a></p></details><style>.chx{margin:14px 0 0;font-size:.92rem}.chx summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;align-items:center}.chx p{display:flex;flex-wrap:wrap;gap:4px 14px;margin:6px 0 0}.chx a{color:inherit}</style><!--/chapter-pages--></footer>
 
 <script>
 (function(){
@@ -301,7 +301,7 @@ function mf(x,k){return "missions/"+x.folder+"/"+k}
 function missionCard(x){
   return '<div class="mcard" data-strand="'+x.strand+'" data-prep="'+x.prep+'"><a class="mod" href="#m-missions-'+x.n+'"><div class="top" style="background:'+x.colour+'"><span class="ic" aria-hidden="true">'+x.icon+'</span><div><div class="num">Mission '+x.n+' · '+esc(x.strand)+'</div><h3>'+esc(x.title)+'</h3></div></div>'+
    '<div class="body"><p>'+esc(x.blurb)+'</p><div class="pills"><span class="pill ready">50 minutes</span><span class="pill plan">'+x.prep+' min set-up</span></div><span class="go">Open mission →</span></div></a>'+
-   '<div class="mfiles"><a href="'+mf(x,"slides.pptx")+'" download aria-label="Mission '+x.n+' PowerPoint">PowerPoint</a><a href="'+mf(x,"worksheet.pdf")+'" target="_blank" rel="noopener" aria-label="Mission '+x.n+' worksheet">Worksheet</a><a class="fios-tonly" href="'+mf(x,"teacher-guide.pdf")+'" target="_blank" rel="noopener" aria-label="Mission '+x.n+' teacher guide">Teacher guide</a></div></div>';
+   '<div class="mfiles"><a class="fios-tonly" href="'+mf(x,"slides.pptx")+'" download aria-label="Mission '+x.n+' PowerPoint">PowerPoint</a><a href="'+mf(x,"worksheet.pdf")+'" target="_blank" rel="noopener" aria-label="Mission '+x.n+' worksheet">Worksheet</a><a class="fios-tonly" href="'+mf(x,"teacher-guide.pdf")+'" target="_blank" rel="noopener" aria-label="Mission '+x.n+' teacher guide">Teacher guide</a></div></div>';
 }
 function missionsPage(sub){
   document.title="TY Missions · TY Science · FIOS Learning";
@@ -329,10 +329,10 @@ function missionPage(n){
   var chart=x.chart?'<div class="tbl" tabindex="0" role="region" aria-label="Chart"><table>'+x.chart.map(function(r){return '<tr>'+r.map(function(c,i){return i?'<td>'+esc(c)+'</td>':'<th scope="row">'+esc(c)+'</th>'}).join("")+'</tr>'}).join("")+'</table></div>':'';
   var h='<div class="wrap" style="--mc:'+x.colour+'"><p class="crumb"><a href="#">TY Science</a> › <a href="#missions">Missions</a> › Mission '+n+'</p>'+
    '<div class="mhead" style="background:'+x.colour+'"><span class="ic" aria-hidden="true">'+x.icon+'</span><div><span class="eyebrow" style="margin:0;color:#fff">Mission '+n+' of '+N+' · '+esc(x.strand)+' · 50 minutes</span><h1>'+esc(x.title)+'</h1><p>'+esc(x.big)+'</p></div></div>'+
-   '<div class="res4 five">'+btn("r-sl","slides.pptx","📊","PowerPoint","Editable .pptx with notes")+btn("r-ws","worksheet.pdf","✏️","Worksheet","Student mission card (PDF)")+btn("r-pl","teacher-guide.pdf","📝","Teacher guide","Timed plan, set-up and safety (PDF)","fios-tonly")+btn("r-an","answer-key.pdf","✅","Answer key","Sample results and answers (PDF)","fios-tonly")+btn("r-ho","missed-it.pdf","🏠","Missed it?","At-home version (PDF)")+btn("r-ac","poster.pdf","🖼️","A3 poster","Mission on one page (PDF)")+'</div>'+
+   '<div class="res4 five">'+btn("r-sl","slides.pptx","📊","PowerPoint","Editable .pptx with notes","fios-tonly")+btn("r-ws","worksheet.pdf","✏️","Worksheet","Student mission card (PDF)")+btn("r-pl","teacher-guide.pdf","📝","Teacher guide","Timed plan, set-up and safety (PDF)","fios-tonly")+btn("r-an","answer-key.pdf","✅","Answer key","Sample results and answers (PDF)","fios-tonly")+btn("r-ho","missed-it.pdf","🏠","Missed it?","At-home version (PDF)")+btn("r-ac","poster.pdf","🖼️","A3 poster","Mission on one page (PDF)")+'</div>'+
    '<div class="grid2"><div><h2 class="s" style="margin-top:0">Run it, step by step</h2><ol class="steps">'+
    st(0,'<p>Write the question on the board: <b>'+esc(x.big)+'</b> Everyone writes “I think… because…” on their worksheet.</p>')+
-   st(1,'<p>'+esc(x.hook)+'</p><p style="color:var(--muted)">Then sort groups and roles, hand out the kit and go through safety.</p>')+
+   st(1,'<p><b>'+esc(x.hook[0])+'</b></p><ul>'+li(x.hook.slice(1))+'</ul><p style="color:var(--muted)">Then sort groups and roles, hand out the kit and go through safety.</p>')+
    st(2,'<ol>'+li(x.steps)+'</ol>'+chart)+
    st(3,'<p>Each Reporter gives the group\'s result: “We predicted… We found… This is because…” Then reveal the science below, stamp the passports and pack up.</p>')+'</ol>'+
    '<h2 class="s">What\'s going on</h2><div class="big">'+esc(x.explain)+'</div>'+

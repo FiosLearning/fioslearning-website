@@ -193,9 +193,9 @@ function loadTY(){
       D.missions.forEach(function(x){
         var b={s:"ty",ch:MN,ctl:"Missions: "+x.strand,extra:"mission missions physics "+x.big+" "+x.blurb,sec:"../ty/#m-missions-"+x.n},p="../ty/missions/"+x.folder+"/",t="Mission "+x.n;
         [["ppt"," slides: ","slides.pptx"],["plan"," teacher guide: ","teacher-guide.pdf"],["plan"," answer key: ","answer-key.pdf"],["ws"," worksheet: ","worksheet.pdf"],["act"," at-home version: ","missed-it.pdf"],["act"," A3 poster: ","poster.pdf"]].forEach(function(f){
-          add(Object.assign({t:f[0],title:t+f[1]+x.title,url:p+f[2],fmt:/pptx$/.test(f[2])?"PowerPoint (.pptx)":"PDF"},b))});
+          add(Object.assign({t:f[0],title:t+f[1]+x.title,url:p+f[2],tonly:f[0]==="ppt"||f[0]==="plan",fmt:/pptx$/.test(f[2])?"PowerPoint (.pptx)":"PDF"},b))});
       });
-      (D.programme||[]).forEach(function(f){add({s:"ty",t:f.teacher?"plan":"act",title:"Missions: "+f.title,url:"../ty/missions/programme/"+f.file,fmt:"PDF",ch:MN,ctl:"Missions: whole programme",extra:"mission missions physics "+f.note,sec:"../ty/#missions-pack"})});
+      (D.programme||[]).forEach(function(f){add({s:"ty",t:f.teacher?"plan":"act",title:"Missions: "+f.title,url:"../ty/missions/programme/"+f.file,tonly:!!f.teacher,fmt:/zip$/.test(f.file)?"Zip, 15 MB":"PDF",ch:MN,ctl:"Missions: whole programme",extra:"mission missions physics "+f.note,sec:"../ty/#missions-pack"})});
     }).catch(function(){})));
   });
 }
@@ -241,7 +241,7 @@ function render(){
   document.getElementById("cnt").textContent=L.length?L.length+" resource"+(L.length===1?"":"s")+" found":"";
   var h="";
   L.slice(0,shown).forEach(function(o){var sb=SUB[o.s],ty=TYP[o.t];
-    h+='<article class="it" style="--c:'+sb.c+'"><span class="e" aria-hidden="true">'+ty[1]+'</span><div><h3>'+esc(o.title)+'</h3><p><span class="bd">'+esc(sb.n)+'</span><span class="bd">'+esc(ty[0])+'</span>'+esc(o.ctl||"")+' · '+esc(fm(o))+'</p></div><div class="op"><a class="go" href="'+esc(o.url)+'">Open</a>'+(o.sec?'<a class="sec" href="'+esc(o.sec)+'">'+(o.s==="ty"?"Lesson page":o.s==="jt"?"Unit page":"Chapter page")+'</a>':"")+'</div></article>'});
+    h+='<article class="it'+(o.tonly?" fios-tonly":"")+'" style="--c:'+sb.c+'"><span class="e" aria-hidden="true">'+ty[1]+'</span><div><h3>'+esc(o.title)+'</h3><p><span class="bd">'+esc(sb.n)+'</span><span class="bd">'+esc(ty[0])+'</span>'+esc(o.ctl||"")+' · '+esc(fm(o))+'</p></div><div class="op"><a class="go" href="'+esc(o.url)+'">Open</a>'+(o.sec?'<a class="sec" href="'+esc(o.sec)+'">'+(o.s==="ty"?"Lesson page":o.s==="jt"?"Unit page":"Chapter page")+'</a>':"")+'</div></article>'});
   if(!L.length)h='<div class="empty"><b>No resources match.</b> Try fewer words, a different spelling, or clear a filter.</div>';
   document.getElementById("res").innerHTML=h;
   document.getElementById("more").hidden=L.length<=shown;

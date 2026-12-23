@@ -269,7 +269,11 @@ def missions():
     if not os.path.exists(f): return
     D = json.load(open(f)); M = D["missions"]; folder = "ty/missions"; up = "../../"
     def links(rows):
-        return "".join('<a href="%s">%s</a><span class="fmt">%s</span>' % (E(u), E(t), E(fmeta(folder + "/" + u))) for t, u in rows if os.path.exists(os.path.join(ROOT, folder, u)))
+        # slides are teacher-only here because their notes hold the exit ticket answers
+        teacher = {"programme/" + f["file"] for f in D.get("programme", []) if f.get("teacher")}
+        cls = lambda u: ' class="fios-tonly"' if u in teacher or u.endswith(("slides.pptx", "teacher-guide.pdf", "answer-key.pdf")) else ""
+        fcls = lambda u: ' class="fmt fios-tonly"' if cls(u) else ' class="fmt"'
+        return "".join('<a%s href="%s">%s</a><span%s>%s</span>' % (cls(u), E(u), E(t), fcls(u), E(fmeta(folder + "/" + u))) for t, u in rows if os.path.exists(os.path.join(ROOT, folder, u)))
     body = '<p class="lead">%d one-off physics missions for Transition Year. Each one fills a 50-minute class, uses basic equipment and stands alone, so students can join in any week.</p>' % len(M)
     body += actions([("Open the missions", up + "ty/#missions")])
     h = '<ol class="lessons">'
