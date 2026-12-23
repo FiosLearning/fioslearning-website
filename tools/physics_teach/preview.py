@@ -1,7 +1,7 @@
 """Render a deck and its lesson plans to contact sheets for checking: python3 preview.py 1"""
 import sys,os,subprocess,tempfile,glob,shutil
 from PIL import Image
-n=int(sys.argv[1]); d="/home/claude/fioslearning-website/physics/teach/%02d"%n; out="/tmp/pv%02d"%n
+n=int(sys.argv[1]); d=os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),"physics","teach","%02d"%n); out="/tmp/pv%02d"%n
 shutil.rmtree(out,ignore_errors=True); os.makedirs(out)
 prof=tempfile.mkdtemp()
 subprocess.run(["soffice","-env:UserInstallation=file://"+prof,"--headless","--convert-to","pdf","--outdir",out,d+"/ch%02d-teaching-slides.pptx"%n],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,timeout=600)

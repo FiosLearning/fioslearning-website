@@ -54,6 +54,19 @@ def lines_needed(text, size, width_in, bold=False):
                 n += 1; cur = w
     return n
 
+_cf = {}
+def lines_c(text, size, width_in):
+    """line count measured with Carlito (same widths as Calibri), with a 8% safety margin"""
+    if size not in _cf: _cf[size] = ImageFont.truetype("/usr/share/fonts/truetype/crosextra/Carlito-Regular.ttf", int(size * 10))
+    f = _cf[size]; maxw = width_in * 72 * 10 * 0.92; n = 0
+    for para in str(text).split("\n"):
+        cur = ""; n += 1
+        for w in para.split(" "):
+            t = (cur + " " + w).strip()
+            if f.getlength(t) <= maxw: cur = t
+            else: n += 1; cur = w
+    return n
+
 def fits(paras, size, w_in, h_in, bold=False, gap=0.35):
     tot = sum(lines_needed(p, size, w_in, bold) for p in paras) * size * 1.2 / 72 + max(0, len(paras) - 1) * size * gap / 72
     return tot <= h_in
@@ -64,6 +77,14 @@ def best(paras, w_in, h_in, start=28, low=14, bold=False, gap=0.35):
     if not fits(paras, s, w_in, h_in, bold, gap):
         raise ValueError("Text does not fit (%.1f x %.1f in): %r" % (w_in, h_in, paras[:2]))
     return s
+
+
+def nb(t):
+    """keep numbers in one piece: 375 000 J, 9.8 m s⁻², 3.0 × 10⁸ never break across lines"""
+    t = re.sub(r"(?<=\d) (?=\d{3}\b)", "\u00a0", t)
+    t = re.sub(r"(?<=[\d⁰¹²³⁴⁵⁶⁷⁸⁹]) (?=(?:×|kg|g|m|s|J|W|N|Pa|Hz|V|A|Ω|C|K|°|%|km|cm|mm|kW|MW|MJ|kJ|eV|MeV|nm|μ|T|mol)\b)", "\u00a0", t)
+    t = re.sub(r"× (?=\d)", "×\u00a0", t)
+    return t
 
 
 class Deck:
@@ -217,9 +238,97 @@ class Deck:
         sl = s.new(b["t"], b.get("kick", "Worked example"), notes=b.get("note", "Do this live on the board first, then reveal the steps."))
         s.rect(sl, 0.6, 1.95, 12.1, 1.25, C["soft"], None, MSO_SHAPE.ROUNDED_RECTANGLE, 0.1)
         s.fitted(sl, 0.85, 2.0, 11.6, 1.15, [b["q"]], 24, 14, col=C["navy"], bold=True, anchor=MSO_ANCHOR.MIDDLE)
-        paras = list(b["steps"])
-        if b.get("ans"): paras.append((("Answer: " + b["ans"], True, C["green"]),))
-        s.fitted(sl, 0.85, 3.4, 11.6, 3.45, paras, 28, 14, gap=0.35)
+        s.animate(sl, s.steps_col(sl, 0.85, 3.4, 11.6, 3.45, b["steps"], b.get("ans"), 28, 14))
+
+
+    # ---------- click-by-click reveal (PowerPoint entrance "Appear" effects, one per click) ----------
+    def animate(s, sl, shapes):
+        from lxml import etree
+        P = "http://schemas.openxmlformats.org/presentationml/2006/main"
+        ids = [sh.shape_id for sh in shapes]
+        if not ids: return
+        k = [2]
+        def nid(): k[0] += 1; return k[0]
+        clicks = ""
+        for spid in ids:
+            a, b, c, d = nid(), nid(), nid(), nid()
+            clicks += ('<p:par><p:cTn id="%d" fill="hold"><p:stCondLst><p:cond delay="indefinite"/></p:stCondLst><p:childTnLst>'
+                       '<p:par><p:cTn id="%d" fill="hold"><p:stCondLst><p:cond delay="0"/></p:stCondLst><p:childTnLst>'
+                       '<p:par><p:cTn id="%d" presetID="1" presetClass="entr" presetSubtype="0" fill="hold" grpId="0" nodeType="clickEffect">'
+                       '<p:stCondLst><p:cond delay="0"/></p:stCondLst><p:childTnLst><p:set><p:cBhvr><p:cTn id="%d" dur="1" fill="hold">'
+                       '<p:stCondLst><p:cond delay="0"/></p:stCondLst></p:cTn><p:tgtEl><p:spTgt spid="%d"/></p:tgtEl>'
+                       '<p:attrNameLst><p:attrName>style.visibility</p:attrName></p:attrNameLst></p:cBhvr><p:to><p:strVal val="visible"/></p:to></p:set>'
+                       '</p:childTnLst></p:cTn></p:par></p:childTnLst></p:cTn></p:par></p:childTnLst></p:cTn></p:par>') % (a, b, c, d, spid)
+        bld = "".join('<p:bldP spid="%d" grpId="0" animBg="1"/>' % i for i in ids)
+        xml = ('<p:timing xmlns:p="%s"><p:tnLst><p:par><p:cTn id="1" dur="indefinite" restart="never" nodeType="tmRoot"><p:childTnLst>'
+               '<p:seq concurrent="1" nextAc="seek"><p:cTn id="2" dur="indefinite" nodeType="mainSeq"><p:childTnLst>%s</p:childTnLst></p:cTn>'
+               '<p:prevCondLst><p:cond evt="onPrev" delay="0"><p:tgtEl><p:sldTgt/></p:tgtEl></p:cond></p:prevCondLst>'
+               '<p:nextCondLst><p:cond evt="onNext" delay="0"><p:tgtEl><p:sldTgt/></p:tgtEl></p:cond></p:nextCondLst></p:seq>'
+               '</p:childTnLst></p:cTn></p:par></p:tnLst><p:bldLst>%s</p:bldLst></p:timing>') % (P, clicks, bld)
+        el = etree.fromstring(xml); root = sl._element
+        old = root.find("{%s}timing" % P)
+        if old is not None: root.remove(old)
+        ext = root.find("{%s}extLst" % P)
+        if ext is not None: ext.addprevious(el)
+        else: root.append(el)
+
+    def hl_badge(s, sl):
+        s.rect(sl, 10.75, 0.32, 1.95, 0.42, C["gold2"], None, MSO_SHAPE.ROUNDED_RECTANGLE, 0.5)
+        s.text(sl, 10.75, 0.32, 1.95, 0.42, "Higher Level", 14, C["navy"], True, PP_ALIGN.CENTER, MSO_ANCHOR.MIDDLE)
+
+    def steps_col(s, sl, x, y, w, h, steps, ans, start=24, low=14):
+        """each step in its own text box, stacked, so each can appear on a click; returns the shapes"""
+        paras = list(steps) + (["Answer: " + ans] if ans else [])
+        gap_in = 0.12
+        size = start
+        while size > low:
+            tot = sum(lines_c(p, size, w - 0.1) * size * 1.2 / 72 + 0.1 for p in paras) + gap_in * (len(paras) - 1)
+            if tot <= h: break
+            size -= 1
+        tot = sum(lines_c(p, size, w - 0.1) * size * 1.2 / 72 + 0.1 for p in paras) + gap_in * (len(paras) - 1)
+        if tot > h: raise ValueError("Steps do not fit: %r" % (paras[:1],))
+        shapes = []; yy = y
+        for i, p in enumerate(paras):
+            hh = lines_c(p, size, w - 0.1) * size * 1.2 / 72 + 0.1
+            last = ans and i == len(paras) - 1
+            if last:
+                bg = s.rect(sl, x - 0.08, yy - 0.03, w + 0.16, hh + 0.06, "#E3F1E8", None, MSO_SHAPE.ROUNDED_RECTANGLE, 0.2)
+                tb = s.text(sl, x, yy, w, hh, [(("Answer: ", True, C["green"]), (ans, True, C["green"]))], size)
+                shapes.append(bg); shapes.append(tb)
+            else:
+                tb = s.text(sl, x, yy, w, hh, [((p, False, C["ink"]),)], size); shapes.append(tb)
+            yy += hh + gap_in
+        return shapes
+
+    def we(s, b):
+        """worked example with a labelled diagram; steps appear one click at a time; then a 'Your turn' slide"""
+        b = dict(b); b["q"] = nb(b["q"]); b["steps"] = [nb(x) for x in b["steps"]]; b["ans"] = nb(b.get("ans", ""))
+        if b.get("yt"): b["yt"] = (nb(b["yt"][0]), nb(b["yt"][1]))
+        note = b.get("note", "Read the question with the class and ask what they would do first. Then click to reveal one step at a time, asking for the next step before each click.")
+        sl = s.new(b["t"], b.get("kick", "Worked example"), notes=note + " (Each click shows the next step; the answer comes last.)")
+        if b.get("hl"): s.hl_badge(sl)
+        img = b.get("img")
+        qw = 12.1
+        s.rect(sl, 0.6, 1.95, qw, 1.2, C["soft"], None, MSO_SHAPE.ROUNDED_RECTANGLE, 0.1)
+        s.fitted(sl, 0.85, 2.0, qw - 0.5, 1.1, [b["q"]], 22, 13, col=C["navy"], bold=True, anchor=MSO_ANCHOR.MIDDLE)
+        if img:
+            s.picture(sl, os.path.join(IMG, img), 7.35, 3.3, 5.35, 3.6)
+            shapes = s.steps_col(sl, 0.7, 3.35, 6.4, 3.55, b["steps"], b.get("ans"))
+        else:
+            shapes = s.steps_col(sl, 0.7, 3.35, 12.0, 3.55, b["steps"], b.get("ans"))
+        s.animate(sl, shapes)
+        if b.get("yt"):
+            q, a = b["yt"]
+            sl2 = s.new("Your turn: " + b["t"], "Your turn", notes="Students try this on their own or in pairs (about 3 minutes), using the worked example as a model. Click to show the answer, then students mark their work.")
+            if b.get("hl"): s.hl_badge(sl2)
+            s.rect(sl2, 0.6, 2.0, 12.1, 2.6, C["card"], C["line"], MSO_SHAPE.ROUNDED_RECTANGLE, 0.06)
+            s.rect(sl2, 0.85, 2.25, 0.62, 0.62, C["green"], shape=MSO_SHAPE.OVAL)
+            s.text(sl2, 0.85, 2.25, 0.62, 0.62, "?", 24, "#FFFFFF", True, PP_ALIGN.CENTER, MSO_ANCHOR.MIDDLE)
+            s.fitted(sl2, 1.75, 2.15, 10.75, 2.3, [q], 28, 15, col=C["ink"], anchor=MSO_ANCHOR.MIDDLE)
+            bg = s.rect(sl2, 0.6, 4.9, 12.1, 1.9, "#E3F1E8", None, MSO_SHAPE.ROUNDED_RECTANGLE, 0.08)
+            asz = best(["Answer: " + a], 11.5, 1.7, 26, 14, True)
+            tb = s.text(sl2, 0.9, 4.95, 11.5, 1.8, [(("Answer: ", True, C["green"]), (a, True, C["green"]))], asz, anchor=MSO_ANCHOR.MIDDLE)
+            s.animate(sl2, [bg, tb])
 
     def table(s, b):
         sl = s.new(b["t"], b.get("kick", "Summary"), notes=b.get("note"))
@@ -302,6 +411,7 @@ class Deck:
         "lab": "Check the apparatus is set out before the lesson. Go through the aim, apparatus and safety before groups start.",
         "task": "Circulate while students work. Take answers from two or three students before moving on.",
         "check": "Students answer on mini-whiteboards or in their copies. Answers are on the next slide.",
+        "we": "Click to reveal one step at a time. Then students try the Your turn question.",
     }
 
     def fill_notes(s, b):
@@ -329,6 +439,13 @@ class Deck:
             L["_exit"] = s.n + 1
             s.end(L, s.ch["lessons"][i + 1]["title"] if i + 1 < len(s.ch["lessons"]) else None)
             L["_last"] = s.n
+        if s.ch.get("extra"):
+            sl = s.new("", dark=True)
+            s.text(sl, 0.8, 1.6, 11, 0.5, "EXTRA PRACTICE", 20, C["gold2"], True)
+            s.text(sl, 0.8, 2.2, 11.6, 1.8, "More worked examples", 48, "#FFFFFF", True, anchor=MSO_ANCHOR.MIDDLE)
+            s.text(sl, 0.8, 4.4, 11.6, 0.6, "Chapter %d: %s · for revision, homework or early finishers" % (s.ch["n"], s.ch["title"]), 20, "#DCE6F2")
+            sl.notes_slide.notes_text_frame.text = "These worked examples are not part of the timed lessons. Use them for revision, homework, early finishers or a cover lesson. Each has a Your turn question."
+            for b in s.ch["extra"]: s.we(b)
         s.p.save(out)
         return s.n
 
@@ -410,10 +527,12 @@ def plan(ch, i, L, deckname, out_docx):
         if b["k"] == "check":
             para(d, b["t"], 11, True, C["navy"], 2)
             for k, (q, a) in enumerate(b["qs"]): para(d, [("%d. %s  " % (k + 1, q), False), ("Answer: " + a, True)], 10.5, after=2)
-        if b["k"] == "example":
-            para(d, "Worked example: " + b["t"], 11, True, C["navy"], 2)
+        if b["k"] in ("example", "we"):
+            para(d, "Worked example: " + b["t"] + ("  (Higher Level)" if b.get("hl") else ""), 11, True, C["navy"], 2)
             para(d, b["q"], 10.5, after=2)
+            for st_ in b["steps"]: para(d, "    " + st_, 10, after=1)
             para(d, "Answer: " + b.get("ans", ""), 10.5, True, after=2)
+            if b.get("yt"): para(d, [("Your turn: " + b["yt"][0] + "  ", False), ("Answer: " + b["yt"][1], True)], 10.5, after=4)
     para(d, "Exit ticket", 11, True, C["navy"], 2)
     for k, (q, a) in enumerate(L["exit"]): para(d, [("%d. %s  " % (k + 1, q), False), ("Answer: " + a, True)], 10.5, after=2)
     heading(d, "Differentiation")
@@ -437,7 +556,7 @@ def teaching_notes(d, L):
     t0 = L.get("starter_min", 5) + 2
     for b in L["blocks"]:
         k = b["k"]
-        if k in ("check", "example"):
+        if k in ("check", "example", "we"):
             t0 += b["m"]; continue
         para(d, [("%d–%d min · " % (t0, t0 + b["m"]), True), (b["t"], True)], 11, col=C["navy"], after=2)
         if k in ("concept", "task"):
@@ -475,9 +594,51 @@ def sequence(L):
            ("Intentions", 2, "Share the learning intentions.", str(L["_first"] + 3))]
     for b in L["blocks"]:
         sl = str(b["_slide"]) if b["_slide"] == b["_last"] else "%d–%d" % (b["_slide"], b["_last"])
-        seq.append((b.get("phase", {"lab": "Experiment", "task": "Student task", "check": "Check", "example": "Worked example"}.get(b["k"], "Teach")), b["m"], b.get("plan", b.get("note", b["t"])), sl))
+        seq.append((b.get("phase", {"lab": "Experiment", "task": "Student task", "check": "Check", "example": "Worked example", "we": "Worked example"}.get(b["k"], "Teach")), b["m"], b.get("plan", b.get("note", b["t"])), sl))
     seq.append(("Exit ticket", L.get("exit_min", 5), "Exit ticket, then set homework.", "%d–%d" % (L["_exit"], L["_last"])))
     return seq
+
+
+def merge_we(ch, n):
+    """insert or swap in the chapter's worked examples (weNN.py), taking the extra minutes from practice blocks"""
+    try:
+        wm = importlib.import_module("we%02d" % n); importlib.reload(wm)
+    except ModuleNotFoundError:
+        return 0
+    if hasattr(wm, "art"): wm.art()
+    for e in wm.WE:
+        b = dict(k="we", t=e["t"], q=e["q"], steps=e["steps"], ans=e["ans"], img=e.get("img"), yt=e.get("yt"), hl=e.get("hl", False),
+                 m=e.get("m", 5 if e.get("yt") else 3), plan=e.get("plan", "Worked example: %s, then Your turn." % e["t"]))
+        if e.get("note"): b["note"] = e["note"]
+        if not e.get("L"):
+            ch.setdefault("extra", []).append(b); continue
+        L = ch["lessons"][e["L"] - 1]; B = L["blocks"]
+        extra = b["m"]
+        if e.get("rep"):
+            idx = [i for i, x in enumerate(B) if x["t"] == e["rep"] and x["k"] == "example"]
+            if not idx: raise SystemExit("ch%d: no example called %r" % (n, e["rep"]))
+            extra -= B[idx[0]]["m"]; B[idx[0]] = b
+        else:
+            if e.get("after"):
+                idx = [i for i, x in enumerate(B) if x["t"] == e["after"]]
+                if not idx: raise SystemExit("ch%d: no block called %r" % (n, e["after"]))
+                pos = idx[-1] + 1
+                while pos < len(B) and B[pos]["k"] == "we" and B[pos].get("_ins"): pos += 1
+            else:
+                cs = [i for i, x in enumerate(B) if x["k"] == "check"]
+                pos = cs[-1] if cs else len(B)
+            b["_ins"] = True; B.insert(pos, b)
+        while extra > 0:
+            pool = [x for x in B if x["k"] in ("check", "task") and x["m"] > (4 if x["k"] == "check" else 8)]
+            if not pool: raise SystemExit("ch%d lesson %d: not enough practice time for %r" % (n, e["L"], e["t"]))
+            max(pool, key=lambda x: x["m"])["m"] -= 1; extra -= 1
+        while extra < 0:
+            cs = [x for x in B if x["k"] == "check"]
+            (cs[-1] if cs else b)["m"] += 1; extra += 1
+    for L in ch["lessons"]:
+        tot = sum(x["m"] for x in L["blocks"])
+        if tot + L.get("starter_min", 5) + 2 + L.get("exit_min", 5) != 60: raise SystemExit("ch%d %s: %d minutes" % (n, L["title"], tot))
+    return len(wm.WE)
 
 
 def to_pdf(paths, outdir):
@@ -491,6 +652,7 @@ def build(n):
     mod = importlib.import_module("ch%02d" % n); importlib.reload(mod)
     ch = mod.CH
     if hasattr(mod, "art"): mod.art()
+    nwe = merge_we(ch, n)
     out = os.path.join(ROOT, "physics", "teach", "%02d" % n); os.makedirs(out, exist_ok=True)
     deckname = "ch%02d-teaching-slides.pptx" % n
     D = Deck(ch); nslides = D.build(os.path.join(out, deckname))
@@ -501,7 +663,7 @@ def build(n):
     to_pdf(docs, out)
     for p in docs:
         if not os.path.exists(p[:-5] + ".pdf"): raise SystemExit("PDF missing: " + p)
-    print("Chapter %d: %d slides, %d lesson plans" % (n, nslides, len(docs)))
+    print("Chapter %d: %d slides, %d lesson plans, %d worked examples" % (n, nslides, len(docs), nwe))
     return ch
 
 
