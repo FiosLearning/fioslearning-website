@@ -1082,6 +1082,451 @@
      ]
     }
    ]
+  },
+  {
+   "id": "kitchen-chemistry",
+   "title": "Kitchen Chemistry",
+   "kind": "module",
+   "icon": "🧁",
+   "blurb": "A café called The Soggy Scone is in trouble, and only science can save it. Every lesson, crews get an urgent order from Chef Mossy, run a real kitchen experiment, compete for stars and send back a fix.",
+   "shared": [
+    {
+     "file": "teacher-guide.pdf",
+     "title": "Teacher guide",
+     "note": "How to run the module, with weekly plans",
+     "teacher": true
+    },
+    {
+     "file": "equipment-lists.pdf",
+     "title": "Shopping and equipment lists",
+     "note": "One shopping list for the module, then a list for each lesson",
+     "teacher": true
+    },
+    {
+     "file": "safety-and-allergens.pdf",
+     "title": "Safety and allergens",
+     "note": "Allergens, swaps and hazards for each lesson",
+     "teacher": true
+    },
+    {
+     "file": "allergy-note-home.pdf",
+     "title": "Allergy check note",
+     "note": "Send home before Lesson 1",
+     "teacher": true
+    },
+    {
+     "file": "printing-checklist.pdf",
+     "title": "Printing checklist",
+     "note": "What to print and how many",
+     "teacher": true
+    },
+    {
+     "file": "recipe-rescue-notebook.pdf",
+     "title": "Recipe Rescue notebook",
+     "note": "Student booklet and portfolio: one page per lesson, plus a reflection",
+     "teacher": false
+    },
+    {
+     "file": "role-cards.pdf",
+     "title": "Role cards",
+     "note": "Four roles, one set per crew",
+     "teacher": false
+    },
+    {
+     "file": "star-board.pdf",
+     "title": "Star Board",
+     "note": "A3 class scoreboard",
+     "teacher": false
+    },
+    {
+     "file": "order-tickets.pdf",
+     "title": "Order tickets",
+     "note": "Chef Mossy’s ten tickets to pin up",
+     "teacher": false
+    },
+    {
+     "file": "key-word-cards.pdf",
+     "title": "Key word cards",
+     "note": "55 words and meanings to match",
+     "teacher": false
+    },
+    {
+     "file": "module-quiz.pdf",
+     "title": "The big kitchen quiz",
+     "note": "20 questions, two per lesson",
+     "teacher": false
+    },
+    {
+     "file": "module-quiz-answers.pdf",
+     "title": "Quiz answers",
+     "note": "For the teacher",
+     "teacher": true
+    },
+    {
+     "file": "certificate.pdf",
+     "title": "Certificate",
+     "note": "Certified Recipe Rescuer",
+     "teacher": false
+    }
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "folder": "L01",
+     "title": "Fizz Factory",
+     "topic": "Chemistry",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 15,
+     "laptops": false,
+     "big": "Which recipe makes the most fizz?",
+     "blurb": "The café's sherbet has gone flat. Crews react acid with bicarbonate of soda, trap the gas in balloons and find the recipe with the biggest fizz.",
+     "extras": [
+      {
+       "file": "practice-sheet.pdf",
+       "title": "Practice sheet",
+       "note": "Key word match and extra questions. Good for homework",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters and a word bank",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 crew poster",
+       "note": "Print on A3. One per crew, optional",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "folder": "L02",
+     "title": "Rise Up",
+     "topic": "Biology",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 20,
+     "laptops": false,
+     "big": "What makes bread rise, and can you speed it up?",
+     "blurb": "The café's bread could stop a door. Crews race three doughs at three temperatures, then pull stretchy gluten out of flour with their bare hands.",
+     "extras": [
+      {
+       "file": "practice-sheet.pdf",
+       "title": "Practice sheet",
+       "note": "Key word match and extra questions. Good for homework",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters and a word bank",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 crew poster",
+       "note": "Print on A3. One per crew, optional",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "folder": "L03",
+     "title": "Curds and Whey",
+     "topic": "Chemistry",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 15,
+     "laptops": false,
+     "big": "How do you turn a liquid into a solid in five minutes?",
+     "blurb": "The café needs cheese for tonight's pizzas. Crews split three kinds of milk with vinegar and find out which one gives the most cheese.",
+     "extras": [
+      {
+       "file": "practice-sheet.pdf",
+       "title": "Practice sheet",
+       "note": "Key word match and extra questions. Good for homework",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters and a word bank",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 crew poster",
+       "note": "Print on A3. One per crew, optional",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "folder": "L04",
+     "title": "The Jelly Wars",
+     "topic": "Biology",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 20,
+     "laptops": false,
+     "big": "Why does one fruit destroy jelly and another leave it alone?",
+     "blurb": "The birthday jelly turned to soup. Crews put four fruits on trial, then become enzymes in a paper-clip race against the clock.",
+     "extras": [
+      {
+       "file": "practice-sheet.pdf",
+       "title": "Practice sheet",
+       "note": "Key word match and extra questions. Good for homework",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters and a word bank",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 crew poster",
+       "note": "Print on A3. One per crew, optional",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "folder": "L05",
+     "title": "Stop the Split",
+     "topic": "Chemistry",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 10,
+     "laptops": false,
+     "big": "How do you make oil and vinegar stay friends?",
+     "blurb": "The café's salad dressing keeps splitting. Crews test kitchen emulsifiers, then enter their own dressing in a last-one-standing showdown.",
+     "extras": [
+      {
+       "file": "practice-sheet.pdf",
+       "title": "Practice sheet",
+       "note": "Key word match and extra questions. Good for homework",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters and a word bank",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 crew poster",
+       "note": "Print on A3. One per crew, optional",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "folder": "L06",
+     "title": "Foam Fight",
+     "topic": "Chemistry",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 10,
+     "laptops": false,
+     "big": "Can you turn bean water into meringue?",
+     "blurb": "No eggs left at the café. Crews whisk the water from a tin of chickpeas into a stiff white foam, then prove it by holding the bowl upside down.",
+     "extras": [
+      {
+       "file": "practice-sheet.pdf",
+       "title": "Practice sheet",
+       "note": "Key word match and extra questions. Good for homework",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters and a word bank",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 crew poster",
+       "note": "Print on A3. One per crew, optional",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "folder": "L07",
+     "title": "The Unlabelled Jars",
+     "topic": "Chemistry",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 20,
+     "laptops": false,
+     "big": "Five white powders. No labels. Which is which?",
+     "blurb": "The labels fell off the café's jars. Crews run four chemical tests on five mystery powders and crack the case before the next delivery.",
+     "extras": [
+      {
+       "file": "powder-guide.pdf",
+       "title": "Powder guide and answer cards",
+       "note": "One guide and one answer card per crew",
+       "teacher": false
+      },
+      {
+       "file": "practice-sheet.pdf",
+       "title": "Practice sheet",
+       "note": "Key word match and extra questions. Good for homework",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters and a word bank",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 crew poster",
+       "note": "Print on A3. One per crew, optional",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "folder": "L08",
+     "title": "Stop the Brown",
+     "topic": "Biology",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 15,
+     "laptops": false,
+     "big": "Why does food go brown, and when is that a good thing?",
+     "blurb": "The café's fruit salad looks tired by noon. Crews test four ways to stop apples browning, then judge whether each brown food got there by enzyme, heat or sugar.",
+     "extras": [
+      {
+       "file": "brown-foods-cards.pdf",
+       "title": "Brown foods cards",
+       "note": "12 cut-out cards. One set per crew",
+       "teacher": false
+      },
+      {
+       "file": "browning-scale.pdf",
+       "title": "Browning scale",
+       "note": "One per crew. Print in colour",
+       "teacher": false
+      },
+      {
+       "file": "practice-sheet.pdf",
+       "title": "Practice sheet",
+       "note": "Key word match and extra questions. Good for homework",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters and a word bank",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 crew poster",
+       "note": "Print on A3. One per crew, optional",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "folder": "L09",
+     "title": "Ice Cream Emergency",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 20,
+     "laptops": false,
+     "big": "How can you freeze ice cream without a freezer?",
+     "blurb": "The café's freezer has died in a heatwave. Crews use ice and salt to get far below zero, then race to freeze a bag of ice cream by hand.",
+     "extras": [
+      {
+       "file": "practice-sheet.pdf",
+       "title": "Practice sheet",
+       "note": "Key word match and extra questions. Good for homework",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters and a word bank",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 crew poster",
+       "note": "Print on A3. One per crew, optional",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "folder": "L10",
+     "title": "Reopening Night",
+     "topic": "Technology",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 15,
+     "laptops": true,
+     "big": "Can your crew invent a product good enough to save the café?",
+     "blurb": "The big finale. Each crew draws a customer brief, invents a new product using the science from the module and pitches it to the judges.",
+     "extras": [
+      {
+       "file": "brief-cards.pdf",
+       "title": "Customer brief cards",
+       "note": "Six briefs. One per crew",
+       "teacher": false
+      },
+      {
+       "file": "judges-score-sheet.pdf",
+       "title": "Judge's score sheet",
+       "note": "Rubric for the pitches",
+       "teacher": false
+      },
+      {
+       "file": "allergen-guide.pdf",
+       "title": "Allergen guide",
+       "note": "The 14 allergens and where they hide. One per crew",
+       "teacher": false
+      },
+      {
+       "file": "practice-sheet.pdf",
+       "title": "Practice sheet",
+       "note": "Key word match and extra questions. Good for homework",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters and a word bank",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 crew poster",
+       "note": "Print on A3. One per crew, optional",
+       "teacher": false
+      }
+     ]
+    }
+   ]
   }
  ]
 }
