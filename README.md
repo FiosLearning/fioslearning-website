@@ -2,17 +2,18 @@
 
 <img src="brand/fios-lockup-light.svg" alt="FIOS Learning" width="300">
 
-**Grow what you know.** Free revision sites for Leaving Certificate Agricultural Science, Physics and Chemistry and Junior Cycle Science, plus Transition Year Science modules, with a landing page where students pick their subject. *Fios* is the Irish word for knowledge.
+**Grow what you know.** Free revision sites for Leaving Certificate Agricultural Science, Physics, Chemistry and Biology, and Junior Cycle Science, plus Transition Year Science modules, with a landing page where students pick their subject. *Fios* is the Irish word for knowledge.
 
 - `index.html`: landing page with the teacher or student choice, search across every subject and key words of the day
 - `ag/`: Agricultural Science site (32 chapters)
 - `physics/`: Physics site (31 chapters)
 - `chemistry/`: Chemistry site (26 chapters)
+- `biology/`: Biology site (35 chapters), on the same page code as `ag/`. `biology/f/` has the printable PDFs and `biology/teach/` the teaching PowerPoints; `notes.json` and `slides.json` hold the on-screen notes and slides. All of its text, diagrams and slides are original to FIOS
 - `jc/`: Junior Cycle Science site (37 chapters); printable pages live in `jc/q/`
 - `ty/`: TY Science site. `ty/modules.json` holds the ten module plans; `ty/csi/` holds Module 2 (CSI: Forensic Science)'s lessons (PowerPoint, lesson plan, worksheet and activity for each) and teacher resources; `ty/_build/` has the scripts that generate them. `ty/missions/` holds the 11 one-off TY Physics Missions: `missions.json` has the text for every mission page and the list of whole-programme files, and each `m01` to `m11` folder has its slides, worksheet, teacher guide, answers, at-home sheet and A3 poster. `ty/bank/` is the TY resource bank (extra modules, short units and one-off lessons), one folder per set with a `set.json`; add or update a set with `tools/add_ty_set.py`, then run `tools/build_pages.py`
 - `jc-themes/`: Junior Cycle Science by Theme, the teacher planning site (12 units, 112 lesson cards). The landing page adds its totals to the hero stats from `const JT` near the end of `index.html` (TY Science files are added the same way from `const TY`)
 - `search.json` and `search-j.json`: the landing page's search index (Leaving Cert subjects, and Junior Cycle Science)
-- `vendor/`: third-party code hosted on the site itself, so it still works when a school network blocks a CDN (pdf.js for the Ag Science, Physics and Chemistry document viewer)
+- `vendor/`: third-party code hosted on the site itself, so it still works when a school network blocks a CDN (pdf.js for the Ag Science, Physics, Chemistry and Biology document viewer)
 - `brand/`: the FIOS Learning logo files (mark, flat mark for small sizes, lockups for light and dark backgrounds)
 
 ## Teacher and student views
@@ -44,6 +45,7 @@ Each subject then has one accent colour, used for its badges in the Resource Fin
 | Leaving Cert Physics | blue `#1d4e89` |
 | Leaving Cert Chemistry | ember `#a83a17` |
 | Leaving Cert Ag Science | olive `#4f7d1f` |
+| Leaving Cert Biology | plum `#8a2a62` |
 | TY Science | purple `#6a3fa0` |
 
 Chapter strand colours (for example Physics' "Modern physics" in red) are only for telling chapters apart inside a subject.
@@ -56,7 +58,7 @@ In the repo on GitHub, go to **Settings → Pages**, set the source to **Deploy 
 
 The exam countdown date is set in `learn/index.html` (`var EXAM=[2027,5,9]`, where the month counts from 0, so 5 is June). Change it when the SEC publishes the 2027 timetable.
 
-If you add or rename chapters, resources or key words in any Leaving Cert subject, `search.json` needs rebuilding from the subject's `manifest.json` and `defs.json` so the landing page search picks them up.
+If you add or rename chapters, resources or key words in any Leaving Cert subject, `search.json` needs rebuilding from the subject's `manifest.json` and `defs.json` so the landing page search picks them up. For Biology, run `python3 tools/biology_index.py`, then `python3 tools/build_pages.py`. For Biology, run `python3 tools/biology_index.py`, then `python3 tools/build_pages.py`.
 
 ## Visitor counter
 
