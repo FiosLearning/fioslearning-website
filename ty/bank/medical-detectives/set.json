@@ -1,0 +1,1349 @@
+{
+ "id": "medical-detectives",
+ "title": "Medical Detectives",
+ "kind": "module",
+ "icon": "🩺",
+ "blurb": "Eight weeks as trainee doctors at Ballyfern General. Teams triage patients, run lab tests, stop a ward bug and beat a superbug, then crack an outbreak at the town's Harvest Dinner.",
+ "big_idea": "Medicine is detective work: collect evidence, compare suspects, and let the numbers decide.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Teacher guide",
+   "note": "How to run the module, week by week",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Shopping list and a list for each lesson",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print and how many",
+   "teacher": true
+  },
+  {
+   "file": "safety-notes.pdf",
+   "title": "Safety and wellbeing notes",
+   "note": "All eight lessons on one sheet",
+   "teacher": true
+  },
+  {
+   "file": "casebook.pdf",
+   "title": "Student casebook",
+   "note": "One per student, kept for all eight lessons",
+   "teacher": false
+  },
+  {
+   "file": "role-cards.pdf",
+   "title": "Team role cards",
+   "note": "One set per team",
+   "teacher": false
+  },
+  {
+   "file": "case-board.pdf",
+   "title": "Case board (A3)",
+   "note": "Class poster for points and ranks",
+   "teacher": false
+  },
+  {
+   "file": "support-pack.pdf",
+   "title": "Support pack",
+   "note": "One extra-help page per lesson",
+   "teacher": false
+  },
+  {
+   "file": "keywords.pdf",
+   "title": "Key words list",
+   "note": "Every key word in the module",
+   "teacher": false
+  },
+  {
+   "file": "career-cards.pdf",
+   "title": "Career cards",
+   "note": "Eight health jobs and how to get into them",
+   "teacher": false
+  },
+  {
+   "file": "quiz.pdf",
+   "title": "End-of-module quiz",
+   "note": "20 questions",
+   "teacher": false
+  },
+  {
+   "file": "quiz-answers.pdf",
+   "title": "Quiz answers",
+   "note": "Answers and marking",
+   "teacher": true
+  },
+  {
+   "file": "rubric.pdf",
+   "title": "Outbreak report rubric",
+   "note": "For the final case",
+   "teacher": false
+  },
+  {
+   "file": "portfolio-reflection.pdf",
+   "title": "Portfolio reflection",
+   "note": "For the TY portfolio",
+   "teacher": false
+  },
+  {
+   "file": "certificate.pdf",
+   "title": "Certificate",
+   "note": "One per student",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Emergency!",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "Eight patients arrive at once and there is one doctor. Who goes first?",
+   "blurb": "Eight patients, one doctor, and the clock is running. Teams score vital signs, rank the waiting room, then watch it all change.",
+   "learn": [
+    "Name five vital signs and say what each one tells a doctor.",
+    "Measure pulse and breathing rate accurately.",
+    "Use a scoring table to decide who is most urgent, and explain why patients are checked again."
+   ],
+   "hook": [
+    "One doctor, eight patients",
+    "Read out the eight patients' names and complaints only. Give no numbers.",
+    "Teams have 60 seconds to pick the top three. Record the picks on the board.",
+    "Say: \"Some of you just left the sickest person sitting in the waiting room. Let's find out who.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Read out the eight complaints. Teams pick a top three on gut feeling."
+    ],
+    [
+     "5–17",
+     "Learn it, try it",
+     "Teach the five vital signs. In pairs, students count each other's pulse and breathing for 30 seconds and double it."
+    ],
+    [
+     "17–35",
+     "Wave 1",
+     "Teams score all eight patients with the scoring table and put them in order. Check scores, then compare with the gut-feeling list."
+    ],
+    [
+     "35–47",
+     "Wave 2",
+     "Twenty minutes later in the story: hand out the update cards. Teams score the six patients still waiting and make a new order."
+    ],
+    [
+     "47–55",
+     "Explain it",
+     "Each reporter defends one decision. Discuss when a score is not enough."
+    ],
+    [
+     "55–60",
+     "Exit ticket",
+     "Exit ticket, case points and casebook."
+    ]
+   ],
+   "equipment": [
+    [
+     "Patient cards, Wave 1",
+     "6 sets of 8",
+     "Print and cut"
+    ],
+    [
+     "Patient cards, Wave 2",
+     "6 sets of 6",
+     "Keep hidden until minute 35"
+    ],
+    [
+     "Stopwatches",
+     "12",
+     "Or one clock with a second hand that everyone can see"
+    ],
+    [
+     "Calculators",
+     "6",
+     "Optional"
+    ]
+   ],
+   "before": [
+    "Print and cut the patient cards. Keep the two waves in separate envelopes.",
+    "Check that the stopwatches work, or put a large timer on the board.",
+    "Hand out the casebooks. Students keep them for all eight lessons."
+   ],
+   "safety": [
+    "Pulse and breathing results are private. Nobody has to be measured or share a number.",
+    "Results in class are practice, not a medical check. A student who is worried should talk to a parent, the school nurse or a GP.",
+    "Illness may be close to home for some students. Let them swap roles or step out."
+   ],
+   "explain": "Vital signs are quick measurements that show how well the body is coping. Hospitals turn each one into points. A high total means the patient needs help soon. Doctors and nurses repeat the checks, because a patient can get better or worse while they wait.",
+   "expect": "Wave 1 order by score: Tadhg 13, Jack 7, Seán 6, Tom 5, Chloe 2, Ewa 1, then Mia and Priya on 0. Wave 2 order: Priya 8, Tom 5, Ewa 4, Chloe 2, Jack 1, Mia 0. Most teams put Seán or Ewa first on gut feeling and miss Tadhg, who is quiet and confused. Resting pulse for most teenagers is between about 60 and 100.",
+   "tips": [
+    "Count breathing without telling your partner. People change how they breathe when they know they are being watched.",
+    "Seán is a good debate. His score is third, but chest pain with sweating can be a heart attack, so in a real hospital he would get a heart tracing (ECG) within minutes.",
+    "Mia is in the most obvious pain and has the lowest score. Pain matters and is treated, but it is not the same as danger."
+   ],
+   "extension": "Write a ninth patient whose score is exactly 6 but who looks perfectly well. Swap with another team.",
+   "home": "Measure your pulse lying down, standing and after climbing stairs, then score two new patients.",
+   "keywords": [
+    [
+     "Vital signs",
+     "Basic measurements that show how the body is working, such as pulse and temperature."
+    ],
+    [
+     "Triage",
+     "Sorting patients by how urgent they are, not by who came first."
+    ],
+    [
+     "Pulse",
+     "The beat you feel in an artery each time the heart pumps."
+    ],
+    [
+     "Oxygen level",
+     "How much oxygen the blood is carrying, shown as a percentage."
+    ],
+    [
+     "Early warning score",
+     "A total made from the vital signs. A high score means the patient needs help soon."
+    ]
+   ],
+   "folder": "L01",
+   "extras": [
+    {
+     "file": "patient-cards.pdf",
+     "title": "Patient cards",
+     "note": "One set per team. Keep Wave 2 hidden",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Crack the Diagnosis",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "Six teenagers all say 'I'm tired'. How do you find out what is really wrong?",
+   "blurb": "Six patients share one symptom but not one illness. Teams spend a €350 budget on tests and race to crack every case without wasting a cent.",
+   "learn": [
+    "List possible causes for a set of symptoms and narrow them down.",
+    "Choose tests that would rule a condition in or out.",
+    "Explain why a positive test does not always mean a person is ill."
+   ],
+   "hook": [
+    "Everyone's tired",
+    "Ask for hands up: who felt tired this week?",
+    "Say: \"Six patients are waiting outside. Every one of them is run down. One has a condition that could kill them within days if it is missed.\"",
+    "Ask: \"What would you ask them first?\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Hands up if you were tired this week. Introduce the six patients."
+    ],
+    [
+     "5–12",
+     "Learn it",
+     "Symptoms, suspects, tests, diagnosis. Explain the budget and the lab desk."
+    ],
+    [
+     "12–37",
+     "Clinic is open",
+     "Teams read the files, list suspects and buy tests with request slips. Runners collect results from the lab desk."
+    ],
+    [
+     "37–45",
+     "Reveal",
+     "Go through the six cases. Teams score diagnoses and money left."
+    ],
+    [
+     "45–55",
+     "The test trap",
+     "Work through the false-positive puzzle on the worksheet."
+    ],
+    [
+     "55–60",
+     "Exit ticket",
+     "Exit ticket, case points and casebook."
+    ]
+   ],
+   "equipment": [
+    [
+     "Patient files",
+     "6 sets of 6",
+     "Print and cut"
+    ],
+    [
+     "Test menu and suspect list",
+     "6",
+     "One per team"
+    ],
+    [
+     "Request slips",
+     "6 sheets",
+     "Print and cut, 12 slips per team"
+    ],
+    [
+     "Lab desk results sheet",
+     "2",
+     "Teacher only. Keep face down"
+    ],
+    [
+     "Calculators",
+     "6",
+     ""
+    ]
+   ],
+   "before": [
+    "Print and cut the patient files and request slips.",
+    "Set up a lab desk at each side of the room, each with a results sheet. A trusted student can run the second desk if they are not on a team.",
+    "Read the lab desk sheet so that you can answer quickly."
+   ],
+   "safety": [
+    "All patients are invented. Remind students not to diagnose themselves or anyone else in the room.",
+    "Some students may have one of these conditions. Don't ask anyone to speak about their own health. If a student offers, thank them and move on.",
+    "A student who recognises their own symptoms should talk to a parent, the school nurse or a GP."
+   ],
+   "explain": "Many illnesses share the same symptoms, so doctors make a list of suspects and pick tests that tell them apart. No test is perfect. When a condition is rare, most positive results in a big screening programme can come from healthy people, so doctors confirm with a second test.",
+   "expect": "Diagnoses: Aoife coeliac disease, Daniel type 1 diabetes, Niamh iron-deficiency anaemia, Luca glandular fever, Katie asthma, Mark appendicitis. The cheapest full set of tests costs €190, or €215 if the team also rules out coeliac disease for Niamh. Most teams spend €200 to €280. The trap is Aoife's blood count: it shows low iron, so some teams stop there and miss the coeliac disease causing it.",
+   "tips": [
+    "Allow one runner per team at the lab desk at a time. The runner reads the result, writes it on the slip and brings it back.",
+    "If a team asks for the MRI, sell it to them. Losing €300 teaches the point better than you can.",
+    "The test prices are invented for the game."
+   ],
+   "extension": "Write a seventh patient file with a new condition from the suspect list, and work out the cheapest set of tests that would prove it.",
+   "home": "Solve two new cases from the suspect list, then find a false positive in everyday life.",
+   "keywords": [
+    [
+     "Symptom",
+     "Something a patient feels or notices, such as pain or tiredness."
+    ],
+    [
+     "Diagnosis",
+     "Naming the illness that best fits all the evidence."
+    ],
+    [
+     "Rule out",
+     "Show that a condition is not the cause."
+    ],
+    [
+     "Antibody",
+     "A protein the immune system makes to lock on to a target."
+    ],
+    [
+     "False positive",
+     "A test that says 'yes' when the person does not have the condition."
+    ]
+   ],
+   "folder": "L02",
+   "extras": [
+    {
+     "file": "patient-files.pdf",
+     "title": "Patient files",
+     "note": "One set per team",
+     "teacher": false
+    },
+    {
+     "file": "test-menu.pdf",
+     "title": "Test menu and suspect list",
+     "note": "One per team",
+     "teacher": false
+    },
+    {
+     "file": "request-slips.pdf",
+     "title": "Test request slips",
+     "note": "One page per team",
+     "teacher": false
+    },
+    {
+     "file": "lab-desk.pdf",
+     "title": "Lab desk results",
+     "note": "Teacher only",
+     "teacher": true
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "The Mystery Samples",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 25,
+   "laptops": false,
+   "big": "The labels fell off four urine samples. Can chemistry match each one to its patient?",
+   "blurb": "Four unlabelled samples, four worried patients. Students run real chemical tests on fake urine to match each one to its owner.",
+   "learn": [
+    "Test a sample for glucose and for protein.",
+    "Use a control to decide what a colour change means.",
+    "Match lab evidence to a patient and write a clear lab report."
+   ],
+   "hook": [
+    "The worst job in medicine",
+    "Hold up a beaker of yellow liquid. Ask what a doctor in 1674 would have done with it.",
+    "Tell them that the English doctor Thomas Willis wrote that some patients' urine was wonderfully sweet. He knew because doctors tasted it.",
+    "Say: \"Today we have chemistry instead. Nobody tastes anything.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The 1674 story and the four unlabelled samples."
+    ],
+    [
+     "5–13",
+     "Learn it",
+     "What healthy urine contains. The two tests. Goggles on and safety talk."
+    ],
+    [
+     "13–40",
+     "Lab work",
+     "Teams test four samples and water for glucose and for protein, and fill in the results table."
+    ],
+    [
+     "40–48",
+     "Match and report",
+     "Teams match samples to patients and write a one-sentence report for each."
+    ],
+    [
+     "48–55",
+     "Reveal and clear up",
+     "Reveal the owners. Wash up and wipe down."
+    ],
+    [
+     "55–60",
+     "Exit ticket",
+     "Exit ticket, case points and casebook."
+    ]
+   ],
+   "equipment": [
+    [
+     "Test tubes and racks",
+     "60 tubes, 6 racks",
+     "10 tubes per team"
+    ],
+    [
+     "Benedict's solution",
+     "100 ml",
+     "2 ml per test"
+    ],
+    [
+     "Biuret reagent",
+     "100 ml",
+     "2 ml per test. Contains sodium hydroxide"
+    ],
+    [
+     "Glucose powder",
+     "4 g",
+     "From a pharmacy or supermarket"
+    ],
+    [
+     "Egg white",
+     "2 eggs",
+     "Sieved, for protein"
+    ],
+    [
+     "Yellow food colouring",
+     "A few drops",
+     ""
+    ],
+    [
+     "Droppers or 5 ml syringes",
+     "36",
+     "One per sample, plus one for water and one for reagents"
+    ],
+    [
+     "Kettle and 6 large beakers",
+     "6",
+     "Hot water baths at about 80 °C"
+    ],
+    [
+     "Safety goggles",
+     "24",
+     ""
+    ],
+    [
+     "Test tube holders",
+     "6",
+     ""
+    ],
+    [
+     "Marker or sticky labels",
+     "6",
+     ""
+    ]
+   ],
+   "before": [
+    "Mix 1 litre of water with just enough yellow food colouring to look pale. Pour 200 ml into each of four bottles.",
+    "Sample W: add 2 g of glucose. Sample X: add nothing. Sample Y: add 2 g of glucose and 1 tablespoon of sieved egg white. Sample Z: add 1 tablespoon of sieved egg white.",
+    "Stir gently to avoid froth. Make the samples on the day, and test all four yourself before class.",
+    "Boil the kettle at minute 13. Fill the beakers yourself."
+   ],
+   "safety": [
+    "Goggles on for the whole practical. Biuret reagent contains sodium hydroxide, which burns skin and eyes. Rinse any splash with plenty of water and tell the teacher.",
+    "Water baths are hot enough to scald. The teacher pours the water. Use test tube holders.",
+    "Check for egg allergy before the lesson. A student with an egg allergy should not handle samples Y or Z.",
+    "The samples are fake. Never test real urine in class, and never taste anything in the lab.",
+    "Follow your school's safety statement for disposing of copper solutions."
+   ],
+   "explain": "Kidneys filter the blood and keep the useful things in. Healthy urine has almost no glucose or protein. Glucose turns up when blood sugar is too high for the kidneys to hold on to. Protein turns up when the filters are leaking. Two simple colour tests show both.",
+   "expect": "Sample W has glucose only and belongs to Daniel. Sample X has neither and belongs to Mia. Sample Y has both and belongs to Peadar. Sample Z has protein only and belongs to Rose. A 1% glucose solution goes orange to brick red in about 3 to 5 minutes in hot water. The biuret colour is a pale lilac, easiest to see against white paper beside the water control.",
+   "tips": [
+    "Never use milk as the protein. It contains lactose, which also turns Benedict's red and gives a false positive.",
+    "Short of test tubes? Let half the teams do glucose and half do protein, then share results.",
+    "If Benedict's stays green, the water has cooled. Swap in fresh hot water.",
+    "Too much yellow colouring makes everything look green. A few drops in a litre is enough."
+   ],
+   "extension": "Doctors use dipsticks with small coloured pads instead of test tubes. List three advantages of a dipstick and one thing the test tube does better.",
+   "home": "Pull the protein out of milk with vinegar, then read a set of lab results.",
+   "keywords": [
+    [
+     "Glucose",
+     "The sugar that cells use for energy."
+    ],
+    [
+     "Protein",
+     "A large molecule that the body uses to build and repair."
+    ],
+    [
+     "Kidneys",
+     "Two organs that filter the blood and make urine."
+    ],
+    [
+     "Benedict's solution",
+     "A blue liquid that turns green, orange or brick red when heated with glucose."
+    ],
+    [
+     "Biuret test",
+     "A test that turns from blue to purple when protein is present."
+    ],
+    [
+     "Control",
+     "A test on something you already know, used for comparison."
+    ]
+   ],
+   "folder": "L03",
+   "extras": [
+    {
+     "file": "patient-notes.pdf",
+     "title": "Patient notes",
+     "note": "One per team",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "The Blood Bank",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 25,
+   "laptops": false,
+   "big": "Four crash patients need blood. Which bags are safe to give?",
+   "blurb": "Four casualties, two bags with no label and a nearly empty fridge. Students test (fake) blood, then solve the puzzle that saves all four.",
+   "learn": [
+    "Find a blood group by testing for A and B markers.",
+    "Explain why the wrong blood group is dangerous.",
+    "Work out who can give red cells to whom."
+   ],
+   "hook": [
+    "The phone rings",
+    "Read this out: \"Ballyfern General, this is Ambulance Control. Four casualties from a crash on the N17. Ten minutes out. All of them have lost blood.\"",
+    "Hold up two bags marked X and Y. \"These arrived with no labels.\"",
+    "Ask: \"What happens if we guess?\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The ambulance call and the unlabelled bags."
+    ],
+    [
+     "5–14",
+     "Learn it",
+     "A and B markers, antibodies and clumping. How the two tests work. Safety."
+    ],
+    [
+     "14–32",
+     "Lab work",
+     "Teams test four patients and two bags on the typing mat and work out six blood groups."
+    ],
+    [
+     "32–45",
+     "The fridge puzzle",
+     "Teams share out seven bags so that every patient gets only safe blood."
+    ],
+    [
+     "45–53",
+     "Reveal and clear up",
+     "Go through the solution. Clean the mats and benches."
+    ],
+    [
+     "53–60",
+     "Giving blood in Ireland",
+     "Short discussion, exit ticket, case points and casebook."
+    ]
+   ],
+   "equipment": [
+    [
+     "Blood typing mats",
+     "6",
+     "Slide each into a plastic pocket to make it wipe-clean"
+    ],
+    [
+     "Blood bank card set",
+     "6 sets",
+     "Print and cut"
+    ],
+    [
+     "Droppers",
+     "48",
+     "8 per team: 6 samples and 2 test liquids"
+    ],
+    [
+     "Small cups or beakers",
+     "48",
+     "8 per team"
+    ],
+    [
+     "Baking soda",
+     "14 g",
+     "Two rounded teaspoons"
+    ],
+    [
+     "Cornflour",
+     "1 g",
+     "Quarter of a teaspoon"
+    ],
+    [
+     "White vinegar",
+     "50 ml",
+     "The 'anti-A' liquid"
+    ],
+    [
+     "Iodine solution",
+     "30 ml",
+     "The 'anti-B' liquid. Dilute to the colour of weak tea"
+    ],
+    [
+     "Red food colouring",
+     "A few drops",
+     ""
+    ],
+    [
+     "Cocktail sticks",
+     "72",
+     "For stirring"
+    ],
+    [
+     "Goggles, paper towels",
+     "24 pairs, 1 roll",
+     ""
+    ]
+   ],
+   "before": [
+    "Starch water: mix the cornflour with a little cold water, stir it into 200 ml of boiling water and let it cool.",
+    "Make 100 ml of each blood group and add 2 drops of red colouring to each. Group O: water. Group A: water with 7 g of baking soda. Group B: 50 ml of starch water and 50 ml of water. Group AB: 50 ml of starch water and 50 ml of water with 7 g of baking soda.",
+    "Pour into cups: Patient 1 is A. Patient 2 is B. Patient 3 is AB. Patient 4 is O. Bag X is O. Bag Y is A.",
+    "Label the vinegar 'anti-A' and the iodine 'anti-B'. Test all four groups yourself. Some food colourings change shade in baking soda and give the answer away, so try another brand if yours does."
+   ],
+   "safety": [
+    "The blood is fake. Never use real blood in class.",
+    "Goggles on. Iodine stains skin and clothes and irritates eyes. Wipe up spills immediately.",
+    "Check for iodine allergy before the lesson.",
+    "Do not ask students for their own or their family's blood groups. It can raise private questions about family.",
+    "A crash is part of the story and may be upsetting for some students. If so, change the call to 'four patients are waiting for operations'.",
+    "Some people do not accept blood transfusions because of their beliefs. Treat this with respect."
+   ],
+   "explain": "Red blood cells carry markers. Group A has A markers, group B has B markers, AB has both and O has neither. If you are given red cells with a marker your body doesn't know, your antibodies attack them and the cells clump. Group O red cells have no A or B markers, so they can go to anyone.",
+   "expect": "Vinegar makes the samples containing baking soda fizz, which stands for clumping with anti-A. Iodine turns the starchy samples blue-black, which stands for clumping with anti-B. Patient 1 is A, Patient 2 is B, Patient 3 is AB, Patient 4 is O, Bag X is O and Bag Y is A. The puzzle has one answer: Patient 4 gets the O bag and X. Patient 1 gets the A bag and Y. Patient 2 gets one B bag. Patient 3 gets the other B bag and the AB bag.",
+   "tips": [
+    "Tell students plainly that real blood clumps. Ours fizzes or goes dark because it is a safe model.",
+    "Use fresh vinegar. If the fizz is weak, use 4 drops of each instead of 3.",
+    "Most teams give group O away too soon. Let them get stuck, then ask who has the fewest choices."
+   ],
+   "extension": "A fifth patient, group B, needs one bag. Show that the hospital can't help everyone, and decide what to do next.",
+   "home": "Solve a new blood bank puzzle and design a poster to recruit donors.",
+   "keywords": [
+    [
+     "Red blood cell",
+     "A cell that carries oxygen around the body."
+    ],
+    [
+     "Marker (antigen)",
+     "A shape on the surface of a cell that the immune system can recognise."
+    ],
+    [
+     "Antibody",
+     "A protein that locks on to a marker it does not recognise."
+    ],
+    [
+     "Transfusion",
+     "Giving a patient blood from a donor."
+    ],
+    [
+     "Donor",
+     "A person who gives blood."
+    ]
+   ],
+   "folder": "L04",
+   "extras": [
+    {
+     "file": "typing-mat.pdf",
+     "title": "Blood typing mat",
+     "note": "One per team, in a plastic pocket",
+     "teacher": false
+    },
+    {
+     "file": "blood-bank-cards.pdf",
+     "title": "Blood bank cards",
+     "note": "One set per team",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Stop the Spread",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "A bug is racing through Ward 3. How is it travelling, and what stops it?",
+   "blurb": "Spray-bottle sneezes, filthy cocoa hands and a ward full of suspects. Students measure what really stops germs, then write the ward's rescue plan.",
+   "learn": [
+    "Compare patients to find what the sick ones have in common.",
+    "Measure how far droplets travel and test ways to block them.",
+    "Test which handwashing method works best and use the data to give advice."
+   ],
+   "hook": [
+    "The sneeze",
+    "Stand at the front with a hidden spray bottle of water. Pretend to sneeze and spray it over the heads of the front row, into empty space.",
+    "Ask: \"How far did that go? Who got hit?\"",
+    "Say: \"Water is harmless. On Ward 3, it isn't water.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The fake sneeze, then the news from Ward 3."
+    ],
+    [
+     "5–13",
+     "Ward 3 puzzle",
+     "Teams compare who got sick with what each patient shared, and name the suspect object."
+    ],
+    [
+     "13–18",
+     "Set up",
+     "Teach droplets and touch. Safety. Half the teams start at A and half at B."
+    ],
+    [
+     "18–33",
+     "Station 1",
+     "Sneeze lab or dirty hands."
+    ],
+    [
+     "33–47",
+     "Station 2",
+     "Teams swap."
+    ],
+    [
+     "47–55",
+     "Results and rescue plan",
+     "Pool the class data. Each team writes three rules for Ward 3."
+    ],
+    [
+     "55–60",
+     "Exit ticket",
+     "Clear up, exit ticket, case points and casebook."
+    ]
+   ],
+   "equipment": [
+    [
+     "Spray bottles",
+     "3",
+     "One per sneeze team. Set to a fine spray"
+    ],
+    [
+     "Food colouring",
+     "A few drops",
+     "Any dark colour, added to the water"
+    ],
+    [
+     "Roll of lining paper or taped A3 sheets",
+     "6 strips, 2 m long",
+     "2 strips per sneeze team across the lesson"
+    ],
+    [
+     "Metre sticks",
+     "3",
+     ""
+    ],
+    [
+     "Tissues, paper masks, card hands",
+     "6 of each",
+     "Cut the card hands from a cereal box"
+    ],
+    [
+     "Cooking oil",
+     "100 ml",
+     "Sunflower oil. Avoid nut oils"
+    ],
+    [
+     "Cocoa powder",
+     "1 small tub",
+     ""
+    ],
+    [
+     "Half-teaspoon measures",
+     "6",
+     ""
+    ],
+    [
+     "Liquid soap, paper towels",
+     "3 bottles, 2 rolls",
+     ""
+    ],
+    [
+     "Sinks or basins of water",
+     "3",
+     ""
+    ],
+    [
+     "Stopwatches",
+     "6",
+     ""
+    ],
+    [
+     "Goggles",
+     "12",
+     "For the sneeze station"
+    ]
+   ],
+   "before": [
+    "Mix the coloured water. Go easy on the colouring, because it stains.",
+    "Lay out three sneeze stations on the floor, well apart, and three handwashing stations at the sinks.",
+    "Set out the oil and cocoa with half-teaspoon measures. You need 24 half-teaspoons of each, one per student.",
+    "Try a spray. If it goes further than 2 m, use a gentler pump."
+   ],
+   "safety": [
+    "Spray along the paper only, never at a person. Goggles on at the sneeze station.",
+    "Check for allergies and skin conditions before using oil, cocoa and soap. Those students can time and score instead.",
+    "Wipe spills immediately. Oil and water make floors slippery.",
+    "Use warm water, not hot."
+   ],
+   "explain": "Germs travel in droplets from coughs and sneezes, and on hands and objects that people touch. A tissue or mask catches droplets near the source. Soap lifts oil and germs off the skin so that rubbing and rinsing can carry them away, which is why time and soap both matter.",
+   "expect": "Ward 3: the shared tablet is the only thing used by all four sick patients and by neither well patient. Sneeze lab: with no cover, droplets usually pass 1 m. A tissue or mask stops nearly all of them. A card hand blocks some, but the hand is now covered. Hands: 5 seconds with water does very little, because oil and water don't mix. 20 seconds with soap is clearly the best. Thumbs, fingertips and between the fingers are missed most.",
+   "tips": [
+    "Cocoa and oil are messy on purpose. Put paper towels down first.",
+    "Keep the spray the same: one full squeeze, same height, same angle.",
+    "Ward 3 has a vomiting bug such as norovirus. Alcohol gel does not work well on it, so soap and water matter even more."
+   ],
+   "extension": "Design a fair test to find out whether warm water beats cold water. Say what you would keep the same.",
+   "home": "Test two ways of washing your hands at home with oil and cocoa.",
+   "keywords": [
+    [
+     "Germ (pathogen)",
+     "A tiny living thing or virus that causes disease."
+    ],
+    [
+     "Droplet",
+     "A tiny drop of liquid from a cough or sneeze."
+    ],
+    [
+     "Transmission",
+     "How a disease passes from one person to another."
+    ],
+    [
+     "Exposure",
+     "Contact with something that might make you ill."
+    ],
+    [
+     "Hygiene",
+     "Habits that stop germs spreading."
+    ]
+   ],
+   "folder": "L05",
+   "extras": [
+    {
+     "file": "handwashing-steps.pdf",
+     "title": "Handwashing poster",
+     "note": "One per sink, for after the experiment",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Break the Chain",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "If you are vaccinated, does it matter whether anyone else is?",
+   "blurb": "One sick person walks into three towns. Students roll dice to see who catches it, then use real Irish measles figures to explain the difference.",
+   "learn": [
+    "Explain how a vaccine trains the immune system.",
+    "Use a model to compare outbreaks in three towns.",
+    "Explain community immunity and calculate how many people need to be immune."
+   ],
+   "hook": [
+    "One child, one waiting room",
+    "Tell the class: \"A child with measles sits in a waiting room, then leaves. The virus can hang in the air for up to two hours.\"",
+    "Ask everyone to stand. \"Nobody here is immune.\" Tell nine out of every ten to sit down. \"You all caught it.\"",
+    "Ask: \"What would have to be different for the virus to run out of road?\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Stand up, sit down: how easily measles spreads."
+    ],
+    [
+     "5–14",
+     "Learn it",
+     "How vaccines train the immune system. Rules of the dice model, with one turn played together."
+    ],
+    [
+     "14–36",
+     "Three towns",
+     "Pairs play an outbreak in each town. Teams pool results and find averages."
+    ],
+    [
+     "36–44",
+     "What the model shows",
+     "Compare towns. Look at the starred people who can't be vaccinated. Introduce R."
+    ],
+    [
+     "44–55",
+     "Real numbers, real conversations",
+     "Irish measles data, the maths, then the conversation cards."
+    ],
+    [
+     "55–60",
+     "Exit ticket",
+     "Exit ticket, case points and casebook."
+    ]
+   ],
+   "equipment": [
+    [
+     "Dice, two colours",
+     "12 pairs",
+     "One red and one other colour per pair of students. Or roll one die twice"
+    ],
+    [
+     "Town grids",
+     "12 copies",
+     "One per pair"
+    ],
+    [
+     "Conversation cards",
+     "6 sets",
+     "Print and cut"
+    ],
+    [
+     "Coloured pens",
+     "12",
+     ""
+    ],
+    [
+     "Calculators",
+     "12",
+     ""
+    ]
+   ],
+   "before": [
+    "Print the town grids and conversation cards.",
+    "Play one turn yourself so that you can show it quickly.",
+    "Draw a results table on the board: 6 teams, 3 towns."
+   ],
+   "safety": [
+    "Families have different views and medical histories. Never ask students whether they or their family are vaccinated.",
+    "Some students may know someone who can't be vaccinated or was seriously ill. Keep the tone kind and stick to evidence.",
+    "For personal questions, send students to a GP, a pharmacist or the HSE website."
+   ],
+   "explain": "A vaccine shows the immune system a harmless piece or a weakened form of a germ. The body makes antibodies and keeps memory cells, so it reacts fast if the real germ arrives. When enough people are immune, each case passes it to fewer than one other person and the outbreak dies out. That protects people who can't be vaccinated.",
+   "expect": "After three rounds, one game in Ardglen usually gives 16 to 26 ill, Ballyfern 1 to 11 and Clonbeg 1 to 3. Averages over many games are about 22, 6 and 2. A single game can surprise you, which is why teams pool results. In this model each person meets 3 others, so R = 3 and about 67% need to be immune. Ballyfern at 50% is below that and Clonbeg at 83% is above it.",
+   "tips": [
+    "Play one turn on the board first. The rule that people are infectious for one round only is the one teams forget.",
+    "If a pair rolls slowly, let them stop after round 2 in Ardglen.",
+    "Some students will say, 'But vaccinated people can still get sick.' Agree: no vaccine works for everyone, and ours in the model is perfect. That is one of its limits."
+   ],
+   "extension": "Change the model so that the vaccine works 5 times out of 6. Write the new rule and predict what happens in Clonbeg.",
+   "home": "Play a one-town outbreak with a die and write a kind reply to a worried friend.",
+   "keywords": [
+    [
+     "Vaccine",
+     "Something that trains the immune system to fight a germ without causing the disease."
+    ],
+    [
+     "Antibody",
+     "A protein that locks on to a germ and helps to destroy it."
+    ],
+    [
+     "Memory cell",
+     "An immune cell that remembers a germ, so that the body reacts faster next time."
+    ],
+    [
+     "Community immunity",
+     "When enough people are immune, a germ can't spread easily. Also called herd immunity."
+    ],
+    [
+     "R number",
+     "The average number of people that one ill person infects."
+    ]
+   ],
+   "folder": "L06",
+   "extras": [
+    {
+     "file": "town-grids.pdf",
+     "title": "Town grids",
+     "note": "One per pair",
+     "teacher": false
+    },
+    {
+     "file": "conversation-cards.pdf",
+     "title": "Conversation cards",
+     "note": "One set per team",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Superbugs",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "Rose took an antibiotic and got better. Two weeks later she was worse. What happened?",
+   "blurb": "Teams run an infection with dice and pasta, miss a few doses, and watch a superbug take over. Then they read lab plates to pick the drug that still works.",
+   "learn": [
+    "Model how missed doses can leave resistant bacteria behind.",
+    "Read a lab plate to see which antibiotics still work.",
+    "Decide when antibiotics help and when they don't."
+   ],
+   "hook": [
+    "The warning",
+    "Put this on the board: \"The man who discovered penicillin gave a warning when he collected his Nobel Prize.\"",
+    "Ask: \"What do you think he was afraid of? What year was it?\"",
+    "Reveal: Alexander Fleming, 1945. He warned that taking too little could teach bacteria to resist the drug."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Fleming's warning. Guess the year."
+    ],
+    [
+     "5–12",
+     "Learn it",
+     "Bacteria and viruses. How resistance is selected. Rules of the game."
+    ],
+    [
+     "12–32",
+     "The infection game",
+     "Teams play Game 1 with every dose taken and Game 2 with missed doses, and record each day."
+    ],
+    [
+     "32–47",
+     "Rose's lab plates",
+     "Pairs measure the clear zones on two plates and choose the right drug for Rose."
+    ],
+    [
+     "47–55",
+     "Doctor's dilemma",
+     "Four patients want antibiotics. Teams decide who gets one."
+    ],
+    [
+     "55–60",
+     "Exit ticket",
+     "Exit ticket, case points and casebook."
+    ]
+   ],
+   "equipment": [
+    [
+     "Counters in three colours or shapes",
+     "About 30 of each per team",
+     "Dried pasta shapes or beans, beads or squares of paper"
+    ],
+    [
+     "Dice",
+     "6",
+     ""
+    ],
+    [
+     "Small bowls",
+     "6",
+     "The patient's body"
+    ],
+    [
+     "Lab plate sheets",
+     "12",
+     "Print at 100% (actual size)"
+    ],
+    [
+     "Rulers marked in millimetres",
+     "12",
+     ""
+    ]
+   ],
+   "before": [
+    "Decide which counter is green, orange and red. Put a key on the board.",
+    "Print the lab plate sheets at 100%, not 'fit to page'. Check that the 50 mm test line really is 50 mm.",
+    "Count out a starting bowl for each team: 13 green, 6 orange, 1 red."
+   ],
+   "safety": [
+    "If you use beans or pasta, nobody eats them. Pick up any that fall on the floor.",
+    "No live bacteria are used in this lesson.",
+    "Never stop or change a real medicine because of this lesson. Ask a GP or pharmacist."
+   ],
+   "explain": "In any crowd of bacteria a few may, by chance, be harder to kill. An antibiotic kills the weakest first. If doses are missed, the tough ones survive, copy themselves and take over. Antibiotics only work on bacteria, never on viruses such as colds and flu.",
+   "expect": "Game 1 always ends the same way: the last bacterium dies on day 6. Game 2 depends on the dice. About 6 games in 7 end with bacteria left on day 8, and most of those are red, with some orange. Red was 1 in 20 at the start. Plate 1: P 26 mm, Q 22, R no zone, S 19, T 12. Plate 2: P 10 mm, Q 21, R no zone, S 19, T 12. P worked in week 1 and has failed by week 3. Rose is allergic to S, so the answer is Q.",
+   "tips": [
+    "If a team clears the infection in Game 2, celebrate it, then ask what would happen if 1,000 patients played.",
+    "Say 'take antibiotics exactly as prescribed', which is the HSE's advice. Doctors now choose shorter courses for some infections, so 'longer is always better' is not true.",
+    "Bacteria don't try to become resistant, and people don't become resistant. The bacteria do."
+   ],
+   "extension": "Rose's plate lab closes at weekends. Is it better to give her Q straight away or wait for the result? Give one point for each side.",
+   "home": "Play a paper version of the infection game and sort out who needs antibiotics.",
+   "keywords": [
+    [
+     "Bacteria",
+     "Tiny living cells. Some cause disease, but many are helpful."
+    ],
+    [
+     "Virus",
+     "A germ even smaller than bacteria that copies itself inside living cells."
+    ],
+    [
+     "Antibiotic",
+     "A medicine that kills bacteria or stops them growing."
+    ],
+    [
+     "Resistance",
+     "When bacteria can survive a medicine that used to kill them."
+    ],
+    [
+     "Natural selection",
+     "The ones best suited to survive are the ones that reproduce."
+    ]
+   ],
+   "folder": "L07",
+   "extras": [
+    {
+     "file": "lab-plates.pdf",
+     "title": "Lab plate sheet",
+     "note": "One per pair. Print at 100%",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Outbreak!",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": true,
+   "big": "13 of 24 dinner guests are ill. What did it, how did it happen, and what do you tell the town?",
+   "blurb": "Every patient you have met was at the Harvest Dinner, and now half of them are sick. Teams open timed evidence files, crack the case and face the press.",
+   "learn": [
+    "Calculate attack rates to compare foods.",
+    "Combine data, interviews and lab results into one explanation.",
+    "Present findings clearly to the public."
+   ],
+   "hook": [
+    "The pump",
+    "Show the slide: London, 1854. Cholera kills hundreds around one street within days. Most people blame bad air.",
+    "A doctor named John Snow asks a different question: \"Where did they get their water?\" His map leads to one pump on Broad Street.",
+    "Say: \"No microscope found it. Counting did. Last Saturday 24 people sat down to dinner in Ballyfern. Now it's your turn.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "John Snow's pump, then the emergency call."
+    ],
+    [
+     "5–10",
+     "File 1",
+     "The call, the symptoms and the timeline. Teams pick likely germs."
+    ],
+    [
+     "10–24",
+     "File 2",
+     "The guest list. Teams split up the foods and calculate attack rates."
+    ],
+    [
+     "24–32",
+     "File 3",
+     "Kitchen interviews. Teams look for how it could have happened."
+    ],
+    [
+     "32–37",
+     "File 4",
+     "Lab results. Teams confirm their case and explain the odd one out."
+    ],
+    [
+     "37–46",
+     "Write the report",
+     "Teams complete the outbreak report and plan a one-minute briefing."
+    ],
+    [
+     "46–56",
+     "Press conference",
+     "Six teams, one minute each, with one question from the floor."
+    ],
+    [
+     "56–60",
+     "Awards",
+     "Final case points, ranks and certificates."
+    ]
+   ],
+   "equipment": [
+    [
+     "Evidence files 1 to 4",
+     "6 sets",
+     "Print, and seal each file in its own envelope"
+    ],
+    [
+     "Calculators",
+     "12",
+     ""
+    ],
+    [
+     "Laptops",
+     "6",
+     "Optional, for the report or a slide"
+    ],
+    [
+     "Rubric",
+     "6",
+     "Teacher copy, one per team"
+    ],
+    [
+     "Certificates",
+     "24",
+     ""
+    ]
+   ],
+   "before": [
+    "Print the evidence files and seal them in envelopes marked 1, 2, 3 and 4.",
+    "Put up the case board poster with the running totals.",
+    "Decide the speaking order for the press conference.",
+    "Fill in the names on the certificates, or let students do it."
+   ],
+   "safety": [
+    "Everyone in the story recovers. Say so if a student is worried.",
+    "Speaking to the class is a team job. Nobody has to present alone.",
+    "If students ask about real food poisoning: drink fluids, rest, and contact a GP or pharmacist if it is severe or doesn't improve."
+   ],
+   "explain": "Outbreak detectives compare people who were exposed to something with people who were not. The attack rate is the percentage of a group who became ill. If one food has a high rate among people who ate it and a low rate among people who didn't, it is the prime suspect. Interviews and lab tests then confirm it.",
+   "expect": "Attack rates (ate it, then didn't eat it): chicken curry 6/11 = 55% and 7/13 = 54%; veg lasagne 7/13 = 54% and 6/11 = 55%; coleslaw 6/11 = 55% and 7/13 = 54%; tiramisu 12/13 = 92% and 1/11 = 9%; fruit salad 7/13 = 54% and 6/11 = 55%. Tiramisu is the clear answer. The germ is Salmonella, from raw duck eggs in a dessert left in a warm kitchen for five hours. The odd one out is Fionn, aged 4, who didn't eat tiramisu: his fruit salad was served with the tiramisu spoon. Ms Hayes ate it and stayed well, because not everyone who is exposed gets ill.",
+   "tips": [
+    "Hand out each file on time, even if a team isn't finished. The pressure is part of the fun.",
+    "Teams can share the attack-rate work: one food each, then the fifth together.",
+    "If a team is sure it's the coleslaw or the well water, ask: \"What about the people who didn't have it?\"",
+    "Need more time? Move the press conference to the next class and let teams make a slide."
+   ],
+   "extension": "Fionn didn't eat the tiramisu and Ms Hayes did. Write two sentences to a journalist who says that this proves your team wrong.",
+   "home": "Solve a smaller outbreak at a school barbecue using attack rates.",
+   "keywords": [
+    [
+     "Outbreak",
+     "More cases of an illness than expected, in one place and time."
+    ],
+    [
+     "Epidemiology",
+     "The study of how disease spreads through groups of people."
+    ],
+    [
+     "Attack rate",
+     "The percentage of a group of people who became ill."
+    ],
+    [
+     "Incubation period",
+     "The time between picking up a germ and feeling ill."
+    ],
+    [
+     "Cross-contamination",
+     "When germs move from one food, tool or surface to another."
+    ]
+   ],
+   "folder": "L08",
+   "extras": [
+    {
+     "file": "evidence-files.pdf",
+     "title": "Evidence files 1 to 4",
+     "note": "One set per team, in sealed envelopes",
+     "teacher": true
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  }
+ ]
+}
