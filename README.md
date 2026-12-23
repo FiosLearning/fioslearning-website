@@ -27,7 +27,7 @@ The homepage asks "I'm a teacher" or "I'm a student". The choice is saved on the
 - `site.js` carries the choice into every course page. Teacher view hides XP, levels and games, and adds Teacher tools (Share with class with a QR code, Pin to My classes, Projector mode). Student view hides marking schemes, answer keys, lesson plans and teacher guides, including in search results. Ag's real SEC past exam questions stay visible to students as questions only: the marking scheme panel is removed. A shared link ends in `?as=student`, which opens it in the student view.
 - The QR codes use `lib/qrcode.js` (qrcode-generator by Kazuhiko Arase, MIT licence).
 - Hiding is not security: the site is public, so a student can still switch to the teacher view.
-- The exam date for the student countdown is `EXAM` in `learn/index.html`. Change it when the SEC publishes the 2027 timetable.
+- The exam date for the student countdown is `EXAM` in `learn/index.html`. The paper dates for 3rd and 6th Years are in `PAPERS` beside it. Both are from the SEC's 2027 timetables: update them each year.
 
 ## Colours
 
@@ -56,7 +56,7 @@ In the repo on GitHub, go to **Settings → Pages**, set the source to **Deploy 
 
 ## Updating
 
-The exam countdown date is set in `learn/index.html` (`var EXAM=[2027,5,9]`, where the month counts from 0, so 5 is June). Change it when the SEC publishes the 2027 timetable.
+The exam countdown date is set in `learn/index.html` (`var EXAM=[2027,5,9]`, where the month counts from 0, so 5 is June). Update it each year, with `PAPERS`, `EXAMTXT` and the Physics date in `parents/index.html`.
 
 If you add or rename chapters, resources or key words in any Leaving Cert subject, `search.json` needs rebuilding from the subject's `manifest.json` and `defs.json` so the landing page search picks them up. For Biology, run `python3 tools/biology_index.py`, then `python3 tools/build_pages.py`. For Biology, run `python3 tools/biology_index.py`, then `python3 tools/build_pages.py`.
 
