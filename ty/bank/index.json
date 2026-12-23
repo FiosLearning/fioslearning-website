@@ -1529,6 +1529,515 @@
    ]
   },
   {
+   "id": "wild-ireland",
+   "title": "Wild Ireland",
+   "kind": "module",
+   "icon": "🦊",
+   "blurb": "Can your class find 100 wild species without leaving the school grounds? Twelve hands-on lessons of surveys, bird counts, footprint traps and worm charming, ending with a real habitat project.",
+   "shared": [
+    {
+     "file": "teacher-guide.pdf",
+     "title": "Module teacher guide",
+     "note": "Overview, six and eight week plans, seasons and assessment",
+     "teacher": true
+    },
+    {
+     "file": "field-journal.pdf",
+     "title": "Field Journal",
+     "note": "Student portfolio booklet: one box per lesson and a 100-species log",
+     "teacher": false
+    },
+    {
+     "file": "species-guide.pdf",
+     "title": "Photo ID guide",
+     "note": "74 Irish species with spotting tips",
+     "teacher": false
+    },
+    {
+     "file": "species-chart-a3.pdf",
+     "title": "100 Species wall chart",
+     "note": "A3 class tracker",
+     "teacher": false
+    },
+    {
+     "file": "wild-cards.pdf",
+     "title": "Wild Cards game",
+     "note": "24 photo cards to compare and collect",
+     "teacher": false
+    },
+    {
+     "file": "role-cards.pdf",
+     "title": "Team role cards",
+     "note": "Four roles that rotate each lesson",
+     "teacher": false
+    },
+    {
+     "file": "equipment-lists.pdf",
+     "title": "Equipment lists",
+     "note": "One shopping list, then lesson by lesson",
+     "teacher": true
+    },
+    {
+     "file": "printing-checklist.pdf",
+     "title": "Printing checklist",
+     "note": "What to print, for a class of 24",
+     "teacher": true
+    },
+    {
+     "file": "safety-notes.pdf",
+     "title": "Safety notes",
+     "note": "Site walk checklist and hazards for each lesson",
+     "teacher": true
+    },
+    {
+     "file": "all-answers.pdf",
+     "title": "All answers",
+     "note": "Every answer key in one file",
+     "teacher": true
+    },
+    {
+     "file": "rubric.pdf",
+     "title": "Assessment rubric",
+     "note": "For the journal and the project",
+     "teacher": false
+    },
+    {
+     "file": "wild-quiz.pdf",
+     "title": "Wild Quiz",
+     "note": "Five rounds with answers",
+     "teacher": true
+    },
+    {
+     "file": "quiz-answer-sheet.pdf",
+     "title": "Quiz answer sheet",
+     "note": "One per team",
+     "teacher": false
+    },
+    {
+     "file": "careers.pdf",
+     "title": "Wild careers",
+     "note": "Eight jobs that work with nature",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-reflection.pdf",
+     "title": "Portfolio reflection",
+     "note": "End-of-module reflection",
+     "teacher": false
+    },
+    {
+     "file": "certificates.pdf",
+     "title": "Certificates and awards",
+     "note": "A certificate and six awards",
+     "teacher": false
+    },
+    {
+     "file": "letter-home.pdf",
+     "title": "Letter home",
+     "note": "Kit list and allergy check",
+     "teacher": true
+    },
+    {
+     "file": "photo-credits.pdf",
+     "title": "Photo and sound credits",
+     "note": "Sources and licences",
+     "teacher": false
+    }
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "folder": "L01",
+     "title": "The 100 Species Challenge",
+     "topic": "Biology",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 15,
+     "laptops": false,
+     "big": "How many different living things share our school grounds?",
+     "blurb": "Students play Native or Not, then race around the school grounds to log as many species as they can. It starts a class challenge that runs all module: can we find 100?",
+     "extras": [
+      {
+       "file": "field-sheet.pdf",
+       "title": "Field sheet: Species Dash",
+       "note": "Record results here",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Extra help with words, pictures and sentence starters",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "folder": "L02",
+     "title": "Wild Estate Agents",
+     "topic": "Environment",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 15,
+     "laptops": false,
+     "big": "If you were a hedgehog, would you move in here?",
+     "blurb": "Teams become estate agents for wildlife. They survey six patches of the school grounds, measure conditions and match each one to an animal looking for a home.",
+     "extras": [
+      {
+       "file": "field-sheet.pdf",
+       "title": "Field sheet: Patch Survey",
+       "note": "Record results here",
+       "teacher": false
+      },
+      {
+       "file": "client-cards.pdf",
+       "title": "Client cards",
+       "note": "One set per team",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Extra help with words, pictures and sentence starters",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "folder": "L03",
+     "title": "Lawn Detectives",
+     "topic": "Science skills",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 10,
+     "laptops": false,
+     "big": "How can you count every daisy on the pitch without counting them all?",
+     "blurb": "Teams bet on how many daisies are in the lawn, then use quadrats to find out. The closest estimate wins, and the lawn turns out to be far more than grass.",
+     "extras": [
+      {
+       "file": "field-sheet.pdf",
+       "title": "Field sheet: Quadrat Survey",
+       "note": "Record results here",
+       "teacher": false
+      },
+      {
+       "file": "paper-lawn.pdf",
+       "title": "Paper Lawn",
+       "note": "For practice or a wet day",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Extra help with words, pictures and sentence starters",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "folder": "L04",
+     "title": "Minibeast Safari",
+     "topic": "Biology",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 20,
+     "laptops": false,
+     "big": "Who is running the school grounds while nobody is looking?",
+     "blurb": "Teams check pitfall traps, shake branches and lift logs, then bring their catch to the lab for a close look under lenses and microscopes. Everything goes home again.",
+     "extras": [
+      {
+       "file": "field-sheet.pdf",
+       "title": "Field sheet: Safari Log",
+       "note": "Record results here",
+       "teacher": false
+      },
+      {
+       "file": "minibeast-key.pdf",
+       "title": "Minibeast key",
+       "note": "Follow the questions to a name",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Extra help with words, pictures and sentence starters",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "folder": "L05",
+     "title": "Name That Tune: Bird Count",
+     "topic": "Biology",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 10,
+     "laptops": false,
+     "big": "Can you name a bird without even seeing it?",
+     "blurb": "Teams learn four real bird songs in a quick music round, then head out for a silent ten-minute bird count using the same kind of method as the national surveys.",
+     "extras": [
+      {
+       "file": "field-sheet.pdf",
+       "title": "Field sheet: Ten-Minute Bird Count",
+       "note": "Record results here",
+       "teacher": false
+      },
+      {
+       "file": "bird-bingo.pdf",
+       "title": "Bird Bingo cards",
+       "note": "Six different cards",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Extra help with words, pictures and sentence starters",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "folder": "L06",
+     "title": "Pollinator Stakeout",
+     "topic": "Biology",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 15,
+     "laptops": false,
+     "big": "Who is doing the pollinating around here, and are they getting enough to eat?",
+     "blurb": "Students take a flower apart to see how it works, then become bees in the Nectar Run game. From April to September, swap the game for a real ten-minute insect count.",
+     "extras": [
+      {
+       "file": "field-sheet.pdf",
+       "title": "Field sheet: Flower Autopsy and Nectar Run",
+       "note": "Record results here",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Extra help with words, pictures and sentence starters",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "folder": "L07",
+     "title": "Who Raided the Hen House?",
+     "topic": "Biology",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 15,
+     "laptops": false,
+     "big": "Six suspects, five clues. Who came in the night?",
+     "blurb": "A wildlife whodunnit. Teams use tracks, gaps and droppings to catch the culprit, then build a footprint tunnel to find out who really visits the school after dark.",
+     "extras": [
+      {
+       "file": "field-sheet.pdf",
+       "title": "Field sheet: Case File",
+       "note": "Record results here",
+       "teacher": false
+      },
+      {
+       "file": "case-cards.pdf",
+       "title": "Case file cards",
+       "note": "Suspects and five clues",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Extra help with words, pictures and sentence starters",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "folder": "L08",
+     "title": "Worm Charmers",
+     "topic": "Environment",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 20,
+     "laptops": false,
+     "big": "Can you persuade a worm to come out of the ground?",
+     "blurb": "Teams compete in the school's first Worm Charming Championship, then dig a small soil pit and hunt through leaf litter under the lens to see what is living beneath their feet.",
+     "extras": [
+      {
+       "file": "field-sheet.pdf",
+       "title": "Field sheet: Worm Charming and Soil Pit",
+       "note": "Record results here",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Extra help with words, pictures and sentence starters",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "folder": "L09",
+     "title": "Squirrel Wars",
+     "topic": "Environment",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 15,
+     "laptops": false,
+     "big": "How did one shy animal help red squirrels win back their woods?",
+     "blurb": "The class becomes a living food web, then teams play ten years in an Irish wood. Grey squirrels take over, until the pine marten returns.",
+     "extras": [
+      {
+       "file": "field-sheet.pdf",
+       "title": "Field sheet: Squirrel Wars",
+       "note": "Record results here",
+       "teacher": false
+      },
+      {
+       "file": "food-web-cards.pdf",
+       "title": "Food web role cards",
+       "note": "24 role cards",
+       "teacher": false
+      },
+      {
+       "file": "squirrel-board.pdf",
+       "title": "Squirrel Wars board",
+       "note": "One per team",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Extra help with words, pictures and sentence starters",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "folder": "L10",
+     "title": "Data Detectives",
+     "topic": "Technology",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 10,
+     "laptops": true,
+     "big": "Which patch of our school is really the wildest?",
+     "blurb": "Teams put their survey results into a spreadsheet, calculate a biodiversity score and make one honest graph. The class ends with a report card for the school.",
+     "extras": [
+      {
+       "file": "field-sheet.pdf",
+       "title": "Field sheet: Spreadsheet Lab",
+       "note": "Record results here",
+       "teacher": false
+      },
+      {
+       "file": "ballyglas-data.pdf",
+       "title": "Ballyglas data sheet",
+       "note": "Practice data from an invented school",
+       "teacher": false
+      },
+      {
+       "file": "report-card.pdf",
+       "title": "School report card",
+       "note": "Grade the school's wildlife",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Extra help with words, pictures and sentence starters",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "folder": "L11",
+     "title": "The Wild Den",
+     "topic": "Environment",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 10,
+     "laptops": true,
+     "big": "You have €100. How will you bring wildlife back to our school?",
+     "blurb": "Teams design a habitat project on a €100 budget and pitch it to the Den. The winning idea gets built next lesson.",
+     "extras": [
+      {
+       "file": "field-sheet.pdf",
+       "title": "Field sheet: Pitch Planner",
+       "note": "Record results here",
+       "teacher": false
+      },
+      {
+       "file": "project-catalogue.pdf",
+       "title": "Project catalogue",
+       "note": "Ten projects with guide prices",
+       "teacher": false
+      },
+      {
+       "file": "judging-sheet.pdf",
+       "title": "Den judging sheet",
+       "note": "For the judges",
+       "teacher": true
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Extra help with words, pictures and sentence starters",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "folder": "L12",
+     "title": "Build Day and BioBlitz",
+     "topic": "Environment",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 30,
+     "laptops": false,
+     "big": "Can we leave our school wilder than we found it?",
+     "blurb": "The class builds the winning habitat, runs one last BioBlitz to push the species total towards 100, and hands over to next year's students.",
+     "extras": [
+      {
+       "file": "field-sheet.pdf",
+       "title": "Field sheet: Build Log and Final BioBlitz",
+       "note": "Record results here",
+       "teacher": false
+      },
+      {
+       "file": "build-cards.pdf",
+       "title": "Build cards",
+       "note": "Step-by-step builds",
+       "teacher": false
+      },
+      {
+       "file": "care-calendar.pdf",
+       "title": "Care calendar",
+       "note": "Hand it to next year's class",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Extra help with words, pictures and sentence starters",
+       "teacher": false
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "ai-and-science",
    "title": "AI and Science",
    "kind": "unit",
