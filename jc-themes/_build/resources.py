@@ -241,7 +241,7 @@ def revision_body(u, colour, slugs, chapters, clean):
     return b
 
 
-def quiz_body(u, colour, slugs, chapters):
+def quiz_body(u, colour, slugs, chapters, answers=True):
     pool = []
     for s in slugs:
         c = chapters.get(int(s.split("-")[0]))
@@ -259,10 +259,12 @@ def quiz_body(u, colour, slugs, chapters):
         i += 1
     b = band(colour, "%s · Unit %d" % (u["year"], u["n"]), u["title"], "Retrieval quiz")
     b += '<p class="meta"><span>Name: ______________________________</span><span>Class: __________</span><span>Score: ____ / %d</span></p>' % len(picked)
-    b += '<p class="small">Circle the best answer. Use it as a low-stakes starter, a homework or a revision check. Answers are on the last page.</p>'
+    b += '<p class="small">%s</p>' % ("Circle the best answer. Use it as a low-stakes starter, a homework or a revision check. Answers are on the last page." if answers else "Circle the best answer. Check your answers with your teacher, or try the self-marking quizzes on the FIOS Junior Cycle Science chapter pages.")
     L = "ABCD"
     for k, q in enumerate(picked, 1):
         b += '<div class="q"><b>%d.</b> %s<div class="o">%s</div></div>' % (k, e(q["q"]), "".join("<span>%s&nbsp;&nbsp;%s</span>" % (L[j], e(o)) for j, o in enumerate(q["o"])))
+    if not answers:
+        return b, len(picked)
     b += '<div class="pb"></div>' + band(colour, "Teacher copy · Unit %d" % u["n"], "Quiz answers", "")
     b += "<table><thead><tr><th>Q</th><th>Answer</th></tr></thead><tbody>%s</tbody></table>" % "".join("<tr><td class=\"t\">%d</td><td>%s&nbsp;&nbsp;%s</td></tr>" % (k, L[q["a"]], e(q["o"][q["a"]])) for k, q in enumerate(picked, 1))
     b += '<p class="small">Questions come from the quizzes on the matching FIOS Junior Cycle Science chapters.</p>'
@@ -368,6 +370,9 @@ def make_unit(u, colour, slugs, clean, OUTCOMES, unit_slides_src):
     unit_docs.append(("preparation-list.pdf", "Technician and preparation list", "🧰", "What to prepare and gather for every lesson, week by week", doc("Preparation list: " + u["title"], colour, prep_body(u, colour, clean), "Unit %d · Preparation list" % u["n"])))
     for fn, title, ic, sub, h in unit_docs:
         jobs.append((h, os.path.join(d, fn)))
+    sq = os.path.join(d, "retrieval-quiz-student.pdf")  # questions only, for the student page
+    jobs.append((doc("Retrieval quiz: " + u["title"], colour, quiz_body(u, colour, slugs, chapters, answers=False)[0], "Unit %d · Retrieval quiz" % u["n"]), sq))
+    info["student_quiz"] = sq
     n = render(jobs)
     for fn, title, ic, sub, h in unit_docs:
         info["unit"].append((os.path.join(d, fn), title, ic, sub))

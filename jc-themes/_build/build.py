@@ -270,11 +270,18 @@ NAV = [("units", "Units", ""), ("finder", "Find a lesson", "finder/"), ("planner
 EXTRA = {}  # (unit, lesson) -> support / stretch / risk PDF paths
 
 
-def page(path, title, desc, body, on="", depth=1):
+def page(path, title, desc, body, on="", depth=1, student=False):
     up = "../" * depth
     root = "../" * (depth - 1)
     links = "".join('<a href="%s%s"%s>%s</a>' % (root, href if href else "#units" if depth == 1 else "", ' class="on"' if k == on else "", t) for k, t, href in NAV)
     links = links.replace('href=""', 'href="./#units"')
+    tag = "JC Science by Theme"
+    home = root or "./"
+    if student:
+        links = '<a href="%sstudents/"%s>Revision by unit</a><a href="%sjc/">JC Science chapters</a><a href="%s">For teachers</a>' % (root, ' class="on"' if student is True else "", up, root + ("unit-%02d/" % student if student is not True else ""))
+        tag = "JC Science · Students"
+        home = root + "students/"
+    bodyattr = ' data-unit="%s"' % student if student and student is not True else ""
     url = BASE_URL + path.replace("index.html", "")
     doc = f"""<!DOCTYPE html>
 <html lang="en-IE">
@@ -298,10 +305,10 @@ def page(path, title, desc, body, on="", depth=1):
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{root}themes.css">
 </head>
-<body>
+<body{bodyattr}>
 <nav class="nav" aria-label="Main"><div class="wrap bar">
   <a class="back" href="{up}"><span aria-hidden="true">←</span><span class="t">Subjects</span></a>
-  <a class="brand" href="{root or './'}" aria-label="FIOS Learning, Junior Cycle Science by Theme home">{LOGO}<span class="bw">fios learning</span><span class="tag">JC Science by Theme</span></a>
+  <a class="brand" href="{home}" aria-label="FIOS Learning, Junior Cycle Science by Theme home">{LOGO}<span class="bw">fios learning</span><span class="tag">{tag}</span></a>
   <button class="menu-b" id="menu-b" type="button" aria-expanded="false" aria-controls="links" aria-label="Menu">☰</button>
   <div class="links" id="links">{links}</div>
 </div></nav>
@@ -504,7 +511,7 @@ def build_index(units, master):
     b = '<section class="hero"><div class="wrap"><div><span class="eyebrow">Junior Cycle Science · for teachers</span><h1>Teach by <em>theme</em>, not by chapter.</h1>'
     b += "<p>A complete three-year Junior Cycle Science programme built as twelve themed units. Every one of the %d lessons has a ready-to-teach lesson card with success criteria, a timed lesson flow, a hands-on active task, preparation and equipment lists, safety notes and support and stretch ideas, plus editable teaching slides.</p>" % nl
     b += '<div class="facts"><div><b>12</b><span>themed units</span></div><div><b>%d</b><span>lesson cards</span></div><div><b>3</b><span>years, 1st to 3rd</span></div><div><b>46</b><span>learning outcomes mapped</span></div></div>' % nl
-    b += '<div class="btns"><a class="btn p" href="#units">Choose a unit →</a><a class="btn g" href="#how">How the programme works</a></div></div>%s</div></section>' % hero
+    b += '<div class="btns"><a class="btn p" href="#units">Choose a unit →</a><a class="btn g" href="%s" target="_blank" rel="noopener">Getting started guide (PDF)</a><a class="btn g" href="students/">Student revision pages</a></div></div>%s</div></section>' % (rel(GETTING_STARTED, 0), hero)
 
     b += '<section class="sec wrap" id="units"><h2>The twelve units</h2><p class="lead">Four units a year. Nature of Science runs through every unit, and the contextual strands are woven together around the big ideas of Energy and Sustainability. Open a unit for its week-by-week plan, lesson cards, practicals and slides.</p>'
     blurbs = {"1st Year": ("Foundations", "Core scientific language, practical routines, measurement, observation and simple models. High scaffolding; students learn to work safely and scientifically."),
@@ -544,6 +551,8 @@ def build_index(units, master):
     b += '<section class="sec wrap" id="planning"><h2>Planning across the programme</h2><p class="lead">Whole-programme pages for departments and planning meetings.</p><div class="g4">'
     for ic, t, p, href in [("🔎", "Find a lesson", "Search all lessons by topic, key word, outcome, strand or activity, with every printable file one click away.", "finder/"),
                            ("🗓️", "Year planner", "Make a dated, printable week-by-week plan for your own timetable, holidays and number of periods.", "planner/"),
+                           ("🚦", "Getting started guide", "One printable page for departments moving from chapters to themes: what changes, what stays the same, and six steps to switch.", rel(GETTING_STARTED, 0)),
+                           ("🎒", "Student revision pages", "A page per unit for students: an “I can” checklist, key words, revision notes and a quiz, with no teacher material.", "students/"),
                            ("🎓", "Classroom-Based Assessments", "Guidance, three-week timelines and planning templates for the EEI and the SSI.", "cba/"),
                            ("🧭", "Learning-outcome map", "All 46 outcomes, the units that teach each one, and which ones need retrieval because they are taught in one year only.", "outcomes/"),
                            ("🥽", "Practicals and equipment", "Every lesson's practical, the practical progression, extra-care practicals, and a full equipment and chemicals list.", "practicals/"),
@@ -590,6 +599,7 @@ def build_unit(units, i, master_links, slides, info=None):
     for p, t, ic, sub in (info or {}).get("unit", []):
         b += '<a class="file" href="%s" target="_blank" rel="noopener"><span class="fi" aria-hidden="true">%s</span><span><b>%s</b><span>%s · PDF · %d pages</span></span></a>' % (rel(p), ic, e(t), e(sub), resources.pages(p))
     b += '</div><p style="margin:10px 0 0;font-size:.9rem;color:var(--muted)">Slides are editable .pptx files for PowerPoint, Google Slides or Keynote; speaker notes hold the preparation, teacher notes and expected answers. <a href="#resources">Every resource for this unit →</a></p></div>'
+    b += '<div class="card"><h3>🎒 For your students</h3><p style="margin:0 0 8px;font-size:.94rem">A revision page with the “I can” checklist, key words, revision notes and a quiz, and no teacher material. Share the link with your class.</p><p style="margin:0"><a href="../students/unit-%02d/">Student page for Unit %d →</a></p></div>' % (n, n)
     b += '<div class="card"><h3>Learning outcomes in this unit</h3><div class="chips">%s</div><p style="margin:10px 0 0;font-size:.9rem"><a href="../outcomes/">See the full outcome map →</a></p></div>' % "".join(chip(o, "../outcomes/#" + o) for o in u["outcomes"])
     b += '<div class="card"><h3>Matching FIOS chapters</h3><p style="margin:0 0 8px;font-size:.92rem;color:var(--muted)">Revision notes, key words and Bronze, Silver and Gold worksheets for students.</p><ul>%s</ul></div>' % "".join('<li><a href="../../jc/chapters/%s/">%s</a></li>' % (s, e(chapter_title(s))) for s in chapter_slugs)
     lk = master_links.get("U%d" % n)
@@ -1126,6 +1136,134 @@ def build_planner(units):
     page("planner/index.html", "Year planner · JC Science by Theme · FIOS Learning", "Make a dated, printable week-by-week Junior Cycle Science plan for your own timetable and school calendar.", b, on="planner", depth=2)
 
 
+
+# ---------------------------------------------------------------- student pages (no teacher material)
+SKINDS = [("notes", "📖", "Revision notes"), ("vis", "🖼️", "Visual summary"), ("kw", "🔤", "Key words"), ("ws", "📝", "Worksheets"), ("puz", "🧩", "Puzzles")]
+
+STUDENT_JS = r"""
+(function(){var k="jcthemes-ican-"+document.body.getAttribute("data-unit");var s=JSON.parse(localStorage.getItem(k)||"{}");
+[].forEach.call(document.querySelectorAll(".ican input"),function(c){c.checked=!!s[c.value];c.addEventListener("change",function(){s[c.value]=c.checked;localStorage.setItem(k,JSON.stringify(s));count()})});
+function count(){var a=document.querySelectorAll(".ican input"),n=[].filter.call(a,function(c){return c.checked}).length;var e=document.getElementById("icount");if(e)e.textContent=n+" of "+a.length+" ticked"}count();
+var t=document.getElementById("kwtoggle");if(t)t.addEventListener("click",function(){var h=document.getElementById("kwl").classList.toggle("hide");t.textContent=h?"Show the meanings":"Hide the meanings to test yourself"});
+[].forEach.call(document.querySelectorAll("#kwl dd"),function(d){d.addEventListener("click",function(){d.classList.toggle("show")})});
+})();
+"""
+
+
+def build_student_unit(units, i, info, chapters):
+    u = units[i]
+    n = u["n"]
+    ic, col, slugs = UNITS_META[n]
+    b = '<div class="wrap"><p class="crumb"><a href="../">Students</a> › Unit %d</p>' % n
+    b += '<div class="mhead" style="background:%s"><span class="ic" aria-hidden="true">%s</span><div><span class="eyebrow">%s · Unit %d</span><h1>%s</h1><p>%s</p></div></div>' % (col, ic, e(u["year"]), n, e(u["title"]), e(u["overview"]))
+    rev = os.path.join(OUT, "files", "unit-%02d" % n, "revision-notes.pdf")
+    quiz = info.get("student_quiz")
+    b += '<div class="rgrid" style="margin:18px 0 6px">'
+    b += '<a class="file" href="%s" target="_blank" rel="noopener"><span class="fi" aria-hidden="true">📝</span><span><b>Revision notes</b><span>“I can” checklist, key words and what to know · %s</span></span></a>' % (rel(rev, 2), pdf_sub(rev))
+    if quiz:
+        b += '<a class="file" href="%s" target="_blank" rel="noopener"><span class="fi" aria-hidden="true">✅</span><span><b>Revision quiz</b><span>Multiple-choice questions to print · %s</span></span></a>' % (rel(quiz, 2), pdf_sub(quiz))
+    b += '<a class="file" href="#practise"><span class="fi" aria-hidden="true">🎯</span><span><b>Practise online</b><span>Self-marking quizzes and flashcards for each chapter</span></span></a>'
+    b += "</div>"
+    b += '<nav class="toc"><a href="#ican">I can checklist</a><a href="#keywords">Key words</a><a href="#practise">Practise online</a></nav>'
+    # I can
+    b += '<h2 class="s" id="ican">My “I can” checklist</h2><p class="lead" style="margin-bottom:10px">Tick each one when you are sure you can do it. Your ticks are saved on this device. <b id="icount"></b></p><div class="card ican">'
+    for l in u["lessons"]:
+        sc = [re.sub(r"^I can\s*", "", x.strip().lstrip("•").strip()) for x in l["card"].get("Success criteria", "").split("\n") if x.strip()]
+        b += '<h3>Lesson %d: %s</h3>' % (l["n"], e(l["title"]))
+        b += "".join('<label><input type="checkbox" value="%d-%d"> I can %s</label>' % (l["n"], j, e(x)) for j, x in enumerate(sc))
+    b += "</div>"
+    # key words
+    words, seen = [], set()
+    for l in u["lessons"]:
+        for w in l["card"].get("Key words", "").split(","):
+            w = w.strip()
+            if w and w.lower() not in seen:
+                seen.add(w.lower())
+                words.append(w)
+    defs = extras.simple_defs(words, chapters)
+    b += '<h2 class="s" id="keywords">Key words</h2><p class="lead" style="margin-bottom:10px">%d words for this unit. Hide the meanings and test yourself: tap a word to check.</p>' % len(defs)
+    b += '<p><button class="tbtn" id="kwtoggle" type="button">Hide the meanings to test yourself</button></p><dl class="skw" id="kwl">%s</dl>' % "".join(
+        "<div><dt>%s</dt><dd>%s</dd></div>" % (e(w), e(d) if d else "Write your own meaning in your copy.") for w, d in defs)
+    # practise
+    b += '<h2 class="s" id="practise">Practise online and print more</h2><p class="lead" style="margin-bottom:10px">This unit uses these chapters from FIOS Junior Cycle Science.</p><div class="chres">'
+    for slug in slugs:
+        cn = int(slug.split("-")[0])
+        c = chapters.get(cn)
+        if not c:
+            continue
+        p2 = "%02d" % cn
+        lk = ""
+        if c.get("q"):
+            lk += '<a href="../../../jc/#quiz-%s">✅ Self-marking quiz</a>' % p2
+        lk += '<a href="../../../jc/#cards-%s">🃏 Flashcards</a>' % p2
+        lk += "".join('<a href="../../../jc/#pdf-%s-%s">%s %s</a>' % (p2, k, icn, nm) for k, icn, nm in SKINDS if k in c.get("f", []))
+        b += '<div class="chr"><a class="cht" href="../../../jc/chapters/%s/"><span aria-hidden="true">%s</span> Chapter %d: %s</a><div class="chl">%s</div></div>' % (slug, c.get("e", ""), cn, e(c["t"]), lk)
+    b += "</div>"
+    b += '<div class="pn">'
+    if i > 0:
+        p = units[i - 1]
+        b += '<a href="../unit-%02d/"><small>← Unit %d</small>%s</a>' % (p["n"], p["n"], e(p["title"]))
+    if i < len(units) - 1:
+        q = units[i + 1]
+        b += '<a class="nx" href="../unit-%02d/"><small>Unit %d →</small>%s</a>' % (q["n"], q["n"], e(q["title"]))
+    b += "</div></div><script>%s</script>" % STUDENT_JS
+    page("students/unit-%02d/index.html" % n, "Unit %d: %s · Revision for students · FIOS Learning" % (n, u["title"]),
+         "Revision for Junior Cycle Science Unit %d: %s. An “I can” checklist, key words, revision notes and a quiz." % (n, u["title"]), b, on="students", depth=3, student=n)
+
+
+def build_students(units, infos):
+    chapters = resources.load_jc()
+    b = '<div class="wrap"><p class="crumb">Students</p><h1 style="font-size:clamp(26px,4vw,38px);margin-bottom:8px">Revision by unit</h1>'
+    b += '<p class="lead">Your science class is taught in twelve units. Pick your unit for an “I can” checklist, the key words, revision notes and a quiz. For more practice, every unit links to the FIOS Junior Cycle Science chapters it uses.</p>'
+    for yr in ("1st Year", "2nd Year", "3rd Year"):
+        b += '<h2 class="s">%s</h2><div class="units">' % yr
+        for u in units:
+            if u["year"] != yr:
+                continue
+            ic, col, _ = UNITS_META[u["n"]]
+            b += ('<a class="unit" href="unit-%02d/"><div class="top" style="background:%s"><span class="ic" aria-hidden="true">%s</span><div><div class="num">Unit %d</div><h4>%s</h4></div></div>'
+                  '<div class="body"><p>%s</p><span class="go">Revise this unit →</span></div></a>') % (u["n"], col, ic, u["n"], e(u["title"]), e(u["overview"]))
+        b += "</div>"
+    b += "</div>"
+    page("students/index.html", "Revision by unit · JC Science by Theme · FIOS Learning", "Junior Cycle Science revision for students by unit: “I can” checklists, key words, revision notes and quizzes.", b, on="students", depth=2, student=True)
+    for i, u in enumerate(units):
+        build_student_unit(units, i, infos[u["n"]], chapters)
+
+
+# ---------------------------------------------------------------- getting started guide (one printable page)
+def build_getting_started():
+    b = resources.band("#173a24", "FIOS Learning · Junior Cycle Science by Theme", "Getting started: moving from chapters to themes", "For science<br>departments")
+    b = "<style>body{font-size:9.6pt;line-height:1.36}li{margin:0}</style>" + b
+    b += '<p>The programme teaches the same 46 learning outcomes, CBAs and final exam as any Junior Cycle Science plan. What changes is the order: twelve themed units (four a year) connect ideas from different chapters, so students meet each idea in context and return to it later.</p>'
+    b += '<div class="two"><div class="box"><h3>What the site gives you</h3><ul>'
+    b += "".join("<li>%s</li>" % x for x in [
+        "<b>12 unit pages</b>: week-by-week plans, 112 lesson cards with expected answers, slides.",
+        "<b>For every lesson</b>: a lesson plan, a student sheet, support and stretch versions, slides.",
+        "<b>For every unit</b>: revision notes, a quiz, a student booklet and a preparation list.",
+        "<b>Find a lesson</b>: search by topic, key word, outcome, strand or activity.",
+        "<b>Year planner</b>: a dated plan for your own timetable and holidays.",
+        "<b>Practicals</b>: equipment lists, Care practicals and risk assessments.",
+        "<b>CBAs</b>: timelines and planning templates.",
+        "<b>Students</b>: a revision page for each unit, with no teacher material."])
+    b += "</ul></div><div class=\"box\"><h3>What stays the same</h3><ul><li>The specification, learning outcomes and Key Skills.</li><li>CBA 1 in 2nd Year and CBA 2 in 3rd Year.</li><li>FIOS chapter resources: every unit links to the chapters it uses, and each chapter page links back to its units.</li><li>Your school's safety statement and risk assessments.</li></ul></div></div>"
+    b += "<h2>Six steps to switch over</h2><table><tbody>"
+    for i, (t, x) in enumerate([
+        ("Agree where to start", "A simple approach is to start with 1st Year in September and move each later year group over as it begins a new year. A class already part-way through can join at the next unit."),
+        ("Check what is already covered", "For classes that have done some chapters, use the outcome map to find overlaps, then use those lessons as retrieval rather than reteaching."),
+        ("Make your year plan", "Open the Year planner, choose the year group, enter your dates and periods a week, and untick the weeks with no classes. Print it for the department plan."),
+        ("Get the lab ready", "Give the practicals page and each unit's preparation list to your technician. Audit equipment first and print the risk assessments for the Care practicals."),
+        ("Teach the first unit", "Open a lesson card, then print the lesson plan and student sheets or use the slides. Set out the support and stretch sheets so each student can work at the right level."),
+        ("Review and share", "At the end of each unit, use the review prompts and the revision quiz, share the student page for revision, and plan the CBAs using the CBA page."),
+    ], 1):
+        b += '<tr><td class="t">%d</td><td><b>%s.</b> %s</td></tr>' % (i, e(t), e(x))
+    b += "</tbody></table>"
+    b += '<h2>Common questions</h2><div class="two"><div class="box"><p><b>Do students still use the chapter resources?</b> Yes. The student page for each unit links to the FIOS chapters it uses, for notes, worksheets, quizzes and flashcards.</p><p><b>What if we have fewer than two periods a week?</b> The Year planner shows what fits. The Period 2 consolidate-and-extend lessons and the flex weeks are the first to drop.</p></div><div class="box"><p><b>Are assessments included?</b> Each unit has a revision quiz and evidence to collect. End-of-unit tests and mark schemes are not published on the site.</p><p><b>Can we change the order?</b> Yes, within a year. The outcome map shows which outcomes each unit covers, so you can check nothing is missed.</p></div></div>'
+    b += '<div class="box soft"><b>Start here:</b> fioslearning.github.io/fioslearning-website/jc-themes/ &nbsp;·&nbsp; Students: …/jc-themes/students/ &nbsp;·&nbsp; Everything is free, with no account needed. Adapt anything for your department.</div>'
+    p = os.path.join(OUT, "files", "getting-started.pdf")
+    resources.render([(resources.doc("Getting started with JC Science by Theme", "#173a24", b, "Getting started"), p)])
+    return p
+
+
 def main():
     units, scheme_sections = parse_scheme()
     master, outcomes = parse_master()
@@ -1136,16 +1274,20 @@ def main():
             if x[0] == "t":
                 for r in x[2][1:]:
                     OUTCOMES[r[0]] = {"text": r[1]}
+    global GETTING_STARTED
+    GETTING_STARTED = build_getting_started()
     build_index(units, master)
     links = build_teaching(scheme_sections)
     global EXTRA
     EXTRA, cba_docs, drawn = extras.make(units, UNITS_META, clean)
     print("drew", drawn, "extra PDFs")
     drawn = 0
+    infos = {}
     for i, u in enumerate(units):
         sl = clean_slides(u["n"])
         info, k = resources.make_unit(u, UNITS_META[u["n"]][1], UNITS_META[u["n"]][2], clean, OUTCOMES, sl[0] if sl else None)
         drawn += k
+        infos[u["n"]] = info
         build_unit(units, i, links, sl, info)
     print("drew", drawn, "PDFs")
     build_outcomes(units, master, outcomes)
@@ -1154,10 +1296,12 @@ def main():
     build_cba(units, cba_docs)
     build_finder(units)
     build_planner(units)
+    build_students(units, infos)
     print("built", len(units), "units,", sum(len(u["lessons"]) for u in units), "lesson cards ->", OUT)
 
 
 OUTCOMES = {}
 RSHEETS = {}
+GETTING_STARTED = None
 if __name__ == "__main__":
     main()
