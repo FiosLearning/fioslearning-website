@@ -224,7 +224,12 @@ a{color:inherit}button{font:inherit;color:inherit}
 .ph{background:#0f2038}.ph .go{background:#ffd166;color:#173a24}
 .jc{background:#17304f}.jc .go{background:#ffd166;color:#173a24}
 .ty{background:#173a24}.ty .go{background:#ffd166;color:#173a24}
-.door.ty:hover{transform:translateY(-6px) rotate(.4deg)}
+.door.ty:hover{transform:translateY(-6px)}.door.ty svg.scene>g,.door.ty svg.scene>circle{opacity:.38}
+.door.ty .go{text-decoration:none}.door.ty .go::after{content:"";position:absolute;inset:0}
+.door ul.tyo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.door .tyo li{position:relative;z-index:1;padding:0;background:none;border:0}
+.door .tyo a{display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 12px;border-radius:12px;font-size:.98rem;line-height:1.2;white-space:normal;color:#fff;text-decoration:none;background:rgba(10,30,18,.55);border:1px solid rgba(255,255,255,.32)}
+.door .tyo a:hover,.door .tyo a:focus-visible{background:#ffd166;border-color:#ffd166;color:#173a24}
 </style>
 <main class="wrap doors" id="subjects">
   <a class="door ag" href="ag/" aria-label="Open Agricultural Science resources">
@@ -311,7 +316,7 @@ a{color:inherit}button{font:inherit;color:inherit}
       <span class="go">By chapter or by theme <span aria-hidden="true">→</span></span>
     </div>
   </a>
-  <a class="door ty" href="ty/" aria-label="Open Transition Year Science modules">
+  <div class="door ty">
     <svg class="scene" viewBox="0 0 600 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
       <defs>
         <radialGradient id="tv" cx=".7" cy=".25" r="1.1"><stop offset="0" stop-color="#3f7a3a"/><stop offset=".55" stop-color="#245232"/><stop offset="1" stop-color="#173a24"/></radialGradient>
@@ -330,11 +335,11 @@ a{color:inherit}button{font:inherit;color:inherit}
     </svg>
     <div class="txt">
       <h2>TY Science</h2>
-      <p>Ten-week mini modules for Transition Year: CSI, brain games, space, escape rooms, extreme weather and more.</p>
-      <ul><li>Transition Year</li><li>10 modules</li><li>1-hour lessons</li><li>Slides and lesson plans</li></ul>
-      <span class="go">Open TY Science <span aria-hidden="true">→</span></span>
+      <p>Ten-week modules such as CSI, space and escape rooms, plus one-off physics missions that fill a single class.</p>
+      <ul class="tyo" aria-label="TY Science options"><li><a href="ty/#modules"><span aria-hidden="true">🚀</span> 10 modules</a></li><li><a href="ty/#missions"><span aria-hidden="true">🎯</span> 11 missions</a></li><li><a href="find/?s=ty&amp;t=ppt"><span aria-hidden="true">📊</span> PowerPoints</a></li><li><a href="find/?s=ty&amp;t=ws"><span aria-hidden="true">✏️</span> Worksheets</a></li><li><a href="find/?s=ty&amp;t=act"><span aria-hidden="true">🧪</span> Activities</a></li><li><a href="find/?s=ty&amp;t=plan"><span aria-hidden="true">📝</span> Lesson plans</a></li><li><a href="ty/#missions-easy"><span aria-hidden="true">⚡</span> Quick classes</a></li><li><a href="ty/#missions-pack"><span aria-hidden="true">🏅</span> Certificates</a></li><li><a href="ty/#missions-home"><span aria-hidden="true">🏠</span> Missed a class?</a></li><li><a href="ty/#plan"><span aria-hidden="true">🗓️</span> Plan your year</a></li></ul>
+      <a class="go" href="ty/">Open TY Science <span aria-hidden="true">→</span></a>
     </div>
-  </a>
+  </div>
 </main>
 <section class="wrap tdis-m" id="tdis-low" aria-label="This Day in Science"></section>
 <script>
@@ -549,13 +554,15 @@ function loadExtra(){
     CH.t[i+1]=m.title;D.r.push(['t',0,m.title,m.blurb||'',i+1,'','ty/'+m.folder+'/','Module']);
     return J('ty/'+m.folder+'/lessons.json').then(L=>{for(const l of L.lessons)
       D.r.push(['t',1,'Lesson '+l.n+': '+l.title,(l.aim||'')+' '+(l.activity||''),i+1,'','ty/'+m.folder+'/','Lesson'])}).catch(()=>{});})));
-  return Promise.all([jt,ty].map(p=>p.catch(e=>console.error(e))));
+  const mi=J('ty/missions/missions.json').then(M=>{const n=11;CH.t[n]='TY Missions';D.r.push(['t',0,'TY Physics Missions','One-off 50-minute missions with a PowerPoint, worksheet and teacher guide',n,'','ty/#missions','Missions']);
+    for(const x of M.missions)D.r.push(['t',1,'Mission '+x.n+': '+x.title,x.big+' '+x.blurb+' '+x.strand,n,'','ty/#m-missions-'+x.n,'Mission'])});
+  return Promise.all([jt,ty,mi].map(p=>p.catch(e=>console.error(e))));
 }
 /* JC Science by Theme is not in the search index, so its totals are added here.
    files = PDFs and PowerPoints in jc-themes/files/ and jc-themes/slides/; update if units or lessons change. */
 const JT={files:408,lessons:112};
 /* TY Science is not in the search index either: files = PDFs and PowerPoints under ty/. Subjects (5) = Ag, Physics, JC Science, JC Science by Theme, TY Science. */
-const TY={files:555};
+const TY={files:629};
 Promise.all([fetch('search.json').then(r=>r.json()),fetch('search-j.json').then(r=>r.json()).catch(()=>({ch:[],r:[]}))]).then(([d,j])=>{
   d.ch.j=j.ch;d.r=d.r.concat(j.r);
   D=d;for(const s of ['a','p','j'])for(const [n,t] of d.ch[s])CH[s][n]=t;

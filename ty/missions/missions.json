@@ -1,0 +1,1197 @@
+{
+ "routine": [
+  [
+   "0–5",
+   "Predict",
+   "Put the big question on the board. Everyone writes a prediction and a reason. No wrong answers."
+  ],
+  [
+   "5–15",
+   "Hook",
+   "A quick demo or story of under five minutes. Then sort groups and roles, hand out the kit and go through safety."
+  ],
+  [
+   "15–40",
+   "Build and test",
+   "Groups of three or four do the challenge. Everyone has a role."
+  ],
+  [
+   "40–50",
+   "Share and explain",
+   "Reporters give each group's result. Reveal the science, stamp the passports and pack up."
+  ]
+ ],
+ "roles": [
+  [
+   "Builder",
+   "Handles the equipment and builds the design."
+  ],
+  [
+   "Timer / Measurer",
+   "Takes every measurement and time."
+  ],
+  [
+   "Recorder",
+   "Fills in the results table."
+  ],
+  [
+   "Reporter",
+   "Tells the class what the group found."
+  ]
+ ],
+ "missions": [
+  {
+   "n": 1,
+   "folder": "m01",
+   "title": "Paper Plane Challenge",
+   "icon": "✈️",
+   "strand": "Forces",
+   "colour": "#b3541e",
+   "prep": 5,
+   "level": "Very easy",
+   "big": "What makes a paper plane fly far, and what makes it stay up for a long time?",
+   "blurb": "Build one plane for distance and one for time in the air, then change one thing and test again.",
+   "learn": [
+    "Name the four forces on a plane: weight, lift, thrust and drag",
+    "Run a fair test by changing only one thing",
+    "Repeat measurements and work out an average"
+   ],
+   "equipment": [
+    [
+     "A4 paper",
+     "30 sheets",
+     "3 per group plus spares"
+    ],
+    [
+     "Paper clips",
+     "30",
+     "Nose weights"
+    ],
+    [
+     "Tape measures",
+     "3",
+     "Shared between groups"
+    ],
+    [
+     "Phones or stopwatches",
+     "6",
+     "One per group"
+    ],
+    [
+     "Masking tape",
+     "1 roll",
+     "Start line on the floor"
+    ],
+    [
+     "Pencils",
+     "6",
+     ""
+    ]
+   ],
+   "before": [
+    "Clear a long corridor or hall.",
+    "Mark a start line on the floor with tape."
+   ],
+   "hook": [
+    "Two planes, one sheet each",
+    "Hold up a narrow dart and a wide-winged glider, each made from one sheet of A4.",
+    "Ask for a show of hands: which goes further? Which stays up longer?",
+    "Throw both. Do not explain the result yet. Say: \"By the end of class you will be able to tell me why.\""
+   ],
+   "steps": [
+    "Build Plane A, your best design for distance.",
+    "Test it 3 times from the same starting line. Measure how far each flight goes.",
+    "Build Plane B, your best design for time in the air.",
+    "Test it 3 times. Time each flight.",
+    "Change only one thing on one plane (wing shape, a paper clip on the nose or the fold angle) and test again."
+   ],
+   "explain": "Four forces act on a plane: weight pulls it down, lift pushes up on the wings, thrust comes from your throw, and drag is air resistance pushing back. Thrust acts only during the throw. After that the plane glides. Long, narrow wings and a smooth shape cut drag, which helps distance. Wide wings and a gentle throw give more lift, so the plane stays up longer.",
+   "expect": "Results vary a lot from throw to throw, which is the reason for three flights and an average. Narrow darts usually win on distance and wide gliders on time.",
+   "tips": [
+    "Let groups share design ideas for 2 minutes before they fold.",
+    "Keep a class “record planes” wall."
+   ],
+   "safety": [
+    "Everyone throws in the same direction, from behind the start line.",
+    "Nobody walks into the flight zone until all planes have landed.",
+    "Do not throw at faces. Bags stay against the wall."
+   ],
+   "pack": "Tidy up used planes, keep the spare paper and count the paper clips.",
+   "extension": "Try a heavier nose, then a lighter nose. Do the results match your prediction? Why?",
+   "home": "Make two different paper planes with one sheet each. Throw each one 3 times across a room and count steps or use a tape measure. Which went further? Write 3 sentences about why."
+  },
+  {
+   "n": 2,
+   "folder": "m02",
+   "title": "Reaction Time",
+   "icon": "⏱️",
+   "strand": "Measuring",
+   "colour": "#1d5f8a",
+   "prep": 2,
+   "level": "Very easy",
+   "big": "How fast is your reaction, and can you improve it with practice?",
+   "blurb": "Catch a falling ruler, turn the distance into a time and see whether practice makes you faster.",
+   "learn": [
+    "Measure carefully and repeat measurements",
+    "Spot values that do not fit and calculate an average",
+    "Draw a simple line graph of results"
+   ],
+   "equipment": [
+    [
+     "30 cm rulers",
+     "12",
+     "One per pair"
+    ],
+    [
+     "Pencils",
+     "12",
+     ""
+    ],
+    [
+     "Scrap or squared paper",
+     "24 sheets",
+     "For graphs"
+    ],
+    [
+     "Phones or calculators",
+     "Shared",
+     "For averages"
+    ],
+    [
+     "Coloured pens",
+     "6",
+     "Optional, for graphs"
+    ]
+   ],
+   "before": [
+    "Nothing to set up. This is the easiest week."
+   ],
+   "hook": [
+    "Can you catch the fiver?",
+    "Hold a €5 note (or a strip of paper the same size) so its middle is between a volunteer's open finger and thumb.",
+    "Drop it without warning. It nearly always slips through, because half its length falls in about 0.11 s and most people need 0.15 s or more.",
+    "Ask: \"What has to happen in your body before your fingers can close?\""
+   ],
+   "steps": [
+    "Your partner holds the ruler upright with the 0 cm end at the bottom, between your thumb and finger but not touching.",
+    "Your partner drops it without warning. Catch it as fast as you can.",
+    "Read the number at the top of your thumb and record the distance.",
+    "Do 10 drops with your writing hand, then 10 with your other hand. Swap roles.",
+    "Leave out the highest and lowest values, then average the rest.",
+    "Use the chart to turn your average distance into a time."
+   ],
+   "chart": [
+    [
+     "Distance (cm)",
+     "5",
+     "10",
+     "15",
+     "20",
+     "25",
+     "30"
+    ],
+    [
+     "Reaction time (s)",
+     "0.10",
+     "0.14",
+     "0.17",
+     "0.20",
+     "0.23",
+     "0.25"
+    ]
+   ],
+   "explain": "The ruler falls under gravity, so the longer you take to react, the further it drops. Your brain has to see the ruler move, send a signal along your nerves and tell your hand to close. That delay is your reaction time. Single readings vary, which is why repeats and averages matter.",
+   "expect": "Most students catch the ruler between 11 cm and 30 cm, which is about 0.15 to 0.25 seconds. A catch under 5 cm is usually a guess, so repeat it.",
+   "tips": [
+    "Run a “fastest hands” leaderboard for fun.",
+    "Use the odd results to talk about anomalies."
+   ],
+   "safety": [
+    "Sit or stand clear of desk edges so nobody hits a hand on a desk.",
+    "Drop the ruler. Do not throw it.",
+    "Use plastic or wooden rulers, not metal ones."
+   ],
+   "pack": "Count the rulers.",
+   "extension": "Repeat the test with distractions such as music or talking. Does your time change?",
+   "home": "Do the test with a ruler and a family member, 10 drops each. Calculate your average and compare it with someone older or younger."
+  },
+  {
+   "n": 3,
+   "folder": "m03",
+   "title": "Pendulum Lab",
+   "icon": "🕰️",
+   "strand": "Measuring",
+   "colour": "#1d5f8a",
+   "prep": 5,
+   "level": "Easy",
+   "big": "What changes how fast a pendulum swings: the mass, the length or the starting angle?",
+   "blurb": "Test length, mass and angle one at a time to find the only one that really matters.",
+   "learn": [
+    "Change one variable and keep the others the same",
+    "Time 10 swings to get a more accurate period",
+    "Use results to decide which variable matters"
+   ],
+   "equipment": [
+    [
+     "String",
+     "8 m",
+     "6 pieces of 1.2 m, cut in advance"
+    ],
+    [
+     "Washers",
+     "24",
+     "3 per group plus spares"
+    ],
+    [
+     "Blu-Tack",
+     "1 pack",
+     "Alternative weights"
+    ],
+    [
+     "Masking tape",
+     "2 rolls",
+     "To fix string to desks"
+    ],
+    [
+     "Metre sticks",
+     "6",
+     "To measure string length"
+    ],
+    [
+     "Phones or stopwatches",
+     "6",
+     ""
+    ],
+    [
+     "Scissors",
+     "6",
+     ""
+    ]
+   ],
+   "before": [
+    "Cut the strings.",
+    "Check that desk edges let a pendulum swing freely.",
+    "Find a door frame or a higher bench for the 80 cm test."
+   ],
+   "hook": [
+    "The nose test",
+    "Hang a soft weight, such as a rolled-up jumper or a water bottle, from a long string. Pull it back until it just touches your nose.",
+    "Stand very still, let go without pushing, and let it swing away and back. It stops just short of your nose.",
+    "Ask: \"If I made it heavier, would it come back sooner? What if I made the string shorter?\" Take votes."
+   ],
+   "steps": [
+    "Tie a washer to a string. Tape the other end to the edge of a desk so it can swing freely.",
+    "The period is the time for one full swing over and back. Time 10 swings and divide by 10.",
+    "Test A, length: try 20, 40, 60 and 80 cm (hang the 80 cm one from a door frame, or use 50 cm instead). Keep the mass and angle the same.",
+    "Test B, mass: try 1, 2 and 3 washers. Keep the length and angle the same.",
+    "Test C, angle: release from about 10, 20 and 30 degrees. Keep the length and mass the same."
+   ],
+   "explain": "The period of a pendulum depends mainly on its length. A longer pendulum swings more slowly. Mass, and small changes in angle, make almost no difference. Galileo noticed this while watching a swinging lamp, and pendulum clocks used the idea for centuries.",
+   "expect": "Periods should be close to 0.9 s at 20 cm, 1.3 s at 40 cm, 1.6 s at 60 cm and 1.8 s at 80 cm. Mass makes no real difference. Very large angles make the swing slightly slower.",
+   "tips": [
+    "Measure length from the pivot to the centre of the washer.",
+    "Most desks are about 75 cm high, which is too low for 80 cm. Use a door frame or a higher bench, or swap 80 cm for 50 cm (about 1.4 s).",
+    "Short of time? Give each group one test and pool the results."
+   ],
+   "safety": [
+    "Tape the string firmly and check it before each swing.",
+    "Keep swings small, and keep heads and faces out of the way.",
+    "Hang only light washers. Pick up dropped washers so nobody slips."
+   ],
+   "pack": "Count the washers. They roll away.",
+   "extension": "Plot length (x) against period (y). What shape is the graph? Predict the period for 1 m, then test it.",
+   "home": "Tie a keyring or small weight to a string and hang it from a door frame. Time 10 swings at two different lengths. Which is slower?"
+  },
+  {
+   "n": 4,
+   "folder": "m04",
+   "title": "Balloon Rockets",
+   "icon": "🎈",
+   "strand": "Forces",
+   "colour": "#b3541e",
+   "prep": 10,
+   "level": "Easy",
+   "big": "What makes a balloon rocket go fastest along a string?",
+   "blurb": "Race balloons along a string and calculate their speed to see Newton's third law at work.",
+   "learn": [
+    "Describe Newton's third law using a balloon",
+    "Calculate speed using distance ÷ time",
+    "Compare settings using repeated trials"
+   ],
+   "equipment": [
+    [
+     "Long balloons",
+     "40",
+     "About 6 per group plus spares"
+    ],
+    [
+     "String or fishing line",
+     "30 m",
+     "6 pieces of 5 m, thin and smooth"
+    ],
+    [
+     "Drinking straws",
+     "12",
+     "2 per group"
+    ],
+    [
+     "Masking tape",
+     "2 rolls",
+     ""
+    ],
+    [
+     "Tape measures",
+     "3",
+     ""
+    ],
+    [
+     "Phones or stopwatches",
+     "6",
+     ""
+    ],
+    [
+     "Chairs",
+     "12",
+     "From the room"
+    ],
+    [
+     "Balloon pump",
+     "1",
+     "Optional"
+    ]
+   ],
+   "before": [
+    "Check for latex allergies.",
+    "Cut the strings.",
+    "If anyone has a latex allergy, plan another activity, such as a fan-powered toy car."
+   ],
+   "hook": [
+    "Let it go!",
+    "Blow up a balloon, hold the neck closed and ask the class where it will go.",
+    "Let it go. It flies all over the place.",
+    "Ask: \"What pushed it? And how could we make it go in a straight line?\""
+   ],
+   "steps": [
+    "Thread the string through the straw. Tie the string tight between two chairs or desks, about 4 m apart.",
+    "Blow up a balloon, pinch the neck without tying it, and tape it to the straw.",
+    "Release it. Time how long it takes to reach the end and measure the distance travelled.",
+    "Change one thing: balloon size (small, medium, large), straw position or string angle. Test each setting 3 times.",
+    "Calculate speed = distance ÷ time."
+   ],
+   "explain": "Air rushes out of the back of the balloon and the balloon is pushed forward. This is Newton's third law: every action has an equal and opposite reaction. Real rockets work the same way, pushing hot gas down so the rocket goes up. Friction between the string and straw slows the balloon, so a smooth string helps.",
+   "expect": "Bigger balloons usually travel further. If a balloon stops before the end, measure how far it went and use that distance. Runs are short, so slow-motion video gives better times than a stopwatch.",
+   "tips": [
+    "Have spare balloons ready.",
+    "Slow-motion phone videos are great for timing and for sharing."
+   ],
+   "safety": [
+    "Latex allergy: do not use latex balloons in the room. Use another activity, such as a fan-powered toy car.",
+    "Strings are a trip hazard. Keep walkways clear and take lines down straight after.",
+    "Each balloon is blown up by one person only, or use a pump.",
+    "Keep balloons away from faces, and bin burst pieces at once."
+   ],
+   "pack": "Collect and bin every burst balloon piece.",
+   "extension": "Can you make a two-stage rocket by taping two balloons end to end?",
+   "home": "Blow up a balloon and let it go across a room. Then try with a straw taped to its neck. Which goes further? What is pushing it?"
+  },
+  {
+   "n": 5,
+   "folder": "m05",
+   "title": "Egg Drop",
+   "icon": "🥚",
+   "strand": "Forces",
+   "colour": "#b3541e",
+   "prep": 10,
+   "level": "Easy",
+   "big": "Can you protect an egg (or marshmallow) from a 2 m fall using only a few simple materials?",
+   "blurb": "Design a lander on a budget, drop it from 2 m, then improve it.",
+   "learn": [
+    "Explain why a longer stopping time means a smaller force",
+    "Design within a budget",
+    "Test a design, then improve one thing"
+   ],
+   "equipment": [
+    [
+     "Marshmallows or eggs",
+     "12",
+     "2 per group; marshmallows are mess-free"
+    ],
+    [
+     "A4 paper",
+     "12 sheets",
+     "Up to 2 per group"
+    ],
+    [
+     "Drinking straws",
+     "60",
+     "Up to 10 per group"
+    ],
+    [
+     "Plastic cups",
+     "12",
+     "Up to 2 per group"
+    ],
+    [
+     "String",
+     "4 m",
+     "Up to 2 lengths of 30 cm per group"
+    ],
+    [
+     "Masking tape",
+     "2 rolls",
+     "Up to 1 m per group"
+    ],
+    [
+     "Scissors",
+     "6",
+     ""
+    ],
+    [
+     "Zip bags",
+     "12",
+     "To hold the egg or marshmallow"
+    ],
+    [
+     "Dry spaghetti",
+     "A few strands",
+     "Only with marshmallows: the breakage test"
+    ],
+    [
+     "Metre stick",
+     "1",
+     "To mark the 2 m drop height"
+    ],
+    [
+     "Bin bag or plastic sheet",
+     "1",
+     "Under the drop zone"
+    ],
+    [
+     "Kitchen towel",
+     "1 roll",
+     "For egg accidents"
+    ]
+   ],
+   "before": [
+    "Mark 2 m on a wall.",
+    "Lay the plastic sheet and mark the edge of the drop zone with tape."
+   ],
+   "hook": [
+    "Catch or crash?",
+    "Ask: \"If I throw you a raw egg, how do you catch it?\" Let a student mime it. They will move their hands back with the egg.",
+    "Ask why. They are giving the egg more time to stop.",
+    "Set the brief: \"You have 12 minutes and a tiny budget. Your egg falls 2 metres. Keep it alive.\""
+   ],
+   "steps": [
+    "Plan for 5 minutes: sketch your design and add up its cost. The limit is 2 sheets, 10 straws, 1 m of tape, 2 cups and 2 lengths of string.",
+    "Build for 12 minutes.",
+    "Drop it from 2 m. The teacher checks the height and everyone stands clear.",
+    "If it fails, change one thing and try again with your spare."
+   ],
+   "chart": [
+    [
+     "Item",
+     "A4 sheet",
+     "1 straw",
+     "10 cm tape",
+     "1 cup",
+     "30 cm string"
+    ],
+    [
+     "Cost",
+     "10",
+     "5",
+     "5",
+     "15",
+     "5"
+    ]
+   ],
+   "explain": "When the egg lands it has to stop. The shorter the stopping time, the larger the force. Padding and crumple zones make the stop last longer, and a parachute slows the fall using air resistance. Both reduce the force. Car crumple zones, airbags and bike helmets use the same idea.",
+   "expect": "Designs with crushable legs or padding on every side do best. Many first drops fail because the lander tips and lands on an unprotected side.",
+   "tips": [
+    "Give a prize for the cheapest design that works.",
+    "A bare marshmallow will not break. Push a strand of dry spaghetti through it: if the spaghetti snaps, the drop failed."
+   ],
+   "safety": [
+    "Keep the drop zone clear. Nobody stands underneath.",
+    "Drop from the floor with an arm raised. Nobody climbs on desks or chairs.",
+    "Egg allergy: use marshmallows. Wash hands after touching raw egg, and do not eat any test materials.",
+    "Wipe up spills straight away so nobody slips."
+   ],
+   "pack": "Wipe the floor and bin broken eggs.",
+   "extension": "Redesign to cut the cost by 30 and still pass.",
+   "home": "Seal a marshmallow or raw egg in a bag, wrap it in padding and drop it from waist height onto a soft surface outdoors. What was your best padding?"
+  },
+  {
+   "n": 6,
+   "folder": "m06",
+   "title": "Static Electricity",
+   "icon": "⚡",
+   "strand": "Electricity",
+   "colour": "#6a3fa0",
+   "prep": 5,
+   "level": "Very easy",
+   "big": "How can rubbing two things together make invisible forces?",
+   "blurb": "Five quick stations: lift paper, bend water, stick balloons and make them repel.",
+   "learn": [
+    "Explain that rubbing moves electrons from one material to another",
+    "State that like charges repel and opposite charges attract",
+    "Record observations clearly"
+   ],
+   "equipment": [
+    [
+     "Balloons",
+     "30",
+     "Standard round"
+    ],
+    [
+     "Combs or plastic rulers",
+     "12",
+     ""
+    ],
+    [
+     "Wool or fleece squares",
+     "6",
+     "About 30 cm square"
+    ],
+    [
+     "Tiny paper bits",
+     "1 bag",
+     "Hole-punch pieces"
+    ],
+    [
+     "Thread",
+     "6 m",
+     "1 m per group"
+    ],
+    [
+     "Masking tape",
+     "1 roll",
+     ""
+    ],
+    [
+     "Paper towels",
+     "1 roll",
+     "To dry taps and hands"
+    ]
+   ],
+   "before": [
+    "Choose a dry day if you can. Static is weaker in damp air.",
+    "Check for latex allergies.",
+    "Set out the stations. There are 6 groups and 5 stations, so set up Station 1 twice. Station 2 needs a tap, or a jug and basin."
+   ],
+   "hook": [
+    "The can that follows",
+    "Lay an empty drinks can on its side on a flat desk.",
+    "Rub a balloon on wool, then hold it close to the can without touching. The can rolls towards the balloon.",
+    "Move the balloon away and the can follows. Ask: \"I'm not touching it. What is pulling it?\""
+   ],
+   "steps": [
+    "Station 1, paper lifter: rub a comb on wool and hold it above paper bits.",
+    "Station 2, bending water: rub a comb on wool and hold it near a thin trickle of tap water.",
+    "Station 3, sticky balloon: rub a balloon on hair or wool and stick it to a wall. How long does it stay?",
+    "Station 4, repel: hang two rubbed balloons by thread, side by side.",
+    "Station 5, your idea: invent your own test.",
+    "Spend about 5 minutes at each station and write what you saw."
+   ],
+   "explain": "Rubbing moves tiny charged particles called electrons from one material to another. One object becomes negative and the other positive. Opposite charges attract and like charges repel. Neutral objects such as paper get a small shift of charge, so they are attracted too.",
+   "expect": "The paper jumps to the comb, the water bends towards it and the two rubbed balloons push apart. If nothing happens, dry everything, rub for longer and try again.",
+   "tips": [
+    "Run the stations in rotation with a timer.",
+    "Combs and plastic rulers work well if you need to avoid latex."
+   ],
+   "safety": [
+    "Latex allergy: use combs and plastic rulers in place of balloons.",
+    "Dry up water at once. Keep Station 2 well away from sockets and electrical equipment.",
+    "Do not share combs that have been used in hair. Rub them on wool."
+   ],
+   "pack": "Gather up the paper bits. They spread.",
+   "extension": "Does it work on a damp day? Does rubbing for longer help?",
+   "home": "Rub a balloon on your hair. Try sticking it to a wall, picking up tiny paper bits and bending a thin stream of tap water. Draw what happens."
+  },
+  {
+   "n": 7,
+   "folder": "m07",
+   "title": "Simple Circuits",
+   "icon": "💡",
+   "strand": "Electricity",
+   "colour": "#6a3fa0",
+   "prep": 15,
+   "level": "Needs kits",
+   "big": "How do you make a bulb light up, and what changes when you add more bulbs?",
+   "blurb": "Light one bulb, then compare two bulbs in series and in parallel.",
+   "learn": [
+    "Build a complete circuit",
+    "Compare series and parallel circuits",
+    "Explain why houses use parallel circuits"
+   ],
+   "equipment": [
+    [
+     "AA or D batteries (1.5 V)",
+     "12",
+     "2 per group"
+    ],
+    [
+     "Battery holders",
+     "12",
+     ""
+    ],
+    [
+     "Torch bulbs (1.5 V or 2.5 V)",
+     "12",
+     "2 per group"
+    ],
+    [
+     "Bulb holders",
+     "12",
+     ""
+    ],
+    [
+     "Spare bulbs",
+     "6",
+     "They blow"
+    ],
+    [
+     "Crocodile leads",
+     "36",
+     "6 per group"
+    ],
+    [
+     "Switches",
+     "6",
+     "Or paper clips and drawing pins"
+    ],
+    [
+     "Pencils",
+     "6",
+     "For sketching circuits"
+    ],
+    [
+     "Fruit battery extra",
+     "Optional",
+     "6 lemons or potatoes, 12 copper coins or strips, 12 zinc-coated screws, 1 LED or buzzer"
+    ]
+   ],
+   "before": [
+    "Test every bulb, holder and battery.",
+    "Order or borrow the kits early."
+   ],
+   "hook": [
+    "The one-wire puzzle",
+    "Hold up a battery, one bulb and one lead. Ask: \"Can I light this bulb with just one wire?\" Take votes.",
+    "Try connecting only one side. Nothing happens.",
+    "Ask what is missing. Build up to the idea of a complete loop, but let groups make it work themselves."
+   ],
+   "steps": [
+    "Connect the battery, wires and bulb in a loop to light one bulb. Sketch what you built.",
+    "Series: add a second bulb in the same loop. How bright is each one?",
+    "Parallel: give each bulb its own loop back to the battery. How bright is each one now?",
+    "Unscrew one bulb in each arrangement. What happens to the other?",
+    "Bonus: build a fruit battery. Can you light an LED or sound a buzzer?"
+   ],
+   "explain": "Current flows around a complete loop from the battery. In series the bulbs share one path and share the battery's energy, so both are dimmer. If one goes out, the loop is broken. In parallel each bulb has its own path, so both are bright and one stays on if the other fails. Houses use parallel circuits for this reason.",
+   "expect": "One bulb: normal. Two in series: both dim, and both go out when one is unscrewed. Two in parallel: both about normal, and one stays lit. If 2.5 V bulbs look too dim, use two batteries for every circuit.",
+   "tips": [
+    "Kits can be shared across groups.",
+    "One lemon cannot light an LED. Pool the class's lemons and connect them in series, usually three or more."
+   ],
+   "safety": [
+    "Use low-voltage AA or D batteries only. Never use mains electricity.",
+    "Never join the two ends of a battery with just a wire. It gets hot and can burn.",
+    "If a wire or battery feels warm, disconnect it. Bulbs can be hot, so let them cool before unscrewing.",
+    "Do not eat any fruit used in a fruit battery."
+   ],
+   "pack": "Take batteries out of the holders and count the leads.",
+   "extension": "Add a switch made from a paper clip and two drawing pins. Can you make a circuit with two switches?",
+   "home": "Use the free PhET Circuit Construction Kit at phet.colorado.edu. Build a series and a parallel circuit and note how bright the bulbs are."
+  },
+  {
+   "n": 8,
+   "folder": "m08",
+   "title": "Light and Mirrors",
+   "icon": "🔦",
+   "strand": "Light",
+   "colour": "#856000",
+   "prep": 10,
+   "level": "Easy",
+   "big": "How does light travel, and can you make it go around corners?",
+   "blurb": "Make a pinhole camera, then bounce a torch beam onto a target with mirrors.",
+   "learn": [
+    "Show that light travels in straight lines",
+    "Describe the image in a pinhole camera",
+    "Use the law of reflection to aim a beam"
+   ],
+   "equipment": [
+    [
+     "Torches or phone lights",
+     "6",
+     ""
+    ],
+    [
+     "Small mirrors or mirror tiles",
+     "18",
+     "3 per group"
+    ],
+    [
+     "Cardboard tubes",
+     "6",
+     "Kitchen roll size"
+    ],
+    [
+     "Greaseproof paper",
+     "1 roll",
+     "Pinhole screen"
+    ],
+    [
+     "Black card or thick paper",
+     "6 sheets",
+     "Pinhole end"
+    ],
+    [
+     "Pins",
+     "6",
+     "Teacher hands out and collects"
+    ],
+    [
+     "Small cardboard boxes",
+     "6",
+     "Targets for the maze"
+    ],
+    [
+     "Kitchen foil",
+     "1 roll",
+     "Cheap mirror alternative"
+    ],
+    [
+     "Masking tape",
+     "2 rolls",
+     ""
+    ],
+    [
+     "Protractors",
+     "6",
+     "Optional, for measuring angles"
+    ]
+   ],
+   "before": [
+    "Dim the room with curtains or blinds.",
+    "Test a pinhole camera on a bright window.",
+    "Check mirrors for cracks and tape the edges."
+   ],
+   "hook": [
+    "Hit the target",
+    "Dim the room. Put an X on a wall that a torch on your desk cannot reach directly.",
+    "Ask: \"I can't move the torch. How can I light up that X?\"",
+    "Use one mirror to do it. Then ask: \"What if it was around two corners?\""
+   ],
+   "steps": [
+    "Part A, pinhole camera (10 minutes): cover one end of a tube with greaseproof paper. Cover the other end with card and poke a tiny pinhole in it.",
+    "Point the pinhole at a bright window or lamp and look at the screen. Describe the image.",
+    "Part B, reflection maze (15 minutes): draw an X on a wall or box as your target.",
+    "Place a torch at one end of the desk. Use 2 or 3 mirrors to bounce the beam onto the X.",
+    "Draw your set-up and write in the angles you used."
+   ],
+   "explain": "Light travels in straight lines. The pinhole lets only a narrow ray from each point through, so rays from the top land at the bottom and the image is upside down. When light hits a mirror it reflects at the same angle it arrived: the angle of incidence equals the angle of reflection. This is the law of reflection.",
+   "expect": "The pinhole image is small, dim and upside down. It shows best with a bright window and a dark room. Angles in and out should match to within about 5°.",
+   "tips": [
+    "Write “angle in = angle out” on the board and come back to it.",
+    "Cooking foil smoothed onto card works as a cheap mirror.",
+    "A narrow slit in card taped over the torch gives a neater beam."
+   ],
+   "safety": [
+    "Never point the pinhole camera, a mirror or your eyes at the Sun.",
+    "Never shine a torch into anyone's eyes. No laser pointers.",
+    "Mirrors can break. Tape the edges, and tell your teacher if one cracks.",
+    "Pins are counted out and counted back in."
+   ],
+   "pack": "Count the pins and mirrors.",
+   "extension": "Does a bigger pinhole make the image brighter or blurrier?",
+   "home": "Shine a phone torch at a mirror and onto a wall. Then use two mirrors to bounce it around a corner. Sketch the path."
+  },
+  {
+   "n": 9,
+   "folder": "m09",
+   "title": "Sound",
+   "icon": "🎵",
+   "strand": "Sound",
+   "colour": "#8a2f63",
+   "prep": 10,
+   "level": "Easy",
+   "big": "What is sound, and how do we change its pitch (high or low)?",
+   "blurb": "Three noisy stations: a string telephone, a twanging ruler and a water-glass xylophone.",
+   "learn": [
+    "Explain that sound is made by vibrations",
+    "Link faster vibrations to higher pitch",
+    "Find patterns by changing one thing"
+   ],
+   "equipment": [
+    [
+     "Plastic or paper cups",
+     "12",
+     "2 per group"
+    ],
+    [
+     "String",
+     "12 m",
+     "2 m per group"
+    ],
+    [
+     "Paper clips",
+     "12",
+     "To hold the string in the cups"
+    ],
+    [
+     "30 cm rulers",
+     "6",
+     ""
+    ],
+    [
+     "Matching glasses or jars",
+     "24",
+     "4 per group"
+    ],
+    [
+     "Jugs of water",
+     "3",
+     ""
+    ],
+    [
+     "Metal spoons",
+     "6",
+     ""
+    ],
+    [
+     "Rubber bands",
+     "12",
+     "For the home version"
+    ],
+    [
+     "Small boxes",
+     "6",
+     "For the home version"
+    ],
+    [
+     "Towels",
+     "3",
+     "For spills"
+    ]
+   ],
+   "before": [
+    "Poke a hole in the base of each cup with a pencil.",
+    "Set out the water station near a sink."
+   ],
+   "hook": [
+    "Feel your voice",
+    "Ask everyone to put two fingers gently on their throat and hum a low note, then a high one.",
+    "Ask what they feel. It is their vocal cords vibrating.",
+    "Stretch a rubber band and pluck it so they can see it blur. Ask: \"How could I make it sound higher?\""
+   ],
+   "steps": [
+    "Station 1, string telephone: thread string through two cups and knot each end around a paper clip. Pull it tight, talk and listen. Then try with the string slack.",
+    "Station 2, twang ruler: hold a ruler on the desk edge and flick the end. Try overhangs of 5, 10, 15 and 20 cm.",
+    "Station 3, water-glass xylophone: fill 4 glasses to different levels, tap each with a spoon and rank them from lowest to highest pitch.",
+    "Spend about 8 minutes at each station. Can you play a short tune?"
+   ],
+   "explain": "Sound is made by vibrations that travel as waves through air, string or solids. Faster vibrations (a higher frequency) give a higher pitch. A short ruler overhang vibrates faster. In a tapped glass, more water makes it vibrate more slowly, so it sounds lower. A tight string carries the vibration better than a slack one.",
+   "expect": "Short overhang: higher pitch. More water in a tapped glass: lower pitch. Tight string: clear. Slack string: almost nothing.",
+   "tips": [
+    "If students blow across a bottle instead of tapping, the pattern flips: more water gives a higher note, because the air is vibrating.",
+    "Run the stations in rotation with a timer and leave time to mop up."
+   ],
+   "safety": [
+    "Tap the glasses gently, and keep them back from the desk edge. Clear any broken glass with a brush, never by hand.",
+    "Wipe up spills straight away.",
+    "Do not shout into a string phone while someone is listening.",
+    "Flick the ruler gently, hold it firmly, and keep faces back."
+   ],
+   "pack": "Pour the water away, then wash and dry the glasses.",
+   "extension": "Use a free phone tuner app to measure the frequency (Hz) of each glass. Plot water height against frequency.",
+   "home": "Make a rubber band guitar over a small box. Pluck it, then stretch it tighter and pluck again. What happens to the pitch?"
+  },
+  {
+   "n": 10,
+   "folder": "m10",
+   "title": "Keep It Hot",
+   "icon": "☕",
+   "strand": "Heat",
+   "colour": "#a8322a",
+   "prep": 15,
+   "level": "Easy, with hot water",
+   "big": "Which material keeps a drink warm for longest?",
+   "blurb": "Wrap cups in different materials and track the temperature to find the best insulator.",
+   "learn": [
+    "Describe conduction, convection and radiation",
+    "Use a control in an experiment",
+    "Plot temperature against time"
+   ],
+   "equipment": [
+    [
+     "Identical cups",
+     "24",
+     "4 per group"
+    ],
+    [
+     "Thermometers",
+     "6",
+     "1 per group, read in a fixed order; borrow more if you can"
+    ],
+    [
+     "Card squares as lids",
+     "24",
+     ""
+    ],
+    [
+     "Wool or knitted scraps",
+     "1 bag",
+     ""
+    ],
+    [
+     "Kitchen foil",
+     "1 roll",
+     ""
+    ],
+    [
+     "Bubble wrap",
+     "1 bag",
+     ""
+    ],
+    [
+     "Newspaper",
+     "1 stack",
+     ""
+    ],
+    [
+     "Cotton wool",
+     "1 bag",
+     ""
+    ],
+    [
+     "Rubber bands",
+     "30",
+     ""
+    ],
+    [
+     "Trays",
+     "6",
+     "Under each set of cups"
+    ],
+    [
+     "Phones or stopwatches",
+     "6",
+     ""
+    ],
+    [
+     "Measuring jug",
+     "1",
+     "Same water in each cup"
+    ],
+    [
+     "Warm water (about 60 °C)",
+     "Flask or kettle",
+     "Teacher only"
+    ]
+   ],
+   "before": [
+    "Have water at about 60 °C ready, not boiling.",
+    "Make a hole in each lid for the thermometer.",
+    "Set each group's cups on a tray.",
+    "For the hook, fill two lidded cups with the same warm water and wrap one in a woolly hat."
+   ],
+   "hook": [
+    "The two mugs",
+    "Before class, fill two identical lidded cups with the same warm water. Wrap one in a woolly hat.",
+    "Read out the two temperatures, or let a student read them.",
+    "Ask: \"Same water, same time. Where did the missing heat go?\""
+   ],
+   "steps": [
+    "Choose three materials. Wrap one cup in each and leave one cup with no wrap as the control.",
+    "The teacher pours the same amount of warm water into each cup. Put the lids on.",
+    "Record the starting temperature of each cup.",
+    "Record the temperature every 3 minutes for 18 minutes, taking the cups in the same order each time.",
+    "Plot temperature against time for each cup, and work out how far each one dropped."
+   ],
+   "explain": "Heat escapes by conduction through the cup, convection as warm air rises off the water, and radiation. Wool and bubble wrap trap air, which conducts heat poorly. Foil reflects radiated heat. A lid cuts down convection and evaporation. Flasks, houses and winter coats use the same ideas.",
+   "expect": "Every cup cools, fastest at the start. The control should drop most, and wraps that trap air should do best. Differences may be only a few degrees, so careful readings matter.",
+   "tips": [
+    "Time is tight. Start wrapping as soon as the hook ends and pour by minute 20.",
+    "To finish faster, read every 3 minutes for 12 minutes, or plot the graph next class.",
+    "Keep asking about the fair test: same amount, same start temperature, same time."
+   ],
+   "safety": [
+    "Only the teacher pours the water. Water at 60 °C can scald badly within seconds.",
+    "Cups stay on the tray in the middle of the desk. Nobody carries a full cup.",
+    "Nobody drinks the water.",
+    "If someone is splashed, cool the skin under cool running water for 20 minutes and get help.",
+    "Alcohol or digital thermometers only. If one breaks, tell your teacher and do not touch it."
+   ],
+   "pack": "Empty the cups, dry the trays and store the thermometers upright.",
+   "extension": "Does the colour of the cup matter? Does a lid matter more than the wrap?",
+   "home": "Fill two identical mugs with warm tap water. Wrap one in a towel or sock. After 15 minutes, check them with a thermometer or by feel. Which is warmer?"
+  },
+  {
+   "n": 11,
+   "folder": "m11",
+   "title": "Energy Ramp and Showcase",
+   "icon": "🏁",
+   "strand": "Energy",
+   "colour": "#2e7d32",
+   "prep": 10,
+   "level": "Easy",
+   "big": "How does height change speed, and can you build the best marble run?",
+   "blurb": "Test ramp heights, build a marble run and show off the best work of the term.",
+   "learn": [
+    "Describe potential energy changing to kinetic energy",
+    "Calculate speed from distance and time",
+    "Present a design to the class"
+   ],
+   "equipment": [
+    [
+     "Marbles",
+     "12",
+     "2 per group"
+    ],
+    [
+     "Ping-pong balls",
+     "6",
+     "Optional, for the extension"
+    ],
+    [
+     "Cardboard strips or foam pipe insulation",
+     "12",
+     "About 1 m long"
+    ],
+    [
+     "Books",
+     "24",
+     "To raise the ramps"
+    ],
+    [
+     "Masking tape",
+     "3 rolls",
+     ""
+    ],
+    [
+     "Metre sticks",
+     "6",
+     ""
+    ],
+    [
+     "Phones or stopwatches",
+     "6",
+     ""
+    ],
+    [
+     "Plastic cups",
+     "6",
+     "Marble run targets"
+    ],
+    [
+     "Certificates",
+     "24",
+     "Printed and signed"
+    ],
+    [
+     "Marker pens",
+     "6",
+     "For showcase labels"
+    ]
+   ],
+   "before": [
+    "Set up a corner for presentations.",
+    "Check who has 6 or 11 stamps, then print and sign the certificates."
+   ],
+   "hook": [
+    "The big vote",
+    "Hold a marble at the top of a low ramp, then a ramp twice as high.",
+    "Ask: \"Twice as high. Will it go twice as fast?\" Take a vote and write the numbers on the board.",
+    "Do not give the answer. Part A will test it."
+   ],
+   "steps": [
+    "Part A, height test (10 minutes): build a ramp at 5, 10, 15 and 20 cm using books.",
+    "Roll a marble down. Time how long it takes to travel 1 m from the bottom of the ramp, 3 times at each height.",
+    "Calculate speed = 1 ÷ time.",
+    "Part B, design challenge (15 minutes): build a marble run that lasts at least 5 seconds, has one loop or turn and ends in a cup.",
+    "Showcase (10 minutes): each group presents its best design from any mission, or demonstrates its favourite."
+   ],
+   "explain": "A higher ramp gives the marble more gravitational potential energy. As it rolls down, that changes to kinetic energy, so the higher the start, the faster it goes. Energy is never lost, only changed. Some becomes sound and heat because of friction. This is the law of conservation of energy.",
+   "expect": "Speed rises with height but does not double when the height doubles. It goes up by about 1.4 times. Expect about 1 second or less to cover the 1 m, so slow-motion video helps. For the extension, mass makes almost no difference, and a hollow ping-pong ball is slower.",
+   "tips": [
+    "This is also the catch-up week. Students who missed missions can repeat one, and returning students can teach their group.",
+    "Hand out the certificates at the end."
+   ],
+   "safety": [
+    "Pick up loose marbles at once, as they are a slip hazard.",
+    "Do not throw marbles.",
+    "Keep ramps and books steady. Do not stand on chairs to build."
+   ],
+   "pack": "Count the marbles. They roll under radiators.",
+   "extension": "Try a ping-pong ball and a steel ball. Do heavier balls go faster?",
+   "home": "Roll a marble or small ball down a tilted book at two heights. Compare how far it rolls across the floor."
+  }
+ ],
+ "programme": [
+  {
+   "file": "programme-guide.pdf",
+   "icon": "📘",
+   "title": "Programme guide for teachers",
+   "note": "How to run the whole set",
+   "teacher": 1
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "icon": "🧰",
+   "title": "Equipment lists",
+   "note": "Shopping list and a kit list for each mission box",
+   "teacher": 1
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "icon": "🖨️",
+   "title": "Printing checklist",
+   "note": "What to print, and how many",
+   "teacher": 1
+  },
+  {
+   "file": "physics-passport.pdf",
+   "icon": "🛂",
+   "title": "Physics passport",
+   "note": "Stamp page for all 11 missions",
+   "teacher": 0
+  },
+  {
+   "file": "certificates.pdf",
+   "icon": "🏅",
+   "title": "Certificates",
+   "note": "For 6 missions, and gold for 11",
+   "teacher": 0
+  },
+  {
+   "file": "role-cards.pdf",
+   "icon": "🎭",
+   "title": "Role cards",
+   "note": "Builder, Timer, Recorder and Reporter",
+   "teacher": 0
+  },
+  {
+   "file": "a3-tracker.pdf",
+   "icon": "📋",
+   "title": "A3 class tracker",
+   "note": "Wall chart to tick or stamp",
+   "teacher": 0
+  },
+  {
+   "file": "student-support-sheets.pdf",
+   "icon": "🤝",
+   "title": "Student support sheets",
+   "note": "Fair test checklist, graphing guide, catch-up slip and feedback form",
+   "teacher": 0
+  },
+  {
+   "file": "ty-missions-all.zip",
+   "icon": "📦",
+   "title": "Everything in one download",
+   "note": "All 11 missions with answer keys (zip, 15 MB)",
+   "teacher": 1
+  }
+ ]
+}

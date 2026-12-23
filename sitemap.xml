@@ -1,10 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://fioslearning.github.io/fioslearning-website/</loc><lastmod>2026-12-23</lastmod></url>
-<url><loc>https://fioslearning.github.io/fioslearning-website/teach/</loc><lastmod>2026-12-23</lastmod></url>
-<url><loc>https://fioslearning.github.io/fioslearning-website/learn/</loc><lastmod>2026-12-23</lastmod></url>
-<url><loc>https://fioslearning.github.io/fioslearning-website/parents/</loc><lastmod>2026-12-23</lastmod></url>
-<url><loc>https://fioslearning.github.io/fioslearning-website/junior/</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://fioslearning.github.io/fioslearning-website/find/</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://fioslearning.github.io/fioslearning-website/this-day/</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://fioslearning.github.io/fioslearning-website/jc/</loc><lastmod>2026-12-23</lastmod></url>
@@ -142,4 +138,5 @@
 <url><loc>https://fioslearning.github.io/fioslearning-website/ty/consumer-science/</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://fioslearning.github.io/fioslearning-website/ty/extreme-weather/</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://fioslearning.github.io/fioslearning-website/ty/science-challenges/</loc><lastmod>2026-12-23</lastmod></url>
+<url><loc>https://fioslearning.github.io/fioslearning-website/ty/missions/</loc><lastmod>2026-12-23</lastmod></url>
 </urlset>
