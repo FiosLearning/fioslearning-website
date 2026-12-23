@@ -1,0 +1,747 @@
+{
+ "id": "lc-tasters",
+ "title": "Leaving Cert Science Tasters",
+ "kind": "unit",
+ "icon": "🧭",
+ "blurb": "One hands-on lesson each of Physics, Chemistry, Biology and Ag Science, with honest facts about each subject. Students score every taster to help them choose.",
+ "big_idea": "The best way to choose a Leaving Cert science is to try each one first.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Unit teacher guide",
+   "note": "How to run the unit",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Everything for all four lessons",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print and how many",
+   "teacher": true
+  },
+  {
+   "file": "portfolio.pdf",
+   "title": "Student portfolio",
+   "note": "One page for each lesson, and a reflection",
+   "teacher": false
+  },
+  {
+   "file": "certificate.pdf",
+   "title": "Certificate",
+   "note": "A4 landscape",
+   "teacher": false
+  },
+  {
+   "file": "which-science-is-for-me.pdf",
+   "title": "Which science is for me?",
+   "note": "Comparison table, quiz and checklist",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Bungee Drop",
+   "topic": "Physics",
+   "folder": "L01",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 10,
+   "laptops": false,
+   "big": "Can you use a graph to give a toy the scariest safe bungee jump?",
+   "blurb": "Teams test a rubber-band bungee, draw a graph and use it to predict the perfect jump from 2 metres. One drop decides it: closest to the floor without touching wins.",
+   "learn": [
+    "Measure how far a bungee drops with different numbers of bands.",
+    "Draw a graph with a line of best fit and use it to predict.",
+    "Decide if Leaving Cert Physics sounds like you."
+   ],
+   "hook": [
+    "A phone call for you",
+    "A bungee company phones you. \"How long should the rope be?\"",
+    "Too short: boring. Too long: the last thing you ever do.",
+    "You can't test it with a real person. So how do you find out?"
+   ],
+   "plan": [
+    [
+     "0–4",
+     "Predict",
+     "Show the big question. Students write a prediction and a reason."
+    ],
+    [
+     "4–8",
+     "Hook: the phone call",
+     "Act out the call from the bungee company. Ask how you could find out without risking anybody."
+    ],
+    [
+     "8–12",
+     "Set up",
+     "Roles, eye protection and kit. Show how to loop two bands together (steps slide)."
+    ],
+    [
+     "12–28",
+     "Test",
+     "Groups test 2, 4, 6 and 8 bands, three drops each, and work out averages."
+    ],
+    [
+     "28–38",
+     "Graph and predict",
+     "Groups draw the graph and a line of best fit, then read off the bands needed for 2 m. Lock in the number before the final."
+    ],
+    [
+     "38–46",
+     "The Big Drop",
+     "One drop per group from the 2 m mark, with the class watching. Closest to the floor without touching wins."
+    ],
+    [
+     "46–54",
+     "Is Physics for you?",
+     "Science slide, then the subject slides. Students fill in the taster scorecard."
+    ],
+    [
+     "54–60",
+     "Exit ticket and portfolio",
+     "Exit ticket, Lesson 1 portfolio page, pack down."
+    ]
+   ],
+   "equipment": [
+    [
+     "Rubber bands, all the same size",
+     "150",
+     "20 per group and spares. About 8 cm long when flat"
+    ],
+    [
+     "Small zip bags",
+     "6",
+     "One per group"
+    ],
+    [
+     "€2 coins, or washers",
+     "36",
+     "6 per bag, about 50 g in total. Or use 6 matching small toys"
+    ],
+    [
+     "Metre sticks",
+     "12",
+     "2 per group, taped to the wall end to end"
+    ],
+    [
+     "Masking tape",
+     "2 rolls",
+     ""
+    ],
+    [
+     "Safety glasses",
+     "24",
+     ""
+    ],
+    [
+     "Calculators",
+     "6",
+     ""
+    ]
+   ],
+   "before": [
+    "Tape two metre sticks up the wall at each station to mark 0 to 2 m.",
+    "Make one bungee and try it. If 8 bands already hit the floor, use fewer coins.",
+    "Cut a small slit near the top of each zip bag, or tape a loop on, so the first band has something to grip."
+   ],
+   "safety": [
+    "Eye protection for everyone while bands are in use.",
+    "Old bands snap. Throw out any with cracks.",
+    "For the Big Drop, a tall adult or student holds the top band at the 2 m mark, standing on the floor. Nobody climbs on furniture.",
+    "Check this practical against your school's own risk assessment."
+   ],
+   "explain": "Gravity pulls the jumper down and it speeds up. As the bands stretch they store elastic energy and slow it to a stop at the lowest point. Each extra band adds about the same distance, so the graph is close to a straight line that you can use to predict.",
+   "expect": "With 50 g and 8 cm bands, a typical set of results might be 2 bands: 38 cm, 4: 64 cm, 6: 91 cm, 8: 117 cm. These are example figures, and yours will differ with the type of band. That gives about 13 cm per band and predicts 14 bands for 2 m, so a careful group picks 13 or 14. Most groups finish within 20 cm of the floor, and one or two usually crash.",
+   "tips": [
+    "Reading the lowest point is the hard part. One practice drop first helps the Spotter to know where to look.",
+    "Bands stretch out with use, so the final drop is often slightly longer than predicted. Let students discover this, then ask why.",
+    "For ties, award the win to the group with the best graph."
+   ],
+   "extension": "Add two more coins. Use one test drop to work out how to change your prediction.",
+   "home": "Hang a small bag from a chain of rubber bands and see how its length changes as you add coins.",
+   "keywords": [
+    [
+     "Force",
+     "A push or a pull."
+    ],
+    [
+     "Elastic",
+     "Goes back to its own shape after stretching."
+    ],
+    [
+     "Elastic energy",
+     "Energy stored in something stretched or squashed."
+    ],
+    [
+     "Line of best fit",
+     "A line drawn through the middle of the points on a graph."
+    ],
+    [
+     "Prediction",
+     "What you expect to happen, based on evidence."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, sentence starters and worked steps",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Gives away the key idea, so put it up afterwards",
+     "teacher": true
+    },
+    {
+     "file": "subject-fact-file.pdf",
+     "title": "Physics fact file",
+     "note": "What you study, how it is assessed, where it leads",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "The Chip Shop Scandal",
+   "topic": "Chemistry",
+   "folder": "L02",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 25,
+   "laptops": false,
+   "big": "Three chip shops say their vinegar is full strength. Who is watering it down?",
+   "blurb": "Food inspectors wanted. Teams run a real titration, drop by drop, waiting for one flash of pink that will expose the chip shop cheats.",
+   "learn": [
+    "Carry out a titration using drops.",
+    "Use averages to compare three vinegars.",
+    "Decide if Leaving Cert Chemistry sounds like you."
+   ],
+   "hook": [
+    "The magic pink",
+    "Watch this glass of \"water\". Now watch when I pour it.",
+    "Pink! Now I pour it into the next glass. Where did the pink go?",
+    "That colour change can catch a criminal."
+   ],
+   "plan": [
+    [
+     "0–4",
+     "Predict",
+     "Read out the case. Students predict how a watered-down vinegar will behave."
+    ],
+    [
+     "4–9",
+     "Hook: the magic pink",
+     "Do the pouring demonstration (see Before class). Do not explain it yet."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Roles, safety glasses and kit. Show the end point once: the first pink that lasts 10 seconds."
+    ],
+    [
+     "14–36",
+     "Titrate",
+     "Groups test A, then B, then C, three runs each. Fast groups do more runs, and slower groups do two."
+    ],
+    [
+     "36–42",
+     "The verdict",
+     "Groups find averages, write a verdict and add their results to the class table."
+    ],
+    [
+     "42–52",
+     "Is Chemistry for you?",
+     "Reveal the recipes. Science slide, then the subject slides. Students fill in the taster scorecard."
+    ],
+    [
+     "52–60",
+     "Exit ticket and pack down",
+     "Exit ticket, Lesson 2 portfolio page, and a proper clean-up with hands washed."
+    ]
+   ],
+   "equipment": [
+    [
+     "Distilled (white) vinegar, 5%",
+     "50 cm³",
+     "Any supermarket. White, so that the pink shows"
+    ],
+    [
+     "Sodium hydroxide solution, 0.1 M",
+     "250 cm³",
+     "About 20 cm³ per group, in dropping bottles"
+    ],
+    [
+     "Phenolphthalein indicator, under 1%",
+     "1 small bottle",
+     "1 drop per test"
+    ],
+    [
+     "Test tubes and racks",
+     "54 tubes, 6 racks",
+     "9 tubes per group. Or 6 and rinse"
+    ],
+    [
+     "Plastic droppers",
+     "30",
+     "5 per group. One type only, so the drops match"
+    ],
+    [
+     "Small labelled bottles or beakers",
+     "18",
+     "A, B and C for each group, 10 cm³ in each"
+    ],
+    [
+     "White paper",
+     "6 sheets",
+     "To see the pink against"
+    ],
+    [
+     "Safety glasses",
+     "24",
+     ""
+    ],
+    [
+     "Large glasses or beakers",
+     "3",
+     "For the hook"
+    ]
+   ],
+   "before": [
+    "Make the samples. A: 10 cm³ vinegar + 90 cm³ water. B: 7.5 cm³ vinegar + 92.5 cm³ water. C: 5 cm³ vinegar + 95 cm³ water. All three look the same.",
+    "Make 0.1 M sodium hydroxide: 1.0 g of pellets in water, made up to 250 cm³. A teacher or technician does this, with glasses and gloves, or buy it ready-made.",
+    "Hook: glass 1 holds 50 cm³ water with 10 drops of indicator. Glass 2 holds 2 cm³ of the sodium hydroxide. Glass 3 holds 10 cm³ neat vinegar. Pour 1 into 2 (pink), then 2 into 3 (clear).",
+    "Try one titration yourself, as dropper sizes vary."
+   ],
+   "safety": [
+    "Eye protection for everyone, all the time. 0.1 M sodium hydroxide irritates the eyes and may irritate skin.",
+    "Phenolphthalein solution is made with alcohol and is highly flammable: no Bunsen burners today. Only the teacher or technician handles sodium hydroxide pellets, which are corrosive.",
+    "Eye splash: rinse with clean running water for at least 20 minutes and get medical help.",
+    "No eating, drinking or tasting. Everyone washes their hands at the end.",
+    "Check this practical against the safety data sheets and your school's own risk assessment."
+   ],
+   "explain": "Vinegar contains ethanoic acid. Sodium hydroxide cancels the acid out. The indicator turns pink when there is just more base than acid, so the number of drops shows how much acid was in the vinegar.",
+   "expect": "With 20 drops of sample, expect about 17 drops for A, 12 or 13 for B and 8 for C. Drop size cancels out if the same type of dropper is used. A is honest, B is at three quarters strength and C is at half strength. All samples are diluted ten times first, so that safe, weak alkali can be used. The three chip shops are invented.",
+   "tips": [
+    "The usual mistake is adding too much. Say \"one drop, swirl, look\" like a chant.",
+    "A very pale pink held against white paper is the perfect end point.",
+    "Tell the class about the ten-times dilution only when you reveal the recipes."
+   ],
+   "extension": "If A is 5% vinegar, use your averages to work out the strength of B and C.",
+   "home": "Make red cabbage indicator, or use the results given, and act as the food inspector.",
+   "keywords": [
+    [
+     "Acid",
+     "A substance with a pH below 7, such as vinegar."
+    ],
+    [
+     "Base",
+     "A substance that cancels out an acid."
+    ],
+    [
+     "Neutralise",
+     "To cancel out an acid with a base."
+    ],
+    [
+     "Indicator",
+     "A chemical that changes colour in acid or base."
+    ],
+    [
+     "Titration",
+     "Measuring exactly how much of one liquid reacts with another."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, sentence starters and worked steps",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Gives away the key idea, so put it up afterwards",
+     "teacher": true
+    },
+    {
+     "file": "subject-fact-file.pdf",
+     "title": "Chemistry fact file",
+     "note": "What you study, how it is assessed, where it leads",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "The Great Foam Race",
+   "topic": "Biology",
+   "folder": "L03",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "Which living thing is hiding the fastest enzyme, and can you make it go even faster?",
+   "blurb": "Potato, carrot and yeast go head to head in a foaming race. Then each team tweaks its own recipe to build the tallest tower of foam in the class.",
+   "learn": [
+    "Compare how fast living things break down hydrogen peroxide.",
+    "Change one thing to speed up an enzyme.",
+    "Decide if Leaving Cert Biology sounds like you."
+   ],
+   "hook": [
+    "Why does a cut fizz?",
+    "Think of a cut being cleaned with peroxide. It fizzes. Why?",
+    "It doesn't fizz on your skin, only in the cut.",
+    "Something inside living cells is doing that. Let's hunt it."
+   ],
+   "plan": [
+    [
+     "0–4",
+     "Predict",
+     "Show the big question. Students pick a winner and give a reason."
+    ],
+    [
+     "4–8",
+     "Hook: why does a cut fizz?",
+     "Ask the hook questions. Drop a little yeast into a spoon of peroxide so that they can see and hear it."
+    ],
+    [
+     "8–14",
+     "Set up",
+     "Roles, safety glasses and kit. Choppers cut 1 cm cubes. Agree what must stay the same."
+    ],
+    [
+     "14–28",
+     "Round 1: the race",
+     "Groups run water, carrot, potato and yeast, starting together. Read the foam height after 2 minutes."
+    ],
+    [
+     "28–44",
+     "Round 2: beat your score",
+     "Groups design one change to the potato, or test the boiled potato, then race again. Tallest potato foam wins."
+    ],
+    [
+     "44–52",
+     "Is Biology for you?",
+     "Class results, science slide, then the subject slides. Students fill in the taster scorecard."
+    ],
+    [
+     "52–60",
+     "Exit ticket and pack down",
+     "Exit ticket, Lesson 3 portfolio page, clean-up with hands washed."
+    ]
+   ],
+   "equipment": [
+    [
+     "Hydrogen peroxide, 3% (10 volume)",
+     "500 cm³",
+     "About 40 cm³ per group, with spare. From a school supplier or a pharmacy"
+    ],
+    [
+     "Measuring cylinders, 100 cm³",
+     "24",
+     "4 per group. Tall, narrow clear glasses also work"
+    ],
+    [
+     "Measuring cylinders, 10 cm³, or syringes",
+     "6",
+     "To measure 5 cm³"
+    ],
+    [
+     "Potatoes",
+     "3 large",
+     "One boiled beforehand"
+    ],
+    [
+     "Carrots",
+     "2",
+     ""
+    ],
+    [
+     "Dried yeast",
+     "2 sachets",
+     "A quarter of a teaspoon per test"
+    ],
+    [
+     "Washing-up liquid",
+     "1 bottle",
+     "1 drop per cylinder"
+    ],
+    [
+     "Knives and boards",
+     "6 of each",
+     "Or cut the cubes beforehand"
+    ],
+    [
+     "Trays",
+     "6",
+     "To catch overflowing foam"
+    ],
+    [
+     "Safety glasses",
+     "24",
+     ""
+    ],
+    [
+     "Rulers and timers",
+     "6 of each",
+     "The classroom clock works"
+    ]
+   ],
+   "before": [
+    "Boil one potato for 10 minutes, cool it and cut it into 1 cm cubes. Label it \"boiled\".",
+    "Pour about 40 cm³ of peroxide per group into labelled beakers just before class. It weakens in light and warmth.",
+    "Try the yeast test once. If it overflows, use a smaller pinch.",
+    "Wash the potatoes and carrots."
+   ],
+   "safety": [
+    "Eye protection for everyone, all the time. 3% peroxide irritates the eyes. Do not use a stronger solution.",
+    "Never stopper a cylinder: oxygen builds up pressure.",
+    "The foam contains oxygen, so keep all flames away.",
+    "Count the knives out and in.",
+    "Nobody eats the food. Wash hands at the end.",
+    "Check this practical against the safety data sheet and your school's own risk assessment."
+   ],
+   "explain": "Living cells contain an enzyme called catalase. It breaks harmful hydrogen peroxide into water and oxygen, and washing-up liquid traps the oxygen as foam. Boiling ruins the shape of the enzyme, so the foam stops.",
+   "expect": "Yeast nearly always wins easily, followed by potato, then carrot. Water gives no foam. Heights vary with the freshness of the peroxide. In Round 2, mashing or chopping the potato gives much more foam, because more enzyme is exposed. Boiled potato gives almost none. 5 cm³ of 3% peroxide can release only about 50 cm³ of oxygen, so the amount of peroxide sets a limit on the foam.",
+   "tips": [
+    "Start all four cylinders together. It feels like a real race.",
+    "Do not offer chopping as the idea too quickly. Ask: \"How could the peroxide reach more of the potato?\"",
+    "Fresh liver is spectacular if your class is happy with it. Treat it as raw meat, and check first, as some students will not want to handle it."
+   ],
+   "extension": "Add 5 cm³ of fresh peroxide to your Round 1 potato. Does it foam again? What does that tell you about enzymes?",
+   "home": "Watch an enzyme brown a cut apple, and work out how to stop it.",
+   "keywords": [
+    [
+     "Enzyme",
+     "A protein that speeds up a reaction in living things."
+    ],
+    [
+     "Catalase",
+     "The enzyme that breaks down hydrogen peroxide."
+    ],
+    [
+     "Substrate",
+     "The substance an enzyme works on."
+    ],
+    [
+     "Denatured",
+     "When an enzyme has lost its shape and stopped working."
+    ],
+    [
+     "Control",
+     "A test with nothing added, used to compare."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, sentence starters and worked steps",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Gives away the key idea, so put it up afterwards",
+     "teacher": true
+    },
+    {
+     "file": "subject-fact-file.pdf",
+     "title": "Biology fact file",
+     "note": "What you study, how it is assessed, where it leads",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "The Farm Auction",
+   "topic": "Environment",
+   "folder": "L04",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": false,
+   "big": "Three farms are for sale. Can you tell from the soil which one to buy?",
+   "blurb": "Every team has a secret farming client and a pile of play money. Test the soil from three farms, then bid against each other at a live auction.",
+   "learn": [
+    "Identify sandy, clay and loam soils by feel.",
+    "Compare how quickly water drains through them.",
+    "Decide if Leaving Cert Ag Science sounds like you."
+   ],
+   "hook": [
+    "Farm for sale",
+    "A farm is for sale. The photos look lovely. The price is €300,000.",
+    "The estate agent will not tell you one thing: what is the soil like?",
+    "Buy the wrong one and your crop drowns. You have 25 minutes to find out."
+   ],
+   "plan": [
+    [
+     "0–4",
+     "Predict",
+     "Show the big question. Students write what \"good soil\" feels like."
+    ],
+    [
+     "4–8",
+     "Hook: farm for sale",
+     "Play the estate agent and read the hook. Give each group a secret client card."
+    ],
+    [
+     "8–12",
+     "Set up",
+     "Roles, gloves and kit. Show the feel test once with a spare bit of soil."
+    ],
+    [
+     "12–30",
+     "Test the soil",
+     "Groups start the drainage race, then do the feel test on each sample while the water drains."
+    ],
+    [
+     "30–34",
+     "Set your limit",
+     "Groups choose their favourite farm, a second choice and the most they will pay."
+    ],
+    [
+     "34–44",
+     "The auction",
+     "Sell six fields: two from each farm. Each group buys only one. Then reveal the points."
+    ],
+    [
+     "44–53",
+     "Is Ag Science for you?",
+     "Science slide, then the subject slides. Students fill in the taster scorecard."
+    ],
+    [
+     "53–60",
+     "Exit ticket and pack down",
+     "Exit ticket, Lesson 4 portfolio page, wipe down and wash hands."
+    ]
+   ],
+   "equipment": [
+    [
+     "Play sand",
+     "1 kg",
+     "For Farm A"
+    ],
+    [
+     "Heavy clay soil, or natural clay",
+     "1.5 kg",
+     "For Farm B. Pottery clay works, see Before class"
+    ],
+    [
+     "Garden topsoil",
+     "2 kg",
+     "For Farm C, and a little for A and B"
+    ],
+    [
+     "Paper or plastic cups",
+     "36",
+     "18 with holes, 18 to catch the water. Clear ones are best"
+    ],
+    [
+     "Coffee filters or kitchen paper",
+     "18",
+     ""
+    ],
+    [
+     "Measuring jugs or cylinders",
+     "6",
+     "100 cm³ of water per test"
+    ],
+    [
+     "Disposable gloves",
+     "24 pairs",
+     "Check for latex allergies"
+    ],
+    [
+     "Client cards and play money",
+     "1 set",
+     "Print auction-pack.pdf"
+    ],
+    [
+     "Paper towels",
+     "1 roll",
+     ""
+    ]
+   ],
+   "before": [
+    "Farm A (sandy): mix 4 cups of play sand with 1 cup of topsoil. Farm B (clay): use heavy clay soil from a garden. If you have only pottery clay, dry it, crumble it and mix 4 cups with 1 cup of topsoil. Farm C (loam): topsoil on its own, or with a cup of sand if it is sticky.",
+    "Poke 6 small holes in the base of 18 cups. Line each with a filter and fill it about one third with soil: 6 cups for each farm.",
+    "Print auction-pack.pdf and cut out the cards.",
+    "Test each soil: A should drain in seconds, B should barely drip."
+   ],
+   "safety": [
+    "Cover cuts, wear gloves and wash hands: soil can carry bacteria, including tetanus.",
+    "Use shop-bought or clean garden soil, away from pets and roads. Open bags of compost or topsoil away from your face.",
+    "Wipe up spills so that nobody slips.",
+    "Check this activity against your school's own risk assessment."
+   ],
+   "explain": "Sandy soil has big particles with big gaps, so water drains fast. Clay has tiny particles, so it holds water and nutrients but stays wet. Loam is a mix of both. The right soil depends on what you want to grow.",
+   "expect": "Farm A is sandy: gritty, will not roll, and most of the water is through within a minute. Farm B is clay: rolls into a long ribbon, and very little water drains in 3 minutes. Farm C is loam: rolls but cracks, and drains at a medium rate. Best matches: carrots and early potatoes on A, willow and the nature reserve on B, dairy and barley on C. There are two fields on each farm, so everyone can get their best match if they bid well.",
+   "tips": [
+    "Be a proper auctioneer: \"Going once, going twice...\" It makes the lesson.",
+    "Start bidding at €100,000 and go up in steps of €20,000.",
+    "A group that has won a field must sit out. By the last lot, the remaining group gets it for €100,000.",
+    "The prices and points are for the game only."
+   ],
+   "extension": "Your client bought clay by mistake. Suggest two ways to make it work, and say what each would cost in time or money.",
+   "home": "Do a jar test on garden soil, or read the soil results and advise three farmers.",
+   "keywords": [
+    [
+     "Soil texture",
+     "How sandy, silty or clayey a soil is."
+    ],
+    [
+     "Drainage",
+     "How quickly water passes through."
+    ],
+    [
+     "Loam",
+     "A balanced mix of sand, silt and clay."
+    ],
+    [
+     "Nutrients",
+     "Minerals that plants need to grow, such as nitrogen."
+    ],
+    [
+     "Tillage",
+     "Growing crops in ploughed ground, such as barley."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "auction-pack.pdf",
+     "title": "Auction pack",
+     "note": "Client cards, field cards, play money and the points table",
+     "teacher": true
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, sentence starters and worked steps",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Gives away the key idea, so put it up afterwards",
+     "teacher": true
+    },
+    {
+     "file": "subject-fact-file.pdf",
+     "title": "Agricultural Science fact file",
+     "note": "What you study, how it is assessed, where it leads",
+     "teacher": false
+    }
+   ]
+  }
+ ]
+}

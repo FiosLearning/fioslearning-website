@@ -1527,6 +1527,362 @@
      ]
     }
    ]
+  },
+  {
+   "id": "ai-and-science",
+   "title": "AI and Science",
+   "kind": "unit",
+   "icon": "🤖",
+   "blurb": "Four hands-on lessons on how AI learns, why it makes things up, how to spot a fake picture, and who should decide. No AI accounts needed.",
+   "shared": [
+    {
+     "file": "teacher-guide.pdf",
+     "title": "Unit teacher guide",
+     "note": "How to run the unit",
+     "teacher": true
+    },
+    {
+     "file": "equipment-lists.pdf",
+     "title": "Equipment lists",
+     "note": "Everything for all four lessons",
+     "teacher": true
+    },
+    {
+     "file": "printing-checklist.pdf",
+     "title": "Printing checklist",
+     "note": "What to print and how many",
+     "teacher": true
+    },
+    {
+     "file": "portfolio.pdf",
+     "title": "Student portfolio",
+     "note": "One page for each lesson, and a reflection",
+     "teacher": false
+    },
+    {
+     "file": "certificate.pdf",
+     "title": "Certificate",
+     "note": "A4 landscape",
+     "teacher": false
+    }
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "folder": "L01",
+     "title": "Train the Machine",
+     "topic": "Technology",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 15,
+     "laptops": false,
+     "big": "How can a machine learn to tell two things apart, and why does it sometimes learn the wrong thing?",
+     "blurb": "Each group becomes an AI and learns to spot alien Zogs and Blips from picture cards. Half the class is secretly given bad training data, and nobody knows until the scores come in.",
+     "extras": [
+      {
+       "file": "creature-cards.pdf",
+       "title": "Creature cards",
+       "note": "Training, test and extra cards to cut out",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, sentence starters and worked steps",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Gives away the key idea, so put it up afterwards",
+       "teacher": true
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "folder": "L02",
+     "title": "Chatbot Exposed",
+     "topic": "Technology",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 10,
+     "laptops": true,
+     "big": "How does a chatbot write sentences, and why does it sometimes make things up?",
+     "blurb": "Teams become a chatbot, using dice to write gloriously silly sentences. Then they turn detective and race to catch the lies in three very confident chatbot answers.",
+     "extras": [
+      {
+       "file": "chatbot-cards.pdf",
+       "title": "Chatbot answer cards",
+       "note": "Three confident answers with hidden mistakes",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, sentence starters and worked steps",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Gives away the key idea, so put it up afterwards",
+       "teacher": true
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "folder": "L03",
+     "title": "Real or Fake?",
+     "topic": "Technology",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 5,
+     "laptops": false,
+     "big": "Can you tell a real photo from an AI fake, and what is the best way to check?",
+     "blurb": "Twelve pictures, and some never happened. Teams vote on gut feeling, learn the detective checks, then vote again with evidence and see whether they improve.",
+     "extras": [
+      {
+       "file": "evidence-cards.pdf",
+       "title": "Evidence cards",
+       "note": "What a check of each picture found",
+       "teacher": false
+      },
+      {
+       "file": "picture-sheet.pdf",
+       "title": "Picture sheet",
+       "note": "All 12 pictures in colour, with no answers",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, sentence starters and worked steps",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Gives away the key idea, so put it up afterwards",
+       "teacher": true
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "folder": "L04",
+     "title": "AI on Trial",
+     "topic": "Science skills",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 5,
+     "laptops": false,
+     "big": "When should we let AI make a decision, and when must a human decide?",
+     "blurb": "Six AI inventions are put on trial. Teams argue for and against, use test data as evidence, and deliver a verdict. Then the class writes its own AI rulebook.",
+     "extras": [
+      {
+       "file": "case-cards.pdf",
+       "title": "Case cards",
+       "note": "Six AI inventions, with test data",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, sentence starters and worked steps",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Gives away the key idea, so put it up afterwards",
+       "teacher": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lc-tasters",
+   "title": "Leaving Cert Science Tasters",
+   "kind": "unit",
+   "icon": "🧭",
+   "blurb": "One hands-on lesson each of Physics, Chemistry, Biology and Ag Science, with honest facts about each subject. Students score every taster to help them choose.",
+   "shared": [
+    {
+     "file": "teacher-guide.pdf",
+     "title": "Unit teacher guide",
+     "note": "How to run the unit",
+     "teacher": true
+    },
+    {
+     "file": "equipment-lists.pdf",
+     "title": "Equipment lists",
+     "note": "Everything for all four lessons",
+     "teacher": true
+    },
+    {
+     "file": "printing-checklist.pdf",
+     "title": "Printing checklist",
+     "note": "What to print and how many",
+     "teacher": true
+    },
+    {
+     "file": "portfolio.pdf",
+     "title": "Student portfolio",
+     "note": "One page for each lesson, and a reflection",
+     "teacher": false
+    },
+    {
+     "file": "certificate.pdf",
+     "title": "Certificate",
+     "note": "A4 landscape",
+     "teacher": false
+    },
+    {
+     "file": "which-science-is-for-me.pdf",
+     "title": "Which science is for me?",
+     "note": "Comparison table, quiz and checklist",
+     "teacher": false
+    }
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "folder": "L01",
+     "title": "Bungee Drop",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 10,
+     "laptops": false,
+     "big": "Can you use a graph to give a toy the scariest safe bungee jump?",
+     "blurb": "Teams test a rubber-band bungee, draw a graph and use it to predict the perfect jump from 2 metres. One drop decides it: closest to the floor without touching wins.",
+     "extras": [
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, sentence starters and worked steps",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Gives away the key idea, so put it up afterwards",
+       "teacher": true
+      },
+      {
+       "file": "subject-fact-file.pdf",
+       "title": "Physics fact file",
+       "note": "What you study, how it is assessed, where it leads",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "folder": "L02",
+     "title": "The Chip Shop Scandal",
+     "topic": "Chemistry",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 25,
+     "laptops": false,
+     "big": "Three chip shops say their vinegar is full strength. Who is watering it down?",
+     "blurb": "Food inspectors wanted. Teams run a real titration, drop by drop, waiting for one flash of pink that will expose the chip shop cheats.",
+     "extras": [
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, sentence starters and worked steps",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Gives away the key idea, so put it up afterwards",
+       "teacher": true
+      },
+      {
+       "file": "subject-fact-file.pdf",
+       "title": "Chemistry fact file",
+       "note": "What you study, how it is assessed, where it leads",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "folder": "L03",
+     "title": "The Great Foam Race",
+     "topic": "Biology",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 20,
+     "laptops": false,
+     "big": "Which living thing is hiding the fastest enzyme, and can you make it go even faster?",
+     "blurb": "Potato, carrot and yeast go head to head in a foaming race. Then each team tweaks its own recipe to build the tallest tower of foam in the class.",
+     "extras": [
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, sentence starters and worked steps",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Gives away the key idea, so put it up afterwards",
+       "teacher": true
+      },
+      {
+       "file": "subject-fact-file.pdf",
+       "title": "Biology fact file",
+       "note": "What you study, how it is assessed, where it leads",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "folder": "L04",
+     "title": "The Farm Auction",
+     "topic": "Environment",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 20,
+     "laptops": false,
+     "big": "Three farms are for sale. Can you tell from the soil which one to buy?",
+     "blurb": "Every team has a secret farming client and a pile of play money. Test the soil from three farms, then bid against each other at a live auction.",
+     "extras": [
+      {
+       "file": "auction-pack.pdf",
+       "title": "Auction pack",
+       "note": "Client cards, field cards, play money and the points table",
+       "teacher": true
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, sentence starters and worked steps",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Gives away the key idea, so put it up afterwards",
+       "teacher": true
+      },
+      {
+       "file": "subject-fact-file.pdf",
+       "title": "Agricultural Science fact file",
+       "note": "What you study, how it is assessed, where it leads",
+       "teacher": false
+      }
+     ]
+    }
+   ]
   }
  ]
 }

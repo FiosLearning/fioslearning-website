@@ -1,0 +1,668 @@
+{
+ "id": "ai-and-science",
+ "title": "AI and Science",
+ "kind": "unit",
+ "icon": "🤖",
+ "blurb": "Four hands-on lessons on how AI learns, why it makes things up, how to spot a fake picture, and who should decide. No AI accounts needed.",
+ "big_idea": "AI finds patterns in data. It can be brilliant, wrong or unfair, so people need to check it.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Unit teacher guide",
+   "note": "How to run the unit",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Everything for all four lessons",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print and how many",
+   "teacher": true
+  },
+  {
+   "file": "portfolio.pdf",
+   "title": "Student portfolio",
+   "note": "One page for each lesson, and a reflection",
+   "teacher": false
+  },
+  {
+   "file": "certificate.pdf",
+   "title": "Certificate",
+   "note": "A4 landscape",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Train the Machine",
+   "topic": "Technology",
+   "folder": "L01",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "How can a machine learn to tell two things apart, and why does it sometimes learn the wrong thing?",
+   "blurb": "Each group becomes an AI and learns to spot alien Zogs and Blips from picture cards. Half the class is secretly given bad training data, and nobody knows until the scores come in.",
+   "learn": [
+    "Train a \"human AI\" by finding a pattern in examples.",
+    "Test it on new cards and score it.",
+    "Explain how one-sided data teaches an AI the wrong thing."
+   ],
+   "hook": [
+    "Zog or Blip?",
+    "Watch the pictures. I say Zog or Blip, but I never tell you the rule.",
+    "You call the next one. How did you know?",
+    "You just learned from examples. That is how AI learns."
+   ],
+   "plan": [
+    [
+     "0–4",
+     "Predict",
+     "Show the big question. Students write a prediction and a reason. Take three answers without saying who is right."
+    ],
+    [
+     "4–9",
+     "Hook: Zog or Blip?",
+     "Show the hook slides. Name the creatures but never give the rule. Students call the last ones. Ask: \"How did you know?\""
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles and envelopes. Set A goes to groups 1, 3 and 5, and Set B to groups 2, 4 and 6. Do not say that the sets differ."
+    ],
+    [
+     "14–26",
+     "Train",
+     "Groups sort the 16 labelled cards and write a rule of one or two yes/no questions on the decision tree."
+    ],
+    [
+     "26–33",
+     "Test 1",
+     "Hand out Test 1. The Tester follows the written rule exactly. Read out the answers. Groups work out their percentage."
+    ],
+    [
+     "33–37",
+     "The reveal",
+     "Put the scores on the board: Set A usually does far worse. Let groups swap training cards and spot the difference."
+    ],
+    [
+     "37–47",
+     "Retrain and Test 2",
+     "Give everyone the 6 extra cards. Groups fix the rule, then take Test 2, which hides a teapot."
+    ],
+    [
+     "47–55",
+     "Share and explain",
+     "Reporters share. Go through the science slide, then finish the gap-fill and questions."
+    ],
+    [
+     "55–60",
+     "Exit ticket and portfolio",
+     "Exit ticket, Lesson 1 portfolio page, cards back in envelopes."
+    ]
+   ],
+   "equipment": [
+    [
+     "Training cards, Set A",
+     "3 sets of 16",
+     "For groups 1, 3 and 5"
+    ],
+    [
+     "Training cards, Set B",
+     "3 sets of 16",
+     "For groups 2, 4 and 6"
+    ],
+    [
+     "Test 1 cards",
+     "6 sets of 8",
+     "Keep these back"
+    ],
+    [
+     "Extra training cards",
+     "6 sets of 6",
+     "Keep these back"
+    ],
+    [
+     "Test 2 cards",
+     "6 sets of 8",
+     "Keep these back"
+    ],
+    [
+     "Envelopes",
+     "24",
+     "4 for each group: training, Test 1, extra, Test 2"
+    ],
+    [
+     "Scissors",
+     "A few pairs",
+     "For cutting the cards beforehand"
+    ],
+    [
+     "Calculators",
+     "6",
+     "Or work it out on paper"
+    ]
+   ],
+   "before": [
+    "Print creature-cards.pdf: 3 copies of pages 1 to 4, and 6 copies of pages 5 to 7. Black and white is fine.",
+    "Cut out the cards and put them in envelopes. Card or laminated paper lasts for years.",
+    "Mark the Set A and Set B envelopes with a small dot that only you understand."
+   ],
+   "safety": [
+    "No hazards beyond scissors. Cut the cards before class if you can.",
+    "Never tell a group that it \"did badly\": the data was bad, not the students."
+   ],
+   "explain": "An AI is not told the rule. It is shown labelled examples and finds a pattern that fits them. If the examples are one-sided it can learn a shortcut, such as \"dark background\", that works in training and fails on anything new.",
+   "expect": "The true rule is: three eyes OR a tail means Zog. Everything else is a Blip. Colour, spots, antennae and background do not matter. In Set A every Zog is at night, so a group that learns \"night means Zog\" scores only 2 out of 8 (25%) on Test 1. \"Three eyes\" alone or \"a tail\" alone scores 6 out of 8 (75%). The full rule scores 8 out of 8. A Set A group may still find the full rule: praise it, and ask why most people would not look any further.",
+   "tips": [
+    "Insist on the written rule. Students love to \"fix\" answers by instinct, but a machine cannot.",
+    "If a Set B group is stuck after 6 minutes, ask: \"Could there be two different ways to be a Zog?\"",
+    "Nobody should feel tricked. Tell Set A they were the most important groups in the experiment."
+   ],
+   "extension": "Design a creature that would fool the class's best rule, then write one training card that would fix it.",
+   "home": "Teach someone at home to be an AI, using a made-up sorting rule and drawings.",
+   "keywords": [
+    [
+     "Training data",
+     "The examples an AI learns from."
+    ],
+    [
+     "Test data",
+     "New examples used to check how good the AI is."
+    ],
+    [
+     "Algorithm",
+     "A set of steps or rules for doing a job."
+    ],
+    [
+     "Bias",
+     "When data or results lean unfairly to one side."
+    ],
+    [
+     "Accuracy",
+     "The percentage of answers that are correct."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "creature-cards.pdf",
+     "title": "Creature cards",
+     "note": "Training, test and extra cards to cut out",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, sentence starters and worked steps",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Gives away the key idea, so put it up afterwards",
+     "teacher": true
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Chatbot Exposed",
+   "topic": "Technology",
+   "folder": "L02",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": true,
+   "big": "How does a chatbot write sentences, and why does it sometimes make things up?",
+   "blurb": "Teams become a chatbot, using dice to write gloriously silly sentences. Then they turn detective and race to catch the lies in three very confident chatbot answers.",
+   "learn": [
+    "Build sentences by predicting the next word.",
+    "Explain why AI can sound right and be wrong.",
+    "Check claims using a source you trust."
+   ],
+   "hook": [
+    "Finish the sentence",
+    "Finish it, without talking: \"Once upon a ____\"",
+    "\"Salt and ____\"",
+    "\"The scientist opened the ____\"",
+    "You all predicted the next word. A chatbot does the same, billions of times."
+   ],
+   "plan": [
+    [
+     "0–4",
+     "Predict",
+     "Show the big question. Students write a prediction and a reason."
+    ],
+    [
+     "4–8",
+     "Hook: finish the sentence",
+     "Everyone writes the next word in silence, then calls it out. Most of the class will match on \"time\" and \"pepper\", and scatter on the third."
+    ],
+    [
+     "8–12",
+     "Set up",
+     "Roles, dice and worksheets. Do one example sentence together on the board."
+    ],
+    [
+     "12–26",
+     "Round 1: be the chatbot",
+     "Groups fill the gaps in the word table by counting, then roll at least four sentences. The class votes for the silliest."
+    ],
+    [
+     "26–30",
+     "Link",
+     "Ask: \"Was the grammar right? Was it true? Did the die care?\" Introduce the word hallucination."
+    ],
+    [
+     "30–46",
+     "Round 2: catch the chatbot",
+     "Give out the answer cards and laptops. Groups mark each claim true or false, with evidence for every false one."
+    ],
+    [
+     "46–54",
+     "Share and explain",
+     "Score it, take the share questions, show the science slide and finish the gap-fill."
+    ],
+    [
+     "54–60",
+     "Exit ticket and portfolio",
+     "Exit ticket, Lesson 2 portfolio page, laptops back."
+    ]
+   ],
+   "equipment": [
+    [
+     "Dice",
+     "6",
+     "One per group. Board games are a good source"
+    ],
+    [
+     "Laptops",
+     "6",
+     "One per group, for Round 2"
+    ],
+    [
+     "Chatbot answer cards",
+     "6 sets of 3",
+     "Print chatbot-cards.pdf"
+    ],
+    [
+     "Mini whiteboards or scrap paper",
+     "24",
+     "For the hook"
+    ]
+   ],
+   "before": [
+    "Print 6 copies of chatbot-cards.pdf (3 pages).",
+    "Check that the laptops are charged and online.",
+    "No laptops? Hand out the fact sheet on page 4 of chatbot-cards.pdf after 6 minutes instead."
+   ],
+   "safety": [
+    "Students search with a normal search engine on school laptops, under your school's acceptable use policy.",
+    "No student needs a chatbot account. Many AI tools have a minimum age, so do not ask students to sign up.",
+    "If you show a live chatbot, use your own account and never type in a student's details."
+   ],
+   "explain": "A chatbot is trained on a huge amount of text. It writes by predicting a likely next word, adding it, and predicting again. It aims for text that sounds right, so it can state something false with total confidence. This is called a hallucination.",
+   "expect": "Round 1: the completed word table is in the answer key. Sentences are nearly always good grammar and often nonsense, such as \"My cat ate the moon.\" A few will copy a training sentence exactly, which is worth pointing out. Round 2: there are three false claims on each card, nine in all. Most groups catch the myths, and miss the made-up book and the wrong Nobel Prize.",
+   "tips": [
+    "The chatbot cards were written for this lesson, to show typical mistakes. They are not real output from any product.",
+    "Reward evidence: no point for a false claim without a source.",
+    "A sentence that never seems to end is fine. Stop at 10 words."
+   ],
+   "extension": "Add two sentences of your own to the training text. Work out the new choices for \"the\", and explain how the chatbot changes.",
+   "home": "Use the word table and a die (or six numbered slips of paper) to write three chatbot sentences, then check three claims.",
+   "keywords": [
+    [
+     "Chatbot",
+     "A computer program that answers in everyday language."
+    ],
+    [
+     "Large language model",
+     "AI trained on a huge amount of text to predict what comes next."
+    ],
+    [
+     "Prediction",
+     "A best guess based on patterns."
+    ],
+    [
+     "Hallucination",
+     "When AI makes up something false and presents it as fact."
+    ],
+    [
+     "Source",
+     "Where a piece of information comes from."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "chatbot-cards.pdf",
+     "title": "Chatbot answer cards",
+     "note": "Three confident answers with hidden mistakes",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, sentence starters and worked steps",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Gives away the key idea, so put it up afterwards",
+     "teacher": true
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Real or Fake?",
+   "topic": "Technology",
+   "folder": "L03",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 5,
+   "laptops": false,
+   "big": "Can you tell a real photo from an AI fake, and what is the best way to check?",
+   "blurb": "Twelve pictures, and some never happened. Teams vote on gut feeling, learn the detective checks, then vote again with evidence and see whether they improve.",
+   "learn": [
+    "Judge 12 pictures and measure your own accuracy.",
+    "Use four checks to investigate a picture.",
+    "Explain why checking the source beats just looking."
+   ],
+   "hook": [
+    "Could you be fooled?",
+    "Thumbs up if you have ever been fooled by a picture online.",
+    "Thumbs up if you are sure you could spot a fake.",
+    "Today we test that claim properly."
+   ],
+   "plan": [
+    [
+     "0–3",
+     "Predict",
+     "Students predict their score out of 12."
+    ],
+    [
+     "3–6",
+     "Hook: thumbs up",
+     "Three quick thumbs-up questions. Do not hint how many pictures are fake."
+    ],
+    [
+     "6–8",
+     "Set up",
+     "Roles and worksheets. Evidence cards stay face down."
+    ],
+    [
+     "8–18",
+     "Round 1: gut vote",
+     "Show the 12 pictures for about 20 seconds each, then a quick second run. Students vote alone, in silence, and circle how sure they feel. Do not give answers."
+    ],
+    [
+     "18–23",
+     "The detective kit",
+     "Teach the four checks: Stop, Look, Source, Search."
+    ],
+    [
+     "23–36",
+     "Round 2: evidence",
+     "Groups turn over the evidence cards and vote again together. Leave the 12-picture grid on screen."
+    ],
+    [
+     "36–45",
+     "The reveal",
+     "Go through the answers and the clues. Students score both rounds and work out percentages."
+    ],
+    [
+     "45–53",
+     "Share and explain",
+     "Draw the bar chart, take the share questions, do the science slide and the gap-fill."
+    ],
+    [
+     "53–60",
+     "Exit ticket and portfolio",
+     "Exit ticket and Lesson 3 portfolio page."
+    ]
+   ],
+   "equipment": [
+    [
+     "Projector or screen",
+     "1",
+     "The pictures need a big, clear screen"
+    ],
+    [
+     "Evidence cards",
+     "6 sets",
+     "Print evidence-cards.pdf (2 pages)"
+    ],
+    [
+     "Picture sheet",
+     "6 (optional)",
+     "picture-sheet.pdf in colour, if you want one per group"
+    ],
+    [
+     "Calculators",
+     "6",
+     "For percentages"
+    ]
+   ],
+   "before": [
+    "Print 6 copies of evidence-cards.pdf and keep them face down.",
+    "Test the slides on your projector. Dim the lights if the picture is washed out."
+   ],
+   "safety": [
+    "Be clear that faking pictures of classmates or teachers is never a joke. Sharing intimate images without consent, including AI-made ones, is a crime in Ireland.",
+    "If a student says it has happened to them, follow your school's child protection steps.",
+    "No pictures of identifiable people are used in this lesson."
+   ],
+   "explain": "Image AI learns from huge numbers of photos, so its pictures can fool almost anyone. Clues such as melted objects help today but get rarer every year. Checking the source, date and place is a far better test than just looking.",
+   "expect": "Six pictures are real (1, 3, 5, 8, 9, 12) and six are AI (2, 4, 6, 7, 10, 11). Expect a wide spread in Round 1, with many students not far above 50%, and a big jump in Round 2. The real ones that look fake (1, 3, 9) and the hedgehog usually cause the most argument.",
+   "tips": [
+    "Do not say that it is six and six until the end. Students change votes to \"balance\" them.",
+    "Round 1 looks quiet and slow, but it gives you honest data.",
+    "If you have laptops, let early finishers do a reverse image search on a picture from the news."
+   ],
+   "extension": "Write your own evidence card for a famous photo. Which three facts would prove that it is real?",
+   "home": "Use the four checks on three pictures from the news or social media.",
+   "keywords": [
+    [
+     "Generative AI",
+     "AI that makes new pictures, text, sound or video."
+    ],
+    [
+     "Deepfake",
+     "A fake but realistic picture, video or voice, often of a real person."
+    ],
+    [
+     "Prompt",
+     "The words you type to tell an AI what to make."
+    ],
+    [
+     "Reverse image search",
+     "Searching with a picture instead of words."
+    ],
+    [
+     "Source",
+     "Where something first came from."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "evidence-cards.pdf",
+     "title": "Evidence cards",
+     "note": "What a check of each picture found",
+     "teacher": false
+    },
+    {
+     "file": "picture-sheet.pdf",
+     "title": "Picture sheet",
+     "note": "All 12 pictures in colour, with no answers",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, sentence starters and worked steps",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Gives away the key idea, so put it up afterwards",
+     "teacher": true
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "AI on Trial",
+   "topic": "Science skills",
+   "folder": "L04",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 5,
+   "laptops": false,
+   "big": "When should we let AI make a decision, and when must a human decide?",
+   "blurb": "Six AI inventions are put on trial. Teams argue for and against, use test data as evidence, and deliver a verdict. Then the class writes its own AI rulebook.",
+   "learn": [
+    "Use test data to judge whether an AI is fair.",
+    "Argue for or against an AI using evidence.",
+    "Agree class rules for using AI well."
+   ],
+   "hook": [
+    "Stand up if...",
+    "Stand up if you would let an AI... pick your next song.",
+    "...choose your Leaving Cert subjects.",
+    "...drive your school bus.",
+    "...decide if you need an operation."
+   ],
+   "plan": [
+    [
+     "0–4",
+     "Predict",
+     "Show the big question. Students write one thing they would never let an AI decide."
+    ],
+    [
+     "4–9",
+     "Hook: stand up, sit down",
+     "Read out the four questions. Students stand if they would allow it. Ask one or two why."
+    ],
+    [
+     "9–12",
+     "Set up",
+     "One case card per group. Give out roles, by lucky dip if you can."
+    ],
+    [
+     "12–25",
+     "Prepare the case",
+     "Experts work out both percentages. Defence and prosecution each pick their best two points and one piece of data."
+    ],
+    [
+     "25–45",
+     "The trials",
+     "Six trials of about 3 minutes: 1 minute defence, 1 minute prosecution, 30 seconds data, then a class vote."
+    ],
+    [
+     "45–54",
+     "The class rulebook",
+     "Each group writes one rule on a sticky note. Merge the notes into five class rules."
+    ],
+    [
+     "54–60",
+     "Exit ticket and portfolio",
+     "Science slide, gap-fill, exit ticket and Lesson 4 portfolio page."
+    ]
+   ],
+   "equipment": [
+    [
+     "Case cards",
+     "1 set of 6",
+     "A different case for each group"
+    ],
+    [
+     "Sticky notes",
+     "1 pad",
+     "For the rulebook"
+    ],
+    [
+     "Calculators",
+     "6",
+     "Or work it out on paper"
+    ],
+    [
+     "A3 sheet or board space",
+     "1",
+     "For the class rulebook"
+    ],
+    [
+     "Timer",
+     "1",
+     "A clock is fine"
+    ]
+   ],
+   "before": [
+    "Print one copy of case-cards.pdf (6 pages) and cut out nothing: it is one page per group.",
+    "Decide who starts. Volunteers first usually works best."
+   ],
+   "safety": [
+    "The mental health case (MoodMate) may be close to home for someone. Give it to a group you know will handle it well, or leave it out. Have your school's support contacts ready.",
+    "Keep the debate on the case, not on classmates."
+   ],
+   "explain": "An AI can score well on average and still be unfair to one group, so we check each group. The more harm a mistake could do, the more a human needs to make the final decision.",
+   "expect": "Every case hides the same pattern: a strong result for the big group and a weak one for the small group. Percentages for each case are in the answer key. Most classes vote to allow WeedBot and BirdEar with a human checking, and to ban or limit GateFace, SkinScan and MoodMate. There is no single right verdict: mark the use of evidence.",
+   "tips": [
+    "The six products and their data are invented for this lesson, though similar tools exist.",
+    "Five groups? Drop MoodMate or GateFace.",
+    "If a trial is one-sided, ask the judge to put a question to the quieter side."
+   ],
+   "extension": "Invent your own AI for your school. Write its case card, with test data that hides a problem.",
+   "home": "Read one case, work out the data, and write a verdict as the judge.",
+   "keywords": [
+    [
+     "Ethics",
+     "Working out what is right and fair."
+    ],
+    [
+     "Evidence",
+     "Facts or data that support a claim."
+    ],
+    [
+     "Bias",
+     "When results lean unfairly to one side."
+    ],
+    [
+     "Privacy",
+     "Your right to control information about you."
+    ],
+    [
+     "Human in the loop",
+     "A person checks the AI before anything happens."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "case-cards.pdf",
+     "title": "Case cards",
+     "note": "Six AI inventions, with test data",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, sentence starters and worked steps",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Gives away the key idea, so put it up afterwards",
+     "teacher": true
+    }
+   ]
+  }
+ ]
+}
