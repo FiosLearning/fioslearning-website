@@ -8,7 +8,9 @@ Revision notes and quiz questions come from the matching chapters of the FIOS Ju
 (jc/data.json), so they stay in step with that site. PDFs are drawn by headless Chromium (render_pdf.js),
 and a PDF is only redrawn when its HTML changes.
 """
-import copy, hashlib, html, json, os, re, subprocess
+import copy, functools, hashlib, html, json, os, re, subprocess
+
+import keywords
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.normpath(os.path.join(HERE, ".."))
@@ -52,7 +54,9 @@ tr.star td{background:#fff4d1}
 .tick{display:inline-block;width:11px;height:11px;border:1.3px solid #1d2a20;border-radius:2px;margin-right:6px;vertical-align:-1px}
 .chips span{display:inline-block;border:1px solid #cfc9b6;border-radius:6px;padding:0 6px;margin:0 4px 3px 0;font-size:9pt;background:#fff}
 .pb{break-before:page}
-.kwt td:first-child{font-weight:700;width:30%}
+.kwt td:first-child{font-weight:700;width:20%}
+.kwt td:nth-child(2){width:47%}
+.kwt tr{break-inside:avoid}
 .q{margin:0 0 6px;break-inside:avoid}
 .q .o{display:flex;flex-wrap:wrap;gap:2px 16px;margin:2px 0 0 16px;font-size:9.5pt}
 .small{font-size:8.5pt;color:#5c6a5f}
@@ -135,7 +139,8 @@ def lesson_plan_body(u, l, colour, clean, OUTCOMES):
     b = band(colour, "%s · Unit %d · Lesson %d · Week %d" % (u["year"], u["n"], l["n"], l["week"]), l["title"], "Lesson plan<br>%s" % e(u["title"]))
     b += '<div class="box soft"><b>Learning intention:</b> %s</div>' % e(clean(c.get("Learning intention", "")))
     b += '<div class="two"><div class="box"><h3>Success criteria</h3><ul>%s</ul></div><div class="box"><h3>Learning outcomes</h3><ul class="small">%s</ul></div></div>' % ("".join("<li>%s</li>" % e(x) for x in sc), outcomes_text(outs, OUTCOMES))
-    b += '<div class="box"><b>Key words:</b> %s<br><b>Pacing:</b> %s</div>' % (e(c.get("Key words", "")), e(clean(c.get("Pacing", ""))))
+    b += '<div class="box"><b>Pacing:</b> %s</div>' % e(clean(c.get("Pacing", "")))
+    b += "<h2>Key words</h2>" + kw_table(c, u["n"])
     b += '<div class="two"><div class="box"><h3>Prepare beforehand</h3><p>%s</p></div><div class="box"><h3>Equipment and materials</h3><p>%s</p></div></div>' % (e(clean(c.get("Prepare beforehand", ""))), "<br>".join(e(clean(x)) for x in c.get("Equipment / materials", "").split("\n")))
     b += "<h2>Lesson flow</h2>" + flow_table(c.get("Lesson flow", ""), clean)
     if c.get("Teacher note"):
@@ -153,6 +158,17 @@ def lesson_plan_body(u, l, colour, clean, OUTCOMES):
     return b
 
 
+def kw_table(card, unit, cls="kwt"):
+    return keywords.table(keywords.entries(keywords.split(card.get("Key words", "")), unit, load_jc()), cls)
+
+
+def results_table(card, cls="grid"):
+    """A ready-ruled results table, for lessons that need their own columns."""
+    R = card.get("Results table")
+    return R and '<table class="%s"><thead><tr>%s</tr></thead><tbody>%s</tbody></table>' % (
+        cls, "".join("<th>%s</th>" % e(x) for x in R[0]), "".join("<tr>%s</tr>" % "".join("<td>%s</td>" % e(x) for x in r) for r in R[1:]))
+
+
 def student_sheet_body(u, l, colour, clean):
     c = l["card"]
     sc = [x.strip().lstrip("•").strip() for x in c.get("Success criteria", "").split("\n") if x.strip()]
@@ -161,8 +177,8 @@ def student_sheet_body(u, l, colour, clean):
     b = band(colour, "Unit %d · %s · Lesson %d" % (u["n"], u["title"], l["n"]), l["title"], "Student sheet")
     b += '<p class="meta"><span>Name: ______________________________</span><span>Class: __________</span><span>Date: ____________</span></p>'
     b += '<div class="box soft"><b>Today I am learning to:</b> %s</div>' % e(clean(c.get("Learning intention", "")))
-    b += '<div class="two"><div class="box"><h3>I can… (tick at the end of the lesson)</h3>%s</div><div class="box"><h3>Key words</h3><div class="chips">%s</div></div></div>' % (
-        "".join('<p><span class="tick"></span>%s</p>' % e(re.sub(r"^I can\s*", "", x)) for x in sc), "".join("<span>%s</span>" % e(w.strip()) for w in c.get("Key words", "").split(",") if w.strip()))
+    b += '<div class="box"><h3>I can… (tick at the end of the lesson)</h3>%s</div>' % "".join('<p><span class="tick"></span>%s</p>' % e(re.sub(r"^I can\s*", "", x)) for x in sc)
+    b += "<h2>Key words</h2>" + kw_table(c, u["n"])
     b += '<h2>★ %s</h2>' % e(task)
     st = steps(c)
     if st:
@@ -170,7 +186,7 @@ def student_sheet_body(u, l, colour, clean):
     b += '<div class="box care" style="background:#fff7f5"><b>Stay safe:</b> %s</div>' % e(clean(c.get("Safety / inclusion", "")))
     if is_practical(c):
         b += '<h3>My prediction (and why)</h3><div class="lines"><div></div><div></div></div>'
-        b += '<h3>Results</h3><table class="grid"><thead><tr><th>What I changed or observed (unit)</th><th>Trial 1</th><th>Trial 2</th><th>Trial 3</th><th>Mean / notes</th></tr></thead><tbody>%s</tbody></table>' % ("<tr><td></td><td></td><td></td><td></td><td></td></tr>" * 4)
+        b += '<h3>Results</h3>' + (results_table(c) or '<table class="grid"><thead><tr><th>What I changed or observed (unit)</th><th>Trial 1</th><th>Trial 2</th><th>Trial 3</th><th>Mean / notes</th></tr></thead><tbody>%s</tbody></table>' % ("<tr><td></td><td></td><td></td><td></td><td></td></tr>" * 4))
         b += '<h3>Conclusion: claim, evidence, reasoning</h3><p class="small">Claim: the answer to the question is… · Evidence: my results show… (two numbers with units) · Reasoning: this happens because…</p><div class="lines"><div></div><div></div><div></div></div>'
         b += '<h3>One limitation and one improvement</h3><div class="lines"><div></div><div></div></div>'
     else:
@@ -186,31 +202,13 @@ def student_sheet_body(u, l, colour, clean):
 
 
 # ---------------------------------------------------------------- unit documents
+@functools.lru_cache(None)
 def load_jc():
     with open(JC, encoding="utf-8") as f:
         return {c["n"]: c for c in json.load(f)["chapters"]}
 
 
-def glossary(chapters):
-    g = {}
-    for c in chapters.values():
-        for k in c["kw"]:
-            g.setdefault(k[0].lower().strip(), (k[0], k[1]))
-    return g
-
-
-def find_def(g, w):
-    from definitions import DEFS
-    lo = {k.lower(): v for k, v in DEFS.items()}
-    w = w.lower().strip()
-    for cand in (w, w.rstrip("s"), w + "s", w.rstrip("es")):
-        if cand in g:
-            return g[cand][1]
-    return lo.get(w, "")
-
-
 def revision_body(u, colour, slugs, chapters, clean):
-    g = glossary(chapters)
     b = band(colour, "%s · Unit %d · %s" % (u["year"], u["n"], u["timing"]), u["title"], "Revision notes")
     b += '<div class="box soft">%s</div>' % e(u["overview"])
     b += "<h2>My “I can” checklist</h2><table><thead><tr><th>Lesson</th><th>I can…</th><th>✓</th></tr></thead><tbody>"
@@ -218,15 +216,7 @@ def revision_body(u, colour, slugs, chapters, clean):
         sc = [re.sub(r"^I can\s*", "", x.strip().lstrip("•").strip()) for x in l["card"].get("Success criteria", "").split("\n") if x.strip()]
         b += '<tr><td class="t">%d. %s</td><td>%s</td><td style="width:8mm"></td></tr>' % (l["n"], e(l["title"]), "<br>".join(e(x) for x in sc))
     b += "</tbody></table>"
-    words, seen = [], set()
-    for l in u["lessons"]:
-        for w in l["card"].get("Key words", "").split(","):
-            w = w.strip()
-            if w and w.lower() not in seen:
-                seen.add(w.lower())
-                words.append(w)
-    defined = [(w, find_def(g, w)) for w in words]
-    b += '<h2>Key words for this unit</h2><table class="kwt"><tbody>%s</tbody></table>' % "".join("<tr><td>%s</td><td>%s</td></tr>" % (e(w), e(d) if d else '<span class="small">Write your own definition: ____________________________________________</span>') for w, d in defined)
+    b += '<h2>Key words for this unit</h2>' + keywords.table(keywords.entries(keywords.unit_words(u), u["n"], chapters))
     for s in slugs:
         n = int(s.split("-")[0])
         c = chapters.get(n)
@@ -237,7 +227,19 @@ def revision_body(u, colour, slugs, chapters, clean):
         b += '<div class="box"><h3>What you need to know</h3><ul>%s</ul></div>' % "".join("<li>%s</li>" % e(x) for x in c["lo"])
         if c.get("cf"):
             b += '<div class="box soft"><h3>Don’t mix these up</h3>%s</div>' % "".join('<p><b>%s:</b> %s <i>(%s)</i></p>' % (e(x[0]), e(x[1]), e(x[2])) for x in c["cf"])
-        b += '<table class="kwt"><thead><tr><th>Key word</th><th>Meaning</th></tr></thead><tbody>%s</tbody></table>' % "".join("<tr><td>%s</td><td>%s</td></tr>" % (e(k[0]), e(k[1])) for k in c["kw"])
+        b += keywords.table([(k[0], k[1], k[2]) for k in c["kw"]])
+    return b
+
+
+def keywords_body(u, colour, chapters):
+    b = band(colour, "%s · Unit %d" % (u["year"], u["n"]), u["title"], "Key words")
+    b += '<p class="small">Each word is listed under the lesson that uses it first.</p>'
+    seen = set()
+    for l in u["lessons"]:
+        ws = [w for w in keywords.split(l["card"].get("Key words", "")) if w.lower() not in seen]
+        seen |= {w.lower() for w in ws}
+        if ws:
+            b += "<h2>Lesson %d: %s</h2>" % (l["n"], e(l["title"])) + keywords.table(keywords.entries(ws, u["n"], chapters))
     return b
 
 
@@ -249,7 +251,9 @@ def quiz_body(u, colour, slugs, chapters, answers=True):
             qs = [q for q in c["q"] if q.get("o")]
             mc = [q for q in qs if len(q["o"]) > 2]
             pool.append(mc + [q for q in qs if len(q["o"]) <= 2])
-    picked, i = [], 0
+    from quiz_fixes import EXTRA_QUESTIONS, prepare
+    pool = prepare(u["n"], pool)
+    picked, i = list(EXTRA_QUESTIONS.get(u["n"], [])), 0
     while len(picked) < 20 and any(pool):
         p = pool[i % len(pool)]
         if p:
@@ -367,6 +371,7 @@ def make_unit(u, colour, slugs, clean, OUTCOMES, unit_slides_src):
     ]
     qb, nq = quiz_body(u, colour, slugs, chapters)
     unit_docs.append(("retrieval-quiz.pdf", "Retrieval quiz", "✅", "%d multiple-choice questions, answers on the last page" % nq, doc("Retrieval quiz: " + u["title"], colour, qb, "Unit %d · Retrieval quiz" % u["n"])))
+    unit_docs.append(("key-words.pdf", "Key words", "🔤", "Every key word with a scientific definition and a simple English meaning", doc("Key words: " + u["title"], colour, keywords_body(u, colour, chapters), "Unit %d · Key words" % u["n"])))
     unit_docs.append(("preparation-list.pdf", "Technician and preparation list", "🧰", "What to prepare and gather for every lesson, week by week", doc("Preparation list: " + u["title"], colour, prep_body(u, colour, clean), "Unit %d · Preparation list" % u["n"])))
     for fn, title, ic, sub, h in unit_docs:
         jobs.append((h, os.path.join(d, fn)))

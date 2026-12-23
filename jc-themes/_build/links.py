@@ -32,7 +32,7 @@ P = {  # PhET slug -> display name
     "center-and-variability": "Center and Variability",
 }
 O = {  # other vetted links: key -> (title, url, source)
-    "cells": ("Inside a cell (interactive)", "https://teach.genetics.utah.edu/content/cells/", "University of Utah"),
+    "cells": ("Inside a cell", "https://learn.genetics.utah.edu/content/cells/insideacell/", "University of Utah"),
     "heredity": ("Heredity and traits", "https://teach.genetics.utah.edu/content/heredity/", "University of Utah"),
     "genes": ("Basics of genes and inheritance", "https://learn.genetics.utah.edu/content/basics", "University of Utah"),
     "bdi": ("Biodiversity maps and species records", "https://biodiversityireland.ie", "National Biodiversity Data Centre"),
@@ -89,7 +89,7 @@ L = {
     (6, 4): (["build-a-molecule"], "Read formulae and count atoms in each molecule."),
     (6, 5): (["circuit-construction-kit-dc"], "Test which materials conduct, using the virtual tester."),
     (6, 7): (["ph-scale-basics"], "Test everyday liquids and dilute them."),
-    (7, 8): (["hse"], "The six-step handwashing guide used in Irish hospitals."),
+    (7, 8): (["hse"], "The HSE step-by-step guide to washing your hands."),
     (8, 1): (["bdi"], "Species records for the habitats you will survey."),
     (8, 3): (["natural-selection"], "Adaptation and competition in a changing environment."),
     (8, 5): (["greenhouse-effect"], "Carbon dioxide and energy in the atmosphere."),

@@ -30,12 +30,14 @@ def main():
                 {"k": text(k), "p": "jc-themes/" + p.replace("../", "", 1), "f": text(f)}
                 for p, k, f in re.findall(r'<a class="file" href="([^"]+)"[^>]*>.*?<b>(.*?)</b><span>(.*?)</span>', body, re.S)
             ]
-            kw = re.search(r'<div class="kv"><b>Key words</b><p>(.*?)</p>', body, re.S)
+            # the first column of the lesson's key word table
+            kt = re.search(r'<h4>Key words</h4><div class="tw"><table[^>]*>(.*?)</table>', body, re.S)
+            kw = [text(k) for k in re.findall(r'<tr>\s*<td[^>]*>(.*?)</td>', kt.group(1), re.S)] if kt else []
             lessons.append({
                 "n": int(m.group(1)),
                 "t": text(re.search(r'<span class="wk">.*?</span><b>(.*?)</b>', body, re.S).group(1)),
                 "li": text(re.search(r'<span class="li">(.*?)</span>', body, re.S).group(1)),
-                "kw": text(kw.group(1)) if kw else "",
+                "kw": ", ".join(kw),
                 "files": files,
             })
         slides = "jc-themes/slides/%s-slides.pptx" % d

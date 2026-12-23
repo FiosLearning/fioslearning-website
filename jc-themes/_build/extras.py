@@ -8,7 +8,7 @@ Called from build.py. Uses the same print stylesheet and PDF renderer as resourc
 """
 import os, re
 import resources
-from resources import band, doc, e, steps, plenary, is_practical
+from resources import band, doc, e, steps, plenary, is_practical, kw_table, results_table
 
 # ---------------------------------------------------------------- support and stretch sheets
 STARTERS = {
@@ -18,20 +18,6 @@ STARTERS = {
     "limit": "One thing that could have made our results less accurate was …",
     "improve": "Next time we could … so that …",
 }
-
-
-def simple_defs(words, chapters):
-    """Student-friendly meaning for each key word: FIOS 'simple' meaning first, then the full one, then DEFS."""
-    g = {}
-    for c in chapters.values():
-        for k in c["kw"]:
-            g.setdefault(k[0].lower().strip(), k[2] if len(k) > 2 and k[2] else k[1])
-    out = []
-    for w in words:
-        lw = w.lower().strip()
-        d = next((g[x] for x in (lw, lw.rstrip("s"), lw + "s") if x in g), "") or resources.find_def({}, w)
-        out.append((w, d))
-    return out
 
 
 def split_ss(card):
@@ -55,15 +41,13 @@ def task_name(card):
     return m.group(1) if m else ""
 
 
-def support_body(u, l, colour, clean, chapters):
+def support_body(u, l, colour, clean):
     c = l["card"]
     sc = [re.sub(r"^I can\s*", "", x.strip().lstrip("•").strip()) for x in c.get("Success criteria", "").split("\n") if x.strip()]
-    words = [w.strip() for w in c.get("Key words", "").split(",") if w.strip()]
     b = band(colour, "Unit %d · Lesson %d · Support version" % (u["n"], l["n"]), l["title"], "Student sheet<br>with extra help")
     b += '<p class="meta"><span>Name: ______________________________</span><span>Date: ____________</span></p>'
     b += '<div class="box soft big"><b>Today I am learning to:</b> %s</div>' % e(clean(c.get("Learning intention", "")))
-    b += '<h2>Word bank</h2><table class="kwt big"><tbody>%s</tbody></table>' % "".join(
-        "<tr><td>%s</td><td>%s</td></tr>" % (e(w), e(d) if d else "") for w, d in simple_defs(words, chapters))
+    b += '<h2>Word bank</h2>' + kw_table(c, u["n"], "kwt big")
     b += '<h2>★ %s</h2>' % e(task_name(c))
     st = steps(c)
     if st:
@@ -71,8 +55,8 @@ def support_body(u, l, colour, clean, chapters):
         b += "".join('<p class="big"><span class="tick"></span><b>Step %d.</b> %s</p>' % (i, e(clean(x))) for i, x in enumerate(st, 1))
     b += '<div class="box care big" style="background:#fff7f5"><b>Stay safe:</b> %s</div>' % e(clean(c.get("Safety / inclusion", "")))
     if is_practical(c):
-        b += '<h3>Results</h3><table class="grid big"><thead><tr><th>What we changed or looked at</th><th>What we saw or measured (with unit)</th></tr></thead><tbody>%s</tbody></table>' % (
-            "<tr><td></td><td></td></tr>" * 4)
+        b += '<h3>Results</h3>' + (results_table(c) or '<table class="grid big"><thead><tr><th>What we changed or looked at</th><th>What we saw or measured (with unit)</th></tr></thead><tbody>%s</tbody></table>' % (
+            "<tr><td></td><td></td></tr>" * 4))
         b += '<h3>What I found out</h3>'
         for k in ("claim", "evidence", "reason"):
             b += '<p class="big starter">%s</p><div class="lines"><div></div></div>' % e(STARTERS[k])
@@ -83,9 +67,6 @@ def support_body(u, l, colour, clean, chapters):
     q = plenary(c)
     if q:
         b += '<div class="box soft big"><b>Exit question:</b> %s<p class="starter">I think … because …</p><div class="lines"><div></div><div></div></div></div>' % e(clean(q))
-    sup, _ = split_ss(c)
-    if sup:
-        b += '<p class="small"><b>Teacher:</b> the lesson card suggests this support: %s</p>' % e(clean(sup))
     return b
 
 
@@ -95,7 +76,8 @@ def stretch_body(u, l, colour, clean):
     ext = extend_task(c)
     b = band(colour, "Unit %d · Lesson %d · Stretch version" % (u["n"], l["n"]), l["title"], "Student sheet<br>challenge")
     b += '<p class="meta"><span>Name: ______________________________</span><span>Class: __________</span><span>Date: ____________</span></p>'
-    b += '<div class="box soft"><b>Learning intention:</b> %s<br><b>Key words:</b> %s</div>' % (e(clean(c.get("Learning intention", ""))), e(c.get("Key words", "")))
+    b += '<div class="box soft"><b>Learning intention:</b> %s</div>' % e(clean(c.get("Learning intention", "")))
+    b += "<h2>Key words</h2>" + kw_table(c, u["n"])
     b += '<p class="small">Do the main task (★ %s) with the class, then work through these challenges. Use the key words in every answer.</p>' % e(task_name(c))
     tasks = []
     if st:
@@ -126,7 +108,7 @@ RISK = {
             ("Broken glass (beakers, funnels)", "Students", "Medium", "Check glassware for chips; use plastic funnels where possible; broken-glass procedure and dustpan ready.", "Low"),
             ("Spilled water and sand causing slips", "Everyone", "Low", "Trays for each group; wipe spills straight away.", "Low"),
         ],
-        first_aid="Burns: cool under cool running water for at least 20 minutes and report. Particle in the eye: do not rub; irrigate with the eyewash for at least 10 minutes and get help.",
+        first_aid="Burns: cool under cool running water for at least 20 minutes and report. Particle in the eye: do not rub; irrigate with the eyewash for at least 20 minutes, keep rinsing while you wait, and get medical help.",
         disposal="Sand in the bin, never the sink. Collect filings with the covered magnet and keep for reuse. Salt solution can go down the sink with plenty of water.",
         alternative="Students do the magnet and filtering steps; show the evaporation as a teacher demonstration, a video, or supplied results.",
     ),
@@ -148,7 +130,7 @@ RISK = {
             ("Broken slides and coverslips", "Students", "Medium", "Lower coverslips with a mounted needle; broken-glass container ready.", "Low"),
             ("Electrical microscope lamps", "Students", "Low", "Check cables and plugs; keep away from water.", "Low"),
         ],
-        first_aid="Iodine in the eye: irrigate with the eyewash for at least 10 minutes and get help. On skin: wash with soap and water.",
+        first_aid="Iodine in the eye: irrigate with the eyewash for at least 20 minutes, keep rinsing while you wait, and get medical help. On skin: wash with soap and water.",
         disposal="Used slides and coverslips into the slide-disposal container. Small amounts of dilute iodine: follow the school chemical procedure.",
         alternative="Prepared plant-cell slides (no stain needed), or photomicrographs.",
     ),
@@ -171,7 +153,7 @@ RISK = {
             ("Glass thermometers breaking", "Students", "Medium", "Spirit or digital thermometers only; do not stir with the thermometer.", "Low"),
             ("Spills", "Everyone", "Low", "Trays; wipe up spills straight away; wash hands after.", "Low"),
         ],
-        first_aid="Chemical in the eye: irrigate with the eyewash for at least 10 minutes and get help; bring the safety data sheet. On skin: rinse with plenty of water.",
+        first_aid="Chemical in the eye: irrigate with the eyewash for at least 20 minutes, keep rinsing while you wait, and get medical help; bring the safety data sheet. On skin: rinse with plenty of water.",
         disposal="Follow the safety data sheet and school procedure. Most dilute solutions used here can go down the sink with plenty of water, but check first.",
         alternative="Use the temperature data in the supplied table: the energy-change idea is not lost if the practical is omitted.",
     ),
@@ -182,14 +164,14 @@ RISK = {
             ("Splashes in the eye from droppers", "Students", "Low", "Goggles on throughout; droppers pointed down at the tile.", "Low"),
             ("Saliva", "Students", "Medium", "Not used. Commercial amylase only.", "Removed"),
         ],
-        first_aid="Solution in the eye: irrigate with the eyewash for at least 10 minutes and get help. Wheezing or breathing difficulty: get first aid straight away and follow the student's care plan.",
+        first_aid="Solution in the eye: irrigate with the eyewash for at least 20 minutes, keep rinsing while you wait, and get medical help. Wheezing or breathing difficulty: get first aid straight away and follow the student's care plan.",
         disposal="Rinse spotting tiles; dilute solutions can go down the sink with plenty of water unless the school procedure says otherwise.",
         alternative="Teacher demonstration, prepared results or a simulation, with the same results table and CER task.",
     ),
     (7, 6): dict(
         hazards=[
             ("Mould growing on seeds (spores can trigger allergy)", "Students, teacher", "Medium", "Set up no more than 24 to 48 hours ahead; rinse seeds before use; do not open jars that show mould; check for known allergies.", "Low"),
-            ("Pressure building in sealed rigid containers", "Students", "Medium", "Do not use rigid sealed containers for gas collection; teacher handles any glass respirometer.", "Low"),
+            ("Pressure building if a jar or flask is sealed", "Students", "Medium", "Plug flasks or jars loosely with cotton wool so gas can escape; never seal them; teacher handles any glass respirometer.", "Low"),
             ("Glass jars and thermometers", "Students", "Medium", "Teacher sets up and moves the jars; spirit or digital thermometers; jars on a tray.", "Low"),
             ("Ingesting seeds or yeast mixtures", "Students", "Low", "Never taste; wash hands after the lesson.", "Low"),
         ],
@@ -363,7 +345,6 @@ CBA_DOCS = [
 # ---------------------------------------------------------------- build everything here
 def make(units, metas, clean):
     """Draw all extra PDFs. Returns ({(unit, lesson): {...paths}}, [cba docs], jobs drawn)."""
-    chapters = resources.load_jc()
     jobs, info = [], {}
     for u in units:
         colour = metas[u["n"]][1]
@@ -372,7 +353,7 @@ def make(units, metas, clean):
         for l in u["lessons"]:
             sp = os.path.join(d, "L%02d-student-sheet-support.pdf" % l["n"])
             xp = os.path.join(d, "L%02d-student-sheet-stretch.pdf" % l["n"])
-            jobs.append((doc("Support sheet: %s" % l["title"], colour, support_body(u, l, colour, clean, chapters), "Unit %d · Lesson %d · Support sheet" % (u["n"], l["n"])), sp))
+            jobs.append((doc("Support sheet: %s" % l["title"], colour, support_body(u, l, colour, clean), "Unit %d · Lesson %d · Support sheet" % (u["n"], l["n"])), sp))
             jobs.append((doc("Stretch sheet: %s" % l["title"], colour, stretch_body(u, l, colour, clean), "Unit %d · Lesson %d · Stretch sheet" % (u["n"], l["n"])), xp))
             info[(u["n"], l["n"])] = {"support": sp, "stretch": xp}
     for u, l in risk_lessons(units):
