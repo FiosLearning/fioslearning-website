@@ -2454,6 +2454,735 @@
      ]
     }
    ]
+  },
+  {
+   "id": "grab-and-go",
+   "title": "Grab-and-Go Lessons",
+   "kind": "one-off",
+   "icon": "🎒",
+   "blurb": "Twenty single lessons that need little or no equipment. Great for a free class, a wet Friday or a cover teacher.",
+   "shared": [
+    {
+     "file": "teacher-guide.pdf",
+     "title": "Teacher guide",
+     "note": "Which lesson to pick, how they run and how to assess",
+     "teacher": true
+    },
+    {
+     "file": "equipment-lists.pdf",
+     "title": "Equipment lists",
+     "note": "Kit for all 20 lessons, class of 24",
+     "teacher": true
+    },
+    {
+     "file": "printing-checklist.pdf",
+     "title": "Printing checklist",
+     "note": "What to print and how many",
+     "teacher": true
+    },
+    {
+     "file": "portfolio.pdf",
+     "title": "Student portfolio",
+     "note": "Cover, tracker, best work pages and a final reflection",
+     "teacher": false
+    },
+    {
+     "file": "certificates.pdf",
+     "title": "Certificates",
+     "note": "4 awards to print",
+     "teacher": false
+    },
+    {
+     "file": "team-role-cards.pdf",
+     "title": "Team role cards",
+     "note": "Four jobs for each team. Works with any lesson.",
+     "teacher": false
+    },
+    {
+     "file": "score-sheet.pdf",
+     "title": "Team score sheet",
+     "note": "Keep a running score over the term",
+     "teacher": true
+    }
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "folder": "L01",
+     "title": "Program Your Teacher",
+     "topic": "Technology",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 5,
+     "laptops": false,
+     "big": "Could you write instructions so clear that even a robot could not get them wrong?",
+     "blurb": "The teacher becomes a very stupid robot that does exactly what it is told. Teams learn to write code that works, with no computers.",
+     "extras": [
+      {
+       "file": "secret-picture-cards.pdf",
+       "title": "Secret picture cards",
+       "note": "One sheet per 6 pairs. Cut into 6 cards.",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "folder": "L02",
+     "title": "The Great Dinosaur Whodunnit",
+     "topic": "Earth and space",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 10,
+     "laptops": false,
+     "big": "Who, or what, killed the dinosaurs?",
+     "blurb": "Four suspects, twelve clues and one very big crime scene. Detective teams change their minds as each round of evidence arrives.",
+     "extras": [
+      {
+       "file": "clue-cards.pdf",
+       "title": "Clue cards",
+       "note": "One set per team. Give them out in three rounds.",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "folder": "L03",
+     "title": "Impossible Balances",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 10,
+     "laptops": false,
+     "big": "Why can't you stand up from a chair without leaning forward?",
+     "blurb": "Six body tricks that look easy and are impossible, then a contest to build a stack that hangs right off the edge of the desk.",
+     "extras": [
+      {
+       "file": "station-cards.pdf",
+       "title": "Station cards",
+       "note": "Stick one card at each station.",
+       "teacher": false
+      },
+      {
+       "file": "balancing-bird.pdf",
+       "title": "Balancing bird template",
+       "note": "For Station 6. Print on card.",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "folder": "L04",
+     "title": "The Fishing Game",
+     "topic": "Environment",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 5,
+     "laptops": false,
+     "big": "If everyone takes what they want, what happens to the sea?",
+     "blurb": "Four fishers share one sea of pasta fish. Get greedy and it is empty in two years. Can your team make a deal that lasts?",
+     "extras": []
+    },
+    {
+     "n": 5,
+     "folder": "L05",
+     "title": "Element Speed Dating",
+     "topic": "Chemistry",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 10,
+     "laptops": false,
+     "big": "Why do some elements bond at first sight, while others never bond at all?",
+     "blurb": "Every student becomes an element with electrons to give or take. Ninety-second dates, instant rejections and one big chemical wedding.",
+     "extras": [
+      {
+       "file": "element-cards.pdf",
+       "title": "Element cards",
+       "note": "24 cards, one per student.",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "folder": "L06",
+     "title": "Coin-Flip Aliens",
+     "topic": "Biology",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 5,
+     "laptops": false,
+     "big": "Why don't brothers and sisters look exactly the same?",
+     "blurb": "Pairs become alien parents and flip coins to find out which genes their baby gets. The babies are strange, and no two are alike.",
+     "extras": [
+      {
+       "file": "alien-trait-guide.pdf",
+       "title": "Alien trait guide",
+       "note": "One per pair. Reusable.",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "folder": "L07",
+     "title": "Crazy Estimates",
+     "topic": "Science skills",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 2,
+     "laptops": false,
+     "big": "How many tennis balls would fill this room?",
+     "blurb": "No books, no internet, no exact answers. Teams use clever guessing to solve questions that sound impossible.",
+     "extras": []
+    },
+    {
+     "n": 8,
+     "folder": "L08",
+     "title": "The Mystery Tube",
+     "topic": "Science skills",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 15,
+     "laptops": false,
+     "big": "How can scientists know what is inside something they can never open?",
+     "blurb": "A sealed tube, four strings and one infuriating puzzle. Teams must work out what is inside without ever opening it.",
+     "extras": [
+      {
+       "file": "mystery-tube-build-sheet.pdf",
+       "title": "Mystery tube build sheet",
+       "note": "How to make the tube. Contains the answer.",
+       "teacher": true
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "folder": "L09",
+     "title": "Crack the Code",
+     "topic": "Technology",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 5,
+     "laptops": false,
+     "big": "How does your phone keep your messages secret?",
+     "blurb": "Three secret messages, each harder than the last. Teams make a code wheel, break in, then send their own unbreakable message.",
+     "extras": [
+      {
+       "file": "code-wheel.pdf",
+       "title": "Code wheel",
+       "note": "One per pair. Cut out both circles.",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "folder": "L10",
+     "title": "The Candle Mystery",
+     "topic": "Chemistry",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 10,
+     "laptops": false,
+     "big": "What is really happening when a candle burns?",
+     "blurb": "A tea light, a jar and a dish of water hide three mysteries. The explanation most people give for one of them is wrong.",
+     "extras": []
+    },
+    {
+     "n": 11,
+     "folder": "L11",
+     "title": "Build a Beast",
+     "topic": "Biology",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 2,
+     "laptops": false,
+     "big": "Could you design an animal that survives anything?",
+     "blurb": "Roll the dice, get a brutal habitat and design a creature to survive it. Then disaster strikes, and only the best adapted beasts live.",
+     "extras": [
+      {
+       "file": "disaster-cards.pdf",
+       "title": "Disaster cards",
+       "note": "Keep these secret until the last round.",
+       "teacher": true
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "folder": "L12",
+     "title": "Walk Through a Postcard",
+     "topic": "Science skills",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 5,
+     "laptops": false,
+     "big": "Could you cut a hole in a postcard big enough to walk through?",
+     "blurb": "Scissors, paper and a string of impossible challenges. Loops that have one side, cuts that never separate and a card you can climb through.",
+     "extras": [
+      {
+       "file": "card-trick-sheet.pdf",
+       "title": "Card trick sheet",
+       "note": "How the card trick works. Contains the answer.",
+       "teacher": true
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "folder": "L13",
+     "title": "Toilet Roll Time Machine",
+     "topic": "Earth and space",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 5,
+     "laptops": false,
+     "big": "If the whole history of the Earth were a toilet roll, how much of it would have humans?",
+     "blurb": "Teams roll out 4.6 billion years down the corridor and place the big moments of life. Nearly everyone gets it wildly wrong.",
+     "extras": [
+      {
+       "file": "event-cards.pdf",
+       "title": "Event cards",
+       "note": "One set per team. No dates on the cards.",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "folder": "L14",
+     "title": "The Deadliest Animal on Earth",
+     "topic": "Biology",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 5,
+     "laptops": false,
+     "big": "Which animal kills the most people every year?",
+     "blurb": "Sharks? Snakes? Hippos? Teams bet on the world's deadliest animals, then find out why our fears are so wrong.",
+     "extras": [
+      {
+       "file": "animal-cards.pdf",
+       "title": "Animal cards",
+       "note": "One set per team. No numbers on the cards.",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "folder": "L15",
+     "title": "Irish Science Dragons' Den",
+     "topic": "Technology",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 5,
+     "laptops": true,
+     "big": "If a wild new idea came to you today, would you spot that it could change the world?",
+     "blurb": "Teams step into the shoes of real Irish inventors and pitch for millions. The Dragons must decide who is a genius and who is mad.",
+     "extras": [
+      {
+       "file": "inventor-cards.pdf",
+       "title": "Inventor cards",
+       "note": "One card per team. Choose 6 of the 8.",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "folder": "L16",
+     "title": "Periodic Table Battleships",
+     "topic": "Chemistry",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 2,
+     "laptops": false,
+     "big": "Can you find your way around the periodic table faster than your opponent?",
+     "blurb": "The classic game, played on the most famous chart in science. Sink the enemy fleet by group, period and clue.",
+     "extras": [
+      {
+       "file": "battleship-grids.pdf",
+       "title": "Battleship grids",
+       "note": "One page per student.",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "folder": "L17",
+     "title": "How Many Drops?",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 5,
+     "laptops": false,
+     "big": "How many drops of water can you fit on a 5 cent coin?",
+     "blurb": "Everyone says five or six. The real answer makes the whole class crowd around the desk. Then add a tiny bit of soap and ruin it.",
+     "extras": []
+    },
+    {
+     "n": 18,
+     "folder": "L18",
+     "title": "Half-Life Toss-Up",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 5,
+     "laptops": false,
+     "big": "How can anyone know that Newgrange is over 5,000 years old?",
+     "blurb": "Shake a cup of radioactive sweets, watch half of them vanish each time, then use the pattern to catch an ancient fake.",
+     "extras": []
+    },
+    {
+     "n": 19,
+     "folder": "L19",
+     "title": "Air Is Stronger Than You",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 15,
+     "laptops": false,
+     "big": "The air is pushing on you right now. How strong is it?",
+     "blurb": "Upside-down water, a can that crushes itself and a ruler that will not budge. Six stations prove that air is a bully.",
+     "extras": [
+      {
+       "file": "station-cards.pdf",
+       "title": "Station cards",
+       "note": "Stick one card at each station.",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "folder": "L20",
+     "title": "Fizz Race",
+     "topic": "Chemistry",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 10,
+     "laptops": false,
+     "big": "What is the fastest way to make a tablet disappear?",
+     "blurb": "One fizzy tablet, one stopwatch, one winner. Teams test their way to the fastest reaction in the room, then race for the title.",
+     "extras": []
+    }
+   ]
+  },
+  {
+   "id": "bad-science",
+   "title": "Bad Science Busters",
+   "kind": "one-off",
+   "icon": "🕵️",
+   "blurb": "Three lessons in spotting rip-offs, dodgy graphs and fake proof. Students learn the tricks, then try them out on each other.",
+   "shared": [
+    {
+     "file": "teacher-guide.pdf",
+     "title": "Teacher guide",
+     "note": "Which lesson to pick, how they run and how to assess",
+     "teacher": true
+    },
+    {
+     "file": "equipment-lists.pdf",
+     "title": "Equipment lists",
+     "note": "Kit for all 3 lessons, class of 24",
+     "teacher": true
+    },
+    {
+     "file": "printing-checklist.pdf",
+     "title": "Printing checklist",
+     "note": "What to print and how many",
+     "teacher": true
+    },
+    {
+     "file": "portfolio.pdf",
+     "title": "Student portfolio",
+     "note": "Cover, tracker, best work pages and a final reflection",
+     "teacher": false
+    },
+    {
+     "file": "certificates.pdf",
+     "title": "Certificates",
+     "note": "3 awards to print",
+     "teacher": false
+    },
+    {
+     "file": "nonsense-detector-poster.pdf",
+     "title": "Nonsense detector poster",
+     "note": "Seven questions for the classroom wall",
+     "teacher": false
+    },
+    {
+     "file": "claim-checker.pdf",
+     "title": "Claim checker sheet",
+     "note": "One page to test any claim you meet, at home or in class",
+     "teacher": false
+    }
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "folder": "L01",
+     "title": "The Rip-off Radar",
+     "topic": "Science skills",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 5,
+     "laptops": true,
+     "big": "How do you spot a health claim that is trying to rip you off?",
+     "blurb": "Moon water, magic bracelets and brown foot patches. Teams tear apart six fake adverts, then sort real health claims into fact and fiction.",
+     "extras": [
+      {
+       "file": "advert-cards.pdf",
+       "title": "Advert cards",
+       "note": "Six fake adverts. One page per team.",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "folder": "L02",
+     "title": "Graph Crimes",
+     "topic": "Science skills",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 5,
+     "laptops": false,
+     "big": "Can a graph lie to you, even if every number in it is true?",
+     "blurb": "Detectives arrest six guilty graphs, then cross to the dark side and use honest numbers to tell an outrageous lie.",
+     "extras": [
+      {
+       "file": "exhibits.pdf",
+       "title": "The six exhibits",
+       "note": "Six misleading graphs. One page per team or pair.",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "folder": "L03",
+     "title": "Con Artists",
+     "topic": "Science skills",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 10,
+     "laptops": false,
+     "big": "Could you sell a jar of air for €45?",
+     "blurb": "First the class gets conned by a \"personality test\". Then teams use every trick in the book to sell rubbish, while Science Police hunt the lies.",
+     "extras": [
+      {
+       "file": "personal-profile.pdf",
+       "title": "Personal profile",
+       "note": "The trick for the starter. Every copy is the same.",
+       "teacher": true
+      },
+      {
+       "file": "product-cards.pdf",
+       "title": "Product cards",
+       "note": "One card per team.",
+       "teacher": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "debates",
+   "title": "Big Science Debates",
+   "kind": "one-off",
+   "icon": "🎙️",
+   "blurb": "Four debates where every student plays a part: designer babies, nuclear power, animal testing and Mars. Role cards, fact cards and surprise twists are all included.",
+   "shared": [
+    {
+     "file": "teacher-guide.pdf",
+     "title": "Teacher guide",
+     "note": "Which lesson to pick, how they run and how to assess",
+     "teacher": true
+    },
+    {
+     "file": "equipment-lists.pdf",
+     "title": "Equipment lists",
+     "note": "Kit for all 4 lessons, class of 24",
+     "teacher": true
+    },
+    {
+     "file": "printing-checklist.pdf",
+     "title": "Printing checklist",
+     "note": "What to print and how many",
+     "teacher": true
+    },
+    {
+     "file": "portfolio.pdf",
+     "title": "Student portfolio",
+     "note": "Cover, tracker, best work pages and a final reflection",
+     "teacher": false
+    },
+    {
+     "file": "certificates.pdf",
+     "title": "Certificates",
+     "note": "4 awards to print",
+     "teacher": false
+    },
+    {
+     "file": "opinion-line-signs.pdf",
+     "title": "Opinion line signs",
+     "note": "Put 0 and 10 at each end of the room, and 5 in the middle",
+     "teacher": false
+    },
+    {
+     "file": "debate-rules-poster.pdf",
+     "title": "Debate rules poster",
+     "note": "Five rules and helpful sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "score-sheet.pdf",
+     "title": "Judge's score sheet",
+     "note": "For the teacher or a student judge, one per debate",
+     "teacher": false
+    },
+    {
+     "file": "my-view-planner.pdf",
+     "title": "Write your view planner",
+     "note": "Turn the debate into a one-page opinion piece",
+     "teacher": false
+    }
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "folder": "L01",
+     "title": "Designer Babies?",
+     "topic": "Biology",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 10,
+     "laptops": true,
+     "big": "If we can rewrite human DNA, should we?",
+     "blurb": "An ethics committee has three cases on the table: cure a sick child, edit an embryo, or design a taller one. Where will your class draw the line?",
+     "extras": [
+      {
+       "file": "role-cards.pdf",
+       "title": "Role cards",
+       "note": "Six roles, one page each. Print 4 copies.",
+       "teacher": false
+      },
+      {
+       "file": "fact-cards.pdf",
+       "title": "Fact cards",
+       "note": "One set per role team.",
+       "teacher": false
+      },
+      {
+       "file": "twist-cards.pdf",
+       "title": "Twist cards",
+       "note": "Breaking news for the middle of the debate. Keep them secret.",
+       "teacher": true
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "folder": "L02",
+     "title": "Nuclear Ireland?",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 10,
+     "laptops": true,
+     "big": "Should Ireland go nuclear to keep the lights on?",
+     "blurb": "The Government wants to build a reactor beside the town of Portglas (it is not real, but the arguments are). Will the town say yes?",
+     "extras": [
+      {
+       "file": "role-cards.pdf",
+       "title": "Role cards",
+       "note": "Six roles, one page each. Print 4 copies.",
+       "teacher": false
+      },
+      {
+       "file": "fact-cards.pdf",
+       "title": "Fact cards",
+       "note": "One set per role team.",
+       "teacher": false
+      },
+      {
+       "file": "twist-cards.pdf",
+       "title": "Twist cards",
+       "note": "Breaking news for the middle of the debate. Keep them secret.",
+       "teacher": true
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "folder": "L03",
+     "title": "Animal Testing on Trial",
+     "topic": "Biology",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 10,
+     "laptops": true,
+     "big": "Is it ever right to test on animals?",
+     "blurb": "Order in court. Four cases are on trial, from a cancer medicine to a lipstick. Every jury hears all six witnesses before it gives a verdict.",
+     "extras": [
+      {
+       "file": "role-cards.pdf",
+       "title": "Role cards",
+       "note": "Six roles, one page each. Print 4 copies.",
+       "teacher": false
+      },
+      {
+       "file": "fact-cards.pdf",
+       "title": "Fact cards",
+       "note": "One set per role team.",
+       "teacher": false
+      },
+      {
+       "file": "twist-cards.pdf",
+       "title": "Twist cards",
+       "note": "Breaking news for the middle of the debate. Keep them secret.",
+       "teacher": true
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "folder": "L04",
+     "title": "Mission to Mars or Mission to Earth?",
+     "topic": "Earth and space",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 10,
+     "laptops": true,
+     "big": "Should we spend billions to put people on Mars?",
+     "blurb": "The world has €100 billion to spend. Astronauts, nurses, robots and aliens (sort of) all want it. Your council must decide.",
+     "extras": [
+      {
+       "file": "role-cards.pdf",
+       "title": "Role cards",
+       "note": "Six roles, one page each. Print 4 copies.",
+       "teacher": false
+      },
+      {
+       "file": "fact-cards.pdf",
+       "title": "Fact cards",
+       "note": "One set per role team.",
+       "teacher": false
+      },
+      {
+       "file": "twist-cards.pdf",
+       "title": "Twist cards",
+       "note": "Breaking news for the middle of the debate. Keep them secret.",
+       "teacher": true
+      }
+     ]
+    }
+   ]
   }
  ]
 }
