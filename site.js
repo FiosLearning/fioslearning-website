@@ -4,6 +4,9 @@
    3. A simple "Report a problem" form that opens the visitor's email, with no account needed.
    4. A subject switcher on the "← Subjects" button in every subject's top bar.
    5. A "Back to top" button on phones once the page has been scrolled a long way.
+   6. Teacher and student views. The choice made on the homepage is saved on this device only (no login).
+      Teacher view hides XP, levels and games. Student view hides marking schemes, answer keys, lesson plans
+      and teacher guides. Teachers also get Share with class, Pin to My classes and Projector mode.
    The reporting address is stored scrambled below and is never displayed on the page. Empty FB hides the button. */
 (function(){
 var FB = "686c316e72726f777872437c68716875696d77"; /* reporting address, scrambled so it is not readable in the code or shown on the page */
@@ -86,16 +89,18 @@ function feedback(){
 var SUBJECTS=[["","All subjects (home)"],["jc/","Junior Cycle Science"],["jc-themes/","JC Science by Theme"],["physics/","Leaving Cert Physics"],["ag/","Leaving Cert Ag Science"],["ty/","TY Science"],["find/","Resource Finder"]];
 function switcher(){
   var b=document.querySelector("a.back");if(!b)return;
-  var root=b.href,here=location.href.split("#")[0].split("?")[0];
+  var root=ROOT||b.href,here=location.href.split("#")[0].split("?")[0];
   var st=document.createElement("style");
   st.textContent=".sw-menu{position:fixed;z-index:1000;min-width:240px;margin:0;padding:6px;list-style:none;background:#fbf8ef;color:#14263f;border-radius:14px;box-shadow:0 14px 40px rgba(0,0,0,.35);font:16px/1.3 'Source Sans 3',system-ui,sans-serif}"+
   ".sw-menu[hidden]{display:none}.sw-menu a{display:flex;align-items:center;min-height:44px;padding:8px 12px;border-radius:10px;color:#14263f;text-decoration:none;font-weight:600}"+
   ".sw-menu a:hover,.sw-menu a:focus-visible{background:#ece6d4;outline:none}.sw-menu a[aria-current=page]{background:#ffd166;color:#3b2c00;font-weight:800}"+
   ".sw-menu li.sep{border-top:1px solid #ddd5c0;margin:4px 6px}@media print{.sw-menu{display:none!important}}";
   document.head.appendChild(st);
-  var cur="";SUBJECTS.forEach(function(x){if(x[0]&&here.indexOf(root+x[0])===0&&x[0].length>cur.length)cur=x[0]});
+  var vm=lget("fios-mode",""),LIST=SUBJECTS.slice();
+  if(vm==="teacher"||vm==="student")LIST.splice(1,0,[vm==="teacher"?"teach/":"learn/",vm==="teacher"?"Your teacher page":"Your student page"]);
+  var cur="";LIST.forEach(function(x){if(x[0]&&here.indexOf(root+x[0])===0&&x[0].length>cur.length)cur=x[0]});
   var m=document.createElement("ul");m.className="sw-menu";m.id="sw-menu";m.hidden=true;m.setAttribute("aria-label","Subjects");
-  m.innerHTML=SUBJECTS.map(function(x,i){return (i===1||i===6?'<li class="sep" role="presentation"></li>':"")+'<li><a href="'+root+x[0]+'"'+(x[0]===cur&&cur?' aria-current="page"':"")+">"+x[1]+"</a></li>"}).join("");
+  var sep=LIST.length-1;m.innerHTML=LIST.map(function(x,i){return (i===LIST.length-SUBJECTS.length+1||i===sep?'<li class="sep" role="presentation"></li>':"")+'<li><a href="'+root+x[0]+'"'+(x[0]===cur&&cur?' aria-current="page"':"")+">"+x[1]+"</a></li>"}).join("");
   document.body.appendChild(m);
   b.setAttribute("title","Switch subject");b.setAttribute("aria-label","Subjects: switch subject");b.setAttribute("aria-haspopup","true");b.setAttribute("aria-expanded","false");b.setAttribute("aria-controls","sw-menu");
   function place(){var r=b.getBoundingClientRect();m.style.top=(r.bottom+6)+"px";m.style.left=Math.max(8,Math.min(r.left,innerWidth-m.offsetWidth-8))+"px"}
@@ -120,5 +125,136 @@ function totop(){
   window.addEventListener("scroll",chk,{passive:true});chk();
 }
 
-ready(function(){skip();titles();feedback();switcher();totop()});
+/* 6. teacher and student views */
+var ROOT=(function(){var c=document.currentScript||document.querySelector('script[src$="site.js"]');return c?c.src.replace(/site\.js(\?.*)?$/,""):""})();
+var MK="fios-mode",PK="fios-pins",LK="fios-last";
+function lget(k,d){try{var v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}}
+function lset(k,v){try{if(v==null)localStorage.removeItem(k);else localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+function mode(){var m=lget(MK,"");return m==="teacher"||m==="student"?m:""}
+function setMode(m){lset(MK,m||null);applyMode()}
+function applyMode(){var m=mode(),c=document.documentElement.classList;c.toggle("fios-teacher",m==="teacher");c.toggle("fios-student",m==="student")}
+window.FIOS={mode:mode,setMode:setMode,pins:function(){return lget(PK,[])},setPins:function(p){lset(PK,p)},last:function(){return lget(LK,null)},root:ROOT};
+(function(){ /* ?as=student or ?as=teacher (used by Share with class) sets the view, then is removed from the address */
+  var q=/[?&]as=(teacher|student)(&|$)/.exec(location.search);
+  if(q){lset(MK,q[1]);try{var u=new URL(location.href);u.searchParams.delete("as");history.replaceState(history.state,"",u.pathname+u.search+u.hash)}catch(e){}}
+  applyMode();
+  var st=document.createElement("style");
+  st.textContent=
+  ".fios-teacher #chip,.fios-teacher #n-games,.fios-teacher a[href='#games'],.fios-teacher a[href^='#game-'],.fios-teacher a[href='#me'],.fios-teacher #cf{display:none!important}"+
+  ".fios-student #n-teach,.fios-student a[href='#teach'],.fios-student a[href='#teachers'],.fios-student .fios-tonly{display:none!important}";
+  (document.head||document.documentElement).appendChild(st);
+})();
+function courseOf(){var here=location.href.split("#")[0].split("?")[0],best=null;
+  SUBJECTS.forEach(function(x){if(x[0]&&x[0]!=="find/"&&here.indexOf(ROOT+x[0])===0&&(!best||x[0].length>best[0].length))best=x});
+  return best?best[1]:""}
+function hubPage(){var p=location.href.split("#")[0].split("?")[0];return p===ROOT||p===ROOT+"index.html"||/\/(teach|learn|junior)\/(index\.html)?$/.test(p)}
+function pageTitle(){var t=document.title.split(/ [·|] /)[0].replace(/\s+/g," ").trim();return t||"This page"}
+
+/* student view: hide teacher-only resources wherever they appear, including search results that load later */
+var TONLY=/\b(marking schemes?|model answers?|answer keys?|answer sheets?|lesson( \d+)? plans?|teacher'?s? (guides?|notes)|schemes? of work|solutions? sheets?)\b/i;
+var TONLY_ANY=/\b(marking schemes?|model answers?|answer keys?)\b/i; /* also checked against a link's description, e.g. "Answer, then check the marking scheme" */
+var TONLY_HREF=/(answer[-_ ]?key|marking[-_ ]?scheme|lesson[-_ ]?plan|teacher[-_ ]?guide|scheme[-_ ]of[-_ ]work)/i;
+function sweep(root){
+  if(!root.querySelectorAll)return;
+  var L=[].slice.call(root.querySelectorAll("a[href]"));if(root.matches&&root.matches("a[href]"))L.push(root);
+  L.forEach(function(a){
+    if(a.hasAttribute("data-fm"))return;a.setAttribute("data-fm","");
+    var h=a.querySelector("b,strong,h3,h4"),lab=(h?h.textContent:a.textContent)||"";
+    if(!TONLY.test(lab)&&!TONLY_ANY.test(a.textContent||"")&&!TONLY_HREF.test(a.getAttribute("href")||""))return;
+    var t=a,li=a.closest("li");if(li&&li.querySelectorAll("a").length===1)t=li;
+    t.classList.add("fios-tonly");
+    var box=t.parentNode;if(box&&box.children.length&&[].every.call(box.children,function(c){return c.classList.contains("fios-tonly")})){var sec=box.closest("section.stage,details,.fios-group");(sec||box).classList.add("fios-tonly")}
+  });
+}
+function studentView(){
+  if(mode()!=="student")return;
+  sweep(document.body);
+  var pend=[],raf=0;
+  new MutationObserver(function(ms){ms.forEach(function(m){[].forEach.call(m.addedNodes,function(n){if(n.nodeType===1)pend.push(n)})});
+    if(!raf)raf=requestAnimationFrame(function(){raf=0;var p=pend;pend=[];p.forEach(sweep)})}).observe(document.body,{childList:true,subtree:true});
+}
+
+/* remember the last chapter or module opened, for "Study this next" on the student page */
+function track(){
+  if(hubPage())return;
+  function rec(){
+    var c=courseOf(),h=location.hash,p=location.pathname;if(!c)return;
+    if(!(/^#ch\d+$/.test(h)||/\/(chapters|unit-\d+)\//.test(p)||/^#m-[\w-]+$/.test(h)))return;
+    setTimeout(function(){var el=document.querySelector("main h1,#app h2,#app h1,h1"),t=el?el.textContent.replace(/\s+/g," ").trim():pageTitle();
+      lset(LK,{c:c,t:t.slice(0,90),u:location.href.replace(/[?&]as=\w+/,""),ts:Date.now()})},900);
+  }
+  window.addEventListener("hashchange",rec);rec();
+}
+
+/* the view note in the footer, with a way to switch */
+function viewNote(){
+  var m=mode();if(!m)return;
+  var p=document.createElement("p");p.className="fios-vn";p.style.cssText="margin:12px 0 0;font-size:.95rem";
+  var other=m==="teacher"?"student":"teacher";
+  p.innerHTML="You are using the <b>"+m+" view</b>"+(m==="teacher"?" (no XP or games)":" (no marking schemes or lesson plans)")+'. <a href="#" data-sw>Switch to the '+other+" view</a>";
+  p.querySelector("[data-sw]").onclick=function(e){e.preventDefault();setMode(other);location.reload()};
+  var f=document.querySelector(".sitefoot,footer");if(f)(f.querySelector(".wrap,.w,.fw")||f).appendChild(p);
+}
+
+/* teacher tools: Share with class, Pin to My classes, Projector mode */
+function teacherTools(){
+  if(mode()!=="teacher"||hubPage())return;
+  var st=document.createElement("style");
+  st.textContent=".tt{position:fixed;left:14px;bottom:14px;z-index:65;font:16px/1.3 'Source Sans 3',system-ui,sans-serif}"+
+  ".tt>button{font:inherit;font-weight:700;min-height:48px;padding:0 18px;border-radius:999px;border:0;background:#16324F;color:#fff;box-shadow:0 6px 18px rgba(0,0,0,.3);cursor:pointer}"+
+  ".tt ul{position:absolute;left:0;bottom:56px;margin:0;padding:6px;list-style:none;min-width:230px;background:#fbf8ef;border-radius:14px;box-shadow:0 14px 40px rgba(0,0,0,.35)}.tt ul[hidden]{display:none}"+
+  ".tt li button{display:flex;gap:10px;align-items:center;width:100%;min-height:46px;padding:8px 12px;border:0;border-radius:10px;background:none;color:#14263f;font:inherit;font-weight:700;text-align:left;cursor:pointer}.tt li button:hover,.tt li button:focus-visible{background:#ece6d4;outline:none}"+
+  ".sh-dlg{border:0;border-radius:18px;padding:0;width:min(440px,94vw);color:#14263f;background:#fbf8ef;box-shadow:0 20px 60px rgba(0,0,0,.4)}.sh-dlg::backdrop{background:rgba(0,0,0,.55)}"+
+  ".sh-dlg form{padding:20px 22px;display:flex;flex-direction:column;gap:12px;font:16px/1.5 'Source Sans 3',system-ui,sans-serif}.sh-dlg h2{margin:0;font:800 1.3rem Sora,system-ui,sans-serif}"+
+  ".sh-qr{background:#fff;border-radius:14px;padding:14px;display:grid;place-items:center}.sh-qr svg{width:220px;height:220px;max-width:100%}"+
+  ".sh-url{font-weight:700;word-break:break-all;font-size:.95rem}.sh-row{display:flex;flex-wrap:wrap;gap:8px}.sh-row button{flex:1 1 120px;font:inherit;font-weight:700;min-height:46px;padding:0 14px;border-radius:12px;cursor:pointer;border:1px solid #16324F;background:#fff;color:#16324F}"+
+  ".sh-row .pri{background:#16324F;color:#fff}.sh-note{margin:0;font-size:.9rem;color:#4d5d70}"+
+  ".sh-dlg.big{width:100vw;max-width:100vw;height:100vh;max-height:100vh;border-radius:0}.sh-dlg.big form{height:100%;box-sizing:border-box;justify-content:center;align-items:center;text-align:center}.sh-dlg.big .sh-qr svg{width:min(70vh,86vw);height:min(70vh,86vw)}.sh-dlg.big .sh-url{font-size:1.6rem}.sh-dlg.big .sh-hide{display:none}"+
+  ".fios-proj body{zoom:1.35}.fios-proj nav.nav,.fios-proj .nav,.fios-proj .topbar,.fios-proj header.site,.fios-proj .sitefoot,.fios-proj footer,.fios-proj .fb-fix,.fios-proj .totop,.fios-proj .tt,.fios-proj .skip,.fios-proj .mbtn{display:none!important}"+
+  ".pj-x{position:fixed;top:10px;right:10px;z-index:90;font:700 16px 'Source Sans 3',system-ui,sans-serif;min-height:44px;padding:0 16px;border-radius:12px;border:0;background:#FFD166;color:#0B1A2B;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.3)}"+
+  "@media print{.tt,.sh-dlg,.pj-x{display:none!important}}";
+  document.head.appendChild(st);
+  var w=document.createElement("div");w.className="tt";
+  w.innerHTML='<button type="button" aria-expanded="false" aria-controls="tt-m">Teacher tools</button><ul id="tt-m" hidden>'+
+    '<li><button type="button" data-a="share">📲 Share with class</button></li><li><button type="button" data-a="pin"></button></li><li><button type="button" data-a="proj">📽️ Projector mode</button></li></ul>';
+  document.body.appendChild(w);
+  var tb=w.firstChild,menu=w.querySelector("ul"),pinB=w.querySelector("[data-a=pin]");
+  function here(){return location.href.replace(/[?&]as=\w+/,"")}
+  function pinned(){return FIOS.pins().some(function(x){return x.u===here()})}
+  function pinLabel(){pinB.textContent=pinned()?"⭐ Pinned (tap to unpin)":"☆ Pin to My classes"}
+  function shut(){menu.hidden=true;tb.setAttribute("aria-expanded","false")}
+  tb.onclick=function(){var o=menu.hidden;menu.hidden=!o;tb.setAttribute("aria-expanded",String(o));if(o){pinLabel();menu.querySelector("button").focus()}};
+  document.addEventListener("click",function(e){if(!w.contains(e.target))shut()});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape"){shut();if(document.documentElement.classList.contains("fios-proj"))proj(false)}});
+  pinB.onclick=function(){var p=FIOS.pins(),u=here();
+    if(pinned())p=p.filter(function(x){return x.u!==u});else{p.unshift({t:pageTitle(),c:courseOf(),u:u});p=p.slice(0,12)}
+    FIOS.setPins(p);pinLabel()};
+  w.querySelector("[data-a=proj]").onclick=function(){shut();proj(true)};
+  var px=null;
+  function proj(on){document.documentElement.classList.toggle("fios-proj",on);
+    if(on){px=document.createElement("button");px.type="button";px.className="pj-x";px.textContent="Exit projector mode";px.onclick=function(){proj(false)};document.body.appendChild(px);px.focus();
+      if(document.documentElement.requestFullscreen)document.documentElement.requestFullscreen().catch(function(){})}
+    else{if(px)px.remove();px=null;if(document.fullscreenElement&&document.exitFullscreen)document.exitFullscreen().catch(function(){})}}
+  document.addEventListener("fullscreenchange",function(){if(!document.fullscreenElement&&px)proj(false)});
+  var d=null;
+  w.querySelector("[data-a=share]").onclick=function(){shut();
+    var url;try{var u=new URL(here());u.searchParams.set("as","student");url=u.toString()}catch(e){url=here()}
+    if(!d){d=document.createElement("dialog");d.className="sh-dlg";d.setAttribute("aria-labelledby","sh-h");document.body.appendChild(d)}
+    d.classList.remove("big");
+    d.innerHTML='<form method="dialog"><h2 id="sh-h" class="sh-hide">Share with class</h2><p class="sh-note sh-hide">'+pageTitle().replace(/</g,"&lt;")+'</p>'+
+      '<div class="sh-qr" aria-label="QR code for this page">Making the QR code…</div><div class="sh-url"></div>'+
+      '<p class="sh-note sh-hide">Students scan the code or type the link. It opens in the student view, where answers, marking schemes and lesson plans are hidden. No student accounts needed.</p>'+
+      '<div class="sh-row"><button type="button" class="pri" data-c>Copy link</button><button type="button" data-b>Show on the board</button><button type="button" data-x>Close</button></div><p class="sh-note" data-m aria-live="polite"></p></form>';
+    d.querySelector(".sh-url").textContent=url.replace(/^https?:\/\//,"");
+    d.querySelector("[data-x]").onclick=function(){d.close()};
+    d.querySelector("[data-b]").onclick=function(){var b=d.classList.toggle("big");this.textContent=b?"Smaller":"Show on the board"};
+    d.querySelector("[data-c]").onclick=function(){var m=d.querySelector("[data-m]");
+      if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(url).then(function(){m.textContent="Link copied. Paste it into Google Classroom, Teams or an email."},function(){m.textContent="Copy did not work here. Select the link above and copy it."});else m.textContent="Select the link above and copy it."};
+    if(d.showModal)d.showModal();else d.setAttribute("open","");
+    function draw(){try{var q=qrcode(0,"M");q.addData(url);q.make();d.querySelector(".sh-qr").innerHTML=q.createSvgTag({cellSize:4,margin:2,scalable:true})}catch(e){d.querySelector(".sh-qr").textContent="The QR code could not be made. Use the link instead."}}
+    if(window.qrcode)draw();else{var sc=document.createElement("script");sc.src=ROOT+"lib/qrcode.js";sc.onload=draw;sc.onerror=function(){d.querySelector(".sh-qr").textContent="The QR code could not be loaded. Use the link instead."};document.head.appendChild(sc)}
+  };
+}
+
+ready(function(){skip();titles();feedback();switcher();totop();studentView();track();viewNote();teacherTools()});
 })();

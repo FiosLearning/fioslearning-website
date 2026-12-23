@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>For students · FIOS Learning</title>
+<meta name="description" content="Revise science with FIOS Learning: notes, quizzes, flashcards and games for Junior Cycle, TY and Leaving Cert.">
+<link rel="icon" href="../brand/fios-mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../brand/hub.css">
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="back" href="../"><span aria-hidden="true">←</span> Home</a>
+  <a class="brand" href="../" aria-label="FIOS Learning home"><svg viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" style="flex:none"><rect width="64" height="64" rx="15" fill="#16324F" stroke="rgba(255,255,255,.25)" stroke-width="2"/><path d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/><path d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/><path d="M15 33.5h26" stroke="#4FC3C3" stroke-width="5.5" stroke-linecap="round"/><circle cx="48" cy="33.5" r="3.8" fill="#FFD166"/></svg>fios <span>learning</span></a>
+  <span class="pill s">Student</span>
+</div></header>
+<main id="main">
+<div class="lead"><h1 id="hi">Ready to revise?</h1></div>
+
+<fieldset class="years" id="years"><legend>My year (you only need to pick this once)</legend>
+  <label><input type="radio" name="yr" value="1"><span>1st</span></label>
+  <label><input type="radio" name="yr" value="2"><span>2nd</span></label>
+  <label><input type="radio" name="yr" value="3"><span>3rd</span></label>
+  <label><input type="radio" name="yr" value="ty"><span>TY</span></label>
+  <label><input type="radio" name="yr" value="5"><span>5th</span></label>
+  <label><input type="radio" name="yr" value="6"><span>6th</span></label>
+</fieldset>
+
+<div id="next"></div>
+<div id="count"></div>
+<div id="rev"></div>
+<div id="chs"></div>
+
+<h2 class="sh" id="subh">Your subjects</h2>
+<div class="grid2 w4" id="subs"></div>
+
+<h2 class="sh">Quick practice <small id="qpl"></small></h2>
+<div class="grid2 w4" id="qp"></div>
+
+<div class="note"><b>Teachers: lesson plans, slides and marking schemes are on the teacher page.</b><button type="button" id="sw">Switch to the teacher page</button></div>
+</main>
+<footer class="foot"><div class="w">FIOS Learning: free science resources for Irish schools, with no sign-up and no ads. Your choices on this page are saved on this device only.</div></footer>
+<script>
+(function(){
+/* opening this page sets the student view only if no view has been chosen yet; the switch button below changes it */
+try{if(!localStorage.getItem("fios-mode")){localStorage.setItem("fios-mode",JSON.stringify("student"));document.documentElement.classList.add("fios-student")}}catch(e){}
+function g(k,d){try{var v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}}
+function s(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+function esc(x){return String(x).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+var $=function(i){return document.getElementById(i)};
+/* exam start: change when the SEC publishes the 2027 timetable (same date as the homepage countdown) */
+var EXAM=[2027,5,9],EXAMTXT="Expected to start Wed 9 June 2027, not yet confirmed by the SEC";
+var SUB={
+  jc:{n:"Junior Cycle Science",c:"var(--jc)",u:"../junior/",d:"By chapter or by theme",q:[["Take a quiz","Self-marking, any chapter","../jc/#quiz"],["Flashcards","Learn the key words","../jc/#cards"],["Games","Bingo, crosswords, card sorts","../jc/#games"],["Worksheets","Bronze, Silver and Gold","../jc/#res-ws"]]},
+  ty:{n:"TY Science",c:"var(--ty)",u:"../ty/",d:"10 modules",q:[["All modules","Pick a module","../ty/#modules"],["Resource Finder","Search every printable","../find/?s=ty"]]},
+  ph:{n:"Leaving Cert Physics",c:"var(--ph)",u:"../physics/",d:"31 chapters",q:[["Take a quiz","Self-marking, any chapter","../physics/#quiz"],["Revise","Revision planner and tools","../physics/#study"],["Games","Quick-fire physics games","../physics/#games"],["Daily challenge","A new question every day","../physics/#daily"]]},
+  ag:{n:"Leaving Cert Ag Science",c:"var(--ag)",u:"../ag/",d:"32 chapters",q:[["Take a quiz","Self-marking, any chapter","../ag/#quiz"],["Revise","Revision planner and tools","../ag/#study"],["Games","Quick-fire Ag games","../ag/#games"],["Daily challenge","A new question every day","../ag/#daily"]]}
+};
+var MAIN={"1":["jc"],"2":["jc"],"3":["jc"],"ty":["ty"],"5":["ph","ag"],"6":["ph","ag"]};
+function render(){
+  var y=g("fios-year",""),mine=MAIN[y]||["jc","ty","ph","ag"],exam=y==="3"||y==="6";
+  [].forEach.call(document.querySelectorAll("input[name=yr]"),function(r){r.checked=r.value===y});
+  $("hi").textContent=exam?"Ready to revise?":"Ready to learn?";
+  /* study this next: the last chapter, unit or module opened on this device, or a place to start */
+  var L=g("fios-last",null),nx;
+  if(L&&L.u&&L.t){nx='<a class="next" href="'+esc(L.u)+'"><small>Study this next</small><b>'+esc(L.c)+' · '+esc(L.t)+'</b><span class="w">You were here last. Read over the notes, then try the quiz to check what stuck.</span><span class="go">Carry on</span></a>'}
+  else if(y){var m=SUB[mine[0]];nx='<a class="next" href="'+m.u+'"><small>Study this next</small><b>'+esc(m.n)+'</b><span class="w">Open a chapter you are doing in class. Next time, it will be waiting for you here.</span><span class="go">Choose a chapter</span></a>'}
+  else nx='<div class="card" style="padding:16px;margin-top:16px">Pick your year above and we will put your subjects first.</div>';
+  $("next").innerHTML=nx;
+  /* exam years: countdown and revision first */
+  if(exam){var t=new Date(),d=Math.round((new Date(EXAM[0],EXAM[1],EXAM[2])-new Date(t.getFullYear(),t.getMonth(),t.getDate()))/864e5),w=y==="6"?"the Leaving Cert":"the Junior Cycle exams";
+    $("count").innerHTML='<div class="card count"><b>'+(d>0?d.toLocaleString():"🍀")+'</b><span><strong>'+(d>0?"days to "+w:"Exams are here. Good luck!")+'</strong><small>'+EXAMTXT+'</small></span></div>';
+    var R=y==="6"?[["Weakest topics first","Physics: from your quiz scores","../physics/#weak"],["Weakest topics first","Ag Science: from your quiz scores","../ag/#weak"],["Exam questions by chapter","Physics","../physics/#res-tests"],["Exam questions by chapter","Ag Science","../ag/#res-tests"]]
+      :[["Whole course revision","Revision notes and key words for every chapter","../jc/#course"],["Quizzes","Self-marking, every chapter","../jc/#quiz"],["Flashcards","Every key word","../jc/#cards"]];
+    $("rev").innerHTML='<h2 class="sh">Revision for your exam year</h2><div class="list">'+R.map(function(r){return '<a class="card row" href="'+r[2]+'"><span class="t"><b>'+r[0]+'</b><span>'+r[1]+'</span></span><span aria-hidden="true">›</span></a>'}).join("")+'</div>'}
+  else{$("count").innerHTML="";$("rev").innerHTML=""}
+  /* other years: their chapters first */
+  $("chs").innerHTML="";
+  if(y&&!exam)chapters(y);
+  $("subh").textContent=y?"Your subjects":"Subjects";
+  var order=mine.concat(["jc","ty","ph","ag"].filter(function(k){return mine.indexOf(k)<0}));
+  $("subs").innerHTML=order.map(function(k,i){var m=SUB[k];return '<a class="sub" style="--c:'+m.c+(y&&i>=mine.length?';opacity:.8':'')+'" href="'+m.u+'"><b>'+m.n+'</b><span>'+m.d+'</span></a>'}).join("");
+  var q=SUB[mine[0]];$("qpl").textContent=q.n;
+  $("qp").innerHTML=q.q.map(function(x){return '<a class="card tile" href="'+x[2]+'"><b>'+x[0]+'</b><span>'+x[1]+'</span></a>'}).join("");
+}
+function chapters(y){
+  var box=$("chs"),src=y==="ty"?["../ty/modules.json","ty"]:y==="5"?["../physics/manifest.json","ph"]:["../jc/data.json","jc"];
+  fetch(src[0]).then(function(r){return r.json()}).then(function(D){
+    var L,all,hd;
+    if(src[1]==="ty"){L=D.modules.map(function(m){return [m.title,"","../ty/#m-"+m.id]});hd="TY Science modules";all=["../ty/#modules","See all modules"]}
+    else if(src[1]==="ph"){L=D.chapters.map(function(c){var p=("0"+c.n).slice(-2);return ["Ch "+c.n+": "+c.title,"","../physics/#ch"+p]});hd="Physics chapters";all=["../physics/","See all 31 chapters, or switch to Ag Science"]}
+    else{L=D.chapters.map(function(c){var p=("0"+c.n).slice(-2);return ["Ch "+c.n+": "+c.t,c.s,"../jc/#ch"+p]});hd="Junior Cycle Science chapters";all=["../junior/","See all chapters, or work by theme"]}
+    box.innerHTML='<h2 class="sh">Your chapters <small>'+hd+'</small></h2><div class="list">'+L.slice(0,5).map(function(x){return '<a class="card row" href="'+x[2]+'"><span class="t"><b>'+esc(x[0])+'</b>'+(x[1]?'<span>'+esc(x[1])+'</span>':'')+'</span><span aria-hidden="true">›</span></a>'}).join("")+'</div><p style="margin:10px 0 0"><a href="'+all[0]+'" style="font-weight:700">'+all[1]+' →</a></p>';
+  }).catch(function(){box.innerHTML=""});
+}
+[].forEach.call(document.querySelectorAll("input[name=yr]"),function(r){r.onchange=function(){s("fios-year",r.value);render()}});
+$("sw").onclick=function(){s("fios-mode","teacher");location.href="../teach/"};
+render();
+})();
+</script>
+<script src="../site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Junior Cycle Science · FIOS Learning</title>
+<meta name="description" content="Junior Cycle Science on FIOS Learning: work by chapter or by theme.">
+<link rel="icon" href="../brand/fios-mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../brand/hub.css">
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="back" href="../"><span aria-hidden="true">←</span> Home</a>
+  <a class="brand" href="../" aria-label="FIOS Learning home"><svg viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" style="flex:none"><rect width="64" height="64" rx="15" fill="#16324F" stroke="rgba(255,255,255,.25)" stroke-width="2"/><path d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/><path d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/><path d="M15 33.5h26" stroke="#4FC3C3" stroke-width="5.5" stroke-linecap="round"/><circle cx="48" cy="33.5" r="3.8" fill="#FFD166"/></svg>fios <span>learning</span></a>
+  
+</div></header>
+<main id="main">
+<div class="lead"><h1>Junior Cycle Science</h1><p>How do you want to work through the course?</p></div>
+<div class="grid" style="margin-top:12px">
+  <a class="card opt" href="../jc/"><b>By chapter</b><span>37 chapters in textbook order. Revision notes, Bronze, Silver and Gold worksheets, practicals, quizzes and flashcards.</span><em>For example, Chapter 12: Human health →</em></a>
+  <a class="card opt" href="../jc-themes/" style="border-top-color:var(--jt)"><b>By theme</b><span id="thd">12 units across three years, following the specification strands. Lesson cards with slides, practicals, year planner and CBA support.</span><em style="color:var(--jt)">For example, Unit 7: The Human Body →</em></a>
+</div>
+<div class="tip">Each chapter links to its theme units, and each unit links back to its chapters, so you can move between the two at any time.</div>
+</main>
+<footer class="foot"><div class="w">FIOS Learning: free science resources for Irish schools, with no sign-up and no ads. Your choices on this page are saved on this device only.</div></footer>
+<script>
+(function(){
+function g(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}
+var m=/[?&]for=(teacher|student)/.exec(location.search),mode=m?m[1]:g("fios-mode");
+var b=document.querySelector(".top .back");
+if(mode==="teacher"){b.href="../teach/";b.lastChild.textContent=" Teacher page";document.querySelector(".top .in").insertAdjacentHTML("beforeend",'<span class="pill">Teacher</span>')}
+else if(mode==="student"){b.href="../learn/";b.lastChild.textContent=" Student page";document.getElementById("thd").textContent="12 units across three years, following the specification strands, with lesson slides and practicals for each topic."}
+})();
+</script>
+<script src="../site.js" defer></script>
+</body>
+</html>

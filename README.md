@@ -4,7 +4,7 @@
 
 **Grow what you know.** Free revision sites for Leaving Certificate Agricultural Science and Physics and Junior Cycle Science, plus Transition Year Science modules, with a landing page where students pick their subject. *Fios* is the Irish word for knowledge.
 
-- `index.html`: landing page with search across both subjects, exam countdown and key words of the day
+- `index.html`: landing page with the teacher or student choice, search across every subject and key words of the day
 - `ag/`: Agricultural Science site (32 chapters)
 - `physics/`: Physics site (31 chapters)
 - `jc/`: Junior Cycle Science site (37 chapters); printable pages live in `jc/q/`
@@ -13,6 +13,18 @@
 - `search.json` and `search-j.json`: the landing page's search index (Leaving Cert subjects, and Junior Cycle Science)
 - `vendor/`: third-party code hosted on the site itself, so it still works when a school network blocks a CDN (pdf.js for the Ag Science and Physics document viewer)
 - `brand/`: the FIOS Learning logo files (mark, flat mark for small sizes, lockups for light and dark backgrounds)
+
+## Teacher and student views
+
+The homepage asks "I'm a teacher" or "I'm a student". The choice is saved on the visitor's device only (`fios-mode` in localStorage, no login) and can be switched from the footer of any page.
+
+- `teach/` is the teacher page: My classes (pins saved on the device), pick your course, search, classroom tools.
+- `learn/` is the student page: year picker, Study this next (the last chapter opened), the exam countdown and revision for 3rd and 6th Year, chapters first for other years.
+- `junior/` lets anyone choose Junior Cycle Science by chapter (`jc/`) or by theme (`jc-themes/`).
+- `site.js` carries the choice into every course page. Teacher view hides XP, levels and games, and adds Teacher tools (Share with class with a QR code, Pin to My classes, Projector mode). Student view hides marking schemes, answer keys, lesson plans and teacher guides, including in search results. A shared link ends in `?as=student`, which opens it in the student view.
+- The QR codes use `lib/qrcode.js` (qrcode-generator by Kazuhiko Arase, MIT licence).
+- Hiding is not security: the site is public, so a student can still switch to the teacher view.
+- The exam date for the student countdown is `EXAM` in `learn/index.html`. Change it when the SEC publishes the 2027 timetable.
 
 ## Colours
 
@@ -39,7 +51,7 @@ In the repo on GitHub, go to **Settings → Pages**, set the source to **Deploy 
 
 ## Updating
 
-The exam countdown date is set near the end of `index.html` (`const EXAM=[2027,5,9]`, where the month counts from 0, so 5 is June). Change it when the SEC publishes the 2027 timetable.
+The exam countdown date is set in `learn/index.html` (`var EXAM=[2027,5,9]`, where the month counts from 0, so 5 is June). Change it when the SEC publishes the 2027 timetable.
 
 If you add or rename chapters, resources or key words in either subject, `search.json` needs rebuilding from the subject's `manifest.json` and `defs.json` so the landing page search picks them up.
 
