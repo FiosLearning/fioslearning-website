@@ -86,7 +86,7 @@ module.exports = async function build(meta, content) {
     /* ring of boxes, clockwise from top left; nodes [heading, text] */
     cycle: (title, tag, nodes, notes, o = {}) => { const s = slide('Content', title, tag, notes), n = nodes.length, top = Math.ceil(n / 2), bot = n - top, H = 2.0;
       const pos = (k) => { const up = k < top, m = up ? top : bot, w = (XW - 0.55 * (m - 1)) / m, j = up ? k : m - 1 - (k - top); return { x: 0.6 + j * (w + 0.55), y: up ? Y0 : 4.8, w }; };
-      nodes.forEach(([a, b], k) => { const q = pos(k), c = CYC[k % 4]; d.box(s, q.x, q.y, q.w, H, K.pale); slab(s, `${k + 1}  ${a}`, q.x, q.y, q.w, 0.55, c, { bold: true, max: 19, min: 14 }); T(s, b, q.x + 0.15, q.y + 0.6, q.w - 0.28, H - 0.65, { max: 18, min: 14, valign: 'top', objectName: o.reveal ? `Reveal ${k + 1} text` : 'Text' });
+      nodes.forEach(([a, b], k) => { const q = pos(k), c = CYC[k % 4]; d.box(s, q.x, q.y, q.w, H, K.pale); slab(s, `${k + 1}  ${a}`, q.x, q.y, q.w, 0.55, c, { bold: true, max: 19, min: 14 }); T(s, b, q.x + 0.15, q.y + 0.6, q.w - 0.28, H - 0.65, { max: 20, min: 14, valign: 'top', objectName: o.reveal ? `Reveal ${k + 1} text` : 'Text' });
         const A = (sh, x, y, w, h) => s.addShape(sh, { x, y, w, h, fill: { color: K.gold } });
         if (k < top - 1) A(S.rightArrow, q.x + q.w + 0.08, q.y + 0.8, 0.39, 0.4); else if (k === top - 1) A(S.downArrow, 11.9, 3.93, 0.45, 0.7); else if (k < n - 1) A(S.leftArrow, q.x - 0.47, q.y + 0.8, 0.39, 0.4); else if (!o.open) A(S.upArrow, 0.95, 3.93, 0.45, 0.7); });
       if (o.mid) T(s, o.mid, 1.8, 3.87, 9.7, 0.8, { bold: true, align: 'center', max: 20, color: K.ol }); return s; },
