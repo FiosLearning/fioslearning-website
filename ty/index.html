@@ -249,7 +249,7 @@ function home(scroll){
    '<p>Go way beyond the exam courses. Run a ten-week module such as CSI, space or escape rooms, or drop in a one-off mission that fits a single class. Every lesson and mission comes with a PowerPoint, a worksheet and a full teacher plan.</p>'+
    '<div class="facts"><div><b>'+(MODS.length+kind("module").length)+'</b><span> modules</span></div><div><b>'+(ready*10+BK.sets.reduce(function(a,s){return a+s.lessons.length},0))+'</b><span>lessons</span></div>'+(MI?'<div><b>'+MI.missions.length+'</b><span>physics missions</span></div>':'')+'<div><b>0</b><span>cost, sign-ups or ads</span></div></div>'+
    '<div class="btns"><a class="btn p" href="#modules">Choose a module →</a>'+(MI?'<a class="btn g" href="#missions">See the missions</a>':'')+'</div></div>'+heroSvg()+'</div></section>'+optionsCard();
-  h+='<section class="sec wrap" id="modules"><h2>Modules</h2><p class="lead">Pick a module. Each one runs for about ten weeks with one lesson a week, and works as a TY elective on its own. '+readyText()+'</p><div class="mods">';
+  h+='<section class="sec wrap" id="modules"><h2>Modules</h2><p class="lead">Pick a module. Most run for about ten weeks with one lesson a week, and each works as a TY elective on its own. '+readyText()+'</p><div class="mods">';
   MODS.forEach(function(m){
     h+='<a class="mod" href="#m-'+m.id+'"><div class="top" style="background:'+m.colour+'"><span class="ic" aria-hidden="true">'+m.icon+'</span><div><div class="num">Module '+m.n+'</div><h3>'+esc(m.short)+'</h3></div></div>'+
        '<div class="body"><p>'+esc(m.blurb)+'</p>'+(m.status==="ready"?'<span class="pill ready">✓ Ready: 10 lessons, 40 resources</span>':'<span class="pill plan">Planned: lessons and equipment list</span>')+
@@ -279,7 +279,7 @@ function opt(href,ic,t,s,cls){return '<a class="opt'+(cls?" "+cls:"")+'" href="'
 function optionsCard(){
   var n=MODS.length;
   return '<div class="wrap"><section class="opts" id="options" aria-labelledby="opt-h"><h2 id="opt-h">What do you need for TY?</h2><p class="lead">Start from the time you have, the topic, or the type of resource.</p><div class="optg">'+
-   opt("#modules","🚀","Ten-week modules",(n+kind("module").length)+" modules, one lesson a week","big1")+
+   opt("#modules","🚀","Modules",(n+kind("module").length)+" modules, one lesson a week","big1")+
    (kind("one-off").length?opt("#bank","🎬","One-off lessons",kind("one-off").reduce(function(a,s){return a+s.lessons.length},0)+" lessons for any week, sorted by topic, room and set-up","big1 b3"):"")+
    (kind("unit").length?opt("#bank-units","🧩","Short units","Two to four linked lessons","big1 b4"):"")+
    (MI?opt("#missions","🎯","Physics missions",MI.missions.length+" missions, 50 minutes each","big1 b2")+
