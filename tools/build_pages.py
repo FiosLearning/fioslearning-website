@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds one plain, fast, indexable page per chapter (JC, LC Physics, LC Chemistry, LC Ag) and per TY module,
+"""Builds one plain, fast, indexable page per chapter (JC, LC Physics, LC Chemistry, LC Ag, LC Biology) and per TY module,
 plus sitemap.xml. Everything comes from the data files the subject apps already use, so nothing
 here is new content: it is the same chapters, sections, key words and files, laid out so search
 engines and busy teachers can see what each chapter contains before opening anything.
@@ -85,7 +85,7 @@ def page(path, title, desc, h1, kicker, crumbs, body, accent, up):
 <header class="top"><div class="w">
 <a class="brand" href="{up}">{LOGO}<span><b>fios</b> learning</span></a>
 <button class="mbtn" type="button" aria-expanded="false" aria-controls="sitenav" aria-label="Menu">☰</button>
-<nav aria-label="Site" id="sitenav"><a href="{up}find/">Resource Finder</a><a href="{up}jc/">JC Science</a><a href="{up}jc-themes/">JC by Theme</a><a href="{up}physics/">LC Physics</a><a href="{up}chemistry/">LC Chemistry</a><a href="{up}ag/">LC Ag Science</a><a href="{up}ty/">TY Science</a></nav>
+<nav aria-label="Site" id="sitenav"><a href="{up}find/">Resource Finder</a><a href="{up}jc/">JC Science</a><a href="{up}jc-themes/">JC by Theme</a><a href="{up}physics/">LC Physics</a><a href="{up}chemistry/">LC Chemistry</a><a href="{up}ag/">LC Ag Science</a><a href="{up}biology/">LC Biology</a><a href="{up}ty/">TY Science</a></nav>
 </div></header>
 <script>(function(){{var b=document.querySelector(".top .mbtn"),n=document.getElementById("sitenav");b.onclick=function(){{var o=!n.classList.contains("open");n.classList.toggle("open",o);b.setAttribute("aria-expanded",o);b.textContent=o?"✕":"☰"}}}})();</script>
 <main id="main" class="w">
@@ -134,7 +134,7 @@ def res_table(groups, up_subject):
 
 URLS = []
 
-# ---------------- Leaving Cert Physics, Chemistry and Ag Science ----------------
+# ---------------- Leaving Cert Physics, Chemistry, Ag Science and Biology ----------------
 LC = {
     "physics": dict(code="p", name="LC Physics", long="Leaving Cert Physics", accent="#1d4e89",
                     order=["Revision Notes", "Keywords and Definitions", "Worked Examples", "Common mistakes", "A3 Poster",
@@ -148,6 +148,9 @@ LC = {
                order=["Student Notes", "Revision Notes", "Key Words", "Diagrams", "Worksheets", "Practical Activities",
                       "Case Studies", "Multiple Choice Questions", "Examination Questions", "Marking Schemes", "Exam Preparation",
                       "Exam preparation", "Flashcards", "Teaching PowerPoints"]),
+    "biology": dict(code="b", name="LC Biology", long="Leaving Cert Biology", accent="#8a2a62",
+               order=["Student Notes", "Key Words", "Worksheets", "Practical Activities", "Multiple Choice Questions",
+                      "Examination Questions", "Marking Schemes", "Flashcards", "Teaching PowerPoints"]),
 }
 WORDS = {"Revision Notes": "revision notes", "Student Notes": "notes", "Student Worksheets": "worksheets", "Worksheets": "worksheets",
          "Chapter Tests": "a chapter test", "Examination Questions": "exam questions", "Marking Schemes": "marking schemes",
@@ -178,7 +181,7 @@ def lc(sub):
                 m = re.search(r"Chapter\s+(\d+)(?:\s*[–-]\s*(\d+))?", e.get("ref") or "")
                 if m: ns = list(range(int(m.group(1)), int(m.group(2) or m.group(1)) + 1))
             if n in ns:
-                t = re.sub(r"^Classroom activity:\s*", "", e["title"]) + (" (SPA)" if e.get("kind") == "SPA" else "") + (" (HL only)" if e.get("lvl") == "HL" else "")
+                t = re.sub(r"^Classroom activity:\s*", "", e["title"]) + (" (SPA)" if e.get("kind") == "SPA" and sub != "biology" else "") + (" (HL only)" if e.get("lvl") == "HL" else "")
                 labs.append((t, up + sub + "/#lab-%s" % e["n"], "Interactive: aim, method, results table and graph"))
         if labs: groups.insert(1, ("Experiments and practical activities", labs))
         kws = defs_for(cfg["code"], n)
@@ -195,10 +198,10 @@ def lc(sub):
         if c.get("secs"):
             body += section("What this chapter covers", '<ul class="cols">' + "".join("<li>%s</li>" % E(s) for s in c["secs"]) + "</ul>")
         if c.get("spec"):
-            spec = re.split(r"\s*Facts checked", c["spec"])[0].strip()
+            spec = re.split(r"\s*Facts checked", c["spec"])[0].strip().removeprefix("Specification: ")
             if spec: body += '<p class="spec"><b>Specification links:</b> %s</p>' % E(spec)
         body += section("Resources for this chapter", res_table(groups, sub), "resources")
-        body += kw_html(kws, simple_for(sub, n) if sub in ("ag", "chemistry") else {})
+        body += kw_html(kws, simple_for(sub, n) if sub in ("ag", "chemistry", "biology") else {})
         nav = []
         prev_c = next((x for x in man["chapters"] if int(x["n"]) == n - 1), None)
         next_c = next((x for x in man["chapters"] if int(x["n"]) == n + 1), None)
@@ -292,9 +295,9 @@ def missions():
     URLS.append(page(folder, "TY Physics Missions | FIOS Learning", desc, "TY Physics Missions", "Transition Year Science",
                      [("Home", ""), ("TY Science", "ty/"), ("TY Physics Missions", folder + "/")], body, "#6a3fa0", up))
 
-lc("physics"); lc("chemistry"); lc("ag"); jc(); ty(); missions()
+lc("physics"); lc("chemistry"); lc("ag"); lc("biology"); jc(); ty(); missions()
 
-top = ["", "find/", "this-day/", "jc/", "physics/", "chemistry/", "ag/", "ty/"]
+top = ["", "find/", "this-day/", "jc/", "physics/", "chemistry/", "ag/", "biology/", "ty/"]
 # JC Science by Theme is hand-built, not generated here, so list its home page and every sub-page on disk
 _JTD = os.path.join(ROOT, "jc-themes")
 if os.path.exists(os.path.join(_JTD, "index.html")):
@@ -331,6 +334,7 @@ def footer_links(sub, label):
 footer_links("physics", "Chapter overview pages")
 footer_links("chemistry", "Chapter overview pages")
 footer_links("ag", "Chapter overview pages")
+footer_links("biology", "Chapter overview pages")
 footer_links("jc", "Chapter overview pages")
 footer_links("ty", "Module and mission overview pages")
 print("footer links added")
