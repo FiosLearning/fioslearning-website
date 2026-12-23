@@ -277,10 +277,12 @@ mark{background:#ffe58a;color:inherit;border-radius:3px}
 .ican label{display:flex;gap:10px;align-items:flex-start;padding:6px 0;border-top:1px solid var(--line);cursor:pointer}
 .ican input{width:20px;height:20px;margin-top:3px;flex:none;accent-color:var(--accent)}
 .ican input:checked+*,.ican label:has(input:checked){color:var(--muted)}
-.skw{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0}
-@media (max-width:700px){.skw{grid-template-columns:minmax(0,1fr)}}
-.skw div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
-.skw dt{font-family:var(--font-d);font-weight:700}
-.skw dd{margin:2px 0 0;color:var(--muted)}
-.skw.hide dd{filter:blur(6px);cursor:pointer;user-select:none}
-.skw.hide dd.show{filter:none}
+
+table.kw3{table-layout:fixed;min-width:480px}
+table.kw3 th:first-child{width:29%}
+table.kw3 th:nth-child(2){width:42%}
+table.kw3 td{overflow-wrap:break-word}
+#kwl.hide td+td{color:transparent;text-shadow:0 0 9px rgba(90,100,95,.75);cursor:pointer;user-select:none}
+#kwl.hide td+td.show{color:inherit;text-shadow:none}
+.fk summary{cursor:pointer}
+.fk[open] summary{margin-bottom:8px}

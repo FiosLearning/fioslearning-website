@@ -264,3 +264,24 @@ DEFS = {
 "next step": "What you will do to improve or continue your work",
 "reflection": "Thinking back on what you did and learned",
 }
+
+# Words whose first chapter definition is the wrong meaning for a unit, or too loose: (unit or None for every
+# unit, word) -> (full meaning, simple meaning). These win over the chapter definitions and DEFS.
+SENSES = {
+(1, "insulator"): ("A material that slows the transfer of heat (thermal energy)", "Slows heat passing through."),
+(1, "conductor"): ("A material that lets heat (thermal energy) pass through it easily", "Lets heat through easily."),
+(1, "precision"): ("How fine a measurement is: the smaller the divisions on the scale, the more precise the reading", "How small the scale divisions are."),
+(4, "axis"): ("The imaginary line through the Earth, from pole to pole, that it spins around", "The line the Earth spins around."),
+(4, "gravity"): ("A force of attraction between all objects with mass; bigger masses pull more strongly", "The pull between objects with mass."),
+(6, "nucleus"): ("The centre of an atom, containing protons and neutrons", "The centre of the atom."),
+(11, "reliable"): ("A reliable source gives evidence, is up to date and agrees with other trusted sources", "You can trust it, because it has evidence."),
+(9, "impact"): ("A collision in which one object hits another, exerting a force on it", "One thing hitting another."),
+(12, "community"): ("The people who live in an area and share its services", "The people living in a place."),
+(12, "adaptation"): ("Changes people make to cope with the effects of climate change, such as flood defences", "Changing how we live to cope with climate change."),
+(None, "variable"): ("Anything in an experiment that can change: you change one, measure one and keep the others the same", "Anything in a test that can change."),
+(None, "variables"): ("The things in an experiment that can change: you change one, measure one and keep the others the same", "Things in a test that can change."),
+(None, "gravity"): ("A force of attraction between all objects with mass; it pulls objects towards the centre of the Earth", "The pull between objects with mass."),
+(None, "dominant"): ("A form of a gene that shows its effect even when only one copy is present", "It shows even with only one copy."),
+(None, "efficiency"): ("The share of the energy put in that is usefully transferred: useful energy out ÷ total energy in", "How much of the energy is useful."),
+(None, "glucose"): ("A sugar made by plants in photosynthesis and used by living things in respiration to release energy", "A sugar cells use for energy."),
+}
