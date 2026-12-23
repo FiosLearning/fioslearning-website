@@ -1,1 +1,295 @@
-{"sets":[]}
+{
+ "sets": [
+  {
+   "id": "climate-action-lab",
+   "title": "Climate Action Lab",
+   "kind": "module",
+   "icon": "🌍",
+   "blurb": "Teams form climate companies, audit their own school's energy, water and waste, and run lab tests to find fixes that work. In Week 8 they pitch their plan to management.",
+   "shared": [
+    {
+     "file": "teacher-guide.pdf",
+     "title": "Module guide",
+     "note": "How to run the eight weeks, points, assessment and sources",
+     "teacher": true
+    },
+    {
+     "file": "equipment-lists.pdf",
+     "title": "Equipment lists",
+     "note": "Shopping list, then every lesson",
+     "teacher": true
+    },
+    {
+     "file": "printing-checklist.pdf",
+     "title": "Printing checklist",
+     "note": "What to print for a class of 24",
+     "teacher": true
+    },
+    {
+     "file": "letters.pdf",
+     "title": "Letters",
+     "note": "Invite the judges, ask the caretaker and tell parents",
+     "teacher": true
+    },
+    {
+     "file": "rubric.pdf",
+     "title": "Pitch rubric",
+     "note": "Five criteria, 20 marks",
+     "teacher": true
+    },
+    {
+     "file": "portfolio.pdf",
+     "title": "Evidence File",
+     "note": "Student booklet: one page a week, for the TY portfolio",
+     "teacher": false
+    },
+    {
+     "file": "role-cards.pdf",
+     "title": "Role cards",
+     "note": "One set per team, swapped every week",
+     "teacher": false
+    },
+    {
+     "file": "support-sheets.pdf",
+     "title": "Support sheets",
+     "note": "One page a lesson for students who want more structure",
+     "teacher": false
+    },
+    {
+     "file": "league-table.pdf",
+     "title": "League table",
+     "note": "A3 wall chart for planet points",
+     "teacher": false
+    },
+    {
+     "file": "action-tracker.pdf",
+     "title": "Action Fortnight tracker",
+     "note": "A3 chart for the trial after the pitch",
+     "teacher": false
+    },
+    {
+     "file": "certificate.pdf",
+     "title": "Certificate",
+     "note": "One for every student",
+     "teacher": false
+    }
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "folder": "L01",
+     "title": "The Carbon Line-Up",
+     "topic": "Environment",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 10,
+     "laptops": false,
+     "big": "Which everyday things really cost the planet the most?",
+     "blurb": "Teams launch their own climate companies, then race to put 12 everyday things in order of carbon footprint. Almost everyone gets it wrong.",
+     "extras": [
+      {
+       "file": "carbon-cards.pdf",
+       "title": "Carbon cards",
+       "note": "One set of 12 per team",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 team poster",
+       "note": "Optional, one per team",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "folder": "L02",
+     "title": "Planet in a Cup",
+     "topic": "Earth and space",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 20,
+     "laptops": false,
+     "big": "What is extra carbon dioxide doing to our ice, our seas and our land?",
+     "blurb": "Three fast lab stations: melting ice, a fizzy ocean and a black-versus-white heat race. Teams collect the evidence behind their pitch.",
+     "extras": [
+      {
+       "file": "station-cards.pdf",
+       "title": "Station cards",
+       "note": "Two sets for the class",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 team poster",
+       "note": "Optional, one per team",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "folder": "L03",
+     "title": "Energy Detectives",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 20,
+     "laptops": false,
+     "big": "Where is our school wasting energy, and what is it costing?",
+     "blurb": "Armed with tissue draught detectors and thermometers, teams raid six zones of the school to hunt down wasted energy and put a price on it.",
+     "extras": [
+      {
+       "file": "zone-cards.pdf",
+       "title": "Zone cards",
+       "note": "One zone per team",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 team poster",
+       "note": "Optional, one per team",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "folder": "L04",
+     "title": "Keep It Hot",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 20,
+     "laptops": false,
+     "big": "Which insulation keeps a school warm for the least money?",
+     "blurb": "Each team gets a beaker of warm water, a €100 budget and a shop full of materials. The team that loses the least heat wins.",
+     "extras": [
+      {
+       "file": "shop-price-list.pdf",
+       "title": "Shop price list",
+       "note": "One per team",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 team poster",
+       "note": "Optional, one per team",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "folder": "L05",
+     "title": "Drip, Drip, Drip",
+     "topic": "Environment",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 15,
+     "laptops": false,
+     "big": "How much water does one dripping tap waste in a year?",
+     "blurb": "Pour the perfect litre, build a dripping tap from a paper cup, then race around the school to find out where the water goes.",
+     "extras": [
+      {
+       "file": "water-audit.pdf",
+       "title": "Water audit sheet",
+       "note": "One per team",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 team poster",
+       "note": "Optional, one per team",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "folder": "L06",
+     "title": "Bin Detectives",
+     "topic": "Environment",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 25,
+     "laptops": false,
+     "big": "What is hiding in our school's bins, and what should never have been there?",
+     "blurb": "A bin-sorting relay with some nasty surprises, followed by a real audit of a school bin. Gloves on.",
+     "extras": [
+      {
+       "file": "bin-cards.pdf",
+       "title": "Bin cards and signs",
+       "note": "One set of cards per team, one set of signs for the class",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 team poster",
+       "note": "Optional, one per team",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "folder": "L07",
+     "title": "Spend It Wisely",
+     "topic": "Environment",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 10,
+     "laptops": true,
+     "big": "You have €5,000 to cut your school's carbon. What do you buy?",
+     "blurb": "Twelve solutions, one budget and no way to afford them all. Teams compete to cut the most carbon, then build their pitch.",
+     "extras": [
+      {
+       "file": "solution-cards.pdf",
+       "title": "Solution cards",
+       "note": "One set of 12 per team",
+       "teacher": false
+      },
+      {
+       "file": "pitch-template.pptx",
+       "title": "Pitch template",
+       "note": "Editable PowerPoint, one copy per team, not printed",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 team poster",
+       "note": "Optional, one per team",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "folder": "L08",
+     "title": "Pitch Day",
+     "topic": "Science skills",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 15,
+     "laptops": true,
+     "big": "Can you persuade management to say yes?",
+     "blurb": "Six companies, four minutes each, a panel of real judges and one winning plan that the school agrees to try.",
+     "extras": [
+      {
+       "file": "judge-sheets.pdf",
+       "title": "Judge's sheets and peer feedback",
+       "note": "Score sheet per judge, feedback page per student",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 team poster",
+       "note": "Optional, one per team",
+       "teacher": false
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

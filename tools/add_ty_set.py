@@ -39,6 +39,10 @@ def main(src):
     else: I["sets"].append(row)
     I["sets"].sort(key=lambda s: KINDS.index(s["kind"]))
     json.dump(I, open(ip, "w"), ensure_ascii=False, indent=1)
+    # the homepage's TY file total
+    n = sum(1 for d, _, fs in os.walk(os.path.join(ROOT, "ty")) if "_build" not in d for f in fs if f.endswith((".pdf", ".pptx")))
+    hp = os.path.join(ROOT, "index.html"); h = open(hp).read()
+    open(hp, "w").write(re.sub(r"const TY=\{files:\d+\}", "const TY={files:%d}" % n, h))
     print("%s: %d lessons, %d files" % (D["title"], len(D["lessons"]), len(files)))
 
 main(sys.argv[1])
