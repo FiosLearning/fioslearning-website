@@ -1,0 +1,1375 @@
+{
+ "id": "climate-action-lab",
+ "title": "Climate Action Lab",
+ "kind": "module",
+ "icon": "🌍",
+ "blurb": "Teams form climate companies, audit their own school's energy, water and waste, and run lab tests to find fixes that work. In Week 8 they pitch their plan to management.",
+ "big_idea": "The biggest savings are often the cheapest ones, if you measure first.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Module guide",
+   "note": "How to run the eight weeks, points, assessment and sources",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Shopping list, then every lesson",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print for a class of 24",
+   "teacher": true
+  },
+  {
+   "file": "letters.pdf",
+   "title": "Letters",
+   "note": "Invite the judges, ask the caretaker and tell parents",
+   "teacher": true
+  },
+  {
+   "file": "rubric.pdf",
+   "title": "Pitch rubric",
+   "note": "Five criteria, 20 marks",
+   "teacher": true
+  },
+  {
+   "file": "portfolio.pdf",
+   "title": "Evidence File",
+   "note": "Student booklet: one page a week, for the TY portfolio",
+   "teacher": false
+  },
+  {
+   "file": "role-cards.pdf",
+   "title": "Role cards",
+   "note": "One set per team, swapped every week",
+   "teacher": false
+  },
+  {
+   "file": "support-sheets.pdf",
+   "title": "Support sheets",
+   "note": "One page a lesson for students who want more structure",
+   "teacher": false
+  },
+  {
+   "file": "league-table.pdf",
+   "title": "League table",
+   "note": "A3 wall chart for planet points",
+   "teacher": false
+  },
+  {
+   "file": "action-tracker.pdf",
+   "title": "Action Fortnight tracker",
+   "note": "A3 chart for the trial after the pitch",
+   "teacher": false
+  },
+  {
+   "file": "certificate.pdf",
+   "title": "Certificate",
+   "note": "One for every student",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "folder": "L01",
+   "title": "The Carbon Line-Up",
+   "topic": "Environment",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "Which everyday things really cost the planet the most?",
+   "blurb": "Teams launch their own climate companies, then race to put 12 everyday things in order of carbon footprint. Almost everyone gets it wrong.",
+   "learn": [
+    "Say what a carbon footprint is.",
+    "Compare the carbon footprints of 12 everyday things.",
+    "Name the biggest sources of greenhouse gases in Ireland."
+   ],
+   "hook": [
+    "Phone or flight?",
+    "Hold up a phone charger. Ask: \"How many full phone charges make the same carbon as one return flight to Málaga?\"",
+    "Take guesses and write the highest and lowest on the board. Do not give the answer yet.",
+    "Say: \"By the end of class somebody is going to be very embarrassed.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Phone or flight? Collect wild guesses. Do not give the answer."
+    ],
+    [
+     "5–15",
+     "Launch your company",
+     "Explain the job: over 8 weeks each team is a climate company hired to audit the school, then pitch to management. Form teams of four. Teams pick a name and a logo and take role cards."
+    ],
+    [
+     "15–30",
+     "The Line-Up",
+     "Each team gets 12 carbon cards and puts them in order, smallest footprint to biggest. No laptops. After 10 minutes, each team may send one spy to another table for 30 seconds."
+    ],
+    [
+     "30–40",
+     "The reveal",
+     "Reveal the order one card at a time, smallest first (slides). Teams score 1 point for each card in exactly the right place and 5 bonus points for the right top three."
+    ],
+    [
+     "40–50",
+     "What's going on?",
+     "Explain carbon footprint and CO₂e. Show the Ireland chart. Teams answer worksheet Part 3."
+    ],
+    [
+     "50–57",
+     "Pitch page",
+     "Students fill in page 1 of the Evidence File: the one fact that would shock the principal."
+    ],
+    [
+     "57–60",
+     "Exit ticket and tidy",
+     "Three quick questions. Count the cards back into their sets."
+    ]
+   ],
+   "equipment": [
+    [
+     "Carbon cards (carbon-cards.pdf)",
+     "6 sets of 12",
+     "Print on card and cut out"
+    ],
+    [
+     "Role cards (shared folder)",
+     "6 sets",
+     "One set per team, kept all module"
+    ],
+    [
+     "Evidence File (shared folder)",
+     "24",
+     "One per student, kept all module"
+    ],
+    [
+     "Phone charger",
+     "1",
+     "For the hook"
+    ],
+    [
+     "Markers and A4 paper",
+     "6 sets",
+     "For company logos"
+    ]
+   ],
+   "before": [
+    "Print and cut out the carbon cards. Shuffle each set.",
+    "Print an Evidence File for each student. They use it every week.",
+    "Email the principal now to book pitch day in Week 8 (there is a letter in the shared folder).",
+    "Put the league table on the wall."
+   ],
+   "safety": [
+    "No practical hazards.",
+    "Some students feel anxious about climate change. Keep the focus on what we can do.",
+    "Some students come from farming, taxi or haulage families. Talk about systems and choices, not blame."
+   ],
+   "explain": "A carbon footprint adds up all the greenhouse gases released by making or doing something. It is measured in kilograms of carbon dioxide equivalent (CO₂e), because other gases such as methane count too. Heating things, moving things and producing meat use far more than small electronics do.",
+   "expect": "Most teams put phone charging and game consoles far too high, and beef, driving and heating water too low. Correct order: phone charge 4 g, boil a kettle 22 g, laptop 50 g, games console 120 g, peas 150 g, electric shower 240 g, tumble dryer 500 g, chicken 900 g, beef 9 kg, Cork to Dublin by car 44 kg, a year of being driven to school 280 kg, return flight to Málaga 580 kg. The flight equals about 145,000 phone charges.",
+   "tips": [
+    "Let teams argue. The arguing is where the learning happens.",
+    "The values are rounded estimates. If a student finds a different figure, that is a great discussion: ask what was counted.",
+    "The beef figure is a world average. Emissions differ a lot from farm to farm, so avoid treating it as a figure for a local farm."
+   ],
+   "extension": "Work out how many phone charges equal one 8-minute electric shower.",
+   "home": "Keep a one-day carbon diary, then pick the one change that would make the biggest difference.",
+   "keywords": [
+    [
+     "Carbon footprint",
+     "All the greenhouse gases released by making or doing something."
+    ],
+    [
+     "Greenhouse gas",
+     "A gas that traps heat in the air, such as carbon dioxide or methane."
+    ],
+    [
+     "CO₂e",
+     "Carbon dioxide equivalent: one unit that covers all greenhouse gases."
+    ],
+    [
+     "Emissions",
+     "Gases released into the air."
+    ],
+    [
+     "Audit",
+     "A careful check that measures what is really happening."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "carbon-cards.pdf",
+     "title": "Carbon cards",
+     "note": "One set of 12 per team",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 team poster",
+     "note": "Optional, one per team",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "folder": "L02",
+   "title": "Planet in a Cup",
+   "topic": "Earth and space",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "What is extra carbon dioxide doing to our ice, our seas and our land?",
+   "blurb": "Three fast lab stations: melting ice, a fizzy ocean and a black-versus-white heat race. Teams collect the evidence behind their pitch.",
+   "learn": [
+    "Find out which kind of melting ice raises sea level.",
+    "Show that carbon dioxide makes water more acidic.",
+    "Compare how dark and light surfaces heat up."
+   ],
+   "hook": [
+    "The rising cup",
+    "Fill a clear cup to the very brim, with ice cubes floating in it and sticking up above the rim. Stand it on a dry paper towel.",
+    "Ask: \"When this ice melts, will the cup overflow?\" Take a vote with hands up.",
+    "Leave it on your desk all class. Check it at the end."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The rising cup. Vote: will it overflow? Leave it until the end."
+    ],
+    [
+     "5–12",
+     "Set up and safety",
+     "Show the three stations, goggles on. Two teams start at each station."
+    ],
+    [
+     "12–45",
+     "Three stations",
+     "Eleven minutes at each: about 9 to work and 2 to tidy and move. Call the time out loud. Station cards give the steps."
+    ],
+    [
+     "45–53",
+     "What's going on?",
+     "Go back to the cup: it did not overflow. Explain each station and show the carbon dioxide graph."
+    ],
+    [
+     "53–57",
+     "Pitch page",
+     "Evidence File page 2: which station gives the strongest evidence for our pitch?"
+    ],
+    [
+     "57–60",
+     "Exit ticket and pack down",
+     "Three quick questions. Pour liquids down the sink with plenty of water. Wash hands."
+    ]
+   ],
+   "equipment": [
+    [
+     "Station cards (station-cards.pdf)",
+     "2 sets",
+     "Two teams at each station, so two kits per station"
+    ],
+    [
+     "Clear plastic cups or 250 ml beakers",
+     "12",
+     "Plus spares for rinsing"
+    ],
+    [
+     "Ice cubes",
+     "About 60",
+     "Make them the day before; keep in a cool box"
+    ],
+    [
+     "Warm tap water, about 40 °C",
+     "4 litres",
+     "So the ice melts quickly"
+    ],
+    [
+     "Sparkling water, unflavoured",
+     "2 × 500 ml bottles",
+     "Open just before class"
+    ],
+    [
+     "Universal indicator, or red cabbage water",
+     "1 dropper bottle per kit (2)",
+     "See Before class"
+    ],
+    [
+     "White vinegar",
+     "200 ml",
+     ""
+    ],
+    [
+     "Chalk (blackboard chalk made of calcium carbonate) or clean eggshell",
+     "8 small pieces",
+     "Some chalk is gypsum and will not fizz: test it first"
+    ],
+    [
+     "Black paper and white paper",
+     "4 sheets each",
+     ""
+    ],
+    [
+     "Thermometers",
+     "4",
+     "Two per kit"
+    ],
+    [
+     "Lamps with a halogen or other warm bulb",
+     "2",
+     "LED lamps give too little heat. A sunny windowsill also works"
+    ],
+    [
+     "Markers, droppers, paper towels, stopwatches",
+     "1 set per team",
+     ""
+    ],
+    [
+     "Safety goggles",
+     "24",
+     ""
+    ]
+   ],
+   "before": [
+    "Freeze the ice the day before.",
+    "If you have no indicator: chop a quarter of a red cabbage, cover it with hot water for 10 minutes and strain. Let it cool.",
+    "Test the chalk in vinegar. If it does not fizz, use eggshell.",
+    "Turn the lamps on 5 minutes before class to check they give heat.",
+    "Set up two kits for each station."
+   ],
+   "safety": [
+    "Wear goggles at the Fizzy Sea station. Vinegar and indicator sting eyes.",
+    "The lamps get hot. Do not touch the bulb, and keep water and paper away from it.",
+    "Nobody drinks or eats anything in the lab, including the sparkling water and the ice.",
+    "Wipe up spills and melted ice straight away.",
+    "Check for egg allergies if you use eggshell."
+   ],
+   "explain": "Floating ice already pushes aside its own weight of water, so when it melts the level stays the same. Ice on land adds new water to the sea. Some of our carbon dioxide dissolves in the ocean and makes it more acidic, which is bad news for shellfish and coral. White ice reflects sunlight, but the dark sea and land uncovered when it melts absorb it, so melting leads to more warming.",
+   "expect": "Rising Seas: cup A stays level; cup B rises as soon as the ice goes in, by about 1 to 3 cm, and does not fall back when the ice melts. Fizzy Sea: sparkling water turns indicator orange or yellow (red cabbage water goes from blue-purple towards pink); chalk fizzes in vinegar. Black and White: black usually ends a few degrees hotter after 8 minutes. The hook cup does not overflow.",
+   "tips": [
+    "The lamp station needs its full 8 minutes, so start the lamps first at every changeover and let the thermometers cool between groups.",
+    "Water from condensation can wet the paper towel under the hook cup. Point this out before someone claims a win.",
+    "The vinegar station is much stronger than any sea. The real ocean has gone from about pH 8.2 to 8.1 since the 1800s. It is still slightly alkaline, just less so."
+   ],
+   "extension": "Sea level also rises because warm water takes up more space. Design a test for that using a bottle, a straw and warm water.",
+   "home": "Repeat the floating ice test in a kitchen glass and explain it to someone at home.",
+   "keywords": [
+    [
+     "Sea-level rise",
+     "The sea getting higher, from melting land ice and from water expanding as it warms."
+    ],
+    [
+     "Ocean acidification",
+     "Sea water becoming more acidic as it absorbs carbon dioxide."
+    ],
+    [
+     "Albedo",
+     "How well a surface reflects sunlight. White ice has a high albedo."
+    ],
+    [
+     "Feedback loop",
+     "When a change causes more of the same change."
+    ],
+    [
+     "pH",
+     "A scale of how acidic or alkaline something is. 7 is neutral."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "station-cards.pdf",
+     "title": "Station cards",
+     "note": "Two sets for the class",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 team poster",
+     "note": "Optional, one per team",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "folder": "L03",
+   "title": "Energy Detectives",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": false,
+   "big": "Where is our school wasting energy, and what is it costing?",
+   "blurb": "Armed with tissue draught detectors and thermometers, teams raid six zones of the school to hunt down wasted energy and put a price on it.",
+   "learn": [
+    "Work out energy use in kilowatt-hours.",
+    "Find where the school wastes heat and electricity.",
+    "Turn wasted energy into euro and carbon dioxide."
+   ],
+   "hook": [
+    "The price of a light",
+    "Point at the classroom lights. Ask: \"If we leave these on for 2 hours every school day with nobody here, what does it cost in a year?\"",
+    "Take bids like an auction: \"Do I hear €5? €50? €500?\"",
+    "Say: \"You are about to work it out, and then go hunting for worse.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The price of a light. Run it as an auction and write down the bids."
+    ],
+    [
+     "5–15",
+     "Learn the formula",
+     "Energy = power × time. Do the lights example together (slides). Most of a school's energy is heat, so hunt for draughts too."
+    ],
+    [
+     "15–18",
+     "Kit up",
+     "Give out zone cards, make draught detectors and agree the rules for moving around the school."
+    ],
+    [
+     "18–38",
+     "The raid",
+     "Each team audits one zone with its zone card. Everyone is back at 38 minutes, or loses 5 points."
+    ],
+    [
+     "38–50",
+     "Crunch it",
+     "Teams work out the yearly cost of their worst electrical waste, and report their worst heat waste."
+    ],
+    [
+     "50–57",
+     "Worst offender",
+     "Each team has 45 seconds to present its worst find. The class votes. Winner gets 10 points."
+    ],
+    [
+     "57–60",
+     "Pitch page and exit ticket",
+     "Evidence File page 3, then three quick questions."
+    ]
+   ],
+   "equipment": [
+    [
+     "Zone cards (zone-cards.pdf)",
+     "6",
+     "One zone per team"
+    ],
+    [
+     "Tissue paper and pencils",
+     "6",
+     "Tape a strip to a pencil to make a draught detector"
+    ],
+    [
+     "Thermometers",
+     "6",
+     ""
+    ],
+    [
+     "Clipboards",
+     "6",
+     ""
+    ],
+    [
+     "Calculators",
+     "12",
+     ""
+    ],
+    [
+     "Stopwatch or watch",
+     "6",
+     "So teams get back on time"
+    ],
+    [
+     "Plug-in energy monitor",
+     "1 or 2",
+     "Optional, about €15"
+    ],
+    [
+     "The school's electricity bill",
+     "1",
+     "Optional. It makes everything more real"
+    ]
+   ],
+   "before": [
+    "Ask the principal and caretaker for permission. Tell teachers in the six zones that a team will visit quietly.",
+    "Pick six zones. The cards suggest: classrooms, science lab or home economics room, computer room, hall or gym, corridors and toilets, canteen and staff area.",
+    "Ask the caretaker for the thermostat setting and the school's unit price for electricity.",
+    "Check your school's rules on students moving around during class."
+   ],
+   "safety": [
+    "Look, do not touch. Never open sockets, fuse boards or boiler rooms.",
+    "Only a member of staff plugs in the energy monitor.",
+    "Walk, stay with your team, and do not climb on anything.",
+    "Do not switch off equipment without asking. It might be a freezer or a server."
+   ],
+   "explain": "Energy used is power multiplied by time. One kilowatt used for one hour is one kilowatt-hour, which is one unit on the bill. Heating takes almost 70% of a typical Irish school's energy, so open windows over hot radiators, draughts and overheated rooms usually cost more than lights do.",
+   "expect": "Typical finds: lights on in empty rooms, screens and projectors on standby, windows open above hot radiators, doors propped open, blocked radiators and rooms over 20 °C. The lights example: 12 fittings × 60 W = 0.72 kW; 2 hours × 165 days = 330 hours; 238 kWh, about €83 and 48 kg of CO₂ a year for one room. The recommended classroom setting is 18 °C.",
+   "tips": [
+    "If students cannot leave the room, have every team audit your room and then use the practice case on the zone card.",
+    "The label on a plug or the back of a machine shows its maximum power. Real use is often lower, so call it an estimate.",
+    "The class figures (€0.35 and 0.2 kg per kWh) are rounded from 2025 and 2026 Irish data. Swap in the school's own price if you have it."
+   ],
+   "extension": "A 2 kW heater is left on overnight for 14 hours. What does it cost, and how much CO₂ is that?",
+   "home": "Do a five-minute draught and standby hunt at home, and work out one yearly cost.",
+   "keywords": [
+    [
+     "Power",
+     "How fast something uses energy, in watts (W) or kilowatts (kW)."
+    ],
+    [
+     "Kilowatt-hour (kWh)",
+     "The energy used by 1 kW running for 1 hour. One unit on the bill."
+    ],
+    [
+     "Standby",
+     "When a machine looks off but still uses electricity."
+    ],
+    [
+     "Draught",
+     "Cold air leaking in through gaps."
+    ],
+    [
+     "Thermostat",
+     "A control that switches heating on and off to keep a set temperature."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "zone-cards.pdf",
+     "title": "Zone cards",
+     "note": "One zone per team",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 team poster",
+     "note": "Optional, one per team",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "folder": "L04",
+   "title": "Keep It Hot",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "Which insulation keeps a school warm for the least money?",
+   "blurb": "Each team gets a beaker of warm water, a €100 budget and a shop full of materials. The team that loses the least heat wins.",
+   "learn": [
+    "Describe how heat escapes from a building.",
+    "Plan and run a fair test of insulation.",
+    "Compare designs by results and by cost."
+   ],
+   "hook": [
+    "The coat and the ice cube",
+    "Hold up two ice cubes in bags. Wrap one in a woolly hat and leave the other bare.",
+    "Ask: \"Which one melts first?\" Many will say the hat warms the ice up.",
+    "Check them at the end of class. The hat slows down heat moving in, just as it slows heat moving out of you."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The coat and the ice cube. Vote, then leave both on the desk."
+    ],
+    [
+     "5–10",
+     "The brief",
+     "The beaker is your school. The water is its heat. Budget: €100. Show the shop price list and the set-up."
+    ],
+    [
+     "10–20",
+     "Design and shop",
+     "Teams plan, buy and build around an empty beaker. No refunds."
+    ],
+    [
+     "20–25",
+     "Fill",
+     "Teacher pours 200 ml of water at about 60 °C into each beaker. Teams take the first reading together."
+    ],
+    [
+     "25–43",
+     "Test",
+     "Read the temperature every 2 minutes for 16 minutes. Plot the graph as you go. Discuss the science between readings."
+    ],
+    [
+     "43–53",
+     "Results",
+     "Fill in the class table. Two prizes: smallest drop, and best value. Explain what worked. Check the ice cubes."
+    ],
+    [
+     "53–60",
+     "Pitch page, exit ticket and pack down",
+     "Evidence File page 4, three quick questions, then cool water down the sink."
+    ]
+   ],
+   "equipment": [
+    [
+     "250 ml beakers",
+     "7",
+     "One per team and one bare control"
+    ],
+    [
+     "Thermometers",
+     "7",
+     ""
+    ],
+    [
+     "Kettle and a large jug",
+     "1",
+     "Teacher only"
+    ],
+    [
+     "Shop: newspaper",
+     "1 large stack",
+     ""
+    ],
+    [
+     "Shop: bubble wrap",
+     "2 m",
+     "Reuse old packaging"
+    ],
+    [
+     "Shop: kitchen foil",
+     "1 roll",
+     ""
+    ],
+    [
+     "Shop: old woolly socks, felt or fleece",
+     "6 pieces",
+     "Ask students to bring old ones"
+    ],
+    [
+     "Shop: cotton wool",
+     "2 packs",
+     ""
+    ],
+    [
+     "Shop: cardboard for lids",
+     "A few boxes",
+     "One hole in each for the thermometer"
+    ],
+    [
+     "Masking tape and scissors",
+     "6 of each",
+     ""
+    ],
+    [
+     "Shop price lists (shop-price-list.pdf)",
+     "6",
+     ""
+    ],
+    [
+     "Stopwatches",
+     "6",
+     ""
+    ],
+    [
+     "Ice cubes, sandwich bags, woolly hat",
+     "2, 2 and 1",
+     "For the hook"
+    ]
+   ],
+   "before": [
+    "Set up the shop on one bench. Cut materials into equal pieces, about A4 size.",
+    "Make a thermometer hole in each cardboard lid.",
+    "Boil the kettle and mix with cold water in the jug to reach about 60 °C.",
+    "Leave one beaker bare as the control."
+   ],
+   "safety": [
+    "Only the teacher pours the warm water. 60 °C can scald.",
+    "Beakers stay still on the bench once filled. Do not carry them.",
+    "Keep materials away from any flame or hot plate.",
+    "Check for wool or latex allergies.",
+    "If a thermometer breaks, stand back and tell the teacher."
+   ],
+   "explain": "Heat moves from hot places to cold ones by conduction, convection and radiation. Bubble wrap, wool and crumpled paper trap air, and still air is a poor conductor. A lid stops warm air rising away and stops the water evaporating, just as attic insulation keeps heat from escaping through the roof.",
+   "expect": "Over 16 minutes the bare beaker usually drops by about 10 to 15 °C, and a well-wrapped beaker with a lid by about 3 to 6 °C. The lid nearly always matters most. Results depend on the room, so run the bare beaker beforehand if you can. In the hook, the bare ice cube melts first.",
+   "tips": [
+    "Fill all the beakers within two minutes, so every team starts at about the same temperature.",
+    "Foil alone does little. It works best with trapped air behind it.",
+    "Let the class discover the lid. Do not mention it before the test."
+   ],
+   "extension": "Work out the cost per degree saved: money spent ÷ (drop in the bare beaker − your drop).",
+   "home": "Test which cup or wrapping keeps warm tap water warm the longest.",
+   "keywords": [
+    [
+     "Insulation",
+     "Material that slows down the movement of heat."
+    ],
+    [
+     "Conduction",
+     "Heat passing through a material."
+    ],
+    [
+     "Convection",
+     "Heat carried by moving liquid or gas, such as warm air rising."
+    ],
+    [
+     "Control",
+     "A test with nothing added, used for comparison."
+    ],
+    [
+     "Fair test",
+     "Changing one thing and keeping everything else the same."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "shop-price-list.pdf",
+     "title": "Shop price list",
+     "note": "One per team",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 team poster",
+     "note": "Optional, one per team",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "folder": "L05",
+   "title": "Drip, Drip, Drip",
+   "topic": "Environment",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 15,
+   "laptops": false,
+   "big": "How much water does one dripping tap waste in a year?",
+   "blurb": "Pour the perfect litre, build a dripping tap from a paper cup, then race around the school to find out where the water goes.",
+   "learn": [
+    "Measure flow and scale it up to a year.",
+    "Audit the school's taps.",
+    "Work out how much rain a roof could collect."
+   ],
+   "hook": [
+    "Two drops",
+    "Hold up a full 1 litre bottle. \"This is all the water on Earth.\"",
+    "Pour 25 ml into a small cup. \"This is all the fresh water.\"",
+    "Use a dropper to put two drops on a student's hand. \"And this is roughly what sits in rivers, lakes and other fresh water on the surface.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Two drops. Let the silence do the work."
+    ],
+    [
+     "5–13",
+     "The perfect litre",
+     "One pourer per team fills an unmarked container and stops at what they think is exactly 1 litre. Measure. Closest wins 5 points. Save the water for plants."
+    ],
+    [
+     "13–28",
+     "The drip lab",
+     "Teams make a dripping tap from a pinhole cup, collect drips for 2 minutes, repeat three times and scale up to a year."
+    ],
+    [
+     "28–45",
+     "The water raid",
+     "Teams time school taps, look for drips and count basins, using the audit sheet. Two teams stay to do the roof calculation, then swap."
+    ],
+    [
+     "45–53",
+     "Crunch and compare",
+     "Share results. Which tap is the worst? How much rain lands on our roof?"
+    ],
+    [
+     "53–60",
+     "Pitch page, exit ticket and pack down",
+     "Evidence File page 5, three quick questions, then mop up."
+    ]
+   ],
+   "equipment": [
+    [
+     "Clear 1 litre bottle of water",
+     "1",
+     "For the hook"
+    ],
+    [
+     "Dropper",
+     "1",
+     "For the hook"
+    ],
+    [
+     "Large unmarked containers or basins",
+     "6",
+     "For the perfect litre"
+    ],
+    [
+     "Paper cups",
+     "12",
+     "Two per team"
+    ],
+    [
+     "Drawing pins",
+     "6",
+     ""
+    ],
+    [
+     "Graduated cylinders, 100 ml",
+     "6",
+     "Or small measuring jugs"
+    ],
+    [
+     "Measuring jugs, 1 or 2 litre",
+     "6",
+     "For the tap test"
+    ],
+    [
+     "Stopwatches",
+     "6",
+     ""
+    ],
+    [
+     "Water audit sheets (water-audit.pdf)",
+     "6",
+     ""
+    ],
+    [
+     "Paper towels and a mop",
+     "1 set",
+     ""
+    ],
+    [
+     "Calculators",
+     "12",
+     ""
+    ]
+   ],
+   "before": [
+    "Ask the caretaker if there are any known drips or leaks, and for the water bill if possible.",
+    "Choose which taps teams may test. Ask staff to check the toilets are free first.",
+    "Find the size of the school roof. Use the measuring tool on an online map, or use 1,000 m².",
+    "Test one pinhole cup. A single small pinhole should drip, not pour."
+   ],
+   "safety": [
+    "Wipe up spills at once. Wet floors are slippery.",
+    "Push the pin away from your fingers, with the cup on the bench.",
+    "Use cold taps only. Some hot taps in school can scald.",
+    "Keep water away from sockets and laptops."
+   ],
+   "explain": "A tiny flow becomes huge when it never stops. Scaling up means multiplying a short measurement by the number of times it fits into a day and then a year. One millimetre of rain on one square metre of roof is exactly one litre, so a big school roof could collect a lot of water for flushing toilets or watering plants.",
+   "expect": "A pinhole cup often gives 10 to 40 ml in 2 minutes. At 20 ml in 2 minutes: 14.4 litres a day and about 5,300 litres a year. That matches Uisce Éireann's figure of 5,000 to 10,000 litres a year for a dripping tap. Taps usually give 4 to 12 litres a minute; push taps and flow savers give less. A 1,000 m² roof with 1,000 mm of rain a year collects 1,000,000 litres.",
+   "tips": [
+    "If a cup pours instead of dripping, start again with a smaller hole.",
+    "The hole drips more slowly as the cup empties, so top it up to the same level each time.",
+    "Be honest about carbon: cold water has a small footprint. Hot water is the big one, because heating it takes so much energy."
+   ],
+   "extension": "Your shower uses 10 litres a minute. How many litres does a family of four save in a year by each cutting 2 minutes a day?",
+   "home": "Time a tap at home and find out how much your household could save.",
+   "keywords": [
+    [
+     "Flow rate",
+     "How much water passes in a certain time, such as litres per minute."
+    ],
+    [
+     "Scale up",
+     "Use a small measurement to work out a big total."
+    ],
+    [
+     "Fresh water",
+     "Water with very little salt in it."
+    ],
+    [
+     "Rainwater harvesting",
+     "Collecting rain from a roof to use later."
+    ],
+    [
+     "Flow saver",
+     "A small part fitted to a tap that cuts the flow. Also called an aerator."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "water-audit.pdf",
+     "title": "Water audit sheet",
+     "note": "One per team",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 team poster",
+     "note": "Optional, one per team",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "folder": "L06",
+   "title": "Bin Detectives",
+   "topic": "Environment",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 25,
+   "laptops": false,
+   "big": "What is hiding in our school's bins, and what should never have been there?",
+   "blurb": "A bin-sorting relay with some nasty surprises, followed by a real audit of a school bin. Gloves on.",
+   "learn": [
+    "Sort waste into the right bin under Irish rules.",
+    "Audit a sample of school waste and draw conclusions.",
+    "Put solutions in order using the waste hierarchy."
+   ],
+   "hook": [
+    "Fifteen cent",
+    "Finish off an empty drinks can with the Re-turn logo by dropping it into the general waste bin with a clang.",
+    "Ask: \"What did I just throw away?\" Someone will say recycling.",
+    "Say: \"Wrong. I threw away 15 cent. Let's see what else this school is throwing away.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Fifteen cent. Take the can back out!"
+    ],
+    [
+     "5–17",
+     "The bin relay",
+     "Four bin signs on desks. Teams send one runner at a time with one item card. Fastest correct team wins."
+    ],
+    [
+     "17–25",
+     "The reveal",
+     "Go through the tricky ones (slides). Score 1 point for each correct card."
+    ],
+    [
+     "25–45",
+     "The bin audit",
+     "Gloves on. Each team sorts one clean-ish school bin bag onto newspaper, weighs each pile and records it."
+    ],
+    [
+     "45–53",
+     "Crunch it",
+     "Work out the percentages. Scale the wrongly binned waste up to a school year."
+    ],
+    [
+     "53–60",
+     "Pitch page, exit ticket and clean up",
+     "Evidence File page 6, three quick questions, then wash hands properly."
+    ]
+   ],
+   "equipment": [
+    [
+     "Bin item cards (bin-cards.pdf)",
+     "6 sets of 24",
+     "Print each set on a different colour if you can"
+    ],
+    [
+     "Bin signs (bin-cards.pdf)",
+     "1 set of 4",
+     ""
+    ],
+    [
+     "Empty drinks can with the Re-turn logo",
+     "1",
+     "For the hook"
+    ],
+    [
+     "Bags of school waste",
+     "6 small bags",
+     "From classrooms or the canteen, not toilets or labs"
+    ],
+    [
+     "Disposable gloves",
+     "24 pairs",
+     "Have non-latex ones"
+    ],
+    [
+     "Tongs",
+     "6 pairs",
+     "Or litter pickers"
+    ],
+    [
+     "Newspaper or a plastic sheet",
+     "6 tables' worth",
+     ""
+    ],
+    [
+     "Weighing scales",
+     "2 or 3",
+     "Kitchen scales or a luggage scale"
+    ],
+    [
+     "Spare bin bags, wipes and hand soap",
+     "1 set",
+     ""
+    ],
+    [
+     "Calculators",
+     "12",
+     ""
+    ]
+   ],
+   "before": [
+    "Ask the caretaker to keep six bags from classrooms or the canteen. Never use bags from toilets, first aid or science labs.",
+    "Look through every bag yourself first. Take out anything sharp, dirty or private.",
+    "If real waste is not possible, make up six mock bags with clean packaging from home.",
+    "Check what your own school's bin company accepts."
+   ],
+   "safety": [
+    "Gloves on for the whole audit, and use tongs.",
+    "Stop and call the teacher if you see glass, a blade, a needle or medicine. Do not touch it.",
+    "Do not read out or keep anything with a name on it.",
+    "Tie back hair, cover any cuts, and wash hands with soap at the end.",
+    "Ask about latex allergies before giving out gloves."
+   ],
+   "explain": "Putting things in the right bin matters because wet food or a dirty container can spoil a whole load of recycling. But recycling is only the third-best choice. The waste hierarchy says prevent waste first, then reuse, then recycle or compost.",
+   "expect": "Classroom bags are usually full of paper, bottles, wrappers and food that belong in other bins. It is common to find that about half of a general waste bag, or more, was in the wrong place. The items that catch most people out: crisp packets go in recycling if clean and dry; used tissues and tea bags go in the brown bin; paper coffee cups go in general waste; vapes and batteries never go in any bin.",
+   "tips": [
+    "These rules follow MyWaste.ie, checked in December 2026. Some school collectors differ, so their label wins.",
+    "Run the relay in the hall or corridor if the room is tight.",
+    "Keep the tone kind. Audit the bin, not the person who used it."
+   ],
+   "extension": "Design a bin sign that somebody could understand in two seconds without reading a word.",
+   "home": "Audit your bin at home for one day and find the three most common mistakes.",
+   "keywords": [
+    [
+     "Waste hierarchy",
+     "The order of best choices: prevent, reuse, recycle, recover, dispose."
+    ],
+    [
+     "Contamination",
+     "When dirty or wrong items spoil a load of recycling."
+    ],
+    [
+     "Compost",
+     "Food and plant waste broken down into something that feeds soil."
+    ],
+    [
+     "Deposit return",
+     "You pay a small deposit on a drink and get it back when you return the container."
+    ],
+    [
+     "Circular economy",
+     "Keeping materials in use for as long as possible."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "bin-cards.pdf",
+     "title": "Bin cards and signs",
+     "note": "One set of cards per team, one set of signs for the class",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 team poster",
+     "note": "Optional, one per team",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "folder": "L07",
+   "title": "Spend It Wisely",
+   "topic": "Environment",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": true,
+   "big": "You have €5,000 to cut your school's carbon. What do you buy?",
+   "blurb": "Twelve solutions, one budget and no way to afford them all. Teams compete to cut the most carbon, then build their pitch.",
+   "learn": [
+    "Work out payback time.",
+    "Choose the best mix of solutions for a fixed budget.",
+    "Turn evidence into a short, clear pitch."
+   ],
+   "hook": [
+    "The €5,000 cheque",
+    "Hold up a big paper cheque made out to the class for €5,000.",
+    "Ask: \"What's the first thing you'd buy to cut our school's carbon?\" Most will shout \"solar panels\".",
+    "Say: \"Those cost €9,000. Now what?\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The €5,000 cheque."
+    ],
+    [
+     "5–10",
+     "Payback",
+     "Show the payback idea with one example (slides)."
+    ],
+    [
+     "10–27",
+     "The budget game",
+     "Teams study 12 solution cards for Ballyglas Community School, an invented school, and choose a set for €5,000 or less. They record cost, saving and CO₂."
+    ],
+    [
+     "27–35",
+     "Showdown",
+     "Teams post their totals. Two prizes: most carbon cut, and most money saved. Different sets win each prize."
+    ],
+    [
+     "35–55",
+     "Build the pitch",
+     "On laptops, teams open the pitch template and fill in five slides for our real school, using their Evidence Files."
+    ],
+    [
+     "55–60",
+     "Exit ticket and jobs",
+     "Agree who says what in Week 8. Three quick questions."
+    ]
+   ],
+   "equipment": [
+    [
+     "Solution cards (solution-cards.pdf)",
+     "6 sets of 12",
+     "Print on card and cut out"
+    ],
+    [
+     "Laptops",
+     "6 to 12",
+     "One or two per team"
+    ],
+    [
+     "Pitch template (pitch-template.pptx)",
+     "1 copy per team",
+     "Share it before class"
+    ],
+    [
+     "Evidence Files",
+     "24",
+     "Students' own"
+    ],
+    [
+     "Calculators",
+     "12",
+     ""
+    ],
+    [
+     "Paper cheque for €5,000",
+     "1",
+     "Draw it on A3 paper"
+    ]
+   ],
+   "before": [
+    "Cut out the solution cards.",
+    "Book the laptops and share the pitch template with each team.",
+    "Confirm the judges for Week 8. Send them the judge's sheet.",
+    "If you have a spare class before Week 8, use it for finishing and rehearsing."
+   ],
+   "safety": [
+    "No practical hazards.",
+    "Keep laptop leads off the floor so nobody trips."
+   ],
+   "explain": "Payback time is the cost divided by the money saved each year. A cheap change in habits can pay for itself in weeks, while a big project may take years. The best plan for money is not always the best plan for carbon, so a team has to decide what matters most and say why.",
+   "expect": "Best set for carbon: Switch-off Squad, Heating down 1 °C, Draught-proofing, Timer plugs, Bike shelter, Fix the taps and Brown bin project. It costs €4,950 and cuts 7,788 kg of CO₂ a year. Best set for money: Switch-off Squad, Heating down 1 °C, LED lights, Draught-proofing, Timer plugs, Motion sensors, Fix the taps and Brown bin project. It costs €4,750 and saves €6,235 a year.",
+   "tips": [
+    "Almost every team should spot that turning the heating down is free. If not, ask what costs nothing.",
+    "Some savings overlap in real life: LED lights save less if the lights are already off. The game ignores this, so praise anyone who notices.",
+    "The school and its numbers are invented, but they are sized like a real one. Do not use them in the real pitch."
+   ],
+   "extension": "Ballyglas emits about 37,200 kg of CO₂ a year from energy. What percentage did your plan cut?",
+   "home": "Play the budget game with a smaller set of cards and a €1,000 budget.",
+   "keywords": [
+    [
+     "Payback time",
+     "How long it takes for savings to cover the cost."
+    ],
+    [
+     "Budget",
+     "The most money you can spend."
+    ],
+    [
+     "Trade-off",
+     "Giving up one good thing to get another."
+    ],
+    [
+     "Return on investment",
+     "What you get back compared with what you spent."
+    ],
+    [
+     "Pitch",
+     "A short talk that asks someone to say yes."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "solution-cards.pdf",
+     "title": "Solution cards",
+     "note": "One set of 12 per team",
+     "teacher": false
+    },
+    {
+     "file": "pitch-template.pptx",
+     "title": "Pitch template",
+     "note": "Editable PowerPoint, one copy per team, not printed",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 team poster",
+     "note": "Optional, one per team",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "folder": "L08",
+   "title": "Pitch Day",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": true,
+   "big": "Can you persuade management to say yes?",
+   "blurb": "Six companies, four minutes each, a panel of real judges and one winning plan that the school agrees to try.",
+   "learn": [
+    "Present evidence clearly to a real audience.",
+    "Answer questions under pressure.",
+    "Plan a two-week trial and decide how to measure it."
+   ],
+   "hook": [
+    "Ten seconds",
+    "Before anyone sits down, every team stands up.",
+    "Each team gets exactly ten seconds to say its best number. No introductions.",
+    "The judges point at the one they most want to hear more about. That team chooses the running order."
+   ],
+   "plan": [
+    [
+     "0–3",
+     "Hook",
+     "Ten seconds. The judges choose the most tempting number."
+    ],
+    [
+     "3–11",
+     "Final check",
+     "Teams rehearse once, test their slides and read the judge's sheet."
+    ],
+    [
+     "11–47",
+     "The pitches",
+     "Six pitches: 4 minutes each, plus 2 minutes for one or two questions and scoring. Listening teams fill in peer feedback."
+    ],
+    [
+     "47–53",
+     "The verdict",
+     "Judges announce the winner and, if they can, which idea the school will try. Give out certificates."
+    ],
+    [
+     "53–58",
+     "The action fortnight",
+     "Agree the two-week trial: what, who, when and how it will be measured."
+    ],
+    [
+     "58–60",
+     "Exit ticket",
+     "One line each: what are you proudest of?"
+    ]
+   ],
+   "equipment": [
+    [
+     "Laptop and projector",
+     "1",
+     "Load all the pitches before class"
+    ],
+    [
+     "Judge's sheets (judge-sheets.pdf)",
+     "1 per judge, plus spares",
+     "Two to four judges works well"
+    ],
+    [
+     "Question cards for judges (judge-sheets.pdf)",
+     "1 set",
+     "Optional prompts"
+    ],
+    [
+     "Peer feedback slips (judge-sheets.pdf)",
+     "24",
+     "One page per student"
+    ],
+    [
+     "Certificates (shared folder)",
+     "24",
+     "Print on card"
+    ],
+    [
+     "Action Fortnight tracker (shared folder)",
+     "1 on A3",
+     "For after the pitch"
+    ],
+    [
+     "Timer",
+     "1",
+     "Visible to speakers"
+    ]
+   ],
+   "before": [
+    "Remind the judges of the time and room. The principal, deputy principal, caretaker, a board member or a parent all work well.",
+    "Load every team's slides on one laptop.",
+    "Print and sign the certificates.",
+    "Agree with the principal which kinds of idea could really go ahead."
+   ],
+   "safety": [
+    "No practical hazards.",
+    "Support nervous speakers. They can present sitting down, use cards, or show the slides while a teammate speaks."
+   ],
+   "explain": "Decision makers say yes when they see a clear problem, a realistic fix, believable numbers and one simple request. Measuring before and after the trial shows whether the change really worked.",
+   "expect": "Good pitches use the team's own audit numbers, explain one plan properly and make a single clear request. Weak ones list lots of ideas with no costs. Six pitches at 6 minutes each fill the 36 minutes exactly, so keep strict time.",
+   "tips": [
+    "Use a visible timer and a bell. Four minutes means four minutes.",
+    "With fewer than six teams, allow longer questions.",
+    "If management cannot attend, record the audio, or send the slides and ask for a written reply."
+   ],
+   "extension": "Write a 100-word news story about today for the school website.",
+   "home": "Record or write your part of the pitch, and plan a two-week trial.",
+   "keywords": [
+    [
+     "Evidence",
+     "Facts and measurements that support a claim."
+    ],
+    [
+     "Persuade",
+     "Give someone good reasons to say yes."
+    ],
+    [
+     "Baseline",
+     "The measurement you take before you change anything."
+    ],
+    [
+     "Trial",
+     "A short test to see if an idea works."
+    ],
+    [
+     "Impact",
+     "The difference something makes."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "judge-sheets.pdf",
+     "title": "Judge's sheets and peer feedback",
+     "note": "Score sheet per judge, feedback page per student",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 team poster",
+     "note": "Optional, one per team",
+     "teacher": false
+    }
+   ]
+  }
+ ]
+}

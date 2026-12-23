@@ -1,0 +1,1587 @@
+{
+ "id": "engineering-challenge",
+ "title": "Build It: Engineering Challenge",
+ "kind": "module",
+ "icon": "🏗️",
+ "blurb": "A storm has wrecked the island of Inis Nua, and six student engineering firms compete to rebuild it. They budget, build and break bridges, towers, launchers and wind turbines, then pitch their best design at the Final Inspection.",
+ "big_idea": "Engineers break things on purpose, work out why, and build them better.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Teacher guide",
+   "note": "How to run the module, 6, 7 and 8 week plans, assessment",
+   "teacher": true
+  },
+  {
+   "file": "engineers-logbook.pdf",
+   "title": "Engineer's Logbook",
+   "note": "Student portfolio booklet for all eight lessons",
+   "teacher": false
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Shopping list and a tick-list for each lesson",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print and how many",
+   "teacher": true
+  },
+  {
+   "file": "safety-notes.pdf",
+   "title": "Safety notes",
+   "note": "Hazards and controls for each lesson",
+   "teacher": true
+  },
+  {
+   "file": "role-cards.pdf",
+   "title": "Role cards",
+   "note": "Four jobs for each firm",
+   "teacher": false
+  },
+  {
+   "file": "profit-board.pdf",
+   "title": "Profit Board (A3)",
+   "note": "Wall chart for the running totals",
+   "teacher": false
+  },
+  {
+   "file": "island-poster.pdf",
+   "title": "Island poster (A3)",
+   "note": "Sets the scene in Lesson 1",
+   "teacher": false
+  },
+  {
+   "file": "price-list.pdf",
+   "title": "Store price list",
+   "note": "For the materials store",
+   "teacher": false
+  },
+  {
+   "file": "key-word-cards.pdf",
+   "title": "Key word cards",
+   "note": "Matching and guessing games",
+   "teacher": false
+  },
+  {
+   "file": "career-cards.pdf",
+   "title": "Career cards",
+   "note": "Eight jobs linked to the lessons",
+   "teacher": false
+  },
+  {
+   "file": "rubric.pdf",
+   "title": "Rubric",
+   "note": "For the Final Inspection",
+   "teacher": false
+  },
+  {
+   "file": "certificate.pdf",
+   "title": "Certificate",
+   "note": "Certified Island Engineer",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Break It First",
+   "topic": "Physics",
+   "room": "lab",
+   "prep": 15,
+   "laptops": false,
+   "big": "How do engineers know when something will break?",
+   "blurb": "Firms form, sign their first contract and snap spaghetti on purpose. They use the pattern in their data to predict a breaking point before they test it.",
+   "hook": [
+    "The spaghetti trap",
+    "Give every student one strand of dry spaghetti. Ask them to break it by pulling it straight apart. Almost nobody can do it with their fingertips.",
+    "Now push the two ends together. It bows out and snaps with hardly any force.",
+    "Ask: \"Same strand, same person. Why is it strong one way and weak the other?\" Take answers, but do not explain yet."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The spaghetti trap: pull it, push it, bend it (slides 2 and 3)."
+    ],
+    [
+     "5–12",
+     "Form the firms",
+     "Show the island map and the letter. Form six firms of four. Each firm picks a name, a logo and roles, and signs Contract 1."
+    ],
+    [
+     "12–20",
+     "Teach",
+     "Compression, tension and bending. Where is the beam squashed? Where is it stretched? Show the test rig."
+    ],
+    [
+     "20–43",
+     "Test to breaking point",
+     "Split into pairs. Pair A tests the number of strands. Pair B tests the span. Three repeats each. Both pairs share their data."
+    ],
+    [
+     "43–52",
+     "Predict, then prove it",
+     "Draw the graph and the line. Predict the load for 5 strands and lock it in on the board. Then test it in front of the inspecting firm."
+    ],
+    [
+     "52–60",
+     "Report",
+     "Update the Profit Board. Exit ticket. Mop up and pack away."
+    ]
+   ],
+   "equipment": [
+    [
+     "Dry spaghetti, ordinary thickness",
+     "2 packs (500 g each)",
+     "Same brand for all firms, to keep it fair"
+    ],
+    [
+     "Paper or light plastic cups",
+     "12, plus spares",
+     "Two holes near the rim, with a string loop"
+    ],
+    [
+     "String",
+     "5 m",
+     ""
+    ],
+    [
+     "Water and 250 ml beakers",
+     "12 beakers",
+     "1 ml of water has a mass of 1 g"
+    ],
+    [
+     "10 ml syringes or droppers",
+     "12",
+     "Or a 10 ml graduated cylinder"
+    ],
+    [
+     "Trays or basins",
+     "12",
+     "Under each cup"
+    ],
+    [
+     "Rulers (30 cm)",
+     "12",
+     ""
+    ],
+    [
+     "Masking tape",
+     "3 rolls",
+     ""
+    ],
+    [
+     "Electronic balance",
+     "1 or 2",
+     "To weigh the empty cups"
+    ],
+    [
+     "Safety glasses",
+     "24",
+     "Spaghetti splinters fly"
+    ],
+    [
+     "Paper towels",
+     "1 roll",
+     ""
+    ]
+   ],
+   "safety": [
+    "Wear safety glasses: spaghetti snaps into sharp splinters.",
+    "Wipe up spilled water at once so nobody slips.",
+    "The spaghetti is lab equipment today. Nobody eats it."
+   ],
+   "explain": "When a load pushes down on a beam, the beam bends. The top is squashed (compression) and the bottom is stretched (tension). Spaghetti is brittle, so the stretched side cracks first and the crack runs right through. More strands share the load. A longer span bends more, so it breaks at a smaller load.",
+   "expect": "With ordinary spaghetti (about 1.8 mm thick), one strand over 15 cm usually breaks somewhere around 30 to 70 g, including the cup. These figures are calculated, and brands vary, so trust your own trial. Load goes up roughly in step with the number of strands, and goes down as the span grows. Single tests can differ by 30% or more, which is a good reason to repeat.",
+   "tips": [
+    "Pouring too fast is the main cause of odd results. Tell firms: 5 ml, then count to three.",
+    "Write all six predictions on the board before anyone tests 5 strands. It turns a graph into a contest.",
+    "If time is short, do two repeats instead of three."
+   ],
+   "extension": "Try 2 strands taped together in a tight bundle, and compare with 2 strands lying loose.",
+   "keywords": [
+    [
+     "Load",
+     "The force or weight that a structure has to carry."
+    ],
+    [
+     "Compression",
+     "A squashing force."
+    ],
+    [
+     "Tension",
+     "A stretching force."
+    ],
+    [
+     "Span",
+     "The distance between two supports."
+    ],
+    [
+     "Brittle",
+     "Snaps suddenly instead of bending."
+    ],
+    [
+     "Safety factor",
+     "How many times stronger something is than it needs to be."
+    ]
+   ],
+   "folder": "L01",
+   "minutes": 60,
+   "learn": [
+    "Students will explain compression, tension and bending.",
+    "Students will measure the load that breaks a beam, with repeats.",
+    "Students will use a graph to predict a breaking load."
+   ],
+   "before": [
+    "Make 12 cup hangers: two holes near the rim and a loop of string. Weigh one and write its mass on the board.",
+    "Push desks into pairs with a gap between them, or use two stools per rig.",
+    "Try one strand yourself over a 15 cm gap, so you know roughly what to expect with your brand."
+   ],
+   "home": "Test how many coins a strip of card holds across different gaps.",
+   "extras": [
+    {
+     "file": "contract-card.pdf",
+     "title": "Contract card",
+     "note": "Letter, prices, payments and rules. One for each firm",
+     "teacher": false
+    },
+    {
+     "file": "graph-paper.pdf",
+     "title": "Large graph paper",
+     "note": "For firms that want a bigger graph than the worksheet has",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Steps and safety for the wall",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters, worked example and key words",
+     "teacher": false
+    },
+    {
+     "file": "stretch-sheet.pdf",
+     "title": "Stretch sheet",
+     "note": "Extra challenge and problems",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "The Crossing",
+   "topic": "Technology",
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "How can something as weak as a straw carry something as heavy as a bucket?",
+   "blurb": "Win the bridge contract: buy straws and tape with a real budget, then build a truss bridge across a 40 cm gap that holds half a kilo.",
+   "hook": [
+    "The wobbly square",
+    "Hold up a square made from four card strips joined with paper fasteners. Push one corner. It flops over.",
+    "Do the same with a triangle. It will not move.",
+    "Ask: \"I can use one more strip to save the square. Where should it go?\" Let a student come up and place it."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The wobbly square: where does one extra strip go?"
+    ],
+    [
+     "5–12",
+     "Teach",
+     "Triangles are rigid. How a truss shares a load. Show the straw joint."
+    ],
+    [
+     "12–20",
+     "Design and buy",
+     "Read Contract 2. Draw the side view on the design sheet, count the straws, fill in the order form and buy from the store."
+    ],
+    [
+     "20–47",
+     "Build",
+     "Build two flat side trusses first. Join them with cross-pieces. Check it reaches 44 cm, so it rests on both desks."
+    ],
+    [
+     "47–54",
+     "Proof test",
+     "The inspecting firm hangs the bucket with 500 g for 10 seconds. Pass or fix."
+    ],
+    [
+     "54–60",
+     "Report",
+     "Update accounts and the Profit Board. Exit ticket. Label the bridges and store them flat."
+    ]
+   ],
+   "equipment": [
+    [
+     "Paper straws (about 20 cm long, 6 mm wide)",
+     "180",
+     "Up to 30 for each firm"
+    ],
+    [
+     "Masking tape",
+     "3 rolls",
+     "Sold in 1 m lengths"
+    ],
+    [
+     "String",
+     "6 m",
+     "Sold in 1 m lengths"
+    ],
+    [
+     "Scissors",
+     "12",
+     ""
+    ],
+    [
+     "Rulers (30 cm) and metre sticks",
+     "6 of each",
+     ""
+    ],
+    [
+     "Small bucket or strong bag with a string loop",
+     "2 or 3",
+     "For the proof test"
+    ],
+    [
+     "500 ml bottle of water or 500 g of masses",
+     "2 or 3",
+     "Water itself is 500 g; the bottle adds a little"
+    ],
+    [
+     "Card strips and paper fasteners",
+     "1 square and 1 triangle",
+     "For the hook"
+    ]
+   ],
+   "safety": [
+    "Cut away from your fingers, and pass scissors handle first.",
+    "Keep feet out from under the test load, and keep the bucket close to the floor.",
+    "Hang the load gently. Do not drop it on."
+   ],
+   "explain": "A triangle cannot change shape unless one of its sides changes length. A truss joins triangles together, so a load is carried as straight pushes and pulls along each bar instead of bending them. The top bars are squashed and the bottom bars are stretched. Straws are strong when stretched, but they buckle when squashed, so the top needs the most care.",
+   "expect": "Most firms use 22 to 30 straws and 1 to 2 m of tape, so costs are usually €130 to €195. A tidy bridge should pass the 500 g proof test. Common failures are weak joints and a bridge that twists because it has no diagonals across the top. On the worksheet truss, A is in compression, B is in tension and C is in compression.",
+   "tips": [
+    "Do not let firms buy anything until the drawing is done. The first five minutes decide the bridge.",
+    "Keep the store strict. Paying for a mistake is the best lesson in planning.",
+    "Praise a good repair as loudly as a first-time pass."
+   ],
+   "extension": "Compare a Warren truss with a Pratt truss on paper. Which one uses fewer straws?",
+   "keywords": [
+    [
+     "Truss",
+     "A frame made of triangles that carries a load."
+    ],
+    [
+     "Rigid",
+     "Does not change shape when pushed."
+    ],
+    [
+     "Compression",
+     "A squashing force."
+    ],
+    [
+     "Tension",
+     "A stretching force."
+    ],
+    [
+     "Buckling",
+     "When a thin part bows out sideways because it is squashed."
+    ],
+    [
+     "Budget",
+     "The money you plan to spend."
+    ]
+   ],
+   "folder": "L02",
+   "minutes": 60,
+   "learn": [
+    "Students will explain why triangles make a structure rigid.",
+    "Students will describe which parts of a truss are squashed and which are stretched.",
+    "Students will design and build a truss bridge within a budget."
+   ],
+   "before": [
+    "Make the card square and triangle for the hook.",
+    "Set up a store at the teacher's desk. Ask one student to be the shopkeeper.",
+    "Set up 2 or 3 test gaps of 40 cm between desks, with a folded towel underneath.",
+    "Clear a shelf for the bridges. They are needed next lesson."
+   ],
+   "home": "Compare a square frame and a triangle frame made from straws or paper strips.",
+   "extras": [
+    {
+     "file": "contract-card.pdf",
+     "title": "Contract card",
+     "note": "Letter, prices, payments and rules. One for each firm",
+     "teacher": false
+    },
+    {
+     "file": "design-sheet.pdf",
+     "title": "Bridge design sheet",
+     "note": "Squared paper for the side view and joints",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Steps and safety for the wall",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters, worked example and key words",
+     "teacher": false
+    },
+    {
+     "file": "stretch-sheet.pdf",
+     "title": "Stretch sheet",
+     "note": "Extra challenge and problems",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Breaking Point",
+   "topic": "Physics",
+   "room": "lab",
+   "prep": 15,
+   "laptops": false,
+   "big": "Where will your bridge fail, and can you make it stronger for almost no money?",
+   "blurb": "Strengthen your bridge with a tiny budget, then load it with water until it collapses. The best failure report earns as much respect as the strongest bridge.",
+   "hook": [
+    "The bridge that was already bending",
+    "Tell the story: in 1907 the Quebec Bridge in Canada was half built. Engineers measured steel parts that were already bending, and argued about them for weeks.",
+    "On 29 August an order came to stop work. It came too late. The bridge collapsed that afternoon and 75 workers were killed.",
+    "Ask: \"What warning signs should we look for today, before our bridges go?\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The Quebec Bridge story: what were the warning signs?"
+    ],
+    [
+     "5–12",
+     "Teach",
+     "Four ways to fail: buckling, snapping, joints pulling apart, twisting. How to measure efficiency."
+    ],
+    [
+     "12–25",
+     "Inspect and strengthen",
+     "Press gently on the bridge to find the weak point. Spend up to €60. Weigh the finished bridge. Predict the breaking load."
+    ],
+    [
+     "25–45",
+     "Break it",
+     "Two or three stations. Add water 100 ml at a time until the bridge collapses. Everyone watches for the first sign of failure."
+    ],
+    [
+     "45–53",
+     "Failure report",
+     "Fill in the report while the wreckage is still on the desk. Work out load ÷ mass."
+    ],
+    [
+     "53–60",
+     "Report",
+     "Show the strongest and the most efficient bridge. Update the Profit Board. Exit ticket."
+    ]
+   ],
+   "equipment": [
+    [
+     "The bridges from Lesson 2",
+     "6",
+     ""
+    ],
+    [
+     "Paper straws",
+     "48",
+     "Up to 8 for each firm"
+    ],
+    [
+     "Masking tape",
+     "2 rolls",
+     "Up to 1 m for each firm"
+    ],
+    [
+     "Buckets with handles (5 litres or more)",
+     "2 or 3",
+     "One at each station"
+    ],
+    [
+     "Strong string and a pencil or short stick",
+     "2 or 3 sets",
+     "The stick lies across the bridge and spreads the load"
+    ],
+    [
+     "Measuring jugs (100 ml marks)",
+     "2 or 3",
+     "100 ml of water is 100 g"
+    ],
+    [
+     "Electronic balance",
+     "1",
+     "Weigh each bridge, and each empty bucket"
+    ],
+    [
+     "Folded towels and a mop",
+     "2 or 3 towels",
+     "Under the buckets"
+    ],
+    [
+     "Safety glasses",
+     "24",
+     ""
+    ]
+   ],
+   "safety": [
+    "Keep hands, feet and faces out from under the bridge once loading starts.",
+    "The bucket hangs no more than 5 cm above a folded towel. Stop at 5 kg even if the bridge survives.",
+    "Wear safety glasses, and wipe up water straight away.",
+    "Only two people at a station: one pours and one watches. Everyone else stands back one metre."
+   ],
+   "explain": "A structure fails at its weakest part, however strong the rest is. Squashed parts usually buckle, and stretched parts usually pull apart at the joints. Once one part goes, its load moves to the parts beside it, so the whole bridge collapses quickly. Dividing load by mass tells you how well the material was used.",
+   "expect": "Expect a wide spread. Rough bridges may fail at 1 kg or less, and neat ones may hold 2 to 4 kg. These are estimates, not test data, so do a trial if you can. Joints and top bars fail most often. A straw bridge usually has a mass of 30 to 60 g. Typical load ÷ mass values are 20 to 80.",
+   "tips": [
+    "Test the bridge you expect to be weakest first, and the strongest last.",
+    "Ask the class to go silent while water is being poured. The creak before a collapse gets their attention better than anything.",
+    "Praise the best failure report as much as the strongest bridge."
+   ],
+   "extension": "Sketch the bridge you would build if weight did not matter, and the bridge you would build if cost did not matter.",
+   "keywords": [
+    [
+     "Failure",
+     "When a structure can no longer do its job."
+    ],
+    [
+     "Testing to destruction",
+     "Loading something until it breaks, to find its limit."
+    ],
+    [
+     "Buckling",
+     "Bowing out sideways when squashed."
+    ],
+    [
+     "Joint",
+     "The place where two parts are joined."
+    ],
+    [
+     "Efficiency",
+     "Here: the load held divided by the mass of the bridge."
+    ],
+    [
+     "Inspection",
+     "A careful check for damage or weak points."
+    ]
+   ],
+   "folder": "L03",
+   "minutes": 60,
+   "learn": [
+    "Students will use evidence to decide where a structure is weakest.",
+    "Students will test a structure to destruction safely.",
+    "Students will calculate how efficient a bridge is, and explain how it failed."
+   ],
+   "before": [
+    "Set up 2 or 3 test stations: a 40 cm gap, a towel on the floor and a bucket hanging no more than 5 cm above it.",
+    "Weigh each empty bucket and write its mass on it.",
+    "Put out a water supply, jugs and a mop beside each station."
+   ],
+   "home": "Investigate how a famous structure failed, and write a short failure report.",
+   "extras": [
+    {
+     "file": "contract-card.pdf",
+     "title": "Contract card",
+     "note": "Letter, prices, payments and rules. One for each firm",
+     "teacher": false
+    },
+    {
+     "file": "failure-report.pdf",
+     "title": "Failure report",
+     "note": "One for each firm, filled in beside the wreckage",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Steps and safety for the wall",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters, worked example and key words",
+     "teacher": false
+    },
+    {
+     "file": "stretch-sheet.pdf",
+     "title": "Stretch sheet",
+     "note": "Extra challenge and problems",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Storm Tower",
+   "topic": "Physics",
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "How do you make something tall that refuses to fall over?",
+   "blurb": "Rebuild the island's radio tower. Taller earns more, but so does surviving the tilt test, and heavy foundations cost money. Every firm has to find its own balance.",
+   "hook": [
+    "The can that leans",
+    "Take an empty drinks can and pour in about 100 ml of water. Tip it gently onto its bottom edge. With a little practice it balances at an angle by itself.",
+    "Try again with the can empty, and then full. It falls over.",
+    "Ask: \"What did the water change?\" Do not answer yet."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The leaning can: what did the water change?"
+    ],
+    [
+     "5–13",
+     "Teach",
+     "Centre of mass. A tower topples when its centre of mass passes the edge of its base. Why tilting is a fair stand-in for wind."
+    ],
+    [
+     "13–20",
+     "Design and buy",
+     "Read Contract 4. Choose a height. Decide how many foundation masses are worth the money."
+    ],
+    [
+     "20–42",
+     "Build",
+     "Build on the 20 cm baseboard. Tape the straws and any foundations to the board. Add guy lines. Fix the transmitter on top."
+    ],
+    [
+     "42–52",
+     "Tilt test",
+     "Swap inspectors. Lift the tray slowly and read the angle when the tower topples or breaks."
+    ],
+    [
+     "52–60",
+     "Report",
+     "Plot height against angle for the class. Work out profit. Exit ticket."
+    ]
+   ],
+   "equipment": [
+    [
+     "Paper straws",
+     "120",
+     "Up to 20 for each firm"
+    ],
+    [
+     "Masking tape",
+     "3 rolls",
+     "Up to 2 m for each firm"
+    ],
+    [
+     "String",
+     "12 m",
+     "Up to 2 m for each firm"
+    ],
+    [
+     "Corrugated card baseboards, 20 cm × 20 cm",
+     "6",
+     "Cut from boxes"
+    ],
+    [
+     "100 g masses",
+     "18",
+     "Up to 3 for each firm. Bags of 100 g of sand also work"
+    ],
+    [
+     "Transmitters, 50 g each",
+     "6",
+     "50 g of Blu-Tack or a 50 g mass"
+    ],
+    [
+     "Trays or stiff boards, at least 40 cm long",
+     "6",
+     "For tilting"
+    ],
+    [
+     "Tilt protractors",
+     "6",
+     "Printed with this lesson, on card if possible"
+    ],
+    [
+     "Metre sticks and scissors",
+     "6 and 12",
+     ""
+    ],
+    [
+     "Empty drinks can",
+     "1",
+     "For the hook"
+    ]
+   ],
+   "safety": [
+    "Lift the tray slowly, with one person ready to catch the tower.",
+    "Tape foundation masses to the baseboard so they cannot slide off and land on toes.",
+    "Cut away from your fingers."
+   ],
+   "explain": "Every object has a centre of mass, the point where all its mass seems to act. While this point is above the base, the tower falls back upright. Once it passes the edge of the base, the tower topples. Heavy foundations bring the centre of mass down, and a wide base moves the edge further out. Both let the tower lean further.",
+   "expect": "These figures are calculated for a 65 cm tower of 20 g with a 50 g transmitter on a 20 cm baseboard. No foundations: topples at about 13°. 100 g: about 25°. 200 g: about 35°. 300 g: about 42°. At €80 each and €10 a degree, the first foundation earns about €40 more than it costs, the second about breaks even or gains a little, and the third loses a little. Real towers may break or bend before they topple.",
+   "tips": [
+    "Do not tell firms how many foundations to buy. Let the profit figures start the argument.",
+    "Check the angle at the hinge edge of the tray, not at the tower.",
+    "Tie it back to the can: a little water makes the centre of mass low, and a full can puts it back in the middle."
+   ],
+   "extension": "Find the centre of mass of your tower by balancing it sideways on a ruler. Compare it with your topple angle.",
+   "keywords": [
+    [
+     "Centre of mass",
+     "The point where all the mass of an object seems to act."
+    ],
+    [
+     "Stable",
+     "Falls back upright after a small push."
+    ],
+    [
+     "Topple",
+     "To fall over."
+    ],
+    [
+     "Foundation",
+     "The heavy part at the bottom that holds a structure in place."
+    ],
+    [
+     "Guy line",
+     "A rope or wire that holds a tower upright."
+    ],
+    [
+     "Trade-off",
+     "Giving up some of one thing to get more of another."
+    ]
+   ],
+   "folder": "L04",
+   "minutes": 60,
+   "learn": [
+    "Students will explain how centre of mass and base width affect stability.",
+    "Students will measure the angle at which a tower topples.",
+    "Students will balance height, stability and cost in a design."
+   ],
+   "before": [
+    "Cut six 20 cm × 20 cm baseboards.",
+    "Stick a pencil or strip of card across each tray, 5 cm from one end, as a stop strip.",
+    "Print the tilt protractors on card.",
+    "Practise the leaning can with about 100 ml of water in a 330 ml can."
+   ],
+   "home": "Find the tipping point of a bottle holding different amounts of water.",
+   "extras": [
+    {
+     "file": "contract-card.pdf",
+     "title": "Contract card",
+     "note": "Letter, prices, payments and rules. One for each firm",
+     "teacher": false
+    },
+    {
+     "file": "design-sheet.pdf",
+     "title": "Tower design sheet",
+     "note": "Squared paper with a height guide",
+     "teacher": false
+    },
+    {
+     "file": "tilt-protractor.pdf",
+     "title": "Tilt protractor",
+     "note": "Print on card, one for each firm",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Steps and safety for the wall",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters, worked example and key words",
+     "teacher": false
+    },
+    {
+     "file": "stretch-sheet.pdf",
+     "title": "Stretch sheet",
+     "note": "Extra challenge and problems",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Special Delivery",
+   "topic": "Physics",
+   "room": "classroom",
+   "prep": 15,
+   "laptops": true,
+   "big": "Can you hit a target you have never aimed at before, using only a graph?",
+   "blurb": "Build a counterweight launcher from a ruler and a pencil, chart how far it throws, then get one surprise distance and three shots to land the medicine.",
+   "hook": [
+    "Trust the graph or trust your gut?",
+    "Put a target on the floor. Let one volunteer throw a foil ball underarm at it three times. Everyone counts the hits.",
+    "Move the target. Ask: \"Could a machine hit this first time, if it had never seen this distance before?\"",
+    "Tell them about Warwolf, a giant catapult built for the siege of Stirling Castle in 1304. It threw stones of about 140 kg, and nobody aimed it by gut feeling."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Human throw against machine. Tell the Warwolf story."
+    ],
+    [
+     "5–12",
+     "Teach",
+     "Energy changes: the counterweight falls, the arm swings, the ball flies. What a calibration graph is for."
+    ],
+    [
+     "12–22",
+     "Build",
+     "Set up the launcher across two desks. Do one test launch when the teacher has checked it."
+    ],
+    [
+     "22–40",
+     "Calibrate",
+     "Launch with 100, 200, 300, 400 and 500 g, two shots each. Plot the graph as you go, on paper or a laptop."
+    ],
+    [
+     "40–52",
+     "The surprise order",
+     "The teacher announces the distance. Firms choose a setting from their graph and take three shots."
+    ],
+    [
+     "52–60",
+     "Report",
+     "How good was the graph? Update accounts. Exit ticket."
+    ]
+   ],
+   "equipment": [
+    [
+     "Wooden or plastic rulers, 30 cm",
+     "6",
+     "The launcher arm"
+    ],
+    [
+     "Unsharpened round pencils or dowels",
+     "6",
+     "The axle. Round ones turn more freely"
+    ],
+    [
+     "Strong elastic bands",
+     "12",
+     "To fix the ruler to the pencil"
+    ],
+    [
+     "Masking tape",
+     "2 rolls",
+     ""
+    ],
+    [
+     "100 g masses",
+     "30",
+     "5 for each firm. Bags of 100 g of sand also work"
+    ],
+    [
+     "Small zip bags and string",
+     "6 bags, 3 m of string",
+     "To hold the counterweight"
+    ],
+    [
+     "Plastic bottle caps",
+     "6",
+     "The cup"
+    ],
+    [
+     "Kitchen foil",
+     "1 roll",
+     "One 30 cm × 30 cm piece makes a ball of about 4 g"
+    ],
+    [
+     "Tape measures or metre sticks",
+     "6",
+     ""
+    ],
+    [
+     "Safety glasses",
+     "24",
+     ""
+    ],
+    [
+     "Laptops",
+     "6, optional",
+     "To plot the graph in a spreadsheet"
+    ],
+    [
+     "Hoop or paper target",
+     "1",
+     "For the hook and the final shots"
+    ]
+   ],
+   "safety": [
+    "Wear safety glasses. Only launch foil balls.",
+    "All firms launch in the same direction. Nobody crosses the line until the teacher calls \"clear\".",
+    "Keep faces and hands out of the path of the arm and the counterweight.",
+    "Put a folded towel or box under the counterweight in case the string slips."
+   ],
+   "explain": "Lifting the counterweight stores gravitational potential energy. When you let go, it falls and swings the arm, and the energy becomes kinetic energy. The long end moves much faster than the short end, so the ball leaves quickly. Gravity then curves its path to the floor. A heavier counterweight gives more energy, but it also has to get itself moving, so each extra 100 g adds less range.",
+   "expect": "A calculation that ignores friction in the air and assumes a clean release gives about 90 cm at 100 g, 140 cm at 200 g, 160 cm at 300 g, 170 cm at 400 g and 180 cm at 500 g. Real launchers usually fall short of this, and two shots can differ by 20 cm or more. The useful pattern is a curve that rises and then flattens. Test your own launcher to choose the surprise distance.",
+   "tips": [
+    "Keep the surprise distance in a sealed envelope. Open it with a bit of drama.",
+    "Pick a distance between two of the tested masses, so firms have to read the graph and mix masses.",
+    "If a firm finishes early, let them move the axle to the 6 cm mark and see what changes."
+   ],
+   "extension": "Put a box in the way. Can you clear it and still land near the target?",
+   "keywords": [
+    [
+     "Counterweight",
+     "A heavy mass that falls to move the other end of an arm."
+    ],
+    [
+     "Gravitational potential energy",
+     "Energy stored in something that has been lifted up."
+    ],
+    [
+     "Kinetic energy",
+     "The energy of a moving object."
+    ],
+    [
+     "Projectile",
+     "An object that is thrown or launched and then moves under gravity."
+    ],
+    [
+     "Range",
+     "How far a projectile travels along the ground."
+    ],
+    [
+     "Calibration",
+     "Testing known settings so you can choose the right one later."
+    ]
+   ],
+   "folder": "L05",
+   "minutes": 60,
+   "learn": [
+    "Students will describe the energy changes in a counterweight launcher.",
+    "Students will collect data and draw a calibration graph.",
+    "Students will use the graph to choose a setting for a new distance."
+   ],
+   "before": [
+    "Clear six launch lanes about 3 m long and 1 m wide, all facing the same way. A hall is ideal.",
+    "Build one launcher and test it. Choose a surprise distance it can reach. Something between 100 and 150 cm usually works.",
+    "Bag up 500 g of masses for each firm."
+   ],
+   "home": "Make a calibration graph for a rolling object on a ramp.",
+   "extras": [
+    {
+     "file": "contract-card.pdf",
+     "title": "Contract card",
+     "note": "Letter, prices, payments and rules. One for each firm",
+     "teacher": false
+    },
+    {
+     "file": "graph-paper.pdf",
+     "title": "Large graph paper",
+     "note": "For the calibration graph",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Steps and safety for the wall",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters, worked example and key words",
+     "teacher": false
+    },
+    {
+     "file": "stretch-sheet.pdf",
+     "title": "Stretch sheet",
+     "note": "Extra challenge and problems",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Catch the Wind",
+   "topic": "Physics",
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "Which blades turn moving air into the most lifting power?",
+   "blurb": "Power is out on the island. Build a wind turbine from a cork, a skewer and card, then find the heaviest load it can lift before it stalls.",
+   "hook": [
+    "The turbine that will not turn",
+    "Hold a cork with four flat blades facing straight into a fan. Switch the fan on. Nothing happens, or it barely moves.",
+    "Twist each blade a little, all the same way. Switch on again. It spins.",
+    "Ask: \"The wind is the same and the blades are the same size. What changed?\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The turbine that will not turn: what changed?"
+    ],
+    [
+     "5–12",
+     "Teach",
+     "Energy from moving air to a lifted load. Blade angle, number and shape. How we test: load until it stalls."
+    ],
+    [
+     "12–25",
+     "Build",
+     "Cut blades, fix them to the hub, slide the shaft through the straw and tie on the cup."
+    ],
+    [
+     "25–47",
+     "Test and improve",
+     "Three fan stations, two firms at each, taking turns. Change one variable only. Find the stall load for each version."
+    ],
+    [
+     "47–53",
+     "Final lift",
+     "Each firm lifts its best load through 40 cm against the clock."
+    ],
+    [
+     "53–60",
+     "Report",
+     "Work out power. Link to wind in Ireland. Exit ticket."
+    ]
+   ],
+   "equipment": [
+    [
+     "Corks",
+     "6, plus spares",
+     "With a hole through the middle"
+    ],
+    [
+     "Wooden skewers, 25 to 30 cm",
+     "6",
+     "Points cut off. The shaft"
+    ],
+    [
+     "Cocktail sticks",
+     "1 box",
+     "One for each blade. Tips cut off after fitting"
+    ],
+    [
+     "Thin card (cereal box or manila)",
+     "12 sheets",
+     "For blades"
+    ],
+    [
+     "Wide straws",
+     "6",
+     "The skewer must spin freely inside"
+    ],
+    [
+     "Paper cups and thread or thin string",
+     "6 cups, 6 m",
+     ""
+    ],
+    [
+     "Coins or 10 g masses",
+     "About 40 for each firm",
+     "A 10 cent coin is 4.1 g. A €2 coin is 8.5 g"
+    ],
+    [
+     "Desk fans with guards, or hairdryers on cool",
+     "3",
+     "The same speed for every test"
+    ],
+    [
+     "Stopwatches",
+     "6",
+     "No phones needed"
+    ],
+    [
+     "Protractors, scissors and masking tape",
+     "6, 12 and 3 rolls",
+     ""
+    ],
+    [
+     "Safety glasses",
+     "24",
+     ""
+    ],
+    [
+     "Small DC motors and multimeters",
+     "Optional",
+     "To show electricity being made"
+    ]
+   ],
+   "safety": [
+    "Wear safety glasses near a spinning turbine. Keep fingers, hair, scarves and lanyards away from the blades and the fan.",
+    "Keep the fan guard on. Use hairdryers on the cool setting only.",
+    "Keep water away from the fans and plugs. Tape loose cables down.",
+    "Cut the tips off cocktail sticks and skewers."
+   ],
+   "explain": "Moving air has kinetic energy. When air hits a tilted blade it is turned aside, and it pushes the blade sideways, so the hub spins. In the model, the spinning shaft winds up thread and lifts a load. In a real turbine the shaft turns a generator, which makes electricity. A turbine stalls when the load pulls back on the shaft as hard as the wind can turn it.",
+   "expect": "Loads vary a lot with the fan. Something from 20 g to 200 g is likely, but this is an estimate, so try yours. Blades at about 20° to 30° from facing the wind usually beat blades at 0° (no spin) or near 90° (edge on). Wide blades often lift more at low speed, and extra blades help at first and then add mass and get in each other's way. Power will be tiny: 50 g lifted 0.4 m in 5 s is about 0.04 W.",
+   "tips": [
+    "Friction decides most results. Get every shaft spinning freely before any firm tests blades.",
+    "Give each fan station a queue rule: one firm tests while the other adjusts.",
+    "If you have a small motor, push a hub onto its shaft and show the voltage on a multimeter while the fan blows."
+   ],
+   "extension": "Curve your blades slightly around a pencil. Does a curved blade beat a flat one?",
+   "keywords": [
+    [
+     "Turbine",
+     "A machine with blades that are turned by moving air or water."
+    ],
+    [
+     "Hub",
+     "The centre part that holds the blades."
+    ],
+    [
+     "Renewable",
+     "Will not run out, like wind and sunlight."
+    ],
+    [
+     "Power",
+     "How quickly energy is transferred. Measured in watts (W)."
+    ],
+    [
+     "Stall",
+     "To stop turning because the load is too great."
+    ],
+    [
+     "Generator",
+     "A machine that turns movement into electrical energy."
+    ]
+   ],
+   "folder": "L06",
+   "minutes": 60,
+   "learn": [
+    "Students will describe how a wind turbine transfers energy.",
+    "Students will investigate one blade variable fairly.",
+    "Students will measure how much a turbine can lift, and work out its power."
+   ],
+   "before": [
+    "Make a hole through each cork with a bradawl or a 3 mm drill. Do this yourself, with the cork held in a vice or on a board and not in your hand.",
+    "Cut the points off the skewers.",
+    "Set up 3 fan stations with a taped line, so every turbine sits the same distance from the fan.",
+    "Print the blade templates on card."
+   ],
+   "home": "Make a paper windmill and find the blade fold that spins best.",
+   "extras": [
+    {
+     "file": "contract-card.pdf",
+     "title": "Contract card",
+     "note": "Letter, prices, payments and rules. One for each firm",
+     "teacher": false
+    },
+    {
+     "file": "blade-templates.pdf",
+     "title": "Blade templates",
+     "note": "Print on card, one sheet for each firm",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Steps and safety for the wall",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters, worked example and key words",
+     "teacher": false
+    },
+    {
+     "file": "stretch-sheet.pdf",
+     "title": "Stretch sheet",
+     "note": "Extra challenge and problems",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Mark II",
+   "topic": "Technology",
+   "room": "classroom",
+   "prep": 20,
+   "laptops": true,
+   "big": "Can one smart change make your design measurably better?",
+   "blurb": "A second storm is coming. Each firm picks its best structure, changes one thing based on evidence, and builds a Mark II for the final inspection.",
+   "hook": [
+    "One bend",
+    "Hold up a paper clip beside a straight piece of wire. Ask what a few bends added to the wire, and what they cost.",
+    "Say: \"You have four broken designs and four sets of results. That is the most valuable thing your firm owns.\"",
+    "Ask: \"If you could change only one thing on one of them, what would give you the biggest gain?\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The storm warning, and the value of a failure."
+    ],
+    [
+     "5–14",
+     "Choose with evidence",
+     "Firms open their Engineer's Logbook. They pick one structure and one change, and fill in the Upgrade Plan. The teacher signs it before any building starts."
+    ],
+    [
+     "14–42",
+     "Build Mark II",
+     "Rebuild with the change. Two people build while two start the pitch on paper or a laptop."
+    ],
+    [
+     "42–50",
+     "Safety check",
+     "A light test only. Do not break it. Fix anything loose."
+    ],
+    [
+     "50–57",
+     "Pitch practice",
+     "Two minutes to another firm. They give one star and one wish."
+    ],
+    [
+     "57–60",
+     "Pack away",
+     "Label the Mark II and store it carefully. Exit ticket."
+    ]
+   ],
+   "equipment": [
+    [
+     "Paper straws",
+     "120",
+     "Up to 24 for each firm"
+    ],
+    [
+     "Masking tape",
+     "3 rolls",
+     "Up to 2 m for each firm"
+    ],
+    [
+     "String",
+     "12 m",
+     ""
+    ],
+    [
+     "Baseboards, 100 g masses and transmitters",
+     "As in Lesson 4",
+     "For firms that choose the tower"
+    ],
+    [
+     "Launcher kits",
+     "As in Lesson 5",
+     "For firms that choose the launcher"
+    ],
+    [
+     "Turbine kits and card",
+     "As in Lesson 6",
+     "For firms that choose the turbine"
+    ],
+    [
+     "Scissors and rulers",
+     "12 and 6",
+     ""
+    ],
+    [
+     "Laptops",
+     "6",
+     "To make one or two pitch slides. Paper works too"
+    ],
+    [
+     "Safety glasses",
+     "24",
+     ""
+    ]
+   ],
+   "safety": [
+    "Use the safety rules for the structure you chose. They are on its contract card.",
+    "Safety glasses for launchers and turbines.",
+    "Cut away from your fingers, and keep walkways clear. Four different builds are going on at once."
+   ],
+   "explain": "Engineers rarely get it right first time. They build, test, explain what went wrong and improve. Repeating this is called iteration. Changing one main thing at a time tells you whether your idea really worked. A good improvement starts from evidence, such as the joint that opened or the height of the centre of mass.",
+   "expect": "Most firms choose the bridge or the tower. Good changes include doubling up the top bars or strengthening middle joints (bridge), moving mass to the base or adding low diagonals (tower), freeing the axle (launcher), and changing the blade angle or cutting friction (turbine). Improvements of 10% to 50% are common. Some Mark IIs do worse, and that is still a good result if the firm can explain it.",
+   "tips": [
+    "Refuse to sign vague plans. \"Make it stronger\" is not a change. \"Double the two middle top straws\" is.",
+    "Try to have at least three different structures in the final. It makes a better show.",
+    "Be firm that nobody breaks a Mark II today."
+   ],
+   "extension": "Design a one-page advert for your Mark II.",
+   "keywords": [
+    [
+     "Prototype",
+     "A first version, made to be tested."
+    ],
+    [
+     "Iteration",
+     "Improving a design again and again."
+    ],
+    [
+     "Evidence",
+     "Facts and measurements that support an idea."
+    ],
+    [
+     "Variable",
+     "Something you can change in a test."
+    ],
+    [
+     "Pitch",
+     "A short talk to win support for an idea."
+    ],
+    [
+     "Grant",
+     "Money given for a purpose, which you do not pay back."
+    ]
+   ],
+   "folder": "L07",
+   "minutes": 60,
+   "learn": [
+    "Students will choose an improvement using evidence from earlier tests.",
+    "Students will build a second version that changes one main thing.",
+    "Students will plan a short pitch that uses data."
+   ],
+   "before": [
+    "Put kits from Lessons 2 to 6 in labelled boxes, so firms can start quickly.",
+    "Check that every firm still has its results from the first test.",
+    "Decide where each Mark II will be stored safely until the final."
+   ],
+   "home": "Improve an everyday object with one change, and explain the evidence for it.",
+   "extras": [
+    {
+     "file": "contract-card.pdf",
+     "title": "Contract card",
+     "note": "Letter, prices, payments and rules. One for each firm",
+     "teacher": false
+    },
+    {
+     "file": "upgrade-plan.pdf",
+     "title": "Upgrade Plan",
+     "note": "Must be signed before building starts",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Steps and safety for the wall",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters, worked example and key words",
+     "teacher": false
+    },
+    {
+     "file": "stretch-sheet.pdf",
+     "title": "Stretch sheet",
+     "note": "Extra challenge and problems",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "The Final Inspection",
+   "topic": "Science skills",
+   "room": "lab",
+   "prep": 20,
+   "laptops": true,
+   "big": "Which firm would you trust to build on the island?",
+   "blurb": "Pitch your Mark II, then test it to breaking point in front of the whole island. Students invest their own tokens, the council votes and one firm wins the contract.",
+   "hook": [
+    "Countdown",
+    "Have the island map and the Profit Board on show as students come in.",
+    "Give each student a €50 investor token. They may invest in any firm except their own.",
+    "Say: \"Six firms. Two minutes to pitch. Then we break it.\""
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Set up",
+     "Finish last details. Hand out judging sheets and investor tokens. Draw the running order."
+    ],
+    [
+     "6–42",
+     "Six pitches and tests",
+     "Six minutes for each firm: 2 for the pitch, 3 for the test to breaking point and 1 for a question and scoring."
+    ],
+    [
+     "42–48",
+     "Invest and vote",
+     "Students place their tokens. The teacher adds up the rubric scores and the % improvement."
+    ],
+    [
+     "48–54",
+     "Awards",
+     "Announce the winning firm and the special awards. Give out certificates."
+    ],
+    [
+     "54–60",
+     "Reflect",
+     "Complete the reflection page in the Engineer's Logbook. Pack away."
+    ]
+   ],
+   "equipment": [
+    [
+     "Mark II structures",
+     "6",
+     "From Lesson 7"
+    ],
+    [
+     "Bridge test station: bucket, towel, jug, water",
+     "1",
+     "As in Lesson 3"
+    ],
+    [
+     "Tilt tray and protractor",
+     "1",
+     "As in Lesson 4"
+    ],
+    [
+     "Launch lane, tape measure and target",
+     "1",
+     "As in Lesson 5"
+    ],
+    [
+     "Fan station and coins",
+     "1",
+     "As in Lesson 6"
+    ],
+    [
+     "Investor tokens",
+     "24",
+     "One for each student. Print and cut"
+    ],
+    [
+     "Judging sheets",
+     "24",
+     "One for each student"
+    ],
+    [
+     "Stopwatch and a bell",
+     "1",
+     "To keep pitches to 2 minutes"
+    ],
+    [
+     "Safety glasses",
+     "24",
+     ""
+    ],
+    [
+     "Laptop and projector",
+     "1",
+     "For firms with slides"
+    ],
+    [
+     "Certificates",
+     "24",
+     ""
+    ]
+   ],
+   "safety": [
+    "The audience stays behind the line, at least 2 metres from any test.",
+    "Safety glasses for the testing firm, and for the front row during launches.",
+    "Use the same limits as before: a bucket no more than 5 cm above a towel, 5 kg maximum, cool air only.",
+    "Wipe up any water before the next firm steps up."
+   ],
+   "explain": "A real engineering project does not go to the best-looking idea. It goes to the firm that can show evidence, stay in budget and explain risks honestly. Testing Mark II in the same way as Mark I makes the comparison fair, and percentage improvement lets you compare a bridge with a turbine.",
+   "expect": "Results depend on each firm. Improvements up to about 50% are common, and one or two firms may go backwards. Rubric scores usually fall between 11 and 18 out of 20. Investor tokens tend to go to the clearest pitch, not the biggest number, which makes a good discussion point.",
+   "tips": [
+    "Run the most dramatic test last. Bridges usually win.",
+    "Have a finished firm set up the next test while the next firm pitches.",
+    "Suggested awards: Winning Firm, Most Improved, Best Failure Report, Best Pitch, Best Value and Best Teammate, so that quieter students are seen too."
+   ],
+   "extension": "Write a 100-word news report for the Inis Nua Gazette about tonight's inspection.",
+   "keywords": [
+    [
+     "Inspection",
+     "A careful check before something is used."
+    ],
+    [
+     "Criteria",
+     "The points you judge something against."
+    ],
+    [
+     "Contract",
+     "An agreement to do work for payment."
+    ],
+    [
+     "Investor",
+     "A person who puts money into a business."
+    ],
+    [
+     "Percentage improvement",
+     "The change divided by the original, times 100."
+    ],
+    [
+     "Evidence",
+     "Facts and measurements that support a claim."
+    ]
+   ],
+   "folder": "L08",
+   "minutes": 60,
+   "learn": [
+    "Students will present a design clearly, using evidence.",
+    "Students will judge other designs fairly against criteria.",
+    "Students will reflect on skills and possible careers."
+   ],
+   "before": [
+    "Set up all four test stations around the room, so there is no waiting between firms.",
+    "Print and cut the investor tokens. Print the judging sheets and certificates.",
+    "Invite an audience if you can: another class, the principal or a local engineer.",
+    "Look over the rubric and decide who will keep time."
+   ],
+   "home": "Judge a real structure near you and write a two-minute pitch for improving it.",
+   "extras": [
+    {
+     "file": "contract-card.pdf",
+     "title": "Contract card",
+     "note": "Letter, prices, payments and rules. One for each firm",
+     "teacher": false
+    },
+    {
+     "file": "judging-sheet.pdf",
+     "title": "Judging sheet",
+     "note": "One for each student",
+     "teacher": false
+    },
+    {
+     "file": "investor-tokens.pdf",
+     "title": "Investor tokens",
+     "note": "Print once and cut into 24",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Steps and safety for the wall",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters, worked example and key words",
+     "teacher": false
+    },
+    {
+     "file": "stretch-sheet.pdf",
+     "title": "Stretch sheet",
+     "note": "Extra challenge and problems",
+     "teacher": false
+    }
+   ]
+  }
+ ]
+}

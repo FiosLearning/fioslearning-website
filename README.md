@@ -9,8 +9,8 @@
 - `physics/`: Physics site (31 chapters)
 - `chemistry/`: Chemistry site (26 chapters)
 - `jc/`: Junior Cycle Science site (37 chapters); printable pages live in `jc/q/`
-- `ty/`: TY Science site. `ty/modules.json` holds the ten module plans; `ty/csi/` holds Module 2 (CSI: Forensic Science)'s lessons (PowerPoint, lesson plan, worksheet and activity for each) and teacher resources; `ty/_build/` has the scripts that generate them. `ty/missions/` holds the 11 one-off TY Physics Missions: `missions.json` has the text for every mission page and the list of whole-programme files, and each `m01` to `m11` folder has its slides, worksheet, teacher guide, answers, at-home sheet and A3 poster
-- `jc-themes/`: Junior Cycle Science by Theme, the teacher planning site (12 units, 112 lesson cards). The landing page adds its totals to the hero stats from `const JT` near the end of `index.html` (TY Science files are added the same way from `const TY`)
+- `ty/`: TY Science site. `ty/modules.json` holds the ten module plans; `ty/csi/` holds Module 2 (CSI: Forensic Science)'s lessons (PowerPoint, lesson plan, worksheet and activity for each) and teacher resources; `ty/_build/` has the scripts that generate them. `ty/missions/` holds the 11 one-off TY Physics Missions: `missions.json` has the text for every mission page and the list of whole-programme files, and each `m01` to `m11` folder has its slides, worksheet, teacher guide, answers, at-home sheet and A3 poster. `ty/bank/` is the TY resource bank (extra modules, short units and one-off lessons), one folder per set with a `set.json`; add or update a set with `tools/add_ty_set.py`, then run `tools/build_pages.py`
+- `jc-themes/`: Junior Cycle Science by Theme, the teacher planning site (12 units, 112 lesson cards). The landing page adds its totals to the hero stats from `const JT` near the end of `index.html`, and TY Science's from `const TY`; `tools/build_pages.py` refreshes both
 - `search.json` and `search-j.json`: the landing page's search index (Leaving Cert subjects, and Junior Cycle Science)
 - `vendor/`: third-party code hosted on the site itself, so it still works when a school network blocks a CDN (pdf.js for the Ag Science, Physics and Chemistry document viewer)
 - `brand/`: the FIOS Learning logo files (mark, flat mark for small sizes, lockups for light and dark backgrounds)
@@ -43,6 +43,7 @@ Each subject then has one accent colour, used for its badges in the Resource Fin
 | JC Science by Theme | indigo `#2b3f8c` |
 | Leaving Cert Physics | blue `#1d4e89` |
 | Leaving Cert Chemistry | ember `#a83a17` |
+| Leaving Cert Biology (coming soon) | berry `#9c2a5f` |
 | Leaving Cert Ag Science | olive `#4f7d1f` |
 | TY Science | purple `#6a3fa0` |
 
@@ -57,6 +58,18 @@ In the repo on GitHub, go to **Settings → Pages**, set the source to **Deploy 
 The exam countdown date is set in `learn/index.html` (`var EXAM=[2027,5,9]`, where the month counts from 0, so 5 is June). Change it when the SEC publishes the 2027 timetable.
 
 If you add or rename chapters, resources or key words in any Leaving Cert subject, `search.json` needs rebuilding from the subject's `manifest.json` and `defs.json` so the landing page search picks them up.
+
+After adding files, lessons, modules or a subject, run `python3 tools/build_pages.py`. It rebuilds the chapter and module overview pages and the sitemap, and refreshes the counts on the home, teacher and student pages.
+
+## Adding Leaving Cert Biology
+
+The homepage shows a "Coming soon" card for Biology. When the site is ready:
+
+1. Put it in `biology/`, in the same format as `chemistry/` (`manifest.json`, `defs.json`, `exps.json` and so on), with its own saved-progress names so it does not share progress with another subject.
+2. Add its rows to `search.json` with subject code `b`, and its chapter list as `ch.b`. The homepage card, search filter, key word of the day and course count then switch on by themselves.
+3. Add it to the lists in `site.js` (`SUBJECTS` and the tab titles), `find/index.html`, `teach/index.html` and `learn/index.html`, next to Chemistry. The colour is `--bi` in `brand/hub.css`.
+4. Add it to the "Subjects" list in the page footers, the homepage's description and "Who it's for" text, and the overview page menu in `tools/build_pages.py`.
+5. Run `python3 tools/build_pages.py`, then check that the student view hides its marking schemes and answer keys.
 
 ## Visitor counter
 

@@ -6,7 +6,7 @@ engines and busy teachers can see what each chapter contains before opening anyt
 
 Run from the repository root:  python3 tools/build_pages.py
 """
-import json, os, re, html, shutil, datetime
+import json, os, re, html, shutil, datetime, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://fioslearning.github.io/fioslearning-website/"
@@ -144,6 +144,10 @@ LC = {
                     order=["Revision Notes", "Keywords and Definitions", "Worked Examples", "Common mistakes", "A3 Poster",
                            "Student Worksheets", "Numerical practice", "Chapter Tests", "Examination Questions", "Exam preparation",
                            "Flashcards", "Games", "Crosswords and Word Searches", "Simulation"]),
+    "biology": dict(code="b", name="LC Biology", long="Leaving Cert Biology", accent="#9c2a5f",  # built once biology/manifest.json exists
+                    order=["Revision Notes", "Keywords and Definitions", "Worked Examples", "Common mistakes", "A3 Poster",
+                           "Student Worksheets", "Chapter Tests", "Examination Questions", "Exam preparation",
+                           "Flashcards", "Games", "Crosswords and Word Searches", "Simulation"]),
     "ag": dict(code="a", name="LC Ag Science", long="Leaving Cert Agricultural Science", accent="#4f7d1f",
                order=["Student Notes", "Revision Notes", "Key Words", "Diagrams", "Worksheets", "Practical Activities",
                       "Case Studies", "Multiple Choice Questions", "Examination Questions", "Marking Schemes", "Exam Preparation",
@@ -198,7 +202,7 @@ def lc(sub):
             spec = re.split(r"\s*Facts checked", c["spec"])[0].strip()
             if spec: body += '<p class="spec"><b>Specification links:</b> %s</p>' % E(spec)
         body += section("Resources for this chapter", res_table(groups, sub), "resources")
-        body += kw_html(kws, simple_for(sub, n) if sub in ("ag", "chemistry") else {})
+        body += kw_html(kws, simple_for(sub, n) if sub in ("ag", "chemistry", "biology") else {})
         nav = []
         prev_c = next((x for x in man["chapters"] if int(x["n"]) == n - 1), None)
         next_c = next((x for x in man["chapters"] if int(x["n"]) == n + 1), None)
@@ -292,9 +296,37 @@ def missions():
     URLS.append(page(folder, "TY Physics Missions | FIOS Learning", desc, "TY Physics Missions", "Transition Year Science",
                      [("Home", ""), ("TY Science", "ty/"), ("TY Physics Missions", folder + "/")], body, "#6a3fa0", up))
 
-lc("physics"); lc("chemistry"); lc("ag"); jc(); ty(); missions()
+# ---------------- TY resource bank: one page per set ----------------
+def bank():
+    f = os.path.join(ROOT, "ty", "bank", "index.json")
+    if not os.path.exists(f): return
+    for s in json.load(open(f))["sets"]:
+        folder = "ty/bank/" + s["id"]; up = "../../../"; app = up + "ty/#m-bank-" + s["id"]
+        def links(rows):
+            out = ""
+            for t, u, teacher in rows:
+                c = " fios-tonly" if teacher else ""
+                out += '<a class="%s" href="%s">%s</a><span class="fmt%s">%s</span>' % (c.strip(), E(u), E(t), c, E(fmeta(folder + "/" + u)))
+            return out
+        body = '<p class="lead">%s</p>' % E(s["blurb"]) + actions([("Open the lessons", app)])
+        h = '<ol class="lessons">'
+        for l in s["lessons"]:
+            p = l["folder"] + "/"
+            rows = [("Slides", p + "slides.pptx", 1), ("Worksheet", p + "worksheet.pdf", 0), ("Teacher guide", p + "teacher-guide.pdf", 1), ("Answer key", p + "answer-key.pdf", 1), ("At-home version", p + "at-home.pdf", 0)]
+            rows += [(x["title"], p + x["file"], x.get("teacher")) for x in l["extras"]]
+            h += '<li><h3><a href="%s-%d">%s</a></h3><p>%s</p><div class="lf">%s</div></li>' % (app, l["n"], E(l["title"]), E(l["big"]), links(rows))
+        body += section("Lessons (%d)" % len(s["lessons"]), h + "</ol>", "lessons")
+        if s["shared"]: body += section("Whole set", '<div class="lf">%s</div>' % links([(x["title"], "shared/" + x["file"], x.get("teacher")) for x in s["shared"]]), "shared")
+        kind = {"module": "module", "unit": "short unit", "one-off": "one-off lessons"}[s["kind"]]
+        desc = "Free Transition Year Science %s, %s: %d lessons with PowerPoint slides, worksheets, teacher guides, answer keys and at-home versions." % (kind, s["title"], len(s["lessons"]))
+        URLS.append(page(folder, "%s – TY Science %s | FIOS Learning" % (s["title"], kind), desc, s["title"], "Transition Year Science " + kind,
+                         [("Home", ""), ("TY Science", "ty/"), (s["title"], folder + "/")], body, "#6a3fa0", up))
 
-top = ["", "find/", "this-day/", "jc/", "physics/", "chemistry/", "ag/", "ty/"]
+BIO = ["biology"] if os.path.exists(os.path.join(ROOT, "biology", "manifest.json")) else []
+for _s in ["physics", "chemistry"] + BIO + ["ag"]: lc(_s)
+jc(); ty(); missions(); bank()
+
+top = ["", "find/", "this-day/", "jc/", "physics/", "chemistry/"] + [b + "/" for b in BIO] + ["ag/", "ty/"]
 # JC Science by Theme is hand-built, not generated here, so list its home page and every sub-page on disk
 _JTD = os.path.join(ROOT, "jc-themes")
 if os.path.exists(os.path.join(_JTD, "index.html")):
@@ -330,7 +362,37 @@ def footer_links(sub, label):
 
 footer_links("physics", "Chapter overview pages")
 footer_links("chemistry", "Chapter overview pages")
+for _b in BIO: footer_links(_b, "Chapter overview pages")
 footer_links("ag", "Chapter overview pages")
 footer_links("jc", "Chapter overview pages")
 footer_links("ty", "Module and mission overview pages")
 print("footer links added")
+
+# ---------------- homepage totals, and the TY module and mission counts on the home, teacher and student pages ----------------
+def totals():
+    J = lambda *p: json.load(open(os.path.join(ROOT, *p)))
+    def count(*dirs):
+        return sum(1 for d in dirs for r, _, fs in os.walk(os.path.join(ROOT, d)) if "_build" not in r for f in fs if f.endswith((".pdf", ".pptx")))
+    jt, ty = count("jc-themes/files", "jc-themes/slides"), count("ty")
+    lessons = sum(len(u["lessons"]) for u in J("jc-themes", "lessons.json")["units"])
+    mods = len(J("ty", "modules.json")["modules"]) + sum(1 for s in J("ty", "bank", "index.json")["sets"] if s["kind"] == "module")
+    miss = len(J("ty", "missions", "missions.json")["missions"])
+    S, SJ = J("search.json"), J("search-j.json"); rows = S["r"] + SJ["r"]
+    chs = sum(len(v) for v in S["ch"].values()) + len(SJ["ch"])
+    res = sum(1 for r in rows if r[1] == 2) + jt + ty
+    kw = sum(1 for r in rows if r[1] == 3)
+    stats = ('<div class="stats" id="stats"><div><b>%d</b>chapters</div><div><b>{:,}</b>resources</div><div><b>{:,}</b>key words</div>'
+             '<div><b>%d</b>lesson cards</div><div><b>%d</b>courses</div></div>' % (chs, lessons, 5 + len(BIO))).format(res, kw)
+    def put(page, *subs):
+        f = os.path.join(ROOT, page); s = open(f).read()
+        for pat, new in subs:
+            s, n = re.subn(pat, lambda m: new, s)
+            if n != 1: sys.exit("%s: expected one match for %s, found %d" % (page, pat, n))
+        open(f, "w").write(s)
+    put("index.html", (r"const JT=\{files:\d+,lessons:\d+\}", "const JT={files:%d,lessons:%d}" % (jt, lessons)),
+        (r"const TY=\{files:\d+\}", "const TY={files:%d}" % ty), (r'<div class="stats" id="stats">.*?</div></div>', stats),
+        (r"\d+ modules</a>", "%d modules</a>" % mods), (r"\d+ missions</a>", "%d missions</a>" % miss))
+    put("teach/index.html", (r"\d+ modules and \d+ one-off missions", "%d modules and %d one-off missions" % (mods, miss)))
+    put("learn/index.html", (r"\d+ modules and \d+ missions", "%d modules and %d missions" % (mods, miss)))
+    print("totals: %d chapters, %d resources, %d key words, %d TY modules" % (chs, res, kw, mods))
+totals()

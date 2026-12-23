@@ -1,0 +1,1087 @@
+{
+ "sets": [
+  {
+   "id": "climate-action-lab",
+   "title": "Climate Action Lab",
+   "kind": "module",
+   "icon": "🌍",
+   "blurb": "Teams form climate companies, audit their own school's energy, water and waste, and run lab tests to find fixes that work. In Week 8 they pitch their plan to management.",
+   "shared": [
+    {
+     "file": "teacher-guide.pdf",
+     "title": "Module guide",
+     "note": "How to run the eight weeks, points, assessment and sources",
+     "teacher": true
+    },
+    {
+     "file": "equipment-lists.pdf",
+     "title": "Equipment lists",
+     "note": "Shopping list, then every lesson",
+     "teacher": true
+    },
+    {
+     "file": "printing-checklist.pdf",
+     "title": "Printing checklist",
+     "note": "What to print for a class of 24",
+     "teacher": true
+    },
+    {
+     "file": "letters.pdf",
+     "title": "Letters",
+     "note": "Invite the judges, ask the caretaker and tell parents",
+     "teacher": true
+    },
+    {
+     "file": "rubric.pdf",
+     "title": "Pitch rubric",
+     "note": "Five criteria, 20 marks",
+     "teacher": true
+    },
+    {
+     "file": "portfolio.pdf",
+     "title": "Evidence File",
+     "note": "Student booklet: one page a week, for the TY portfolio",
+     "teacher": false
+    },
+    {
+     "file": "role-cards.pdf",
+     "title": "Role cards",
+     "note": "One set per team, swapped every week",
+     "teacher": false
+    },
+    {
+     "file": "support-sheets.pdf",
+     "title": "Support sheets",
+     "note": "One page a lesson for students who want more structure",
+     "teacher": false
+    },
+    {
+     "file": "league-table.pdf",
+     "title": "League table",
+     "note": "A3 wall chart for planet points",
+     "teacher": false
+    },
+    {
+     "file": "action-tracker.pdf",
+     "title": "Action Fortnight tracker",
+     "note": "A3 chart for the trial after the pitch",
+     "teacher": false
+    },
+    {
+     "file": "certificate.pdf",
+     "title": "Certificate",
+     "note": "One for every student",
+     "teacher": false
+    }
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "folder": "L01",
+     "title": "The Carbon Line-Up",
+     "topic": "Environment",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 10,
+     "laptops": false,
+     "big": "Which everyday things really cost the planet the most?",
+     "blurb": "Teams launch their own climate companies, then race to put 12 everyday things in order of carbon footprint. Almost everyone gets it wrong.",
+     "extras": [
+      {
+       "file": "carbon-cards.pdf",
+       "title": "Carbon cards",
+       "note": "One set of 12 per team",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 team poster",
+       "note": "Optional, one per team",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "folder": "L02",
+     "title": "Planet in a Cup",
+     "topic": "Earth and space",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 20,
+     "laptops": false,
+     "big": "What is extra carbon dioxide doing to our ice, our seas and our land?",
+     "blurb": "Three fast lab stations: melting ice, a fizzy ocean and a black-versus-white heat race. Teams collect the evidence behind their pitch.",
+     "extras": [
+      {
+       "file": "station-cards.pdf",
+       "title": "Station cards",
+       "note": "Two sets for the class",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 team poster",
+       "note": "Optional, one per team",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "folder": "L03",
+     "title": "Energy Detectives",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 20,
+     "laptops": false,
+     "big": "Where is our school wasting energy, and what is it costing?",
+     "blurb": "Armed with tissue draught detectors and thermometers, teams raid six zones of the school to hunt down wasted energy and put a price on it.",
+     "extras": [
+      {
+       "file": "zone-cards.pdf",
+       "title": "Zone cards",
+       "note": "One zone per team",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 team poster",
+       "note": "Optional, one per team",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "folder": "L04",
+     "title": "Keep It Hot",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 20,
+     "laptops": false,
+     "big": "Which insulation keeps a school warm for the least money?",
+     "blurb": "Each team gets a beaker of warm water, a €100 budget and a shop full of materials. The team that loses the least heat wins.",
+     "extras": [
+      {
+       "file": "shop-price-list.pdf",
+       "title": "Shop price list",
+       "note": "One per team",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 team poster",
+       "note": "Optional, one per team",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "folder": "L05",
+     "title": "Drip, Drip, Drip",
+     "topic": "Environment",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 15,
+     "laptops": false,
+     "big": "How much water does one dripping tap waste in a year?",
+     "blurb": "Pour the perfect litre, build a dripping tap from a paper cup, then race around the school to find out where the water goes.",
+     "extras": [
+      {
+       "file": "water-audit.pdf",
+       "title": "Water audit sheet",
+       "note": "One per team",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 team poster",
+       "note": "Optional, one per team",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "folder": "L06",
+     "title": "Bin Detectives",
+     "topic": "Environment",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 25,
+     "laptops": false,
+     "big": "What is hiding in our school's bins, and what should never have been there?",
+     "blurb": "A bin-sorting relay with some nasty surprises, followed by a real audit of a school bin. Gloves on.",
+     "extras": [
+      {
+       "file": "bin-cards.pdf",
+       "title": "Bin cards and signs",
+       "note": "One set of cards per team, one set of signs for the class",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 team poster",
+       "note": "Optional, one per team",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "folder": "L07",
+     "title": "Spend It Wisely",
+     "topic": "Environment",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 10,
+     "laptops": true,
+     "big": "You have €5,000 to cut your school's carbon. What do you buy?",
+     "blurb": "Twelve solutions, one budget and no way to afford them all. Teams compete to cut the most carbon, then build their pitch.",
+     "extras": [
+      {
+       "file": "solution-cards.pdf",
+       "title": "Solution cards",
+       "note": "One set of 12 per team",
+       "teacher": false
+      },
+      {
+       "file": "pitch-template.pptx",
+       "title": "Pitch template",
+       "note": "Editable PowerPoint, one copy per team, not printed",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 team poster",
+       "note": "Optional, one per team",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "folder": "L08",
+     "title": "Pitch Day",
+     "topic": "Science skills",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 15,
+     "laptops": true,
+     "big": "Can you persuade management to say yes?",
+     "blurb": "Six companies, four minutes each, a panel of real judges and one winning plan that the school agrees to try.",
+     "extras": [
+      {
+       "file": "judge-sheets.pdf",
+       "title": "Judge's sheets and peer feedback",
+       "note": "Score sheet per judge, feedback page per student",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 team poster",
+       "note": "Optional, one per team",
+       "teacher": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "medical-detectives",
+   "title": "Medical Detectives",
+   "kind": "module",
+   "icon": "🩺",
+   "blurb": "Eight weeks as trainee doctors at Ballyfern General. Teams triage patients, run lab tests, stop a ward bug and beat a superbug, then crack an outbreak at the town's Harvest Dinner.",
+   "shared": [
+    {
+     "file": "teacher-guide.pdf",
+     "title": "Teacher guide",
+     "note": "How to run the module, week by week",
+     "teacher": true
+    },
+    {
+     "file": "equipment-lists.pdf",
+     "title": "Equipment lists",
+     "note": "Shopping list and a list for each lesson",
+     "teacher": true
+    },
+    {
+     "file": "printing-checklist.pdf",
+     "title": "Printing checklist",
+     "note": "What to print and how many",
+     "teacher": true
+    },
+    {
+     "file": "safety-notes.pdf",
+     "title": "Safety and wellbeing notes",
+     "note": "All eight lessons on one sheet",
+     "teacher": true
+    },
+    {
+     "file": "casebook.pdf",
+     "title": "Student casebook",
+     "note": "One per student, kept for all eight lessons",
+     "teacher": false
+    },
+    {
+     "file": "role-cards.pdf",
+     "title": "Team role cards",
+     "note": "One set per team",
+     "teacher": false
+    },
+    {
+     "file": "case-board.pdf",
+     "title": "Case board (A3)",
+     "note": "Class poster for points and ranks",
+     "teacher": false
+    },
+    {
+     "file": "support-pack.pdf",
+     "title": "Support pack",
+     "note": "One extra-help page per lesson",
+     "teacher": false
+    },
+    {
+     "file": "keywords.pdf",
+     "title": "Key words list",
+     "note": "Every key word in the module",
+     "teacher": false
+    },
+    {
+     "file": "career-cards.pdf",
+     "title": "Career cards",
+     "note": "Eight health jobs and how to get into them",
+     "teacher": false
+    },
+    {
+     "file": "quiz.pdf",
+     "title": "End-of-module quiz",
+     "note": "20 questions",
+     "teacher": false
+    },
+    {
+     "file": "quiz-answers.pdf",
+     "title": "Quiz answers",
+     "note": "Answers and marking",
+     "teacher": true
+    },
+    {
+     "file": "rubric.pdf",
+     "title": "Outbreak report rubric",
+     "note": "For the final case",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-reflection.pdf",
+     "title": "Portfolio reflection",
+     "note": "For the TY portfolio",
+     "teacher": false
+    },
+    {
+     "file": "certificate.pdf",
+     "title": "Certificate",
+     "note": "One per student",
+     "teacher": false
+    }
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "folder": "L01",
+     "title": "Emergency!",
+     "topic": "Biology",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 10,
+     "laptops": false,
+     "big": "Eight patients arrive at once and there is one doctor. Who goes first?",
+     "blurb": "Eight patients, one doctor, and the clock is running. Teams score vital signs, rank the waiting room, then watch it all change.",
+     "extras": [
+      {
+       "file": "patient-cards.pdf",
+       "title": "Patient cards",
+       "note": "One set per team. Keep Wave 2 hidden",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "For the classroom wall",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "folder": "L02",
+     "title": "Crack the Diagnosis",
+     "topic": "Biology",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 15,
+     "laptops": false,
+     "big": "Six teenagers all say 'I'm tired'. How do you find out what is really wrong?",
+     "blurb": "Six patients share one symptom but not one illness. Teams spend a €350 budget on tests and race to crack every case without wasting a cent.",
+     "extras": [
+      {
+       "file": "patient-files.pdf",
+       "title": "Patient files",
+       "note": "One set per team",
+       "teacher": false
+      },
+      {
+       "file": "test-menu.pdf",
+       "title": "Test menu and suspect list",
+       "note": "One per team",
+       "teacher": false
+      },
+      {
+       "file": "request-slips.pdf",
+       "title": "Test request slips",
+       "note": "One page per team",
+       "teacher": false
+      },
+      {
+       "file": "lab-desk.pdf",
+       "title": "Lab desk results",
+       "note": "Teacher only",
+       "teacher": true
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "For the classroom wall",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "folder": "L03",
+     "title": "The Mystery Samples",
+     "topic": "Biology",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 25,
+     "laptops": false,
+     "big": "The labels fell off four urine samples. Can chemistry match each one to its patient?",
+     "blurb": "Four unlabelled samples, four worried patients. Students run real chemical tests on fake urine to match each one to its owner.",
+     "extras": [
+      {
+       "file": "patient-notes.pdf",
+       "title": "Patient notes",
+       "note": "One per team",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "For the classroom wall",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "folder": "L04",
+     "title": "The Blood Bank",
+     "topic": "Biology",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 25,
+     "laptops": false,
+     "big": "Four crash patients need blood. Which bags are safe to give?",
+     "blurb": "Four casualties, two bags with no label and a nearly empty fridge. Students test (fake) blood, then solve the puzzle that saves all four.",
+     "extras": [
+      {
+       "file": "typing-mat.pdf",
+       "title": "Blood typing mat",
+       "note": "One per team, in a plastic pocket",
+       "teacher": false
+      },
+      {
+       "file": "blood-bank-cards.pdf",
+       "title": "Blood bank cards",
+       "note": "One set per team",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "For the classroom wall",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "folder": "L05",
+     "title": "Stop the Spread",
+     "topic": "Biology",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 20,
+     "laptops": false,
+     "big": "A bug is racing through Ward 3. How is it travelling, and what stops it?",
+     "blurb": "Spray-bottle sneezes, filthy cocoa hands and a ward full of suspects. Students measure what really stops germs, then write the ward's rescue plan.",
+     "extras": [
+      {
+       "file": "handwashing-steps.pdf",
+       "title": "Handwashing poster",
+       "note": "One per sink, for after the experiment",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "For the classroom wall",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "folder": "L06",
+     "title": "Break the Chain",
+     "topic": "Biology",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 10,
+     "laptops": false,
+     "big": "If you are vaccinated, does it matter whether anyone else is?",
+     "blurb": "One sick person walks into three towns. Students roll dice to see who catches it, then use real Irish measles figures to explain the difference.",
+     "extras": [
+      {
+       "file": "town-grids.pdf",
+       "title": "Town grids",
+       "note": "One per pair",
+       "teacher": false
+      },
+      {
+       "file": "conversation-cards.pdf",
+       "title": "Conversation cards",
+       "note": "One set per team",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "For the classroom wall",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "folder": "L07",
+     "title": "Superbugs",
+     "topic": "Biology",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 15,
+     "laptops": false,
+     "big": "Rose took an antibiotic and got better. Two weeks later she was worse. What happened?",
+     "blurb": "Teams run an infection with dice and pasta, miss a few doses, and watch a superbug take over. Then they read lab plates to pick the drug that still works.",
+     "extras": [
+      {
+       "file": "lab-plates.pdf",
+       "title": "Lab plate sheet",
+       "note": "One per pair. Print at 100%",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "For the classroom wall",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "folder": "L08",
+     "title": "Outbreak!",
+     "topic": "Science skills",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 20,
+     "laptops": true,
+     "big": "13 of 24 dinner guests are ill. What did it, how did it happen, and what do you tell the town?",
+     "blurb": "Every patient you have met was at the Harvest Dinner, and now half of them are sick. Teams open timed evidence files, crack the case and face the press.",
+     "extras": [
+      {
+       "file": "evidence-files.pdf",
+       "title": "Evidence files 1 to 4",
+       "note": "One set per team, in sealed envelopes",
+       "teacher": true
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "For the classroom wall",
+       "teacher": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "engineering-challenge",
+   "title": "Build It: Engineering Challenge",
+   "kind": "module",
+   "icon": "🏗️",
+   "blurb": "A storm has wrecked the island of Inis Nua, and six student engineering firms compete to rebuild it. They budget, build and break bridges, towers, launchers and wind turbines, then pitch their best design at the Final Inspection.",
+   "shared": [
+    {
+     "file": "teacher-guide.pdf",
+     "title": "Teacher guide",
+     "note": "How to run the module, 6, 7 and 8 week plans, assessment",
+     "teacher": true
+    },
+    {
+     "file": "engineers-logbook.pdf",
+     "title": "Engineer's Logbook",
+     "note": "Student portfolio booklet for all eight lessons",
+     "teacher": false
+    },
+    {
+     "file": "equipment-lists.pdf",
+     "title": "Equipment lists",
+     "note": "Shopping list and a tick-list for each lesson",
+     "teacher": true
+    },
+    {
+     "file": "printing-checklist.pdf",
+     "title": "Printing checklist",
+     "note": "What to print and how many",
+     "teacher": true
+    },
+    {
+     "file": "safety-notes.pdf",
+     "title": "Safety notes",
+     "note": "Hazards and controls for each lesson",
+     "teacher": true
+    },
+    {
+     "file": "role-cards.pdf",
+     "title": "Role cards",
+     "note": "Four jobs for each firm",
+     "teacher": false
+    },
+    {
+     "file": "profit-board.pdf",
+     "title": "Profit Board (A3)",
+     "note": "Wall chart for the running totals",
+     "teacher": false
+    },
+    {
+     "file": "island-poster.pdf",
+     "title": "Island poster (A3)",
+     "note": "Sets the scene in Lesson 1",
+     "teacher": false
+    },
+    {
+     "file": "price-list.pdf",
+     "title": "Store price list",
+     "note": "For the materials store",
+     "teacher": false
+    },
+    {
+     "file": "key-word-cards.pdf",
+     "title": "Key word cards",
+     "note": "Matching and guessing games",
+     "teacher": false
+    },
+    {
+     "file": "career-cards.pdf",
+     "title": "Career cards",
+     "note": "Eight jobs linked to the lessons",
+     "teacher": false
+    },
+    {
+     "file": "rubric.pdf",
+     "title": "Rubric",
+     "note": "For the Final Inspection",
+     "teacher": false
+    },
+    {
+     "file": "certificate.pdf",
+     "title": "Certificate",
+     "note": "Certified Island Engineer",
+     "teacher": false
+    }
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "folder": "L01",
+     "title": "Break It First",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 15,
+     "laptops": false,
+     "big": "How do engineers know when something will break?",
+     "blurb": "Firms form, sign their first contract and snap spaghetti on purpose. They use the pattern in their data to predict a breaking point before they test it.",
+     "extras": [
+      {
+       "file": "contract-card.pdf",
+       "title": "Contract card",
+       "note": "Letter, prices, payments and rules. One for each firm",
+       "teacher": false
+      },
+      {
+       "file": "graph-paper.pdf",
+       "title": "Large graph paper",
+       "note": "For firms that want a bigger graph than the worksheet has",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Steps and safety for the wall",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters, worked example and key words",
+       "teacher": false
+      },
+      {
+       "file": "stretch-sheet.pdf",
+       "title": "Stretch sheet",
+       "note": "Extra challenge and problems",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "folder": "L02",
+     "title": "The Crossing",
+     "topic": "Technology",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 10,
+     "laptops": false,
+     "big": "How can something as weak as a straw carry something as heavy as a bucket?",
+     "blurb": "Win the bridge contract: buy straws and tape with a real budget, then build a truss bridge across a 40 cm gap that holds half a kilo.",
+     "extras": [
+      {
+       "file": "contract-card.pdf",
+       "title": "Contract card",
+       "note": "Letter, prices, payments and rules. One for each firm",
+       "teacher": false
+      },
+      {
+       "file": "design-sheet.pdf",
+       "title": "Bridge design sheet",
+       "note": "Squared paper for the side view and joints",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Steps and safety for the wall",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters, worked example and key words",
+       "teacher": false
+      },
+      {
+       "file": "stretch-sheet.pdf",
+       "title": "Stretch sheet",
+       "note": "Extra challenge and problems",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "folder": "L03",
+     "title": "Breaking Point",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 15,
+     "laptops": false,
+     "big": "Where will your bridge fail, and can you make it stronger for almost no money?",
+     "blurb": "Strengthen your bridge with a tiny budget, then load it with water until it collapses. The best failure report earns as much respect as the strongest bridge.",
+     "extras": [
+      {
+       "file": "contract-card.pdf",
+       "title": "Contract card",
+       "note": "Letter, prices, payments and rules. One for each firm",
+       "teacher": false
+      },
+      {
+       "file": "failure-report.pdf",
+       "title": "Failure report",
+       "note": "One for each firm, filled in beside the wreckage",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Steps and safety for the wall",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters, worked example and key words",
+       "teacher": false
+      },
+      {
+       "file": "stretch-sheet.pdf",
+       "title": "Stretch sheet",
+       "note": "Extra challenge and problems",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "folder": "L04",
+     "title": "Storm Tower",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 15,
+     "laptops": false,
+     "big": "How do you make something tall that refuses to fall over?",
+     "blurb": "Rebuild the island's radio tower. Taller earns more, but so does surviving the tilt test, and heavy foundations cost money. Every firm has to find its own balance.",
+     "extras": [
+      {
+       "file": "contract-card.pdf",
+       "title": "Contract card",
+       "note": "Letter, prices, payments and rules. One for each firm",
+       "teacher": false
+      },
+      {
+       "file": "design-sheet.pdf",
+       "title": "Tower design sheet",
+       "note": "Squared paper with a height guide",
+       "teacher": false
+      },
+      {
+       "file": "tilt-protractor.pdf",
+       "title": "Tilt protractor",
+       "note": "Print on card, one for each firm",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Steps and safety for the wall",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters, worked example and key words",
+       "teacher": false
+      },
+      {
+       "file": "stretch-sheet.pdf",
+       "title": "Stretch sheet",
+       "note": "Extra challenge and problems",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "folder": "L05",
+     "title": "Special Delivery",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 15,
+     "laptops": true,
+     "big": "Can you hit a target you have never aimed at before, using only a graph?",
+     "blurb": "Build a counterweight launcher from a ruler and a pencil, chart how far it throws, then get one surprise distance and three shots to land the medicine.",
+     "extras": [
+      {
+       "file": "contract-card.pdf",
+       "title": "Contract card",
+       "note": "Letter, prices, payments and rules. One for each firm",
+       "teacher": false
+      },
+      {
+       "file": "graph-paper.pdf",
+       "title": "Large graph paper",
+       "note": "For the calibration graph",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Steps and safety for the wall",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters, worked example and key words",
+       "teacher": false
+      },
+      {
+       "file": "stretch-sheet.pdf",
+       "title": "Stretch sheet",
+       "note": "Extra challenge and problems",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "folder": "L06",
+     "title": "Catch the Wind",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 20,
+     "laptops": false,
+     "big": "Which blades turn moving air into the most lifting power?",
+     "blurb": "Power is out on the island. Build a wind turbine from a cork, a skewer and card, then find the heaviest load it can lift before it stalls.",
+     "extras": [
+      {
+       "file": "contract-card.pdf",
+       "title": "Contract card",
+       "note": "Letter, prices, payments and rules. One for each firm",
+       "teacher": false
+      },
+      {
+       "file": "blade-templates.pdf",
+       "title": "Blade templates",
+       "note": "Print on card, one sheet for each firm",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Steps and safety for the wall",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters, worked example and key words",
+       "teacher": false
+      },
+      {
+       "file": "stretch-sheet.pdf",
+       "title": "Stretch sheet",
+       "note": "Extra challenge and problems",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "folder": "L07",
+     "title": "Mark II",
+     "topic": "Technology",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 20,
+     "laptops": true,
+     "big": "Can one smart change make your design measurably better?",
+     "blurb": "A second storm is coming. Each firm picks its best structure, changes one thing based on evidence, and builds a Mark II for the final inspection.",
+     "extras": [
+      {
+       "file": "contract-card.pdf",
+       "title": "Contract card",
+       "note": "Letter, prices, payments and rules. One for each firm",
+       "teacher": false
+      },
+      {
+       "file": "upgrade-plan.pdf",
+       "title": "Upgrade Plan",
+       "note": "Must be signed before building starts",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Steps and safety for the wall",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters, worked example and key words",
+       "teacher": false
+      },
+      {
+       "file": "stretch-sheet.pdf",
+       "title": "Stretch sheet",
+       "note": "Extra challenge and problems",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "folder": "L08",
+     "title": "The Final Inspection",
+     "topic": "Science skills",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 20,
+     "laptops": true,
+     "big": "Which firm would you trust to build on the island?",
+     "blurb": "Pitch your Mark II, then test it to breaking point in front of the whole island. Students invest their own tokens, the council votes and one firm wins the contract.",
+     "extras": [
+      {
+       "file": "contract-card.pdf",
+       "title": "Contract card",
+       "note": "Letter, prices, payments and rules. One for each firm",
+       "teacher": false
+      },
+      {
+       "file": "judging-sheet.pdf",
+       "title": "Judging sheet",
+       "note": "One for each student",
+       "teacher": false
+      },
+      {
+       "file": "investor-tokens.pdf",
+       "title": "Investor tokens",
+       "note": "Print once and cut into 24",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Steps and safety for the wall",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters, worked example and key words",
+       "teacher": false
+      },
+      {
+       "file": "stretch-sheet.pdf",
+       "title": "Stretch sheet",
+       "note": "Extra challenge and problems",
+       "teacher": false
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

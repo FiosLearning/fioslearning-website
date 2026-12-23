@@ -1,6 +1,6 @@
 /* Teacher page, student page and the Junior Cycle Science choice. Colours and type follow the FIOS Learning design system. */
 :root{--night:#0B1A2B;--navy:#16324F;--spark:#FFD166;--leaf:#8CC152;--paper:#F6F7F2;--ink:#18231C;--muted:#56635A;--line:#DDE3D8;--head:#173a24;
-  --jc:#23724a;--ty:#6a3fa0;--ph:#1d4e89;--ch:#a83a17;--ag:#4f7d1f;--jt:#2b3f8c}
+  --jc:#23724a;--ty:#6a3fa0;--ph:#1d4e89;--ch:#a83a17;--bi:#9c2a5f;--ag:#4f7d1f;--jt:#2b3f8c}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.5 'Source Sans 3',system-ui,sans-serif}

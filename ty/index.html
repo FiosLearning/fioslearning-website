@@ -168,6 +168,7 @@ footer a{color:var(--gold)}
 .opt span span{display:block;color:var(--muted);font-size:.92rem;line-height:1.35;margin-top:3px}
 .opt.big1{grid-column:span 2;background:#6a3fa0;color:#fff;border-color:#6a3fa0;align-items:center;padding:18px}
 .opt.big1.b2{background:#1f5a34;border-color:#1f5a34}
+.opt.big1.b3{background:#a3480f;border-color:#a3480f}.opt.big1.b4{background:#1d5f8a;border-color:#1d5f8a}
 .opt.big1 .e{width:54px;height:54px;font-size:28px;background:rgba(255,255,255,.16)}
 .opt.big1 b{font-size:1.2rem}
 .opt.big1 span span{color:rgba(255,255,255,.9);font-size:.98rem}
@@ -228,11 +229,11 @@ footer a{color:var(--gold)}
   <div><h4>FIOS Learning</h4><p>Fios is the Irish word for knowledge. Free science resources for Irish schools, with no sign-up and no ads.</p><p><a href="../">← All subjects</a></p></div>
   <div><h4>TY Science</h4><p>Ten-week mini modules, each with ten one-hour lessons. Every lesson has a PowerPoint, a lesson plan, a worksheet and an activity.</p><p>The 11 missions are single 50-minute classes, each with a PowerPoint, a worksheet, a teacher guide and an at-home version.</p></div>
   <div id="teachers"><h4>For teachers</h4><p>Everything here is free to download, edit and use in class. PowerPoints are .pptx files that open in PowerPoint, Google Slides or Keynote. Check practicals against your school's safety procedures.</p></div>
-</div><!--chapter-pages--><details class="chx"><summary>Module and mission overview pages</summary><p><a href="brain/">Brain Games and Psychology</a> <a href="csi/">CSI: Forensic Science</a> <a href="sport/">Sports Science: The Human Machine</a> <a href="impossible/">Science of the Impossible</a> <a href="space/">Space: The Final Frontier</a> <a href="how-stuff-works/">How Stuff Works</a> <a href="escape-room/">Science Escape Room</a> <a href="consumer-science/">Consumer Science: Are We Being Fooled?</a> <a href="extreme-weather/">Extreme Weather and Natural Disasters</a> <a href="science-challenges/">Science Challenges</a> <a href="missions/">TY Physics Missions</a></p></details><style>.chx{margin:14px 0 0;font-size:.92rem}.chx summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;align-items:center}.chx p{display:flex;flex-wrap:wrap;gap:4px 14px;margin:6px 0 0}.chx a{color:inherit}</style><!--/chapter-pages--></footer>
+</div><!--chapter-pages--><details class="chx"><summary>Module and mission overview pages</summary><p><a href="brain/">Brain Games and Psychology</a> <a href="csi/">CSI: Forensic Science</a> <a href="sport/">Sports Science: The Human Machine</a> <a href="impossible/">Science of the Impossible</a> <a href="space/">Space: The Final Frontier</a> <a href="how-stuff-works/">How Stuff Works</a> <a href="escape-room/">Science Escape Room</a> <a href="consumer-science/">Consumer Science: Are We Being Fooled?</a> <a href="extreme-weather/">Extreme Weather and Natural Disasters</a> <a href="science-challenges/">Science Challenges</a> <a href="missions/">TY Physics Missions</a> <a href="bank/climate-action-lab/">Climate Action Lab</a> <a href="bank/medical-detectives/">Medical Detectives</a> <a href="bank/engineering-challenge/">Build It: Engineering Challenge</a></p></details><style>.chx{margin:14px 0 0;font-size:.92rem}.chx summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;align-items:center}.chx p{display:flex;flex-wrap:wrap;gap:4px 14px;margin:6px 0 0}.chx a{color:inherit}</style><!--/chapter-pages--></footer>
 
 <script>
 (function(){
-var app=document.getElementById("app"),MODS=[],DATA={},MI=null;
+var app=document.getElementById("app"),MODS=[],DATA={},MI=null,BK={sets:[]},FULL={};
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function mod(id){for(var i=0;i<MODS.length;i++)if(MODS[i].id===id)return MODS[i]}
 var mb=document.getElementById("menu-b"),ln=document.getElementById("links");
@@ -246,15 +247,17 @@ function home(scroll){
   var ready=MODS.filter(function(m){return m.status==="ready"}).length;
   var h='<section class="hero"><div class="wrap"><div><span class="eyebrow">Free Transition Year Science</span><h1>Ten weeks. <em>Big ideas.</em> Real science.</h1>'+
    '<p>Go way beyond the exam courses. Run a ten-week module such as CSI, space or escape rooms, or drop in a one-off mission that fits a single class. Every lesson and mission comes with a PowerPoint, a worksheet and a full teacher plan.</p>'+
-   '<div class="facts"><div><b>'+MODS.length+'</b><span>ten-week modules</span></div><div><b>'+ready*10+'</b><span>one-hour lessons</span></div>'+(MI?'<div><b>'+MI.missions.length+'</b><span>one-off missions</span></div>':'')+'<div><b>0</b><span>cost, sign-ups or ads</span></div></div>'+
+   '<div class="facts"><div><b>'+(MODS.length+kind("module").length)+'</b><span> modules</span></div><div><b>'+(ready*10+BK.sets.reduce(function(a,s){return a+s.lessons.length},0))+'</b><span>lessons</span></div>'+(MI?'<div><b>'+MI.missions.length+'</b><span>physics missions</span></div>':'')+'<div><b>0</b><span>cost, sign-ups or ads</span></div></div>'+
    '<div class="btns"><a class="btn p" href="#modules">Choose a module →</a>'+(MI?'<a class="btn g" href="#missions">See the missions</a>':'')+'</div></div>'+heroSvg()+'</div></section>'+optionsCard();
-  h+='<section class="sec wrap" id="modules"><h2>Modules</h2><p class="lead">Pick a module. Each one runs for about ten weeks with one lesson a week, and works as a TY elective on its own. '+readyText()+'</p><div class="mods">';
+  h+='<section class="sec wrap" id="modules"><h2>Modules</h2><p class="lead">Pick a module. Most run for about ten weeks with one lesson a week, and each works as a TY elective on its own. '+readyText()+'</p><div class="mods">';
   MODS.forEach(function(m){
     h+='<a class="mod" href="#m-'+m.id+'"><div class="top" style="background:'+m.colour+'"><span class="ic" aria-hidden="true">'+m.icon+'</span><div><div class="num">Module '+m.n+'</div><h3>'+esc(m.short)+'</h3></div></div>'+
        '<div class="body"><p>'+esc(m.blurb)+'</p>'+(m.status==="ready"?'<span class="pill ready">✓ Ready: 10 lessons, 40 resources</span>':'<span class="pill plan">Planned: lessons and equipment list</span>')+
        '<span class="go">'+(m.status==="ready"?'Open module →':'See the plan →')+'</span></div></a>';
   });
+  h+=kind("module").map(setCard).join("");
   h+='</div></section>';
+  if(BK.sets.length>kind("module").length)h+='<section class="sec wrap"><h2>One-off lessons and short units</h2><p class="lead">For a free class, a substitution day or a few weeks between modules.</p><div class="mods">'+kind("one-off").concat(kind("unit")).map(setCard).join("")+'</div><p style="margin-top:18px"><a href="#bank" style="color:var(--accent);font-weight:700">See every one-off lesson, by topic, room and set-up time →</a></p></section>';
   if(MI)h+='<section class="sec wrap" id="mission-list"><h2>Missions</h2><p class="lead">Eleven physics missions, each a complete 50-minute class. Run them in any order, one a week or whenever you have a free class.</p><div class="mods">'+MI.missions.map(missionCard).join("")+'</div><p style="margin-top:18px"><a href="#missions" style="color:var(--accent);font-weight:700">How missions work, with the passport, certificates and equipment lists →</a></p></section>';
   h+='<section class="sec wrap" id="how"><h2>How it works</h2><p class="lead">Every module lesson is planned for one hour and comes with four resources, so a teacher can pick it up and teach it.</p><div class="how">'+
    card("📊","PowerPoint","Editable slides with speaker notes: starter, key ideas, activity steps and an exit ticket.")+
@@ -276,8 +279,10 @@ function opt(href,ic,t,s,cls){return '<a class="opt'+(cls?" "+cls:"")+'" href="'
 function optionsCard(){
   var n=MODS.length;
   return '<div class="wrap"><section class="opts" id="options" aria-labelledby="opt-h"><h2 id="opt-h">What do you need for TY?</h2><p class="lead">Start from the time you have, the topic, or the type of resource.</p><div class="optg">'+
-   opt("#modules","🚀","Ten-week modules",n+" modules of ten one-hour lessons","big1")+
-   (MI?opt("#missions","🎯","One-off missions",MI.missions.length+" physics missions, 50 minutes each","big1 b2")+
+   opt("#modules","🚀","Modules",(n+kind("module").length)+" modules, one lesson a week","big1")+
+   (kind("one-off").length?opt("#bank","🎬","One-off lessons",kind("one-off").reduce(function(a,s){return a+s.lessons.length},0)+" lessons for any week, sorted by topic, room and set-up","big1 b3"):"")+
+   (kind("unit").length?opt("#bank-units","🧩","Short units","Two to four linked lessons","big1 b4"):"")+
+   (MI?opt("#missions","🎯","Physics missions",MI.missions.length+" missions, 50 minutes each","big1 b2")+
    opt("#missions-easy","⚡","Quick to set up","Missions ready in five minutes or less")+
    opt("#missions-topic","🧭","Missions by topic","Forces, light, sound, heat and more"):"")+
    opt("../find/?s=ty&t=ppt","📊","PowerPoints","Every TY slideshow, ready to edit")+
@@ -292,9 +297,74 @@ function optionsCard(){
    '<button type="button" class="opt" id="opt-any"><span class="e" aria-hidden="true">🎲</span><span><b>Surprise me</b><span>Open a lesson or mission at random</span></span></button>'+
    '</div></section></div>';
 }
+/* ---------- resource bank: extra modules, short units and one-off lessons (bank/index.json, then bank/<set>/set.json) ---------- */
+var TC={Biology:"#2e7d32",Chemistry:"#8a2f63",Physics:"#1d5f8a","Earth and space":"#3b4a9c",Environment:"#4c6b1f",Technology:"#6a3fa0","Science skills":"#a3480f"};
+function kind(k){return BK.sets.filter(function(s){return s.kind===k})}
+function bset(id){return BK.sets.filter(function(s){return s.id===id})[0]}
+function setHref(s){return "#m-bank-"+s.id}
+function plural(n,w){return n+" "+w+(n===1?"":"s")}
+function setCard(s){
+  var c=TC[s.lessons[0].topic]||"#1f5a34";
+  return '<a class="mod" href="'+setHref(s)+'"><div class="top" style="background:'+c+'"><span class="ic" aria-hidden="true">'+s.icon+'</span><div><div class="num">'+(s.kind==="module"?"Module":s.kind==="unit"?"Short unit":"One-off lessons")+'</div><h3>'+esc(s.title)+'</h3></div></div><div class="body"><p>'+esc(s.blurb)+'</p><span class="pill ready">✓ Ready: '+plural(s.lessons.length,"lesson")+'</span><span class="go">Open '+(s.kind==="module"?"module":s.kind==="unit"?"unit":"set")+' →</span></div></a>';
+}
+function bankCard(s,l){
+  var p="bank/"+s.id+"/"+l.folder+"/",nm=esc(l.title);
+  return '<div class="mcard" data-topic="'+esc(l.topic)+'" data-room="'+l.room+'" data-prep="'+l.prep+'" data-lap="'+(l.laptops?1:0)+'"><a class="mod" href="'+setHref(s)+'-'+l.n+'"><div class="top" style="background:'+(TC[l.topic]||"#1f5a34")+'"><span class="ic" aria-hidden="true">'+s.icon+'</span><div><div class="num">'+esc(l.topic)+'</div><h3>'+nm+'</h3></div></div><div class="body"><p>'+esc(l.blurb)+'</p><div class="pills">'+bankPills(l)+'</div><span class="go">Open lesson →</span></div></a>'+
+   '<div class="mfiles"><a class="fios-tonly" href="'+p+'slides.pptx" download aria-label="PowerPoint: '+nm+'">PowerPoint</a><a href="'+p+'worksheet.pdf" target="_blank" rel="noopener" aria-label="Worksheet: '+nm+'">Worksheet</a><a class="fios-tonly" href="'+p+'teacher-guide.pdf" target="_blank" rel="noopener" aria-label="Teacher guide: '+nm+'">Teacher guide</a></div></div>';
+}
+function bankPills(l){return '<span class="pill ready">'+l.minutes+' minutes</span><span class="pill plan">'+(l.room==="lab"?"Lab":"Any classroom")+'</span><span class="pill plan">'+(l.prep?l.prep+' min set-up':'No set-up')+'</span>'+(l.laptops?'<span class="pill plan">Laptops</span>':'')}
+function bankPage(sub){
+  document.title="TY one-off lessons and short units · TY Science · FIOS Learning";
+  var O=kind("one-off"),U=kind("unit"),T=[],cards=[];
+  O.forEach(function(s){s.lessons.forEach(function(l){if(T.indexOf(l.topic)<0)T.push(l.topic);cards.push(bankCard(s,l))})});
+  var tab=function(f,t){return '<button type="button" data-f="'+f+'" aria-pressed="'+(f===""?"true":"false")+'">'+t+'</button>'};
+  var h='<div class="wrap"><p class="crumb"><a href="#">TY Science</a> › One-off lessons and short units</p>'+
+   (O.length?'<section class="sec" id="bank-oneoff" style="padding-top:8px"><h2>One-off lessons</h2><p class="lead">'+plural(cards.length,"lesson")+' that stand alone. Pick one, print the worksheet and teach it.'+(MI?' There are also '+MI.missions.length+' <a href="#missions">physics missions</a>, 50 minutes each.':'')+'</p><div class="tabs" role="group" aria-label="Filter lessons">'+tab("","All")+tab("prep","⚡ Set-up in 5 minutes")+tab("room:classroom","🪑 Any classroom")+tab("room:lab","🧪 Lab")+tab("lap","💻 No laptops needed")+T.map(function(t){return tab("topic:"+t,t)}).join("")+'</div><p id="bcount" aria-live="polite" style="margin:0 0 12px;color:var(--muted)"></p><div class="mods" id="blist">'+cards.join("")+'</div></section>'+
+   '<section class="sec"><h2 class="s">Browse by set</h2><div class="mods">'+O.map(setCard).join("")+'</div></section>':'')+
+   (U.length?'<section class="sec" id="bank-units"><h2>Short units</h2><p class="lead">A few linked lessons, for when a full module is too long.</p><div class="mods">'+U.map(setCard).join("")+'</div></section>':'')+'</div>';
+  app.innerHTML=h;
+  var B=[].slice.call(app.querySelectorAll(".tabs button"));
+  function filt(f){var n=0;B.forEach(function(b){b.setAttribute("aria-pressed",String(b.getAttribute("data-f")===f))});
+    [].forEach.call(app.querySelectorAll("#blist .mcard"),function(c){var i=f.indexOf(":"),ok=!f||(f==="prep"?+c.getAttribute("data-prep")<=5:f==="lap"?c.getAttribute("data-lap")==="0":c.getAttribute("data-"+f.slice(0,i))===f.slice(i+1));c.hidden=!ok;if(ok)n++});
+    var k=document.getElementById("bcount");if(k)k.textContent=f?plural(n,"lesson")+" shown":""}
+  B.forEach(function(b){b.onclick=function(){filt(b.getAttribute("data-f"))}});
+  if(sub==="quick"&&O.length)filt("prep");
+  var t=sub==="units"&&document.getElementById("bank-units");if(t)t.scrollIntoView();else window.scrollTo(0,0);
+}
+function withSet(s,f){
+  if(FULL[s.id])return f(FULL[s.id]);
+  var at=location.hash;
+  fetch("bank/"+s.id+"/set.json").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(D){FULL[s.id]=D;if(location.hash===at)f(D)})
+   .catch(function(){if(location.hash===at)app.innerHTML='<p class="wrap" style="padding:40px 20px">Sorry, this page could not load. Please refresh.</p>'});
+}
+function setCrumb(s){return '<a href="#">TY Science</a> › '+(s.kind==="module"?'<a href="#modules">Modules</a>':'<a href="#bank">'+(s.kind==="unit"?"Short units":"One-off lessons")+'</a>')}
+function extraLinks(L,dir){return L.map(function(e){return fileLink(dir+e.file,"📄",e.title,e.note||"").replace('class="file"','class="file'+(e.teacher?" fios-tonly":"")+'"')}).join("")}
+function setPage(s){withSet(s,function(D){
+  document.title=D.title+" · TY Science · FIOS Learning";var c=TC[D.lessons[0].topic]||"#1f5a34",dir="bank/"+D.id+"/";
+  app.innerHTML='<div class="wrap"><p class="crumb">'+setCrumb(D)+' › '+esc(D.title)+'</p><div class="mhead" style="background:'+c+'"><span class="ic" aria-hidden="true">'+D.icon+'</span><div><span class="eyebrow" style="margin:0;color:#fff">'+plural(D.lessons.length,"lesson")+'</span><h1>'+esc(D.title)+'</h1><p>'+esc(D.blurb)+'</p></div></div><div class="grid2"><div>'+(D.big_idea?'<div class="big"><b>Big idea</b>'+esc(D.big_idea)+'</div>':'')+
+   '<h2 class="s" style="margin-top:4px">Lessons</h2><div class="lessons">'+D.lessons.map(function(l){return '<a class="lrow" href="'+setHref(D)+'-'+l.n+'"><span class="n" style="background:'+(TC[l.topic]||c)+'">'+l.n+'</span><span><b>'+esc(l.title)+'</b><span>'+esc(l.blurb)+'</span></span><span class="res">'+l.minutes+' min →</span></a>'}).join("")+'</div></div><aside class="side">'+
+   (D.shared&&D.shared.length?'<div class="card"><h3>For the whole '+(D.kind==="module"?"module":D.kind==="unit"?"unit":"set")+'</h3><div class="files">'+extraLinks(D.shared,dir+"shared/")+'</div></div>':'')+'</aside></div></div>';
+  window.scrollTo(0,0)})}
+function bankLesson(s,n){withSet(s,function(D){
+  var l=D.lessons[n-1],N=D.lessons.length,c=TC[l.topic]||"#1f5a34",p="bank/"+D.id+"/"+l.folder+"/";
+  document.title=l.title+" · "+D.title+" · TY Science";
+  var btn=function(cl,k,e,t,u){return '<a class="rbtn '+cl+'" href="'+p+k+'"'+(/pptx$/.test(k)?" download":' target="_blank" rel="noopener"')+'><span class="e" aria-hidden="true">'+e+'</span><b>'+t+'</b><span>'+u+'</span></a>'};
+  var hook='<p><b>'+esc(l.hook[0])+'</b></p><ul>'+li(l.hook.slice(1))+'</ul>';
+  app.innerHTML='<div class="wrap" style="--mc:'+c+'"><p class="crumb">'+setCrumb(D)+' › <a href="'+setHref(D)+'">'+esc(D.title)+'</a> › Lesson '+n+'</p><div class="mhead" style="background:'+c+'"><span class="ic" aria-hidden="true">'+D.icon+'</span><div><span class="eyebrow" style="margin:0;color:#fff">'+esc(l.topic)+' · '+l.minutes+' minutes · '+(l.room==="lab"?"Lab":"Any classroom")+(l.laptops?" · Laptops":"")+'</span><h1>'+esc(l.title)+'</h1><p>'+esc(l.big)+'</p></div></div>'+
+   '<div class="res4 five">'+btn("r-sl fios-tonly","slides.pptx","📊","PowerPoint","Editable .pptx with notes")+btn("r-ws","worksheet.pdf","✏️","Worksheet","Student sheet (PDF)")+btn("r-pl fios-tonly","teacher-guide.pdf","📝","Teacher guide","Timed plan, set-up and safety (PDF)")+btn("r-an fios-tonly","answer-key.pdf","✅","Answer key","Answers and results (PDF)")+btn("r-ho","at-home.pdf","🏠","Missed it?","At-home version (PDF)")+'</div>'+
+   (l.extras&&l.extras.length?'<div class="mods" style="margin-bottom:20px">'+extraLinks(l.extras,p)+'</div>':'')+
+   '<div class="grid2"><div><div class="fios-tonly"><h2 class="s" style="margin-top:0">Start with this</h2><div class="tbox" style="margin-top:0">'+hook+'</div><h2 class="s">Run it, step by step</h2><ol class="steps">'+l.plan.map(function(r){return '<li><h3>'+esc(r[1])+' <small>'+esc(r[0])+' min</small></h3><p>'+esc(r[2])+'</p></li>'}).join("")+'</ol></div>'+
+   '<h2 class="s">The science</h2><div class="big">'+esc(l.explain)+'</div><div class="tbox fios-tonly"><h3>What to expect</h3><p>'+esc(l.expect)+'</p></div><div class="tbox fios-tonly"><h3>Tips for the teacher</h3><ul>'+li(l.tips)+'</ul></div><div class="tbox"><h3>Finished early?</h3><p>'+esc(l.extension)+'</p></div><div class="tbox"><h3>Missed it? Do it at home</h3><p>'+esc(l.home)+'</p></div>'+
+   '<h2 class="s">Key words</h2><div class="kw">'+l.keywords.map(function(k){return '<div>'+esc(k[0])+'</div><div>'+esc(k[1])+'</div>'}).join("")+'</div></div>'+
+   '<aside class="side"><div class="card fios-tonly" style="margin-bottom:16px"><h3>Before class <small style="font-family:var(--font-b);color:var(--muted)">'+(l.prep?"about "+l.prep+" min":"no set-up")+'</small></h3><ul>'+li(l.before)+'</ul></div>'+
+   (l.equipment&&l.equipment.length?'<div class="card fios-tonly" style="margin-bottom:16px"><h3>Equipment for 24 students</h3><ul class="kit">'+l.equipment.map(function(e){return '<li><label><input type="checkbox"><span><b>'+esc(e[0])+'</b><small>'+esc(e[1])+(e[2]?' · '+esc(e[2]):'')+'</small></span></label></li>'}).join("")+'</ul></div>':'')+
+   '<div class="card" style="margin-bottom:16px"><h3>Safety</h3><ul>'+li(l.safety)+'</ul><p style="margin:8px 0 0;font-size:.9rem">Check against your school\'s safety procedures.</p></div><div class="card"><h3>Students will</h3><ul>'+li(l.learn)+'</ul></div></aside></div>'+
+   '<nav class="pn" aria-label="Lessons">'+(n>1?'<a href="'+setHref(D)+'-'+(n-1)+'"><small>← Previous</small>'+esc(D.lessons[n-2].title)+'</a>':'')+(n<N?'<a class="nx" href="'+setHref(D)+'-'+(n+1)+'"><small>Next →</small>'+esc(D.lessons[n].title)+'</a>':'')+'</nav></div>';
+  window.scrollTo(0,0)})}
 function wireOptions(){var b=document.getElementById("opt-any");if(b)b.onclick=function(){
   var L=[];MODS.forEach(function(m){if(DATA[m.id])DATA[m.id].lessons.forEach(function(l,i){L.push("#m-"+m.id+"-"+(i+1))})});
   if(MI)MI.missions.forEach(function(x){L.push("#m-missions-"+x.n)});
+  BK.sets.forEach(function(s){s.lessons.forEach(function(l){L.push(setHref(s)+"-"+l.n)})});
   location.hash=L[Math.floor(Math.random()*L.length)]}}
 function li(a){return a.map(function(x){return '<li>'+esc(x)+'</li>'}).join("")}
 function mf(x,k){return "missions/"+x.folder+"/"+k}
@@ -421,16 +491,20 @@ function route(){
   var ms=/^missions(?:-([a-z]+))?$/.exec(h),mn=/^m-missions(?:-(\d+))?$/.exec(h);
   if(MI&&mn&&MI.missions[+mn[1]-1])return missionPage(+mn[1]);
   if(MI&&(ms||mn))return missionsPage(ms&&ms[1]);
+  if(BK.sets.length&&(h==="bank"||h==="bank-units"||h==="bank-quick"))return bankPage(h.slice(5));
+  var mb2=/^m-bank-([a-z-]+?)(?:-(\d+))?$/.exec(h),bs=mb2&&bset(mb2[1]);
+  if(bs)return mb2[2]&&bs.lessons[+mb2[2]-1]?bankLesson(bs,+mb2[2]):setPage(bs);
   if(h==="plan")return planPage();
   if(h==="teachers"){if(!document.getElementById("modules"))home();document.getElementById("teachers").scrollIntoView();return}
   if(["modules","how","ty","options"].indexOf(h)>=0){if(!document.getElementById(h))home(h);else document.getElementById(h).scrollIntoView();return}
   home();
 }
+var bk=fetch("bank/index.json").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){BK=d}).catch(function(){});
 var mi=fetch("missions/missions.json").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){MI=d}).catch(function(){});
 fetch("modules.json").then(function(r){return r.json()}).then(function(d){
   MODS=d.modules;var rd=MODS.filter(function(m){return m.status==="ready"});
   return Promise.all(rd.map(function(m){return fetch(m.folder+"/lessons.json").then(function(r){return r.json()}).then(function(x){DATA[m.id]=x})}));
-}).then(function(){return mi}).then(function(){
+}).then(function(){return Promise.all([mi,bk])}).then(function(){
   route();window.addEventListener("hashchange",route);
 }).catch(function(){app.innerHTML='<p class="wrap" style="padding:40px 20px">Sorry, the TY Science modules could not load. Please refresh the page.</p>'});
 })();
