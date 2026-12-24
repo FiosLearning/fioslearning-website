@@ -241,7 +241,7 @@ a{color:inherit}button{font:inherit;color:inherit}
 .doors.lc .door{min-height:clamp(340px,50vh,440px)}
 /* four across: the picture sits above the words, on the card's own colour */
 @media(min-width:1080px){.doors.lc .door{justify-content:flex-start}.doors.lc svg.scene{height:auto;bottom:auto;aspect-ratio:600/640}.doors.lc .txt{flex:1;margin-top:150px;padding:34px 20px 20px;display:flex;flex-direction:column;align-items:flex-start;background:linear-gradient(to bottom,transparent,var(--bg) 34px)}.doors.lc .ag{--bg:#1f3a17}.doors.lc .bi{--bg:#34123a}.doors.lc .ch{--bg:#35110a}.doors.lc .ph{--bg:#0f2038}.doors.lc .door{background:var(--bg)}.doors.lc h3{font-size:25px}.doors.lc p{font-size:1rem;margin:8px 0 14px}.doors.lc .go{margin-top:auto;padding:12px 18px}}
-.aac{display:flex;align-items:center;gap:16px 20px;margin-top:clamp(14px,1.8vw,22px);padding:clamp(18px,2.4vw,26px);border-radius:26px;background:linear-gradient(100deg,#34123a,#35110a 50%,#0f2038);border:1px solid var(--line);box-shadow:0 18px 50px rgba(0,0,0,.4);color:#fff;text-decoration:none;transition:transform .25s ease,border-color .2s}
+.aac{display:flex;align-items:center;gap:16px 20px;margin-bottom:clamp(14px,1.8vw,22px);padding:clamp(18px,2.4vw,26px);border-radius:26px;background:linear-gradient(100deg,#34123a,#35110a 50%,#0f2038);border:1px solid var(--line);box-shadow:0 18px 50px rgba(0,0,0,.4);color:#fff;text-decoration:none;transition:transform .25s ease,border-color .2s}
 .aac:hover,.aac:focus-visible{transform:translateY(-4px);border-color:var(--gold)}
 .aac .ae{flex:none;width:60px;height:60px;border-radius:18px;background:rgba(255,255,255,.14);display:grid;place-items:center;font-size:32px}
 .aac .at{flex:1;display:flex;flex-direction:column;gap:6px}
@@ -257,6 +257,11 @@ a{color:inherit}button{font:inherit;color:inherit}
 <main class="wrap" id="subjects">
   <div class="new"><b>Just added</b><a href="biology/"><span aria-hidden="true">🧬</span> Leaving Cert Biology</a><a href="chemistry/"><span aria-hidden="true">⚗️</span> Leaving Cert Chemistry</a><a href="ty/#bank"><span aria-hidden="true">🧲</span> TY one-off lessons</a></div>
   <h2 class="lvl" id="lvl-lc">Leaving Cert</h2>
+  <a class="aac" href="aac/">
+    <span class="ae" aria-hidden="true">🔬</span>
+    <span class="at"><strong>AAC investigations</strong><small>The 40% coursework for Biology, Chemistry and Physics: the brief, stages, log and report checklist.</small></span>
+    <span class="go">Choose your subject <span aria-hidden="true">→</span></span>
+  </a>
   <section class="doors lc" aria-labelledby="lvl-lc">
   <a class="door ag" href="ag/" aria-label="Open Agricultural Science resources">
     <svg class="scene" viewBox="0 0 600 640" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
@@ -359,11 +364,6 @@ a{color:inherit}button{font:inherit;color:inherit}
     </div>
   </a>
   </section>
-  <a class="aac" href="aac/">
-    <span class="ae" aria-hidden="true">🔬</span>
-    <span class="at"><strong>AAC investigations</strong><small>The 40% coursework for Biology, Chemistry and Physics: the brief, stages, log and report checklist.</small></span>
-    <span class="go">Choose your subject <span aria-hidden="true">→</span></span>
-  </a>
   <h2 class="lvl" id="lvl-jt">Junior Cycle and Transition Year</h2>
   <section class="doors" aria-labelledby="lvl-jt">
   <a class="door jc" href="junior/" aria-label="Open Junior Cycle Science: by chapter or by theme">
