@@ -90,6 +90,79 @@ a{color:inherit}button{font:inherit;color:inherit}
 </div>
 
 <style>
+/* WELCOME INTRO: the logo draws itself, greets the visitor, then flies up into its place in the header.
+   Plays once per visit (per browser tab). Any click, key, scroll or swipe skips it. Never plays for visitors who
+   prefer reduced motion, or on links that jump to a section. The page is only hidden while html.intro is set by the script below. */
+.intro-ov{position:fixed;inset:0;z-index:2000;display:grid;place-content:center;justify-items:center;cursor:pointer;font-size:clamp(20px,6vw,46px);text-align:center;overflow:hidden}
+.intro-ov::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(8,18,26,.72),rgba(8,18,26,.3));transition:opacity .6s}
+.intro-ov>*{position:relative}
+.intro-lock{display:flex;align-items:center;gap:.75em;transform-origin:0 0;color:var(--ink)}
+.intro-mark{position:relative;flex:none;width:2.875em;height:2.875em;animation:in-slide .55s 1.25s cubic-bezier(.65,0,.2,1) both}
+.intro-mark svg{display:block;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 .1em .35em rgba(0,0,0,.35))}
+.intro-lock .wm{font-size:1.45em;line-height:1.5;animation:in-word .55s 1.6s cubic-bezier(.2,.7,.2,1) both}
+.intro-lock .wm b{font-size:1.207em;margin-right:.07em}
+.i-tile{transform-origin:32px 32px;animation:in-pop .5s cubic-bezier(.3,1.5,.5,1) both}
+.i-stem,.i-ray{stroke-dasharray:1;animation:in-draw .55s .35s ease-in-out both}
+.i-ray{animation-duration:.35s;animation-delay:.9s}
+.i-leaf{transform-origin:37.5px 14px;animation:in-pop .45s .75s cubic-bezier(.3,1.6,.5,1) both}
+.i-spark{transform-origin:48px 33.5px;animation:in-pop .4s 1.15s cubic-bezier(.3,2,.5,1) both}
+.i-ring{opacity:0;transform-origin:48px 33.5px;animation:in-ring .8s 1.15s ease-out both}
+.intro-hi,.intro-tag{margin:0;font-weight:700;color:var(--gold);font-size:max(18px,.62em);transition:opacity .25s;animation:in-up .5s 1.9s ease-out both}
+.intro-hi{margin-bottom:.7em;color:var(--ink)}.intro-hi b{color:var(--gold)}
+.intro-tag{margin-top:.7em;animation-delay:2.1s}
+.intro-skip{position:absolute!important;left:0;right:0;bottom:max(28px,env(safe-area-inset-bottom));font-size:15px;color:var(--muted);transition:opacity .2s;animation:in-up .4s .8s both}
+@keyframes in-pop{from{opacity:0;transform:scale(0)}to{opacity:1;transform:none}}
+/* .01 past the end, so a round line cap never shows as a dot before the line is drawn */
+@keyframes in-draw{0%{stroke-dashoffset:1.01;opacity:0}1%{opacity:1}100%{stroke-dashoffset:0;opacity:1}}
+@keyframes in-ring{0%{opacity:0;transform:scale(.3)}1%{opacity:.9}to{opacity:0;transform:scale(7)}}
+@keyframes in-slide{from{transform:translateX(var(--dx,0)) scale(1.5)}to{transform:none}}
+@keyframes in-word{from{opacity:0;transform:translateX(-.6em);clip-path:inset(-20% 100% -20% 0)}to{opacity:1;transform:none;clip-path:inset(-20% -5% -20% 0)}}
+@keyframes in-up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+html.intro body>:not(.bg):not(.intro-ov){opacity:0}
+html.intro.intro-out body>:not(.bg):not(.intro-ov){opacity:1;animation:in-up .5s .4s ease-out both}
+html.intro .hero .logo{visibility:hidden}
+.intro-out .intro-ov{pointer-events:none}
+.intro-out .intro-ov::before{opacity:0}
+.intro-out .intro-hi,.intro-out .intro-tag,.intro-out .intro-skip{animation:none;opacity:0}
+.intro-out .intro-ov .intro-lock *{animation:none}
+.intro-out .intro-lock{transition:transform .7s cubic-bezier(.65,0,.2,1)}
+</style>
+<script>
+(function(){
+  var KEY='fios-intro',root=document.documentElement,back=false;
+  if(location.hash||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  /* if this device can't remember that the intro has played, don't play it: it would repeat on every page load */
+  try{if(sessionStorage.getItem(KEY))return;sessionStorage.setItem(KEY,'1')}catch(e){return}
+  try{back=!!JSON.parse(localStorage.getItem('fios-mode'))}catch(e){}
+  var ov=document.createElement('div');ov.className='intro-ov';ov.setAttribute('aria-hidden','true');
+  ov.innerHTML='<p class="intro-hi">'+(back?'<b lang="ga">Fáilte ar ais!</b> Welcome back to':'<b lang="ga">Fáilte!</b> Welcome to')+'</p>'+
+    '<div class="intro-lock"><span class="intro-mark"><svg viewBox="0 0 64 64"><rect class="i-tile" width="64" height="64" rx="15" fill="#16324F"/>'+
+    '<path class="i-stem" pathLength="1" d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/>'+
+    '<path class="i-leaf" d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/>'+
+    '<path class="i-ray" pathLength="1" d="M15 33.5h26" stroke="#4FC3C3" stroke-width="5.5" stroke-linecap="round"/>'+
+    '<circle class="i-ring" cx="48" cy="33.5" r="6" fill="none" stroke="#FFD166" stroke-width="1"/><circle class="i-spark" cx="48" cy="33.5" r="3.8" fill="#FFD166"/></svg></span>'+
+    '<span class="wm"><b>fios</b> learning</span></div><p class="intro-tag">Grow what you know</p><span class="intro-skip">Tap or press any key to skip</span>';
+  root.classList.add('intro');document.body.appendChild(ov);
+  var lock=ov.querySelector('.intro-lock'),mark=ov.querySelector('.intro-mark'),EV=['pointerdown','keydown','wheel','touchmove'],left=false;
+  mark.style.setProperty('--dx',(lock.offsetWidth-mark.offsetWidth)/2+'px');
+  function done(){root.classList.remove('intro','intro-out');ov.remove()}
+  function leave(){
+    if(left)return;left=true;clearTimeout(timer);
+    EV.forEach(function(e){removeEventListener(e,leave)});
+    var to=document.querySelector('.hero .logo');
+    if(to){
+      var a=lock.getBoundingClientRect(),b=to.getBoundingClientRect(),k=b.width/a.width;
+      root.classList.add('intro-out');lock.getBoundingClientRect();
+      lock.style.transform='translate('+(b.left-a.left)+'px,'+(b.top+b.height/2-a.top-a.height*k/2)+'px) scale('+k+')';
+    }else root.classList.add('intro-out');
+    setTimeout(done,920);
+  }
+  var timer=setTimeout(leave,3200);
+  EV.forEach(function(e){addEventListener(e,leave,{passive:true})});
+})();
+</script>
+
+<style>
 .hero{padding-top:clamp(34px,6vw,76px);padding-bottom:18px;display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,380px);gap:8px 40px;align-items:start}
 .hero .kicker{grid-column:1/-1}
 .hero-td{align-self:center}
