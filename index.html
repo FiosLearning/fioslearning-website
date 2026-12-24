@@ -186,7 +186,7 @@ html.intro .hero .logo{visibility:hidden}
   <div class="kicker"><a class="logo" href="./" aria-label="FIOS Learning home"><svg viewBox="0 0 64 64" width="46" height="46" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#16324F"/><path d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/><path d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/><path d="M15 33.5h26" stroke="#4FC3C3" stroke-width="5.5" stroke-linecap="round"/><circle cx="48" cy="33.5" r="3.8" fill="#FFD166"/></svg><span class="wm"><b>fios</b> learning</span></a><span class="tagl">Grow what you know</span></div>
   <div class="hero-main">
   <h1>Free science resources for Irish schools<span>Tell us who you are and we&#8217;ll show you what you need.</span></h1>
-  <div class="stats" id="stats"><div><b>161</b>chapters</div><div><b>4,998</b>resources</div><div><b>2,659</b>key words</div><div><b>113</b>lesson cards</div><div><b>6</b>courses</div></div>
+  <div class="stats" id="stats"><div><b>161</b>chapters</div><div><b>5,526</b>resources</div><div><b>2,659</b>key words</div><div><b>113</b>lesson cards</div><div><b>6</b>courses</div></div>
   <div class="who" id="who">
     <a class="pick" href="teach/" data-m="teacher"><span class="pe" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0B1A2B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M7 9h6M7 12h4"/></svg></span><span class="pt"><strong>I&#8217;m a teacher</strong><small>Lesson plans, slides, worksheets, tests and schemes of work. No games or points.</small></span><span class="pa" aria-hidden="true">→</span></a>
     <a class="pick st" href="learn/" data-m="student"><span class="pe" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0B1A2B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg></span><span class="pt"><strong>I&#8217;m a student</strong><small>Revise chapter by chapter with notes, quizzes, flashcards and games.</small></span><span class="pa" aria-hidden="true">→</span></a>
@@ -314,6 +314,12 @@ html.intro .hero .logo{visibility:hidden}
 .doors.lc .door{min-height:clamp(340px,50vh,440px)}
 /* four across: the picture sits above the words, on the card's own colour */
 @media(min-width:1080px){.doors.lc .door{justify-content:flex-start}.doors.lc svg.scene{height:auto;bottom:auto;aspect-ratio:600/640}.doors.lc .txt{flex:1;margin-top:150px;padding:34px 20px 20px;display:flex;flex-direction:column;align-items:flex-start;background:linear-gradient(to bottom,transparent,var(--bg) 34px)}.doors.lc .ag{--bg:#1f3a17}.doors.lc .bi{--bg:#34123a}.doors.lc .ch{--bg:#35110a}.doors.lc .ph{--bg:#0f2038}.doors.lc .door{background:var(--bg)}.doors.lc h3{font-size:25px}.doors.lc p{font-size:1rem;margin:8px 0 14px}.doors.lc .go{margin-top:auto;padding:12px 18px}}
+.hol{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px clamp(20px,3vw,40px);align-items:center;margin-top:16px;padding:clamp(18px,2.4vw,26px);border-radius:26px;background:linear-gradient(100deg,#2b1640,#123a5e 45%,#1c4a35 75%,#5a4413);border:1px solid var(--line);box-shadow:0 18px 50px rgba(0,0,0,.4);color:#fff;text-decoration:none;transition:transform .25s ease,border-color .2s}
+.hol:hover,.hol:focus-visible{transform:translateY(-4px);border-color:var(--gold)}
+.hol h2{font-size:clamp(26px,3vw,34px);font-weight:800}.hol p{margin:8px 0 16px;font-size:1.06rem;max-width:46ch;text-wrap:pretty}
+.hol .go{background:#ffd166;color:#173a24}.hol:hover .go{gap:16px}
+.hs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1.2vw,16px)}.hs svg{display:block;width:100%;height:auto}
+@media(max-width:680px){.hol{grid-template-columns:minmax(0,1fr)}.hs{order:-1;max-width:440px}}
 .aac{display:flex;align-items:center;gap:16px 20px;margin-bottom:clamp(14px,1.8vw,22px);padding:clamp(18px,2.4vw,26px);border-radius:26px;background:linear-gradient(100deg,#34123a,#35110a 50%,#0f2038);border:1px solid var(--line);box-shadow:0 18px 50px rgba(0,0,0,.4);color:#fff;text-decoration:none;transition:transform .25s ease,border-color .2s}
 .aac:hover,.aac:focus-visible{transform:translateY(-4px);border-color:var(--gold)}
 .aac .ae{flex:none;width:60px;height:60px;border-radius:18px;background:rgba(255,255,255,.14);display:grid;place-items:center;font-size:32px}
@@ -329,10 +335,18 @@ html.intro .hero .logo{visibility:hidden}
 </style>
 <main class="wrap" id="subjects">
   <div class="new"><b>Just added</b><a href="biology/"><span aria-hidden="true">🧬</span> Leaving Cert Biology</a><a href="chemistry/"><span aria-hidden="true">⚗️</span> Leaving Cert Chemistry</a><a href="ty/#bank"><span aria-hidden="true">🧲</span> TY one-off lessons</a></div>
-  <a class="aac" href="holidays/" style="margin-top:16px;background:linear-gradient(100deg,#2b1a45,#0f3a4a 38%,#2f5d22 70%,#0e5a80)">
-    <span class="ae" aria-hidden="true">🎄</span>
-    <span class="at"><strong>Holiday science</strong><small>Quizzes, word searches, bingo and challenges for Halloween, Christmas, Easter and summer. 1st to 6th year.</small></span>
-    <span class="go">Pick your year <span aria-hidden="true">→</span></span>
+  <a class="hol" href="holidays/">
+    <div class="ht">
+      <h2>Holiday science</h2>
+      <p>Quizzes, word searches, bingo and challenges for Halloween, Christmas, Easter and summer. 1st to 6th year.</p>
+      <span class="go">Pick your year <span aria-hidden="true">→</span></span>
+    </div>
+    <div class="hs" aria-hidden="true">
+      <svg viewBox="0 0 160 160"><circle cx="80" cy="80" r="77" fill="#3b1d52"/><circle cx="112" cy="46" r="20" fill="#fdf3cf"/><g fill="#fff"><circle cx="40" cy="42" r="2"/><circle cx="66" cy="28" r="1.6"/><circle cx="28" cy="74" r="1.6"/></g><path d="M80 72q-2-14 8-20" fill="none" stroke="#8cc152" stroke-width="7" stroke-linecap="round"/><g fill="#f08a35"><ellipse cx="56" cy="100" rx="24" ry="29"/><ellipse cx="104" cy="100" rx="24" ry="29"/></g><ellipse cx="80" cy="100" rx="25" ry="32" fill="#ff9f4a"/><g fill="#3b1d52"><path d="M56 96l9-14 9 14zM86 96l9-14 9 14z"/><path d="M50 106q30 12 60 0-8 20-30 20t-30-20z"/></g></svg>
+      <svg viewBox="0 0 160 160"><circle cx="80" cy="80" r="77" fill="#17507f"/><g fill="none" stroke="#eaf7ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><g id="hfl"><path d="M80 80V26M66 34l14 14 14-14"/></g><use href="#hfl" transform="rotate(60 80 80)"/><use href="#hfl" transform="rotate(120 80 80)"/><use href="#hfl" transform="rotate(180 80 80)"/><use href="#hfl" transform="rotate(240 80 80)"/><use href="#hfl" transform="rotate(300 80 80)"/></g><circle cx="80" cy="80" r="7" fill="#ffd166"/></svg>
+      <svg viewBox="0 0 160 160"><defs><clipPath id="hegg"><path d="M80 30C103 30 116 66 116 88a36 36 0 0 1-72 0C44 66 57 30 80 30z"/></clipPath><clipPath id="hc3"><circle cx="80" cy="80" r="77"/></clipPath></defs><circle cx="80" cy="80" r="77" fill="#2f7a55"/><g clip-path="url(#hegg)"><rect width="160" height="160" fill="#fff3d6"/><path d="M36 60q11-14 22 0t22 0 22 0 22 0" fill="none" stroke="#f0a3cb" stroke-width="9"/><path d="M36 100q11-14 22 0t22 0 22 0 22 0" fill="none" stroke="#4fc3c3" stroke-width="9"/><g fill="#ff8a65"><circle cx="60" cy="80" r="5"/><circle cx="80" cy="80" r="5"/><circle cx="100" cy="80" r="5"/></g></g><g clip-path="url(#hc3)"><path d="M0 122q40-14 80-4t80 0v42H0z" fill="#8cc152"/><path d="M36 122l5-18 5 16 6-13 3 15M104 121l5-16 5 14 7-14 2 17" fill="none" stroke="#8cc152" stroke-width="5" stroke-linejoin="round"/></g></svg>
+      <svg viewBox="0 0 160 160"><defs><clipPath id="hc4"><circle cx="80" cy="80" r="77"/></clipPath></defs><circle cx="80" cy="80" r="77" fill="#7cc7e8"/><g stroke="#ffd166" stroke-width="6" stroke-linecap="round"><path d="M80 22v-8M46 34l-6-7M114 34l6-7M34 66l-9-2M126 66l9-2"/></g><circle cx="80" cy="66" r="32" fill="#ffd166"/><g clip-path="url(#hc4)"><path d="M0 94q13-10 27 0t27 0 27 0 27 0 27 0 27 0v66H0z" fill="#1d6fb0"/><path d="M0 118q13-8 27 0t27 0 27 0 27 0 27 0 27 0" fill="none" stroke="#9fe3e3" stroke-width="4"/><path d="M0 138q50-14 160 0v22H0z" fill="#f3d9a0"/></g></svg>
+    </div>
   </a>
   <h2 class="lvl" id="lvl-lc">Leaving Cert</h2>
   <a class="aac" href="aac/">
@@ -570,7 +584,7 @@ html.intro .hero .logo{visibility:hidden}
     </div>
     <div class="acard">
       <h3><span aria-hidden="true">📚</span> What’s inside</h3>
-      <p>Every chapter has <b>revision notes, worksheets, key words and a quiz</b>. On top of that there are games, experiments, practice papers, revision planners and, for Physics and Chemistry, chapter posters and a formulae sheet. Physics, Biology and Ag Science have <b>teaching PowerPoints</b> for class.</p>
+      <p>Every chapter has <b>revision notes, worksheets, key words and a quiz</b>. On top of that there are games, experiments, practice papers, revision planners and, for Physics and Chemistry, chapter posters and a formulae sheet. Physics, Biology and Ag Science have <b>teaching PowerPoints</b> for class. <a href="holidays/" style="color:var(--gold)">Holiday science</a> has quizzes and puzzles for Halloween, Christmas, Easter and summer.</p>
       <p>Search every subject at once from the box at the top of this page, or use the <a href="find/" style="color:var(--gold)">Resource Finder</a> to filter by year group, subject and resource type.</p>
     </div>
     <div class="acard">
@@ -715,17 +729,23 @@ function loadExtra(){
   const mi=J('ty/missions/missions.json').then(M=>{const n=11;CH.t[n]='TY Missions';D.r.push(['t',0,'TY Physics Missions','One-off 50-minute missions with a PowerPoint, worksheet and teacher guide',n,'','ty/#missions','Missions']);
     for(const x of M.missions)D.r.push(['t',1,'Mission '+x.n+': '+x.title,x.big+' '+x.blurb+' '+x.strand,n,'','ty/#m-missions-'+x.n,'Mission'])});
   const pk=J('ty/packs/index.json').then(P=>P.packs.forEach((p,i)=>{const n=901+i,u='ty/#packs-'+p.id;CH.t[n]=p.title;D.r.push(['t',0,p.title,p.blurb+' '+p.files.map(f=>f.title).join(' '),n,'',u,'Pack'])}));
-  return Promise.all([jt,ty,mi,bk,pk].map(p=>p.catch(e=>console.error(e))));
+  /* Holiday science: one row per set, listed under the subject it belongs to */
+  const ho=J('holidays/sets/index.json').then(H=>{CH.t[950]='Holiday science';for(const id in H){
+    const m=H[id],p=id.split('-'),h=p.pop(),s={biology:'b',chemistry:'c',physics:'p',ag:'a'}[p[1]]||(p[0]==='ty'?'t':'j'),hol=h[0].toUpperCase()+h.slice(1);
+    D.r.push([s,2,hol+' science: '+m.title,(p[0]==='ty'?'TY':p[0]+' year')+' holiday quizzes, word search, crossword, bingo and challenges: '+m.rounds.concat(m.quiz2.topics).join(', '),s==='t'?950:0,'','holidays/#'+id,'Holiday set'])}});
+  return Promise.all([jt,ty,mi,bk,pk,ho].map(p=>p.catch(e=>console.error(e))));
 }
 /* JC Science by Theme is not in the search index, so its totals are added here.
    files = PDFs and PowerPoints in jc-themes/files/ and jc-themes/slides/; tools/build_pages.py refreshes them. */
 const JT={files:693,lessons:113};
 /* TY Science is not in the search index either: files = PDFs and PowerPoints under ty/. Subjects (7) = Ag, Physics, Chemistry, Biology, JC Science, JC Science by Theme, TY Science. */
 const TY={files:2289};
+/* Holiday science: 48 sets, each with 2 quizzes and 9 printable sheets */
+const HS={files:48*11};
 Promise.all([fetch('search.json').then(r=>r.json()),fetch('search-j.json').then(r=>r.json()).catch(()=>({ch:[],r:[]}))]).then(([d,j])=>{
   d.ch.j=j.ch;d.r=d.r.concat(j.r);
   D=d;for(const s of ['a','p','c','b','j'])for(const [n,t] of d.ch[s])CH[s][n]=t;
-  const kw=d.r.filter(r=>r[1]===3).length,rs=d.r.filter(r=>r[1]===2).length+JT.files+TY.files;
+  const kw=d.r.filter(r=>r[1]===3).length,rs=d.r.filter(r=>r[1]===2).length+JT.files+TY.files+HS.files;
   $('stats').innerHTML=`<div><b>${d.ch.a.length+d.ch.p.length+d.ch.c.length+d.ch.b.length+d.ch.j.length}</b>chapters</div><div><b>${rs.toLocaleString()}</b>resources</div><div><b>${kw.toLocaleString()}</b>key words</div><div><b>${JT.lessons}</b>lesson cards</div><div><b>6</b>courses</div>`;
   wotd();if(q.value)search(q.value);
   loadExtra().then(()=>{if(q.value)search(q.value)});
