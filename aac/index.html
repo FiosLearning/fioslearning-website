@@ -20,9 +20,9 @@
 <main id="main">
 <div class="lead"><h1>AAC investigations</h1><p>Which subject is your AAC for?</p></div>
 <div class="grid" style="margin-top:12px">
-  <a class="card opt" href="../biology/#aac" style="border-top-color:var(--bi)"><b>Biology</b><span><strong>Biology in Practice.</strong> The 2027 topic: membranes, osmosis and food preservation.</span><em style="color:var(--bi)">Open the Biology AAC →</em></a>
-  <a class="card opt" href="../chemistry/#aac" style="border-top-color:var(--ch)"><b>Chemistry</b><span><strong>Chemistry in Practice.</strong> The 2027 topic: the rate of a chemical reaction and the factors that affect it.</span><em style="color:var(--ch)">Open the Chemistry AAC →</em></a>
-  <a class="card opt" href="../physics/#aac" style="border-top-color:var(--ph)"><b>Physics</b><span><strong>Physics in Practice.</strong> The 2027 topic: sustainable practices in the home and ways of reducing domestic energy losses.</span><em style="color:var(--ph)">Open the Physics AAC →</em></a>
+  <a class="card opt" href="../biology/#aac" style="border-top-color:var(--bi)"><b>Biology</b><span><strong>Biology in Practice.</strong> The 2027 topic: membranes, osmosis and food preservation.</span><span class="due" data-d="2027-02-26">Final date: <strong>26 February 2027</strong></span><em style="color:var(--bi)">Open the Biology AAC →</em></a>
+  <a class="card opt" href="../chemistry/#aac" style="border-top-color:var(--ch)"><b>Chemistry</b><span><strong>Chemistry in Practice.</strong> The 2027 topic: the rate of a chemical reaction and the factors that affect it.</span><span class="due" data-d="2027-04-23">Final date: <strong>23 April 2027</strong></span><em style="color:var(--ch)">Open the Chemistry AAC →</em></a>
+  <a class="card opt" href="../physics/#aac" style="border-top-color:var(--ph)"><b>Physics</b><span><strong>Physics in Practice.</strong> The 2027 topic: sustainable practices in the home and ways of reducing domestic energy losses.</span><span class="due" data-d="2026-12-11">Final date: <strong>11 December 2026</strong></span><em style="color:var(--ph)">Open the Physics AAC →</em></a>
 </div>
 <h2 class="sh">The same in all three subjects</h2>
 <div class="card papers" style="margin:0"><dl style="margin:0">
@@ -31,13 +31,14 @@
   <div><dt>Report</dt><dd>No more than 1500 words and 20 images</dd></div>
   <div><dt>Time</dt><dd>About 20 hours, in six stages</dd></div>
 </dl></div>
-<div class="tip"><b>Your own work.</b> The report must be entirely your own, and anything that is not yours, including AI output, must be referenced. A new brief comes out every year, so check yours with your teacher.</div>
+<div class="tip"><b>Your own work.</b> The report must be entirely your own, and anything that is not yours, including AI output, must be referenced. The topics and dates here are for the 2027 Leaving Cert. Your school may set an earlier date, so check with your teacher.</div>
 </main>
 <footer class="foot"><div class="w">FIOS Learning: free science resources for Irish schools, with no sign-up and no ads.</div></footer>
 <script>
 (function(){
 var mode="";try{mode=JSON.parse(localStorage.getItem("fios-mode"))}catch(e){}
 var q=/[?&]as=(teacher|student)/.exec(location.search);if(q)mode=q[1];
+document.querySelectorAll(".due").forEach(function(e){var p=e.dataset.d.split("-");if(new Date()>=new Date(+p[0],p[1]-1,+p[2]+1))e.append(" (now passed)")});
 var b=document.querySelector(".top .back");
 if(mode==="teacher"){b.href="../teach/";b.lastChild.textContent=" Teacher page";document.querySelector(".top .in").insertAdjacentHTML("beforeend",'<span class="pill">Teacher</span>')}
 else if(mode==="student"){b.href="../learn/";b.lastChild.textContent=" Student page"}
