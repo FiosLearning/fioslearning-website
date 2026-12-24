@@ -59,10 +59,13 @@ main{max-width:1160px}
 .st{margin-top:auto;background:var(--spark);color:var(--night);font-weight:700;min-height:44px;display:inline-flex;align-items:center;padding:4px 18px;border-radius:12px}
 .oops{padding:40px 0;display:grid;gap:14px;justify-items:start}
 
+.go2{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px}
+.r.big:hover{transform:none;border-color:var(--line)}
+
 /* one resource */
 .bar{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-bottom:16px}
 .bt{flex:1 1 260px}.bt h1{font-size:clamp(22px,3vw,29px);font-weight:800}#app .bt p{color:var(--muted)}
-.acts{display:flex;gap:8px}
+.acts{display:flex;flex-wrap:wrap;gap:8px}
 .pn{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-top:18px}
 .scr{overflow-x:auto;border-radius:16px;background:#e3e8de;padding:16px 0 0}
 .play{background:var(--d);border-radius:16px;padding:0;overflow:hidden;color:#18231c}

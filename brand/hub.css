@@ -64,7 +64,7 @@ label.lb{display:block;font-weight:700;font-size:15px;margin:22px 0 6px}
 .papers dt{font-weight:700}.papers dd{margin:0;color:var(--muted)}
 .sub{display:flex;flex-direction:column;gap:4px;padding:16px;min-height:104px;border-radius:16px;background:var(--c);color:#fff;text-decoration:none}
 .sub:hover{color:#fff;filter:brightness(1.08)}
-.sub b{font-family:Sora,sans-serif;font-size:17px;line-height:1.2}.sub span{font-size:14px;opacity:.92}
+.sub b{font-family:Sora,sans-serif;font-size:17px;line-height:1.2}.sub span{font-size:14px}
 .opt{display:flex;flex-direction:column;gap:8px;padding:20px;text-decoration:none;color:var(--ink);border-top:5px solid var(--jc)}
 .opt b{font-family:Sora,sans-serif;font-weight:800;font-size:22px}
 .opt span{color:var(--muted);font-size:16px}

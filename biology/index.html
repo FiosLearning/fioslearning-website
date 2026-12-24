@@ -3877,6 +3877,32 @@ route=function(){
 try{new MutationObserver(function(){app.querySelectorAll('.crumb a').forEach(function(a){if(a.textContent.trim()==='Study')a.textContent='Revise'})}).observe(app,{childList:true})}catch(e){}
 
 </script>
+<script>
+/* Search inside the subject also finds key words (defs.json), as the landing page search does */
+(function(){
+  if(typeof search!=='function')return;
+  var _searchK=search,KD=null,KL=null;
+  function kwGet(cb){if(KD)return cb();if(typeof DEFS!=='undefined'&&DEFS){KD=DEFS;return cb()}
+    if(!KL)KL=fetch('defs.json').then(function(r){return r.json()}).then(function(j){KD=j}).catch(function(){KD=[]});KL.then(cb)}
+  search=function(t){
+    _searchK(t);
+    var w=String(t||'').toLowerCase().trim();if(w.length<2)return;
+    kwGet(function(){try{
+      if(q.value.toLowerCase().trim()!==w)return;
+      var h2=app.querySelector('h2');if(!h2)return;
+      var old=document.getElementById('kwres');if(old)old.remove();
+      var words=w.split(/\s+/),hits=KD.filter(function(x){var hay=(x.t+' '+x.d).toLowerCase();return words.every(function(v){return hay.indexOf(v)>-1})});
+      if(!hits.length)return;
+      var wb=new RegExp('(^|[^a-z])'+w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'));function rk(x){var s=x.t.toLowerCase().replace(/\s*\(.*?\)\s*/g,'').trim();return s===w?0:wb.test(s)?1:s.indexOf(w)>-1?2:3}hits.sort(function(a,b){return rk(a)-rk(b)||a.c-b.c});
+      var o='<h3 class="sgh">Key words <small>('+hits.length+')</small></h3><div class="tiles">'+hits.slice(0,12).map(function(x){var cn=+x.c,cc=D.chapters[cn-1],d=x.d.length>90?x.d.slice(0,88).replace(/\s+\S*$/,'')+'…':x.d;
+        return '<a class="tile" style="--c:'+col(cn)+'" href="#ch'+pad(cn)+'"><span class="e">🔑</span><span><b>'+esc(x.t)+'</b><small>Ch '+cn+(cc?': '+esc(ttl(cc)):'')+' · '+esc(d)+'</small></span></a>'}).join('')+'</div>'+(hits.length>12?'<p class="sec-s">Showing the closest 12 of '+hits.length+'. Add another word to narrow it down.</p>':'');
+      var box=document.createElement('div');box.id='kwres';box.innerHTML=o;
+      var none=app.querySelector('h2 + p.sec-s');if(none&&/Nothing found/.test(none.textContent))none.remove();
+      if(/^0 /.test(h2.textContent))h2.textContent=hits.length+' key word'+(hits.length===1?'':'s')+' for “'+String(t).trim()+'”';h2.parentNode.insertBefore(box,h2.nextSibling);
+    }catch(e){}});
+  };
+})();
+</script>
 <script src="../site.js" defer></script>
 </body>
 </html>

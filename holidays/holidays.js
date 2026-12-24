@@ -64,11 +64,12 @@ function start(){
   <h2 class="q">Which year group?</h2><div class="two"><section><h3>Junior Cycle</h3><p>Pick a year, then a holiday.</p><div class="yrs">${['1st','2nd','3rd'].map(card).join('')}</div></section><section><h3>Senior Cycle</h3><p>5th and 6th year pick a subject too.</p><div class="yrs">${['ty','5th','6th'].map(card).join('')}</div></section></div>`}
 const subjects=y=>trail(y)+`<h1 class="q" tabindex="-1">Which subject?</h1><div class="four">${Object.keys(SUBJ).map(s=>`<a class="pick" href="#${y}-${s}"><svg viewBox="-20 -9 88 66" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="background:${SC[s]}" aria-hidden="true">${SI[s]}</svg><span class="txt"><b>${SUBJ[s][0]}</b><span>${SUBJ[s][1]}</span></span></a>`).join('')}</div>`;
 const holidays=(y,s)=>{const k=s?y+'-'+s:y;return trail(y,s)+`<h1 class="q" tabindex="-1">Which holiday?</h1><div class="four">${Object.keys(HOL).map(h=>`<a class="pick" href="#${k}-${h}">${scene(h)}<span class="txt"><b>${HOL[h][0]}</b><span>${esc(SETS[k+'-'+h].title)}</span></span></a>`).join('')}</div>`};
+const ppt=(id,slug,name)=>`<a class="btn" href="files/${id}-${slug}.pptx" download aria-label="Download ${name} as a PowerPoint">Download PowerPoint</a>`;
 function results(y,s,h){
   const k=s?y+'-'+s:y,id=k+'-'+h,m=SETS[id],list=a=>`<ol>${a.map(x=>`<li>${sup(x)}</li>`).join('')}</ol>`;
   return trail(y,s,h)+`<section class="ban" style="background:${HOL[h][1]}"><div><p>${who(y,s)}, ${HOL[h][0]}</p><h1 tabindex="-1">${esc(m.title)}</h1><p>Two quizzes for the whole class, and nine activities to print.</p></div>${scene(h)}</section>
   <div class="swh" role="group" aria-label="Switch holiday">${Object.keys(HOL).map(x=>`<a href="#${k}-${x}"${x===h?' aria-current="page"':''}>${HOL[x][0]}</a>`).join('')}</div>
-  <div class="res">${RES.map(([slug,ic,name,text],i)=>`<a class="r${i<2?' big':''}" href="#${id}/${slug}">${icon(ic)}<h2>${name}</h2><p>${sup(text(m))}</p>${i===0?list(m.rounds):i===1?list(m.quiz2.topics):''}<span class="st">${i<2?'Play':'Open and print'}</span></a>`).join('')}</div>`}
+  <div class="res">${RES.map(([slug,ic,name,text],i)=>i<2?`<article class="r big">${icon(ic)}<h2>${name}</h2><p>${sup(text(m))}</p>${list(i?m.quiz2.topics:m.rounds)}<div class="go2"><a class="btn gold" href="#${id}/${slug}" aria-label="Play ${name}">Play here</a>${ppt(id,slug,name)}</div></article>`:`<a class="r" href="#${id}/${slug}">${icon(ic)}<h2>${name}</h2><p>${sup(text(m))}</p><span class="st">Open and print</span></a>`).join('')}</div>`}
 
 /* ---------- one resource ---------- */
 let stop=()=>{};
@@ -91,7 +92,7 @@ function sheet(id,h,slug,D){
 const FS=()=>document.fullscreenElement||document.webkitFullscreenElement;
 function player(id,h,slug,D,make){
   const T=THEME[h];
-  frame(id,h,slug,D,`<div class="play" id="play" style="--d:${T.d};--t:${T.t};--a:${T.a};--g:${T.g}"><div class="stage" id="stage"></div><div class="ctl" id="ctl"></div></div>`,'<button class="btn gold" type="button" id="full">Full screen</button>');
+  frame(id,h,slug,D,`<div class="play" id="play" style="--d:${T.d};--t:${T.t};--a:${T.a};--g:${T.g}"><div class="stage" id="stage"></div><div class="ctl" id="ctl"></div></div>`,ppt(id,slug,RES.find(r=>r[0]===slug)[2])+'<button class="btn gold" type="button" id="full">Full screen</button>');
   const play=$('play'),stage=$('stage'),ctl=$('ctl'),svg=n=>`<svg viewBox="0 0 200 200" aria-hidden="true">${D.art[n]}</svg>`;
   const canFull=!!(play.requestFullscreen||play.webkitRequestFullscreen);
   /* a long answer shrinks a little rather than spilling out of its box */
