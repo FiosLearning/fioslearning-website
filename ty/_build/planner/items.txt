@@ -386,3 +386,8 @@ Bottle rocket launch kit (pump with gauge, ball needle, cork, 2 bricks, 3 canes)
 Bits to build seabeds (books, yogurt pots, small boxes)|HOME|S|box: things to build*
 Binoculars (if you have them)|LAB|R|:
 Heavy bag or medicine ball, and a wheeled chair|SCH|R|: heavy bag*
+Plaster of Paris|CR|C|kg: plaster of paris
+Dust mask|HW|R|: dust mask*
+Dog hair and a scrap of fake fur|HOME|S|small bag: dog hair*; fake fur*
+Twigs and moss|HOME|S|box:
+School camera (optional)|SCH|R|:

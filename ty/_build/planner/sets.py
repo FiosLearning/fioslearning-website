@@ -14,6 +14,7 @@ SETS = {
     "grow-it-sell-it": ("business3 nature2 food1", [1, 2, 3, 4, 9], [10, 11, 12]),
     "fashion-lab": ("art3 climate1 business1", [], []),
     "ocean-ireland": ("nature2 climate2 build1", [3, 4, 9], []),
+    "cryptid-files": ("crime3 nature2 debate1", [10], []),
     "ai-and-science": ("tech3 debate2", [], []),
     "lc-tasters": ("careers3", [12, 1, 2], []),
     "funfair-forces": ("build2 show2", [], []),
