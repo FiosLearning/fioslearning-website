@@ -3802,6 +3802,321 @@
    ]
   },
   {
+   "id": "ocean-ireland",
+   "title": "Ocean Ireland",
+   "kind": "module",
+   "icon": "🌊",
+   "blurb": "Crews map a hidden seabed, beat the tide and hunt for buried plastic, picking up a secret of the sea each week. Then they build a working submersible and compete on Dive Day.",
+   "shared": [
+    {
+     "file": "teacher-guide.pdf",
+     "title": "Module guide",
+     "note": "How to run the eight weeks, points, assessment and sources",
+     "teacher": true
+    },
+    {
+     "file": "equipment-lists.pdf",
+     "title": "Equipment lists",
+     "note": "Shopping list, then every lesson",
+     "teacher": true
+    },
+    {
+     "file": "printing-checklist.pdf",
+     "title": "Printing checklist",
+     "note": "What to print for a class of 24",
+     "teacher": true
+    },
+    {
+     "file": "rubric.pdf",
+     "title": "Rubric",
+     "note": "Five criteria, 20 marks",
+     "teacher": true
+    },
+    {
+     "file": "quiz-answers.pdf",
+     "title": "Quiz answers",
+     "note": "With a tiebreaker",
+     "teacher": true
+    },
+    {
+     "file": "shore-trip-guide.pdf",
+     "title": "Shore trip guide",
+     "note": "Optional trip to a real rocky shore, with a record sheet",
+     "teacher": true
+    },
+    {
+     "file": "captains-log.pdf",
+     "title": "Captain's Log",
+     "note": "Student booklet: one page a week, for the TY portfolio",
+     "teacher": false
+    },
+    {
+     "file": "role-cards.pdf",
+     "title": "Role cards",
+     "note": "One set per crew, swapped every week",
+     "teacher": false
+    },
+    {
+     "file": "support-sheets.pdf",
+     "title": "Support sheets",
+     "note": "One page a lesson for students who want more structure",
+     "teacher": false
+    },
+    {
+     "file": "quiz.pdf",
+     "title": "End-of-module quiz",
+     "note": "15 questions",
+     "teacher": false
+    },
+    {
+     "file": "leaderboard.pdf",
+     "title": "Leaderboard",
+     "note": "A3 wall chart for sea miles",
+     "teacher": false
+    },
+    {
+     "file": "certificate.pdf",
+     "title": "Certificate",
+     "note": "One for every student",
+     "teacher": false
+    }
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "folder": "L01",
+     "title": "Shoebox Sonar",
+     "topic": "Earth and space",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 25,
+     "laptops": false,
+     "big": "How do you map a seabed that nobody can see?",
+     "blurb": "Crews probe a sealed shoebox, turn the depths into a map and work out what is hiding on the seabed inside. Then they learn how real ships do it with sound.",
+     "extras": [
+      {
+       "file": "seabed-cards.pdf",
+       "title": "Seabed cards",
+       "note": "One sheet per crew",
+       "teacher": false
+      },
+      {
+       "file": "box-recipes.pdf",
+       "title": "Box recipes",
+       "note": "How to build the six mystery boxes. Contains answers",
+       "teacher": true
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 crew poster",
+       "note": "Optional, one per crew",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "folder": "L02",
+     "title": "Beat the Tide",
+     "topic": "Earth and space",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 10,
+     "laptops": false,
+     "big": "How do you know when the sea is coming back?",
+     "blurb": "Crews become human moons, plot a day of tides and then run a rescue desk, where one wrong GO means somebody gets wet.",
+     "extras": [
+      {
+       "file": "rescue-desk-cards.pdf",
+       "title": "Rescue Desk cards",
+       "note": "One set of 8 per crew, with GO and NO GO signs",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 crew poster",
+       "note": "Optional, one per crew",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "folder": "L03",
+     "title": "Layer Cake Sea",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 20,
+     "laptops": false,
+     "big": "Why doesn't the sea just mix?",
+     "blurb": "Four mystery waters, one test tube. Crews race to stack a rainbow without mixing it, then use coloured ice to find out what drives the great ocean currents.",
+     "extras": [
+      {
+       "file": "mystery-waters-mat.pdf",
+       "title": "Mystery waters mat",
+       "note": "One per crew",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 crew poster",
+       "note": "Optional, one per crew",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "folder": "L04",
+     "title": "Rocky Shore Rumble",
+     "topic": "Biology",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 20,
+     "laptops": false,
+     "big": "Who can survive between the tides?",
+     "blurb": "No beach? No problem. Crews walk a paper seashore from splash zone to low water, count what lives there, then fight it out in a game of Shore Trumps.",
+     "extras": [
+      {
+       "file": "paper-shore.pdf",
+       "title": "Paper shore",
+       "note": "Six pages for the wall. Print on A3 if you can",
+       "teacher": false
+      },
+      {
+       "file": "shore-trumps.pdf",
+       "title": "Shore Trumps",
+       "note": "One set of 12 per crew, in colour",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 crew poster",
+       "note": "Optional, one per crew",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "folder": "L05",
+     "title": "Plastic Hunters",
+     "topic": "Environment",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 25,
+     "laptops": false,
+     "big": "How do you find plastic that is almost too small to see?",
+     "blurb": "Every crew gets a tub of beach sand with plastic hidden in it. They have two kinds of water, one sieve and 28 minutes to get it all back.",
+     "extras": [
+      {
+       "file": "sample-recipe.pdf",
+       "title": "Beach sample recipe",
+       "note": "How to make the six tubs. Contains answers",
+       "teacher": true
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 crew poster",
+       "note": "Optional, one per crew",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "folder": "L06",
+     "title": "Under Pressure",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 20,
+     "laptops": false,
+     "big": "What does the deep sea do to anything with air in it?",
+     "blurb": "Students crush air with a syringe, then build a tiny diver that sinks, hovers and rises when they squeeze a bottle. It is the secret behind every submarine.",
+     "extras": [
+      {
+       "file": "diver-card.pdf",
+       "title": "Diver build card",
+       "note": "One per pair",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 crew poster",
+       "note": "Optional, one per crew",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "folder": "L07",
+     "title": "Build a Sub",
+     "topic": "Technology",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 25,
+     "laptops": false,
+     "big": "Can you build a submersible that dives and comes back?",
+     "blurb": "A bottle, a tube, a syringe and some coins. Crews build a working submersible with a real ballast tank, ready for Dive Day.",
+     "extras": [
+      {
+       "file": "sub-build-card.pdf",
+       "title": "Submersible build card",
+       "note": "One per crew",
+       "teacher": false
+      },
+      {
+       "file": "mission-cards.pdf",
+       "title": "Mission cards",
+       "note": "One card per crew",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 crew poster",
+       "note": "Optional, one per crew",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "folder": "L08",
+     "title": "Dive Day",
+     "topic": "Science skills",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 20,
+     "laptops": false,
+     "big": "Whose submersible should Ireland send?",
+     "blurb": "Three dives, one pitch and a panel of judges. Crews put their submersibles to the test and argue for the mission Ireland should fund.",
+     "extras": [
+      {
+       "file": "dive-checklist.pdf",
+       "title": "Dive checklist",
+       "note": "One per crew",
+       "teacher": false
+      },
+      {
+       "file": "judge-sheet.pdf",
+       "title": "Judge's sheet",
+       "note": "One per judge",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 crew poster",
+       "note": "Optional, one per crew",
+       "teacher": false
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "ai-and-science",
    "title": "AI and Science",
    "kind": "unit",
