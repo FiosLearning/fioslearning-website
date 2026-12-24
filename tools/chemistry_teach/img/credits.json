@@ -1,0 +1,362 @@
+{
+ "salt": {
+  "what": "Salt crystals",
+  "alt": "Natural crystals of salt with flat cube faces",
+  "a": "Didier Descouens",
+  "L": "CC BY-SA 4.0",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Selpologne.jpg"
+ },
+ "strider": {
+  "what": "Pond skater",
+  "alt": "A pond skater standing on water",
+  "a": "Bruce J. Marlin",
+  "L": "CC BY-SA 2.5",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Water_strider_G_remigis.jpg"
+ },
+ "ice": {
+  "what": "Ice cubes",
+  "alt": "A pile of clear ice cubes",
+  "a": "Darren Hester",
+  "L": "CC BY-SA 2.5",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Ice_cubes_openphoto.jpg"
+ },
+ "sodium": {
+  "what": "Potassium in water",
+  "alt": "Potassium burning with a lilac flame on water",
+  "a": "Ozone aurora / Philip Evans",
+  "L": "CC BY-SA 3.0",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Potassium_water_20.theora.ogv"
+ },
+ "bromine": {
+  "what": "Bromine",
+  "alt": "A sealed vial of red-brown bromine liquid",
+  "a": "Alchemist-hp (pse-mendelejew.de)",
+  "L": "CC BY-SA 3.0 de",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Bromine_vial_in_acrylic_cube.jpg"
+ },
+ "neon": {
+  "what": "Neon tube",
+  "alt": "A glowing red neon tube in the shape of the letters Ne",
+  "a": "Pslawinski",
+  "L": "CC BY-SA 2.5",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:NeTube.jpg"
+ },
+ "cuso4": {
+  "what": "Copper sulfate",
+  "alt": "Bright blue crystals of copper sulfate",
+  "a": "Stephanb",
+  "L": "CC BY-SA 3.0",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Copper_sulfate.jpg"
+ },
+ "balloon": {
+  "what": "Hot air balloons",
+  "alt": "Hot air balloons in the sky",
+  "a": "DarlArthurS",
+  "L": "CC BY-SA 3.0",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Colorado_Springs_Hot_Air_Balloon_Competition.jpg"
+ },
+ "magnesium": {
+  "what": "Burning magnesium",
+  "alt": "Magnesium burning with a bright white light",
+  "a": "Capt. John Yossarian",
+  "L": "CC BY-SA 3.0",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Magnesium_ribbon_burning.jpg"
+ },
+ "fireworks": {
+  "what": "Fireworks",
+  "alt": "Fireworks bursting in a dark sky",
+  "a": "user:AngMoKio",
+  "L": "CC BY-SA 2.5",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Fireworks4_amk.jpg"
+ },
+ "mendeleev": {
+  "what": "Dmitri Mendeleev",
+  "alt": "Dmitri Mendeleev at his desk",
+  "a": "Unknown author",
+  "L": "Public domain",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:DIMendeleevCab.jpg"
+ },
+ "table1869": {
+  "what": "Mendeleev’s table, 1869",
+  "alt": "Mendeleev’s first printed table, with question marks in the gaps",
+  "a": "Dmitri Mendeleev",
+  "L": "Public domain",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Mendeleev%27s_1869_periodic_table.png"
+ },
+ "rutherford": {
+  "what": "Geiger and Rutherford",
+  "alt": "Hans Geiger and Ernest Rutherford in their laboratory",
+  "a": "Unknown author",
+  "L": "Public domain",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Geiger-Rutherford.jpg"
+ },
+ "crookes": {
+  "what": "Crookes tube",
+  "alt": "A glass tube glowing green, with the shadow of a cross",
+  "a": "D-Kuru",
+  "L": "CC BY-SA 3.0 at",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Crookes_tube-in_use-lateral_view-standing_cross_prPNr%C2%B011.jpg"
+ },
+ "lemons": {
+  "what": "Lemons",
+  "alt": "A whole lemon and two cut lemons",
+  "a": "André Karwath aka Aka",
+  "L": "CC BY 2.5",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Lemon-edit1.jpg"
+ },
+ "litmus": {
+  "what": "Universal indicator paper",
+  "alt": "A roll of universal indicator paper with a colour chart",
+  "a": "Bordercolliez",
+  "L": "CC0",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Universal_indicator_paper.jpg"
+ },
+ "phenol": {
+  "what": "Phenolphthalein at pH 9",
+  "alt": "A beaker of bright pink liquid",
+  "a": "Ben Mills",
+  "L": "Public domain",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Phenolphthalein-at-pH-9.jpg"
+ },
+ "volflask": {
+  "what": "Volumetric flask",
+  "alt": "A 500 cm³ volumetric flask",
+  "a": "Hannes Grobe",
+  "L": "CC BY-SA 2.5",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Volumetric_flask_hg.jpg"
+ },
+ "kmno4": {
+  "what": "Potassium manganate(VII)",
+  "alt": "Dark purple crystals",
+  "a": "Benjah-bmm27",
+  "L": "Public domain",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Potassium-permanganate-sample.jpg"
+ },
+ "starch": {
+  "what": "Starch test",
+  "alt": "Food samples in a white dish, two turned blue-black with iodine",
+  "a": "Flo Sorg",
+  "L": "Public domain",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Jodprobe.jpg"
+ },
+ "pool": {
+  "what": "Swimming pool",
+  "alt": "An outdoor swimming pool",
+  "a": "Gegewitak",
+  "L": "CC BY-SA 4.0",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Swimming_pool.jpg"
+ },
+ "rust": {
+  "what": "Rust",
+  "alt": "A rusted bolt and pipe",
+  "a": "Miskatonic",
+  "L": "CC BY 2.5",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Rust03102006.JPG"
+ },
+ "liberty": {
+  "what": "Statue of Liberty",
+  "alt": "The green Statue of Liberty",
+  "a": "Elcobbola",
+  "L": "Public domain",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty_7.jpg"
+ },
+ "silver": {
+  "what": "Silver crystals",
+  "alt": "Branching crystals of silver",
+  "a": "Alchemist-hp (www.pse-mendelejew.de)",
+  "L": "CC BY-SA 3.0 de",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Silver_crystal.jpg"
+ },
+ "catconv": {
+  "what": "Catalytic converter",
+  "alt": "A car catalytic converter cut open to show the honeycomb",
+  "a": "User Stahlkocher on de.wikipedia",
+  "L": "CC BY-SA 2.0",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Aufgeschnittener_Metall_Katalysator_f%C3%BCr_ein_Auto.jpg"
+ },
+ "hydrangea": {
+  "what": "Hydrangea",
+  "alt": "Blue hydrangea flowers",
+  "a": "Raul654",
+  "L": "CC BY-SA 3.0",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Hydrangea_macrophylla_-_Hortensia_hydrangea.jpg"
+ },
+ "algae": {
+  "what": "Algal bloom",
+  "alt": "A river covered with green algae",
+  "a": "Felix Andrews (Floybix)",
+  "L": "CC BY-SA 3.0",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:River_algae_Sichuan.jpg"
+ },
+ "wwtp": {
+  "what": "Water treatment plant",
+  "alt": "Round settling tanks seen from the air",
+  "a": "Annabel",
+  "L": "CC BY-SA 3.0",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:WWTP_Antwerpen-Zuid.jpg"
+ },
+ "gasflame": {
+  "what": "Gas flame",
+  "alt": "The blue flame of a gas ring",
+  "a": "George Shuklin",
+  "L": "Public domain",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Gas_flame.jpg"
+ },
+ "handwarmer": {
+  "what": "Hand warmer",
+  "alt": "A clear hand warmer with a metal disc",
+  "a": "Velela",
+  "L": "Public domain",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Hand_warmer.jpg"
+ },
+ "bonfire": {
+  "what": "Bonfire",
+  "alt": "Flames of a large bonfire",
+  "a": "Fir0002",
+  "L": "CC BY-SA 3.0",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Large_bonfire.jpg"
+ },
+ "ev": {
+  "what": "Electric car charging",
+  "alt": "A plug in the charging port of an electric car",
+  "a": "Nema Mansuri",
+  "L": "CC BY-SA 4.0",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Nissan_Leaf_charging.jpg"
+ },
+ "refinery": {
+  "what": "Oil refinery",
+  "alt": "An oil refinery with tall fractionating columns",
+  "a": "Walter Siegmund",
+  "L": "CC BY 2.5",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Anacortes_Refinery_31911.JPG"
+ },
+ "bananas": {
+  "what": "Bananas",
+  "alt": "Rows of ripe bananas",
+  "a": "Steve Hopson, www.stevehopson.com",
+  "L": "CC BY-SA 2.5",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Bananas.jpg"
+ },
+ "polish": {
+  "what": "Nail polish remover",
+  "alt": "Bottles of nail polish remover",
+  "a": "Lisa1223S",
+  "L": "CC BY-SA 4.0",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Nagellackentferner.jpg"
+ },
+ "soap": {
+  "what": "Handmade soap",
+  "alt": "Bars of handmade soap",
+  "a": "Malene Thyssen, simplified by HLHJ",
+  "L": "CC BY 2.5",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Handmade_soap_cropped_and_simplified.jpg"
+ },
+ "launch": {
+  "what": "Apollo 11 launch",
+  "alt": "A Saturn V rocket lifting off",
+  "a": "NASA",
+  "L": "Public domain",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Apollo_11_Launch_-_GPN-2000-000630.jpg"
+ },
+ "sandwich": {
+  "what": "Sandwich",
+  "alt": "A sandwich cut in two on a plate",
+  "a": "pdphoto.org",
+  "L": "Public domain",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Sandwich.jpg"
+ },
+ "cabbage": {
+  "what": "Red cabbage indicator",
+  "alt": "Red cabbage juice in different colours",
+  "a": "Supermartl, changed by Haltopub",
+  "L": "CC BY-SA 3.0",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Indicateur_chou_rouge.jpg"
+ },
+ "power": {
+  "what": "Coal power station",
+  "alt": "A coal power station with steam and smoke",
+  "a": "Image by Arnold Paul cropped by Gralo",
+  "L": "CC BY-SA 3.0",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Coal_power_plant_Datteln_2_Crop1.png"
+ },
+ "diamond": {
+  "what": "Rough diamond",
+  "alt": "An uncut diamond",
+  "a": "U.S. Geological Survey",
+  "L": "Public domain",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Rough_diamond.jpg"
+ },
+ "graphite": {
+  "what": "Graphite",
+  "alt": "A grey flaky lump of graphite",
+  "a": "U.S. government",
+  "L": "Public domain",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:GraphiteUSGOV.jpg"
+ },
+ "water": {
+  "what": "Glass of water",
+  "alt": "A glass of water on a table",
+  "a": "deavmi",
+  "L": "CC BY-SA 4.0",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Glass_of_water.jpg"
+ },
+ "escalator": {
+  "what": "Escalator",
+  "alt": "Escalators in a shopping centre",
+  "a": "Gleam",
+  "L": "CC BY-SA 3.0",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Escalator.jpg"
+ },
+ "tree": {
+  "what": "Tree",
+  "alt": "A bright green tree",
+  "a": "Floyd Wilde from Cambridge, New Zealand",
+  "L": "CC BY-SA 2.0",
+  "src": "Wikimedia Commons",
+  "u": "https://commons.wikimedia.org/wiki/File:Bright_green_tree_-_Waikato.jpg"
+ }
+}

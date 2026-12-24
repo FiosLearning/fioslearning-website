@@ -143,7 +143,7 @@ LC = {
     "chemistry": dict(code="c", name="LC Chemistry", long="Leaving Cert Chemistry", accent="#a83a17",
                     order=["Revision Notes", "Keywords and Definitions", "Worked Examples", "Common mistakes", "A3 Poster",
                            "Student Worksheets", "Numerical practice", "Chapter Tests", "Examination Questions", "Exam preparation",
-                           "Flashcards", "Games", "Crosswords and Word Searches", "Simulation"]),
+                           "Flashcards", "Games", "Crosswords and Word Searches", "Simulation", "Teaching PowerPoints"]),
     "ag": dict(code="a", name="LC Ag Science", long="Leaving Cert Agricultural Science", accent="#4f7d1f",
                order=["Student Notes", "Revision Notes", "Key Words", "Diagrams", "Worksheets", "Practical Activities",
                       "Case Studies", "Multiple Choice Questions", "Examination Questions", "Marking Schemes", "Exam Preparation",
