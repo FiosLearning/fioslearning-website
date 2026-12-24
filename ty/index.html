@@ -292,7 +292,7 @@ function optionsCard(){
    (MI?opt("#missions-home","🏠","Missed a class?","At-home version of every mission")+
    opt("#missions-pack","🏅","Passport and certificates","Stamps, class tracker and role cards")+
    opt("#missions-pack","🧰","Equipment lists","What to buy, borrow and box up"):"")+
-   opt("#plan","🗓️","Plan your year","Ways to fill a week, a term or a year")+
+   opt("planner/","🗓️","Plan your year","Your weeks, classes and interests in; a full plan and shopping list out")+
    opt("../find/?s=ty","🔎","Search everything","Find any TY resource by key word")+
    '<button type="button" class="opt" id="opt-any"><span class="e" aria-hidden="true">🎲</span><span><b>Surprise me</b><span>Open a lesson or mission at random</span></span></button>'+
    '</div></section></div>';
@@ -426,7 +426,7 @@ function planPage(){
     ["A full year","Two modules, with missions in the weeks around holidays, trips and work experience","About 25 classes","#modules","Choose two modules"],
     ["Rotating class groups","One module per rotation. Each works alone, so every group can take a different one.","10 classes per group","#modules","Compare modules"],
     ["Poor attendance weeks","Missions. Nothing carries over, so anyone can join on the day.","50 minutes each","#missions","See the missions"]];
-  app.innerHTML='<div class="wrap"><p class="crumb"><a href="#">TY Science</a> › Plan your year</p><section class="sec" style="padding-top:8px"><h2>Plan your TY year</h2><p class="lead">Suggestions only. Modules and missions all stand alone, so mix them to suit your timetable.</p><div class="mods">'+A.map(function(a){return '<a class="mod" href="'+a[3]+'"><div class="body" style="padding-top:20px"><h3 style="color:var(--ink)">'+a[0]+'</h3><p>'+a[1]+'</p><span class="pill plan">'+a[2]+'</span><span class="go">'+a[4]+' →</span></div></a>'}).join("")+'</div></section></div>';
+  app.innerHTML='<div class="wrap"><p class="crumb"><a href="#">TY Science</a> › Plan your year</p><section class="sec" style="padding-top:8px"><h2>Plan your TY year</h2><p class="lead">Suggestions only. Modules and missions all stand alone, so mix them to suit your timetable.</p><p style="margin:0 0 22px"><a class="btn p" href="planner/">Make a plan for my timetable →</a></p><div class="mods">'+A.map(function(a){return '<a class="mod" href="'+a[3]+'"><div class="body" style="padding-top:20px"><h3 style="color:var(--ink)">'+a[0]+'</h3><p>'+a[1]+'</p><span class="pill plan">'+a[2]+'</span><span class="go">'+a[4]+' →</span></div></a>'}).join("")+'</div></section></div>';
   window.scrollTo(0,0);
 }
 function readyText(){var r=MODS.filter(function(m){return m.status==="ready"}).map(function(m){return m.short});
