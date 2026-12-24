@@ -147,7 +147,7 @@ window.FIOS={mode:mode,setMode:setMode,pins:function(){return lget(PK,[])},setPi
 function courseOf(){var here=location.href.split("#")[0].split("?")[0],best=null;
   SUBJECTS.forEach(function(x){if(x[0]&&x[0]!=="find/"&&here.indexOf(ROOT+x[0])===0&&(!best||x[0].length>best[0].length))best=x});
   return best?best[1]:""}
-function hubPage(){var p=location.href.split("#")[0].split("?")[0];return p===ROOT||p===ROOT+"index.html"||/\/(teach|learn|junior|parents)\/(index\.html)?$/.test(p)}
+function hubPage(){var p=location.href.split("#")[0].split("?")[0];return p===ROOT||p===ROOT+"index.html"||/\/(teach|learn|junior|parents|aac)\/(index\.html)?$/.test(p)}
 function pageTitle(){var t=document.title.split(/ [·|] /)[0].replace(/\s+/g," ").trim();return t||"This page"}
 
 /* student view: hide teacher-only resources wherever they appear, including search results that load later */
