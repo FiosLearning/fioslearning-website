@@ -338,7 +338,7 @@ html.intro .hero .logo{visibility:hidden}
   <a class="hol" href="holidays/">
     <div class="ht">
       <h2>Holiday science</h2>
-      <p>Quizzes, word searches, bingo and challenges for Halloween, Christmas, Easter and summer. 1st to 6th year.</p>
+      <p>Quizzes, word searches, board games and challenges for Halloween, Christmas, Easter and summer. 1st to 6th year.</p>
       <span class="go">Pick your year <span aria-hidden="true">→</span></span>
     </div>
     <div class="hs" aria-hidden="true">
@@ -732,7 +732,7 @@ function loadExtra(){
   /* Holiday science: one row per set, listed under the subject it belongs to */
   const ho=J('holidays/sets/index.json').then(H=>{CH.t[950]='Holiday science';for(const id in H){
     const m=H[id],p=id.split('-'),h=p.pop(),s={biology:'b',chemistry:'c',physics:'p',ag:'a'}[p[1]]||(p[0]==='ty'?'t':'j'),hol=h[0].toUpperCase()+h.slice(1);
-    D.r.push([s,2,hol+' science: '+m.title,(p[0]==='ty'?'TY':p[0]+' year')+' holiday quizzes, word search, crossword, bingo and challenges: '+m.rounds.concat(m.quiz2.topics).join(', '),s==='t'?950:0,'','holidays/#'+id,'Holiday set'])}});
+    D.r.push([s,2,hol+' science: '+m.title,(p[0]==='ty'?'TY':p[0]+' year')+' holiday quizzes, word search, crossword, bingo, board game and challenges: '+m.rounds.concat(m.quiz2.topics).join(', '),s==='t'?950:0,'','holidays/#'+id,'Holiday set'])}});
   return Promise.all([jt,ty,mi,bk,pk,ho].map(p=>p.catch(e=>console.error(e))));
 }
 /* JC Science by Theme is not in the search index, so its totals are added here.
@@ -740,8 +740,8 @@ function loadExtra(){
 const JT={files:693,lessons:113};
 /* TY Science is not in the search index either: files = PDFs and PowerPoints under ty/. Subjects (7) = Ag, Physics, Chemistry, Biology, JC Science, JC Science by Theme, TY Science. */
 const TY={files:2289};
-/* Holiday science: 48 sets, each with 2 quizzes and 9 printable sheets */
-const HS={files:48*11};
+/* Holiday science: 48 sets, each with up to 3 quizzes and 13 printable sheets */
+const HS={files:48*11+16*5};
 Promise.all([fetch('search.json').then(r=>r.json()),fetch('search-j.json').then(r=>r.json()).catch(()=>({ch:[],r:[]}))]).then(([d,j])=>{
   d.ch.j=j.ch;d.r=d.r.concat(j.r);
   D=d;for(const s of ['a','p','c','b','j'])for(const [n,t] of d.ch[s])CH[s][n]=t;

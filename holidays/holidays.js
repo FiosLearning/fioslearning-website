@@ -19,7 +19,12 @@ const RES=[
 ['bingo','bingo','Science bingo',()=>'Call the definition, and they find the word. 32 different cards.'],
 ['science-behind-it','read','Science behind it',m=>`“${m.read}” One page to read, then questions.`],
 ['class-challenge','task','Class challenge',m=>`${m.challenge[0]}. ${m.challenge[1]}`],
-['design-and-draw','design','Design and draw',m=>`${m.design[0]}. ${m.design[1]}`]];
+['design-and-draw','design','Design and draw',m=>`${m.design[0]}. ${m.design[1]}`],
+['fact-or-fib','fib','Fact or fib?',()=>'Stand up for fact, sit down for fib. Sixteen surprising sentences on the big screen.',1],
+['board-game','game','Board game',m=>`“${m.board}”. Snakes and ladders, with 24 question cards to cut out.`,1],
+['dont-say-it','say','Don’t say it!',()=>'Describe the science word without the banned words. 24 cards to cut out.',1],
+['colour-by-answer','colour','Colour by answer',()=>'Get the science right to reveal a hidden picture.',1],
+['spot-the-mistakes','spot','Spot the mistakes',m=>`“${m.spot}”. Ten science and safety mistakes to find.`,1]];
 const THEME={halloween:{d:'#2b1a45',t:'#f2edfa',a:'#c2500f',g:'#ffd166',bye:'Happy Halloween!'},christmas:{d:'#0f3a4a',t:'#eaf4f7',a:'#b3262f',g:'#ffd166',bye:'Happy Christmas!'},easter:{d:'#2f5d22',t:'#f0f7e6',a:'#b23a63',g:'#ffe27a',bye:'Happy Easter!'},summer:{d:'#0e5a80',t:'#e6f4fa',a:'#b8430f',g:'#ffd94d',bye:'Have a great summer!'}};
 const sky=(id,a,b)=>`<defs><linearGradient id="${id}" x2="0" y2="1"><stop stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="400" height="300" fill="url(#${id})"/>`;
 const dots=(n,r,c,o=.85)=>Array.from({length:n},(_,i)=>`<circle cx="${(i*i*47+i*131+31)%400}" cy="${(i*i*29+i*71+17)%240}" r="${r*(.6+i%3*.35)}" fill="${c}" opacity="${o}"/>`).join('');
@@ -34,7 +39,7 @@ christmas:()=>sky(g,'#0b2440','#2f7f8f')+`<path d="M0 80q90-60 190-20t210-30v46q
 easter:()=>sky(g,'#8fcdf0','#e8f6dc')+`<g fill="#fff"><ellipse cx="90" cy="62" rx="44" ry="15"/><ellipse cx="112" cy="50" rx="26" ry="17"/><ellipse cx="318" cy="84" rx="38" ry="12"/></g><path d="M0 206q130-54 230-16t170-20v130H0z" fill="#8dbb4a"/><path d="M0 250q160-40 400-8v58H0z" fill="#5f9430"/>`+daff(52,196)+daff(90,214)+daff(352,200)+egg(256,230,'#e26d8f','#fff')+egg(312,240,'#4f9fd0','#ffe27a')+`<g transform="translate(168 214)"><circle cy="-34" r="32" fill="#ffd94d"/><circle cx="-10" cy="-40" r="4" fill="#2b2118"/><circle cx="12" cy="-40" r="4" fill="#2b2118"/><path d="M-6-30h14l-7 9z" fill="#ef7f24"/><path d="M-42-14l13 12 14-14 15 14 14-14 14 14 14-12q4 52-42 52t-42-52z" fill="#fffaf0" stroke="#d8cbb0" stroke-width="2"/></g>`,
 summer:()=>sky(g,'#2ea3d8','#bfeaf5')+`<g transform="translate(300 78)"><g stroke="#ffd94d" stroke-width="8" stroke-linecap="round">${[0,45,90,135,180,225,270,315].map(a=>`<path transform="rotate(${a})" d="M0-54v-16"/>`).join('')}</g><circle r="42" fill="#ffd94d"/></g><path d="M0 160h400v80H0z" fill="#1277a8"/><g fill="none" stroke="#8fdcf0" stroke-width="5" stroke-linecap="round"><path d="M20 184q15-14 30 0t30 0 30 0 30 0"/><path d="M230 200q15-14 30 0t30 0 30 0 30 0"/></g><path d="M196 154h-68q8 24 30 24h16q20 0 22-24z" fill="#fff"/><path d="M160 146V70l40 76z" fill="#e8543f"/><path d="M154 146V88l-28 58z" fill="#fff"/><path d="M0 244q120-34 240-14t160-12v82H0z" fill="#f3d592"/><path transform="translate(300 258)" d="M0-28l8 18 20 2-15 13 5 20-18-11-18 11 5-20-15-13 20-2z" fill="#f0743c"/><g transform="translate(96 262)"><path d="M0-26c22 0 34 20 34 40h-68c0-20 12-40 34-40z" fill="#e9a3a8"/><path d="M0-24v36M-14-18l-8 30M14-18l8 30" stroke="#b9666e" stroke-width="3"/></g>`
 }[h]()}</svg>`};
-const I={quiz:'<path d="M5 8h38v26H5zM24 34v8M15 43h18"/><path d="M19 17q1-5 6-4t4 6q-1 3-5 4v2M24 29v.2"/>',word:'<path d="M6 6h36v36H6zM18 6v36M30 6v36M6 18h36M6 30h36"/><path d="M10 10l28 28" stroke-width="8" opacity=".35"/>',cryptic:'<circle cx="16" cy="18" r="10"/><path d="M23 25l18 17M33 35l5-5M37 39l4-4"/>',cross:'<path d="M18 5h12v38H18zM5 17h38v12H5zM18 17h12M18 29h12"/>',task:'<path d="M18 6h12M20 6v13L8 38q-2 5 4 5h24q6 0 4-5L28 19V6M14 31h20"/>',board:'<path d="M5 7h38v34H5zM5 17h38M5 29h38M18 7v34M31 7v34"/>',code:'<rect x="8" y="21" width="32" height="22" rx="3"/><path d="M14 21v-6q0-10 10-10t10 10v6M24 29v7"/>',who:'<circle cx="24" cy="16" r="10"/><path d="M6 43q2-14 18-14t18 14z"/><path d="M21 14q1-4 4-3t2 4q-2 1-3 3"/>',bingo:'<rect x="6" y="6" width="36" height="36" rx="3"/><path d="M18 6v36M30 6v36M6 18h36M6 30h36"/><circle cx="24" cy="24" r="3" fill="currentColor"/>',read:'<path d="M24 12q-8-6-19-4v30q11-2 19 4 8-6 19-4V8q-11-2-19 4zM24 12v30"/>',design:'<path d="M8 40l3-11L33 7l8 8-22 22zM28 12l8 8M8 40l11-3"/>',answers:'<path d="M9 5h30v38H9zM16 15l3 3 5-6M16 28l3 3 5-6M29 17h4M29 30h4"/>'};
+const I={fib:'<path d="M6 26l8 9L27 14M31 16l12 16M43 16L31 32"/>',game:'<path d="M6 6h36v36H6zM18 6v36M30 6v36M6 18h36M6 30h36" opacity=".45"/><path d="M12 38l6-12M18 40l6-12M14 34l6 3M34 10q-10 4-4 10t-2 10"/>',say:'<path d="M6 8h36v24H24l-10 9v-9H6z"/><path d="M17 14l14 12M31 14L17 26"/>',colour:'<path d="M8 40l3-11L31 9l8 8-20 20zM27 13l8 8"/><path d="M26 41h16"/>',spot:'<circle cx="20" cy="20" r="13"/><path d="M30 30l12 12M20 13v9M20 27v.2"/>',fib:'<path d="M6 26l8 9L27 14M31 16l12 16M43 16L31 32"/>',game:'<path d="M6 6h36v36H6zM18 6v36M30 6v36M6 18h36M6 30h36" opacity=".45"/><path d="M12 38l6-12M18 40l6-12M14 34l6 3M34 10q-10 4-4 10t-2 10"/>',say:'<path d="M6 8h36v24H24l-10 9v-9H6z"/><path d="M17 14l14 12M31 14L17 26"/>',colour:'<path d="M8 40l3-11L31 9l8 8-20 20zM27 13l8 8"/><path d="M26 41h16"/>',spot:'<circle cx="20" cy="20" r="13"/><path d="M30 30l12 12M20 13v9M20 27v.2"/>',quiz:'<path d="M5 8h38v26H5zM24 34v8M15 43h18"/><path d="M19 17q1-5 6-4t4 6q-1 3-5 4v2M24 29v.2"/>',word:'<path d="M6 6h36v36H6zM18 6v36M30 6v36M6 18h36M6 30h36"/><path d="M10 10l28 28" stroke-width="8" opacity=".35"/>',cryptic:'<circle cx="16" cy="18" r="10"/><path d="M23 25l18 17M33 35l5-5M37 39l4-4"/>',cross:'<path d="M18 5h12v38H18zM5 17h38v12H5zM18 17h12M18 29h12"/>',task:'<path d="M18 6h12M20 6v13L8 38q-2 5 4 5h24q6 0 4-5L28 19V6M14 31h20"/>',board:'<path d="M5 7h38v34H5zM5 17h38M5 29h38M18 7v34M31 7v34"/>',code:'<rect x="8" y="21" width="32" height="22" rx="3"/><path d="M14 21v-6q0-10 10-10t10 10v6M24 29v7"/>',who:'<circle cx="24" cy="16" r="10"/><path d="M6 43q2-14 18-14t18 14z"/><path d="M21 14q1-4 4-3t2 4q-2 1-3 3"/>',bingo:'<rect x="6" y="6" width="36" height="36" rx="3"/><path d="M18 6v36M30 6v36M6 18h36M6 30h36"/><circle cx="24" cy="24" r="3" fill="currentColor"/>',read:'<path d="M24 12q-8-6-19-4v30q11-2 19 4 8-6 19-4V8q-11-2-19 4zM24 12v30"/>',design:'<path d="M8 40l3-11L33 7l8 8-22 22zM28 12l8 8M8 40l11-3"/>',answers:'<path d="M9 5h30v38H9zM16 15l3 3 5-6M16 28l3 3 5-6M29 17h4M29 30h4"/>'};
 const icon=k=>`<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[k]}</svg>`;
 const SI={biology:'<path d="M14 5c0 18 20 20 20 38M34 5c0 18-20 20-20 38M17 13h14M17 35h14M20 20h8M20 28h8"/>',chemistry:I.task,physics:'<ellipse cx="24" cy="24" rx="20" ry="8"/><ellipse cx="24" cy="24" rx="20" ry="8" transform="rotate(60 24 24)"/><ellipse cx="24" cy="24" rx="20" ry="8" transform="rotate(120 24 24)"/><circle cx="24" cy="24" r="2"/>',ag:'<path d="M24 44V14M24 14q-7-5 0-11 7 6 0 11M24 24q-11 0-12-11 11 0 12 11M24 24q11 0 12-11-11 0-12 11M24 35q-11 0-12-11 11 0 12 11M24 35q11 0 12-11-11 0-12 11"/>'};
 const SC={biology:'#8f2f5f',chemistry:'#a3470f',physics:'#17406b',ag:'#2c5a1f'};
@@ -64,18 +69,19 @@ function start(){
   <h2 class="q">Which year group?</h2><div class="two"><section><h3>Junior Cycle</h3><p>Pick a year, then a holiday.</p><div class="yrs">${['1st','2nd','3rd'].map(card).join('')}</div></section><section><h3>Senior Cycle</h3><p>5th and 6th year pick a subject too.</p><div class="yrs">${['ty','5th','6th'].map(card).join('')}</div></section></div>`}
 const subjects=y=>trail(y)+`<h1 class="q" tabindex="-1">Which subject?</h1><div class="four">${Object.keys(SUBJ).map(s=>`<a class="pick" href="#${y}-${s}"><svg viewBox="-20 -9 88 66" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="background:${SC[s]}" aria-hidden="true">${SI[s]}</svg><span class="txt"><b>${SUBJ[s][0]}</b><span>${SUBJ[s][1]}</span></span></a>`).join('')}</div>`;
 const holidays=(y,s)=>{const k=s?y+'-'+s:y;return trail(y,s)+`<h1 class="q" tabindex="-1">Which holiday?</h1><div class="four">${Object.keys(HOL).map(h=>`<a class="pick" href="#${k}-${h}">${scene(h)}<span class="txt"><b>${HOL[h][0]}</b><span>${esc(SETS[k+'-'+h].title)}</span></span></a>`).join('')}</div>`};
+const PLAY=['quiz-1','quiz-2','fact-or-fib'],has=(m,r)=>!r[4]||!!m.board;
 const ppt=(id,slug,name)=>`<a class="btn" href="files/${id}-${slug}.pptx" download aria-label="Download ${name} as a PowerPoint">Download PowerPoint</a>`;
 function results(y,s,h){
   const k=s?y+'-'+s:y,id=k+'-'+h,m=SETS[id],list=a=>`<ol>${a.map(x=>`<li>${sup(x)}</li>`).join('')}</ol>`;
-  return trail(y,s,h)+`<section class="ban" style="background:${HOL[h][1]}"><div><p>${who(y,s)}, ${HOL[h][0]}</p><h1 tabindex="-1">${esc(m.title)}</h1><p>Two quizzes for the whole class, and nine activities to print.</p></div>${scene(h)}</section>
+  return trail(y,s,h)+`<section class="ban" style="background:${HOL[h][1]}"><div><p>${who(y,s)}, ${HOL[h][0]}</p><h1 tabindex="-1">${esc(m.title)}</h1><p>${m.board?'Three games for the big screen, and thirteen activities to print.':'Two quizzes for the whole class, and nine activities to print.'}</p></div>${scene(h)}</section>
   <div class="swh" role="group" aria-label="Switch holiday">${Object.keys(HOL).map(x=>`<a href="#${k}-${x}"${x===h?' aria-current="page"':''}>${HOL[x][0]}</a>`).join('')}</div>
-  <div class="res">${RES.map(([slug,ic,name,text],i)=>i<2?`<article class="r big">${icon(ic)}<h2>${name}</h2><p>${sup(text(m))}</p>${list(i?m.quiz2.topics:m.rounds)}<div class="go2"><a class="btn gold" href="#${id}/${slug}" aria-label="Play ${name}">Play here</a>${ppt(id,slug,name)}</div></article>`:`<a class="r" href="#${id}/${slug}">${icon(ic)}<h2>${name}</h2><p>${sup(text(m))}</p><span class="st">Open and print</span></a>`).join('')}</div>`}
+  <div class="res">${RES.filter(r=>has(m,r)).map(([slug,ic,name,text])=>PLAY.includes(slug)?`<article class="r${slug==='fact-or-fib'?'':' big'}">${icon(ic)}<h2>${name}</h2><p>${sup(text(m))}</p>${slug==='quiz-1'?list(m.rounds):slug==='quiz-2'?list(m.quiz2.topics):''}<div class="go2"><a class="btn gold" href="#${id}/${slug}" aria-label="Play ${name}">Play here</a>${ppt(id,slug,name)}</div></article>`:`<a class="r" href="#${id}/${slug}">${icon(ic)}<h2>${name}</h2><p>${sup(text(m))}</p><span class="st">Open and print</span></a>`).join('')}</div>`}
 
 /* ---------- one resource ---------- */
 let stop=()=>{};
 function frame(id,h,slug,D,inner,extra){
-  const i=RES.findIndex(r=>r[0]===slug),p=RES[i-1],n=RES[i+1];
-  app.innerHTML=`<div class="bar"><a class="btn" href="#${id}"><span aria-hidden="true">←</span> All resources</a><div class="bt"><h1 tabindex="-1">${RES[i][2]}</h1><p>${esc(D.who)}, ${HOL[h][0]}: ${esc(D.title)}</p></div><div class="acts">${extra}</div></div>${inner}
+  const L=RES.filter(r=>has(SETS[id],r)),i=L.findIndex(r=>r[0]===slug),p=L[i-1],n=L[i+1],me=L[i];
+  app.innerHTML=`<div class="bar"><a class="btn" href="#${id}"><span aria-hidden="true">←</span> All resources</a><div class="bt"><h1 tabindex="-1">${me[2]}</h1><p>${esc(D.who)}, ${HOL[h][0]}: ${esc(D.title)}</p></div><div class="acts">${extra}</div></div>${inner}
   <nav class="pn" aria-label="More from this set">${p?`<a class="btn" href="#${id}/${p[0]}"><span aria-hidden="true">←</span> ${p[2]}</a>`:'<span></span>'}${n?`<a class="btn" href="#${id}/${n[0]}">${n[2]} <span aria-hidden="true">→</span></a>`:''}</nav>`;
 }
 /* sheets: A4 pages, kept apart from the site's own styles in a shadow root so they print exactly as designed */
@@ -129,12 +135,25 @@ function quiz1(x){
   [0,1].forEach(a=>S.push(`<div class="sl list"><h2>${a?'Picture round answers':Q.picture.ask}</h2><ol class="pics">${Q.picture.items.map((p,j)=>`<li><i>${j+1}</i>${x.svg(p.art)}${a?`<b>${p.a}</b>`:''}</li>`).join('')}</ol></div>`));
   S.push(ask(x,'Tie-break: closest answer wins',Q.tie),ask(x,'Tie-break answer',Q.tie,{ans:1}),cover(x,THEME[x.h].bye,'Add up the scores. Well played, everyone.'));
   const jumps=[[0,'Start']];S.forEach((s,i)=>{const m=/data-r="(\d)"/.exec(s);if(m)jumps.push([i,'Round '+m[1]])});jumps.push([S.length-3,'Tie-break']);
+  return deck(x,S,jumps);
+}
+/* slides with back, next, a jump list and the keyboard */
+function deck(x,S,jumps){
   let i=0;
   x.ctl.innerHTML=`<button class="btn" type="button" data-p><span aria-hidden="true">←</span> Back</button><label>Go to <select>${jumps.map(j=>`<option value="${j[0]}">${j[1]}</option>`).join('')}</select></label><span class="cnt" role="status"></span><button class="btn gold" type="button" data-n>Next <span aria-hidden="true">→</span></button>`;
   const pb=x.ctl.querySelector('[data-p]'),nb=x.ctl.querySelector('[data-n]'),sel=x.ctl.querySelector('select');
   const go=n=>{i=Math.max(0,Math.min(S.length-1,n));x.stage.innerHTML=S[i];pb.disabled=!i;nb.disabled=i===S.length-1;x.ctl.querySelector('.cnt').textContent=`${i+1} of ${S.length}`;sel.value=jumps.filter(j=>j[0]<=i).pop()[0];x.size()};
   pb.onclick=()=>go(i-1);nb.onclick=()=>go(i+1);sel.onchange=()=>{go(+sel.value);nb.focus()};go(0);
   return k=>{if(['ArrowRight','PageDown',' ','Enter'].includes(k))go(i+1);else if(['ArrowLeft','PageUp'].includes(k))go(i-1);else if(k==='Home')go(0);else if(k==='End')go(S.length-1);else return false;return true};
+}
+function fib(x){
+  const F=x.D.fib,S=[cover(x,'Fact or fib?',`${esc(x.D.who)}, ${HOL[x.h][0]}<br>Stand up for fact, sit down for fib`),
+    rules(x,'How to play',['Everyone starts standing. Read the sentence on the screen.','Fact? Stay standing. Fib? Sit down. Decide before the count of three.','If you are wrong, you are out. If you are right, stand up again for the next one.','Last one in wins. If everyone goes out together, you all come back in.'])];
+  const jumps=[[0,'Start']];
+  F.forEach((f,i)=>{const art=x.D.m[i%6];if(i%4===0)jumps.push([S.length,`${i+1} to ${i+4}`]);
+    S.push(ask(x,`Fact or fib? ${i+1} of ${F.length}`,{q:f[0],art}),`<div class="sl round fof"><div class="cx"><p>${f[1]?'Stand up!':'Sit down!'}</p><h2>${f[1]?'Fact':'Fib'}</h2><p class="fw">${f[2]}</p></div><div class="ci pic">${x.svg(art)}</div></div>`)});
+  S.push(cover(x,THEME[x.h].bye,'Well played, everyone.'));
+  return deck(x,S,jumps);
 }
 const boards={}; /* used questions, kept while the page is open */
 function quiz2(x){
@@ -165,11 +184,11 @@ async function route(first){
   if(!YEARS[y])y='';
   else{if(SENIOR.includes(y)&&SUBJ[parts[0]])s=parts.shift();if(HOL[parts[0]]&&(s||!SENIOR.includes(y)))h=parts[0]}
   const id=[y,s,h].filter(Boolean).join('-'),R=h&&RES.find(r=>r[0]===slug);let D;
-  try{SETS=SETS||await getJSON('sets/index.json');if(R)D=await getSet(id)}
+  try{SETS=SETS||await getJSON('sets/index.json');if(R){D=await getSet(id);if(!has(SETS[id],R)){location.hash=id;return}}}
   catch(e){if(me===turn){app.innerHTML='<div class="oops"><h1 tabindex="-1">That did not load</h1><p>Check your connection, then try again.</p><button class="btn gold" type="button">Try again</button></div>';app.querySelector('button').onclick=()=>route()}return}
   if(me!==turn)return;
   document.title=(R?R[2]+', '+D.title+' · ':h?SETS[id].title+' · ':'')+'Holiday science · FIOS Learning';
-  if(R){if(slug==='quiz-1')player(id,h,slug,D,quiz1);else if(slug==='quiz-2')player(id,h,slug,D,quiz2);else sheet(id,h,slug,D)}
+  if(R){if(slug==='fact-or-fib')player(id,h,slug,D,fib);else if(slug==='quiz-1')player(id,h,slug,D,quiz1);else if(slug==='quiz-2')player(id,h,slug,D,quiz2);else sheet(id,h,slug,D)}
   else app.innerHTML=!y?start():h?results(y,s,h):SENIOR.includes(y)&&!s?subjects(y):holidays(y,s);
   if(first!==true){scrollTo(0,0);const t=app.querySelector('h1');if(t)t.focus({preventScroll:true})}
 }

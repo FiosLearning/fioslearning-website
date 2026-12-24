@@ -240,15 +240,16 @@ function loadJT(){
     });
   });
 }
-/* Holiday science: 48 sets (holidays/sets/index.json) with the same 2 quizzes and 9 printable sheets in each. The addresses match RES in holidays/holidays.js */
+/* Holiday science: 48 sets (holidays/sets/index.json) with the same quizzes, games and printable sheets in each. MORE is the second batch, in every set that has a board game title. The addresses match RES in holidays/holidays.js */
 function loadHO(){
-  var RES=[["quiz-1","quiz","Team quiz"],["quiz-2","quiz","Points board quiz"],["word-search","games","Word search"],["cryptic-sheet","games","Cryptic sheet"],["crossword","games","Crossword"],["code-breaker","games","Code breaker"],["who-am-i","games","Who am I?"],["bingo","games","Science bingo"],["science-behind-it","ws","Science behind it"],["class-challenge","act","Class challenge"],["design-and-draw","act","Design and draw"]];
+  var RES=[["quiz-1","quiz","Team quiz"],["quiz-2","quiz","Points board quiz"],["word-search","games","Word search"],["cryptic-sheet","games","Cryptic sheet"],["crossword","games","Crossword"],["code-breaker","games","Code breaker"],["who-am-i","games","Who am I?"],["bingo","games","Science bingo"],["science-behind-it","ws","Science behind it"],["class-challenge","act","Class challenge"],["design-and-draw","act","Design and draw"]],MORE=[["fact-or-fib","quiz","Fact or fib?"],["board-game","games","Board game"],["dont-say-it","games","Don’t say it! cards"],["colour-by-answer","games","Colour by answer"],["spot-the-mistakes","games","Spot the mistakes"]];
   return J("../holidays/sets/index.json").then(function(H){
     Object.keys(H).forEach(function(id){
       var m=H[id],p=id.split("-"),h=p.pop(),hol=h.charAt(0).toUpperCase()+h.slice(1),yr=p[0]==="ty"?"TY":p[0]+" year";
       var b={s:{physics:"ph",chemistry:"ch",ag:"ag",biology:"bi"}[p[1]]||(p[0]==="ty"?"ty":"jc"),ch:0,ctl:"Holiday science: "+yr+", "+hol,extra:"holiday holidays "+m.rounds.concat(m.quiz2.topics,m.read).join(" ")};
-      RES.forEach(function(r,i){add(Object.assign({t:r[1],title:hol+" "+r[2].charAt(0).toLowerCase()+r[2].slice(1)+": "+m.title,url:"../holidays/#"+id+"/"+r[0],fmt:i<2?"Interactive":"Printable pages"},b))});
+      (m.board?RES.concat(MORE):RES).forEach(function(r){add(Object.assign({t:r[1],title:hol+" "+r[2].charAt(0).toLowerCase()+r[2].slice(1)+": "+m.title,url:"../holidays/#"+id+"/"+r[0],fmt:r[1]==="quiz"?"Interactive":"Printable pages"},b))});
       [1,2].forEach(function(n){add(Object.assign({t:"ppt",title:hol+" quiz "+n+" slides: "+m.title,url:"../holidays/files/"+id+"-quiz-"+n+".pptx",fmt:"PowerPoint (.pptx)"},b))});
+      if(m.board)add(Object.assign({t:"ppt",title:hol+" fact or fib slides: "+m.title,url:"../holidays/files/"+id+"-fact-or-fib.pptx",fmt:"PowerPoint (.pptx)"},b));
     });
   });
 }
