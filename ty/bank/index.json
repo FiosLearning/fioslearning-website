@@ -4158,6 +4158,698 @@
    ]
   },
   {
+   "id": "funfair-forces",
+   "title": "Forces of the Funfair",
+   "kind": "unit",
+   "icon": "🎢",
+   "blurb": "Dolan's Funfair is about to close, and only a great rollercoaster can save it. In three lessons, teams test drops, conquer loops and build a marble coaster worth queuing for.",
+   "shared": [
+    {
+     "file": "teacher-guide.pdf",
+     "title": "Unit teacher guide",
+     "note": "How to run the unit",
+     "teacher": true
+    },
+    {
+     "file": "equipment-lists.pdf",
+     "title": "Equipment lists",
+     "note": "Shopping list and a tick-list for each lesson",
+     "teacher": true
+    },
+    {
+     "file": "printing-checklist.pdf",
+     "title": "Printing checklist",
+     "note": "What to print and how many",
+     "teacher": true
+    },
+    {
+     "file": "portfolio.pdf",
+     "title": "Student portfolio",
+     "note": "One page for each lesson, and a reflection",
+     "teacher": false
+    },
+    {
+     "file": "role-cards.pdf",
+     "title": "Role cards",
+     "note": "Four jobs for every lesson",
+     "teacher": false
+    },
+    {
+     "file": "key-word-cards.pdf",
+     "title": "Key word cards",
+     "note": "For matching and guessing games",
+     "teacher": false
+    },
+    {
+     "file": "team-quiz.pdf",
+     "title": "Team quiz",
+     "note": "Ten quick questions on the whole unit",
+     "teacher": false
+    },
+    {
+     "file": "team-quiz-answers.pdf",
+     "title": "Team quiz answers",
+     "note": "Answers to the ten questions",
+     "teacher": true
+    },
+    {
+     "file": "certificate.pdf",
+     "title": "Certificate",
+     "note": "A4 landscape",
+     "teacher": false
+    }
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "folder": "L01",
+     "title": "The Big Drop",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 15,
+     "laptops": false,
+     "big": "Why is the first hill on a rollercoaster always the tallest?",
+     "blurb": "Dolan's Funfair needs a new ride or it shuts for good. Teams race marbles down foam tracks to find out how high a second hill can be, then bet points on it.",
+     "extras": [
+      {
+       "file": "graph-paper.pdf",
+       "title": "Results graph",
+       "note": "Start height against return height",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, sentence starters and worked steps",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Gives away the key idea, so put it up afterwards",
+       "teacher": true
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "folder": "L02",
+     "title": "Loop the Loop",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 15,
+     "laptops": false,
+     "big": "How high must you start to make it round a loop?",
+     "blurb": "Upside down with no seatbelt. Teams hunt for the lowest start that still gets a marble round the loop, build a class graph, then use it to beat a mystery loop first time.",
+     "extras": [
+      {
+       "file": "loop-rings.pdf",
+       "title": "Loop size guides",
+       "note": "Hold behind the track to check that a loop is the right size",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, sentence starters and worked steps",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Gives away the key idea, so put it up afterwards",
+       "teacher": true
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "folder": "L03",
+     "title": "Coaster Wars",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 15,
+     "laptops": false,
+     "big": "Can you build a rollercoaster that is thrilling and never fails?",
+     "blurb": "Six teams, one funfair contract. Teams plan a marble rollercoaster, build it from foam and furniture, survive a surprise twist, then face the ride inspectors.",
+     "extras": [
+      {
+       "file": "blueprint.pdf",
+       "title": "Blueprint sheet",
+       "note": "Planning grid and checklist",
+       "teacher": false
+      },
+      {
+       "file": "inspection-report.pdf",
+       "title": "Inspection report",
+       "note": "Score sheet for the ride test",
+       "teacher": false
+      },
+      {
+       "file": "twist-cards.pdf",
+       "title": "Twist cards",
+       "note": "Surprise challenge for half-way through the build",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, sentence starters and worked steps",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Gives away the key idea, so put it up afterwards",
+       "teacher": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "code-breakers",
+   "title": "Code Breakers",
+   "kind": "unit",
+   "icon": "🔐",
+   "blurb": "A retired codebreaker has vanished and left a trail of secret messages. In three lessons, teams crack ancient ciphers, beat a paper Enigma and agree a secret in front of a spy.",
+   "shared": [
+    {
+     "file": "teacher-guide.pdf",
+     "title": "Unit teacher guide",
+     "note": "How to run the unit",
+     "teacher": true
+    },
+    {
+     "file": "equipment-lists.pdf",
+     "title": "Equipment lists",
+     "note": "Shopping list and a tick-list for each lesson",
+     "teacher": true
+    },
+    {
+     "file": "printing-checklist.pdf",
+     "title": "Printing checklist",
+     "note": "What to print and how many",
+     "teacher": true
+    },
+    {
+     "file": "portfolio.pdf",
+     "title": "Student portfolio",
+     "note": "One page for each lesson, and a reflection",
+     "teacher": false
+    },
+    {
+     "file": "role-cards.pdf",
+     "title": "Role cards",
+     "note": "Four jobs for every lesson",
+     "teacher": false
+    },
+    {
+     "file": "key-word-cards.pdf",
+     "title": "Key word cards",
+     "note": "For matching and guessing games",
+     "teacher": false
+    },
+    {
+     "file": "team-quiz.pdf",
+     "title": "Team quiz",
+     "note": "Ten quick questions on the whole unit",
+     "teacher": false
+    },
+    {
+     "file": "team-quiz-answers.pdf",
+     "title": "Team quiz answers",
+     "note": "Answers to the ten questions",
+     "teacher": true
+    },
+    {
+     "file": "certificate.pdf",
+     "title": "Certificate",
+     "note": "A4 landscape",
+     "teacher": false
+    }
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "folder": "L01",
+     "title": "The Locked Vault",
+     "topic": "Technology",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 20,
+     "laptops": false,
+     "big": "How did people keep messages secret before computers?",
+     "blurb": "Professor Quill has vanished and left six coded clues. Teams race round the stations, crack ciphers used by Spartans, Romans and prisoners, and open her vault.",
+     "extras": [
+      {
+       "file": "station-cards.pdf",
+       "title": "Station cards",
+       "note": "Six clues with their keys. One for each station",
+       "teacher": false
+      },
+      {
+       "file": "vault-keeper.pdf",
+       "title": "Vault keeper's sheet",
+       "note": "Hints and answers for the teacher",
+       "teacher": true
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, sentence starters and worked steps",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Gives away the key idea, so put it up afterwards",
+       "teacher": true
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "folder": "L02",
+     "title": "Beat the Enigma",
+     "topic": "Technology",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 15,
+     "laptops": false,
+     "big": "How do you break a code that changes with every letter?",
+     "blurb": "Teams build a paper Enigma whose code changes with every letter. Then they beat it the way real codebreakers did, by using one tiny flaw and one lucky guess.",
+     "extras": [
+      {
+       "file": "enigma-wheel.pdf",
+       "title": "Pocket Enigma",
+       "note": "Two wheels to cut out and join",
+       "teacher": false
+      },
+      {
+       "file": "intercepts.pdf",
+       "title": "Intercepted messages and guess strips",
+       "note": "Three coded messages, with strips to cut out",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, sentence starters and worked steps",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Gives away the key idea, so put it up afterwards",
+       "teacher": true
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "folder": "L03",
+     "title": "Secrets in Public",
+     "topic": "Technology",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 15,
+     "laptops": false,
+     "big": "How can two strangers agree a secret while everyone is listening?",
+     "blurb": "It sounds impossible. Teams use coloured water, then clock numbers, to agree a secret key in front of a spy. The same idea protects messages and shopping online.",
+     "extras": [
+      {
+       "file": "power-table.pdf",
+       "title": "Power table",
+       "note": "Clock numbers for Round 2",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, sentence starters and worked steps",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Gives away the key idea, so put it up afterwards",
+       "teacher": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "electric-art",
+   "title": "Electric Art",
+   "kind": "unit",
+   "icon": "💡",
+   "blurb": "Where art class meets the physics lab. In three lessons, students make cards that light up, draw working circuits with a pencil, and open a gallery with the lights off.",
+   "shared": [
+    {
+     "file": "teacher-guide.pdf",
+     "title": "Unit teacher guide",
+     "note": "How to run the unit",
+     "teacher": true
+    },
+    {
+     "file": "equipment-lists.pdf",
+     "title": "Equipment lists",
+     "note": "Shopping list and a tick-list for each lesson",
+     "teacher": true
+    },
+    {
+     "file": "printing-checklist.pdf",
+     "title": "Printing checklist",
+     "note": "What to print and how many",
+     "teacher": true
+    },
+    {
+     "file": "portfolio.pdf",
+     "title": "Student portfolio",
+     "note": "One page for each lesson, and a reflection",
+     "teacher": false
+    },
+    {
+     "file": "role-cards.pdf",
+     "title": "Role cards",
+     "note": "Four jobs for every lesson",
+     "teacher": false
+    },
+    {
+     "file": "key-word-cards.pdf",
+     "title": "Key word cards",
+     "note": "For matching and guessing games",
+     "teacher": false
+    },
+    {
+     "file": "team-quiz.pdf",
+     "title": "Team quiz",
+     "note": "Ten quick questions on the whole unit",
+     "teacher": false
+    },
+    {
+     "file": "team-quiz-answers.pdf",
+     "title": "Team quiz answers",
+     "note": "Answers to the ten questions",
+     "teacher": true
+    },
+    {
+     "file": "certificate.pdf",
+     "title": "Certificate",
+     "note": "A4 landscape",
+     "teacher": false
+    }
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "folder": "L01",
+     "title": "Light-Up Cards",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 15,
+     "laptops": false,
+     "big": "How can you make a drawing light up without any wires?",
+     "blurb": "A drawing, a strip of copper tape and a tiny battery. Students build a real circuit inside a greeting card, add a hidden switch and make their art glow.",
+     "extras": [
+      {
+       "file": "card-template.pdf",
+       "title": "Card template",
+       "note": "Circuit page, cover page and battery warning labels",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, sentence starters and worked steps",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Gives away the key idea, so put it up afterwards",
+       "teacher": true
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "folder": "L02",
+     "title": "Draw with Electricity",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 10,
+     "laptops": false,
+     "big": "Can a pencil line carry electricity?",
+     "blurb": "Shade a line, touch it with an LED and it glows. Slide along the line and it fades. Teams turn an ordinary pencil into a dimmer switch, then draw pictures that light up.",
+     "extras": [
+      {
+       "file": "pencil-tracks.pdf",
+       "title": "Pencil tracks",
+       "note": "Four tracks to shade and test",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, sentence starters and worked steps",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Gives away the key idea, so put it up afterwards",
+       "teacher": true
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "folder": "L03",
+     "title": "The Glow Gallery",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 15,
+     "laptops": false,
+     "big": "How can one tiny battery light a whole picture?",
+     "blurb": "Three quick puzzles show how to run lots of lights from one battery. Then students make a glowing picture and open a gallery with the lights off.",
+     "extras": [
+      {
+       "file": "gallery-template.pdf",
+       "title": "Gallery template",
+       "note": "Circuit page with two rails, and a cover page",
+       "teacher": false
+      },
+      {
+       "file": "gallery-cards.pdf",
+       "title": "Gallery labels and critic's slips",
+       "note": "Four labels and eight slips",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, sentence starters and worked steps",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Gives away the key idea, so put it up afterwards",
+       "teacher": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rocket-week",
+   "title": "Rocket Week",
+   "kind": "unit",
+   "icon": "🚀",
+   "blurb": "Build a rocket from a fizzy drink bottle, find the perfect amount of water, cure the wobble, then run a real launch day with a countdown, trackers and awards.",
+   "shared": [
+    {
+     "file": "teacher-guide.pdf",
+     "title": "Unit teacher guide",
+     "note": "How to run the unit",
+     "teacher": true
+    },
+    {
+     "file": "equipment-lists.pdf",
+     "title": "Equipment lists",
+     "note": "Shopping list and a tick-list for each lesson",
+     "teacher": true
+    },
+    {
+     "file": "printing-checklist.pdf",
+     "title": "Printing checklist",
+     "note": "What to print and how many",
+     "teacher": true
+    },
+    {
+     "file": "portfolio.pdf",
+     "title": "Student portfolio",
+     "note": "One page for each lesson, and a reflection",
+     "teacher": false
+    },
+    {
+     "file": "role-cards.pdf",
+     "title": "Role cards",
+     "note": "Four jobs for every lesson",
+     "teacher": false
+    },
+    {
+     "file": "key-word-cards.pdf",
+     "title": "Key word cards",
+     "note": "For matching and guessing games",
+     "teacher": false
+    },
+    {
+     "file": "team-quiz.pdf",
+     "title": "Team quiz",
+     "note": "Ten quick questions on the whole unit",
+     "teacher": false
+    },
+    {
+     "file": "team-quiz-answers.pdf",
+     "title": "Team quiz answers",
+     "note": "Answers to the ten questions",
+     "teacher": true
+    },
+    {
+     "file": "certificate.pdf",
+     "title": "Certificate",
+     "note": "A4 landscape",
+     "teacher": false
+    }
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "folder": "L01",
+     "title": "Bottle Blast",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 25,
+     "laptops": false,
+     "big": "How much water makes the best rocket?",
+     "blurb": "Bricks, a bicycle pump and a fizzy drink bottle. Six teams each load a different amount of water, launch from the pitch and find out who picked the perfect fuel.",
+     "extras": [
+      {
+       "file": "fin-template.pdf",
+       "title": "Fin template",
+       "note": "Three fins and a spare, full size",
+       "teacher": false
+      },
+      {
+       "file": "launch-safety-card.pdf",
+       "title": "Launch safety card",
+       "note": "The rules and the launch steps",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, sentence starters and worked steps",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Gives away the key idea, so put it up afterwards",
+       "teacher": true
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "folder": "L02",
+     "title": "Fly Straight",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 10,
+     "laptops": false,
+     "big": "What makes a rocket fly straight?",
+     "blurb": "Some rockets soar and some do cartwheels. Teams fire paper rockets with a puff of air, find out what fins and nose weight do, then land one on Mars.",
+     "extras": [
+      {
+       "file": "paper-rockets.pdf",
+       "title": "Paper rocket sheet",
+       "note": "Three rockets on each page, full size",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, sentence starters and worked steps",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Gives away the key idea, so put it up afterwards",
+       "teacher": true
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "folder": "L03",
+     "title": "Launch Day",
+     "topic": "Earth and space",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 25,
+     "laptops": false,
+     "big": "How high did it really go?",
+     "blurb": "Mission control is go. Teams launch their upgraded rockets, track them with home-made height finders and use one bit of maths to prove who touched the sky.",
+     "extras": [
+      {
+       "file": "height-finder.pdf",
+       "title": "Height finder and table",
+       "note": "Full-size template and height table",
+       "teacher": false
+      },
+      {
+       "file": "mission-control.pdf",
+       "title": "Mission control sheet",
+       "note": "Go or no go list and launch log",
+       "teacher": false
+      },
+      {
+       "file": "awards-board.pdf",
+       "title": "Awards board",
+       "note": "Results and awards on one page",
+       "teacher": true
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, sentence starters and worked steps",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Gives away the key idea, so put it up afterwards",
+       "teacher": true
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "one-off-lessons",
    "title": "One-off Lessons",
    "kind": "one-off",

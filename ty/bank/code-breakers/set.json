@@ -1,0 +1,560 @@
+{
+ "id": "code-breakers",
+ "title": "Code Breakers",
+ "kind": "unit",
+ "icon": "🔐",
+ "blurb": "A retired codebreaker has vanished and left a trail of secret messages. In three lessons, teams crack ancient ciphers, beat a paper Enigma and agree a secret in front of a spy.",
+ "big_idea": "A good code stays safe even when everyone knows how it works, as long as the key is secret.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Unit teacher guide",
+   "note": "How to run the unit",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Shopping list and a tick-list for each lesson",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print and how many",
+   "teacher": true
+  },
+  {
+   "file": "portfolio.pdf",
+   "title": "Student portfolio",
+   "note": "One page for each lesson, and a reflection",
+   "teacher": false
+  },
+  {
+   "file": "role-cards.pdf",
+   "title": "Role cards",
+   "note": "Four jobs for every lesson",
+   "teacher": false
+  },
+  {
+   "file": "key-word-cards.pdf",
+   "title": "Key word cards",
+   "note": "For matching and guessing games",
+   "teacher": false
+  },
+  {
+   "file": "team-quiz.pdf",
+   "title": "Team quiz",
+   "note": "Ten quick questions on the whole unit",
+   "teacher": false
+  },
+  {
+   "file": "team-quiz-answers.pdf",
+   "title": "Team quiz answers",
+   "note": "Answers to the ten questions",
+   "teacher": true
+  },
+  {
+   "file": "certificate.pdf",
+   "title": "Certificate",
+   "note": "A4 landscape",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "title": "The Locked Vault",
+   "topic": "Technology",
+   "folder": "L01",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": false,
+   "big": "How did people keep messages secret before computers?",
+   "blurb": "Professor Quill has vanished and left six coded clues. Teams race round the stations, crack ciphers used by Spartans, Romans and prisoners, and open her vault.",
+   "learn": [
+    "Students will decode messages using six different ciphers.",
+    "Students will sort ciphers into two types.",
+    "Students will judge which ciphers would be easy to break."
+   ],
+   "hook": [
+    "The world's slowest text",
+    "Tell the story slowly: a Greek ruler called Histiaeus had to get a secret message past enemy guards.",
+    "He shaved a servant's head and tattooed the message on it. Ask: \"What did he do next?\"",
+    "Reveal it: he waited for the hair to grow. At the other end, they shaved the head again.",
+    "Say: \"Slow, painful, and if a guard finds it, he can read it. Professor Quill had better ways. She has left you six of them.\""
+   ],
+   "plan": [
+    [
+     "0–3",
+     "Predict",
+     "Show the big question. Students finish the sentence on their worksheet."
+    ],
+    [
+     "3–8",
+     "Hook: the world's slowest text",
+     "Tell the story of the tattooed messenger. Let students guess each step."
+    ],
+    [
+     "8–12",
+     "Set up",
+     "Tell the story of Professor Quill. Give out roles, explain the rotation and the hint rule."
+    ],
+    [
+     "12–39",
+     "Six stations",
+     "Four and a half minutes at each station. Ring a bell to move. Teams decode each message and collect a vault letter."
+    ],
+    [
+     "39–43",
+     "Vault race",
+     "Teams put the letters together and whisper the vault word to you."
+    ],
+    [
+     "43–54",
+     "Share and explain",
+     "Sort the six ciphers into types, share questions, science slide and the gap-fill."
+    ],
+    [
+     "54–60",
+     "Exit ticket and portfolio",
+     "Exit ticket, Lesson 1 portfolio page, stations put back."
+    ]
+   ],
+   "equipment": [
+    [
+     "Station cards",
+     "1 set of 6",
+     "Print station-cards.pdf"
+    ],
+    [
+     "Three rods of different thickness",
+     "1 set",
+     "Such as a pencil, a board marker and a glue stick"
+    ],
+    [
+     "Paper strip, about 1.5 cm wide and 40 cm long",
+     "1, and 1 spare",
+     "For Station 1. See \"Before class\""
+    ],
+    [
+     "Box with a lid, as the vault",
+     "1",
+     "Add a small prize"
+    ],
+    [
+     "Bell or timer",
+     "1",
+     "To change stations"
+    ],
+    [
+     "Scrap paper",
+     "1 pad",
+     ""
+    ]
+   ],
+   "before": [
+    "Make the scytale: tape one end of a blank strip to the middle rod and wind it round with the edges touching. Write LOOKBEH along the rod. Turn the rod a little and write INDTHET under it, then APESTRY under that. Unwind it.",
+    "Check that the message does not work on the other two rods.",
+    "Set out the six stations around the room and put a prize in the vault.",
+    "Keep the vault keeper's sheet with you. It has the hints and the answers."
+   ],
+   "safety": [
+    "Leave clear walkways between stations.",
+    "No practical hazards. If you use scissors to cut strips, do it before class."
+   ],
+   "explain": "A cipher scrambles a message so that only someone with the key can read it. Some ciphers swap each letter for another letter or symbol. This is called substitution. Others keep the letters but change their order. This is called transposition. The method can be known by everyone, but the key must stay secret. Old ciphers are weak because they have few keys and leave patterns behind.",
+   "expect": "Most teams finish four or five messages in the time. The shift cipher and the number square are the quickest. The rail fence is the slowest. Teams can still open the vault with five letters, because TUR_NG or T_RING is easy to guess. That is a good moment to say that real codebreakers guess too.",
+   "tips": [
+    "Have a class of 12? Run three stations at a time, with two sets of cards.",
+    "If a team is flying, ask them to write a reply in the same cipher.",
+    "Keep the vault visible. It does half the motivating for you."
+   ],
+   "extension": "Send a message that uses two ciphers, one after the other. Is it harder to break?",
+   "home": "Decode two messages, then write one of your own for someone at home.",
+   "keywords": [
+    [
+     "Cipher",
+     "A set of steps for scrambling a message."
+    ],
+    [
+     "Key",
+     "The secret piece of information that unlocks the message."
+    ],
+    [
+     "Substitution",
+     "Swapping each letter for another letter or symbol."
+    ],
+    [
+     "Transposition",
+     "Moving the letters into a different order."
+    ],
+    [
+     "Encrypt",
+     "To scramble a message so that others cannot read it."
+    ],
+    [
+     "Decrypt",
+     "To turn a scrambled message back into the original."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "station-cards.pdf",
+     "title": "Station cards",
+     "note": "Six clues with their keys. One for each station",
+     "teacher": false
+    },
+    {
+     "file": "vault-keeper.pdf",
+     "title": "Vault keeper's sheet",
+     "note": "Hints and answers for the teacher",
+     "teacher": true
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, sentence starters and worked steps",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Gives away the key idea, so put it up afterwards",
+     "teacher": true
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Beat the Enigma",
+   "topic": "Technology",
+   "folder": "L02",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "How do you break a code that changes with every letter?",
+   "blurb": "Teams build a paper Enigma whose code changes with every letter. Then they beat it the way real codebreakers did, by using one tiny flaw and one lucky guess.",
+   "learn": [
+    "Students will use a rotor cipher to encrypt and decrypt.",
+    "Students will use a flaw and a guessed word to find a secret setting.",
+    "Students will explain why human habits can break a strong cipher."
+   ],
+   "hook": [
+    "159 million million million",
+    "Show the first line. Read the number slowly: 159 million million million settings.",
+    "Say: \"Try one a second and you need about 5 million million years. And they changed it every night.\"",
+    "Say: \"It was broken every day, partly because of something very boring. The weather report.\"",
+    "Say: \"Today you will do it too. You get a paper Enigma, one flaw and 18 minutes.\""
+   ],
+   "plan": [
+    [
+     "0–3",
+     "Predict",
+     "Show the big question. Students finish the sentence on their worksheet."
+    ],
+    [
+     "3–7",
+     "Hook: 159 million million million",
+     "Read out the numbers slowly. Then say that a weather report helped to beat it."
+    ],
+    [
+     "7–14",
+     "Set up",
+     "Pairs cut out and join a pocket Enigma. Show how it works and do the first letter together."
+    ],
+    [
+     "14–20",
+     "Practice run",
+     "Teams decode Intercept 1 using the start setting they are given."
+    ],
+    [
+     "20–38",
+     "Crack the weather",
+     "Explain the flaw. Teams slide the guess, find the setting, wind back and decode Intercept 2."
+    ],
+    [
+     "38–46",
+     "Race",
+     "Teams crack Intercept 3 with no help. First correct setting and message wins."
+    ],
+    [
+     "46–54",
+     "Share and explain",
+     "Share questions, science slide, key words and the gap-fill."
+    ],
+    [
+     "54–60",
+     "Exit ticket and portfolio",
+     "Exit ticket, Lesson 2 portfolio page, kit back in envelopes."
+    ]
+   ],
+   "equipment": [
+    [
+     "Pocket Enigma wheels",
+     "12",
+     "1 per pair. Print enigma-wheel.pdf on card"
+    ],
+    [
+     "Intercept sheets and guess strips",
+     "6",
+     "Print intercepts.pdf"
+    ],
+    [
+     "Scissors",
+     "12",
+     ""
+    ],
+    [
+     "Split pins",
+     "12",
+     "Or push a pencil point through the centre"
+    ],
+    [
+     "Envelopes",
+     "6",
+     "To store each team's kit"
+    ]
+   ],
+   "before": [
+    "Print and make one wheel. Decode Intercept 1 with it, so you can show the steps with confidence.",
+    "Short of time? Cut out the wheels before class. This saves 5 minutes.",
+    "Print the intercept sheet and guess strips at 100% size, so that the boxes match."
+   ],
+   "safety": [
+    "Take care with scissors and split pins.",
+    "Keep it kind: students choose school-safe messages if they write their own."
+   ],
+   "explain": "The Enigma machine changed its code after every letter, so simple tricks like counting letters did not work. But it had a flaw: no letter could ever turn into itself. Codebreakers guessed a word that was likely to be in the message, such as \"weather\", and slid it along. Wherever a letter matched itself, the guess was wrong. What was left gave them the setting. The machine was strong, but people's habits were weak.",
+   "expect": "Intercept 1 is TURN THE WHEEL. Intercept 2: the guess can fit at box 4 or 5, and box 5 is the right one. The start setting is B, and the message is CORK WEATHER REPORT SNOW. Intercept 3: the guess can fit at box 2, 3, 4, 9, 12, and box 4 is the right one. The start setting is H, and the message is ASK THE PROFESSOR WE HAVE GOLD. Expect most teams to finish Intercept 2, and about half to finish Intercept 3.",
+   "tips": [
+    "The steady teams win this one, not the fast ones. Have the Reader call out one letter at a time.",
+    "One wrong turn ruins every letter after it. Tell teams to restart from the last letter that made sense.",
+    "Ask who feels sorry for the weather clerk. He only wanted to be helpful."
+   ],
+   "extension": "Choose a start setting (a red letter) and encrypt a message with a word that another team could guess. Swap and race.",
+   "home": "Find where a guessed word can fit in a coded message, and check how strong some passwords are.",
+   "keywords": [
+    [
+     "Rotor",
+     "A wheel that turns to change the code."
+    ],
+    [
+     "Setting",
+     "Where the wheels start. It is the key."
+    ],
+    [
+     "Crib",
+     "A word that you guess is in the message."
+    ],
+    [
+     "Intercept",
+     "To secretly pick up someone else's message."
+    ],
+    [
+     "Cryptanalysis",
+     "Breaking a code without being given the key."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "enigma-wheel.pdf",
+     "title": "Pocket Enigma",
+     "note": "Two wheels to cut out and join",
+     "teacher": false
+    },
+    {
+     "file": "intercepts.pdf",
+     "title": "Intercepted messages and guess strips",
+     "note": "Three coded messages, with strips to cut out",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, sentence starters and worked steps",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Gives away the key idea, so put it up afterwards",
+     "teacher": true
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Secrets in Public",
+   "topic": "Technology",
+   "folder": "L03",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 15,
+   "laptops": false,
+   "big": "How can two strangers agree a secret while everyone is listening?",
+   "blurb": "It sounds impossible. Teams use coloured water, then clock numbers, to agree a secret key in front of a spy. The same idea protects messages and shopping online.",
+   "learn": [
+    "Students will agree a secret colour while a spy watches.",
+    "Students will use clock numbers to agree a secret key.",
+    "Students will explain why real keys use enormous numbers."
+   ],
+   "hook": [
+    "The two-padlock trick",
+    "Put a prize in a box with a hasp or a chain. Lock it with padlock A. Keep the key.",
+    "Say: \"I must get this to Bob. I can't send the key, because thieves open the post.\" Give pairs one minute to solve it.",
+    "Act it out: Bob adds padlock B and sends it back. You take off padlock A and send it again. Bob takes off padlock B.",
+    "Say: \"No key was ever sent. Now you will do it with colours, and then with numbers.\""
+   ],
+   "plan": [
+    [
+     "0–3",
+     "Predict",
+     "Show the big question. Students circle yes or no and give a reason."
+    ],
+    [
+     "3–8",
+     "Hook: the two-padlock trick",
+     "Set the riddle, give pairs a minute, then act it out with two padlocks."
+    ],
+    [
+     "8–12",
+     "Set up",
+     "Tell the last part of the story. Give out roles, aprons and kit."
+    ],
+    [
+     "12–27",
+     "Secret colours",
+     "Alice and Bob mix, swap and mix again. Eve tries to copy the final colour. Compare the cups on white paper."
+    ],
+    [
+     "27–43",
+     "Secret numbers",
+     "Repeat with the power table. Use the shared key to send a word. Then Eve gets the table and tries to break it."
+    ],
+    [
+     "43–54",
+     "Share and explain",
+     "Can Eve win? Share questions, science slide, key words and the gap-fill."
+    ],
+    [
+     "54–60",
+     "Exit ticket and portfolio",
+     "Exit ticket, Lesson 3 portfolio page, clean up."
+    ]
+   ],
+   "equipment": [
+    [
+     "Clear plastic cups",
+     "24",
+     "3 per team, and spares for a second round"
+    ],
+    [
+     "Yellow water",
+     "1.5 litres",
+     "About 10 drops of yellow food colouring in 1 litre of water"
+    ],
+    [
+     "Red, blue and green food colouring",
+     "2 bottles of each",
+     "From a supermarket. Or put a little diluted colour in small beakers for each team"
+    ],
+    [
+     "Droppers",
+     "18",
+     "3 per team, one for each colour"
+    ],
+    [
+     "Measuring cylinders, 100 ml",
+     "6",
+     ""
+    ],
+    [
+     "White paper",
+     "12 sheets",
+     "To compare colours, and for screens"
+    ],
+    [
+     "Aprons or lab coats",
+     "24",
+     ""
+    ],
+    [
+     "Power table",
+     "12",
+     "Print power-table.pdf"
+    ],
+    [
+     "Box, two padlocks and a chain or hasp",
+     "1 set",
+     "For the hook. No padlocks? Act it out with two differently coloured ribbons"
+    ]
+   ],
+   "before": [
+    "Mix the yellow water. It should be pale, so the other colours show up.",
+    "If you have few bottles, dilute each food colouring: 1 ml in 20 ml of water.",
+    "Try the padlock trick once with a colleague.",
+    "Try the colours once: 3 red drops in one cup and 2 blue in the other. Swap, add again and compare."
+   ],
+   "safety": [
+    "No tasting, even though food colouring is edible.",
+    "Food colouring stains skin and clothes. Use aprons or lab coats, and cover light tables.",
+    "Wipe up spills at once, because wet floors are slippery.",
+    "Check for allergies to food colouring."
+   ],
+   "explain": "Two people can agree a secret in public by using a step that is easy to do but very hard to undo. With colours, that step is mixing. Each person adds a secret colour, they swap cups, and each adds their own secret again. Both end up with the same colour, but a spy who saw the swapped cups cannot unmix them. Computers do the same thing with huge numbers. This is called key exchange.",
+   "expect": "Round 1: Alice and Bob's cups should match closely, because both hold 50 ml of yellow water and both recipes. Eve usually gets close but not exact. Round 2: every pair should get the same number. In the worked example the key is 10. Once Eve has the table, she can break it in under a minute, which is the point: small numbers are not safe.",
+   "tips": [
+    "Weak colours are easier to compare than strong ones. Stick to 5 drops or fewer.",
+    "Put the cups on white paper by a window to compare them.",
+    "Let Eve make a speech about how she would steal the secret. Eves enjoy it."
+   ],
+   "extension": "Alice, Bob and a third friend, Cara, want one shared colour. Work out who passes which cup to whom.",
+   "home": "Agree a key with numbers against yourself, using a small power table, and explain why the spy fails.",
+   "keywords": [
+    [
+     "Key exchange",
+     "A way for two people to agree a secret key in public."
+    ],
+    [
+     "One-way function",
+     "Something easy to do but very hard to undo."
+    ],
+    [
+     "Eavesdropper",
+     "Someone who secretly listens in."
+    ],
+    [
+     "End-to-end encryption",
+     "Only the sender and the receiver can read the message."
+    ],
+    [
+     "Modular arithmetic",
+     "Clock maths. The numbers go round and start again."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "power-table.pdf",
+     "title": "Power table",
+     "note": "Clock numbers for Round 2",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, sentence starters and worked steps",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Gives away the key idea, so put it up afterwards",
+     "teacher": true
+    }
+   ]
+  }
+ ]
+}
