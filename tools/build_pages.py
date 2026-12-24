@@ -324,7 +324,7 @@ def bank():
 lc("physics"); lc("chemistry"); lc("ag"); lc("biology"); jc(); ty(); missions()
 bank()
 
-top = ["", "find/", "this-day/", "jc/", "physics/", "chemistry/", "ag/", "biology/", "ty/", "aac/"]
+top = ["", "find/", "this-day/", "jc/", "physics/", "chemistry/", "ag/", "biology/", "ty/", "aac/", "parents/"]
 # JC Science by Theme is hand-built, not generated here, so list its home page and every sub-page on disk
 _JTD = os.path.join(ROOT, "jc-themes")
 if os.path.exists(os.path.join(_JTD, "index.html")):
