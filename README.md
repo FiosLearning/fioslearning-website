@@ -8,7 +8,7 @@
   - Its "Just added" row under the search box is typed by hand in `index.html`: update or remove it when those links are no longer new
 - `ag/`: Agricultural Science site (32 chapters)
 - `physics/`: Physics site (31 chapters)
-- `chemistry/`: Chemistry site (26 chapters)
+- `chemistry/`: Chemistry site (26 chapters). `#aac` is the Additional Assessment Component section. When a new SEC brief comes out, update `AACD`, `AACDT`, the `AAC…` lists and the "brief" tab in `chemistry/index.html`, and the PDFs `chemistry/f/351` to `353`, `370` and `371`
 - `biology/`: Biology site (35 chapters), on the same page code as `ag/`. `biology/f/` has the printable PDFs and `biology/teach/` the teaching PowerPoints; `notes.json` and `slides.json` hold the on-screen notes and slides. All of its text, diagrams and slides are original to FIOS
 - `jc/`: Junior Cycle Science site (37 chapters); printable pages live in `jc/q/`
 - `ty/`: TY Science site. `ty/modules.json` holds the ten module plans; `ty/csi/` holds Module 2 (CSI: Forensic Science)'s lessons (PowerPoint, lesson plan, worksheet and activity for each) and teacher resources; `ty/_build/` has the scripts that generate them. `ty/missions/` holds the 11 one-off TY Physics Missions: `missions.json` has the text for every mission page and the list of whole-programme files, and each `m01` to `m11` folder has its slides, worksheet, teacher guide, answers, at-home sheet and A3 poster. `ty/bank/` is the TY resource bank (extra modules, short units and one-off lessons), one folder per set with a `set.json`; add or update a set with `tools/add_ty_set.py`, then run `tools/build_pages.py`
