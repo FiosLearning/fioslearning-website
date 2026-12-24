@@ -206,7 +206,7 @@ function viewNote(){
   var m=mode();if(!m||/\/parents\/(index\.html)?$/.test(location.pathname))return; /* parents are not offered the teacher view */
   var p=document.createElement("p");p.className="fios-vn";p.style.cssText="margin:12px 0 0;font-size:.95rem";
   var other=m==="teacher"?"student":"teacher";
-  p.innerHTML="You are using the <b>"+m+" view</b>"+(m==="teacher"?" (no XP or games)":" (no marking schemes or lesson plans)")+'. <a href="#" data-sw>Switch to the '+other+" view</a>";
+  p.innerHTML="You are using the <b>"+m+" view</b>"+(m==="teacher"?" (no XP or games)":" (no marking schemes or lesson plans)")+'. <a href="#" data-sw style="text-decoration:underline">Switch to the '+other+" view</a>";
   p.querySelector("[data-sw]").onclick=function(e){e.preventDefault();setMode(other);location.reload()};
   var f=document.querySelector(".sitefoot,footer");if(f)(f.querySelector(".wrap,.w,.fw")||f).appendChild(p);
 }
