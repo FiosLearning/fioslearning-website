@@ -91,7 +91,7 @@ a{color:inherit}button{font:inherit;color:inherit}
 
 <style>
 /* WELCOME INTRO: the logo draws itself, greets the visitor, then flies up into its place in the header.
-   Plays once per visit (per browser tab). Any click, key, scroll or swipe skips it. Never plays for visitors who
+   Plays once per visit (per browser tab), and again when the page is refreshed. Any click, key, scroll or swipe skips it. Never plays for visitors who
    prefer reduced motion, or on links that jump to a section. The page is only hidden while html.intro is set by the script below. */
 .intro-ov{position:fixed;inset:0;z-index:2000;display:grid;place-content:center;justify-items:center;cursor:pointer;font-size:clamp(20px,6vw,46px);text-align:center;overflow:hidden}
 .intro-ov::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(8,18,26,.72),rgba(8,18,26,.3));transition:opacity .6s}
@@ -129,10 +129,10 @@ html.intro .hero .logo{visibility:hidden}
 </style>
 <script>
 (function(){
-  var KEY='fios-intro',root=document.documentElement,back=false;
+  var KEY='fios-intro',root=document.documentElement,back=false,nav=performance.getEntriesByType('navigation')[0];
   if(location.hash||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
-  /* if this device can't remember that the intro has played, don't play it: it would repeat on every page load */
-  try{if(sessionStorage.getItem(KEY))return;sessionStorage.setItem(KEY,'1')}catch(e){return}
+  /* if this device can't remember that the intro has played, don't play it: it would repeat every time they come back to the homepage */
+  try{if(sessionStorage.getItem(KEY)&&!(nav&&nav.type==='reload'))return;sessionStorage.setItem(KEY,'1')}catch(e){return}
   try{back=!!JSON.parse(localStorage.getItem('fios-mode'))}catch(e){}
   var ov=document.createElement('div');ov.className='intro-ov';ov.setAttribute('aria-hidden','true');
   ov.innerHTML='<p class="intro-hi">'+(back?'<b lang="ga">Fáilte ar ais!</b> Welcome back to':'<b lang="ga">Fáilte!</b> Welcome to')+'</p>'+
