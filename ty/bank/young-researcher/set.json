@@ -1,0 +1,1356 @@
+{
+ "id": "young-researcher",
+ "title": "Young Science Researcher",
+ "kind": "module",
+ "icon": "🔬",
+ "blurb": "Teams pick a weird question of their own, plan a fair test, collect real data and defend it at a class science fair. Every lesson opens with a trick, a bet or a bit of cheating.",
+ "big_idea": "Anyone can find out something new: ask a small question, test it fairly and be honest about the answer.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Teacher guide",
+   "note": "How to run the module, week by week",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Shopping list and a list for each lesson",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print and how many",
+   "teacher": true
+  },
+  {
+   "file": "safety-notes.pdf",
+   "title": "Safety and ethics notes",
+   "note": "All eight lessons, and what not to approve",
+   "teacher": true
+  },
+  {
+   "file": "letters.pdf",
+   "title": "Letters",
+   "note": "Tell parents, and invite visitors to the fair",
+   "teacher": true
+  },
+  {
+   "file": "logbook.pdf",
+   "title": "Researcher's logbook",
+   "note": "One per student, kept for all eight weeks",
+   "teacher": false
+  },
+  {
+   "file": "role-cards.pdf",
+   "title": "Team role cards",
+   "note": "One set per team of three",
+   "teacher": false
+  },
+  {
+   "file": "points-board.pdf",
+   "title": "Points board (A3)",
+   "note": "Wall chart for points and ranks",
+   "teacher": false
+  },
+  {
+   "file": "consent-form.pdf",
+   "title": "Consent form",
+   "note": "For teams who test people",
+   "teacher": false
+  },
+  {
+   "file": "project-report.pdf",
+   "title": "Project report frame",
+   "note": "Turns the project into a written report",
+   "teacher": false
+  },
+  {
+   "file": "science-fairs-guide.pdf",
+   "title": "Guide to science fairs",
+   "note": "SciFest and the Young Scientist Exhibition",
+   "teacher": false
+  },
+  {
+   "file": "support-pack.pdf",
+   "title": "Support pack",
+   "note": "One extra-help page per lesson",
+   "teacher": false
+  },
+  {
+   "file": "keywords.pdf",
+   "title": "Key words list",
+   "note": "Every key word in the module",
+   "teacher": false
+  },
+  {
+   "file": "career-cards.pdf",
+   "title": "Career cards",
+   "note": "Eight jobs that use research skills",
+   "teacher": false
+  },
+  {
+   "file": "quiz.pdf",
+   "title": "End-of-module quiz",
+   "note": "20 questions",
+   "teacher": false
+  },
+  {
+   "file": "quiz-answers.pdf",
+   "title": "Quiz answers",
+   "note": "Answers and marking",
+   "teacher": true
+  },
+  {
+   "file": "rubric.pdf",
+   "title": "Project rubric",
+   "note": "Five criteria, 20 marks",
+   "teacher": false
+  },
+  {
+   "file": "portfolio-reflection.pdf",
+   "title": "Portfolio reflection",
+   "note": "For the TY portfolio",
+   "teacher": false
+  },
+  {
+   "file": "certificate.pdf",
+   "title": "Certificate",
+   "note": "One per student",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Ask a Weird Question",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 25,
+   "laptops": false,
+   "big": "Scientists really did study why people slip on banana skins. What do you want to find out?",
+   "blurb": "Six ridiculous studies, eight mystery stations and one Question Machine. Teams leave with three questions of their own that science can answer.",
+   "learn": [
+    "Turn something you noticed into a question.",
+    "Decide if a question can be tested with a fair experiment.",
+    "Shortlist three project questions with your team."
+   ],
+   "hook": [
+    "Real or ridiculous?",
+    "Read out the five studies on the slide, then a sixth: \"Somebody timed how long animals take to pee.\" Students stand if they think it is real and stay sitting if they think it is made up.",
+    "Reveal: all six are real, and every one won an Ig Nobel Prize, given for research that makes people laugh and then think.",
+    "Say: \"By Week 8 you will have done a study of your own. It is allowed to be weird. It has to be real.\""
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "Real or ridiculous? Stand or sit for six studies, then the reveal."
+    ],
+    [
+     "6–10",
+     "Set up",
+     "Make teams of three and pick a team name. Explain the stations. Two rules: touch everything, write one number at each."
+    ],
+    [
+     "10–31",
+     "Wonder stations",
+     "Each team visits four of the eight stations, five minutes each. At every one they write an 'I wonder...'"
+    ],
+    [
+     "31–43",
+     "The Question Machine",
+     "Show how to turn an 'I wonder' into a testable question. Teams run questions through the four gates on the worksheet."
+    ],
+    [
+     "43–54",
+     "Shortlist",
+     "Give out the project starter cards. Teams choose three questions: their own, or from the cards."
+    ],
+    [
+     "54–60",
+     "Exit ticket",
+     "Exit ticket, points, and Professor Blunder's first message."
+    ]
+   ],
+   "equipment": [
+    [
+     "Tennis balls",
+     "2",
+     "Bounce"
+    ],
+    [
+     "Metre stick",
+     "1",
+     "Bounce"
+    ],
+    [
+     "Paper towels, three kinds",
+     "1 roll of each",
+     "Thirsty paper"
+    ],
+    [
+     "Food colouring",
+     "A few drops",
+     "Thirsty paper"
+    ],
+    [
+     "Plain biscuits",
+     "1 packet",
+     "Dunk. Check allergies. No tasting"
+    ],
+    [
+     "Warm tap water in a flask",
+     "1 litre",
+     "Dunk"
+    ],
+    [
+     "Clear cups",
+     "6",
+     "Thirsty paper, Dunk"
+    ],
+    [
+     "30 cm rulers",
+     "2",
+     "Quick hands"
+    ],
+    [
+     "Trays or boards",
+     "3",
+     "Slippery slope, Bubble life"
+    ],
+    [
+     "Bubble mixture and wands",
+     "1 tub, 2 wands",
+     "Bubble life"
+    ],
+    [
+     "Ice cubes",
+     "About 20",
+     "Ice race. Keep in a flask or cool box"
+    ],
+    [
+     "Metal tray, plastic plate, wooden board",
+     "1 of each",
+     "Ice race"
+    ],
+    [
+     "Stopwatches",
+     "3",
+     "No phones needed"
+    ],
+    [
+     "Cloths or paper towels for spills",
+     "4",
+     ""
+    ]
+   ],
+   "before": [
+    "Freeze the ice the day before.",
+    "Print and cut the project starter cards. Print one set of station cards.",
+    "Lay out the eight stations around the room, with the wet ones (2, 3, 6 and 8) near a sink if you can."
+   ],
+   "safety": [
+    "Wipe up water, ice and soap straight away. Wet floors are the main risk today.",
+    "Nobody eats the biscuits or the ice. Check for wheat, milk and egg allergies.",
+    "Use warm tap water, not water from a kettle."
+   ],
+   "explain": "A good research question names one thing you will change and one thing you will measure. 'Are paper towels good?' can't be tested, because 'good' isn't a number. 'Does the brand of paper towel change how much water it holds?' can be tested, because you can change the brand and measure the water. Curiosity gives you the idea. The Question Machine turns it into science.",
+   "expect": "All six studies in the hook are real. At the Ice race, the metal feels coldest but melts the ice fastest, because metal carries heat to the ice quickly. Expect some first questions to be too big ('How do we cure cancer?') or based on opinion ('Which is the best biscuit?'). Shrink them until they have a number in them.",
+   "tips": [
+    "Let students play first. The questions come from the messing about.",
+    "Start team 1 at station 1, team 2 at station 2, and so on, then move on by one each time.",
+    "A team that says 'we have no ideas' should pick three starter cards. That is not cheating: scientists often repeat other people's experiments.",
+    "Collect the shortlists. Before Lesson 3, check that you could find the equipment."
+   ],
+   "extension": "Write a question that would take ten years and a million euro to answer. What would you change, and what would you measure?",
+   "home": "Find three things to wonder about at home and turn one into a testable question.",
+   "keywords": [
+    [
+     "Observation",
+     "Something you notice with your senses or with an instrument."
+    ],
+    [
+     "Testable question",
+     "A question you can answer by changing one thing and measuring another."
+    ],
+    [
+     "Investigation",
+     "A planned way to answer a question by collecting evidence."
+    ],
+    [
+     "Opinion",
+     "What somebody thinks or likes. It can't be measured with a ruler."
+    ]
+   ],
+   "folder": "L01",
+   "extras": [
+    {
+     "file": "station-cards.pdf",
+     "title": "Wonder station cards",
+     "note": "One card at each station",
+     "teacher": false
+    },
+    {
+     "file": "project-starter-cards.pdf",
+     "title": "Project starter cards",
+     "note": "24 ready-made projects. Share them around",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "The Unfair Race",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "Your teacher is about to cheat at science. Can you catch every trick?",
+   "blurb": "A rigged race, a paper spinner and a real result in under an hour. Teams catch the cheating, then find out what truly keeps a spinner in the air.",
+   "learn": [
+    "Spot what makes a test unfair.",
+    "Name the variables in an experiment.",
+    "Carry out a fair test with repeats, an average and a graph."
+   ],
+   "hook": [
+    "The rigged race",
+    "Hold up a short-winged spinner and a long-winged one. Announce: \"I will now prove that long wings are better.\"",
+    "Cheat badly. Drop the long one from as high as you can reach and the short one from your waist. Put three paper clips on the short one. Throw it down. Start the stopwatch late for one of them. Do it once.",
+    "Say: \"Proved. Any complaints?\" Teams have two minutes to list every cheat."
+   ],
+   "plan": [
+    [
+     "0–7",
+     "Hook",
+     "The rigged race. Teams list the cheats. Agree on a list of six."
+    ],
+    [
+     "7–15",
+     "Get ready",
+     "Name the three kinds of variable. Teams cut out and fold four spinners, and mark the drop height."
+    ],
+    [
+     "15–37",
+     "The fair test",
+     "Five drops for each of four wing lengths. Swap jobs after each spinner."
+    ],
+    [
+     "37–50",
+     "Average and graph",
+     "Work out the averages. Draw the graph. Write one sentence saying what it shows."
+    ],
+    [
+     "50–56",
+     "The hidden cheat",
+     "Shorter wings also mean less paper. Was our test really fair? Teams suggest a fix."
+    ],
+    [
+     "56–60",
+     "Exit ticket",
+     "Exit ticket, points and Professor Blunder."
+    ]
+   ],
+   "equipment": [
+    [
+     "Spinner templates (spinner-templates.pdf)",
+     "10 sheets",
+     "One per team, two spare. Print at 100%"
+    ],
+    [
+     "Scissors",
+     "8 to 16",
+     ""
+    ],
+    [
+     "Paper clips, all the same size",
+     "40",
+     ""
+    ],
+    [
+     "Stopwatches",
+     "8",
+     "Lab stopwatches or an online timer. No phones"
+    ],
+    [
+     "Metre sticks",
+     "8",
+     "Two per wall mark"
+    ],
+    [
+     "Masking tape",
+     "1 roll",
+     "To mark the drop height"
+    ],
+    [
+     "Calculators",
+     "8",
+     ""
+    ]
+   ],
+   "before": [
+    "Print the spinner templates at 100%, with no scaling.",
+    "Make one long and one short spinner for the hook, and practise your cheating.",
+    "Mark 2 metres on the wall in eight places, or ask teams to do it."
+   ],
+   "safety": [
+    "Drop spinners from a raised hand. Nobody stands on chairs or desks.",
+    "Leave space between teams and keep bags out of the way.",
+    "Carry scissors closed."
+   ],
+   "explain": "In a fair test you change one thing, measure one thing and keep everything else the same. The air pushes up on the spinner's wings as it falls, which makes it spin and slows it down. Longer wings push on more air, so they usually fall more slowly. Timing by hand is never perfect, so you repeat each drop and take an average.",
+   "expect": "From 2 metres most spinners take somewhere around 1 to 2 seconds, and longer wings usually take longer. Differences between neighbouring lengths can be as small as the timing errors, so some teams will get a wobbly graph. That is a real result and worth talking about. The six cheats: drop height, paper clips, throwing, timing, only one go, and deciding the answer before the test.",
+   "tips": [
+    "The person who drops should count '3, 2, 1, drop' so that the timer is ready.",
+    "If a spinner dives without spinning, check that the wings fold in opposite directions.",
+    "The hidden cheat: a short-winged spinner is also a little lighter. To fix it, fold the extra wing paper down and clip it to the body instead of cutting it off.",
+    "Don't tell teams what the graph 'should' look like until they have drawn it."
+   ],
+   "extension": "Fix the hidden cheat. Make all four spinners the same mass and test them again. Does the pattern change?",
+   "home": "Make two paper spinners and run a fair test on a different variable.",
+   "keywords": [
+    [
+     "Independent variable",
+     "The one thing you change on purpose."
+    ],
+    [
+     "Dependent variable",
+     "The thing you measure."
+    ],
+    [
+     "Control variables",
+     "Everything you keep the same to make the test fair."
+    ],
+    [
+     "Repeat",
+     "Doing the same measurement again to check it."
+    ],
+    [
+     "Mean",
+     "The average: add up the results and divide by how many there are."
+    ]
+   ],
+   "folder": "L02",
+   "extras": [
+    {
+     "file": "spinner-templates.pdf",
+     "title": "Spinner templates",
+     "note": "One per team. Print at 100%",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Somebody Got There First",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": true,
+   "big": "The cure for a deadly disease sat in a book for 42 years. What could you miss by not looking?",
+   "blurb": "Bet on a cure from 1747, rank eight dodgy sources, then go on a 20-minute research sprint. Teams lock in one question and one bold prediction.",
+   "learn": [
+    "Judge how far you can trust a source.",
+    "Find and record three useful sources in your own words.",
+    "Write a hypothesis with a scientific reason."
+   ],
+   "hook": [
+    "Bet on the cure",
+    "It is 1747. Twelve sailors are dying of scurvy. The ship's surgeon, James Lind, gives each pair a different treatment: cider, weak sulfuric acid, vinegar, sea water, a garlic and mustard paste, or oranges and lemons.",
+    "Each team bets one point on the pair that gets better.",
+    "Reveal: oranges and lemons. One of those sailors was fit for duty after six days. Lind published in 1753, but the navy did not make lemon juice standard until 1795.",
+    "Say: \"The answer was in a book for 42 years. Today, we check the books first.\""
+   ],
+   "plan": [
+    [
+     "0–7",
+     "Hook",
+     "Bet on the cure. Reveal the winner and the 42-year wait."
+    ],
+    [
+     "7–18",
+     "Source Showdown",
+     "Teams score eight sources from 0 to 5 for trust, using Who, How, Why and When. Compare scores."
+    ],
+    [
+     "18–41",
+     "Research sprint",
+     "Teams choose one question and search. Goal: three sources, three facts in their own words."
+    ],
+    [
+     "41–52",
+     "Predict",
+     "Build a hypothesis with a 'because'. Lock in the final question."
+    ],
+    [
+     "52–60",
+     "Exit ticket",
+     "Read out the boldest predictions. Exit ticket, points and Professor Blunder."
+    ]
+   ],
+   "equipment": [
+    [
+     "Source cards (source-cards.pdf)",
+     "8 sets",
+     "One per team"
+    ],
+    [
+     "Laptops",
+     "8 to 16",
+     "One or two per team"
+    ],
+    [
+     "School library books or printed articles",
+     "A few",
+     "Optional backup if the internet fails"
+    ]
+   ],
+   "before": [
+    "Print and cut the source cards.",
+    "Read the shortlists from Lesson 1. Put a tick beside any question you have equipment for.",
+    "Book the laptops and check that the school filter allows an online encyclopaedia."
+   ],
+   "safety": [
+    "Follow the school's internet rules. Students should tell you if they find something upsetting.",
+    "No student should create an account or enter personal details on any site."
+   ],
+   "explain": "Scientists read before they experiment. It saves time, it gives you ideas for a method, and it helps you to predict what will happen. A hypothesis is a prediction with a reason. It doesn't have to be right. If your results disagree with it, you have learned something.",
+   "expect": "Most teams rank the university study first and the advert and influencer last. The chatbot causes the best arguments: it may be right, but with no source you can't check it. Teams often find nothing on their exact question. Tell them to search the science behind it: not 'biscuit dunking', but 'how hot water softens biscuits' or 'capillary action'.",
+   "tips": [
+    "The sources on the cards are invented for the game. The topic, plants and music, is one that scientists have really studied, with mixed results.",
+    "Copying is the biggest risk. Use the 'close the lid' rule: read, close the laptop, then write.",
+    "If a team is still torn between two questions, choose the one with the easier number to measure.",
+    "A chatbot can suggest search words. Every fact still needs a real source, and science fairs ask you to declare any use of AI."
+   ],
+   "extension": "Find a source that disagrees with your hypothesis. Is it a good source? What would you say to its author?",
+   "home": "Check three sources at home and write a hypothesis for a question you care about.",
+   "keywords": [
+    [
+     "Source",
+     "Where a piece of information comes from."
+    ],
+    [
+     "Hypothesis",
+     "A prediction with a scientific reason behind it."
+    ],
+    [
+     "Peer review",
+     "When other experts check a study before it is published."
+    ],
+    [
+     "Bias",
+     "A reason to lean towards one answer, such as money."
+    ],
+    [
+     "Reference",
+     "A note that tells the reader exactly where you found something."
+    ]
+   ],
+   "folder": "L03",
+   "extras": [
+    {
+     "file": "source-cards.pdf",
+     "title": "Source cards",
+     "note": "One set per team",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Break My Plan",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "Every plan looks perfect until somebody tries to break it. Will yours survive?",
+   "blurb": "Teams sit on an ethics board, write a real plan, then hand it to a rival team whose only job is to wreck it. The plan that comes back is ready for the lab.",
+   "learn": [
+    "Decide if an experiment is safe and fair to people.",
+    "Write a method that somebody else could follow.",
+    "Improve a plan using criticism."
+   ],
+   "hook": [
+    "The ethics board",
+    "Tell the class: \"You are now the ethics board. No experiment happens unless you say so.\"",
+    "Read out the five proposals on the slide. After each one, everyone votes at the same time: thumb up to approve, sideways to fix, down to reject.",
+    "Ask one team to defend each vote. Finish with the germ drinker: he won a Nobel Prize, and the answer is still no."
+   ],
+   "plan": [
+    [
+     "0–10",
+     "Hook",
+     "The ethics board votes on five proposals."
+    ],
+    [
+     "10–30",
+     "Write the plan",
+     "Teams fill in the plan form: variables, kit, numbered steps, results table."
+    ],
+    [
+     "30–42",
+     "Red team",
+     "Swap plans with a rival team. Draw three 'What if' cards. Six minutes to find three weak spots, then six minutes to explain them kindly."
+    ],
+    [
+     "42–53",
+     "Fix and order",
+     "Teams fix the plan, complete the risk check and write the kit order."
+    ],
+    [
+     "53–60",
+     "Sign-off",
+     "Teacher signs or sends back. Exit ticket, points and Professor Blunder."
+    ]
+   ],
+   "equipment": [
+    [
+     "Plan forms (plan-form.pdf)",
+     "8",
+     "One per team, printed back to back"
+    ],
+    [
+     "Ethics cases (ethics-cases.pdf)",
+     "8",
+     "One per team"
+    ],
+    [
+     "'What if' cards (what-if-cards.pdf)",
+     "4 sets",
+     "One set between two teams"
+    ],
+    [
+     "Red pens",
+     "8",
+     "For the red team"
+    ],
+    [
+     "Project starter cards",
+     "1 set",
+     "From Lesson 1, for ideas on kit and method"
+    ]
+   ],
+   "before": [
+    "Pair up the eight teams so that rivals don't have the same project.",
+    "Read each team's final question from Lesson 3.",
+    "Have the consent form (shared folder) ready for teams who are testing people."
+   ],
+   "safety": [
+    "Don't sign a plan with heat above 60 °C, flames, unknown chemicals, animals with backbones, growing microbes or anything to eat or drink.",
+    "Projects with people need permission. No names, no secrets, and anyone can stop at any time.",
+    "Check each plan against the school's risk assessment."
+   ],
+   "explain": "A good method is like a good recipe: a stranger could follow it and get the same result. Scientists ask others to criticise their plans on purpose, because it is cheaper to find a mistake on paper than in the lab. Research with people also has to be fair to them. They must know what will happen, agree to it, and be free to stop.",
+   "expect": "Ethics votes: reject the germ drinker, the jump scare and the energy drinks; fix name and shame; approve the ball drop. The usual weak spots in plans are no amounts ('some water'), no repeats, only two values of the thing they change, and no results table.",
+   "tips": [
+    "Model the red team tone first: \"This is good. What would happen if...?\"",
+    "Aim for five values of the thing you change if it is a number, and at least three repeats of each. With categories, two or three groups and five repeats is plenty.",
+    "If a plan can't be done in 30 minutes of testing, shrink it now.",
+    "Collect the kit orders today. You have a week to gather everything."
+   ],
+   "extension": "Write the shortest method you can that a First Year could still follow perfectly.",
+   "home": "Write a method for a kitchen task and ask someone at home to break it.",
+   "keywords": [
+    [
+     "Method",
+     "The numbered steps of an experiment, clear enough for a stranger to follow."
+    ],
+    [
+     "Ethics",
+     "Deciding what is right and fair, especially for people and animals."
+    ],
+    [
+     "Consent",
+     "Agreeing to take part after being told what will happen."
+    ],
+    [
+     "Hazard",
+     "Something that could cause harm."
+    ],
+    [
+     "Risk",
+     "How likely that harm is, and how bad it would be."
+    ]
+   ],
+   "folder": "L04",
+   "extras": [
+    {
+     "file": "ethics-cases.pdf",
+     "title": "Ethics cases",
+     "note": "One per team",
+     "teacher": false
+    },
+    {
+     "file": "plan-form.pdf",
+     "title": "Research plan form",
+     "note": "One per team",
+     "teacher": false
+    },
+    {
+     "file": "what-if-cards.pdf",
+     "title": "'What if' cards",
+     "note": "One set between two teams",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Data Day",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 30,
+   "laptops": false,
+   "big": "Eight people time the same swing and get eight different answers. Who is right?",
+   "blurb": "Eight teams, eight different experiments, one busy lab. Students run a trial, collect their own data and learn why one measurement is never enough.",
+   "learn": [
+    "Collect reliable data by repeating measurements.",
+    "Record results honestly, with units.",
+    "Solve problems when an experiment goes wrong."
+   ],
+   "hook": [
+    "The timing scandal",
+    "Hang a 1 metre pendulum where everyone can see it. Eight students hold stopwatches. Everyone else counts out loud.",
+    "Time ten swings, there and back. The eight timers write their answer in secret, then hold them up together.",
+    "Ask: \"Same pendulum, same swings. Who is right?\" Say: \"Nobody is perfect. That is why today you repeat everything.\""
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "The timing scandal: eight timers, eight answers."
+    ],
+    [
+     "6–13",
+     "Set up and trial run",
+     "Collect kit. Do one quick trial. Change anything that doesn't work."
+    ],
+    [
+     "13–45",
+     "Collect data",
+     "Teams run their own experiments. Status cards show who needs help. Teacher checks every table by minute 25."
+    ],
+    [
+     "45–53",
+     "Clean up",
+     "Return the kit, wipe down, and copy the results into the logbook."
+    ],
+    [
+     "53–60",
+     "Exit ticket",
+     "One surprise from each team. Exit ticket, points and Professor Blunder."
+    ]
+   ],
+   "equipment": [
+    [
+     "Each team's kit order",
+     "8 trays",
+     "Set out the day before from the plan forms"
+    ],
+    [
+     "String, a 100 g mass and a stand",
+     "1",
+     "For the hook"
+    ],
+    [
+     "Stopwatches",
+     "8",
+     "Shared with the hook"
+    ],
+    [
+     "Status cards (status-cards.pdf)",
+     "8",
+     "One sheet per team, cut into three"
+    ],
+    [
+     "Results tables (results-tables.pdf)",
+     "8 or more",
+     "Three kinds. Teams take the one that fits"
+    ],
+    [
+     "Goggles",
+     "24",
+     "For any team using glassware, stretching or vinegar"
+    ],
+    [
+     "Trays, cloths and a mop",
+     "8 trays",
+     "For the wet experiments"
+    ]
+   ],
+   "before": [
+    "Set out one labelled tray for each team from the kit orders.",
+    "Put the wet experiments near the sinks and the rolling, dropping and moving ones near the walls.",
+    "Hang the pendulum: 1 metre from the hook to the middle of the mass.",
+    "Have a spare kit ready for a team whose experiment fails: string and a mass for a pendulum, or three kinds of paper towel."
+   ],
+   "safety": [
+    "Eight different experiments are running at once. Read every signed plan again before class.",
+    "Goggles on for glassware, stretching or vinegar.",
+    "Water no hotter than 60 °C, and only the teacher fills cups from the kettle.",
+    "Wipe up spills immediately. Bags stay under the benches.",
+    "Nothing in the lab is eaten or tasted."
+   ],
+   "explain": "Every measurement is a little bit off. Your reaction time, your eyes and your ruler all add small errors. Repeating a measurement shows how much your results spread, and the average is usually closer to the truth than a single go. An odd result might be a mistake or a discovery, so you write it down, mark it and test it again.",
+   "expect": "A 1 metre pendulum takes about 20 seconds for ten full swings. The timers usually differ by a few tenths of a second. In the main session, expect two teams to finish early, four to finish on time and two to need rescuing. Teams who finish early should add more repeats or a value in between.",
+   "tips": [
+    "Walk to every team in the first five minutes. Most problems show up in the trial run.",
+    "Never let a team copy or invent a number to fill a gap. A blank space with a reason earns full marks.",
+    "Slow starters can be given one clear job: 'You are the timer.'",
+    "No second data day in your timetable? Teams with gaps can finish at lunch, or use what they have. A small honest data set is fine."
+   ],
+   "extension": "Add one more value between two that you already tested. Does it fit the pattern?",
+   "home": "Run a small experiment at home with a pendulum made from string.",
+   "keywords": [
+    [
+     "Data",
+     "The measurements and observations that you collect."
+    ],
+    [
+     "Trial run",
+     "A quick practice to check that your method works."
+    ],
+    [
+     "Reliable",
+     "You get nearly the same result when you repeat it."
+    ],
+    [
+     "Outlier",
+     "A result that is far away from the others."
+    ],
+    [
+     "Range",
+     "The lowest result to the highest result."
+    ]
+   ],
+   "folder": "L05",
+   "extras": [
+    {
+     "file": "status-cards.pdf",
+     "title": "Status cards",
+     "note": "One sheet per team",
+     "teacher": false
+    },
+    {
+     "file": "results-tables.pdf",
+     "title": "Results tables",
+     "note": "Teams take the one that fits",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Lucky or Real?",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": true,
+   "big": "Somebody in this room might be psychic. How would you prove it?",
+   "blurb": "A hunt for the class psychic shows how easily luck can fool us. Then teams graph their own results and decide how sure they can be.",
+   "learn": [
+    "Work out the mean and range of your results.",
+    "Choose and draw the right graph.",
+    "Write a conclusion that is honest about how sure you are."
+   ],
+   "hook": [
+    "Find the class psychic",
+    "Everyone stands. You will toss a coin four times. Before each toss, students put hands on heads for heads or hands on hips for tails. Wrong guess? Sit down.",
+    "After four tosses, one or two people are usually still standing. Announce that they have powers.",
+    "Test them again with five more tosses. The powers disappear.",
+    "Ask: \"What if I had stopped after round one and told the newspapers?\""
+   ],
+   "plan": [
+    [
+     "0–8",
+     "Hook",
+     "Find the class psychic, then test them again."
+    ],
+    [
+     "8–20",
+     "Lucky or real?",
+     "Learn the overlap check with two practice data sets."
+    ],
+    [
+     "20–42",
+     "Your data",
+     "Teams work out means and ranges, choose a graph and draw it, on paper or on a laptop."
+    ],
+    [
+     "42–53",
+     "The verdict",
+     "Write a conclusion with the frame. Swap with another team, who check that the claim isn't bigger than the data."
+    ],
+    [
+     "53–60",
+     "Exit ticket",
+     "Each team reads out one sentence. Exit ticket, points and Professor Blunder."
+    ]
+   ],
+   "equipment": [
+    [
+     "A coin",
+     "1",
+     "For the hook"
+    ],
+    [
+     "Laptops",
+     "8",
+     "Optional. Graphs can be drawn by hand"
+    ],
+    [
+     "Graph chooser (graph-chooser.pdf)",
+     "8",
+     "One per team"
+    ],
+    [
+     "Practice data (practice-data.pdf)",
+     "A few",
+     "For a student or team with no data"
+    ],
+    [
+     "Calculators",
+     "8",
+     ""
+    ],
+    [
+     "Rulers and pencils",
+     "8",
+     ""
+    ]
+   ],
+   "before": [
+    "Check that each team has its results from Data Day.",
+    "Print the practice data for anyone who was absent."
+   ],
+   "safety": [
+    "No special risks. Follow the school's rules for laptops."
+   ],
+   "explain": "If you give 24 people four coin guesses, one or two will get them all right by luck. That is why one good result proves very little. To check your data, compare the ranges. If the groups don't overlap, the difference looks real. If they overlap a lot, it could be luck, and you need more repeats. 'We can't tell' is a proper scientific answer.",
+   "expect": "On average 1.5 students out of 24 survive four coin tosses. If nobody does, bring back the last people to sit down. The towels in the practice data don't overlap (13 to 15 and 18 to 22), so that difference looks real. Music and silence overlap nearly completely, so we can't tell, even though the music mean is higher. Many teams will find that their own result is unclear. Praise them for saying so.",
+   "tips": [
+    "The overlap check is a rule of thumb, not a proof. Scientists use statistics to do the same job more exactly.",
+    "Bar chart for groups (brands, surfaces). Scatter or line graph for numbers (length, temperature).",
+    "Spreadsheet: type the change in the first column and the mean in the second, select both, insert a chart, then add a title and axis labels.",
+    "If a team says 'it didn't work', ask: 'What did you find out?' There is always an answer.",
+    "Extension answer: about 5,300 people, because each toss halves the crowd and 5.4 million divided by 2 ten times is about 5,300."
+   ],
+   "extension": "Work out how many people would survive ten coin tosses if everyone in Ireland, about 5.4 million people, played.",
+   "home": "Use a practice data set to draw a graph and write an honest conclusion.",
+   "keywords": [
+    [
+     "Conclusion",
+     "What your results say about your question."
+    ],
+    [
+     "Overlap",
+     "When the ranges of two groups share some of the same values."
+    ],
+    [
+     "Chance",
+     "Luck. Something that would happen now and then for no special reason."
+    ],
+    [
+     "Sample size",
+     "How many people, objects or repeats you tested."
+    ],
+    [
+     "Correlation",
+     "Two things that change together. One may not cause the other."
+    ]
+   ],
+   "folder": "L06",
+   "extras": [
+    {
+     "file": "graph-chooser.pdf",
+     "title": "Graph chooser",
+     "note": "One per team",
+     "teacher": false
+    },
+    {
+     "file": "practice-data.pdf",
+     "title": "Practice data",
+     "note": "For anyone with no data",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Sell Your Science",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": true,
+   "big": "A judge gives you 60 seconds. How do you make them care?",
+   "blurb": "Teams rip apart the worst poster ever made, build a better one, then face the Hot Seat, where judges ask the questions everyone dreads.",
+   "learn": [
+    "Design a poster that a stranger can understand.",
+    "Explain your project in 60 seconds.",
+    "Answer a judge's questions honestly."
+   ],
+   "hook": [
+    "The worst poster ever",
+    "Give each team a copy of Professor Blunder's poster.",
+    "They have three minutes to find everything wrong with it. There are ten faults.",
+    "Ask: \"What is the first thing you would fix?\""
+   ],
+   "plan": [
+    [
+     "0–7",
+     "Hook",
+     "The worst poster ever. Teams hunt for ten faults."
+    ],
+    [
+     "7–12",
+     "Plan it",
+     "Look at the good layout. Teams sketch theirs and share out the jobs."
+    ],
+    [
+     "12–38",
+     "Build it",
+     "Make the poster, on paper or with the PowerPoint template."
+    ],
+    [
+     "38–47",
+     "The pitch",
+     "Fill in the pitch frame. Practise with a timer: 60 seconds."
+    ],
+    [
+     "47–55",
+     "Hot Seat",
+     "Pair up with another team. Three judge questions each."
+    ],
+    [
+     "55–60",
+     "Exit ticket",
+     "What will you fix before the fair? Exit ticket, points and Professor Blunder."
+    ]
+   ],
+   "equipment": [
+    [
+     "Professor Blunder's poster (blunders-poster.pdf)",
+     "8",
+     "One per team"
+    ],
+    [
+     "Large card or A2 sheets",
+     "8",
+     "Or laptops with the poster template"
+    ],
+    [
+     "Poster panels (poster-panels.pdf)",
+     "8 sets",
+     "For teams making it by hand"
+    ],
+    [
+     "Judge question cards (judge-question-cards.pdf)",
+     "4 sets",
+     "One set between two teams"
+    ],
+    [
+     "Laptops",
+     "8",
+     "For the template and for typing"
+    ],
+    [
+     "Markers, glue, scissors, coloured paper",
+     "8 sets",
+     ""
+    ],
+    [
+     "Stopwatches",
+     "8",
+     ""
+    ]
+   ],
+   "before": [
+    "Copy poster-template.pptx to where students can open it. Teams should save it under their team name.",
+    "Print the panels for teams who prefer paper.",
+    "Check that every team has a graph from Lesson 6."
+   ],
+   "safety": [
+    "Carry scissors closed.",
+    "No names or photos of people who took part in an experiment on any poster."
+   ],
+   "explain": "People walk past a poster in a few seconds. A good one can be read from two metres away: a big question, a big finding, one clear graph and not many words. A good pitch does the same out loud. Say what you asked, what you did, what you found and why it matters. If a judge asks something you don't know, say 'We don't know, but we could find out by...'",
+   "expect": "The ten faults: the title says nothing, there's no question, too much text, tiny text, the graph has no labels, no units, the claim is too big, a photo that has nothing to do with it, no team name, and spelling mistakes. Most teams write too much. Set a limit of 20 words for each box.",
+   "tips": [
+    "Give every student a job: Method Boss writes 'What we did', Data Boss does the graph, Story Boss does the title and the finding.",
+    "Shy students can pitch in pairs or hold up the props. Nobody has to present alone.",
+    "A poster doesn't need to be finished today, but the title, graph and finding should be.",
+    "The template prints well at A3 and can be blown up to A2 or A1."
+   ],
+   "extension": "Write a version of your title that would make a ten-year-old stop. Then write one for a professor.",
+   "home": "Improve a bad poster and write a 60-second pitch for something you love.",
+   "keywords": [
+    [
+     "Audience",
+     "The people you are talking to or writing for."
+    ],
+    [
+     "Layout",
+     "How words and pictures are arranged on a page."
+    ],
+    [
+     "Pitch",
+     "A short talk that makes people interested."
+    ],
+    [
+     "Evidence",
+     "The data that backs up what you say."
+    ]
+   ],
+   "folder": "L07",
+   "extras": [
+    {
+     "file": "blunders-poster.pdf",
+     "title": "Professor Blunder's poster",
+     "note": "One per team",
+     "teacher": false
+    },
+    {
+     "file": "poster-template.pptx",
+     "title": "Poster template",
+     "note": "Editable PowerPoint. Copy it for each team",
+     "teacher": false
+    },
+    {
+     "file": "poster-panels.pdf",
+     "title": "Poster panels",
+     "note": "For posters made by hand",
+     "teacher": false
+    },
+    {
+     "file": "judge-question-cards.pdf",
+     "title": "Judge question cards",
+     "note": "One set between two teams",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "The Science Fair",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 30,
+   "laptops": false,
+   "big": "Eight stands, eight discoveries. Whose science will win the room?",
+   "blurb": "The doors open. Every student presents, every student judges, and there's an award for the best mistake.",
+   "learn": [
+    "Present your research to people you don't know well.",
+    "Judge other projects fairly, using evidence.",
+    "Reflect on what you learned as a researcher."
+   ],
+   "hook": [
+    "Practise on Professor Blunder",
+    "Play Professor Blunder for 60 seconds. Pitch this with total confidence: \"Bananas are good. I ate one. I felt great. My graph goes up. Any questions?\"",
+    "Everyone scores him with the judge's sheet and holds up the total on their fingers, out of 20 (show ten fingers twice if you need to).",
+    "Compare scores. Agree on what a 1 and a 4 look like, then open the fair."
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "Practise judging on Professor Blunder. Agree on what a 1 and a 4 look like."
+    ],
+    [
+     "6–14",
+     "Set up",
+     "Teams put up their posters and stand numbers. One last practice."
+    ],
+    [
+     "14–38",
+     "Judging rounds",
+     "Three rounds of eight minutes. In each round one student judges two other stands while two stay and present. Everyone gets a turn."
+    ],
+    [
+     "38–44",
+     "Open fair",
+     "Everyone wanders. Leave one sticky note of praise on three stands."
+    ],
+    [
+     "44–51",
+     "Reflect",
+     "Reflection on the worksheet while the scores are added up."
+    ],
+    [
+     "51–60",
+     "Awards",
+     "Eight awards, eight winners, certificates and final ranks."
+    ]
+   ],
+   "equipment": [
+    [
+     "Finished posters",
+     "8",
+     "From Lesson 7"
+    ],
+    [
+     "Judge's sheets (judge-sheets.pdf)",
+     "24",
+     "One per student, plus one per visitor"
+    ],
+    [
+     "Judging rota (judging-rota.pdf)",
+     "2",
+     "On the wall"
+    ],
+    [
+     "Stand numbers (stand-numbers.pdf)",
+     "8",
+     ""
+    ],
+    [
+     "Award cards (award-cards.pdf)",
+     "8",
+     "Print on card"
+    ],
+    [
+     "Certificates",
+     "24",
+     "In the shared folder"
+    ],
+    [
+     "Sticky notes",
+     "72",
+     "Three per student"
+    ],
+    [
+     "Tape or display boards",
+     "8",
+     ""
+    ],
+    [
+     "Timer and bell",
+     "1",
+     ""
+    ]
+   ],
+   "before": [
+    "Use a hall, library or large classroom. Set out eight tables around the walls.",
+    "Invite visitors with the letter in the shared folder: another class, the principal, parents or past pupils.",
+    "Write names on the certificates.",
+    "Put up the judging rota and the stand numbers."
+   ],
+   "safety": [
+    "Keep the walkways and exits clear.",
+    "No glass, flames, liquids that stain, or food to eat on the stands.",
+    "Tape down any cables."
+   ],
+   "explain": "Sharing results is the last step of an investigation. Other people check your thinking, ask questions you missed and use what you found. Judges at real science fairs care less about fancy equipment than about whether you understand your own work, including what went wrong.",
+   "expect": "With the rota, every stand is visited six times and every student judges two stands. Scores from 6 judges out of 20 give a total out of 120. Expect scores to creep upwards: the practice on Professor Blunder helps. He should get 5 or 6 out of 20.",
+   "tips": [
+    "Ring the bell every four minutes. In each round: two visits, then swap roles.",
+    "If a student is absent, the team does two rounds with one presenter. That works well.",
+    "Give each team one award. Use the scores for Gold, then share out the rest with a colleague.",
+    "Teams bitten by the bug can enter a real fair. See the guide to science fairs in the shared folder."
+   ],
+   "extension": "Ask three visitors what they would test next. Pick the best idea and write it as a testable question.",
+   "home": "Interview somebody about your project and write your reflection.",
+   "keywords": [
+    [
+     "Criteria",
+     "The things a judge looks for."
+    ],
+    [
+     "Feedback",
+     "Comments that help someone to improve."
+    ],
+    [
+     "Reflection",
+     "Thinking about what you did and what you learned."
+    ],
+    [
+     "Exhibition",
+     "An event where work is shown to the public."
+    ]
+   ],
+   "folder": "L08",
+   "extras": [
+    {
+     "file": "judge-sheets.pdf",
+     "title": "Judge's sheets",
+     "note": "One per student and visitor",
+     "teacher": false
+    },
+    {
+     "file": "judging-rota.pdf",
+     "title": "Judging rota",
+     "note": "On the wall",
+     "teacher": false
+    },
+    {
+     "file": "stand-numbers.pdf",
+     "title": "Stand numbers",
+     "note": "One for each stand",
+     "teacher": false
+    },
+    {
+     "file": "award-cards.pdf",
+     "title": "Award cards",
+     "note": "Eight awards, one per team",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  }
+ ]
+}
