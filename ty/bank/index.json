@@ -2437,6 +2437,489 @@
    ]
   },
   {
+   "id": "science-of-music",
+   "title": "Science of Music: The Junk Gig",
+   "kind": "module",
+   "icon": "🎸",
+   "blurb": "Six student bands sign to a record label with no instruments, then build pipes, bottles, a bass and drums from junk. They crack the science of sound along the way and finish by playing a live class gig.",
+   "shared": [
+    {
+     "file": "teacher-guide.pdf",
+     "title": "Teacher guide",
+     "note": "How to run the module, 6, 7 and 8 week plans, tuning table, assessment",
+     "teacher": true
+    },
+    {
+     "file": "band-book.pdf",
+     "title": "Band Book",
+     "note": "Student portfolio booklet for all eight lessons",
+     "teacher": false
+    },
+    {
+     "file": "equipment-lists.pdf",
+     "title": "Equipment lists",
+     "note": "Shopping list and a tick-list for each lesson",
+     "teacher": true
+    },
+    {
+     "file": "printing-checklist.pdf",
+     "title": "Printing checklist",
+     "note": "What to print and how many",
+     "teacher": true
+    },
+    {
+     "file": "safety-notes.pdf",
+     "title": "Safety notes",
+     "note": "Hazards and controls for each lesson",
+     "teacher": true
+    },
+    {
+     "file": "role-cards.pdf",
+     "title": "Role cards",
+     "note": "Four jobs for each band",
+     "teacher": false
+    },
+    {
+     "file": "fan-chart.pdf",
+     "title": "Fan Chart (A3)",
+     "note": "Wall chart for the running totals",
+     "teacher": false
+    },
+    {
+     "file": "module-poster.pdf",
+     "title": "Module poster (A3)",
+     "note": "Sets the scene in Lesson 1",
+     "teacher": false
+    },
+    {
+     "file": "backstage-passes.pdf",
+     "title": "Backstage passes",
+     "note": "One for each student at the gig",
+     "teacher": false
+    },
+    {
+     "file": "key-word-cards.pdf",
+     "title": "Key word cards",
+     "note": "Matching and guessing games",
+     "teacher": false
+    },
+    {
+     "file": "career-cards.pdf",
+     "title": "Career cards",
+     "note": "Eight jobs linked to the lessons",
+     "teacher": false
+    },
+    {
+     "file": "rubric.pdf",
+     "title": "Rubric",
+     "note": "For the Junk Gig",
+     "teacher": false
+    },
+    {
+     "file": "certificate.pdf",
+     "title": "Certificate",
+     "note": "Certified Junk Rock Star",
+     "teacher": false
+    }
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "folder": "L01",
+     "title": "Good Vibrations",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 20,
+     "laptops": false,
+     "big": "What is a sound, and how does it get into your head?",
+     "blurb": "Bands form, sign to Bin Day Records and race around six noisy stations. They make water jump, hear a secret church bell and find the one thing every sound has in common.",
+     "extras": [
+      {
+       "file": "track-card.pdf",
+       "title": "Track card",
+       "note": "Message, kit, fans and rules. One for each band",
+       "teacher": false
+      },
+      {
+       "file": "station-cards.pdf",
+       "title": "Station cards",
+       "note": "Six cards, one for each station",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Steps and safety for the wall",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters and a worked example",
+       "teacher": false
+      },
+      {
+       "file": "stretch-sheet.pdf",
+       "title": "Stretch sheet",
+       "note": "Extra challenge and problems",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "folder": "L02",
+     "title": "Straw Pipes",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 15,
+     "laptops": true,
+     "big": "Why do small instruments play high notes?",
+     "blurb": "Snip a straw and the note jumps. Students calculate six lengths, build their own set of pan pipes and learn a riff the whole class can play together.",
+     "extras": [
+      {
+       "file": "track-card.pdf",
+       "title": "Track card",
+       "note": "Message, kit, fans and rules. One for each band",
+       "teacher": false
+      },
+      {
+       "file": "pipe-guide.pdf",
+       "title": "Pipe cutting guide",
+       "note": "Real-size lengths. Print at 100%",
+       "teacher": false
+      },
+      {
+       "file": "tune-sheet.pdf",
+       "title": "Tune sheet",
+       "note": "Four riffs and a song you know",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Steps and safety for the wall",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters and a worked example",
+       "teacher": false
+      },
+      {
+       "file": "stretch-sheet.pdf",
+       "title": "Stretch sheet",
+       "note": "Extra challenge and problems",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "folder": "L03",
+     "title": "Bottle Band",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 20,
+     "laptops": true,
+     "big": "Can the same bottle go higher and lower at the same time?",
+     "blurb": "Add water to a bottle and tap it: the note drops. Blow across the same bottle: the note climbs. Bands crack the puzzle, plot the pattern and tune four bottles to play a riff.",
+     "extras": [
+      {
+       "file": "track-card.pdf",
+       "title": "Track card",
+       "note": "Message, kit, fans and rules. One for each band",
+       "teacher": false
+      },
+      {
+       "file": "bottle-labels.pdf",
+       "title": "Bottle labels",
+       "note": "Note names to stick on the bottles",
+       "teacher": false
+      },
+      {
+       "file": "tune-sheet.pdf",
+       "title": "Tune sheet",
+       "note": "Four riffs and a song you know",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Steps and safety for the wall",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters and a worked example",
+       "teacher": false
+      },
+      {
+       "file": "stretch-sheet.pdf",
+       "title": "Stretch sheet",
+       "note": "Extra challenge and problems",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "folder": "L04",
+     "title": "The One-String Bass",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 20,
+     "laptops": true,
+     "big": "How does a guitar get so many notes from so few strings?",
+     "blurb": "One fishing line, one cardboard box and a bottle of water make a surprisingly good bass. Bands test length and tension, then tune their string by pouring in water.",
+     "extras": [
+      {
+       "file": "track-card.pdf",
+       "title": "Track card",
+       "note": "Message, kit, fans and rules. One for each band",
+       "teacher": false
+      },
+      {
+       "file": "fret-strip.pdf",
+       "title": "Fret strip",
+       "note": "Real-size strip for the bass. Print at 100%",
+       "teacher": false
+      },
+      {
+       "file": "bass-lines.pdf",
+       "title": "Bass lines",
+       "note": "Four bass lines to play",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Steps and safety for the wall",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters and a worked example",
+       "teacher": false
+      },
+      {
+       "file": "stretch-sheet.pdf",
+       "title": "Stretch sheet",
+       "note": "Extra challenge and problems",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "folder": "L05",
+     "title": "Silence the Alarm",
+     "topic": "Biology",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 15,
+     "laptops": false,
+     "big": "How loud is too loud, and how do you stop a sound?",
+     "blurb": "A screaming kitchen timer must be silenced with a shoebox and junk. Along the way, students find out how the ear works and how long it can take a concert before damage starts.",
+     "extras": [
+      {
+       "file": "track-card.pdf",
+       "title": "Track card",
+       "note": "Message, kit, fans and rules. One for each band",
+       "teacher": false
+      },
+      {
+       "file": "decibel-cards.pdf",
+       "title": "Decibel cards",
+       "note": "Ten cards to put in order",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Steps and safety for the wall",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters and a worked example",
+       "teacher": false
+      },
+      {
+       "file": "stretch-sheet.pdf",
+       "title": "Stretch sheet",
+       "note": "Extra challenge and problems",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "folder": "L06",
+     "title": "Drop the Beat",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 15,
+     "laptops": false,
+     "big": "What makes one drum go boom and another go tick?",
+     "blurb": "Buckets, tins and parcel tape turn into drum kits. Bands work out what makes a drum low or loud, write a beat on a 16-step grid and face each other in a beat battle.",
+     "extras": [
+      {
+       "file": "track-card.pdf",
+       "title": "Track card",
+       "note": "Message, kit, fans and rules. One for each band",
+       "teacher": false
+      },
+      {
+       "file": "beat-grid.pdf",
+       "title": "Beat grids",
+       "note": "Blank grids for writing beats",
+       "teacher": false
+      },
+      {
+       "file": "starter-beats.pdf",
+       "title": "Starter beats",
+       "note": "Four beats to copy and change",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Steps and safety for the wall",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters and a worked example",
+       "teacher": false
+      },
+      {
+       "file": "stretch-sheet.pdf",
+       "title": "Stretch sheet",
+       "note": "Extra challenge and problems",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "folder": "L07",
+     "title": "Soundcheck",
+     "topic": "Science skills",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 15,
+     "laptops": true,
+     "big": "How do you turn six noisy instruments into one good song?",
+     "blurb": "Bands choose their line-up, plan a short song and use science to fix the weakest sound. Then comes a real soundcheck, with a listener at the back of the room.",
+     "extras": [
+      {
+       "file": "track-card.pdf",
+       "title": "Track card",
+       "note": "Message, kit, fans and rules. One for each band",
+       "teacher": false
+      },
+      {
+       "file": "song-planner.pdf",
+       "title": "Song planner",
+       "note": "One for each band",
+       "teacher": false
+      },
+      {
+       "file": "beat-grid.pdf",
+       "title": "Beat grids",
+       "note": "Blank grids for writing beats",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Steps and safety for the wall",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters and a worked example",
+       "teacher": false
+      },
+      {
+       "file": "stretch-sheet.pdf",
+       "title": "Stretch sheet",
+       "note": "Extra challenge and problems",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "folder": "L08",
+     "title": "The Junk Gig",
+     "topic": "Science skills",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 25,
+     "laptops": false,
+     "big": "Can six bands, a pile of junk and some science put on a real show?",
+     "blurb": "It is gig night. Six bands explain their science, play their song and face the crowd. Then everyone joins in for one last giant jam.",
+     "extras": [
+      {
+       "file": "track-card.pdf",
+       "title": "Track card",
+       "note": "Message, kit, fans and rules. One for each band",
+       "teacher": false
+      },
+      {
+       "file": "judging-sheet.pdf",
+       "title": "Judging sheet",
+       "note": "One for each student",
+       "teacher": false
+      },
+      {
+       "file": "fan-tokens.pdf",
+       "title": "Fan tokens",
+       "note": "Print once and cut into 24",
+       "teacher": false
+      },
+      {
+       "file": "gig-poster.pdf",
+       "title": "Gig poster (A3)",
+       "note": "Fill in the date and the running order",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Steps and safety for the wall",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters and a worked example",
+       "teacher": false
+      },
+      {
+       "file": "stretch-sheet.pdf",
+       "title": "Stretch sheet",
+       "note": "Extra challenge and problems",
+       "teacher": false
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "ai-and-science",
    "title": "AI and Science",
    "kind": "unit",
