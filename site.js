@@ -86,7 +86,7 @@ function feedback(){
 
 /* 4. subject switcher: the "← Subjects" button opens a short list of every FIOS subject.
    The button is still a plain link to the landing page if this script does not run. */
-var SUBJECTS=[["","All subjects (home)"],["jc/","Junior Cycle Science"],["jc-themes/","JC Science by Theme"],["physics/","Leaving Cert Physics"],["chemistry/","Leaving Cert Chemistry"],["ag/","Leaving Cert Ag Science"],["biology/","Leaving Cert Biology"],["ty/","TY Science"],["find/","Resource Finder"]];
+var SUBJECTS=[["","All subjects (home)"],["jc/","Junior Cycle Science"],["jc-themes/","JC Science by Theme"],["physics/","Leaving Cert Physics"],["chemistry/","Leaving Cert Chemistry"],["ag/","Leaving Cert Ag Science"],["biology/","Leaving Cert Biology"],["ty/","TY Science"],["find/","Resource Finder"],["holidays/","Holiday science"]];
 function switcher(){
   var b=document.querySelector("a.back");if(!b)return;
   var root=ROOT||b.href,here=location.href.split("#")[0].split("?")[0];

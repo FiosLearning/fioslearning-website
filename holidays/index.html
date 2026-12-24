@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Holiday science · FIOS Learning</title>
+<meta name="description" content="Free science quizzes, word searches, crosswords, bingo and class challenges for Halloween, Christmas, Easter and summer, for 1st year to 6th year in Irish schools.">
+<link rel="icon" href="../brand/fios-mark.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/source-sans-3-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../brand/hub.css">
+<link rel="stylesheet" href="holidays.css">
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="back" href="../"><span aria-hidden="true">←</span> Home</a>
+  <a class="brand" href="../" aria-label="FIOS Learning home"><svg viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" style="flex:none"><rect width="64" height="64" rx="15" fill="#16324F" stroke="rgba(255,255,255,.25)" stroke-width="2"/><path d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/><path d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/><path d="M15 33.5h26" stroke="#4FC3C3" stroke-width="5.5" stroke-linecap="round"/><circle cx="48" cy="33.5" r="3.8" fill="#FFD166"/></svg>fios <span>learning</span></a>
+  
+</div></header>
+<main id="main"><div id="app"><p class="wait">Loading…</p></div><noscript><p>These pages need JavaScript to be turned on.</p></noscript></main>
+<footer class="foot"><div class="w">FIOS Learning: free science resources for Irish schools, with no sign-up and no ads. Print or play as many as you like.</div></footer>
+<script>
+(function(){
+function g(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}
+var m=/[?&]for=(teacher|student)/.exec(location.search),mode=m?m[1]:g("fios-mode");
+var b=document.querySelector(".top .back");
+if(mode==="teacher"){b.href="../teach/";b.lastChild.textContent=" Teacher page";document.querySelector(".top .in").insertAdjacentHTML("beforeend",'<span class="pill">Teacher</span>')}
+else if(mode==="student"){b.href="../learn/";b.lastChild.textContent=" Student page"}
+})();
+</script>
+<script src="holidays.js"></script>
+<script src="../site.js" defer></script>
+</body>
+</html>
