@@ -248,7 +248,7 @@ function home(scroll){
   var h='<section class="hero"><div class="wrap"><div><span class="eyebrow">Free Transition Year Science</span><h1>Ten weeks. <em>Big ideas.</em> Real science.</h1>'+
    '<p>Go way beyond the exam courses. Run a ten-week module such as CSI, space or escape rooms, or drop in a one-off mission that fits a single class. Every lesson and mission comes with a PowerPoint, a worksheet and a full teacher plan.</p>'+
    '<div class="facts"><div><b>'+(MODS.length+kind("module").length)+'</b><span> modules</span></div><div><b>'+(ready*10+BK.sets.reduce(function(a,s){return a+s.lessons.length},0))+'</b><span>lessons</span></div>'+(MI?'<div><b>'+MI.missions.length+'</b><span>physics missions</span></div>':'')+'<div><b>0</b><span>cost, sign-ups or ads</span></div></div>'+
-   '<div class="btns"><a class="btn p" href="#modules">Choose a module →</a>'+(MI?'<a class="btn g" href="#missions">See the missions</a>':'')+'</div></div>'+heroSvg()+'</div></section>'+optionsCard();
+   '<div class="btns"><a class="btn p" href="#modules">Choose a module →</a>'+(MI?'<a class="btn g" href="#missions">See the missions</a>':'')+'<a class="btn g" href="planner/">Plan your year</a></div></div>'+heroSvg()+'</div></section>'+optionsCard();
   h+='<section class="sec wrap" id="modules"><h2>Modules</h2><p class="lead">Pick a module. Most run for about ten weeks with one lesson a week, and each works as a TY elective on its own. '+readyText()+'</p><div class="mods">';
   MODS.forEach(function(m){
     h+='<a class="mod" href="#m-'+m.id+'"><div class="top" style="background:'+m.colour+'"><span class="ic" aria-hidden="true">'+m.icon+'</span><div><div class="num">Module '+m.n+'</div><h3>'+esc(m.short)+'</h3></div></div>'+
@@ -418,17 +418,7 @@ function missionPage(n){
    '<nav class="pn" aria-label="Missions">'+(n>1?'<a href="#m-missions-'+(n-1)+'"><small>← Mission '+(n-1)+'</small>'+esc(MI.missions[n-2].title)+'</a>':'')+(n<N?'<a class="nx" href="#m-missions-'+(n+1)+'"><small>Mission '+(n+1)+' →</small>'+esc(MI.missions[n].title)+'</a>':'')+'</nav></div>';
   app.innerHTML=h;window.scrollTo(0,0);
 }
-function planPage(){
-  document.title="Plan your TY year · TY Science · FIOS Learning";
-  var A=[["One class","Any single mission","50 minutes","#missions-easy","Pick a quick one"],
-    ["Six weeks","Six missions, one a week. Students who finish all six earn the certificate.","6 classes","#missions","Choose six missions"],
-    ["One term","One ten-week module, or all eleven missions ending in the showcase","10 or 11 classes","#modules","Choose a module"],
-    ["A full year","Two modules, with missions in the weeks around holidays, trips and work experience","About 25 classes","#modules","Choose two modules"],
-    ["Rotating class groups","One module per rotation. Each works alone, so every group can take a different one.","10 classes per group","#modules","Compare modules"],
-    ["Poor attendance weeks","Missions. Nothing carries over, so anyone can join on the day.","50 minutes each","#missions","See the missions"]];
-  app.innerHTML='<div class="wrap"><p class="crumb"><a href="#">TY Science</a> › Plan your year</p><section class="sec" style="padding-top:8px"><h2>Plan your TY year</h2><p class="lead">Suggestions only. Modules and missions all stand alone, so mix them to suit your timetable.</p><div class="mods">'+A.map(function(a){return '<a class="mod" href="'+a[3]+'"><div class="body" style="padding-top:20px"><h3 style="color:var(--ink)">'+a[0]+'</h3><p>'+a[1]+'</p><span class="pill plan">'+a[2]+'</span><span class="go">'+a[4]+' →</span></div></a>'}).join("")+'</div></section></div>';
-  window.scrollTo(0,0);
-}
+function planPage(){location.replace("planner/")} // the old suggestions page is now the planner
 function readyText(){var r=MODS.filter(function(m){return m.status==="ready"}).map(function(m){return m.short});
   if(!r.length)return "";if(r.length===MODS.length)return "All "+MODS.length+" modules are ready to teach.";var t=r.length>1?r.slice(0,-1).join(", ")+" and "+r[r.length-1]:r[0];return "Ready to teach now: "+esc(t)+". The rest are planned and on the way."}
 function bookletOf(m){var D=DATA[m.id]||{};return {file:D.booklet||"case-file.pdf",title:D.booklet_title||"Case File"}}

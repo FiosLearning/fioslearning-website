@@ -1,0 +1,388 @@
+# Every item the planner's shopping list can show, one per line.
+# Name | where to get it | how to count it | unit : names used in set.json (a * matches any ending)
+# Where: SM supermarket, DS discount shop, HW hardware or garden centre, CR craft or stationery shop, PH pharmacy,
+#        ON online or school supplier, LAB science department, SCH already in school, HOME bring from home
+# How: R reused (buy the most any one lesson needs), C used up (add the lessons together),
+#      S one lasts (as R), T rolls that last two lessons (half the total)
+Bicarbonate of soda (bread soda)|SM|C|g: baking soda; bicarbonate of soda
+Baking powder|SM|C|g: baking powder
+Citric acid|PH|C|g: citric acid
+Cornflour|SM|C|g: cornflour
+Table salt|SM|C|g: salt; table salt
+White sugar|SM|C|g: sugar; caster sugar
+Sugar cubes|SM|C|box: sugar cubes
+Strong white flour|SM|C|g: strong white flour
+Fast-action dried yeast|SM|C|g: fast-action dried yeast
+Vegetable oil|SM|C|ml: vegetable oil; cooking oil; cheap vegetable oil; sunflower or vegetable oil
+White vinegar|SM|C|ml: vinegar; white vinegar; distilled (white) vinegar, 5%; vinegar (malt vinegar is easier to see)
+Lemon juice|SM|C|ml: lemon juice
+Whole milk|SM|C|ml: whole milk
+Skimmed milk|SM|C|ml: skimmed milk
+Oat drink|SM|C|ml: oat drink
+Cream|SM|C|ml: cream
+Cream of tartar|SM|S|tub: cream of tartar
+Cocoa powder|SM|S|tub: cocoa powder
+Food colouring (red, blue, green, yellow)|SM|S|bottle of each: food colouring*; red food colouring; yellow food colouring; red, blue and green food colouring
+Food essences (vanilla, peppermint, lemon)|SM|S|bottle of each: food essences*
+Mustard|SM|S|jar: mustard
+Mayonnaise|SM|S|jar: mayonnaise
+Runny honey|SM|S|bottle: runny honey
+Golden syrup|SM|S|bottle: golden syrup
+Turmeric|SM|C|tablespoons: ground turmeric
+Coffee, ground or instant|SM|C|tablespoons: coffee, ground or instant
+Black tea bags|SM|C|: tea bags, black
+Tinned chickpeas in water (400 g)|SM|C|tins: tins of chickpeas*
+Tinned pineapple in juice|SM|C|tins: tinned pineapple*
+Fresh pineapple|SM|C|: fresh pineapple
+Kiwis|SM|C|: kiwis
+Apples|SM|C|: apples; apples that brown fast*
+Large potatoes|SM|C|: potatoes
+Carrots|SM|C|: carrots
+Red cabbage|SM|C|: red cabbage; red cabbage, if you*
+Fresh spinach or lettuce leaves|SM|C|bags: fresh spinach*
+Fresh herbs (basil, coriander, mint, rosemary, thyme, parsley)|SM|C|packs of each: fresh herbs*
+Supermarket pot of herbs or cress|SM|C|: a shop-bought pot*
+Eggs|SM|C|: hard-boiled eggs; eggs, hard-boiled
+Packets of jelly (gelatine-based)|SM|C|: packets of jelly*
+Plain biscuits|SM|C|packets: plain biscuits
+Sliced white pan and a toaster|SM|S|: toaster and sliced*
+Dry pasta (500 g bags)|SM|C|bags: dry pasta*
+Dry spaghetti (500 g packs)|SM|C|packs: dry spaghetti*
+Dry rice, lentils or pasta to rattle|SM|C|g: dry rice, lentils*
+Large marshmallows|SM|C|: large marshmallows
+Mini marshmallows|SM|C|bags: mini marshmallows
+Skittles, M&M's or 1 cent coins|SM|C|: skittles*
+Fizzy vitamin C tablets|SM|C|: fizzy (eff*
+Sparkling water (500 ml bottles)|SM|C|bottles: sparkling water*
+Ice cubes|SM|C|: ice cubes
+Bags of ice|SM|C|kg: bags of ice; ice
+Dry cat food|SM|S|small bag: cat food (dry)
+Dried marrowfat or whole green peas|SM|C|g: dried marrowfat*
+Washing-up liquid|SM|S|bottle: washing-up liquid
+Liquid soap|SM|C|bottles:
+Contact lens solution|PH|C|ml: contact lens solution
+Cotton wool|SM|C|packs: cotton pads; cotton wool or kitchen paper
+Cotton buds|SM|C|: cotton buds
+Kitchen paper or paper towels|SM|T|rolls: kitchen paper; paper towels
+Kitchen foil|SM|T|rolls: kitchen foil; shop: kitchen foil; baking paper or kitchen foil
+Baking paper|SM|T|rolls: baking paper
+Cling film|SM|T|rolls:
+Coffee filters|SM|C|: filter paper or white*; coffee filters or*
+Freezer or zip-lock bags, medium|SM|C|: zip-lock sandwich bags; freezer bags with a seal; zip-lock bags; zip freezer bags
+Zip-lock bags, large (3 litre)|SM|C|: zip-lock bags, large*
+Zip-lock bags, small|SM|C|: zip-lock bags, small; small zip bags
+Cocktail sticks|SM|S|box:
+Tea lights|DS|C|: tea lights
+White wax candles or crayons|DS|C|: white wax candle*; white candles*
+Matches or a lighter|SM|S|: matches or a lighter
+Toilet rolls|SM|C|: toilet rolls
+Bun cases|SM|C|: bun cases*
+J-cloths or thin clean cloths|SM|C|: thin clean cloths*
+J-cloths, one pack|SM|S|pack: j-cloths
+Tissue paper or tissues|DS|S|pack: tissue paper or tissues
+Clear plastic cups|DS|C|: clear cups; clear plastic cups*; clear cups or 250*; clear straight-sided*; plastic cups; plastic cup; small clear cups; small clear plastic cups; plastic cups marked*; plastic cups for pitfall*
+Small cups (25 to 50 ml)|DS|C|: small cups or beakers; small beakers or cups; small labelled cups*; dropping bottles*; small labelled bottles*
+Paper cups|DS|C|: paper cups; paper or plastic cups; paper or light*; paper cups, empty; small paper cups; paper cups with holes; paper cups with 3*; paper cups with lids*
+Paper plates|DS|C|: paper plates
+Paper straws, ordinary (about 6 mm)|DS|C|: paper straws; paper straws (about*; paper straws, ordinary*; straws
+Paper straws, wide (about 8 mm)|DS|C|: paper straws, wide; wide paper straws*; wide straws
+Round balloons|DS|C|: balloons; balloons (latex*
+Elastic bands|DS|C|: elastic bands; rubber bands; rubber bands, all*; strong elastic bands
+Masking tape|DS|T|rolls: masking tape
+Clear sticky tape|DS|T|rolls: clear tape; clear sticky tape; sticky tape; clear tape or masking*
+Strong parcel tape|DS|T|rolls: clear or brown*; strong tape
+String|DS|C|m: string; string or wool
+Thread, wool or thin elastic|CR|C|m: elastic or wool
+Clothes pegs|DS|R|: clothes pegs
+Blu-Tack|DS|S|packs: blu-tack; blu-tack or modelling clay; sticky tack or tape
+Modelling clay|CR|C|g: modelling clay
+Pipe cleaners|CR|C|: pipe cleaners
+Lolly sticks|CR|C|: lolly sticks or spoons
+Wooden skewers|SM|C|: wooden skewers*; wooden skewer or*
+Corrugated card sheets|HOME|C|sheets: corrugated card; corrugated card base*
+Thin A4 card|CR|C|sheets: a4 card; card, a4*; thick card, a4; thin card (cereal*; stiff card, 10*; index cards*
+Black card or paper (A4)|CR|C|sheets: black card; black card or*
+A3 paper|SCH|C|sheets: a3 paper; a4 or a3 paper; a3 or a4 paper; a3 card or paper
+A4 paper|SCH|C|sheets: a4 paper; blank a4 paper; white paper; white paper, a4; a4 paper, 80 gsm
+White cartridge or watercolour paper|CR|C|sheets: white cartridge*
+Squared or graph paper|SCH|C|sheets: squared or*
+Sticky notes|CR|C|:
+Split pins|CR|C|: split pins
+Paper clips|SCH|S|: paper clips*
+Envelopes|SCH|C|: envelopes
+PVA glue|CR|C|ml: white or clear pva*
+Magnifying hand lenses|LAB|R|: hand lenses; magnifying glasses*
+Ping-pong balls|DS|R|: ping-pong balls; table tennis balls
+Tennis balls|SCH|R|: tennis ball; tennis balls
+Marbles (about 16 mm)|DS|R|: marbles, about*
+Dice|DS|R|: dice
+Dice, two colours (pairs)|DS|R|pairs: dice, two colours
+Counters or dried beans|DS|R|: counters; counters or dried*; counters or paper*
+Coins (1, 2 or 5 cent) or washers|HOME|R|: coins; 2 cent coins*; 5 cent coins; a coin; €2 coins*
+Egg boxes|HOME|C|: egg boxes
+Metal washers or coins for ballast|HW|R|:
+Balloon pump|DS|R|:
+Slinky spring|DS|R|: slinky spring
+Bubble mixture and wands|DS|S|: bubble mixture*
+Shower cap or bin bag|DS|C|: shower cap*
+Nylon fishing line (0.5 mm)|HW|C|m: nylon fishing*
+Foam pipe lagging, 22 mm (2 m lengths, cut in half to make 2 tracks)|HW|R|lengths:
+Peat-free seed compost|HW|C|litres: peat-free*; damp peat-free*
+Radish seeds, untreated|HW|C|g: radish seeds*
+Cress seeds, untreated|HW|C|g: cress seeds*
+Basil and coriander seeds|HW|S|packet of each: basil and*
+Play sand|HW|C|kg: dry play sand; play sand; washed sand
+Garden soil|HOME|C|kg: garden topsoil; garden soil*
+Clay soil|HOME|C|kg: heavy clay*
+Sandpaper, 80 grit|HW|C|half sheets: sandpaper*
+Clear plastic tubing (4 mm inside)|HW|C|m:
+Washing soda (sodium carbonate)|SM|S|bag: washing soda*
+Epsom salts (magnesium sulfate)|PH|C|kg: epsom salts*
+Alum (potassium alum)|ON|C|g: alum*
+Food-grade charcoal powder|PH|S|tub:
+Glucose powder|PH|C|g: glucose powder
+Disposable gloves|PH|C|: disposable gloves; gloves; gloves for sowing
+Copper tape, 5 mm|ON|C|m: copper tape*
+LEDs, 5 mm, red or yellow|ON|C|: leds, 5 mm, red*; red leds*
+LEDs, 5 mm, blue|ON|C|: leds, 5 mm, blue
+Coin cells, CR2032|ON|C|: coin cells*
+9 V batteries|DS|C|: 9 v*
+Crocodile clip leads|LAB|R|: crocodile*
+Multimeter|LAB|R|: multimeter
+Small magnets|DS|R|: small magnets*
+Simple open flowers (alstroemeria, tulip or freesia)|SM|C|: simple open*
+Calculators|SCH|R|: calculators
+Laptops|SCH|R|: laptops; laptop*; laptops with a spread*
+Scissors|SCH|R|: scissors
+Rulers, 30 cm|SCH|R|: rulers; 30 cm rulers*; rulers (30*; wooden or plastic rulers*; rulers marked*; rulers or 20*
+Metre sticks|LAB|R|: metre stick*; metre sticks; metre sticks or*
+Long tape measures|SCH|R|: tape measures; long tape measures; tape measures or*
+Protractors|SCH|R|:
+Markers|SCH|R|: markers;
+Coloured pens or pencils (sets)|SCH|R|sets: colouring pencils*; coloured pens
+Highlighters|SCH|R|: highlighters*
+Pencils|SCH|R|: pencils; pens or pencils; pencils or markers; wooden pencils; soft pencils*; round pencils*; unsharpened*; pencils or*
+Staplers|SCH|R|: staplers
+Hole punch|SCH|R|:
+Clipboards|SCH|R|: clipboards; clipboards or*
+Stopwatches|SCH|R|: stopwatch; stopwatches; stopwatch or watch; stopwatch or*; stopwatches or*; timer; timers; timers or*; timer or*; timer and*; clock with*; stopwatch and*; bell or timer
+Cones|SCH|R|: cones
+Quadrats, 0.5 m|LAB|R|: quadrats*
+Safety glasses|LAB|R|: safety glasses; safety goggles; eye protection; goggles
+Lab coats or aprons|LAB|R|: aprons or*
+Beakers, 250 ml|LAB|R|: beakers of water; beakers or clear*; 250 ml beakers; beakers, 250 ml; clear glasses*; cups or beakers*; tubs or 500*; jars or beakers*
+Large beakers (1 litre) or saucepans|LAB|R|: large beakers*
+Measuring cylinders, 100 ml|LAB|R|: measuring cylinders, 100 ml; graduated cylinders*; measuring cylinders, 50*; 100 ml graduated*; 50 ml or 100*; measuring cylinders, 100 cm³; measuring jugs or*; tall narrow*
+Measuring cylinders, 10 or 25 ml|LAB|R|: measuring cylinders, 10*; measuring cylinders, 25*; syringes or*
+Measuring jugs|LAB|R|: measuring jugs; measuring jugs (*; measuring jugs, *
+Droppers|LAB|R|: droppers; droppers or*; droppers (pip*; plastic droppers*; 10 ml syringes*; dropper
+Plastic syringes, 10 to 20 ml, no needles|PH|R|: plastic syringes, 10*
+Plastic syringes, 60 ml, no needles|ON|R|: 60 ml*
+Test tubes|LAB|R|:
+Test tube racks|LAB|R|:
+Boiling tubes with bungs, or small jars with lids|LAB|R|: boiling tubes*
+Spotting tiles|LAB|R|: spotting tiles*
+Balances|LAB|R|: balance*; balances; electronic balance*; kitchen scales; weighing scales
+Thermometers|LAB|R|: thermometer; thermometers
+Heatproof mats|LAB|R|: heatproof mats
+Tongs|LAB|R|: tongs
+Test tube holders|LAB|R|: test tube holders
+Wooden splints|LAB|C|: wooden splints
+Clamp stands|LAB|R|: clamp stands
+100 g masses|LAB|R|: 100 g masses; transmitters*
+500 g masses, or full 500 ml bottles|LAB|R|: 500 g masses*; 500 ml bottle of*; 500 ml bottles, full; 500 ml bottles of*
+Tuning forks|LAB|R|: tuning forks
+Trays|LAB|R|: trays; trays or*; shallow dish*; white trays*; trays of*
+Basins or tubs|LAB|R|: basins; basins or*; basins of*; tubs or basins*; large unmarked*; saucers or*; bowls*; bowls; small bowls; sinks or*; trays or basins
+Buckets|SCH|R|: bucket of*; buckets*; small bucket*
+Towels and a mop|SCH|R|: towels and*; folded towels*; towels, basins*; mop, towels*; trays, cloths*
+Lamps|LAB|R|: lamp or*
+Torches|DS|R|: torch; torches*
+Kettle|SCH|R|: kettle; hotplate or kettle; kettle and*; kettle of*
+Hairdryers|HOME|R|: hairdryer; hairdryers
+Desk fans|HOME|R|: desk fans*
+Mixing bowls|HOME|R|: mixing bowls*; large clean*
+Electric hand whisks|HOME|R|: electric hand*
+Oven gloves or tea towels|HOME|R|: oven gloves*; thick gloves*
+Spray bottles|DS|R|: spray bottles
+White plates or tiles|DS|R|: white plates*; white tile*
+Paintbrushes|CR|R|: paint brushes; soft paint*; paintbrushes*
+Dilute iodine solution (0.01 M)|LAB|C|ml: iodine solution*; dilute iodine*
+Universal indicator paper|LAB|S|books: universal indicator paper*
+Universal indicator solution|LAB|S|bottles:
+Benedict's solution|LAB|C|ml: benedict*
+Biuret reagent|LAB|C|ml: biuret*
+Phenolphthalein indicator|LAB|S|bottle: phenolphthalein*
+Hydrogen peroxide, 3% (10 volume)|LAB|C|ml: hydrogen peroxide, 3*
+Hydrogen peroxide, 6% (20 volume)|LAB|C|ml: hydrogen peroxide, 6*
+Sodium hydroxide solution, 0.1 M|LAB|C|ml: sodium hydroxide*
+Lithium chloride solution|LAB|C|ml: lithium*
+Copper chloride or copper sulfate solution|LAB|C|ml: copper chloride*
+Ethanol, 90% or stronger|LAB|C|ml: ethanol*
+Limestone chalk or clean eggshell|LAB|C|pieces: chalk*
+Fizzy drink bottles, 1.5 or 2 litre, empty|HOME|R|: 2 litre fizzy*; 2 litre plastic*; clear plastic bottles with*
+Plastic bottles, 500 ml, empty|HOME|R|: small plastic bottles, 500 ml; plastic bottles (500*; plastic bottles, 500 ml, cut*; 500 ml plastic drinks*; small plastic bottles with lids; clear jars or bottles*
+Glass bottles, 330 ml, same shape|HOME|R|: glass bottles*
+Jam jar with a tight lid|HOME|R|: clear jar with a tight*
+Drinks cans, empty|HOME|C|: empty drinks can; empty drinks cans; empty drinks can with*; empty drinks can and*
+Plastic bottle caps|HOME|R|: plastic bottle caps
+Newspaper (piles)|HOME|S|: newspaper; newspaper or*; shop: newspaper
+Bubble wrap|HOME|C|m: shop: bubble wrap; bubble wrap or*
+Cardboard boxes, shoebox size or bigger|HOME|R|: shoeboxes*; strong cardboard*; cardboard boxes; shop: cardboard*; large cardboard box*
+Large cardboard sheets|HOME|C|: large cardboard sheets*
+Toilet or kitchen roll tubes|HOME|R|: toilet roll tubes
+Woolly socks, felt or fleece scraps|HOME|S|bag: old towels, jumpers*; shop: old*
+Buckets, tubs or tins to drum on|HOME|R|: buckets, tubs or*; small tins or*
+Old cotton T-shirt|HOME|C|: old cotton*
+Old jeans|HOME|C|: old jeans
+Old leggings or sports tights|HOME|C|: old leggings*
+Polyester lining or satin|CR|C|cm: polyester*; white polyester*
+White cotton sheet or squares|HOME|S|sheet: white cotton,*; white cotton squares*
+Rope, 5 m|HOME|R|: rope or*
+Bulldog clips, large|SCH|R|: bulldog*
+Leaf litter|HOME|C|bags: leaf litter
+Garden forks, spades and trowels|SCH|R|: garden forks*; trowels
+Plug-in energy monitor|ON|R|: plug-in*
+Speakers|SCH|R|: speaker*
+Whiteboards or scrap paper|SCH|R|: mini whiteboards*
+Cooked beetroot|SM|C|:
+Strawberries (punnets)|SM|C|punnets:
+Ripe bananas|SM|C|:
+Grapes|SM|C|:
+Onions|SM|C|:
+Celery|SM|C|heads:
+Bread, jam and a plate (demo)|SM|S|:
+Bar of soap|SM|S|:
+Ground black pepper|SM|S|pot:
+Bin bags (roll)|SM|S|roll:
+Wet wipes (pack)|SM|T|packs:
+Hand gel|SM|S|bottle:
+Kitchen sponge|SM|C|:
+Paper towels, three different brands|SM|S|roll of each:
+Paper doilies|DS|S|pack:
+Plastic spoons|DS|R|:
+Paper bags|DS|C|:
+Woolly hat|HOME|R|:
+Corks|HOME|R|:
+Cotton handkerchief|HOME|R|:
+Linen tea towel|HOME|C|:
+Old umbrella or rain jacket|HOME|C|:
+Carrier bags|HOME|C|:
+Old wooden rulers or thin wood strips|HOME|C|:
+Plastic scraps marked 1, 2 or 5, and 6|HOME|S|a few of each:
+Junk box: string, foil, spoons, cardboard|HOME|S|box:
+Rolling pins|HOME|R|:
+Sieves|HOME|R|:
+Wine glass|HOME|R|:
+Wooden spoons|HOME|R|:
+Watering can|HOME|R|:
+Wool|CR|S|balls:
+Glue sticks|CR|R|:
+Coloured paper pack|CR|S|pack:
+A2 card sheets|CR|C|sheets:
+Lining paper roll|HW|T|rolls:
+Needles and thread (set)|CR|S|set:
+Safety pins (box)|CR|S|box:
+Dressmaking pins (box)|CR|S|box:
+Dark felt squares (A4)|CR|C|:
+Undyed wool or wool felt (30 cm square)|CR|C|:
+Sticky labels (sheet)|SCH|C|sheets:
+Three different black felt-tip pens|CR|S|set:
+Waterproof tape|HW|T|rolls:
+Metal nuts, M6|HW|R|:
+Gravel (small bag)|HW|S|bag:
+Small wood blocks|HW|R|:
+Dowels of 3 thicknesses|HW|R|set:
+Lockable box and 2 padlocks|HW|R|set:
+Ten-sided dice (pairs)|ON|R|pairs:
+Loud battery kitchen timers|DS|R|:
+Small mirrors|DS|R|:
+Large clear storage boxes (tanks)|DS|R|:
+Film canisters or small pots with push-on lids|ON|R|:
+Small funnels|LAB|R|:
+Bunsen burners|LAB|R|:
+Stirring rods|LAB|R|:
+Tweezers|LAB|R|:
+Microscopes|LAB|R|:
+Petri dishes or clear pots with lids|LAB|R|:
+Teaspoon measures|HOME|R|:
+Small knives and chopping boards|HOME|R|:
+Long balloons|DS|C|:
+Combs|DS|R|:
+Fleece or wool cloths (30 cm square)|HOME|R|:
+Hole-punch confetti|SCH|S|bag:
+Matching drinking glasses or jars|HOME|R|:
+Greaseproof or tracing paper|SM|T|rolls:
+Pins or drawing pins|SCH|S|box:
+Small cardboard boxes|HOME|R|:
+Washers (M8) or similar weights|HW|R|:
+AA batteries (1.5 V)|DS|C|:
+Battery holders|LAB|R|:
+Torch bulbs and holders|LAB|R|:
+Switches|LAB|R|:
+Metal spoons|HOME|R|:
+Flexible plastic tubing, 50 cm|LAB|R|:
+Soft make-up brushes|DS|R|:
+Black water-based markers, 4 brands (6 of each)|CR|S|set:
+Slides and cover slips|LAB|C|:
+Thread and wool: navy, grey, blue, white|CR|S|a little of each:
+Plain flour|SM|C|g:
+Isopropyl alcohol (70% or higher)|PH|C|ml:
+Smooth plastic or glass surfaces (CD cases)|HOME|R|:
+Dropper bottles|LAB|R|:
+UV-sensitive beads|ON|R|:
+Sun creams, SPF 15, 30 and 50, and a plain moisturiser|PH|S|one of each:
+Acetate sheets or plastic wallets|SCH|C|:
+Sunglasses|HOME|R|pairs:
+UV torches|ON|R|:
+UV invisible-ink pens|ON|R|:
+Bottled still water, 2 or 3 brands|SM|S|one of each:
+Distilled water|PH|S|bottle:
+Washing-up liquids, 3 brands|SM|S|one of each:
+Soap solution|LAB|C|ml:
+Evaporating basins|LAB|R|:
+Conductivity testers|LAB|R|:
+Sports drink and energy drink (to test, not drink)|SM|S|one of each:
+Packs of pasta or rice with a stated weight|SM|C|packs:
+Combination padlocks and boxes (optional)|HW|R|:
+Conductor and insulator test sets|LAB|R|sets:
+Plane mirrors with holders|LAB|R|:
+Ray boxes or narrow-beam torches|LAB|R|:
+Plastic beads and coins for density|HOME|S|set:
+Tornado tube connectors, or washers and waterproof tape|ON|R|:
+Baking trays|HOME|R|:
+Ramps (boards)|HOME|R|:
+Compasses|LAB|R|:
+Large iron nails (10 cm)|HW|R|:
+Insulated copper wire|ON|C|m:
+Bare copper wire (1 mm)|ON|C|m:
+Neodymium disc magnets (12 mm)|ON|R|:
+Ring magnets|ON|R|:
+Pliers|HW|R|:
+Small screwdriver sets|HW|R|:
+Old battery-powered devices, batteries out|HOME|C|:
+Flat chocolate bars (demo)|SM|C|:
+Bike with gears (borrowed)|HOME|R|:
+Large bottles, 5 litre|HOME|R|:
+Sturdy steps or low benches|SCH|R|:
+Sit-and-reach box, or rulers on a bench|SCH|R|:
+Convex lenses, long and short focus (pairs)|LAB|R|pairs:
+Cardboard tubes that slide together (pairs)|HOME|R|pairs:
+Old CDs or DVDs|HOME|C|:
+Polystyrene balls|CR|R|:
+Balls of different sizes|HOME|R|:
+Thick gloves, nuts and bolts, building blocks|HOME|R|sets:
+Effervescent tablets|SM|C|:
+Paper cake cases|SM|C|:
+Pyrex test tubes or small beakers|LAB|R|:
+Pom-poms|CR|R|:
+Onion skins, dry brown|HOME|S|2 handfuls:
+Curved crisps in a tube|SM|C|tubes:
+Rubber bungs|LAB|R|:
+Freezer thermometers (below −20 °C)|LAB|R|: thermometers that*
+Lamps with a halogen or other warm bulb|LAB|R|: lamps with*
+Bright LED desk lamps|HOME|R|: bright desk*
+Bottle rocket launch kit (pump with gauge, ball needle, cork, 2 bricks, 3 canes)|HW|R|: launch kits
+Bits to build seabeds (books, yogurt pots, small boxes)|HOME|S|box: things to build*
+Binoculars (if you have them)|LAB|R|:
+Heavy bag or medicine ball, and a wheeled chair|SCH|R|: heavy bag*

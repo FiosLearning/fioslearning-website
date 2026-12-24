@@ -1,0 +1,362 @@
+# Rows in set.json that hold more than one item, or an amount that needs a decision.
+# name in set.json (a * matches any ending) => Item=amount; Item=amount
+# @ reads the row's own amount. "-" means nothing to buy (made in an earlier lesson, or furniture).
+bread soda => Bicarbonate=20
+candle, metal tongs* => Tongs=1; White wax=1
+bread soda, cornflour* => Bicarbonate=100; Cornflour=100; White sugar=100
+dried yeast => Fast-action=14
+dried yeast, washing-up* => Fast-action=56; Washing-up=1; Food colouring=1
+dried peas for shoots* => Dried marrow=100
+baby spinach* => Fresh spinach=3
+cotton wool balls => Cotton wool=1
+shop: cotton wool => Cotton wool=2
+fresh spinach* => Fresh spinach=1
+red cabbage => Red cabbage=1
+red cabbage, if you* => Red cabbage=1
+red cabbage and cooked beetroot => Red cabbage=1; Cooked beetroot=4
+strawberries, kiwis* => Strawberries (punnets)=1; Kiwis=2; Ripe bananas=1
+egg white => Eggs=2
+eggs and clear glasses => Eggs=2; Beakers, 250=2
+grapes and pieces of cork => Grapes=6; Corks=6
+an onion and* => Onions=1
+sugar and vanilla essence => White sugar=150; Food essences=1
+clear jar with lid and washing-up* => Jam jar=1; Washing-up=1
+fizzy vitamin c tablets => Fizzy vit=40
+ice => Bags of ice=2
+ice and a basin => Bags of ice=1; Basins=1
+cold water with ice => Bags of ice=1
+dark blue ice* => Ice cubes=14
+ice cubes, sandwich* => Ice cubes=2; Freezer=2; Woolly hat=1
+bags of ice => Bags of ice=8
+cocktail sticks => Cocktail sticks=1
+wooden skewers, blunt end => Wooden skewers=15
+table salt => Table salt=@S
+table salt and caster sugar => Table salt=100; White sugar=100
+table salt and one* => Table salt=10; Jam jar=1
+turmeric => Turmeric=1
+turmeric-dyed* => Turmeric=2; White cotton=1
+cheap vegetable oil => Vegetable oil=2500
+vegetable oil and food-grade* => Vegetable oil=50; Food-grade charcoal=1
+vinegar, lemon juice, bread soda* => White vinegar=100; Lemon juice=50; Bicarbonate=20
+washing soda* => Washing soda=1
+bar of soap* => Bar of soap=1
+liquid soap, paper towels => Liquid soap=3; Kitchen paper=2
+contact lens solution => Contact lens=120
+simple open flowers* => Simple open=24
+mini marshmallows => Mini marsh=1
+plastic syringes (no needles), mini* => Plastic syringes, 10=4; Mini marsh=1
+skittles* => Skittles=240
+paper towels, three kinds => Paper towels, three different brands=1
+goggles, paper towels => Safety glasses=24; Kitchen paper=@2
+paper towels and a mop => Kitchen paper=1; Towels=1
+cloths or paper towels* => Kitchen paper=1
+kitchen paper or coffee* => Coffee filters=24
+cling film and* => Cling film=1; Elastic bands=2
+coffee filters and funnels => Coffee filters=13; Small funnels=13
+white coffee filters* => Coffee filters=2; Small funnels=1
+white paper, cut* => A4 paper=12
+black paper and white* => Black card=4; A4 paper=4
+scrap paper => A4 paper=20
+scrap paper and pencils => A4 paper=24; Pencils=24
+card strips and paper* => Thin A4=2; Split pins=8
+card, scissors, tape* => Thin A4=6; Scissors=6; Clear sticky=2; Coins=12
+card, scrap paper* => Thin A4=6; Strong parcel=1
+card, string and* => Thin A4=6; String=5; Markers=6
+plastic cups and stiff* => Clear plastic cups=4; Thin A4=4
+index cards or* => Thin A4=6
+large card or a2* => A2 card sheets=8
+a3 paper and markers => A3 paper=6; Markers=6
+a3 paper, markers* => A3 paper=6; Markers=6; Scissors=6
+large paper and* => A3 paper=6; Markers=6
+markers and a4 paper => Markers=6; A4 paper=12
+markers, glue, scissors* => Markers=8; Scissors=8; Glue sticks=8; Coloured paper pack=1
+markers, rulers, calc* => Markers=6; Rulers=6; Calculators=6
+markers, droppers, paper* => Markers=6; Droppers=6; Kitchen paper=1; Stopwatches=6
+colours, dark paper* => Black card=12; Cotton wool=1
+colouring pencils, markers* => Coloured pens=6; Markers=6; Scissors=6; Glue sticks=6
+red, amber and* => Coloured pens=6
+rulers and coloured* => Rulers=12; Coloured pens=12
+ruler and two* => Rulers=6; Coloured pens=6
+roll of lining* => Lining paper roll=1
+tissue paper and pencils => Tissue paper=1; Pencils=6
+tissues, paper masks* => Tissue paper=1
+newspaper or a* => Newspaper=1
+sticky notes => Sticky notes=100
+sticky notes* => Sticky notes=100
+masking tape and clear tape => Masking tape=6; Clear sticky=6
+masking tape and pens => Masking tape=6; Pencils=6
+masking tape and scissors => Masking tape=6; Scissors=6
+masking tape and string => Masking tape=6; String=12
+masking tape, doilies* => Masking tape=1; Paper doilies=1; Bubble wrap=1
+masking tape, rulers* => Masking tape=6; Rulers=6; Stopwatches=6
+scissors and clear tape => Scissors=12; Clear sticky=6
+scissors and rulers => Scissors=@; Rulers=6
+scissors, clear tape* => Scissors=12; Clear sticky=6; Clothes pegs=24
+scissors, rulers, tape => Scissors=6; Rulers=6; Clear sticky=6
+scissors, tape and* => Scissors=6; Clear sticky=6; Hole punch=2
+scissors, towels => Scissors=6; Towels=1
+rulers and scissors => Rulers=6; Scissors=6
+rulers and pencils => Rulers=@; Pencils=@
+rulers and sharp* => Rulers=24; Pencils=24
+rulers and timers => Rulers=6; Stopwatches=6
+rulers (30 cm) and metre* => Rulers=6; Metre sticks=6
+metre sticks and scissors => Metre sticks=6; Scissors=12
+metre sticks and trays => Metre sticks=6; Trays=6
+pencils and sticky tape => Pencils=6; Clear sticky=6
+clipboards and bio* => Clipboards=6
+clipboards and pencils => Clipboards=6; Pencils=6
+clipboards, pencils* => Clipboards=6; Pencils=6; Coloured pens=6
+protractors, scissors* => Protractors=6; Scissors=12; Masking tape=3
+tilt protractors => Protractors=6
+tilt tray* => Trays=1; Protractors=1
+hole punches, string* => Hole punch=3; Wool=2
+string and pencils => String=2; Pencils=12
+string and rulers => String=6; Rulers=6
+string and a glass* => String=1
+string and washers* => String=12; Paper clips=12
+string, a 100 g* => String=2; 100 g=1; Clamp stands=1
+string squares* => String=24
+string, masking tape* => String=12; Masking tape=6; Rulers=6; Markers=6
+strong string and* => String=3
+ball of wool* => Wool=1
+strip of ribbon* => Wool=1
+hoops or loops* => String=9
+bottle of water, 1 litre* => String=2
+elastic bands, scissors* => Elastic bands=12; Scissors=6; Rulers=6
+rubber bands, string* => Elastic bands=100; String=10; Clothes pegs=24
+blu tack and* => Blu-Tack=6; Waterproof tape=2
+blu-tack or modelling clay => Blu-Tack=3
+modelling clay => Modelling clay=200
+repair kit: blu* => Blu-Tack=1; Waterproof tape=1
+repair kit: straws* => Paper straws, wide=20; Blu-Tack=1; Nylon=5
+repair kits: tape* => Staplers=3; Safety pins (box)=1
+fishing line* => Nylon=@
+paper cups and thread* => Paper cups=6; String=6
+paper cups with holes, and damp* => Paper cups=18; Peat-free=3
+paper cups with holes, damp* => Paper cups=18; Peat-free=5
+paper cups => Paper cups=@
+small zip bags and* => Zip-lock bags, small=6; String=3
+lolly sticks or* => Lolly sticks=18
+coins or 10 g* => Coins=240
+coins or metal* => Metal washers=90
+metal nuts* => Metal nuts, M6=18
+2 cent coins* => Coins=600
+foam pipe lagging* => Foam pipe=@F
+clear plastic tubing* => Clear plastic tubing=6
+2-litre clear* => Fizzy drink=2; Blu-Tack=1
+500 cm³ plastic* => Plastic bottles, 500=1; Small funnels=1; Trays=3
+funnels => Small funnels=6
+small funnels* => Small funnels=6
+dry sponge, gravel* => Kitchen sponge=1; Gravel (small bag)=1; Small funnels=2; Jam jar=2
+chalk* => Limestone=8
+garden topsoil => Garden soil=2
+garden soil, sieved => Garden soil=3
+washed sand => Play sand=5
+dry play sand => Play sand=2
+play sand => Play sand=1
+heavy clay soil* => Clay soil=2
+peat-free seed compost => Peat-free=@
+radish seeds, sold* => Radish=2
+limp and crisp* => Celery=1
+basins and towels => Basins=4; Towels=1
+small beakers* => Small cups=24
+small cups or spotting* => Small cups=36
+cotton buds and small* => Cotton buds=100; Kitchen sponge=2
+gloves and eye* => Disposable gloves=24; Safety glasses=24
+eye protection and gloves => Disposable gloves=24; Safety glasses=24
+disposable gloves => Disposable gloves=@G
+disposable gloves and* => Disposable gloves=48; Safety glasses=24
+gloves => Disposable gloves=48
+gloves, aprons* => Disposable gloves=48; Lab coats=24; Safety glasses=24
+gloves, trays, labels => Disposable gloves=48; Trays=6; Sticky labels (sheet)=2
+gloves, trays, spoons => Disposable gloves=48; Trays=6; Plastic spoons=6
+gloves for sowing => Disposable gloves=48
+safety glasses, gloves => Safety glasses=24; Disposable gloves=50
+labels, eye* => Safety glasses=24; Sticky labels (sheet)=1
+labels or a marker => Markers=6
+labels or masking* => Masking tape=1; Markers=6
+marker or sticky* => Markers=6
+pins, tape, kitchen* => Dressmaking pins (box)=1; Clear sticky=6; Paper bags=12; Scissors=6
+large needles* => Needles and thread (set)=1; Safety pins (box)=1
+poly* => Polyester=50
+polyester fleece => Woolly socks=1
+old polyester* => Woolly socks=1
+wool blanket* => Woolly socks=1
+white wool felt* => Undyed wool or wool felt (30 cm square)=1
+linen tea* => Linen tea towel=1
+felt, dark => Dark felt squares (A4)=6
+jar, cotton hanky* => Jam jar=1; Cotton handkerchief=1; Basins=1
+old umbrella* => Old umbrella or rain jacket=1
+plastic bags or* => Bin bags (roll)=1
+carrier bags => Carrier bags=6
+bags of school* => -
+clean waste* => -
+spare bin* => Bin bags (roll)=1; Wet wipes (pack)=1; Liquid soap=1
+paper bags, wipes* => Paper bags=30; Wet wipes (pack)=1; Hand gel=1
+white cotton, such* => White cotton=1
+white cotton squares* => White cotton=1
+foil, card and* => Kitchen foil=1
+tinfoil, rulers* => Kitchen foil=1; Rulers=6; Stopwatches=6
+bubble wrap or* => Bubble wrap=3
+shop: bubble* => Bubble wrap=2
+hand lenses and* => Magnifying=12; Microscopes=2
+hand lenses => Magnifying=@2
+clear pots with* => Petri dishes or clear pots with lids=24
+small pots with* => Film canisters or small pots with push-on lids=2
+flat stones* => -
+tweezers and small* => Tweezers=12; Scissors=12
+spoons, tweezers* => Plastic spoons=6; Tweezers=6; White plates=6
+spoons and paper => Plastic spoons=6; A4 paper=6
+small spatulas* => Lolly sticks=30
+half-teaspoon* => Teaspoon measures=6
+teaspoons and measuring* => Teaspoon measures=6; Measuring jugs=6
+teaspoons and rulers => Teaspoon measures=6; Rulers=6
+teaspoons or* => Teaspoon measures=6
+teaspoons, dessert* => Teaspoon measures=6; Rulers=6
+metal spoons => Teaspoon measures=4
+knives and boards => Small knives and chopping boards=6
+small knives* => Small knives and chopping boards=6
+knives, chopping* => Small knives and chopping boards=6; Tongs=6
+white tiles, blunt* => White plates=6; Small knives and chopping boards=6; Magnifying=12
+rolling pins* => Rolling pins=3; Trays=3; Balances=3
+sieves or* => Sieves=6; Clear plastic cups=6
+trays, paper towels* => Trays=6; Kitchen paper=1; Small funnels=1
+racks or mugs* => Test tube racks=6
+test tubes and racks => Test tubes=@; Test tube racks=6
+measuring cylinders, 100 ml and* => Measuring cylinders, 100=6; Measuring cylinders, 10=6
+measuring cylinders, 10 cm³* => Measuring cylinders, 10=6
+syringes or* => Measuring cylinders, 10=6
+beakers or glass* => Beakers, 250=18
+beakers or jugs* => Beakers, 250=6
+beakers or clear* => Beakers, 250=12
+boiling tubes* => Boiling tubes=@
+kettle and 6* => Kettle=1; Large beakers=6
+kettle and a large jug => Kettle=1
+kettle and thermometer => Kettle=1; Thermometers=1
+large beaker, therm* => Large beakers=1; Thermometers=1; Trays=1
+balances and 100* => Balances=3; Measuring cylinders, 100=6
+measuring jugs and* => Measuring jugs=2; Buckets=2
+large glasses* => Large beakers=3
+thermometers and stir* => Thermometers=6; Stirring rods=6
+thermometers, tongs* => Thermometers=6; Tongs=6; Stirring rods=6
+droppers and small* => Droppers=6; Small cups=6
+water and 250* => Beakers, 250=12
+bunsen burners* => Bunsen burners=2; Heatproof mats=2
+hotplate or bunsen* => Bunsen burners=1; Tongs=1; Basins=1
+small mirror and* => Small mirrors=1; Torches=1
+two soft* => Paintbrushes=2
+vinyl or nitrile* => Disposable gloves=1
+universal indicator, or* => Universal indicator solution=2
+egg boxes => Egg boxes=12
+old wooden ruler* => Old wooden rulers or thin wood strips=2; Newspaper=1
+books of* => -
+corks => Corks=8
+long tape* => Long tape measures=2
+cones and a long* => Cones=8; Long tape measures=1
+pair of 10* => Ten-sided dice (pairs)=6
+counters: red* => Counters=240
+counters in* => Counters=180
+counters or paper* => Counters=180
+counters or dried* => Counters=100
+watering can* => Watering can=2
+tullgren* => Fizzy drink=1; Lamps=1
+a shop-bought* => Supermarket pot=1
+dc motors* => -
+small dc* => -
+fairy lights* => -
+light plastic tray* => Trays=2; Toilet or=2
+metal tray, plastic* => Trays=1
+matchboxes* => Small wood blocks=6
+tray* => Trays=@
+three different* => Three different black felt-tip pens=1
+three rods* => Dowels of 3 thicknesses=1
+box, two padlocks* => Lockable box and 2 padlocks=1
+box with a lid* => -
+battery kitchen* => Loud battery kitchen timers=1
+dust* => -
+ball and* => -
+bread, jam* => Bread, jam and a plate (demo)=1
+slinky* => Slinky=1
+speaker* => Speakers=1
+sticky tack or* => Blu-Tack=1
+fat markers* => Markers=18
+junk table* => Junk box: string, foil, spoons, cardboard=1
+large cardboard box* => Cardboard boxes=1; Strong parcel=1
+strong cardboard* => Cardboard boxes=6
+shop: cardboard* => Cardboard boxes=3
+ground pepper* => Ground black pepper=1
+dry rice => Dry rice, lentils=50
+dry rice, lentils* => Dry rice, lentils=1000
+shop: old* => Woolly socks=1
+sparkling* => Sparkling=2
+sodium hyd* => Sodium=250
+thick gloves or* => Oven gloves=6
+wide straws => Paper straws, wide=6
+wooden spoons* => Wooden spoons=24
+woolly* => Woolly hat=1
+ballyglas* => -
+cotton wool or* => Cotton wool=1
+old towels, jump* => Woolly socks=1
+paper hole* => Hole punch=6
+pieces* => -
+clear or white brittle* => Plastic scraps marked 1, 2 or 5, and 6=1
+drinks bottle plastic* => Plastic scraps marked 1, 2 or 5, and 6=1
+lid plastic* => Plastic scraps marked 1, 2 or 5, and 6=1
+clear storage* => Large clear storage boxes (tanks)=@
+wine glass* => Wine glass=1
+1 kg book* => -
+bubble mix* => Playing=1
+sugar cubes => Sugar cubes=1
+fresh herbs* => Fresh herbs=1
+large marsh* => Large marsh=20
+buckets, tubs* => Buckets, tubs=12
+small tins* => Buckets, tubs=12
+small bucket* => Buckets=2
+paper straws, w* => Paper straws, wide=40
+clear 1 litre* => Fizzy drink=1
+drawing pins => Pins or=1
+paper strip, about* => -
+intercept sheets* => -
+dry brown onion* => Onion skins=1
+bicarbonate of soda => Bicarbonate=@B
+equal books* => -
+cups => Clear plastic cups=24
+folders or books => -
+clear straws* => Paper straws, ord=6; Food colouring=1
+last week* => -
+calculators or* => Calculators=6
+test menu* => -
+evidence files* => -
+collection jar* => Beakers, 250=1; Buckets=1
+task env* => Envelopes=5
+one small box* => Cardboard boxes=2
+curved crisps* => Curved crisps in a tube=1
+tape or clothes* => Clothes pegs=24
+rubber bungs* => Rubber bungs=2
+thin card strips* => Thin A4=4
+books to* => -
+repair kit and* => -
+prop boxes => Cardboard boxes=6
+note for* => -
+100 species* => -
+team field* => -
+red pens => Coloured pens=1
+tape or display* => Clear sticky=2
+washing soda* => Washing soda=1
+stickers => Sticky labels (sheet)=1
+water and food col* => Food colouring=1
+yellow water => Food colouring=1
+baseboards, 100* => Corrugated=6; 100 g=18
+bridge test* => Buckets=1; Towels=1; Measuring jugs=1
+big bottle* => Fizzy drink=1; Trays=1; Cardboard boxes=1
+bottle rockets => Fizzy drink=6
+mystery tube, al* => Toilet or=1; String=1
+play money => -
+spades, tro* => Garden forks=6
+water in jugs* => Measuring jugs=2
+handwashing* => Kitchen paper=1; Liquid soap=1
+tape and spare* => Clear sticky=1; Thin A4=4
+ballot box => -
+binoculars => Binoculars=6
+outline map* => -
+newspaper => Newspaper=1

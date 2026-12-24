@@ -19,3 +19,11 @@ Modules 1 (brain) and 3 (sport) use the generic builder. Each module has a lesso
     python3 sport_art.py && python3 build_module.py mod_sport && python3 check_module.py mod_sport
 
 `check_module.py` checks timings (60 minutes), answers, file references, slide notes and layout.
+
+## TY planner
+
+`ty/planner/` reads `planner-data.json`. After changing a lesson's title, timing, room or equipment, rebuild it:
+
+    python3 ty/_build/planner/build_planner.py
+
+It stops with a list if a lesson has equipment it doesn't know. Add those rows to `items.txt` (one item) or `rules.txt` (several items in one row). Interests, best months and lab lessons are in `sets.py`. School holiday dates are at the top of `ty/planner/planner.js`.
