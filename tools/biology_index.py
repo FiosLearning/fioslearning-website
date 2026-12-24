@@ -14,6 +14,8 @@ def save(p, d, **k): json.dump(d, open(os.path.join(ROOT, p), "w", encoding="utf
 def pages(path):
     if path.endswith(".pptx"):
         return sum(1 for n in zipfile.ZipFile(path).namelist() if re.fullmatch(r"ppt/slides/slide\d+\.xml", n))
+    if path.endswith(".docx"):  # Word files show their size only, so the count is not used
+        return 1
     return int(re.search(r"Pages:\s+(\d+)", subprocess.run(["pdfinfo", path], capture_output=True, text=True, check=True).stdout)[1])
 
 def main():
@@ -25,9 +27,10 @@ def main():
     # row format: [subject, kind, title, description, chapter, pdf key, link, label]; kinds are listed in index.html
     rows = [["b", 0, c["title"], "", c["n"]] for c in M["chapters"]]
     rows += [["b", 1, s, "", c["n"]] for c in M["chapters"] for s in c["secs"]]
+    rows.append(["b", 1, "AAC: Biology in Practice Investigation", "Additional Assessment Component, 40%: rules, stages, log, checklist and report template", 0, "", "biology/#aac", "AAC"])
     for f in M["files"]:
         n = 0 if f["g"] == "course" else int(f["g"][2:])
-        rows.append(["b", 2, f["t"], f["s"] if f["s"] != f["t"] else "", n, "", "biology/" + f["p"], "📊 PowerPoint" if f["p"].endswith(".pptx") else "📄 PDF"])
+        rows.append(["b", 2, f["t"], f["s"] if f["s"] != f["t"] else "", n, "", "biology/" + f["p"], {"pptx": "📊 PowerPoint", "docx": "📝 Word"}.get(f["p"].rsplit(".", 1)[1], "📄 PDF")])
     rows += [["b", 3, d["t"], d["d"], d["c"]] for d in sorted(DEFS, key=lambda d: d["t"].lower())]
     S["ch"]["b"] = [[c["n"], c["title"]] for c in M["chapters"]]
     S["r"] = [r for r in S["r"] if r[0] != "b"] + rows
