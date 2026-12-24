@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>For parents · FIOS Learning</title>
-<meta name="description" content="Help your child with Leaving Cert Physics, with no physics needed: three questions to ask for every chapter, with short answers, plus where to start, how it is marked and key dates.">
+<meta name="description" content="Help your child with science, with no science needed. Pick Physics, Biology, Chemistry, Ag Science, Junior Cycle or TY for questions to ask with short answers, where to start, how it is marked and key dates.">
 <link rel="canonical" href="https://fioslearning.github.io/fioslearning-website/parents/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="FIOS Learning">
-<meta property="og:title" content="Help your child with physics">
-<meta property="og:description" content="Three questions to ask for every Leaving Cert Physics chapter, with short answers. No physics needed.">
+<meta property="og:title" content="Help your child with science">
+<meta property="og:description" content="Pick a subject and ask your child three questions on any chapter. The answers are there for you. No science needed.">
 <meta property="og:url" content="https://fioslearning.github.io/fioslearning-website/parents/">
 <meta property="og:image" content="https://fioslearning.github.io/fioslearning-website/brand/fios-share.jpg">
 <link rel="icon" href="../brand/fios-mark.svg" type="image/svg+xml">
@@ -32,7 +32,7 @@
 .qa summary{list-style:none;cursor:pointer;padding:14px 16px;border-radius:14px}
 .qa summary::-webkit-details-marker{display:none}
 .qa summary b{display:block;font-size:18px;line-height:1.35}
-.qa summary span{display:inline-flex;align-items:center;min-height:32px;margin-top:4px;color:var(--ph);font-weight:700;font-size:15px;text-decoration:underline}
+.qa summary span{display:inline-flex;align-items:center;min-height:32px;margin-top:4px;color:var(--c);font-weight:700;font-size:15px;text-decoration:underline}
 .qa[open] .sh1,.qa:not([open]) .hd1{display:none}
 .qa div{padding:0 16px 16px}
 .qa p{margin:0}
@@ -41,6 +41,8 @@
 .stuck{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
 .stuck a{display:inline-flex;align-items:center;min-height:46px;padding:0 16px;border-radius:12px;font-weight:700;text-decoration:none;background:var(--spark);color:var(--night)}
 .stuck a+a{background:none;border:1px solid rgba(255,255,255,.4);color:#fff}
+.chg{display:inline-flex;align-items:center;min-height:44px;margin-top:4px;font-weight:700}
+.lead h1:focus{outline:0}
 .two{display:grid;gap:8px}
 @media(min-width:760px){.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .tips{list-style:none;margin:0;padding:0 16px}
@@ -48,8 +50,9 @@
 .tips li:first-child{border:0}
 .tips b{display:block}
 .tips span{color:var(--muted);font-size:16px}
-.split{display:grid;grid-template-columns:3fr 2fr;gap:4px}
-.split div{padding:14px;color:#fff;background:var(--ph);border-radius:14px 4px 4px 14px}
+.split{display:grid;gap:4px}
+.split div{padding:14px;color:#fff;background:var(--c);border-radius:14px}
+.split div:not(:last-child){border-radius:14px 4px 4px 14px}
 .split div+div{background:var(--head);border-radius:4px 14px 14px 4px}
 .split b{display:block;font:800 30px/1 Sora,sans-serif}
 .split span{display:block;margin-top:6px;font-size:15px;line-height:1.3}
@@ -71,12 +74,21 @@
   <span class="pill s">Parent</span>
 </div></header>
 <main id="main">
-<div class="lead"><h1>Help your child with physics</h1><p>You don’t need to know any physics yourself. Ask, listen and check the answer here.</p></div>
+<div id="pick">
+<div class="lead"><h1 tabindex="-1">Help your child with science</h1><p>You don’t need to know any science yourself. Which subject are they doing?</p></div>
+<h2 class="sh">Leaving Cert</h2>
+<div class="grid2 w4" id="lc"></div>
+<h2 class="sh">Junior Cycle and Transition Year</h2>
+<div class="grid2" id="jr"></div>
+</div>
+
+<div id="subject" hidden>
+<div class="lead"><h1 id="h" tabindex="-1"></h1><p id="intro"></p><a class="chg" href="#">Change subject</a></div>
 
 <section class="ask" aria-labelledby="askh">
   <h2 id="askh">Ask them three questions</h2>
-  <p>Pick the chapter they are doing in class.</p>
-  <label for="ch">Leaving Cert Physics chapter</label>
+  <p id="askp"></p>
+  <label for="ch" id="chl"></label>
   <select id="ch"></select>
   <p class="about" id="about"></p>
   <div class="qs" id="qs" aria-live="polite"></div>
@@ -87,26 +99,17 @@
 <div class="two" id="start"></div>
 
 <h2 class="sh">How to help at home</h2>
-<ul class="card tips">
-  <li><b>Ask them to teach you</b><span>If they can explain it so that you follow it, they understand it. If they get stuck, they have found what to revise.</span></li>
-  <li><b>Aim for 20 minutes most days</b><span>Short, regular sessions are easier to keep up than one long one at the weekend.</span></li>
-  <li><b>Hold the flashcards for them</b><span>You read out the key word and they give the definition. Exact wording matters in physics.</span></li>
-  <li><b>Ask “what’s the unit?”</b><span>Numbers need units, such as newtons or volts. It’s an easy thing to check, even if the sum means nothing to you.</span></li>
-  <li><b>Treat wrong answers as useful</b><span>The site saves the quiz questions they miss, so they can come back to those first.</span></li>
-</ul>
+<ul class="card tips" id="tips"></ul>
 
-<h2 class="sh">How the course is marked</h2>
-<div class="split"><div><b>60%</b><span>Written exam in June of 6th Year</span></div><div><b>40%</b><span>Investigation, done during the course</span></div></div>
-<p class="say">The investigation is called <b>Physics in Practice</b>. Your child researches a topic set by the State Examinations Commission, runs an experiment and writes a report. It must be their own work, so help with planning and time rather than the writing. The exam can be taken at Higher or Ordinary Level.</p>
+<h2 class="sh" id="markh"></h2>
+<div class="split" id="split"></div>
+<p class="say" id="say"></p>
 
-<h2 class="sh">Key dates</h2>
-<dl class="card dates">
-  <div><dt>11 December 2026 <span class="done">Finished</span></dt><dd><b>6th Years:</b> the last day to hand the investigation to their teacher. If your child missed it, talk to the school now.</dd></div>
-  <div><dt>Early 2027</dt><dd><b>5th Years:</b> the topic for their investigation comes out in the second term. It takes up to 20 hours in all.</dd></div>
-  <div><dt>Wednesday 23 June 2027</dt><dd><b>6th Years:</b> the Physics written exam, 9:30 to 12:00, at both levels. The Leaving Cert itself starts on Wednesday 9 June. The full timetable is on <a href="https://www.examinations.ie/">examinations.ie</a>.</dd></div>
-</dl>
+<div id="datebox"><h2 class="sh">Key dates</h2>
+<dl class="card dates" id="dates"></dl></div>
 
 <div class="note"><b>Is your child here with you?</b><span>The student page has their chapters, quizzes and flashcards in one place.</span><a href="../learn/" style="font-weight:700;min-height:32px">Open the student page</a></div>
+</div>
 </main>
 <footer class="foot"><div class="w">FIOS Learning: free science resources for Irish schools, with no sign-up and no ads.</div></footer>
 
@@ -116,32 +119,124 @@ var $=function(i){return document.getElementById(i)};
 function esc(x){return String(x).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 /* links open the student view, so marking schemes stay hidden. A teacher looking at this page keeps their own view. */
 var teacher=false;try{teacher=JSON.parse(localStorage.getItem("fios-mode"))==="teacher"}catch(e){}
-var PH="../physics/"+(teacher?"":"?as=student");
-$("start").innerHTML=[
+var AS=teacher?"":"?as=student";
+
+/* ---- text shared by the Leaving Cert subjects ---- */
+var LCSTART=[
  ["They have a test this week","Take the quiz for that chapter, then read the notes on anything they got wrong","#quiz"],
  ["They’re falling behind","Go back to the first chapter they found hard and work forward from there",""],
  ["They keep making the same mistakes","The weak-spot trainer repeats quiz questions they got wrong on their own phone or laptop","#weak"],
  ["They don’t know where to begin","The exam planner turns an exam date into a week-by-week plan","#plan"],
  ["They’re in 6th Year","Practise exam questions, one chapter at a time","#res-tests"],
- ["They only have ten minutes","Do one round of ten flashcards together","#cards"]
-].map(function(r){return '<a class="card row" style="--c:var(--ph)" href="'+PH+r[2]+'"><span class="t"><b>'+r[0]+'</b><span>'+r[1]+'</span></span><span aria-hidden="true">›</span></a>'}).join("");
-/* the questions are in physics.json: q = question, a = short answer in plain words, listen = what a good answer includes */
-var D=[];
-function show(n){
-  var c=D[n-1],id=("0"+n).slice(-2);if(!c)return;
-  $("ch").value=n;$("about").textContent=c.about;
+ ["They only have ten minutes","Do one round of ten flashcards together","#cards"]];
+var TEACH=["Ask them to teach you","If they can explain it so that you follow it, they understand it. If they get stuck, they have found what to revise."],
+ TWENTY=["Aim for 20 minutes most days","Short, regular sessions are easier to keep up than one long one at the weekend."],
+ WRONG=["Treat wrong answers as useful","The site saves the quiz questions they miss, so they can come back to those first."];
+function cards(s){return ["Hold the flashcards for them","You read out the key word and they give the definition. Exact wording matters in "+s+"."]}
+function tips(s,own){return [TEACH,TWENTY,cards(s),own,WRONG]}
+var SEC='<a href="https://www.examinations.ie/">examinations.ie</a>';
+function aac(name,u){return 'The investigation is called <b>'+name+' in Practice</b>, or the AAC. Your child researches a topic set by the State Examinations Commission, runs an experiment and writes a report. It must be their own work, so help with planning and time rather than the writing. <a href="'+u+AS+'#aac">See what the investigation involves</a>. The exam can be taken at Higher or Ordinary Level.'}
+var SPLIT=[[60,"60%","Written exam in June of 6th Year"],[40,"40%","Investigation, done during the course"]];
+var HANDIN="<b>6th Years:</b> the last day to hand the investigation to their teacher. The school may set an earlier date.",
+ FIFTH=[0,"Early 2027","<b>5th Years:</b> the topic for their investigation comes out in the second term. It takes up to 20 hours in all."];
+function paper(s,t){return "<b>6th Years:</b> the "+s+" written exam, "+t+", at both levels. The Leaving Cert itself starts on Wednesday 9 June. The full timetable is on "+SEC+"."}
+
+/* ---- one entry for each subject. Dates are [last day as yyyy-mm-dd or 0, label, text]: once a day has passed it is marked "Finished". Update them each school year. ---- */
+var S={
+ physics:{n:"Physics",c:"var(--ph)",u:"../physics/",label:"Leaving Cert Physics chapter",d:"31 chapters",
+  start:LCSTART,tips:tips("physics",["Ask “what’s the unit?”","Numbers need units, such as newtons or volts. It’s an easy thing to check, even if the sum means nothing to you."]),
+  split:SPLIT,say:aac("Physics","../physics/"),
+  dates:[["2026-12-11","11 December 2026","<b>6th Years:</b> the last day to hand the investigation to their teacher. If your child missed it, talk to the school now."],FIFTH,["2027-06-23","Wednesday 23 June 2027",paper("Physics","9:30 to 12:00")]]},
+ chemistry:{n:"Chemistry",c:"var(--ch)",u:"../chemistry/",label:"Leaving Cert Chemistry chapter",d:"26 chapters",
+  start:LCSTART,tips:tips("chemistry",["Check that equations balance","Count each type of atom on both sides of the arrow. The numbers should match, and you can check that without knowing any chemistry."]),
+  split:SPLIT,say:aac("Chemistry","../chemistry/"),
+  dates:[FIFTH,["2027-04-23","23 April 2027",HANDIN],["2027-06-22","Tuesday 22 June 2027",paper("Chemistry","2:00 to 4:30")]]},
+ biology:{n:"Biology",c:"var(--bi)",u:"../biology/",label:"Leaving Cert Biology chapter",d:"35 chapters",
+  start:LCSTART,tips:tips("biology",["Ask them to draw it","Drawing a cell, a heart or a flower from memory and labelling it is good practice. Compare it with the one in their book."]),
+  split:SPLIT,say:aac("Biology","../biology/"),
+  dates:[FIFTH,["2027-02-26","26 February 2027",HANDIN],["2027-06-15","Tuesday 15 June 2027",paper("Biology","2:00 to 4:30")]]},
+ ag:{n:"Ag Science",c:"var(--ag)",u:"../ag/",label:"Leaving Cert Ag Science chapter",d:"32 chapters",
+  start:LCSTART,tips:tips("Ag Science",["Ask what it looks like on a farm","Linking a topic to a real field, animal or machine makes it easier to remember. A farm walk or a mart counts as revision."]),
+  split:[[3,"75%","Written exam in June of 6th Year"],[1,"25%","Individual study"]],
+  say:'The study is called the <b>Individual Investigative Study</b>, or IIS. Your child investigates a question on a theme set by the State Examinations Commission and writes a report of up to 2,500 words. It must be their own work, so help with planning and time rather than the writing. <a href="../ag/'+AS+'#invest">See what the study involves</a>. They must also keep a record of the practical work done in class. The exam can be taken at Higher or Ordinary Level.',
+  dates:[["2027-04-09","9 April 2027","<b>6th Years:</b> the last day to hand the Individual Investigative Study to their teacher. The school may set an earlier date."],["2027-06-21","Monday 21 June 2027",paper("Ag Science","2:00 to 4:30")]]},
+ jc:{n:"Junior Cycle Science",t:"Junior Cycle Science",c:"var(--jc)",u:"../jc/",label:"Junior Cycle Science chapter",d:"1st to 3rd Year, 37 chapters",
+  start:[
+   ["They have a test this week","Take the quiz for that chapter, then read the notes on anything they got wrong","#quiz"],
+   ["They’re falling behind","Go back to the first chapter they found hard and work forward from there",""],
+   ["They don’t know where to begin","See the whole course on one page and tick off chapters as they finish them","#course"],
+   ["They only have ten minutes","Go through one set of flashcards together","#cards"],
+   ["They need more practice","Worksheets at three levels: Bronze, Silver and Gold","#res-ws"],
+   ["They’re writing up an experiment","See how scientific investigations work, with practicals for the course","#practicals"]],
+  tips:[TEACH,TWENTY,["Hold the flashcards for them","You read out the key word and they tell you what it means, in their own words."],["Ask for an example from home","A kettle, a plant or a rusty gate will do. If they can link the science to something real, they have understood it."],["Treat wrong answers as useful","A wrong answer shows them exactly what to read over next."]],
+  split:[[1,"100%","Written exam in June of 3rd Year"]],
+  say:"There is one level, so everyone sits the same two-hour paper. Your child also does at least one <b>Classroom-Based Assessment</b> (CBA), which is a science project marked by their teacher. It appears on their Junior Cycle certificate, but it doesn’t change the exam grade.",
+  dates:[[0,"During the year","<b>2nd and 3rd Years:</b> the school sets the dates for the CBA. Ask the teacher when it starts and what your child has chosen to investigate."],["2027-06-14","Monday 14 June 2027","<b>3rd Years:</b> the Science written exam, 9:30 to 11:30. The Junior Cycle exams start on Wednesday 9 June. The full timetable is on "+SEC+"."]]},
+ ty:{n:"TY Science",t:"TY Science",c:"var(--ty)",u:"../ty/",label:"TY Science module",d:"4th Year, 20 modules",mod:1,
+  intro:"There’s no exam in TY, so this is about getting them talking. Ask, listen and check the answer here.",
+  start:[
+   ["They want to see what a module is about","Browse every module and what happens each week","#modules"],
+   ["They missed a class","Physics missions that they can do at home","#missions-home"],
+   ["They like a challenge","Eleven one-off physics missions","#missions"],
+   ["They’re choosing Leaving Cert subjects","Try a taster of Physics, Chemistry, Biology and Ag Science","#m-bank-lc-tasters"]],
+  tips:[["Ask what they made or tested","TY Science is mostly hands-on. “What did you do?” gets a better answer than “What did you learn?”"],["Ask how they know","If they tell you a result, ask how they tested it and whether the test was fair."],["Help them keep a record","Photos, notes and results are useful for a portfolio or an interview later on."],["Try something at home","Many of the experiments use kitchen items. Ask them to show you one, with you there."],["Notice what they enjoy","It can help when they choose subjects for 5th Year."]],
+  split:[[1,"No State exam","Each school decides how TY is assessed"]],
+  say:"Many schools use a portfolio, projects or a presentation. Ask your child’s school what it looks for in TY Science.",
+  dates:[]}
+};
+var ORDER={lc:["physics","chemistry","biology","ag"],jr:["jc","ty"]};
+Object.keys(ORDER).forEach(function(g){$(g).innerHTML=ORDER[g].map(function(k){return '<a class="sub" style="--c:'+S[k].c+'" href="#'+k+'"><b>'+S[k].n+'</b><span>'+S[k].d+'</span></a>'}).join("")});
+
+/* the questions are in physics.json, biology.json and so on: q = question, a = short answer in plain words, listen = what a good answer includes */
+var DATA={},cur="",TITLE=document.title;
+function pad(n){return ("0"+n).slice(-2)}
+function find(k,n){return DATA[k].filter(function(c){return c.n===n})[0]}
+function show(k,n){
+  var s=S[k],c=find(k,n)||DATA[k][0];
+  $("ch").value=c.n;$("about").textContent=c.about;
   $("qs").innerHTML=c.qs.map(function(x){return '<details class="qa"><summary><b>'+esc(x.q)+'</b><span class="sh1">Show the answer</span><span class="hd1">Hide the answer</span></summary><div><p>'+esc(x.a)+'</p><p class="ls"><b>Listen for:</b> '+esc(x.listen)+'</p></div></details>'}).join("");
-  $("stuck").innerHTML='<a href="'+PH+'#ch'+id+'">If they’re stuck, open the notes</a><a href="'+PH+'#quiz-'+id+'">Chapter '+n+' quiz</a>';
+  $("stuck").innerHTML=s.mod?'<a href="'+s.u+AS+'#'+c.go+'">See what this module covers</a>':'<a href="'+s.u+AS+'#ch'+pad(c.n)+'">If they’re stuck, open the notes</a><a href="'+s.u+AS+'#quiz-'+pad(c.n)+'">Chapter '+c.n+' quiz</a>';
 }
-/* parents/#ch08 opens at chapter 8, so a link can be sent for one chapter */
-function fromHash(){var m=/^#ch(\d\d)$/.exec(location.hash);return m&&D[+m[1]-1]?+m[1]:0}
-fetch("physics.json").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
-  D=d;
-  $("ch").innerHTML=D.map(function(c){return '<option value="'+c.n+'">'+c.n+'. '+esc(c.title)+'</option>'}).join("");
-  show(fromHash()||1);
-  $("ch").onchange=function(){var n=+this.value;show(n);history.replaceState(null,"","#ch"+("0"+n).slice(-2))};
-  addEventListener("hashchange",function(){var n=fromHash();if(n)show(n)});
-}).catch(function(){$("ch").disabled=true;$("about").textContent="The questions did not load. Check your connection and refresh the page."});
+function today(){var t=new Date();return t.getFullYear()+"-"+pad(t.getMonth()+1)+"-"+pad(t.getDate())}
+function page(k){
+  var s=S[k],name=s.t||s.n,low=k==="ag"||s.t?name:name.toLowerCase(),now=today();
+  $("subject").style.setProperty("--c",s.c);
+  $("h").textContent="Help your child with "+low;
+  $("intro").textContent=s.intro||"You don’t need to know any "+(k==="jc"?"science":low)+" yourself. Ask, listen and check the answer here.";
+  $("askp").textContent=s.mod?"Pick the module they are doing in class.":"Pick the chapter they are doing in class.";
+  $("chl").textContent=s.label;
+  $("start").innerHTML=s.start.map(function(r){return '<a class="card row" href="'+s.u+AS+r[2]+'"><span class="t"><b>'+r[0]+'</b><span>'+r[1]+'</span></span><span aria-hidden="true">›</span></a>'}).join("");
+  $("tips").innerHTML=s.tips.map(function(t){return '<li><b>'+t[0]+'</b><span>'+t[1]+'</span></li>'}).join("");
+  $("split").style.gridTemplateColumns=s.split.map(function(x){return "minmax(0,"+x[0]+"fr)"}).join(" ");
+  $("split").innerHTML=s.split.map(function(x){return '<div><b>'+x[1]+'</b><span>'+x[2]+'</span></div>'}).join("");
+  $("markh").textContent=s.mod?"How TY is assessed":"How the course is marked";
+  $("say").innerHTML=s.say;
+  $("datebox").hidden=!s.dates.length;
+  $("dates").innerHTML=s.dates.map(function(d){return '<div><dt>'+d[1]+(d[0]&&d[0]<now?' <span class="done">Finished</span>':'')+'</dt><dd>'+d[2]+'</dd></div>'}).join("");
+}
+function load(k,n){
+  if(DATA[k]){fill(k,n);return}
+  $("ch").disabled=true;$("ch").innerHTML=$("qs").innerHTML=$("stuck").innerHTML="";$("about").textContent="Loading the questions…";
+  fetch(k+".json").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){DATA[k]=d;if(cur===k)fill(k,n)})
+    .catch(function(){if(cur===k)$("about").textContent="The questions did not load. Check your connection and refresh the page."});
+}
+function fill(k,n){
+  $("ch").disabled=false;
+  $("ch").innerHTML=DATA[k].map(function(c){return '<option value="'+c.n+'">'+(S[k].mod?"":c.n+". ")+esc(c.title)+'</option>'}).join("");
+  show(k,n);
+}
+$("ch").onchange=function(){show(cur,+this.value);history.replaceState(null,"","#"+cur+"-"+pad(this.value))};
+/* parents/#biology opens a subject and parents/#biology-05 opens it at chapter 5, so a link can be sent for either.
+   parents/#ch08 is the first version of the link, from when the page only covered Physics. */
+function route(first){
+  var h=location.hash.slice(1),old=/^ch(\d\d)$/.exec(h),m=old?["","physics",old[1]]:/^([a-z]+)(?:-(\d\d))?$/.exec(h),k=m&&S.hasOwnProperty(m[1])?m[1]:"";
+  if(h==="main")return; /* the "Skip to main content" link */
+  $("pick").hidden=!!k;$("subject").hidden=!k;
+  document.title=k?(S[k].t||S[k].n)+" for parents · FIOS Learning":TITLE;
+  if(k){if(k!==cur){cur=k;page(k)}load(k,+m[2]||0)}else cur="";
+  if(!first){scrollTo(0,0);(k?$("h"):document.querySelector("#pick h1")).focus({preventScroll:true})}
+}
+addEventListener("hashchange",function(){route()});route(1);
 })();
 </script>
 <script src="../site.js" defer></script>
