@@ -741,7 +741,7 @@ const JT={files:693,lessons:113};
 /* TY Science is not in the search index either: files = PDFs and PowerPoints under ty/. Subjects (7) = Ag, Physics, Chemistry, Biology, JC Science, JC Science by Theme, TY Science. */
 const TY={files:2289};
 /* Holiday science: 48 sets, each with up to 3 quizzes and 13 printable sheets */
-const HS={files:48*11+16*5};
+const HS={files:48*11+40*5};
 Promise.all([fetch('search.json').then(r=>r.json()),fetch('search-j.json').then(r=>r.json()).catch(()=>({ch:[],r:[]}))]).then(([d,j])=>{
   d.ch.j=j.ch;d.r=d.r.concat(j.r);
   D=d;for(const s of ['a','p','c','b','j'])for(const [n,t] of d.ch[s])CH[s][n]=t;
