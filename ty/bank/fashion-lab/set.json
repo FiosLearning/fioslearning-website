@@ -1,0 +1,1690 @@
+{
+ "id": "fashion-lab",
+ "title": "Fashion Lab",
+ "kind": "module",
+ "icon": "👗",
+ "blurb": "Dodie Hemline’s fashion label is coming apart at the seams. Rival fashion houses expose fake silk, dye cloth with kitchen waste, print with secret ink and finish with a Trashion Show made of rubbish.",
+ "big_idea": "Everything you wear is a set of material choices. Test the fabric and you can prove which choices work.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Teacher guide",
+   "note": "How to run the module, with 6, 7 and 8 week plans",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Shopping and equipment lists",
+   "note": "One shopping list for the module, then a list for each lesson",
+   "teacher": true
+  },
+  {
+   "file": "safety-notes.pdf",
+   "title": "Safety notes",
+   "note": "Hazards, controls and student needs for each lesson",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print and how many",
+   "teacher": true
+  },
+  {
+   "file": "note-home.pdf",
+   "title": "Clothes and waste note",
+   "note": "Send home before Lesson 1",
+   "teacher": true
+  },
+  {
+   "file": "look-book.pdf",
+   "title": "Look Book",
+   "note": "Student booklet and portfolio: one page per lesson with real swatches, plus a reflection",
+   "teacher": false
+  },
+  {
+   "file": "role-cards.pdf",
+   "title": "Role cards",
+   "note": "Four jobs, one set per house",
+   "teacher": false
+  },
+  {
+   "file": "button-board.pdf",
+   "title": "Button Board",
+   "note": "A3 class scoreboard",
+   "teacher": false
+  },
+  {
+   "file": "dodie-messages.pdf",
+   "title": "Messages from Dodie",
+   "note": "Eight messages to pin up",
+   "teacher": false
+  },
+  {
+   "file": "career-cards.pdf",
+   "title": "Career cards",
+   "note": "Eight jobs linked to the lessons",
+   "teacher": false
+  },
+  {
+   "file": "key-word-cards.pdf",
+   "title": "Key word cards",
+   "note": "48 words and meanings to match",
+   "teacher": false
+  },
+  {
+   "file": "module-quiz.pdf",
+   "title": "The big fashion quiz",
+   "note": "16 questions, two per lesson",
+   "teacher": false
+  },
+  {
+   "file": "module-quiz-answers.pdf",
+   "title": "Quiz answers",
+   "note": "For the teacher",
+   "teacher": true
+  },
+  {
+   "file": "certificate.pdf",
+   "title": "Certificate",
+   "note": "Certified Fabric Detective",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "folder": "L01",
+   "title": "Liar, Liar",
+   "topic": "Chemistry",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 25,
+   "laptops": false,
+   "big": "Can you prove what a fabric is made of?",
+   "blurb": "A market stall is selling silk, wool and linen at suspiciously low prices. Student fashion houses test five swatches, name the liars, and then a flame reveals the truth.",
+   "learn": [
+    "Students will test fabrics for look, water and creasing, and record what happens.",
+    "Students will use evidence to work out what each fabric is made of.",
+    "Students will explain why natural and synthetic fibres behave differently."
+   ],
+   "hook": [
+    "The €80 touch test",
+    "Hold up a swatch of real wool and a swatch of polyester fleece.",
+    "Say that one came from an €80 scarf and the other from a €6 one.",
+    "Pass both around. Students vote by touch only. Do not give the answer yet.",
+    "Your fingers think they know. How would you prove it?"
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Brief",
+     "Read out Dodie’s message (slide 2). Houses choose a name and write down which labels they doubt."
+    ],
+    [
+     "5–10",
+     "Hook",
+     "The €80 touch test."
+    ],
+    [
+     "10–14",
+     "Set up",
+     "Give out roles, stall cards and the fabric key. Go through the three tests."
+    ],
+    [
+     "14–32",
+     "Test",
+     "Houses run the look, water and crease tests on all five swatches, then lock in two liars."
+    ],
+    [
+     "32–42",
+     "Flame reveal",
+     "Burn one strip of each. Pause after each and ask what it is. Houses may change one answer."
+    ],
+    [
+     "42–50",
+     "Share and explain",
+     "Name the liars. Go through the science slides and the quick vote."
+    ],
+    [
+     "50–55",
+     "Reply to Dodie",
+     "Houses write their advice and get their buttons."
+    ],
+    [
+     "55–60",
+     "Clean up and exit ticket",
+     "Stick one swatch in the Look Book. Hand in the exit ticket."
+    ]
+   ],
+   "equipment": [
+    [
+     "Old cotton T-shirt",
+     "1",
+     "Swatch A. Check the sewn-in label says 100% cotton"
+    ],
+    [
+     "Polyester fleece",
+     "1 old fleece or 30 cm",
+     "Swatch B. Must be 100% polyester"
+    ],
+    [
+     "Polyester satin or lining",
+     "30 cm",
+     "Swatch C. Must be 100% polyester"
+    ],
+    [
+     "Linen tea towel or napkin",
+     "1",
+     "Swatch D. Must be 100% linen"
+    ],
+    [
+     "Wool blanket, felt or old jumper",
+     "1",
+     "Swatch E. Must be 100% wool"
+    ],
+    [
+     "Hand lenses",
+     "6 to 12",
+     "A microscope is a bonus"
+    ],
+    [
+     "Droppers and small cups of water",
+     "6 of each",
+     ""
+    ],
+    [
+     "500 g masses, or full 500 ml bottles",
+     "6",
+     "For the crease test"
+    ],
+    [
+     "Timers or a wall clock",
+     "6",
+     ""
+    ],
+    [
+     "Candle, metal tongs, metal tray of sand, bowl of water",
+     "1 of each",
+     "Teacher demo only"
+    ],
+    [
+     "Safety glasses",
+     "24",
+     "For the flame test"
+    ]
+   ],
+   "before": [
+    "Cut 7 squares of each fabric, 5 cm wide. That is one per house and one spare.",
+    "Staple one of each to the stall cards, in the order on the card.",
+    "Cut a thin strip of each fabric, 1 cm × 5 cm, for the flame test.",
+    "Set up the flame test in a fume cupboard, or beside an open window."
+   ],
+   "safety": [
+    "Only the teacher uses the flame. Do it in a fume cupboard or beside an open window, over a tray of sand, with water ready.",
+    "Burn thin strips only, one at a time, held in metal tongs. Tie back hair and loose sleeves.",
+    "Never burn acrylic, PVC or an unknown fabric. The fumes are toxic.",
+    "Melted polyester drips and sticks to skin. Let every strip cool before anyone goes near it.",
+    "Seat students with asthma well back, or use the flame result cards instead."
+   ],
+   "explain": "Fabrics are made of long molecules called polymers. Cotton and linen are cellulose from plants, wool and silk are protein from animals, and polyester is a plastic made from oil. Cellulose soaks up water, creases, and burns like paper. Protein burns slowly and smells like burnt hair. Polyester takes in very little water and melts into a hard bead.",
+   "expect": "Cotton and linen soak up the drop in a few seconds and crumple badly. Wool holds the drop on top for a long time and springs back. Fleece looks and feels like wool and hardly creases, so it fools many houses until the flame test. Satin gives long smooth threads. New cotton can have a finish that repels water, so use old, washed fabric.",
+   "tips": [
+    "Play up the reveal. Ask for a drum roll before each strip.",
+    "Ask everyone to start collecting clean waste now for the Trashion Show in Lesson 7."
+   ],
+   "extension": "Look at the weave under the hand lens and sort the swatches into woven and knitted.",
+   "home": "Raid the wardrobe and find out where your clothes really come from.",
+   "keywords": [
+    [
+     "Fibre",
+     "A long, thin strand that is spun into thread."
+    ],
+    [
+     "Polymer",
+     "A very long molecule made of repeating units."
+    ],
+    [
+     "Cellulose",
+     "The natural polymer in cotton, linen and paper."
+    ],
+    [
+     "Protein",
+     "The type of polymer in wool, silk and hair."
+    ],
+    [
+     "Synthetic",
+     "Made by people, usually from oil."
+    ],
+    [
+     "Polyester",
+     "A plastic that is spun into fibres for clothes."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "stall-cards.pdf",
+     "title": "Stall cards",
+     "note": "One card per house, with spaces to staple the five swatches",
+     "teacher": false
+    },
+    {
+     "file": "fabric-key.pdf",
+     "title": "Fabric key",
+     "note": "One per house. How to read each clue",
+     "teacher": false
+    },
+    {
+     "file": "flame-result-cards.pdf",
+     "title": "Flame result cards",
+     "note": "For the teacher, if you cannot use a flame",
+     "teacher": true
+    },
+    {
+     "file": "practice-sheet.pdf",
+     "title": "Practice sheet",
+     "note": "Key word match and extra questions. Good for homework",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters and a word bank",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 house poster",
+     "note": "Print on A3. One per house, optional",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "folder": "L02",
+   "title": "Torture Test",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": false,
+   "big": "Which fabric can take the punishment?",
+   "blurb": "Dodie’s customers keep bringing back ripped knees and saggy leggings. Houses sand, stretch and score four fabrics, then match the right one to a fussy client.",
+   "learn": [
+    "Students will test how well fabrics survive rubbing and stretching.",
+    "Students will work out percentage stretch from measurements.",
+    "Students will choose a fabric for a client and defend the choice with data."
+   ],
+   "hook": [
+    "Tug of war",
+    "Ask for two volunteers. Give them a strip of denim to pull gently, end to end.",
+    "Now give them a strip of leggings the same size.",
+    "Ask the class to describe the difference in one word each.",
+    "One will not budge. One doubles in size. What is different inside?"
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Brief",
+     "Read out Dodie’s message. Houses write their guess for the leggings."
+    ],
+    [
+     "5–9",
+     "Hook",
+     "Tug of war."
+    ],
+    [
+     "9–15",
+     "Set up",
+     "Give each house a client card. Split into two pairs. Show one rub test and one stretch test."
+    ],
+    [
+     "15–39",
+     "Test",
+     "Pair 1 rubs while pair 2 stretches. Swap the results and do the sums."
+    ],
+    [
+     "39–48",
+     "Share and explain",
+     "Each house names its client and fabric. Go through the science slides and the quick vote."
+    ],
+    [
+     "48–55",
+     "Reply to Dodie",
+     "Write the client’s fabric report and get the buttons."
+    ],
+    [
+     "55–60",
+     "Clean up and exit ticket",
+     "Wipe up dust. Stick a tortured scrap in the Look Book."
+    ]
+   ],
+   "equipment": [
+    [
+     "Old jeans",
+     "1 pair",
+     "Non-stretch denim if possible"
+    ],
+    [
+     "Old cotton T-shirt",
+     "2",
+     "Knitted jersey"
+    ],
+    [
+     "Polyester lining or satin",
+     "50 cm",
+     "Left over from Lesson 1"
+    ],
+    [
+     "Old leggings or sports tights",
+     "2 pairs",
+     "Label should list elastane"
+    ],
+    [
+     "Sandpaper, 80 grit",
+     "6 half sheets",
+     "Hardware shop"
+    ],
+    [
+     "Matchboxes or small wood blocks",
+     "6",
+     "To wrap the sandpaper around"
+    ],
+    [
+     "500 ml bottles, full",
+     "6",
+     "500 g each. School masses also work"
+    ],
+    [
+     "Bulldog or binder clips, large",
+     "12",
+     "2 per house"
+    ],
+    [
+     "String, masking tape, rulers, markers",
+     "6 of each",
+     ""
+    ],
+    [
+     "Thick card, A4",
+     "6",
+     "To protect the desks"
+    ]
+   ],
+   "before": [
+    "For each house, cut one 10 cm square of each fabric for the rub test.",
+    "For each house, cut one strip of each fabric, 3 cm × 20 cm. Cut the leggings and jersey in the stretchy direction.",
+    "Mark two lines on each strip, 10 cm apart.",
+    "Tie a loop of string to each bottle neck."
+   ],
+   "safety": [
+    "Hang the bottles low, with a bag or coat underneath, and keep feet out of the way.",
+    "Keep sandpaper away from skin. Brush up the dust and do not blow it.",
+    "Pull strips gently and never near a face.",
+    "The teacher cuts the fabric, or students use scissors sitting down."
+   ],
+   "explain": "How a fabric is built matters as much as what it is made of. Woven threads cross in a tight grid and hardly stretch. Knitted loops can open, so jersey gives. Leggings also contain elastane, whose coiled molecules straighten and then spring back. Rubbing breaks fibres a few at a time, so thick, tightly woven denim lasts longer than thin lining.",
+   "expect": "Denim has the lowest rub damage and hardly stretches. Lining stretches very little and may ladder or fray. Jersey stretches a moderate amount and may stay a little longer. Leggings stretch the most and spring back best. Brands vary a lot, so use these as a rough guide only.",
+   "tips": [
+    "Ask pair 1 to count rubs out loud. It keeps the test fair and the noise useful.",
+    "Keep the tortured squares. They make great distressed details in Lesson 7."
+   ],
+   "extension": "Test a T-shirt strip cut in the other direction and compare.",
+   "home": "Find the most worn-out garment at home and work out what killed it.",
+   "keywords": [
+    [
+     "Woven",
+     "Made from threads that cross over and under each other."
+    ],
+    [
+     "Knitted",
+     "Made from loops of thread."
+    ],
+    [
+     "Elastane",
+     "A very stretchy synthetic fibre."
+    ],
+    [
+     "Abrasion",
+     "Damage caused by rubbing."
+    ],
+    [
+     "Elastic",
+     "Goes back to its own shape after stretching."
+    ],
+    [
+     "Percentage stretch",
+     "How much longer something gets, out of 100."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "client-cards.pdf",
+     "title": "Client cards",
+     "note": "Six clients. One per house",
+     "teacher": false
+    },
+    {
+     "file": "damage-scale.pdf",
+     "title": "Damage scale",
+     "note": "One per house. Scores the rub test from 0 to 5",
+     "teacher": false
+    },
+    {
+     "file": "practice-sheet.pdf",
+     "title": "Practice sheet",
+     "note": "Key word match and extra questions. Good for homework",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters and a word bank",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 house poster",
+     "note": "Print on A3. One per house, optional",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "folder": "L03",
+   "title": "Dye Another Day",
+   "topic": "Chemistry",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 40,
+   "laptops": false,
+   "big": "Can your kitchen bin make fashion?",
+   "blurb": "Onion skins, tea and turmeric go into the dye pot. Houses dip four fabrics in one kitchen dye and find out why some cloth drinks up colour and some refuses.",
+   "learn": [
+    "Students will dye four fabrics with a plant dye and compare the colours fairly.",
+    "Students will explain why some fibres hold dye better than others.",
+    "Students will say what a mordant does."
+   ],
+   "hook": [
+    "The stain that will not budge",
+    "Drop turmeric water on a square of white cotton and a square of white polyester.",
+    "Count to 30, then rinse both under the tap with a little washing-up liquid.",
+    "Hold them up side by side.",
+    "Same stain, same wash. Why did one let go?"
+   ],
+   "plan": [
+    [
+     "0–4",
+     "Brief",
+     "Read out Dodie’s message. Houses predict the order, palest to deepest."
+    ],
+    [
+     "4–8",
+     "Hook",
+     "The stain that will not budge."
+    ],
+    [
+     "8–12",
+     "Set up",
+     "Aprons, gloves and glasses on. Give each house one dye."
+    ],
+    [
+     "12–37",
+     "Dye",
+     "7 minutes to fold and tie, then 18 minutes to dye, rinse and score. Play the colour card game during the wait."
+    ],
+    [
+     "37–47",
+     "Share and explain",
+     "Fill in the class table and pin up the swatches as a wall chart. Go through the science slides and the quick vote."
+    ],
+    [
+     "47–52",
+     "Reply to Dodie",
+     "Write the advice and get the buttons."
+    ],
+    [
+     "52–60",
+     "Clean up and exit ticket",
+     "Teacher deals with hot pots. Cut the swatches in half: one half for the Look Book, one half for the sunlight test."
+    ]
+   ],
+   "equipment": [
+    [
+     "White cotton, such as an old sheet",
+     "1 single sheet",
+     "For swatches and keeper squares. Washed first"
+    ],
+    [
+     "White wool felt or undyed wool",
+     "30 cm square",
+     "4 cm × 8 cm per house"
+    ],
+    [
+     "White polyester lining",
+     "30 cm",
+     "4 cm × 8 cm per house"
+    ],
+    [
+     "Alum (potassium alum)",
+     "60 g",
+     "Craft shop, pharmacy, or an Asian grocer, where it is sold as phitkari"
+    ],
+    [
+     "Dry brown onion skins",
+     "2 large handfuls",
+     "Ask the canteen or a greengrocer"
+    ],
+    [
+     "Ground turmeric",
+     "3 tablespoons",
+     ""
+    ],
+    [
+     "Tea bags, black",
+     "10",
+     ""
+    ],
+    [
+     "Coffee, ground or instant",
+     "4 tablespoons",
+     ""
+    ],
+    [
+     "Red cabbage and cooked beetroot",
+     "½ cabbage, 4 beetroot",
+     "Chopped"
+    ],
+    [
+     "Large beakers or old saucepans, 1 litre",
+     "6",
+     "Not used for food again"
+    ],
+    [
+     "Hotplate or kettle",
+     "1 or 2",
+     "To heat the dyes"
+    ],
+    [
+     "Thermometers, tongs, stirring rods",
+     "6 of each",
+     ""
+    ],
+    [
+     "Rubber bands, string, clothes pegs",
+     "1 box",
+     "For tying the keeper squares"
+    ],
+    [
+     "Gloves, aprons, safety glasses",
+     "24 of each",
+     ""
+    ],
+    [
+     "Foil, card and tape",
+     "6 small pieces",
+     "For the sunlight test"
+    ]
+   ],
+   "before": [
+    "The day before, simmer each dye in 600 ml of water for 20 minutes. Strain and label it.",
+    "The day before, dissolve 20 g of alum in 1 litre of hot water. Soak the keeper squares and one set of cotton swatches overnight. Rinse and wring.",
+    "Cut the swatches, 4 cm × 8 cm: one plain cotton, one alum cotton, one wool and one polyester per house. Snip one corner off the alum cotton.",
+    "Cut 24 keeper squares, 20 cm wide, one each. Thread each set of four swatches on a loop of string.",
+    "Reheat the dyes to about 60 °C just before class."
+   ],
+   "safety": [
+    "Dye baths are at 60 °C and can scald. Use tongs and keep pots in the middle of the bench.",
+    "Only the teacher moves full pots or pours from the kettle.",
+    "Alum and turmeric can irritate eyes. Wear safety glasses, and gloves for dyeing.",
+    "Dyes stain skin, clothes and benches. Wear aprons and put down newspaper.",
+    "Dye pots must never be used for food again. No tasting."
+   ],
+   "explain": "A dye only works if its molecules get into the fibre and hold on. Wool has charged groups that attract many plant dyes. Cotton holds them more weakly, so it often needs help from a mordant such as alum, which links the dye to the fibre. Polyester is packed so tightly, and takes in so little water, that most plant dyes just rinse away. Turmeric is a rare plant dye that sticks to cotton with no mordant.",
+   "expect": "Wool usually takes the deepest colour and polyester stays nearly white. Alum often deepens or brightens the colour on cotton, but the change can be small. Turmeric colours plain cotton well. Beetroot looks spectacular in the pot and then mostly rinses out, which always gets a groan. Colours depend on the fabric, the plants and the water.",
+   "tips": [
+    "Dye 26 extra cotton squares in turmeric while the pot is hot. You need them for Lesson 4.",
+    "Tape one half of each swatch to card, cover half of that with foil, and leave it in a sunny window until Lesson 7."
+   ],
+   "extension": "Wash half a swatch in warm soapy water and see which dye holds on.",
+   "home": "Dye a scrap of white cotton with tea and make a resist pattern.",
+   "keywords": [
+    [
+     "Dye",
+     "A coloured substance that holds on to fibres."
+    ],
+    [
+     "Mordant",
+     "A chemical that helps dye hold on to fabric."
+    ],
+    [
+     "Alum",
+     "A safe metal salt that is often used as a mordant."
+    ],
+    [
+     "Resist",
+     "Something that keeps dye out to make a pattern."
+    ],
+    [
+     "Absorb",
+     "To take in."
+    ],
+    [
+     "Colourfast",
+     "Does not wash out or fade easily."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "colour-scale.pdf",
+     "title": "Colour scale",
+     "note": "One per house. Scores colour from 0 to 5. Print in colour",
+     "teacher": false
+    },
+    {
+     "file": "colour-cards.pdf",
+     "title": "Colour card game",
+     "note": "One set per house. Where did that colour come from?",
+     "teacher": false
+    },
+    {
+     "file": "dye-recipes.pdf",
+     "title": "Dye recipes",
+     "note": "How to make the six dyes and the alum bath",
+     "teacher": true
+    },
+    {
+     "file": "practice-sheet.pdf",
+     "title": "Practice sheet",
+     "note": "Key word match and extra questions. Good for homework",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters and a word bank",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 house poster",
+     "note": "Print on A3. One per house, optional",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "folder": "L04",
+   "title": "Secret Ink",
+   "topic": "Chemistry",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "Can a fabric change colour on command?",
+   "blurb": "A yellow coat came out of the wash covered in red spots. Houses find the guilty chemical, then use it to print colour-changing designs on turmeric cloth.",
+   "learn": [
+    "Students will use turmeric cloth to sort liquids into acids, bases and neutral.",
+    "Students will explain that some dyes change colour when the pH changes.",
+    "Students will design and print a pattern using acid and base."
+   ],
+   "hook": [
+    "Now you see it",
+    "Hold up a plain yellow turmeric cloth. Show both sides.",
+    "Draw a big heart on it with a cotton bud dipped in washing soda solution. Say nothing about what is in the cup.",
+    "Wait for the reaction. Then dab vinegar over half of the heart.",
+    "One liquid paints it red. One rubs it out. What are they?"
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Brief",
+     "Read out Dodie’s message. Houses predict which liquid turns the cloth red."
+    ],
+    [
+     "5–10",
+     "Hook",
+     "The message in the cloth."
+    ],
+    [
+     "10–15",
+     "Set up",
+     "Glasses, gloves and newspaper. Give out the liquids and a test scrap."
+    ],
+    [
+     "15–42",
+     "Test and print",
+     "10 minutes to find the culprit, then 17 minutes to design and print."
+    ],
+    [
+     "42–50",
+     "Share and explain",
+     "Fill in the class table. Go through the science slides and the quick vote."
+    ],
+    [
+     "50–55",
+     "Gallery and reply",
+     "Walk around, vote for the best print, and write to Dodie."
+    ],
+    [
+     "55–60",
+     "Clean up and exit ticket",
+     "Liquids go down the sink with lots of water. Wash hands."
+    ]
+   ],
+   "equipment": [
+    [
+     "Turmeric-dyed cotton squares, 15 cm",
+     "26",
+     "One each, plus spares. Dye them in Lesson 3"
+    ],
+    [
+     "White vinegar",
+     "200 ml",
+     ""
+    ],
+    [
+     "Lemon juice",
+     "100 ml",
+     ""
+    ],
+    [
+     "Bicarbonate of soda",
+     "3 tablespoons",
+     "Stirred into 300 ml of water"
+    ],
+    [
+     "Washing soda (sodium carbonate)",
+     "3 level teaspoons",
+     "Laundry aisle. Stirred into 300 ml of water"
+    ],
+    [
+     "Bar of soap, grated",
+     "1 teaspoon",
+     "Stirred into 100 ml of warm water"
+    ],
+    [
+     "Small cups or spotting tiles",
+     "36, or 6 tiles",
+     "Six liquids per house"
+    ],
+    [
+     "Cotton buds and small sponges",
+     "100, and 12",
+     "Keep one per liquid"
+    ],
+    [
+     "Masking tape, doilies, bubble wrap, leaves",
+     "1 of each",
+     "For stencils and stamps"
+    ],
+    [
+     "Universal indicator paper",
+     "1 book",
+     "Optional"
+    ],
+    [
+     "Safety glasses",
+     "24",
+     ""
+    ],
+    [
+     "Gloves",
+     "24 pairs",
+     ""
+    ],
+    [
+     "Newspaper",
+     "1 pile",
+     "To cover the benches"
+    ]
+   ],
+   "before": [
+    "Dye the squares: stir 2 tablespoons of turmeric into 2 litres of hot water, soak for 30 minutes, rinse and dry. Do this at least a day before.",
+    "Mix the washing soda, bicarbonate and soap solutions. Label each jug.",
+    "Pour a little of each liquid into the cups for each house.",
+    "Keep one dyed square for the hook. Try the trick once before class."
+   ],
+   "safety": [
+    "Washing soda solution irritates eyes and skin. Wear safety glasses and gloves. Rinse with plenty of water if it splashes.",
+    "Only the teacher handles the washing soda powder.",
+    "Turmeric stains clothes and benches. Cover both.",
+    "Use only the liquids provided. Never use bleach or strong cleaners, and never mix cleaning products."
+   ],
+   "explain": "The yellow dye in turmeric is called curcumin, and it is an indicator. In acids and neutral liquids it is yellow. In bases such as soap, bicarbonate of soda or washing soda, its molecule changes and it looks orange to red-brown. The stronger the base, the redder it gets. Adding an acid such as vinegar changes the molecule back, so the yellow returns.",
+   "expect": "Water, vinegar and lemon juice leave the cloth yellow. Bicarbonate gives orange to rust. Soap gives orange-red. Washing soda gives the deepest red-brown. Vinegar brings back the yellow within seconds. Prints soften as they dry and will change again if they are washed.",
+   "tips": [
+    "Give the test scrap out first and the good square second. Students always want to dive in.",
+    "Keep the prints flat, dry and out of sunlight until Lesson 7."
+   ],
+   "extension": "Mix vinegar and bicarbonate drop by drop to find an in-between shade.",
+   "home": "Make turmeric paper and test safe liquids from the kitchen.",
+   "keywords": [
+    [
+     "Indicator",
+     "A substance that changes colour with pH."
+    ],
+    [
+     "pH",
+     "A scale that shows how acidic or basic a liquid is."
+    ],
+    [
+     "Acid",
+     "A substance with a pH below 7, such as vinegar."
+    ],
+    [
+     "Base",
+     "A substance with a pH above 7, such as soap."
+    ],
+    [
+     "Curcumin",
+     "The yellow dye in turmeric."
+    ],
+    [
+     "Reversible",
+     "Can be changed back again."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "design-sheet.pdf",
+     "title": "Design sheet",
+     "note": "One each. Plan the print before you dab",
+     "teacher": false
+    },
+    {
+     "file": "practice-sheet.pdf",
+     "title": "Practice sheet",
+     "note": "Key word match and extra questions. Good for homework",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters and a word bank",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 house poster",
+     "note": "Print on A3. One per house, optional",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "folder": "L05",
+   "title": "Raincoat Rescue",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "Can a coat keep rain out and let sweat escape?",
+   "blurb": "Cotton lets the rain in and a bin bag makes you sweat. Houses wax their own waterproof cloth, pour rain on it, then find out if it can breathe.",
+   "learn": [
+    "Students will make cotton water-repellent with wax.",
+    "Students will measure how much water and water vapour get through four materials.",
+    "Students will explain the trade-off between waterproof and breathable."
+   ],
+   "hook": [
+    "The leak that never comes",
+    "Fill a jar with water. Stretch a wet cotton hanky tightly over the top with a rubber band.",
+    "Hold it over a basin. Put your hand on top and turn it upside down.",
+    "Take your hand away. The water stays in.",
+    "Cotton is full of holes. So why is nobody wet?"
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Brief",
+     "Read out Dodie’s message. Houses predict how much gets through the waxed cotton."
+    ],
+    [
+     "5–10",
+     "Hook",
+     "The leak that never comes."
+    ],
+    [
+     "10–14",
+     "Set up",
+     "Split each house into pairs. Show how to fix the cloth over a cup."
+    ],
+    [
+     "14–40",
+     "Make and test",
+     "10 minutes to wax, then 16 minutes for both tests. One pair runs the rain and the other runs the sweat."
+    ],
+    [
+     "40–49",
+     "Share and explain",
+     "Fill in the class table. Go through the science slides and the quick vote."
+    ],
+    [
+     "49–55",
+     "Reply to Dodie",
+     "Write the raincoat advice and get the buttons."
+    ],
+    [
+     "55–60",
+     "Clean up and exit ticket",
+     "Unplug the hairdryers, dry the benches and hand in the exit ticket."
+    ]
+   ],
+   "equipment": [
+    [
+     "White cotton squares, 15 cm",
+     "24",
+     "4 per house: 1 plain, 1 to wax for each test, 1 spare"
+    ],
+    [
+     "White candles or a beeswax block",
+     "6",
+     "Not lit. Only rubbed on"
+    ],
+    [
+     "Old umbrella or rain jacket fabric",
+     "12 squares, 15 cm",
+     "2 per house. Charity shop or lost property"
+    ],
+    [
+     "Plastic bags or bin bags",
+     "12 squares, 15 cm",
+     "2 per house"
+    ],
+    [
+     "Hairdryers",
+     "2 or 3",
+     "Safety-checked. Or 1 iron, used by the teacher"
+    ],
+    [
+     "Baking paper",
+     "1 roll",
+     "To protect the bench, or for ironing"
+    ],
+    [
+     "Clear plastic cups or 250 ml beakers",
+     "72",
+     "12 per house. Rinse and reuse"
+    ],
+    [
+     "Rubber bands",
+     "50",
+     ""
+    ],
+    [
+     "Measuring cylinders, 50 ml or 100 ml",
+     "6",
+     ""
+    ],
+    [
+     "Kettle and thermometer",
+     "1 of each",
+     "Teacher mixes water to about 50 °C"
+    ],
+    [
+     "Timers",
+     "6",
+     ""
+    ],
+    [
+     "Jar, cotton hanky, basin",
+     "1 of each",
+     "For the hook"
+    ]
+   ],
+   "before": [
+    "Cut all the squares. Test the hook once over a sink.",
+    "Set up a hairdryer station well away from the sinks.",
+    "For each house, set out 12 cups: 4 for rain, 4 for warm water, 4 for lids.",
+    "Wax one sample square yourself to show what enough wax looks like."
+   ],
+   "safety": [
+    "Keep hairdryers and leads away from water and sinks. Dry hands first. One adult watches the station.",
+    "Candles are never lit. Hot wax burns, so let the cloth cool before touching it.",
+    "Only the teacher mixes and pours the warm water. Keep it at about 50 °C.",
+    "Wipe up spills straight away."
+   ],
+   "explain": "Water molecules pull on each other, which gives water a kind of skin called surface tension. Cotton attracts water, so drops spread and soak through. Wax repels water and fills some of the gaps, so drops bead up and roll off. Sweat leaves the body as water vapour, which can pass through gaps that are too small for drops. Plastic has no gaps at all, so it blocks both.",
+   "expect": "Plain cotton lets a lot of water through and gives plenty of mist. Waxed cotton lets much less through, but thin patches leak. Umbrella fabric keeps nearly all the rain out and gives little mist, unless it is a breathable jacket. The plastic bag lets nothing through and gives no mist. Most leaks come from patchy wax or loose rubber bands.",
+   "tips": [
+    "The hook works best with a tightly stretched, soaking wet hanky and a full jar. Practise it.",
+    "If you have one hairdryer, let houses start the rain test on the other materials while they queue."
+   ],
+   "extension": "Scrunch the waxed cotton ten times and test it again.",
+   "home": "Test how well your own jackets shed water, with a spoon and a towel.",
+   "keywords": [
+    [
+     "Surface tension",
+     "The pull that makes water act as if it has a skin."
+    ],
+    [
+     "Water-repellent",
+     "Makes water bead up and roll off."
+    ],
+    [
+     "Waterproof",
+     "Does not let liquid water through."
+    ],
+    [
+     "Breathable",
+     "Lets water vapour through."
+    ],
+    [
+     "Water vapour",
+     "Water as an invisible gas."
+    ],
+    [
+     "Condense",
+     "To turn from a gas into a liquid."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "test-cards.pdf",
+     "title": "Test cards",
+     "note": "One of each per house. Step-by-step rain and sweat tests with pictures",
+     "teacher": false
+    },
+    {
+     "file": "practice-sheet.pdf",
+     "title": "Practice sheet",
+     "note": "Key word match and extra questions. Good for homework",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters and a word bank",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 house poster",
+     "note": "Print on A3. One per house, optional",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "folder": "L06",
+   "title": "The €29 T-Shirt",
+   "topic": "Environment",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "Who really pays for cheap fashion?",
+   "blurb": "Houses follow a T-shirt from cotton field to clothes bank, guess who gets the money and put green claims on trial. The numbers start arguments.",
+   "learn": [
+    "Students will put the life of a T-shirt in order and spot its biggest impacts.",
+    "Students will calculate cost per wear and water per wear.",
+    "Students will judge whether a green claim can be trusted."
+   ],
+   "hook": [
+    "The fleece soup",
+    "Put a strip of old fleece in a clear jar of warm water with a drop of washing-up liquid. Close the lid and shake for 1 minute.",
+    "Pour the water through a white coffee filter. Pour plain water through a second filter.",
+    "Pass both around with a hand lens.",
+    "Nobody put those hairs there on purpose. Where do they go after a real wash?"
+   ],
+   "plan": [
+    [
+     "0–4",
+     "Brief",
+     "Read out Dodie’s message. Houses write down their guess for the workers’ share."
+    ],
+    [
+     "4–10",
+     "Hook",
+     "The fleece soup."
+    ],
+    [
+     "10–27",
+     "Journey and money",
+     "10 minutes to order the journey cards, then 7 minutes to split the €29 and check."
+    ],
+    [
+     "27–35",
+     "Do the maths",
+     "Cost per wear and water per wear."
+    ],
+    [
+     "35–44",
+     "Greenwash court",
+     "Six claims. Students walk to SOLID or SPIN and defend it."
+    ],
+    [
+     "44–50",
+     "Explain",
+     "Go through the science slides and the quick vote."
+    ],
+    [
+     "50–56",
+     "Reply to Dodie",
+     "Write one honest claim for her label. Give out the buttons."
+    ],
+    [
+     "56–60",
+     "Exit ticket",
+     "Hand in the exit ticket. Remind everyone to bring clean waste next time."
+    ]
+   ],
+   "equipment": [
+    [
+     "Old polyester fleece",
+     "1 strip, 5 cm × 20 cm",
+     "Dark or bright colours show best"
+    ],
+    [
+     "Clear jar with a tight lid",
+     "1",
+     ""
+    ],
+    [
+     "White coffee filters and a funnel",
+     "2 filters",
+     "Or white kitchen paper in a sieve"
+    ],
+    [
+     "Hand lenses",
+     "2 to 6",
+     ""
+    ],
+    [
+     "Journey cards",
+     "6 sets",
+     "Print and cut"
+    ],
+    [
+     "Price cards",
+     "6 sets",
+     "Print and cut"
+    ],
+    [
+     "Claim cards",
+     "1 set",
+     "Read out by the teacher or a student"
+    ],
+    [
+     "Counters or paper clips",
+     "180",
+     "Optional. 29 per house, one for each euro"
+    ],
+    [
+     "Calculators",
+     "6 to 12",
+     "Not phones"
+    ]
+   ],
+   "before": [
+    "Print and cut the journey, price and claim cards.",
+    "Shuffle each set of journey cards.",
+    "Try the fleece hook once. A darker fleece shows up better on the filter.",
+    "Mark one end of the room SOLID and the other end SPIN."
+   ],
+   "safety": [
+    "Close the jar tightly and shake it over a basin. Wipe up drips.",
+    "Never comment on what anyone is wearing or where they shop. Keep the focus on brands and systems.",
+    "Some students rely on cheap or second-hand clothes. Say clearly that buying cheap is not a crime."
+   ],
+   "explain": "Every garment has a life cycle: growing or making the fibre, spinning, dyeing, sewing, transport, wearing, washing and the end of its life. Each stage uses water, energy or chemicals. Synthetic clothes also shed tiny plastic fibres when they are washed. The cheapest and easiest way to cut the impact is to wear things for longer, because the cost of making them is shared over more wears.",
+   "expect": "Most houses guess that workers get €3 to €6. The real figure is about 20 cent, and the room usually goes quiet. In the fleece hook, a few to dozens of coloured hairs show up on the filter. In court, the recycled polyester claim splits the room. That is what you want, because it is only half the story.",
+   "tips": [
+    "Pause before you reveal the workers’ share. Let every house say its guess out loud first.",
+    "Ask houses to finish their waste collection this week. The next lesson needs it."
+   ],
+   "extension": "Plan a year of T-shirts for €40 using cost per wear.",
+   "home": "Work out the cost per wear of your best and worst buys.",
+   "keywords": [
+    [
+     "Life cycle",
+     "All the stages in a product’s life, from start to end."
+    ],
+    [
+     "Microfibre",
+     "A tiny fibre shed by clothes in the wash."
+    ],
+    [
+     "Cost per wear",
+     "The price divided by the number of times you wear it."
+    ],
+    [
+     "Greenwashing",
+     "Making something sound greener than it is."
+    ],
+    [
+     "Supply chain",
+     "All the people and places that make and move a product."
+    ],
+    [
+     "Fast fashion",
+     "Cheap clothes made quickly and thrown out quickly."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "journey-cards.pdf",
+     "title": "Journey cards",
+     "note": "Ten cards, one set per house",
+     "teacher": false
+    },
+    {
+     "file": "price-cards.pdf",
+     "title": "Price cards",
+     "note": "Seven cards, one set per house",
+     "teacher": false
+    },
+    {
+     "file": "claim-cards.pdf",
+     "title": "Greenwash court claims",
+     "note": "Six claims with the verdicts. For the teacher",
+     "teacher": true
+    },
+    {
+     "file": "practice-sheet.pdf",
+     "title": "Practice sheet",
+     "note": "Key word match and extra questions. Good for homework",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters and a word bank",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 house poster",
+     "note": "Print on A3. One per house, optional",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "folder": "L07",
+   "title": "Trash to Runway",
+   "topic": "Technology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": false,
+   "big": "Can you build an outfit from rubbish that survives a runway?",
+   "blurb": "Newspaper, bin bags and old sheets become high fashion. Houses test how to join waste materials, then design and build an outfit for the Trashion Show.",
+   "learn": [
+    "Students will test which join is strongest for a waste material.",
+    "Students will design an outfit using evidence from earlier lessons.",
+    "Students will work as a team to build something that can be worn safely."
+   ],
+   "hook": [
+    "The 10-second waistcoat",
+    "Before class, make a newspaper waistcoat held together with one small piece of tape on each shoulder.",
+    "Put it on and walk like a model. Then sit down, stretch up and reach for something.",
+    "Let it rip.",
+    "It looked amazing for ten seconds. What went wrong, and where?"
+   ],
+   "plan": [
+    [
+     "0–4",
+     "Brief",
+     "Read out Dodie’s message and the five Trashion rules."
+    ],
+    [
+     "4–8",
+     "Hook",
+     "The 10-second waistcoat."
+    ],
+    [
+     "8–18",
+     "Join lab",
+     "Each house tests four joins with newspaper strips."
+    ],
+    [
+     "18–22",
+     "Share and explain",
+     "Name the strongest join. Go through the science slides. Show the sunlight test."
+    ],
+    [
+     "22–29",
+     "Design",
+     "One big idea, one sketch, a job for everyone."
+    ],
+    [
+     "29–53",
+     "Build",
+     "Call the time at 12, 6 and 2 minutes. Every house does the walk, sit and stretch test."
+    ],
+    [
+     "53–60",
+     "Tidy up and exit ticket",
+     "Label and store the outfits. Write a one-line update to Dodie. Hand in the exit ticket."
+    ]
+   ],
+   "equipment": [
+    [
+     "Clean waste: newspaper, bin bags, bubble wrap, wrappers, card, old sheets",
+     "6 large bags",
+     "Collected by students since Lesson 1. Rinse any food packaging"
+    ],
+    [
+     "Dyed squares and turmeric prints",
+     "24 of each",
+     "From Lessons 3 and 4"
+    ],
+    [
+     "Masking tape and clear tape",
+     "6 rolls of each",
+     ""
+    ],
+    [
+     "Staplers",
+     "6",
+     ""
+    ],
+    [
+     "Scissors",
+     "12",
+     ""
+    ],
+    [
+     "Hole punches, string and wool",
+     "3, and 2 balls",
+     ""
+    ],
+    [
+     "Large needles, thread and safety pins",
+     "12, and 1 box",
+     ""
+    ],
+    [
+     "500 ml bottles of water, full",
+     "24",
+     "4 per house. 500 g each"
+    ],
+    [
+     "Carrier bags",
+     "6",
+     "To hang the bottles from the strip"
+    ],
+    [
+     "Bulldog clips",
+     "12",
+     "For the join test"
+    ],
+    [
+     "Tape measures",
+     "6",
+     ""
+    ]
+   ],
+   "before": [
+    "Sort the waste into boxes: paper, plastic, fabric and sparkly.",
+    "Cut newspaper strips, 5 cm × 20 cm, 8 for each house.",
+    "Make the waistcoat for the hook.",
+    "Take the sunlight test down from the window and bring it to class."
+   ],
+   "safety": [
+    "Never put plastic bags over a head or face. Nothing tight goes around a neck.",
+    "Outfits go on over normal clothes. Staples and pins must point away from skin, and must be covered with tape.",
+    "Nobody has to model or be measured by someone else. A coat hanger or a chair makes a fine mannequin.",
+    "Hang the test bag low, over a folded coat, and keep feet clear.",
+    "Use only clean, dry waste. No glass, tins with sharp edges, or medical waste."
+   ],
+   "explain": "When you pull on a join, the force spreads through the material and finds the weakest spot. A staple or a stitch pulls on small holes, so the paper tears there. Tape spreads the force over a larger area. Real seams use the same idea, with many small stitches sharing the load. Moving places such as shoulders and knees need the strongest joins and some spare material.",
+   "expect": "Wide tape usually wins with newspaper. Staples and stitches tear out at the holes. Weaving varies a lot with how neatly it is done. Many strips fail in the paper and not at the join, which means the join was stronger than the material. Outfits look chaotic for 15 minutes and then come together quickly.",
+   "tips": [
+    "Play music while they build and lower the volume when you need attention.",
+    "Take no photos unless your school’s photo consent rules allow it."
+   ],
+   "extension": "Combine two joins and test whether they hold more.",
+   "home": "Design a trashion accessory and test the join.",
+   "keywords": [
+    [
+     "Seam",
+     "A line where two pieces of material are joined."
+    ],
+    [
+     "Force",
+     "A push or a pull."
+    ],
+    [
+     "Load",
+     "The weight or force that something has to hold."
+    ],
+    [
+     "Weak point",
+     "The place where something breaks first."
+    ],
+    [
+     "Prototype",
+     "A first version, made to be tested."
+    ],
+    [
+     "Upcycle",
+     "To turn waste into something more valuable."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "design-sheet.pdf",
+     "title": "Outfit design sheet",
+     "note": "One per house. Print on A3 if you can",
+     "teacher": false
+    },
+    {
+     "file": "trashion-rules.pdf",
+     "title": "Trashion rules",
+     "note": "A3 poster. The five rules of the show",
+     "teacher": false
+    },
+    {
+     "file": "practice-sheet.pdf",
+     "title": "Practice sheet",
+     "note": "Key word match and extra questions. Good for homework",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters and a word bank",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 house poster",
+     "note": "Print on A3. One per house, optional",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "folder": "L08",
+   "title": "The Trashion Show",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": true,
+   "big": "Can you wear your science and defend it?",
+   "blurb": "Music on, lights down. Each fashion house sends its rubbish outfit down the runway, explains the science behind it and faces a question from the judges.",
+   "learn": [
+    "Students will explain the science behind a design to an audience.",
+    "Students will answer a question using evidence from your own tests.",
+    "Students will give fair, useful feedback to other teams."
+   ],
+   "hook": [
+    "The worst commentary ever",
+    "Put on music. Walk down the runway in a coat and read this out: ‘This wool comes from the cotton plant. It is waterproof because it is full of holes.’",
+    "Carry on: ‘It is dyed with alum, which is a lovely colour. It is 100% eco because it has a leaf on it.’",
+    "Students shout ‘Fashion crime!’ at each mistake.",
+    "How many fashion crimes did you count?"
+   ],
+   "plan": [
+    [
+     "0–3",
+     "Brief",
+     "Read out Dodie’s message. Set the running order by drawing names."
+    ],
+    [
+     "3–7",
+     "Hook",
+     "The worst commentary ever."
+    ],
+    [
+     "7–19",
+     "Backstage",
+     "Repairs, cue cards and one rehearsal."
+    ],
+    [
+     "19–46",
+     "On the runway",
+     "Six houses, about 4 minutes each with changeover: walk, talk, one question."
+    ],
+    [
+     "46–53",
+     "Awards",
+     "Add up the scores. Every house gets an award. Hand out certificates."
+    ],
+    [
+     "53–60",
+     "Clean up and exit ticket",
+     "Sort the outfits for reuse and recycling. Finish the Look Book reflection."
+    ]
+   ],
+   "equipment": [
+    [
+     "Outfits from Lesson 7",
+     "6",
+     ""
+    ],
+    [
+     "Cue cards",
+     "6",
+     "One per house. Print"
+    ],
+    [
+     "Score sheets",
+     "8 to 12",
+     "One per house, plus guest judges"
+    ],
+    [
+     "Repair kits: tape, stapler, pins, string",
+     "3",
+     "Backstage"
+    ],
+    [
+     "Laptop and speakers",
+     "1",
+     "For music and the slides"
+    ],
+    [
+     "Lamp or torch",
+     "1 or 2",
+     "Optional spotlight"
+    ],
+    [
+     "Certificates",
+     "24",
+     "Print and sign before class"
+    ],
+    [
+     "Award cards",
+     "6",
+     "Print. One for each house"
+    ]
+   ],
+   "before": [
+    "Move the desks to make a runway about 2 m wide with a clear path.",
+    "Test the music. Choose about 60 seconds for each house.",
+    "Invite one or two guest judges, such as another teacher or the caretaker.",
+    "Print the cue cards, score sheets, award cards and certificates."
+   ],
+   "safety": [
+    "Check each outfit before it walks: nothing over a face, nothing tight around a neck, no pins against skin.",
+    "Keep the runway clear and dry. Tape down any leads. No flashing lights.",
+    "Nobody has to walk. A house can show its look on a hanger, or narrate from a seat.",
+    "Cheer the design, never comment on anyone’s body.",
+    "No photos or video unless your school’s consent rules allow it."
+   ],
+   "explain": "A good outfit is a set of material choices. Fibres decide how a fabric feels, soaks and burns. Structure decides how it stretches and wears. Dyes and coatings change its colour and how it handles water. The choices also have a cost for people and the planet. Designers weigh up all of these, test their ideas and change them.",
+   "expect": "The first house is always nervous, so clap loudly. Most houses explain colour well and forget their join evidence, so ask about it. The spoof commentary has five crimes: wool comes from sheep and not a plant; holes do not make cloth waterproof; alum is not a colour; a leaf is not proof; and ‘100% eco’ is vague.",
+   "tips": [
+    "Give every house an award. There are six award cards for six houses.",
+    "Display the outfits in the hall with a card explaining the science."
+   ],
+   "extension": "Write the question you fear most from the judges, and answer it.",
+   "home": "Write a one-page show review as a fashion journalist with a science brain.",
+   "keywords": [
+    [
+     "Evidence",
+     "Results that support what you say."
+    ],
+    [
+     "Property",
+     "How a material behaves, such as stretchy or waterproof."
+    ],
+    [
+     "Trade-off",
+     "Giving up one good thing to get another."
+    ],
+    [
+     "Criteria",
+     "The things you are judged on."
+    ],
+    [
+     "Feedback",
+     "Useful comments that help someone improve."
+    ],
+    [
+     "Curate",
+     "To choose and arrange things for a show."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "cue-cards.pdf",
+     "title": "Cue cards",
+     "note": "One per house. A script frame for the runway talk",
+     "teacher": false
+    },
+    {
+     "file": "score-sheet.pdf",
+     "title": "Score sheet",
+     "note": "One per house and one per guest judge",
+     "teacher": false
+    },
+    {
+     "file": "award-cards.pdf",
+     "title": "Award cards",
+     "note": "Six awards, so every house wins one",
+     "teacher": false
+    },
+    {
+     "file": "practice-sheet.pdf",
+     "title": "Practice sheet",
+     "note": "Key word match and extra questions. Good for homework",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters and a word bank",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 house poster",
+     "note": "Print on A3. One per house, optional",
+     "teacher": false
+    }
+   ]
+  }
+ ]
+}

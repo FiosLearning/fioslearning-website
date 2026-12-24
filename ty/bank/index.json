@@ -3343,6 +3343,465 @@
    ]
   },
   {
+   "id": "fashion-lab",
+   "title": "Fashion Lab",
+   "kind": "module",
+   "icon": "👗",
+   "blurb": "Dodie Hemline’s fashion label is coming apart at the seams. Rival fashion houses expose fake silk, dye cloth with kitchen waste, print with secret ink and finish with a Trashion Show made of rubbish.",
+   "shared": [
+    {
+     "file": "teacher-guide.pdf",
+     "title": "Teacher guide",
+     "note": "How to run the module, with 6, 7 and 8 week plans",
+     "teacher": true
+    },
+    {
+     "file": "equipment-lists.pdf",
+     "title": "Shopping and equipment lists",
+     "note": "One shopping list for the module, then a list for each lesson",
+     "teacher": true
+    },
+    {
+     "file": "safety-notes.pdf",
+     "title": "Safety notes",
+     "note": "Hazards, controls and student needs for each lesson",
+     "teacher": true
+    },
+    {
+     "file": "printing-checklist.pdf",
+     "title": "Printing checklist",
+     "note": "What to print and how many",
+     "teacher": true
+    },
+    {
+     "file": "note-home.pdf",
+     "title": "Clothes and waste note",
+     "note": "Send home before Lesson 1",
+     "teacher": true
+    },
+    {
+     "file": "look-book.pdf",
+     "title": "Look Book",
+     "note": "Student booklet and portfolio: one page per lesson with real swatches, plus a reflection",
+     "teacher": false
+    },
+    {
+     "file": "role-cards.pdf",
+     "title": "Role cards",
+     "note": "Four jobs, one set per house",
+     "teacher": false
+    },
+    {
+     "file": "button-board.pdf",
+     "title": "Button Board",
+     "note": "A3 class scoreboard",
+     "teacher": false
+    },
+    {
+     "file": "dodie-messages.pdf",
+     "title": "Messages from Dodie",
+     "note": "Eight messages to pin up",
+     "teacher": false
+    },
+    {
+     "file": "career-cards.pdf",
+     "title": "Career cards",
+     "note": "Eight jobs linked to the lessons",
+     "teacher": false
+    },
+    {
+     "file": "key-word-cards.pdf",
+     "title": "Key word cards",
+     "note": "48 words and meanings to match",
+     "teacher": false
+    },
+    {
+     "file": "module-quiz.pdf",
+     "title": "The big fashion quiz",
+     "note": "16 questions, two per lesson",
+     "teacher": false
+    },
+    {
+     "file": "module-quiz-answers.pdf",
+     "title": "Quiz answers",
+     "note": "For the teacher",
+     "teacher": true
+    },
+    {
+     "file": "certificate.pdf",
+     "title": "Certificate",
+     "note": "Certified Fabric Detective",
+     "teacher": false
+    }
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "folder": "L01",
+     "title": "Liar, Liar",
+     "topic": "Chemistry",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 25,
+     "laptops": false,
+     "big": "Can you prove what a fabric is made of?",
+     "blurb": "A market stall is selling silk, wool and linen at suspiciously low prices. Student fashion houses test five swatches, name the liars, and then a flame reveals the truth.",
+     "extras": [
+      {
+       "file": "stall-cards.pdf",
+       "title": "Stall cards",
+       "note": "One card per house, with spaces to staple the five swatches",
+       "teacher": false
+      },
+      {
+       "file": "fabric-key.pdf",
+       "title": "Fabric key",
+       "note": "One per house. How to read each clue",
+       "teacher": false
+      },
+      {
+       "file": "flame-result-cards.pdf",
+       "title": "Flame result cards",
+       "note": "For the teacher, if you cannot use a flame",
+       "teacher": true
+      },
+      {
+       "file": "practice-sheet.pdf",
+       "title": "Practice sheet",
+       "note": "Key word match and extra questions. Good for homework",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters and a word bank",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 house poster",
+       "note": "Print on A3. One per house, optional",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "folder": "L02",
+     "title": "Torture Test",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 20,
+     "laptops": false,
+     "big": "Which fabric can take the punishment?",
+     "blurb": "Dodie’s customers keep bringing back ripped knees and saggy leggings. Houses sand, stretch and score four fabrics, then match the right one to a fussy client.",
+     "extras": [
+      {
+       "file": "client-cards.pdf",
+       "title": "Client cards",
+       "note": "Six clients. One per house",
+       "teacher": false
+      },
+      {
+       "file": "damage-scale.pdf",
+       "title": "Damage scale",
+       "note": "One per house. Scores the rub test from 0 to 5",
+       "teacher": false
+      },
+      {
+       "file": "practice-sheet.pdf",
+       "title": "Practice sheet",
+       "note": "Key word match and extra questions. Good for homework",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters and a word bank",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 house poster",
+       "note": "Print on A3. One per house, optional",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "folder": "L03",
+     "title": "Dye Another Day",
+     "topic": "Chemistry",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 40,
+     "laptops": false,
+     "big": "Can your kitchen bin make fashion?",
+     "blurb": "Onion skins, tea and turmeric go into the dye pot. Houses dip four fabrics in one kitchen dye and find out why some cloth drinks up colour and some refuses.",
+     "extras": [
+      {
+       "file": "colour-scale.pdf",
+       "title": "Colour scale",
+       "note": "One per house. Scores colour from 0 to 5. Print in colour",
+       "teacher": false
+      },
+      {
+       "file": "colour-cards.pdf",
+       "title": "Colour card game",
+       "note": "One set per house. Where did that colour come from?",
+       "teacher": false
+      },
+      {
+       "file": "dye-recipes.pdf",
+       "title": "Dye recipes",
+       "note": "How to make the six dyes and the alum bath",
+       "teacher": true
+      },
+      {
+       "file": "practice-sheet.pdf",
+       "title": "Practice sheet",
+       "note": "Key word match and extra questions. Good for homework",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters and a word bank",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 house poster",
+       "note": "Print on A3. One per house, optional",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "folder": "L04",
+     "title": "Secret Ink",
+     "topic": "Chemistry",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 20,
+     "laptops": false,
+     "big": "Can a fabric change colour on command?",
+     "blurb": "A yellow coat came out of the wash covered in red spots. Houses find the guilty chemical, then use it to print colour-changing designs on turmeric cloth.",
+     "extras": [
+      {
+       "file": "design-sheet.pdf",
+       "title": "Design sheet",
+       "note": "One each. Plan the print before you dab",
+       "teacher": false
+      },
+      {
+       "file": "practice-sheet.pdf",
+       "title": "Practice sheet",
+       "note": "Key word match and extra questions. Good for homework",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters and a word bank",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 house poster",
+       "note": "Print on A3. One per house, optional",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "folder": "L05",
+     "title": "Raincoat Rescue",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 20,
+     "laptops": false,
+     "big": "Can a coat keep rain out and let sweat escape?",
+     "blurb": "Cotton lets the rain in and a bin bag makes you sweat. Houses wax their own waterproof cloth, pour rain on it, then find out if it can breathe.",
+     "extras": [
+      {
+       "file": "test-cards.pdf",
+       "title": "Test cards",
+       "note": "One of each per house. Step-by-step rain and sweat tests with pictures",
+       "teacher": false
+      },
+      {
+       "file": "practice-sheet.pdf",
+       "title": "Practice sheet",
+       "note": "Key word match and extra questions. Good for homework",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters and a word bank",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 house poster",
+       "note": "Print on A3. One per house, optional",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "folder": "L06",
+     "title": "The €29 T-Shirt",
+     "topic": "Environment",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 15,
+     "laptops": false,
+     "big": "Who really pays for cheap fashion?",
+     "blurb": "Houses follow a T-shirt from cotton field to clothes bank, guess who gets the money and put green claims on trial. The numbers start arguments.",
+     "extras": [
+      {
+       "file": "journey-cards.pdf",
+       "title": "Journey cards",
+       "note": "Ten cards, one set per house",
+       "teacher": false
+      },
+      {
+       "file": "price-cards.pdf",
+       "title": "Price cards",
+       "note": "Seven cards, one set per house",
+       "teacher": false
+      },
+      {
+       "file": "claim-cards.pdf",
+       "title": "Greenwash court claims",
+       "note": "Six claims with the verdicts. For the teacher",
+       "teacher": true
+      },
+      {
+       "file": "practice-sheet.pdf",
+       "title": "Practice sheet",
+       "note": "Key word match and extra questions. Good for homework",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters and a word bank",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 house poster",
+       "note": "Print on A3. One per house, optional",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "folder": "L07",
+     "title": "Trash to Runway",
+     "topic": "Technology",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 20,
+     "laptops": false,
+     "big": "Can you build an outfit from rubbish that survives a runway?",
+     "blurb": "Newspaper, bin bags and old sheets become high fashion. Houses test how to join waste materials, then design and build an outfit for the Trashion Show.",
+     "extras": [
+      {
+       "file": "design-sheet.pdf",
+       "title": "Outfit design sheet",
+       "note": "One per house. Print on A3 if you can",
+       "teacher": false
+      },
+      {
+       "file": "trashion-rules.pdf",
+       "title": "Trashion rules",
+       "note": "A3 poster. The five rules of the show",
+       "teacher": false
+      },
+      {
+       "file": "practice-sheet.pdf",
+       "title": "Practice sheet",
+       "note": "Key word match and extra questions. Good for homework",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters and a word bank",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 house poster",
+       "note": "Print on A3. One per house, optional",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "folder": "L08",
+     "title": "The Trashion Show",
+     "topic": "Science skills",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 20,
+     "laptops": true,
+     "big": "Can you wear your science and defend it?",
+     "blurb": "Music on, lights down. Each fashion house sends its rubbish outfit down the runway, explains the science behind it and faces a question from the judges.",
+     "extras": [
+      {
+       "file": "cue-cards.pdf",
+       "title": "Cue cards",
+       "note": "One per house. A script frame for the runway talk",
+       "teacher": false
+      },
+      {
+       "file": "score-sheet.pdf",
+       "title": "Score sheet",
+       "note": "One per house and one per guest judge",
+       "teacher": false
+      },
+      {
+       "file": "award-cards.pdf",
+       "title": "Award cards",
+       "note": "Six awards, so every house wins one",
+       "teacher": false
+      },
+      {
+       "file": "practice-sheet.pdf",
+       "title": "Practice sheet",
+       "note": "Key word match and extra questions. Good for homework",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters and a word bank",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 house poster",
+       "note": "Print on A3. One per house, optional",
+       "teacher": false
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "ai-and-science",
    "title": "AI and Science",
    "kind": "unit",
