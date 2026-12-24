@@ -6,7 +6,7 @@
 
 - `index.html`: landing page with the teacher or student choice, search across every subject and key words of the day
   - Its "Just added" row under the search box is typed by hand in `index.html`: update or remove it when those links are no longer new
-  - The welcome intro (the logo draws itself, then flies into the header) is the `WELCOME INTRO` block near the top of `index.html`. It plays once per visit in each browser tab, any click, key or scroll skips it, and it never plays for visitors who prefer reduced motion. To see it again, open the homepage in a new tab. To remove it, delete that `<style>` and `<script>`
+  - The welcome intro (the logo draws itself, then flies into the header) is the `WELCOME INTRO` block near the top of `index.html`. It plays once per visit in each browser tab and again on refresh, any click, key or scroll skips it, and it never plays for visitors who prefer reduced motion. To see it again, refresh the homepage. To remove it, delete that `<style>` and `<script>`
 - `ag/`: Agricultural Science site (32 chapters)
 - `physics/`: Physics site (31 chapters)
 - `chemistry/`: Chemistry site (26 chapters). `#aac` is the Additional Assessment Component section. When a new SEC brief comes out, update `AACD`, `AACDT`, the `AAC…` lists and the "brief" tab in `chemistry/index.html`, and the PDFs `chemistry/f/351` to `353`, `370` and `371`
