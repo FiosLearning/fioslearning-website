@@ -216,6 +216,11 @@ function loadTY(){
             add(Object.assign({t:f[0],tonly:f[0]==="ppt"||f[0]==="plan",title:f[1]+": "+l.title,url:p+f[2],fmt:/pptx$/.test(f[2])?"PowerPoint (.pptx)":"PDF"},b))});
         });
       });
+    }).catch(function(){})).concat(J("../ty/packs/index.json").then(function(D){
+      D.packs.forEach(function(p,i){
+        var no=901+i;CHS.ty.push([no,p.title]); /* numbered well after the bank sets */
+        p.files.forEach(function(f){add({s:"ty",t:f.teacher?"plan":"act",tonly:!!f.teacher,title:f.title,url:"../ty/packs/"+p.id+"/"+f.file,fmt:/pptx$/.test(f.file)?"PowerPoint (.pptx)":/xlsx$/.test(f.file)?"Excel (.xlsx)":"PDF",ch:no,ctl:p.title,extra:f.note+" "+p.blurb,sec:"../ty/#packs-"+p.id})});
+      });
     }).catch(function(){})));
   });
 }
