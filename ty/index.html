@@ -233,7 +233,7 @@ footer a{color:var(--gold)}
 
 <script>
 (function(){
-var app=document.getElementById("app"),MODS=[],DATA={},MI=null,BK={sets:[]},FULL={};
+var app=document.getElementById("app"),MODS=[],DATA={},MI=null,BK={sets:[]},PK=[],FULL={};
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function mod(id){for(var i=0;i<MODS.length;i++)if(MODS[i].id===id)return MODS[i]}
 var mb=document.getElementById("menu-b"),ln=document.getElementById("links");
@@ -292,6 +292,7 @@ function optionsCard(){
    (MI?opt("#missions-home","🏠","Missed a class?","At-home version of every mission")+
    opt("#missions-pack","🏅","Passport and certificates","Stamps, class tracker and role cards")+
    opt("#missions-pack","🧰","Equipment lists","What to buy, borrow and box up"):"")+
+   PK.map(function(p){return opt("#packs-"+p.id,p.icon,esc(p.title.replace(/^TY Science /,"")),plural(p.files.length,"file")+" that suit any module")}).join("")+
    opt("#plan","🗓️","Plan your year","Ways to fill a week, a term or a year")+
    opt("../find/?s=ty","🔎","Search everything","Find any TY resource by key word")+
    '<button type="button" class="opt" id="opt-any"><span class="e" aria-hidden="true">🎲</span><span><b>Surprise me</b><span>Open a lesson or mission at random</span></span></button>'+
@@ -330,6 +331,19 @@ function bankPage(sub){
   B.forEach(function(b){b.onclick=function(){filt(b.getAttribute("data-f"))}});
   if(sub==="quick"&&O.length)filt("prep");
   var t=sub==="units"&&document.getElementById("bank-units");if(t)t.scrollIntoView();else window.scrollTo(0,0);
+}
+/* ---------- packs that work with every module, such as the portfolio (packs/index.json) ---------- */
+function packsPage(id){
+  document.title="Packs for the whole year · TY Science · FIOS Learning";
+  var IC={pdf:["📄"," (PDF)"],pptx:["📊"," (PowerPoint)"],xlsx:["📈"," (Excel)"]};
+  function link(p,f){var x=IC[f.file.split(".").pop()],a=fileLink("packs/"+p.id+"/"+f.file,x[0],f.title+x[1],f.note);
+    if(f.teacher)a=a.replace('class="file"','class="file fios-tonly"');
+    return /pdf$/.test(f.file)?a:a.replace('target="_blank" rel="noopener"','download')}
+  app.innerHTML='<div class="wrap"><p class="crumb"><a href="#">TY Science</a> › Packs for the whole year</p>'+PK.map(function(p){
+    var T=p.files.filter(function(f){return f.teacher}),A=p.files.filter(function(f){return !f.teacher}),L=function(F){return '<div class="mods">'+F.map(function(f){return link(p,f)}).join("")+'</div>'};
+    return '<section class="sec" id="packs-'+p.id+'" style="padding-top:8px"><h2>'+p.icon+' '+esc(p.title)+'</h2><p class="lead">'+esc(p.blurb)+'</p>'+
+      (A.length?'<h3 style="margin:14px 0 10px">'+(T.length?"To print for students":"Files")+'</h3>'+L(A):'')+(T.length?'<div class="fios-tonly"><h3 style="margin:24px 0 10px">For the teacher</h3>'+L(T)+'</div>':'')+'</section>'}).join("")+'</div>';
+  var t=id&&PK[0].id!==id&&document.getElementById("packs-"+id);if(t)t.scrollIntoView();else window.scrollTo(0,0);
 }
 function withSet(s,f){
   if(FULL[s.id])return f(FULL[s.id]);
@@ -494,17 +508,19 @@ function route(){
   if(BK.sets.length&&(h==="bank"||h==="bank-units"||h==="bank-quick"))return bankPage(h.slice(5));
   var mb2=/^m-bank-([a-z-]+?)(?:-(\d+))?$/.exec(h),bs=mb2&&bset(mb2[1]);
   if(bs)return mb2[2]&&bs.lessons[+mb2[2]-1]?bankLesson(bs,+mb2[2]):setPage(bs);
+  var pk=/^packs(?:-([a-z-]+))?$/.exec(h);if(PK.length&&pk)return packsPage(pk[1]);
   if(h==="plan")return planPage();
   if(h==="teachers"){if(!document.getElementById("modules"))home();document.getElementById("teachers").scrollIntoView();return}
   if(["modules","how","ty","options"].indexOf(h)>=0){if(!document.getElementById(h))home(h);else document.getElementById(h).scrollIntoView();return}
   home();
 }
 var bk=fetch("bank/index.json").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){BK=d}).catch(function(){});
+var pks=fetch("packs/index.json").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){PK=d.packs}).catch(function(){});
 var mi=fetch("missions/missions.json").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){MI=d}).catch(function(){});
 fetch("modules.json").then(function(r){return r.json()}).then(function(d){
   MODS=d.modules;var rd=MODS.filter(function(m){return m.status==="ready"});
   return Promise.all(rd.map(function(m){return fetch(m.folder+"/lessons.json").then(function(r){return r.json()}).then(function(x){DATA[m.id]=x})}));
-}).then(function(){return Promise.all([mi,bk])}).then(function(){
+}).then(function(){return Promise.all([mi,bk,pks])}).then(function(){
   route();window.addEventListener("hashchange",route);
 }).catch(function(){app.innerHTML='<p class="wrap" style="padding:40px 20px">Sorry, the TY Science modules could not load. Please refresh the page.</p>'});
 })();

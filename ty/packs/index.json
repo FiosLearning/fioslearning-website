@@ -1,0 +1,84 @@
+{
+ "packs": [
+  {
+   "id": "portfolio-pack",
+   "title": "TY Science Portfolio and Assessment Pack",
+   "icon": "🎓",
+   "blurb": "One portfolio booklet, rubrics and end-of-year certificates that work with every TY Science module, unit, one-off lesson and mission.",
+   "files": [
+    {
+     "file": "student-portfolio.pdf",
+     "title": "Student portfolio (full year)",
+     "note": "24-page booklet for any mix of modules, units, one-off lessons and missions",
+     "teacher": false
+    },
+    {
+     "file": "student-portfolio-block.pdf",
+     "title": "Student portfolio (block edition)",
+     "note": "8 pages, for groups that rotate every 6 to 10 weeks",
+     "teacher": false
+    },
+    {
+     "file": "extra-portfolio-pages.pdf",
+     "title": "Extra portfolio pages",
+     "note": "More module, unit and log pages",
+     "teacher": false
+    },
+    {
+     "file": "writing-help.pdf",
+     "title": "Writing help",
+     "note": "Sentence starters and useful words",
+     "teacher": false
+    },
+    {
+     "file": "self-and-peer-assessment.pdf",
+     "title": "Self and peer assessment",
+     "note": "For any final task",
+     "teacher": false
+    },
+    {
+     "file": "rubrics.pdf",
+     "title": "Rubrics",
+     "note": "Final task, portfolio, showcase talk and a quick check for one-off lessons",
+     "teacher": false
+    },
+    {
+     "file": "certificates.pdf",
+     "title": "End-of-year certificates",
+     "note": "Completion, Merit, Distinction and a block certificate",
+     "teacher": false
+    },
+    {
+     "file": "special-awards.pdf",
+     "title": "Special awards",
+     "note": "Eight fun awards, two to a page",
+     "teacher": false
+    },
+    {
+     "file": "assessment-guide.pdf",
+     "title": "Assessment guide",
+     "note": "When to use everything, marks, showcase plan and report comments",
+     "teacher": true
+    },
+    {
+     "file": "class-record.pdf",
+     "title": "Class record",
+     "note": "Marks and skills for 24 students, to print",
+     "teacher": true
+    },
+    {
+     "file": "mark-book.xlsx",
+     "title": "Mark book",
+     "note": "Excel file that works out totals and awards",
+     "teacher": true
+    },
+    {
+     "file": "certificates-editable.pptx",
+     "title": "Editable certificates",
+     "note": "PowerPoint version to type names into",
+     "teacher": true
+    }
+   ]
+  }
+ ]
+}
