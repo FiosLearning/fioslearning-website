@@ -1,0 +1,574 @@
+{
+ "id": "funfair-forces",
+ "title": "Forces of the Funfair",
+ "kind": "unit",
+ "icon": "🎢",
+ "blurb": "Dolan's Funfair is about to close, and only a great rollercoaster can save it. In three lessons, teams test drops, conquer loops and build a marble coaster worth queuing for.",
+ "big_idea": "All the energy on a rollercoaster comes from its first hill.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Unit teacher guide",
+   "note": "How to run the unit",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Shopping list and a tick-list for each lesson",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print and how many",
+   "teacher": true
+  },
+  {
+   "file": "portfolio.pdf",
+   "title": "Student portfolio",
+   "note": "One page for each lesson, and a reflection",
+   "teacher": false
+  },
+  {
+   "file": "role-cards.pdf",
+   "title": "Role cards",
+   "note": "Four jobs for every lesson",
+   "teacher": false
+  },
+  {
+   "file": "key-word-cards.pdf",
+   "title": "Key word cards",
+   "note": "For matching and guessing games",
+   "teacher": false
+  },
+  {
+   "file": "team-quiz.pdf",
+   "title": "Team quiz",
+   "note": "Ten quick questions on the whole unit",
+   "teacher": false
+  },
+  {
+   "file": "team-quiz-answers.pdf",
+   "title": "Team quiz answers",
+   "note": "Answers to the ten questions",
+   "teacher": true
+  },
+  {
+   "file": "certificate.pdf",
+   "title": "Certificate",
+   "note": "A4 landscape",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "title": "The Big Drop",
+   "topic": "Physics",
+   "folder": "L01",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "Why is the first hill on a rollercoaster always the tallest?",
+   "blurb": "Dolan's Funfair needs a new ride or it shuts for good. Teams race marbles down foam tracks to find out how high a second hill can be, then bet points on it.",
+   "learn": [
+    "Students will measure how high a marble climbs after a drop.",
+    "Students will work out what percentage of the height it keeps.",
+    "Students will explain where the missing energy goes."
+   ],
+   "hook": [
+    "Will it hit me?",
+    "Hang a 1 litre bottle of water on strong string from a ceiling hook, a door frame or a beam.",
+    "Stand with your head against a wall. Pull the bottle to your chin and let go. Do not push it, and do not lean forward.",
+    "Take a vote: \"Will it hit me?\" It swings back and stops just short of your chin.",
+    "Say: \"Every rollercoaster in the world obeys this rule. Today you will find out what the rule is.\""
+   ],
+   "plan": [
+    [
+     "0–3",
+     "Predict",
+     "Show the big question. Students finish the sentence on their worksheet."
+    ],
+    [
+     "3–8",
+     "Hook: will it hit me?",
+     "Do the swinging bottle. Take a vote first. Let go, do not push, and stand still."
+    ],
+    [
+     "8–14",
+     "Set up",
+     "Read Bridie's letter. Give out roles and kit. Teams tape one track into a valley: both ends up, the middle flat on the table or floor."
+    ],
+    [
+     "14–30",
+     "Drop and climb",
+     "Three drops from each start height: 20, 40 and 60 cm. Teams work out the average and the percentage kept, then add it to the board."
+    ],
+    [
+     "30–44",
+     "Hill bets",
+     "Teams use their percentage to bet on the highest second hill that the marble will clear from 60 cm. They build it and test it. Best cleared hill wins."
+    ],
+    [
+     "44–54",
+     "Share and explain",
+     "Share questions, science slide, key words and the gap-fill."
+    ],
+    [
+     "54–60",
+     "Exit ticket and portfolio",
+     "Exit ticket, Lesson 1 portfolio page, marbles counted back in."
+    ]
+   ],
+   "equipment": [
+    [
+     "Foam pipe lagging for 22 mm pipe, cut in half lengthways",
+     "6 half-tracks, each 2 m",
+     "1 per team. From a hardware shop. Tape two 1 m lengths together if needed"
+    ],
+    [
+     "Marbles, about 16 mm",
+     "12",
+     "1 per team and spares"
+    ],
+    [
+     "Metre sticks",
+     "6",
+     ""
+    ],
+    [
+     "Masking tape",
+     "3 rolls",
+     "Share between teams"
+    ],
+    [
+     "Paper cups",
+     "6",
+     "To catch the marble"
+    ],
+    [
+     "Calculators",
+     "6",
+     ""
+    ],
+    [
+     "Bottle of water, 1 litre, and 2 m of strong string",
+     "1",
+     "Teacher's swinging bottle"
+    ]
+   ],
+   "before": [
+    "Cut the foam pipe in half lengthways with scissors. It is already slit down one side. Each pipe makes two tracks.",
+    "Hang the bottle and try the swing on your own first. Check the hook and the knot.",
+    "Tape up one valley track as a model."
+   ],
+   "safety": [
+    "The swinging bottle is for the teacher only. Check the hook, string and knot, keep students 2 m away, let go without pushing, and keep your head against a wall.",
+    "Marbles on the floor are a slip hazard. Work inside a tray or a ring of bags, use cups, and count marbles out and in.",
+    "Students hold tracks from the floor, not standing on furniture.",
+    "Check for allergies before you use latex or scented tapes."
+   ],
+   "explain": "High up, the marble has potential energy. As it rolls down, that turns into kinetic energy, and it speeds up. Going up the other side, it turns back again. Friction and air resistance change some of the energy into heat and sound, so the marble never gets back to its start height. This is why the first hill has to be the tallest.",
+   "expect": "We estimate that a marble on foam track will keep about 60% to 85% of its height over a 2 m valley. The percentage should be similar from each height, but it can be lower if the track wobbles or sags. From 60 cm, a second hill of 30 to 45 cm is a sensible bet. The hill needs to be a little lower than the return height, because the marble must still be moving at the top.",
+   "tips": [
+    "A floppy track wastes energy. Teams who tape the track firmly get better results. Let them find that out.",
+    "Watching the high point is tricky. Do a practice drop, then bring a finger to the spot on the second drop.",
+    "No long tables? Work on the floor, with the track ends taped to chairs."
+   ],
+   "extension": "Swap your marble for a heavier or lighter ball. Does the percentage change? Predict first.",
+   "home": "Make a paper-tube marble run, measure the start and return heights, and work out the percentage kept.",
+   "keywords": [
+    [
+     "Potential energy",
+     "Energy stored in something because it is high up."
+    ],
+    [
+     "Kinetic energy",
+     "The energy of something that is moving."
+    ],
+    [
+     "Friction",
+     "A force that slows things down when surfaces rub."
+    ],
+    [
+     "Conservation of energy",
+     "Energy is never made or destroyed. It only changes form."
+    ],
+    [
+     "Efficiency",
+     "How much of the energy you put in is still useful, as a percentage."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "graph-paper.pdf",
+     "title": "Results graph",
+     "note": "Start height against return height",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, sentence starters and worked steps",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Gives away the key idea, so put it up afterwards",
+     "teacher": true
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Loop the Loop",
+   "topic": "Physics",
+   "folder": "L02",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 15,
+   "laptops": false,
+   "big": "How high must you start to make it round a loop?",
+   "blurb": "Upside down with no seatbelt. Teams hunt for the lowest start that still gets a marble round the loop, build a class graph, then use it to beat a mystery loop first time.",
+   "learn": [
+    "Students will find the lowest start height that gets a marble round a loop.",
+    "Students will use a class graph to predict a new result.",
+    "Students will explain why the marble does not fall off at the top."
+   ],
+   "hook": [
+    "Upside-down water",
+    "Go outside, or clear a wide space. Half fill a small bucket or a strong cup on a string.",
+    "Swing it back and forth, then in a full circle. Keep the speed up.",
+    "Ask: \"What was holding the water in?\" Take ideas, but do not answer.",
+    "Say: \"What if I go too slowly?\" Let them tell you. Then say: \"Today you find out exactly how slow is too slow.\""
+   ],
+   "plan": [
+    [
+     "0–3",
+     "Predict",
+     "Show the big question. Students finish the sentence on their worksheet."
+    ],
+    [
+     "3–8",
+     "Hook: upside-down water",
+     "Swing the water in a full circle. Ask what is holding it in, but do not answer yet."
+    ],
+    [
+     "8–14",
+     "Set up",
+     "Read Bridie's second letter. Give each pair of teams a loop size. Teams make a loop and tape it down."
+    ],
+    [
+     "14–34",
+     "Hunt for the lowest start",
+     "Teams lower the start 5 cm at a time until the marble fails, then go up in small steps to find the lowest start that works three times in a row."
+    ],
+    [
+     "34–38",
+     "Class graph",
+     "Put the results on the board. Everyone plots three points, draws a line, and reads off a prediction for a 30 cm loop."
+    ],
+    [
+     "38–48",
+     "Mystery loop",
+     "Teams build a 30 cm loop. One practice, then one official run in front of the class. The lowest start that works wins."
+    ],
+    [
+     "48–55",
+     "Share and explain",
+     "Share questions, science slide, key words and the gap-fill."
+    ],
+    [
+     "55–60",
+     "Exit ticket and portfolio",
+     "Exit ticket, Lesson 2 portfolio page, marbles counted back in."
+    ]
+   ],
+   "equipment": [
+    [
+     "Foam pipe lagging for 22 mm pipe, cut in half lengthways",
+     "12 half-tracks, each 2 m",
+     "2 per team, taped end to end"
+    ],
+    [
+     "Marbles, about 16 mm",
+     "12",
+     "1 per team and spares"
+    ],
+    [
+     "Clamp stands",
+     "6",
+     "To hold the start. The back of a chair also works"
+    ],
+    [
+     "Metre sticks",
+     "6",
+     ""
+    ],
+    [
+     "Masking tape",
+     "6 rolls",
+     ""
+    ],
+    [
+     "Paper cups",
+     "6",
+     "To catch the marble"
+    ],
+    [
+     "Small bucket or strong plastic cup on 60 cm of string",
+     "1",
+     "Teacher's water trick"
+    ]
+   ],
+   "before": [
+    "Tape pairs of half-tracks end to end. Tape on the outside only, so the join is smooth inside.",
+    "Practise the water swing outdoors.",
+    "Build one 20 cm loop and find its lowest start, so you know what to expect from your foam."
+   ],
+   "safety": [
+    "Do the water swing outdoors or in a wide clear space, with the class at least 3 m back. Check the knots and the handle. Mop up spills.",
+    "Marbles on the floor are a slip hazard. Use cups, and count marbles out and in.",
+    "Keep clamp stands in from the table edge.",
+    "Keep faces away from the loop when a marble is released."
+   ],
+   "explain": "A moving marble wants to go in a straight line. In a loop, something has to keep pushing it inwards. At the top, gravity and the track do this together. If the marble is fast enough, it follows the loop. If it is too slow, gravity bends its path more sharply than the loop does, so it falls off. A higher start gives more speed, and a bigger loop needs a higher start.",
+   "expect": "With no friction, a rolling marble would need to start at about 1.35 times the loop height. Foam track loses energy, so we estimate 1.7 to 2.5 times: about 25 to 38 cm for a 15 cm loop, 34 to 50 cm for 20 cm, and 43 to 63 cm for 25 cm. The three averages should lie close to a straight line. For the 30 cm loop, expect about 50 to 75 cm.",
+   "tips": [
+    "Most failures come from a wobbly loop, not from the start height. The Loop Keeper has the most important job.",
+    "Set the loop slightly on a slant, like a corkscrew, so that the way out misses the way in.",
+    "For a real wow, let the winning team try a 40 cm loop."
+   ],
+   "extension": "Make two loops in a row. Which one should be smaller, and why?",
+   "home": "Swing a small soft toy in a bag, or use the class results, and explain why the marble stays on the loop.",
+   "keywords": [
+    [
+     "Centripetal force",
+     "The inward push that keeps something moving in a circle."
+    ],
+    [
+     "Inertia",
+     "Moving things keep going in a straight line unless a force acts on them."
+    ],
+    [
+     "Gravity",
+     "The pull of the Earth on everything on it or near it."
+    ],
+    [
+     "Line of best fit",
+     "A line drawn through the middle of the points on a graph."
+    ],
+    [
+     "G-force",
+     "How heavy you feel, compared with standing still."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "loop-rings.pdf",
+     "title": "Loop size guides",
+     "note": "Hold behind the track to check that a loop is the right size",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, sentence starters and worked steps",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Gives away the key idea, so put it up afterwards",
+     "teacher": true
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Coaster Wars",
+   "topic": "Physics",
+   "folder": "L03",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "Can you build a rollercoaster that is thrilling and never fails?",
+   "blurb": "Six teams, one funfair contract. Teams plan a marble rollercoaster, build it from foam and furniture, survive a surprise twist, then face the ride inspectors.",
+   "learn": [
+    "Students will use test results to design a rollercoaster.",
+    "Students will test, find the fault and fix it.",
+    "Students will measure average speed and present the ride."
+   ],
+   "hook": [
+    "The worst ride in the world",
+    "Before class, tape up a terrible coaster: a second hill taller than the start, a floppy loop, and no cup at the end.",
+    "Say: \"Bridie's brother built this. Would you ride it?\" Teams have one minute to spot three faults.",
+    "Run the marble and watch it fail.",
+    "Say: \"You have two lessons of test results. He had none. Beat him.\""
+   ],
+   "plan": [
+    [
+     "0–3",
+     "Predict",
+     "Students finish the sentence on their worksheet."
+    ],
+    [
+     "3–7",
+     "Hook: the worst ride",
+     "Teams spot three faults in the terrible coaster, then you run the marble and watch it fail."
+    ],
+    [
+     "7–10",
+     "Set up",
+     "Go through the brief, the scoring, roles and safety."
+    ],
+    [
+     "10–17",
+     "Blueprint",
+     "Teams draw their ride and mark the heights, using results from Lessons 1 and 2. Sign each one."
+    ],
+    [
+     "17–42",
+     "Build and test",
+     "Teams build one part at a time. After 12 minutes, each team draws a twist card. Call the time."
+    ],
+    [
+     "42–52",
+     "Inspection",
+     "Teams swap and inspect each other: three timed runs, scores and a 20-second pitch."
+    ],
+    [
+     "52–56",
+     "Share and explain",
+     "Two quick share questions and the science slide. Announce the winner."
+    ],
+    [
+     "56–60",
+     "Exit ticket and pack down",
+     "Exit ticket and pack down. Finish the portfolio page for homework if time is short."
+    ]
+   ],
+   "equipment": [
+    [
+     "Foam pipe lagging for 22 mm pipe, cut in half lengthways",
+     "24 half-tracks, each 2 m",
+     "4 per team. Reuse the 12 from Lesson 2 and cut 12 more"
+    ],
+    [
+     "Marbles, about 16 mm",
+     "12",
+     "2 per team"
+    ],
+    [
+     "Masking tape",
+     "6 rolls",
+     "1 per team"
+    ],
+    [
+     "Paper cups",
+     "12",
+     ""
+    ],
+    [
+     "Metre sticks",
+     "6",
+     ""
+    ],
+    [
+     "Scissors",
+     "6",
+     ""
+    ],
+    [
+     "Stopwatches",
+     "6",
+     ""
+    ],
+    [
+     "Card, string and markers",
+     "A few",
+     "For signs, tunnels and supports"
+    ]
+   ],
+   "before": [
+    "Build the terrible coaster near the front of the room.",
+    "Print and cut up the twist cards.",
+    "Push the tables back to give each team a corner or a wall."
+   ],
+   "safety": [
+    "No standing on chairs or tables. Tall starts can be taped to a wall, a door frame or a clamp stand.",
+    "Keep walkways clear, and keep marbles in cups between tests.",
+    "Check that heavy items are not used as supports above head or foot height.",
+    "Check that tape will not damage painted walls."
+   ],
+   "explain": "A rollercoaster gets all its energy at the start, from its height. Each hill, loop and bump takes some of it away through friction. So good designers put the big features early, make each hill lower than the last, and support the track firmly. Then they test, change one thing, and test again.",
+   "expect": "Most teams manage a drop, one or two hills and a safe stop. About half usually try a loop. Ride times are short: expect 2 to 5 seconds for 4 to 8 m of track, so average speeds of about 1.5 to 2.5 m/s. A simple ride that works every time should score about 50 to 60 points.",
+   "tips": [
+    "Teams that test after every part finish. Teams that build it all first usually do not.",
+    "Join tracks so that the marble steps down at each join, never up.",
+    "Have a prize for the best failure as well as the best ride.",
+    "Got a double class? Let teams rebuild after inspection."
+   ],
+   "extension": "Work out the average speed of your ride. Then compare it with the Cú Chulainn Coaster at Emerald Park, which reaches about 90 km/h, or 25 m/s.",
+   "home": "Design a rollercoaster on paper, with heights that would really work, and give it a name.",
+   "keywords": [
+    [
+     "Prototype",
+     "A first model that you build to test an idea."
+    ],
+    [
+     "Average speed",
+     "Total distance divided by total time."
+    ],
+    [
+     "Reliable",
+     "Works the same way every time."
+    ],
+    [
+     "Variable",
+     "Something you can change in a test."
+    ],
+    [
+     "Trade-off",
+     "Giving up a little of one thing to get more of another."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "blueprint.pdf",
+     "title": "Blueprint sheet",
+     "note": "Planning grid and checklist",
+     "teacher": false
+    },
+    {
+     "file": "inspection-report.pdf",
+     "title": "Inspection report",
+     "note": "Score sheet for the ride test",
+     "teacher": false
+    },
+    {
+     "file": "twist-cards.pdf",
+     "title": "Twist cards",
+     "note": "Surprise challenge for half-way through the build",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, sentence starters and worked steps",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Gives away the key idea, so put it up afterwards",
+     "teacher": true
+    }
+   ]
+  }
+ ]
+}

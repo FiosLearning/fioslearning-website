@@ -1,0 +1,693 @@
+{
+ "id": "science-careers",
+ "title": "Careers in Science",
+ "kind": "unit",
+ "icon": "🩺",
+ "blurb": "Students try three science jobs for real: vet, game designer and biomedical engineer. Then they find the job, and the route, that could suit them.",
+ "big_idea": "The best way to find out if a job suits you is to try it.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Unit teacher guide",
+   "note": "How to run the unit",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Everything for all four lessons",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print and how many",
+   "teacher": true
+  },
+  {
+   "file": "portfolio.pdf",
+   "title": "Student portfolio",
+   "note": "One page for each lesson, and a reflection",
+   "teacher": false
+  },
+  {
+   "file": "certificate.pdf",
+   "title": "Certificate",
+   "note": "A4 landscape",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Vet on Call",
+   "topic": "Biology",
+   "folder": "L01",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "Eight sick animals, one clinic. Could you do the job?",
+   "blurb": "The waiting room is full and everyone thinks their animal comes first. Teams read vital signs, make a diagnosis, work out the dose and break the news to a worried owner.",
+   "learn": [
+    "Compare vital signs with a normal range.",
+    "Use evidence to make a diagnosis.",
+    "Calculate a dose from an animal's mass."
+   ],
+   "hook": [
+    "The waiting room",
+    "A dog that ate a whole box of dark chocolates.",
+    "A cat that keeps visiting a dry litter tray.",
+    "A horse rolling on the ground. A cow that cannot stand.",
+    "You have one table. Who goes first? Vote now."
+   ],
+   "plan": [
+    [
+     "0–3",
+     "Predict",
+     "Students name the hardest part of the job."
+    ],
+    [
+     "3–7",
+     "Hook: the waiting room",
+     "Read out the four patients. Quick vote: who goes first? Write the votes on the board."
+    ],
+    [
+     "7–11",
+     "Set up",
+     "Give out roles, cards and handbooks. Do Biscuit's heart rate together."
+    ],
+    [
+     "11–24",
+     "Triage",
+     "Teams check all eight patients and give each one a colour. Compare with the first vote."
+    ],
+    [
+     "24–36",
+     "Diagnose and dose",
+     "Teams match the clues, then calculate the dose. Fast teams do all eight. Others do four."
+    ],
+    [
+     "36–46",
+     "Meet the owners",
+     "Each team gets an owner card. The Receptionist and the Vet explain the problem in plain, kind words."
+    ],
+    [
+     "46–60",
+     "The real job, exit ticket and portfolio",
+     "Science slide, the job file, job score, exit ticket and Lesson 1 portfolio page."
+    ]
+   ],
+   "equipment": [
+    [
+     "Patient cards",
+     "6 sets of 8",
+     "From patient-cards.pdf"
+    ],
+    [
+     "Clinic handbook",
+     "6",
+     "From clinic-handbook.pdf"
+    ],
+    [
+     "Owner cards",
+     "1 set of 8",
+     "From owner-cards.pdf"
+    ],
+    [
+     "Calculators",
+     "6",
+     ""
+    ],
+    [
+     "Red, amber and green pens or stickers",
+     "6 sets",
+     "Optional"
+    ]
+   ],
+   "before": [
+    "Print and cut six sets of patient cards and one set of owner cards.",
+    "Print one clinic handbook per team, double-sided.",
+    "Think about whether any student has just lost a pet."
+   ],
+   "safety": [
+    "Every patient, owner and medicine here is invented, and the doses must never be used on a real animal.",
+    "A student may have a sick pet, or may have lost one. Every patient here can recover. Let anyone who is upset take a quieter role.",
+    "In the owner scenes, actors may be worried or grumpy, but never abusive."
+   ],
+   "explain": "Vets compare vital signs with the normal range for that species, put the clues together to make a diagnosis, and work out a dose from the animal's mass. The most urgent patient goes first, not the loudest.",
+   "expect": "Five patients are red: Biscuit, Smokey, Daisy, Captain and Rex. Bean is amber. Pixie and Luna are green. Teams can argue about the order of the reds. Smokey, Captain and Daisy can all become fatal within hours. Rex must also be kept away from other dogs. The usual slip is dividing the wrong way round when finding the volume.",
+   "tips": [
+    "Play the most annoying owner yourself for one round.",
+    "Students are often surprised that vets need maths and people skills as much as biology.",
+    "Is there a vet or vet nurse in the parent body? Ask for a 10-minute visit."
+   ],
+   "extension": "Write a patient card for a rabbit. Its normal heart rate is 180 to 350 beats a minute. Hide one misleading clue.",
+   "home": "Triage four patients, work out two doses and score the job.",
+   "keywords": [
+    [
+     "Vital signs",
+     "Heart rate, breathing rate and temperature."
+    ],
+    [
+     "Species",
+     "A type of animal, such as dog or horse."
+    ],
+    [
+     "Triage",
+     "Deciding who needs help first."
+    ],
+    [
+     "Diagnosis",
+     "Working out what is wrong."
+    ],
+    [
+     "Dose",
+     "How much medicine to give."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "patient-cards.pdf",
+     "title": "Patient cards",
+     "note": "Eight animals with vital signs",
+     "teacher": false
+    },
+    {
+     "file": "clinic-handbook.pdf",
+     "title": "Clinic handbook",
+     "note": "Normal ranges, diseases and medicines",
+     "teacher": false
+    },
+    {
+     "file": "owner-cards.pdf",
+     "title": "Owner cards",
+     "note": "For the role play",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, sentence starters and worked steps",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Gives away the key idea, so put it up afterwards",
+     "teacher": true
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Fix the Broken Game",
+   "topic": "Technology",
+   "folder": "L02",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "What makes a game fair, and what makes it fun?",
+   "blurb": "A games studio has a disaster: in Dragon Dash, the dragon nearly always wins. Teams play-test it, find the problem in the data, change the rules and test again.",
+   "learn": [
+    "Collect data by play-testing a game.",
+    "Use averages to explain an unfair result.",
+    "Redesign a rule and test it again."
+   ],
+   "hook": [
+    "The angry reviews",
+    "★☆☆☆☆  \"Dragon Dash is broken.\"",
+    "★☆☆☆☆  \"I picked the Wizard. I lost 14 times in a row.\"",
+    "★★★★★  \"Best game ever!!!\" (He plays the Dragon.)",
+    "The boss wants it fixed today. You are hired."
+   ],
+   "plan": [
+    [
+     "0–3",
+     "Predict",
+     "Students say what makes a game stop being fun."
+    ],
+    [
+     "3–6",
+     "Hook: the angry reviews",
+     "Read the reviews in different voices."
+    ],
+    [
+     "6–10",
+     "Set up",
+     "Explain the rules. Play one round together on the board."
+    ],
+    [
+     "10–22",
+     "Play-test version 1",
+     "Teams play 10 fast games. Swap heroes after 5. The Analyst records each winner. Add to the class table."
+    ],
+    [
+     "22–30",
+     "Find the fault",
+     "Teams work out the average move for each hero."
+    ],
+    [
+     "30–47",
+     "Fix it",
+     "Change one rule, predict, then play 10 games of version 2. Still unfair? Change again."
+    ],
+    [
+     "47–60",
+     "The real job, exit ticket and portfolio",
+     "Class results, science slide, the job file, job score, exit ticket and Lesson 2 portfolio page."
+    ]
+   ],
+   "equipment": [
+    [
+     "Game boards",
+     "6",
+     "From dragon-dash.pdf, A4 or A3"
+    ],
+    [
+     "Rules sheets",
+     "6",
+     "From dragon-dash.pdf"
+    ],
+    [
+     "Dice",
+     "18",
+     "3 per team. One die passed around also works"
+    ],
+    [
+     "Counters",
+     "18",
+     "Coins, buttons or bottle tops"
+    ],
+    [
+     "Calculators",
+     "6",
+     ""
+    ]
+   ],
+   "before": [
+    "Print the boards and the rules sheets.",
+    "Count out three dice and three counters per team.",
+    "Play three games yourself, so that you can explain it in one minute."
+   ],
+   "safety": [
+    "There is no gambling in this lesson. If loot boxes or betting come up, it is a good chance to say that the odds favour the seller.",
+    "Keep dice off the floor: someone will slip on one."
+   ],
+   "explain": "The Dragon moves 5.5 squares a turn on average, the Knight 3.5 and the Wizard about 2.3. Over a whole race that difference decides nearly every game. Designers change a rule, test it many times, and use the data.",
+   "expect": "In version 1 the Dragon wins about 95% of games, the Knight about 4% and the Wizard about 1%. Expect 9 or 10 Dragon wins out of 10. One fix that works: Wizard moves 2 on a roll of 1 to 4, and 6 on a 5 or 6. Dragon moves the roll plus 2 on 1 to 4, but falls asleep on a 5 or 6 and moves only 1. That gives about 38% Knight, 31% Wizard and 31% Dragon. We checked these figures by simulating 20,000 races on a computer.",
+   "tips": [
+    "With only 10 games, a fair game can still finish 6, 3, 1. Add all the teams' results together to show why sample size matters.",
+    "Games take about a minute. If they take longer, someone is moving one square at a time.",
+    "Ask for a fix that is fun as well as fair. If all three heroes have the same rule, it is fair but dull."
+   ],
+   "extension": "Design a fourth hero with a strange power. Its average move must be close to 3.5.",
+   "home": "Analyse a dice game on paper, then fix it.",
+   "keywords": [
+    [
+     "Probability",
+     "How likely something is."
+    ],
+    [
+     "Average (mean)",
+     "The total divided by how many there are."
+    ],
+    [
+     "Balance",
+     "When no choice is far better than the rest."
+    ],
+    [
+     "Play-test",
+     "Playing a game to find problems."
+    ],
+    [
+     "Iterate",
+     "Change, test and change again."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "dragon-dash.pdf",
+     "title": "Dragon Dash",
+     "note": "The board and the rules for version 1",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, sentence starters and worked steps",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Gives away the key idea, so put it up afterwards",
+     "teacher": true
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Build a Helping Hand",
+   "topic": "Technology",
+   "folder": "L03",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "Can you build a hand that really grips, for less than €10?",
+   "blurb": "Aoife is 12 and needs a hand that can hold a cup and wave at a match. Teams build a working hand from card, straws and string, then put it through her tests.",
+   "learn": [
+    "Explain how tendons bend our fingers.",
+    "Build a working model to a budget.",
+    "Test a design against what a client needs."
+   ],
+   "hook": [
+    "Feel your own machine",
+    "Hold your forearm with your other hand. Now wiggle your fingers.",
+    "Feel that? The muscles are in your arm, not in your fingers.",
+    "They pull on long cords called tendons.",
+    "Now read the letter from Aoife."
+   ],
+   "plan": [
+    [
+     "0–3",
+     "Predict",
+     "Show the test objects. Students choose the hardest one."
+    ],
+    [
+     "3–8",
+     "Hook: feel your own machine",
+     "Everyone feels their forearm. Then read Aoife's letter aloud."
+    ],
+    [
+     "8–12",
+     "Set up",
+     "Roles, budget and safety. Show one finger already working."
+    ],
+    [
+     "12–32",
+     "Build",
+     "€10 budget. Start with one finger that works, then add the rest."
+    ],
+    [
+     "32–38",
+     "First test and fix",
+     "Try the cup. Change one thing."
+    ],
+    [
+     "38–47",
+     "Aoife's tests",
+     "Teams test another team's hand and fill in the score."
+    ],
+    [
+     "47–60",
+     "The real job, exit ticket and portfolio",
+     "Science slide, the job file, job score, exit ticket, Lesson 3 portfolio page and tidy up."
+    ]
+   ],
+   "equipment": [
+    [
+     "Card, A4 (cereal box or 220 gsm)",
+     "12 sheets",
+     "2 per team"
+    ],
+    [
+     "Paper straws, wide",
+     "40",
+     "Cut into 2 cm pieces"
+    ],
+    [
+     "String or wool",
+     "20 m",
+     "Smooth string slides best"
+    ],
+    [
+     "Elastic bands",
+     "30",
+     "To open the fingers again"
+    ],
+    [
+     "Sticky tape",
+     "6 rolls",
+     ""
+    ],
+    [
+     "Scissors",
+     "12",
+     ""
+    ],
+    [
+     "Paper cups, empty",
+     "6",
+     "Test object"
+    ],
+    [
+     "Table tennis balls",
+     "6",
+     "Or balls of foil"
+    ],
+    [
+     "Pencils or markers",
+     "6",
+     "Test object"
+    ],
+    [
+     "Aoife's letter",
+     "6",
+     "From client-letter.pdf"
+    ]
+   ],
+   "before": [
+    "Build one finger as a sample. It takes five minutes and saves many questions.",
+    "Put the materials in a shop at the front, with the price list on the slide.",
+    "Print one client letter per team."
+   ],
+   "safety": [
+    "Scissors: cut away from the body, and count them out and in. Pre-cut the straws for a class that needs it.",
+    "Nobody ties string or elastic bands around their own fingers.",
+    "Someone in the class may have a limb difference, or a family member who has one. Aoife is a confident person with a problem to solve, not someone to pity. Use \"limb difference\" and \"prosthetic hand\".",
+    "Aoife is invented."
+   ],
+   "explain": "Muscles in the forearm pull on tendons, which bend the fingers at the joints. In the model, your pull is the muscle, the string is the tendon and the folds are the joints. Muscles only pull, so something else must open the hand again.",
+   "expect": "Most teams get fingers that curl within 15 minutes. The empty cup is the easiest. The pencil is hard without a thumb that faces the fingers. The three usual faults are straws taped across a joint, string taped down by accident, and floppy card.",
+   "tips": [
+    "Insist on one working finger before anyone builds five.",
+    "A strip of rubber band along the back of a finger makes it spring open.",
+    "If time is short, three fingers and a thumb are plenty."
+   ],
+   "extension": "Redesign the hand so that Aoife can hold the handlebar of a bike. What must change?",
+   "home": "Build one working finger from card, straws and string.",
+   "keywords": [
+    [
+     "Tendon",
+     "A cord that joins muscle to bone."
+    ],
+    [
+     "Joint",
+     "Where two bones meet and move."
+    ],
+    [
+     "Prosthetic",
+     "An artificial body part."
+    ],
+    [
+     "Client",
+     "The person you are designing for."
+    ],
+    [
+     "Prototype",
+     "A first version, made to be tested."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "client-letter.pdf",
+     "title": "Aoife's letter",
+     "note": "What she needs, and how to test it",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, sentence starters and worked steps",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Gives away the key idea, so put it up afterwards",
+     "teacher": true
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "What's My Job?",
+   "topic": "Science skills",
+   "folder": "L04",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": true,
+   "big": "Which job in science could suit you, and how would you get there?",
+   "blurb": "Every student has a mystery job stuck to their back and must work out what it is. Then they match jobs to their own strengths, research one, and pitch for it.",
+   "learn": [
+    "Name a range of jobs that use science.",
+    "Compare three routes into a career.",
+    "Match a job to my own strengths."
+   ],
+   "hook": [
+    "Two true, one lie",
+    "One: you can train as a lab analyst and be paid while you study.",
+    "Two: you need to be a genius to work in science.",
+    "Three: sound engineers use physics every day.",
+    "Which one is the lie?"
+   ],
+   "plan": [
+    [
+     "0–3",
+     "Predict",
+     "Students name an unexpected science job."
+    ],
+    [
+     "3–6",
+     "Hook: two true, one lie",
+     "Number two is the lie."
+    ],
+    [
+     "6–18",
+     "What's my job?",
+     "Put a card on each back. Students mingle and ask yes or no questions, two per person. Clues for anyone who is stuck."
+    ],
+    [
+     "18–23",
+     "The route line-up",
+     "Students move to three corners: apprenticeship, PLC or course, degree. Reveal and swap."
+    ],
+    [
+     "23–28",
+     "What suits me?",
+     "Students rate six strengths and look at matching jobs."
+    ],
+    [
+     "28–42",
+     "Research a job",
+     "In pairs, students find four facts about one job, on laptops or the fact sheet."
+    ],
+    [
+     "42–50",
+     "Hire me!",
+     "30-second pitches in groups of four. Each group picks its most convincing."
+    ],
+    [
+     "50–60",
+     "Exit ticket and portfolio",
+     "Routes slide, exit ticket, last portfolio page and certificates."
+    ]
+   ],
+   "equipment": [
+    [
+     "Job cards",
+     "1 set of 24",
+     "From job-cards.pdf"
+    ],
+    [
+     "Clue sheet",
+     "1",
+     "For the teacher, from job-clues.pdf"
+    ],
+    [
+     "Tape or clothes pegs",
+     "24 pieces",
+     "Pegs are kinder to jumpers"
+    ],
+    [
+     "Laptops",
+     "12",
+     "1 per pair. Or use job-fact-sheet.pdf"
+    ],
+    [
+     "Signs for the corners",
+     "3",
+     "Apprenticeship, PLC or course, Degree"
+    ]
+   ],
+   "before": [
+    "Print and cut the job cards. Keep them face down.",
+    "Put a sign in each of three corners.",
+    "Check that careersportal.ie opens on the school network. If not, print the fact sheet.",
+    "Tell the guidance counsellor. They may want to join in."
+   ],
+   "safety": [
+    "Ask before sticking a card on someone's back, or let students hold it on their own forehead without looking.",
+    "Leave room for students who are not planning college, and for those who feel under pressure about it. Praise every route equally.",
+    "Students use general search terms online and share no personal details."
+   ],
+   "explain": "There is a science job for almost every strength, and there is more than one way in: an apprenticeship, a PLC course or a college degree. The routes connect, so you can start on one and move to another.",
+   "expect": "Most students guess their job within 8 to 10 minutes. In the line-up, 3 cards belong in the apprenticeship corner, 5 in the PLC or course corner and 16 in the degree corner. Many jobs have more than one route, so accept a student who argues a good case.",
+   "tips": [
+    "Fewer than 24 students? Leave out the jobs that are least known in your area, or add local ones.",
+    "If a student wants a job outside science, great. Ask them to find the science in it.",
+    "Invite a past pupil who took a winding route."
+   ],
+   "extension": "Find the science in a job that is not on the cards, such as a barber, a chef or a DJ. Name three ideas they use.",
+   "home": "Match your strengths to three jobs, research one and write a short pitch.",
+   "keywords": [
+    [
+     "Apprenticeship",
+     "Paid training: you learn on the job and in college."
+    ],
+    [
+     "PLC",
+     "A Post Leaving Cert course."
+    ],
+    [
+     "CAO",
+     "The system for applying to college in Ireland."
+    ],
+    [
+     "Skill",
+     "Something you can do, and can get better at."
+    ],
+    [
+     "Job profile",
+     "A page of facts about one job."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "job-cards.pdf",
+     "title": "Job cards",
+     "note": "24 jobs that use science",
+     "teacher": false
+    },
+    {
+     "file": "job-fact-sheet.pdf",
+     "title": "Job fact sheet",
+     "note": "A no-laptop version of the research",
+     "teacher": false
+    },
+    {
+     "file": "job-clues.pdf",
+     "title": "Clues and routes",
+     "note": "Two clues for every job, and the line-up answers",
+     "teacher": true
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, sentence starters and worked steps",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Gives away the key idea, so put it up afterwards",
+     "teacher": true
+    }
+   ]
+  }
+ ]
+}

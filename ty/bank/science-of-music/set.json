@@ -1,0 +1,1628 @@
+{
+ "id": "science-of-music",
+ "title": "Science of Music: The Junk Gig",
+ "kind": "module",
+ "icon": "🎸",
+ "blurb": "Six student bands sign to a record label with no instruments, then build pipes, bottles, a bass and drums from junk. They crack the science of sound along the way and finish by playing a live class gig.",
+ "big_idea": "Every sound is a vibration, and you can change the note by changing what vibrates.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Teacher guide",
+   "note": "How to run the module, 6, 7 and 8 week plans, tuning table, assessment",
+   "teacher": true
+  },
+  {
+   "file": "band-book.pdf",
+   "title": "Band Book",
+   "note": "Student portfolio booklet for all eight lessons",
+   "teacher": false
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Shopping list and a tick-list for each lesson",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print and how many",
+   "teacher": true
+  },
+  {
+   "file": "safety-notes.pdf",
+   "title": "Safety notes",
+   "note": "Hazards and controls for each lesson",
+   "teacher": true
+  },
+  {
+   "file": "role-cards.pdf",
+   "title": "Role cards",
+   "note": "Four jobs for each band",
+   "teacher": false
+  },
+  {
+   "file": "fan-chart.pdf",
+   "title": "Fan Chart (A3)",
+   "note": "Wall chart for the running totals",
+   "teacher": false
+  },
+  {
+   "file": "module-poster.pdf",
+   "title": "Module poster (A3)",
+   "note": "Sets the scene in Lesson 1",
+   "teacher": false
+  },
+  {
+   "file": "backstage-passes.pdf",
+   "title": "Backstage passes",
+   "note": "One for each student at the gig",
+   "teacher": false
+  },
+  {
+   "file": "key-word-cards.pdf",
+   "title": "Key word cards",
+   "note": "Matching and guessing games",
+   "teacher": false
+  },
+  {
+   "file": "career-cards.pdf",
+   "title": "Career cards",
+   "note": "Eight jobs linked to the lessons",
+   "teacher": false
+  },
+  {
+   "file": "rubric.pdf",
+   "title": "Rubric",
+   "note": "For the Junk Gig",
+   "teacher": false
+  },
+  {
+   "file": "certificate.pdf",
+   "title": "Certificate",
+   "note": "Certified Junk Rock Star",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Good Vibrations",
+   "topic": "Physics",
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "What is a sound, and how does it get into your head?",
+   "blurb": "Bands form, sign to Bin Day Records and race around six noisy stations. They make water jump, hear a secret church bell and find the one thing every sound has in common.",
+   "hook": [
+    "The secret bell",
+    "Tie a metal spoon to the middle of 1 m of string. Swing it against a desk so the whole class hears a dull clink.",
+    "Ask one student to wrap an end of the string around each index finger, press those fingertips against the little flaps in front of their ears, lean forward and let the spoon hit the desk again.",
+    "Ask them: \"What did you hear?\" Most people say a church bell. Do not explain. Say: \"Everyone gets to hear it today.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The secret bell. One volunteer hears it. The rest want to know what they heard."
+    ],
+    [
+     "5–12",
+     "Form the bands",
+     "Read the message from Dee. Form six bands of four. Each band picks a name and jobs, and signs Track Card 1."
+    ],
+    [
+     "12–38",
+     "Six stations",
+     "Four minutes at each station, then a quick move. Call \"Switch!\" each time. Bands fill in one row per station."
+    ],
+    [
+     "38–46",
+     "Find the pattern",
+     "Ask: what was the same at every station? Something vibrated. Teach how the vibration travels (slides)."
+    ],
+    [
+     "46–54",
+     "First jam",
+     "Each band makes a four-beat loop with only hands, feet and desks. Join the bands in one at a time until all six are playing."
+    ],
+    [
+     "54–60",
+     "Report",
+     "Update the Fan Chart. Exit ticket. Pack away."
+    ]
+   ],
+   "equipment": [
+    [
+     "Tuning forks",
+     "4",
+     "Any note. Two for Station A, two spare"
+    ],
+    [
+     "Rubber bungs or erasers",
+     "2",
+     "To strike the forks on"
+    ],
+    [
+     "Bowls or 250 ml beakers of water",
+     "2",
+     "Station A"
+    ],
+    [
+     "Metal spoons",
+     "4",
+     "Station B. Metal coat hangers also work"
+    ],
+    [
+     "String",
+     "10 m",
+     "Stations B and F"
+    ],
+    [
+     "Bowls",
+     "2",
+     "Station C"
+    ],
+    [
+     "Cling film and an elastic band or tape",
+     "1 roll, 2 bands",
+     "Station C"
+    ],
+    [
+     "Dry rice",
+     "1 small handful",
+     "Station C"
+    ],
+    [
+     "30 cm rulers (plastic or wood)",
+     "4",
+     "Station D"
+    ],
+    [
+     "Slinky spring",
+     "1 or 2",
+     "Station E. No slinky? See Tips"
+    ],
+    [
+     "Paper cups",
+     "4, plus spares",
+     "Station F. A small hole in each base"
+    ],
+    [
+     "Safety glasses",
+     "4",
+     "Station D"
+    ],
+    [
+     "Paper towels",
+     "1 roll",
+     ""
+    ]
+   ],
+   "safety": [
+    "Press the string on the flap in front of the ear. Never push anything into an ear.",
+    "Strike tuning forks on a rubber bung, not on the bench or on glass, and keep them away from teeth and eyes.",
+    "Wear safety glasses at the ruler station, and hold the ruler down firmly.",
+    "Wipe up splashes straight away."
+   ],
+   "explain": "When something vibrates, it pushes and pulls on the particles beside it. Those particles push the next ones, and the squash travels along as a sound wave. The particles only move back and forth. They do not travel from the instrument to your ear. In a solid, sound usually travels much faster than in air, and a string carries it straight to your ear without letting it spread out.",
+   "expect": "Tuning fork: a clear splash of tiny drops. Secret bell: a deep, church-like bong for the listener only. Rice: jumps for some hums and hardly moves for others, because the film responds best to certain notes. Ruler: shorter gives a higher note. Slinky: a squashed section runs along the spring and may bounce back. Cup phone: clear when tight, almost nothing when slack.",
+   "tips": [
+    "No slinky? Use a human wave. Eight students stand in a line with hands on the shoulders in front. A gentle push at the back travels to the front, but nobody changes places.",
+    "Keep the timer visible. Four minutes is enough if everything is set out first.",
+    "For the jam, start with the band that has the steadiest beat and bring in the noisiest band last."
+   ],
+   "extension": "Make a rice pattern. Find two hums that make the rice gather in different places, and sketch both.",
+   "keywords": [
+    [
+     "Vibration",
+     "A fast back-and-forth movement."
+    ],
+    [
+     "Sound wave",
+     "A vibration that is passed on from particle to particle."
+    ],
+    [
+     "Particle",
+     "A very tiny piece of matter."
+    ],
+    [
+     "Medium",
+     "The material a sound travels through."
+    ],
+    [
+     "Vacuum",
+     "Empty space, with no particles."
+    ],
+    [
+     "Volume",
+     "How loud or quiet a sound is."
+    ]
+   ],
+   "folder": "L01",
+   "minutes": 60,
+   "learn": [
+    "Students will show that every sound starts with a vibration.",
+    "Students will describe how sound travels through solids, liquids and gases.",
+    "Students will link bigger vibrations to louder sounds."
+   ],
+   "before": [
+    "Set out the six stations with a station card at each one.",
+    "Stretch cling film tightly over two bowls and hold it with an elastic band. Sprinkle on a few grains of rice.",
+    "Make two cup phones: thread 3 m of string through the base of two cups and knot the ends.",
+    "Try the secret bell yourself so you know what to expect."
+   ],
+   "home": "Make a secret bell at home and test which object sounds best.",
+   "extras": [
+    {
+     "file": "track-card.pdf",
+     "title": "Track card",
+     "note": "Message, kit, fans and rules. One for each band",
+     "teacher": false
+    },
+    {
+     "file": "station-cards.pdf",
+     "title": "Station cards",
+     "note": "Six cards, one for each station",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Steps and safety for the wall",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters and a worked example",
+     "teacher": false
+    },
+    {
+     "file": "stretch-sheet.pdf",
+     "title": "Stretch sheet",
+     "note": "Extra challenge and problems",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Straw Pipes",
+   "topic": "Physics",
+   "room": "classroom",
+   "prep": 15,
+   "laptops": true,
+   "big": "Why do small instruments play high notes?",
+   "blurb": "Snip a straw and the note jumps. Students calculate six lengths, build their own set of pan pipes and learn a riff the whole class can play together.",
+   "hook": [
+    "Snip!",
+    "Before class, flatten one end of a paper straw with your teeth or fingernails and cut the end into a point, like a blunt arrow. Put it in your mouth, lips just past the cut, and blow hard. It honks like an angry duck.",
+    "Play it in front of the class. Keep blowing while you snip bits off the far end with scissors. The note jumps up with every snip.",
+    "Ask: \"What did I change, and why did the note change?\" If your straw will not honk, twang a ruler over the desk edge and shorten it instead."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Snip! The straw gets shorter and the note gets higher."
+    ],
+    [
+     "5–13",
+     "Teach",
+     "Air vibrates inside a pipe. Short pipe, fast vibration, high note. Work out the frequency of the C pipe together."
+    ],
+    [
+     "13–20",
+     "First pipe",
+     "Everyone makes the C pipe and gets one clear note. Check it against the tuning slide."
+    ],
+    [
+     "20–42",
+     "Build the set",
+     "Work out the frequencies, then cut, plug and tape the other five pipes. Tune each one."
+    ],
+    [
+     "42–53",
+     "Learn a riff",
+     "Teach The Stomper from the tune sheet. Then play call and response: one half asks, the other half answers."
+    ],
+    [
+     "53–60",
+     "Report",
+     "Update the Fan Chart. Exit ticket. Write names on the pipes and store them in the band's box."
+    ]
+   ],
+   "equipment": [
+    [
+     "Wide paper straws (8 mm wide, 20 cm long)",
+     "150",
+     "Sold as smoothie or milkshake straws. Five each, plus spares"
+    ],
+    [
+     "Blu-Tack or modelling clay",
+     "3 packs",
+     "A pea-sized plug for each pipe"
+    ],
+    [
+     "Thin card strips (3 cm × 12 cm)",
+     "24",
+     "From cereal boxes"
+    ],
+    [
+     "Clear tape or masking tape",
+     "6 rolls",
+     ""
+    ],
+    [
+     "Scissors",
+     "12",
+     ""
+    ],
+    [
+     "Rulers (30 cm)",
+     "12",
+     ""
+    ],
+    [
+     "Pens or pencils",
+     "24",
+     "A pencil end is handy for pushing in the plug"
+    ],
+    [
+     "Laptop with a free online tuner that shows hertz",
+     "1 to 6",
+     "Useful, not essential. The slides have sound buttons for each note"
+    ]
+   ],
+   "safety": [
+    "Nobody shares pipes. Write your name on your set, and only you blow it.",
+    "Stop and breathe normally if you feel light-headed. Use short puffs, not long blows.",
+    "Cut away from your fingers. Cut paper straws can have sharp edges, so trim any rough bits."
+   ],
+   "explain": "Blowing across the pipe makes the air inside vibrate. In a short pipe the vibration has less distance to travel, so it repeats more often each second. That number is the frequency, measured in hertz (Hz), and we hear a higher frequency as a higher pitch. For a pipe closed at one end, frequency is about the speed of sound divided by four times the length.",
+   "expect": "Worked-out frequencies: C 529, D 595, E 670, G 801, A 903 and High C 1,072 Hz. The real notes are 1 to 3% lower. Cutting lengths are calculated for an 8 mm straw at about 20 °C, so make a test set first. Expect a breathy sound. Most students get a note within two or three minutes, and the short pipes are usually easiest.",
+   "tips": [
+    "Make everyone get a note from the C pipe before anyone builds the rest. It saves a lot of frustration.",
+    "The long D, E and C pipes need a straw each. The A and High C pipes fit in one straw together (10.5 + 9.0 = 19.5 cm).",
+    "Teach blowing with an empty plastic bottle first if a student is stuck. The lip shape is the same.",
+    "Your hook straw goes in your mouth only. Bin it afterwards."
+   ],
+   "extension": "Write your own eight-beat riff on the back of the tune sheet and teach it to your band.",
+   "keywords": [
+    [
+     "Pitch",
+     "How high or low a note sounds."
+    ],
+    [
+     "Frequency",
+     "The number of vibrations each second."
+    ],
+    [
+     "Hertz (Hz)",
+     "The unit of frequency. 1 Hz is one vibration each second."
+    ],
+    [
+     "Air column",
+     "The air inside a pipe."
+    ],
+    [
+     "Octave",
+     "The gap between a note and the next one with the same name. The frequency doubles."
+    ],
+    [
+     "Pentatonic",
+     "A scale of five notes that sound good together."
+    ]
+   ],
+   "folder": "L02",
+   "minutes": 60,
+   "learn": [
+    "Students will explain why a shorter column of air makes a higher note.",
+    "Students will use a formula to predict the frequency of a pipe.",
+    "Students will build and tune a set of pan pipes."
+   ],
+   "before": [
+    "Practise the snipping straw at home. It takes a few tries.",
+    "Make one full set of pipes yourself, to check the lengths with your brand of straw.",
+    "Print the pipe cutting guide at 100% and check the 10 cm line with a ruler.",
+    "Test the sound buttons on the tuning slide with the classroom speakers.",
+    "If you use laptops, choose an online tuner that shows hertz and check that it loads in school."
+   ],
+   "home": "Make three pan pipes from straws or paper tubes and test length against pitch.",
+   "extras": [
+    {
+     "file": "track-card.pdf",
+     "title": "Track card",
+     "note": "Message, kit, fans and rules. One for each band",
+     "teacher": false
+    },
+    {
+     "file": "pipe-guide.pdf",
+     "title": "Pipe cutting guide",
+     "note": "Real-size lengths. Print at 100%",
+     "teacher": false
+    },
+    {
+     "file": "tune-sheet.pdf",
+     "title": "Tune sheet",
+     "note": "Four riffs and a song you know",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Steps and safety for the wall",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters and a worked example",
+     "teacher": false
+    },
+    {
+     "file": "stretch-sheet.pdf",
+     "title": "Stretch sheet",
+     "note": "Extra challenge and problems",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Bottle Band",
+   "topic": "Physics",
+   "room": "lab",
+   "prep": 20,
+   "laptops": true,
+   "big": "Can the same bottle go higher and lower at the same time?",
+   "blurb": "Add water to a bottle and tap it: the note drops. Blow across the same bottle: the note climbs. Bands crack the puzzle, plot the pattern and tune four bottles to play a riff.",
+   "hook": [
+    "The bottle trick",
+    "Stand two identical glass bottles on the desk. One is nearly empty, the other nearly full. Ask for a vote: which one sounds higher?",
+    "Tap each one gently with a wooden pencil. The empty one is higher. Half the class cheers.",
+    "Now blow across each one. The full one is higher! Say: \"So who was right?\" Let them argue for a minute."
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "The bottle trick. Vote, tap, vote again, blow."
+    ],
+    [
+     "6–12",
+     "Teach",
+     "What is vibrating? Set up a fair test: change only the water."
+    ],
+    [
+     "12–34",
+     "Test the pattern",
+     "Pair A blows, Pair B taps. Each pair tests six water levels and records the frequency or the order of pitch. Share data and plot the graph."
+    ],
+    [
+     "34–46",
+     "Tune four bottles",
+     "Each student tunes one bottle to C, D, E or G by blowing. Mark the water level with tape."
+    ],
+    [
+     "46–54",
+     "Bottle relay",
+     "Each band plays a riff with one note per person. Award fans for a clean run."
+    ],
+    [
+     "54–60",
+     "Report",
+     "Update the Fan Chart. Exit ticket. Empty and dry the bottles. Keep the tape marks for the gig."
+    ]
+   ],
+   "equipment": [
+    [
+     "Glass bottles, 330 ml, all the same shape",
+     "24, plus 2 spares",
+     "Clean soft drink bottles. Ask students to bring them"
+    ],
+    [
+     "Water in jugs or large beakers",
+     "6",
+     ""
+    ],
+    [
+     "100 ml graduated cylinders",
+     "6",
+     ""
+    ],
+    [
+     "Funnels",
+     "6",
+     "Handy, not essential"
+    ],
+    [
+     "Wooden pencils",
+     "12",
+     "For tapping"
+    ],
+    [
+     "Trays",
+     "12",
+     "One under each pair of bottles"
+    ],
+    [
+     "Masking tape and pens",
+     "6 rolls",
+     "To label the notes and mark water levels"
+    ],
+    [
+     "Laptop with a free online tuner that shows hertz",
+     "6",
+     "No laptops? Match by ear to the tuning slide"
+    ],
+    [
+     "Paper towels",
+     "1 roll",
+     ""
+    ],
+    [
+     "Rulers and pencils",
+     "12",
+     ""
+    ]
+   ],
+   "safety": [
+    "Check the rim first. Do not use a chipped or cracked bottle.",
+    "Tap gently with a wooden pencil, never with metal. If glass breaks, stand back and tell the teacher.",
+    "Each bottle has one owner for blowing. Do not share bottles.",
+    "Blow in short puffs and rest between tests. Wipe up spills at once."
+   ],
+   "explain": "Blowing and tapping make different things vibrate. When you blow, the air in the bottle bounces like a spring. Adding water leaves less air, which acts like a stiffer spring, so it vibrates faster and the note is higher. When you tap, the glass vibrates. The water touching the glass has to move with it, and the extra mass slows the vibration, so the note is lower.",
+   "expect": "Blowing, calculated for a typical 330 ml bottle: about 180 Hz when empty, 190 at 50 ml, 210 at 100 ml, 240 at 150 ml, 280 at 200 ml and 340 at 250 ml. Your bottles will differ, but the curve should always rise and get steeper. Tapping: the note falls as water is added, slowly at first and faster as the bottle fills. Starting points for tuning: C about 185 ml, D 215 ml, E 240 ml and G 270 ml.",
+   "tips": [
+    "The order of steps matters. Fill in the prediction before anyone touches a bottle.",
+    "The tuner may show a note one octave out. Tell bands to trust the pattern and their ears.",
+    "Tune slightly high, then remove a few drops with a straw used as a dropper (finger on top, not the mouth).",
+    "Keep the marked bottles, dry and upright, in a crate for the gig."
+   ],
+   "extension": "Tune a fifth bottle to A (440 Hz), or predict the water needed for it from your graph.",
+   "keywords": [
+    [
+     "Variable",
+     "Something that can change in an experiment."
+    ],
+    [
+     "Fair test",
+     "A test where you change only one thing."
+    ],
+    [
+     "Mass",
+     "How much matter is in something, in grams."
+    ],
+    [
+     "Volume of air",
+     "How much space the air takes up."
+    ],
+    [
+     "Tuning",
+     "Changing an instrument until it plays the right note."
+    ],
+    [
+     "Resonance",
+     "When something vibrates strongly at its own natural frequency."
+    ]
+   ],
+   "folder": "L03",
+   "minutes": 60,
+   "learn": [
+    "Students will investigate how the water level changes the pitch of a bottle.",
+    "Students will explain why tapping and blowing give opposite results.",
+    "Students will use a graph to tune a bottle to a chosen note."
+   ],
+   "before": [
+    "Wash the bottles in hot soapy water, rinse them well and check every rim for chips. Bin any chipped ones.",
+    "Set up the two hook bottles: one with about 30 ml of water, one with about 270 ml.",
+    "Choose an online tuner that shows hertz. Check that it loads and can hear a bottle.",
+    "Test the sound buttons on the tuning slide."
+   ],
+   "home": "Test how water changes the note of a glass or bottle when it is tapped, and when it is blown.",
+   "extras": [
+    {
+     "file": "track-card.pdf",
+     "title": "Track card",
+     "note": "Message, kit, fans and rules. One for each band",
+     "teacher": false
+    },
+    {
+     "file": "bottle-labels.pdf",
+     "title": "Bottle labels",
+     "note": "Note names to stick on the bottles",
+     "teacher": false
+    },
+    {
+     "file": "tune-sheet.pdf",
+     "title": "Tune sheet",
+     "note": "Four riffs and a song you know",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Steps and safety for the wall",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters and a worked example",
+     "teacher": false
+    },
+    {
+     "file": "stretch-sheet.pdf",
+     "title": "Stretch sheet",
+     "note": "Extra challenge and problems",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "The One-String Bass",
+   "topic": "Physics",
+   "room": "classroom",
+   "prep": 20,
+   "laptops": true,
+   "big": "How does a guitar get so many notes from so few strings?",
+   "blurb": "One fishing line, one cardboard box and a bottle of water make a surprisingly good bass. Bands test length and tension, then tune their string by pouring in water.",
+   "hook": [
+    "The invisible string",
+    "Hold up a piece of fishing line about 1 m long. Ask a student to hold the other end tightly while you pluck it. It is almost silent.",
+    "Now press one end of the tight string against an empty cardboard box and pluck again. Suddenly it sings.",
+    "Ask: \"The string did not change. Where did the sound come from?\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The invisible string. A box makes it sing."
+    ],
+    [
+     "5–13",
+     "Teach and set up",
+     "Length, tension and sound boxes. Show the rig. Bands build theirs."
+    ],
+    [
+     "13–37",
+     "Test the string",
+     "Pair A changes the length. Pair B changes the water in the bottle. Swap and share the results."
+    ],
+    [
+     "37–45",
+     "Tune to C",
+     "Set the bridges 60 cm apart. Add water until the string plays C. Lay down the fret strip."
+    ],
+    [
+     "45–54",
+     "Play a bass line",
+     "Learn a bass line from the slide. Play it with another band's pipes on top."
+    ],
+    [
+     "54–60",
+     "Report",
+     "Update the Fan Chart. Exit ticket. Lower the bottles gently and pack away. Mark the water level for the gig."
+    ]
+   ],
+   "equipment": [
+    [
+     "Nylon fishing line, about 0.5 mm thick",
+     "20 m",
+     "Rated 10 kg or more. About 3 m for each band"
+    ],
+    [
+     "Strong cardboard boxes, shoebox size or bigger",
+     "6",
+     "Empty, with the lid taped shut"
+    ],
+    [
+     "Metre sticks",
+     "6",
+     ""
+    ],
+    [
+     "Books to match the height of the box",
+     "6 small piles",
+     ""
+    ],
+    [
+     "Fat markers or glue sticks",
+     "18",
+     "Two bridges and one slider for each band"
+    ],
+    [
+     "2 litre plastic bottles with handles or string loops",
+     "6",
+     "For the hanging weight"
+    ],
+    [
+     "Water in jugs, and 500 ml measuring jugs",
+     "6",
+     ""
+    ],
+    [
+     "Folded towels or coats",
+     "6",
+     "Under the bottles"
+    ],
+    [
+     "Safety glasses",
+     "24",
+     "In case a line snaps"
+    ],
+    [
+     "Laptop with a free online tuner that shows hertz",
+     "6",
+     "No laptops? Match by ear to the tuning slide"
+    ],
+    [
+     "Masking tape and scissors",
+     "6 of each",
+     ""
+    ]
+   ],
+   "safety": [
+    "Wear safety glasses while the line is tight.",
+    "Keep feet out from under the bottle. Hang it no more than 10 cm above a folded towel.",
+    "Never wrap the line around your fingers or anyone's neck.",
+    "Use no more than 2 litres of water. Check the knots before you add any."
+   ],
+   "explain": "A plucked string vibrates from side to side. A shorter or tighter string vibrates faster and plays a higher note. A heavier string vibrates more slowly and plays a lower note. Half the length gives double the frequency, which is one octave. Tension works differently: you need four times the tension to double the frequency. The string is too thin to push much air, so it shakes the box, and the big surface of the box moves the air.",
+   "expect": "Calculated for 0.5 mm nylon: with about 570 ml of water and 60 cm of string, the note is close to C (131 Hz). Shorter lengths then give about 157 Hz (50 cm), 196 Hz (40 cm) and 262 Hz (30 cm). At 60 cm, 500 ml gives about 125 Hz, 1,000 ml about 175 Hz and 2,000 ml about 245 Hz. Line thickness and friction at the table edge change these numbers, so look for the pattern: half the length gives double the frequency, and four times the water gives roughly double.",
+   "tips": [
+    "Put a round pencil under the line where it bends over the table edge. It cuts down friction and stops the line from sticking.",
+    "A new line stretches for the first few minutes. Tune it at the end, not the start.",
+    "If the laptop cannot hear the bass, rest it beside the box.",
+    "A thinner line needs less water to reach C, and a thicker line needs more."
+   ],
+   "extension": "Try two boxes of different sizes. Does the note change, or only the loudness?",
+   "keywords": [
+    [
+     "Tension",
+     "How tightly something is pulled."
+    ],
+    [
+     "Bridge",
+     "The part that holds a string up and passes on its vibration."
+    ],
+    [
+     "Sound box",
+     "A hollow box that makes a string louder."
+    ],
+    [
+     "Fret",
+     "A mark or bar that shows where to stop a string."
+    ],
+    [
+     "Pluck",
+     "To pull a string and let it go."
+    ],
+    [
+     "Luthier",
+     "A person who makes or repairs stringed instruments."
+    ]
+   ],
+   "folder": "L04",
+   "minutes": 60,
+   "learn": [
+    "Students will investigate how length and tension change the pitch of a string.",
+    "Students will explain what a sound box does.",
+    "Students will find notes on a string using fractions."
+   ],
+   "before": [
+    "Build one rig yourself and tune it. Allow 10 minutes.",
+    "Cut six 3 m lengths of line. Tie a strong loop at each end.",
+    "Print and tape together one fret strip for each band. Print at 100%.",
+    "Clear floor space at one end of six tables for the hanging bottles."
+   ],
+   "home": "Make an elastic-band guitar from a box and test thick and thin bands.",
+   "extras": [
+    {
+     "file": "track-card.pdf",
+     "title": "Track card",
+     "note": "Message, kit, fans and rules. One for each band",
+     "teacher": false
+    },
+    {
+     "file": "fret-strip.pdf",
+     "title": "Fret strip",
+     "note": "Real-size strip for the bass. Print at 100%",
+     "teacher": false
+    },
+    {
+     "file": "bass-lines.pdf",
+     "title": "Bass lines",
+     "note": "Four bass lines to play",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Steps and safety for the wall",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters and a worked example",
+     "teacher": false
+    },
+    {
+     "file": "stretch-sheet.pdf",
+     "title": "Stretch sheet",
+     "note": "Extra challenge and problems",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Silence the Alarm",
+   "topic": "Biology",
+   "room": "lab",
+   "prep": 15,
+   "laptops": false,
+   "big": "How loud is too loud, and how do you stop a sound?",
+   "blurb": "A screaming kitchen timer must be silenced with a shoebox and junk. Along the way, students find out how the ear works and how long it can take a concert before damage starts.",
+   "hook": [
+    "The flattened field",
+    "Give each band five pipe cleaners stuck upright in a lump of Blu-Tack. Say: \"These are hair cells, deep inside your ear.\"",
+    "Stroke them gently with one finger. They spring back. Now brush them hard with your whole hand, ten times.",
+    "Ask: \"Can you make them stand up straight again?\" You can fix a pipe cleaner. Real hair cells never grow back. That is why a loud gig can last a lifetime."
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "The flattened field: hair cells made from pipe cleaners."
+    ],
+    [
+     "6–16",
+     "Teach and sort",
+     "The path through the ear. Then the decibel line-up: bands race to put ten cards in order."
+    ],
+    [
+     "16–38",
+     "Build a silence box",
+     "Choose three materials. Line the box. Keep testing at arm's length and improve one thing at a time."
+    ],
+    [
+     "38–52",
+     "The showdown",
+     "One box at a time, in total silence. A listener steps back until the alarm cannot be heard. Two minutes for each band."
+    ],
+    [
+     "52–60",
+     "Report",
+     "Which materials won? Update the Fan Chart. Exit ticket. Pack away."
+    ]
+   ],
+   "equipment": [
+    [
+     "Battery kitchen timers with a loud beep",
+     "1, or up to 6",
+     "One is enough for the showdown. More lets bands test as they build"
+    ],
+    [
+     "Shoeboxes with lids",
+     "6 or 7",
+     "Similar sizes. Keep one empty to compare"
+    ],
+    [
+     "Pipe cleaners",
+     "30",
+     "Five for each band"
+    ],
+    [
+     "Blu-Tack",
+     "1 pack",
+     "For the hair cell model and sealing gaps"
+    ],
+    [
+     "Old towels, jumpers or socks",
+     "1 bag",
+     "Material choice"
+    ],
+    [
+     "Newspaper",
+     "1 pile",
+     "Material choice"
+    ],
+    [
+     "Bubble wrap or foam packaging",
+     "1 bag",
+     "Material choice"
+    ],
+    [
+     "Egg boxes",
+     "12",
+     "Material choice"
+    ],
+    [
+     "Kitchen foil",
+     "1 roll",
+     "Material choice"
+    ],
+    [
+     "Corrugated card",
+     "6 sheets",
+     "Material choice"
+    ],
+    [
+     "Masking tape and scissors",
+     "6 of each",
+     ""
+    ],
+    [
+     "Metre sticks or a tape measure",
+     "1 or 2",
+     "To mark the listening line"
+    ]
+   ],
+   "safety": [
+    "Do not hold a beeping timer against anyone's ear.",
+    "Walk backwards slowly on the listening line, with a partner behind you as a guide.",
+    "Keep scissors on the desk when you are not cutting.",
+    "If the noise is too much for you, tell the teacher and take a quiet job."
+   ],
+   "explain": "Sound waves travel down the ear canal and shake the eardrum. Three tiny bones pass the shaking on to the cochlea, a coiled tube full of liquid. Hair cells inside it turn movement into electrical signals for the brain. Loud sound can damage or kill hair cells, and human hair cells do not grow back. To stop a sound, soak it up with soft materials, block it with heavy ones and seal every gap.",
+   "expect": "Decibel cards, quietest to loudest: breathing 10, soft whisper 30, library 40, talking 60, doorbell 80, shouted conversation 90, hair dryer 100, car horn at 5 m 105, siren 120, firecracker 150. Boxes with a towel or jumper plus a well-sealed lid usually do best. Egg boxes and foil usually disappoint. If a timer can still be heard at 8 m, score it as \"more than 8\".",
+   "tips": [
+    "If you have only one timer, pass it round during the build for 30 seconds each, or use a ticking clock.",
+    "Speak privately, before the lesson, to any student who wears a hearing aid or finds loud noise stressful, and agree a job that suits them.",
+    "Use the same listener for every box. Better still, choose three listeners and use the middle result.",
+    "Hold up the empty box result first. It makes every improvement look impressive.",
+    "The WHO table is for adults. Children should listen at lower levels."
+   ],
+   "extension": "Design a practice room for your band. Label the walls, door, floor and windows with materials.",
+   "keywords": [
+    [
+     "Decibel (dB)",
+     "The unit for how loud a sound is."
+    ],
+    [
+     "Eardrum",
+     "A thin skin in the ear that vibrates when sound hits it."
+    ],
+    [
+     "Cochlea",
+     "The coiled part of the inner ear where hair cells sense sound."
+    ],
+    [
+     "Hair cell",
+     "A tiny cell that turns vibration into a signal for the brain."
+    ],
+    [
+     "Absorb",
+     "To soak up sound."
+    ],
+    [
+     "Reflect",
+     "To bounce sound back."
+    ]
+   ],
+   "folder": "L05",
+   "minutes": 60,
+   "learn": [
+    "Students will describe how the ear turns vibrations into signals for the brain.",
+    "Students will explain why loud sound can damage hearing for good.",
+    "Students will design and test a box that reduces sound."
+   ],
+   "before": [
+    "Mark a listening line on the floor with tape: a mark every metre, from 1 m to 8 m. A corridor also works.",
+    "Test the empty box with the timer. Write down how far away you can still hear it.",
+    "Print and cut a set of decibel cards for each band.",
+    "Set out the materials as a \"junk shop\" on one table."
+   ],
+   "home": "Test which materials at home muffle a ticking clock or timer best.",
+   "extras": [
+    {
+     "file": "track-card.pdf",
+     "title": "Track card",
+     "note": "Message, kit, fans and rules. One for each band",
+     "teacher": false
+    },
+    {
+     "file": "decibel-cards.pdf",
+     "title": "Decibel cards",
+     "note": "Ten cards to put in order",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Steps and safety for the wall",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters and a worked example",
+     "teacher": false
+    },
+    {
+     "file": "stretch-sheet.pdf",
+     "title": "Stretch sheet",
+     "note": "Extra challenge and problems",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Drop the Beat",
+   "topic": "Physics",
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "What makes one drum go boom and another go tick?",
+   "blurb": "Buckets, tins and parcel tape turn into drum kits. Bands work out what makes a drum low or loud, write a beat on a 16-step grid and face each other in a beat battle.",
+   "hook": [
+    "Guess the junk",
+    "Stand behind a screen or an open cupboard door. Hit or shake five things in turn: a bucket, a tin, a cardboard box, a bottle of rice and a sheet of baking paper.",
+    "After each one, students write down what they think it is.",
+    "Reveal the objects. Ask: \"How did you know the bucket was big when you could not see it?\""
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "Guess the junk: five mystery sounds."
+    ],
+    [
+     "6–13",
+     "Teach",
+     "Big, loose skin: low note. Small, tight skin: high note. Hit harder: louder, not higher. Look at four waves."
+    ],
+    [
+     "13–34",
+     "Build and test a kit",
+     "Make a kick, a snare and a shaker. Test two sizes and two tightnesses. Record what changes."
+    ],
+    [
+     "34–46",
+     "Write a beat",
+     "Use the beat grid. Start with a ready-made beat, then change it. One person counts, three play."
+    ],
+    [
+     "46–54",
+     "Beat battle",
+     "Bands face off in pairs, four loops each. The class votes with noise-free jazz hands."
+    ],
+    [
+     "54–60",
+     "Report",
+     "Update the Fan Chart. Exit ticket. Label the kit and store it for the gig."
+    ]
+   ],
+   "equipment": [
+    [
+     "Buckets, tubs or large tins",
+     "12",
+     "Different sizes. Clean, with no sharp edges"
+    ],
+    [
+     "Cardboard boxes",
+     "6",
+     "For a kick drum"
+    ],
+    [
+     "Small tins or plastic tubs",
+     "12",
+     "Clean, with no sharp edges"
+    ],
+    [
+     "Clear or brown parcel tape",
+     "6 rolls",
+     "Makes a good drum skin"
+    ],
+    [
+     "Small plastic bottles with lids",
+     "12",
+     "For shakers"
+    ],
+    [
+     "Dry rice, lentils or pasta",
+     "1 kg in all",
+     "Shaker filling"
+    ],
+    [
+     "Wooden spoons or pencils",
+     "24",
+     "As beaters"
+    ],
+    [
+     "Baking paper or kitchen foil",
+     "1 roll",
+     "For a snare buzz"
+    ],
+    [
+     "Scissors",
+     "6",
+     ""
+    ],
+    [
+     "Rulers",
+     "6",
+     ""
+    ]
+   ],
+   "safety": [
+    "Use tins with smooth rims only, and tape over any edge you are not sure about.",
+    "Hit the drum, not the furniture or each other. Hold beaters loosely.",
+    "When the teacher raises a hand, all drumming stops. Rest your ears between rounds.",
+    "Rice and pasta are equipment. Sweep up spills so nobody slips."
+   ],
+   "explain": "A drum skin vibrates up and down when you hit it. A wide or loose skin moves back and forth slowly and gives a low note. A small or tight skin moves quickly and gives a higher note. A harder hit makes the vibration bigger, which we hear as louder. On a wave picture, height shows loudness and spacing shows pitch.",
+   "expect": "Wide drums sound lower than narrow ones, and tight skins sound higher than loose ones. A hard hit is louder with nearly the same pitch, although a loose skin may rise slightly for a moment. At 90 BPM one beat lasts 0.67 seconds and a four-beat loop lasts 2.7 seconds. Most bands settle between 80 and 110 BPM.",
+   "tips": [
+    "Parcel tape works best in overlapping strips, each pulled tight across the full width.",
+    "Start slowly. A slow, tight beat beats a fast, messy one. Say this often.",
+    "Use the hand signal before you give out any beaters. Practise it twice.",
+    "Quiet students often make excellent shaker players or counters. Both jobs hold the band together."
+   ],
+   "extension": "Write a second beat for the chorus, and practise switching from one to the other without stopping.",
+   "keywords": [
+    [
+     "Rhythm",
+     "A pattern of sounds and gaps in time."
+    ],
+    [
+     "Beat",
+     "The steady pulse you tap your foot to."
+    ],
+    [
+     "BPM",
+     "Beats per minute. How fast the music is."
+    ],
+    [
+     "Amplitude",
+     "The size of a vibration. Bigger means louder."
+    ],
+    [
+     "Drum skin",
+     "The stretched surface that vibrates when you hit it."
+    ],
+    [
+     "Loop",
+     "A short pattern that repeats."
+    ]
+   ],
+   "folder": "L06",
+   "minutes": 60,
+   "learn": [
+    "Students will investigate how size and tightness change the pitch of a drum.",
+    "Students will tell the difference between loudness and pitch on a wave picture.",
+    "Students will read, write and play a beat from a grid."
+   ],
+   "before": [
+    "Collect tins and tubs a week early. Check for sharp rims and cover them with tape.",
+    "Make one parcel tape drum to show: strips across the top in a star, pulled tight, then sealed around the side.",
+    "Print a beat grid for each student, and test the beat buttons on the slides.",
+    "Tell the class next door. Really."
+   ],
+   "home": "Build a three-part kitchen drum kit and write a beat for it.",
+   "extras": [
+    {
+     "file": "track-card.pdf",
+     "title": "Track card",
+     "note": "Message, kit, fans and rules. One for each band",
+     "teacher": false
+    },
+    {
+     "file": "beat-grid.pdf",
+     "title": "Beat grids",
+     "note": "Blank grids for writing beats",
+     "teacher": false
+    },
+    {
+     "file": "starter-beats.pdf",
+     "title": "Starter beats",
+     "note": "Four beats to copy and change",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Steps and safety for the wall",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters and a worked example",
+     "teacher": false
+    },
+    {
+     "file": "stretch-sheet.pdf",
+     "title": "Stretch sheet",
+     "note": "Extra challenge and problems",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Soundcheck",
+   "topic": "Science skills",
+   "room": "classroom",
+   "prep": 15,
+   "laptops": true,
+   "big": "How do you turn six noisy instruments into one good song?",
+   "blurb": "Bands choose their line-up, plan a short song and use science to fix the weakest sound. Then comes a real soundcheck, with a listener at the back of the room.",
+   "hook": [
+    "The worst band ever",
+    "Give every student something to play. Count to three, and let everybody play whatever they like for ten seconds.",
+    "Stop them. Now ask one band to play a steady beat, and bring in the others one at a time on the same loop.",
+    "Ask: \"Same people, same junk. What turned noise into music?\" Look for: a pattern, taking turns, notes that fit together."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The worst band ever, then the same band with a pattern."
+    ],
+    [
+     "5–12",
+     "Teach",
+     "The song recipe: beat, bass, chords or riff, tune. Build it up, break it down. How a room changes sound."
+    ],
+    [
+     "12–20",
+     "Plan the song",
+     "Fill in the song planner. Choose who plays what, and who gives the science talk."
+    ],
+    [
+     "20–46",
+     "Rehearse and improve",
+     "Practise in sections. Pick the weakest instrument, change one thing and prove that it is better."
+    ],
+    [
+     "46–55",
+     "Soundcheck",
+     "Each band plays 30 seconds from the stage. A listener at the back scores the balance and gives one tip."
+    ],
+    [
+     "55–60",
+     "Report",
+     "Update the Fan Chart. Exit ticket. Pack each kit in a labelled box."
+    ]
+   ],
+   "equipment": [
+    [
+     "All instruments from Lessons 1 to 6",
+     "6 kits",
+     "Pipes, bottles, bass and drums"
+    ],
+    [
+     "Song planners",
+     "6",
+     "One for each band"
+    ],
+    [
+     "Beat grids and tune sheets",
+     "6 of each",
+     "Spare copies"
+    ],
+    [
+     "Repair kit: straws, Blu-Tack, tape, fishing line, scissors",
+     "1 table",
+     ""
+    ],
+    [
+     "Water in jugs",
+     "2",
+     "To retune the bottles and the bass"
+    ],
+    [
+     "Laptop with a free online tuner",
+     "6",
+     "For tuning and for proof"
+    ],
+    [
+     "Metre stick or tape measure",
+     "1",
+     "To mark the stage and the listening spot"
+    ],
+    [
+     "Stopwatches",
+     "6",
+     "A wall clock also works"
+    ]
+   ],
+   "safety": [
+    "Everyone plays their own pipes and bottle. No sharing.",
+    "Wear safety glasses while tuning the bass, and keep feet clear of the bottle.",
+    "Use the hand signal for silence, and take a two-minute quiet break halfway through.",
+    "Mop up spilled water at once, and keep walkways clear of kit."
+   ],
+   "explain": "Music is sound with a pattern. When parts share a steady beat and use notes that fit together, the brain hears one piece of music and not six noises. Instruments with different pitches leave room for each other. The room matters too: hard walls reflect sound and cause echoes, while soft things and people absorb it. That is why a soundcheck changes once the audience arrives.",
+   "expect": "Most bands reach a steady loop within 10 minutes and a rough song within 20. Drums usually drown out the pipes, so the most common fixes are moving the pipes forward and playing the drums with fingertips. Tuning fixes should show a tuner reading closer to the target: 523, 587, 659, 784 and 880 Hz for the pipes, or 262, 294, 330 and 392 Hz for the bottles.",
+   "tips": [
+    "Give a two-minute warning for each stage: plan, loop, fix, talk.",
+    "A simple song played well wins. Talk ambitious bands down from five sections to three.",
+    "Some students will not want to perform. Good jobs: conductor, science speaker, stage manager, lights, or sound engineer.",
+    "Take a photo of each set-up with a school camera, so bands can rebuild it quickly for the gig."
+   ],
+   "extension": "Design a poster for your band to hang beside the stage.",
+   "keywords": [
+    [
+     "Layer",
+     "One part of the music, such as the bass."
+    ],
+    [
+     "Riff",
+     "A short tune that repeats."
+    ],
+    [
+     "Balance",
+     "Making sure every part can be heard."
+    ],
+    [
+     "Echo",
+     "A sound that bounces back from a surface."
+    ],
+    [
+     "Soundcheck",
+     "A test of the sound before a gig."
+    ],
+    [
+     "Evidence",
+     "Facts or measurements that show something is true."
+    ]
+   ],
+   "folder": "L07",
+   "minutes": 60,
+   "learn": [
+    "Students will plan a short song with a beat, a bass line and a tune.",
+    "Students will use evidence to improve one instrument.",
+    "Students will balance sounds so that every part can be heard."
+   ],
+   "before": [
+    "Mark a stage at the front with tape, and an X at the back for the listener.",
+    "Book a second space if you can, such as a corridor or an empty room. Six bands in one room is a lot.",
+    "Set up the repair table.",
+    "Check the pipes. Paper straws can soften, so have spares ready."
+   ],
+   "home": "Plan a one-minute song from household sounds and write a science talk to go with it.",
+   "extras": [
+    {
+     "file": "track-card.pdf",
+     "title": "Track card",
+     "note": "Message, kit, fans and rules. One for each band",
+     "teacher": false
+    },
+    {
+     "file": "song-planner.pdf",
+     "title": "Song planner",
+     "note": "One for each band",
+     "teacher": false
+    },
+    {
+     "file": "beat-grid.pdf",
+     "title": "Beat grids",
+     "note": "Blank grids for writing beats",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Steps and safety for the wall",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters and a worked example",
+     "teacher": false
+    },
+    {
+     "file": "stretch-sheet.pdf",
+     "title": "Stretch sheet",
+     "note": "Extra challenge and problems",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "The Junk Gig",
+   "topic": "Science skills",
+   "room": "classroom",
+   "prep": 25,
+   "laptops": false,
+   "big": "Can six bands, a pile of junk and some science put on a real show?",
+   "blurb": "It is gig night. Six bands explain their science, play their song and face the crowd. Then everyone joins in for one last giant jam.",
+   "hook": [
+    "Doors open",
+    "Dim the lights if you can. Play a beat from the Lesson 6 slides as students come in wearing their backstage passes.",
+    "Hand each student a judging sheet and one fan token.",
+    "Say: \"Welcome to the Junk Gig. Six bands. Six minutes each. Phones away, ears on.\""
+   ],
+   "plan": [
+    [
+     "0–8",
+     "Set up",
+     "Tune, set the stage and draw the running order from a cup. Hand out judging sheets and fan tokens."
+    ],
+    [
+     "8–44",
+     "Six sets",
+     "Six minutes for each band: 1 for the science talk, 2 for the song, 3 for a question, scores and the changeover."
+    ],
+    [
+     "44–49",
+     "Vote",
+     "Everyone writes a reason on a fan token and gives it to another band. The teacher adds up the rubric scores."
+    ],
+    [
+     "49–54",
+     "The big jam",
+     "All six bands play The Stomper together. Then announce the awards and hand out certificates."
+    ],
+    [
+     "54–60",
+     "Reflect",
+     "Fill in the reflection page in the Band Book. Pack away."
+    ]
+   ],
+   "equipment": [
+    [
+     "Instruments",
+     "6 kits",
+     "From Lesson 7"
+    ],
+    [
+     "Backstage passes",
+     "24",
+     "Print on card and cut"
+    ],
+    [
+     "Judging sheets",
+     "24",
+     "One for each student"
+    ],
+    [
+     "Fan tokens",
+     "24",
+     "Print and cut"
+    ],
+    [
+     "Gig poster and running order",
+     "1 or 2",
+     ""
+    ],
+    [
+     "Repair kit and water",
+     "1",
+     "For last-minute tuning"
+    ],
+    [
+     "Stopwatch and a bell",
+     "1",
+     "To keep sets to time"
+    ],
+    [
+     "Certificates",
+     "24",
+     ""
+    ],
+    [
+     "Rubric",
+     "6 copies",
+     "One for each band"
+    ],
+    [
+     "Fairy lights or a lamp with coloured card",
+     "Optional",
+     "Keep card and fabric away from hot bulbs"
+    ]
+   ],
+   "safety": [
+    "Keep the front row at least 2 metres from the stage.",
+    "Safety glasses for the bass player, and feet clear of the hanging bottle.",
+    "Tape down cables and mop up any water between sets.",
+    "Keep the volume sensible, and let anyone who needs a break step outside."
+   ],
+   "explain": "Every instrument on stage follows the same rules. Something vibrates: a string, a skin, a bottle or the air in a pipe. Smaller, shorter, tighter or lighter things vibrate faster and sound higher. Bigger vibrations sound louder. The vibration passes through the air to the audience, where eardrums and hair cells turn it back into a signal the brain hears as music.",
+   "expect": "Expect nerves, at least one instrument failure and a very good atmosphere. Rubric scores usually fall between 11 and 18 out of 20. Songs often run short, and that is fine. The clearest science talks point at the instrument and use a real number, such as \"262 vibrations every second\".",
+   "tips": [
+    "Put a confident band first and the loudest band last.",
+    "If a band freezes, start a clap from the audience. It nearly always gets them going.",
+    "Suggested awards: Best Song, Best Science Talk, Best Beat, Most Inventive Instrument, Best Crowd and Best Teammate, so that quieter students are seen too.",
+    "Ask the school before you film anyone, and use a school device."
+   ],
+   "extension": "Write a 100-word review of the gig for the school newsletter.",
+   "keywords": [
+    [
+     "Performance",
+     "Doing something in front of an audience."
+    ],
+    [
+     "Audience",
+     "The people who watch and listen."
+    ],
+    [
+     "Criteria",
+     "The points you judge something against."
+    ],
+    [
+     "Running order",
+     "The list of who goes on, and when."
+    ],
+    [
+     "Changeover",
+     "The time between one band and the next."
+    ],
+    [
+     "Reflection",
+     "Thinking about what you did and what you learned."
+    ]
+   ],
+   "folder": "L08",
+   "minutes": 60,
+   "learn": [
+    "Students will explain the science of an instrument to an audience.",
+    "Students will judge performances fairly against criteria.",
+    "Students will reflect on new skills and possible careers."
+   ],
+   "before": [
+    "Set up the stage, with space at the side for the next band to get ready.",
+    "Print and cut the fan tokens and backstage passes. Print the judging sheets and certificates.",
+    "Invite an audience if you can: another class, the principal or a first year group.",
+    "Check the hall is free and warn the classrooms nearby."
+   ],
+   "home": "Review a piece of music like a scientist and write your own one-minute science talk.",
+   "extras": [
+    {
+     "file": "track-card.pdf",
+     "title": "Track card",
+     "note": "Message, kit, fans and rules. One for each band",
+     "teacher": false
+    },
+    {
+     "file": "judging-sheet.pdf",
+     "title": "Judging sheet",
+     "note": "One for each student",
+     "teacher": false
+    },
+    {
+     "file": "fan-tokens.pdf",
+     "title": "Fan tokens",
+     "note": "Print once and cut into 24",
+     "teacher": false
+    },
+    {
+     "file": "gig-poster.pdf",
+     "title": "Gig poster (A3)",
+     "note": "Fill in the date and the running order",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Steps and safety for the wall",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters and a worked example",
+     "teacher": false
+    },
+    {
+     "file": "stretch-sheet.pdf",
+     "title": "Stretch sheet",
+     "note": "Extra challenge and problems",
+     "teacher": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,573 @@
+{
+ "id": "electric-art",
+ "title": "Electric Art",
+ "kind": "unit",
+ "icon": "💡",
+ "blurb": "Where art class meets the physics lab. In three lessons, students make cards that light up, draw working circuits with a pencil, and open a gallery with the lights off.",
+ "big_idea": "Current needs a complete path. If you control the path, you control the light.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Unit teacher guide",
+   "note": "How to run the unit",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Shopping list and a tick-list for each lesson",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print and how many",
+   "teacher": true
+  },
+  {
+   "file": "portfolio.pdf",
+   "title": "Student portfolio",
+   "note": "One page for each lesson, and a reflection",
+   "teacher": false
+  },
+  {
+   "file": "role-cards.pdf",
+   "title": "Role cards",
+   "note": "Four jobs for every lesson",
+   "teacher": false
+  },
+  {
+   "file": "key-word-cards.pdf",
+   "title": "Key word cards",
+   "note": "For matching and guessing games",
+   "teacher": false
+  },
+  {
+   "file": "team-quiz.pdf",
+   "title": "Team quiz",
+   "note": "Ten quick questions on the whole unit",
+   "teacher": false
+  },
+  {
+   "file": "team-quiz-answers.pdf",
+   "title": "Team quiz answers",
+   "note": "Answers to the ten questions",
+   "teacher": true
+  },
+  {
+   "file": "certificate.pdf",
+   "title": "Certificate",
+   "note": "A4 landscape",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Light-Up Cards",
+   "topic": "Physics",
+   "folder": "L01",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "How can you make a drawing light up without any wires?",
+   "blurb": "A drawing, a strip of copper tape and a tiny battery. Students build a real circuit inside a greeting card, add a hidden switch and make their art glow.",
+   "learn": [
+    "Students will build a working circuit with copper tape and an LED.",
+    "Students will make a paper switch.",
+    "Students will find and fix a fault in a circuit."
+   ],
+   "hook": [
+    "60-second challenge",
+    "Give each pair one LED and one coin cell. Say nothing about how they work.",
+    "Say: \"Make it light. No wires, no tape. 60 seconds. Go.\"",
+    "When the first one lights, ask: \"What did you do that the others did not?\" (They put one leg on each side of the battery, the right way round.)",
+    "Say: \"Now hide that inside a drawing, so it lights when somebody touches it.\""
+   ],
+   "plan": [
+    [
+     "0–3",
+     "Predict",
+     "Show the big question. Students finish the sentence on their worksheet."
+    ],
+    [
+     "3–8",
+     "Hook: 60-second challenge",
+     "Pairs try to light an LED with only a coin cell. Collect the batteries before you go on."
+    ],
+    [
+     "8–12",
+     "Set up",
+     "Show how the card works. Go through the battery rules. Give out templates and tape."
+    ],
+    [
+     "12–36",
+     "Build the circuit",
+     "Students lay the copper paths and fix the LED. Give out a battery only when the Path Checker says the loop is complete. Fix faults with the clinic slide."
+    ],
+    [
+     "36–44",
+     "Make the art",
+     "Students draw a cover with something that should glow, and tape it on top."
+    ],
+    [
+     "44–54",
+     "Share and explain",
+     "Lights off, cards on. Share questions, science slide and the gap-fill."
+    ],
+    [
+     "54–60",
+     "Exit ticket and battery count",
+     "Exit ticket, Lesson 1 portfolio page. Count every battery back in before the bell."
+    ]
+   ],
+   "equipment": [
+    [
+     "Card templates",
+     "24",
+     "Print card-template.pdf on card, page 1"
+    ],
+    [
+     "LEDs, 5 mm, red or yellow",
+     "30",
+     "1 each and spares. Electronics or craft supplier"
+    ],
+    [
+     "Coin cells, CR2032 (3 V)",
+     "26",
+     "1 each and spares. Count out and count in"
+    ],
+    [
+     "Copper tape, 5 mm wide",
+     "12 m",
+     "About 40 cm each. Garden centres sell it as slug tape. Kitchen foil strips and glue also work"
+    ],
+    [
+     "Scissors and clear tape",
+     "12 and 6",
+     ""
+    ],
+    [
+     "Clothes pegs",
+     "6",
+     "To hold a switch closed"
+    ],
+    [
+     "Colouring pencils or markers",
+     "6 sets",
+     ""
+    ]
+   ],
+   "before": [
+    "Make one card yourself. It takes about 15 minutes, and it is the best way to spot problems.",
+    "Number a tray from 1 to 26 and put one coin cell on each number, so that you can see at a glance if one is missing.",
+    "Cut the copper tape into 40 cm lengths."
+   ],
+   "safety": [
+    "Button batteries can kill if swallowed. Give them out yourself, count them out and count every one back in. If one may have been swallowed, go straight to A&E.",
+    "Take the batteries out before cards go home. If a card must keep its battery, give it only to an adult, tape the battery in firmly and add a warning label from the template pack.",
+    "Copper tape edges can cut. Press tape down with a pencil.",
+    "Never let coin cells touch each other or lie loose together. They can short circuit and heat up.",
+    "Recycle used batteries in a battery box."
+   ],
+   "explain": "Electric current needs a complete loop, called a circuit. The battery pushes current out of one side, through the copper tape, through the LED and back to the other side. If there is a gap anywhere, the current stops everywhere. An LED lets current through in one direction only, so the long leg must go to the + side. A switch is just a gap that you can open and close.",
+   "expect": "Nearly everyone lights the LED in the hook. About half of the cards work first time. The usual faults are a battery that is upside down, a gap at a corner, or LED legs that are not pressed down. Nearly all cards can be fixed in the lesson.",
+   "tips": [
+    "Lights off at the end is the moment they remember. Build up to it.",
+    "Christmas, Mother's Day, an open night: cards mean more with a real person in mind.",
+    "No copper tape? Glue on 5 mm strips of kitchen foil. Hold the legs down with clear tape, metal to metal."
+   ],
+   "extension": "Add a second LED across the same two paths. Does it work? Is the first one dimmer?",
+   "home": "Find circuits and switches at home, and design a light-up card on paper.",
+   "keywords": [
+    [
+     "Circuit",
+     "A complete loop that current can flow around."
+    ],
+    [
+     "Current",
+     "The flow of electric charge."
+    ],
+    [
+     "Voltage",
+     "The push that a battery gives, measured in volts."
+    ],
+    [
+     "LED",
+     "A light-emitting diode. It lights when current flows the right way."
+    ],
+    [
+     "Conductor",
+     "A material that lets current through, such as copper."
+    ],
+    [
+     "Short circuit",
+     "An accidental short cut that skips the LED."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "card-template.pdf",
+     "title": "Card template",
+     "note": "Circuit page, cover page and battery warning labels",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, sentence starters and worked steps",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Gives away the key idea, so put it up afterwards",
+     "teacher": true
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Draw with Electricity",
+   "topic": "Physics",
+   "folder": "L02",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 10,
+   "laptops": false,
+   "big": "Can a pencil line carry electricity?",
+   "blurb": "Shade a line, touch it with an LED and it glows. Slide along the line and it fades. Teams turn an ordinary pencil into a dimmer switch, then draw pictures that light up.",
+   "learn": [
+    "Students will test how the length of a pencil track changes the brightness of an LED.",
+    "Students will explain what resistance does.",
+    "Students will design a drawing that is part of a circuit."
+   ],
+   "hook": [
+    "Is this pencil dead?",
+    "Show a 9 V battery and an LED with a gap in the circuit. Put a plain strip of paper in the gap. Nothing happens.",
+    "Shade a thick, dark line on the paper while they watch. Do not explain.",
+    "Ask for a show of hands: \"Light or no light?\" Then touch the clips to the line. The LED glows.",
+    "Slide one clip away and it fades. Slide it back and it brightens. Say: \"You have 20 minutes to work out why.\""
+   ],
+   "plan": [
+    [
+     "0–3",
+     "Predict",
+     "Show the big question. Students finish the sentence on their worksheet."
+    ],
+    [
+     "3–8",
+     "Hook: is this pencil dead?",
+     "Fill the gap with paper, then with pencil shading. Slide the clip to fade the light."
+    ],
+    [
+     "8–11",
+     "Set up",
+     "Go through the safety rules. Give out the kit, but keep the batteries back."
+    ],
+    [
+     "11–31",
+     "Test the track",
+     "Teams shade Track 1. Check each circuit, then hand over a battery. They score the brightness at each length, then compare thin and wide tracks."
+    ],
+    [
+     "31–46",
+     "Electric drawing",
+     "Teams draw a picture with a thick path that lights an LED."
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Class board, share questions, science slide and the gap-fill."
+    ],
+    [
+     "55–60",
+     "Exit ticket and pack down",
+     "Exit ticket, Lesson 2 portfolio page, batteries back with tape on the terminals."
+    ]
+   ],
+   "equipment": [
+    [
+     "Soft pencils, 4B or 6B",
+     "12",
+     "2 per team. An ordinary HB pencil gives a much weaker track"
+    ],
+    [
+     "9 V batteries",
+     "6 and 1 spare",
+     "1 per team"
+    ],
+    [
+     "Crocodile clip leads",
+     "14",
+     "2 per team, and 2 for you"
+    ],
+    [
+     "Red LEDs, 5 mm",
+     "12",
+     "Red works best, because it needs the lowest voltage"
+    ],
+    [
+     "Track sheets",
+     "6",
+     "Print pencil-tracks.pdf. Plain paper is fine"
+    ],
+    [
+     "Kitchen foil",
+     "1 small roll",
+     "To improve the contact at the end of a track"
+    ],
+    [
+     "Safety glasses",
+     "24",
+     ""
+    ],
+    [
+     "Multimeter",
+     "1 or more",
+     "Optional"
+    ]
+   ],
+   "before": [
+    "Try the hook. Shade a strip 1 cm wide and 5 cm long until it shines.",
+    "Test all of the 9 V batteries.",
+    "Print a few spare track sheets."
+   ],
+   "safety": [
+    "An LED connected straight to a 9 V battery takes too much current. It can get hot, burn out or burst. Keep at least 1 cm of pencil track in the circuit, and wear safety glasses.",
+    "Never short circuit a 9 V battery. Coins, keys, foil and other batteries can do it by accident. Store them with tape over the terminals.",
+    "Check each circuit before you hand over the battery.",
+    "Graphite dust makes hands and desks dirty. Wash hands afterwards."
+   ],
+   "explain": "A pencil core is made of graphite and clay, and graphite conducts electricity. It does not conduct as well as copper, so it holds back the current. This is called resistance. The longer the pencil track, the more resistance there is, so less current flows and the LED gets dimmer. A wider or darker track has less resistance, so the LED gets brighter.",
+   "expect": "With a dark, shiny track from a 6B pencil, a red LED is usually clear at 1 to 4 cm, dim at 6 to 8 cm and hard to see beyond 10 cm. These are estimates, because the amount of graphite varies a lot. An HB pencil may only work at 1 or 2 cm. At the same length, the wide track should be the brightest and the thin track the dimmest.",
+   "tips": [
+    "Nearly every problem is solved by more shading. \"Darker! Shinier!\" should be your catchphrase.",
+    "Turn the main lights off for the testing.",
+    "If a multimeter is available, let one team make a graph of resistance against length for the class."
+   ],
+   "extension": "Can you make a track that turns a corner, splits in two and lights two LEDs? Which one is brighter?",
+   "home": "Use sample results to draw a graph, and test your ideas about resistance.",
+   "keywords": [
+    [
+     "Resistance",
+     "How hard it is for current to flow through something."
+    ],
+    [
+     "Graphite",
+     "A form of carbon that conducts electricity."
+    ],
+    [
+     "Resistor",
+     "A part that is used to limit the current."
+    ],
+    [
+     "Insulator",
+     "A material that does not let current through, such as paper."
+    ],
+    [
+     "Fair test",
+     "Changing one thing and keeping everything else the same."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "pencil-tracks.pdf",
+     "title": "Pencil tracks",
+     "note": "Four tracks to shade and test",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, sentence starters and worked steps",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Gives away the key idea, so put it up afterwards",
+     "teacher": true
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "The Glow Gallery",
+   "topic": "Physics",
+   "folder": "L03",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "How can one tiny battery light a whole picture?",
+   "blurb": "Three quick puzzles show how to run lots of lights from one battery. Then students make a glowing picture and open a gallery with the lights off.",
+   "learn": [
+    "Students will compare series and parallel circuits.",
+    "Students will build a picture with three or more LEDs.",
+    "Students will give useful feedback on someone else's work."
+   ],
+   "hook": [
+    "The Christmas lights mystery",
+    "Ask: \"Who has had to check every bulb on an old string of Christmas lights?\"",
+    "Say: \"In the old ones, one bad bulb kills the lot. In the new ones, the rest stay on. Same plug. What is different?\"",
+    "Take three ideas. Do not say who is right.",
+    "Say: \"Three quick puzzles will tell you. Then you can use the answer to make art.\""
+   ],
+   "plan": [
+    [
+     "0–3",
+     "Predict",
+     "Show the big question. Students finish the sentence on their worksheet."
+    ],
+    [
+     "3–6",
+     "Hook: the Christmas lights mystery",
+     "Ask why old lights all go out together and new ones do not."
+    ],
+    [
+     "6–9",
+     "Set up",
+     "Battery rules, roles and kit."
+    ],
+    [
+     "9–19",
+     "Three light puzzles",
+     "Pairs predict and test puzzles A, B and C. Show the \"chain or side by side\" picture. Collect the batteries."
+    ],
+    [
+     "19–45",
+     "Make your piece",
+     "Students plan, build and decorate a picture with three or more LEDs. Test after each LED."
+    ],
+    [
+     "45–52",
+     "Gallery opening",
+     "Lights off. Students visit every piece and leave critic's slips."
+    ],
+    [
+     "52–56",
+     "Share and explain",
+     "Quick share, science slide. Come back to the Christmas lights."
+    ],
+    [
+     "56–60",
+     "Exit ticket and battery count",
+     "Exit ticket. Count every battery back in. Finish the worksheet and portfolio page at home."
+    ]
+   ],
+   "equipment": [
+    [
+     "Gallery templates",
+     "24",
+     "Print gallery-template.pdf on card"
+    ],
+    [
+     "LEDs, 5 mm, red or yellow",
+     "80",
+     "3 each and spares"
+    ],
+    [
+     "LEDs, 5 mm, blue",
+     "12",
+     "1 per pair, for puzzle C"
+    ],
+    [
+     "Coin cells, CR2032 (3 V)",
+     "26",
+     "1 each and spares. Count out and count in"
+    ],
+    [
+     "Copper tape, 5 mm wide",
+     "16 m",
+     "About 60 cm each"
+    ],
+    [
+     "Gallery labels and critic's slips",
+     "6 sheets of each",
+     "Print gallery-cards.pdf"
+    ],
+    [
+     "Scissors, clear tape, clothes pegs",
+     "12, 6 and 24",
+     ""
+    ],
+    [
+     "Colours, dark paper and cotton wool",
+     "1 box",
+     "Cotton wool makes a soft glow over an LED"
+    ]
+   ],
+   "before": [
+    "Make one three-LED piece as an example.",
+    "Clear a long table or a wall for the gallery. Check that the room can be made dark.",
+    "Set out the coin cells on a numbered tray."
+   ],
+   "safety": [
+    "Button batteries can kill if swallowed. Give them out yourself, count them out and count every one back in. If one may have been swallowed, go straight to A&E.",
+    "Take the batteries out before pieces go home or on display. For a longer display, keep it behind glass or out of reach of children.",
+    "Copper tape edges can cut. Press tape down with a pencil.",
+    "Keep walkways clear before you turn the lights off, and leave one light on near the door.",
+    "Keep cotton wool away from any heat."
+   ],
+   "explain": "In a series circuit, everything is in one loop, so the LEDs share the battery's voltage. A coin cell gives 3 volts, which is not enough for two LEDs in a chain. In a parallel circuit, each LED has its own path, so each one gets the full 3 volts. If one LED breaks in series, the loop is broken and they all go out. In parallel, the rest stay on.",
+   "expect": "Puzzle A: no light, or a very faint glow. Puzzle B: both light. Puzzle C: the red lights and the blue is very dim or off. In the build, three LEDs of one colour should all light from one coin cell. With five or more, or with an old battery, they get dimmer.",
+   "tips": [
+    "Have a dramatic opening: count down, lights off, everyone presses at once.",
+    "Photograph the gallery yourself for the school website or newsletter.",
+    "For a longer project, make one big class picture, such as Ireland at night, with one LED for each student and one battery for every three LEDs."
+   ],
+   "extension": "Add a second switch, so that one part of your picture can be turned on by itself.",
+   "home": "Investigate the lights at home and design a glowing picture on paper.",
+   "keywords": [
+    [
+     "Series circuit",
+     "A circuit with only one loop. The parts are in a chain."
+    ],
+    [
+     "Parallel circuit",
+     "A circuit where each part has its own path."
+    ],
+    [
+     "Voltage",
+     "The push that a battery gives, measured in volts."
+    ],
+    [
+     "Branch",
+     "One of the paths in a parallel circuit."
+    ],
+    [
+     "Component",
+     "A part of a circuit, such as an LED or a switch."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "gallery-template.pdf",
+     "title": "Gallery template",
+     "note": "Circuit page with two rails, and a cover page",
+     "teacher": false
+    },
+    {
+     "file": "gallery-cards.pdf",
+     "title": "Gallery labels and critic's slips",
+     "note": "Four labels and eight slips",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, sentence starters and worked steps",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Gives away the key idea, so put it up afterwards",
+     "teacher": true
+    }
+   ]
+  }
+ ]
+}

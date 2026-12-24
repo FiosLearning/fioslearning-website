@@ -1,0 +1,665 @@
+{
+ "id": "rocket-week",
+ "title": "Rocket Week",
+ "kind": "unit",
+ "icon": "🚀",
+ "blurb": "Build a rocket from a fizzy drink bottle, find the perfect amount of water, cure the wobble, then run a real launch day with a countdown, trackers and awards.",
+ "big_idea": "Throw something down hard enough, and you go up.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Unit teacher guide",
+   "note": "How to run the unit",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Shopping list and a tick-list for each lesson",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print and how many",
+   "teacher": true
+  },
+  {
+   "file": "portfolio.pdf",
+   "title": "Student portfolio",
+   "note": "One page for each lesson, and a reflection",
+   "teacher": false
+  },
+  {
+   "file": "role-cards.pdf",
+   "title": "Role cards",
+   "note": "Four jobs for every lesson",
+   "teacher": false
+  },
+  {
+   "file": "key-word-cards.pdf",
+   "title": "Key word cards",
+   "note": "For matching and guessing games",
+   "teacher": false
+  },
+  {
+   "file": "team-quiz.pdf",
+   "title": "Team quiz",
+   "note": "Ten quick questions on the whole unit",
+   "teacher": false
+  },
+  {
+   "file": "team-quiz-answers.pdf",
+   "title": "Team quiz answers",
+   "note": "Answers to the ten questions",
+   "teacher": true
+  },
+  {
+   "file": "certificate.pdf",
+   "title": "Certificate",
+   "note": "A4 landscape",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Bottle Blast",
+   "topic": "Physics",
+   "folder": "L01",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 25,
+   "laptops": false,
+   "big": "How much water makes the best rocket?",
+   "blurb": "Bricks, a bicycle pump and a fizzy drink bottle. Six teams each load a different amount of water, launch from the pitch and find out who picked the perfect fuel.",
+   "learn": [
+    "Students will run a fair test with one thing that changes.",
+    "Students will plot a class graph and find the best amount of water.",
+    "Students will explain what pushes a rocket up."
+   ],
+   "hook": [
+    "The rolling teacher",
+    "Sit on a chair with wheels in a clear space, holding a heavy bag or a PE medicine ball. Lift your feet.",
+    "Ask the class to vote: \"Will I go forwards, backwards or nowhere?\"",
+    "Throw the bag firmly forwards to a student who is ready to catch it, or onto a mat. You roll backwards.",
+    "Say: \"I pushed the bag. The bag pushed me. That is all a rocket does. Today you will build one.\""
+   ],
+   "plan": [
+    [
+     "0–3",
+     "Predict",
+     "Show the big question. Students finish the sentence on their worksheet."
+    ],
+    [
+     "3–7",
+     "Hook: the rolling teacher",
+     "Throw a heavy bag from a chair with wheels, and roll backwards."
+    ],
+    [
+     "7–20",
+     "Build the rocket",
+     "Teams cut out three fins, tape them on and name their rocket."
+    ],
+    [
+     "20–25",
+     "Set up",
+     "Give out the water amounts, read the launch safety card aloud, and walk to the pitch."
+    ],
+    [
+     "25–43",
+     "Launch",
+     "Two launches for each team, one pad at a time. Teams time every flight."
+    ],
+    [
+     "43–47",
+     "Walk back",
+     "Collect the rockets, corks and canes. Go inside."
+    ],
+    [
+     "47–55",
+     "Share and explain",
+     "Class board, graph, share questions, science slide and the gap-fill."
+    ],
+    [
+     "55–60",
+     "Exit ticket and portfolio",
+     "Exit ticket and Lesson 1 portfolio page."
+    ]
+   ],
+   "equipment": [
+    [
+     "2 litre fizzy drink bottles, empty",
+     "7",
+     "1 per team and a spare. Plain, clean and undented. Never use water bottles or milk bottles"
+    ],
+    [
+     "Fin templates",
+     "6",
+     "Print fin-template.pdf on card. Cereal boxes also work"
+    ],
+    [
+     "Strong tape",
+     "3 rolls",
+     "Duct tape or parcel tape"
+    ],
+    [
+     "Scissors",
+     "6",
+     ""
+    ],
+    [
+     "Launch kits",
+     "2",
+     "Each: a pump with a pressure gauge, a ball needle, a cork cut to about 2 cm, 2 bricks and 3 garden canes"
+    ],
+    [
+     "Safety goggles",
+     "8",
+     "For everyone at a pad"
+    ],
+    [
+     "Measuring jugs",
+     "2",
+     "1 at each pad"
+    ],
+    [
+     "Bucket of water",
+     "2",
+     "About 10 litres in all"
+    ],
+    [
+     "Stopwatches",
+     "6",
+     ""
+    ],
+    [
+     "Cones",
+     "8",
+     "To mark the 20 m line"
+    ],
+    [
+     "Heavy bag or medicine ball, and a chair with wheels",
+     "1",
+     "For the hook"
+    ]
+   ],
+   "before": [
+    "Make one launcher and test it with 500 ml of water. Do this before you promise anyone a launch.",
+    "To make a launcher, cut a cork or rubber bung to about 2 cm, so the ball needle just pokes through. It must be a tight fit in the bottle neck.",
+    "Set two bricks about 6 cm apart, so that the shoulders of the bottle rest on them and the neck hangs between. Push three canes into the grass around it as a guide.",
+    "Walk the pitch and mark the 20 m line with cones.",
+    "Check the forecast. If it is wet or windy, teach Lesson 2 first."
+   ],
+   "safety": [
+    "Do your own risk assessment first, and ask for permission to use the pitch. You need open grass at least 60 m across, away from roads, cars, windows and overhead wires. NPL warns that rockets can land up to 100 m away, so check downwind too.",
+    "The teacher controls both pads. Launch from one pad at a time. Nobody walks onto the range until you call it clear.",
+    "Use only fizzy drink bottles, which are made to hold pressure. Throw out any bottle that is dented or scratched, or that has had about 10 launches.",
+    "Use a pump with a gauge. Stop at 50 psi (3.4 bar). NASA advises about 50 psi for bottles like these.",
+    "If a rocket does not launch, it is still under pressure. Everyone stays back for 60 seconds. Then you, in goggles, open the hose at the pump end to let the air out before you go near it.",
+    "The pumper wears goggles, stands at the full length of the hose and never leans over the rocket. A longer hose is better.",
+    "No hard or sharp noses. Use soft material only.",
+    "Do not launch in strong wind or near thunder.",
+    "For the hook, keep the floor clear behind you, throw gently and keep the class to the sides."
+   ],
+   "explain": "Pumping squashes air into the bottle. When the cork pops out, the squashed air pushes the water down through the neck, and the water pushes the rocket up. With no water there is only light air to throw, so the push is small. With too much water the rocket is heavy, and there is little squashed air to do the work. The best amount is in between, usually a quarter to a third of the bottle.",
+   "expect": "We worked these out with a computer model of a 2 litre rocket that launches at about 30 psi. Air only: about 1 second. 250 ml: just under 4 seconds. 500 ml and 750 ml: just over 4 seconds. 1000 ml: 3 to 4 seconds. 1500 ml: about 1 second, and it may hardly leave the pad. Real flights vary, because the cork lets go at a different pressure each time. The best result should be somewhere from 400 to 800 ml.",
+   "tips": [
+    "Launch the 1500 ml rocket first. It is a flop, and it gets a laugh. Save 500 ml for last.",
+    "Everyone near the pad gets wet. Tell students to bring coats.",
+    "Give the spectators a job: they all shout the countdown and vote on the height."
+   ],
+   "extension": "Plan a second test to find the best amount more exactly. Which amounts would you try?",
+   "home": "Use the class results to draw the graph and find the best amount of water.",
+   "keywords": [
+    [
+     "Thrust",
+     "The push that drives a rocket forwards."
+    ],
+    [
+     "Pressure",
+     "How hard something pushes on each bit of a surface."
+    ],
+    [
+     "Reaction",
+     "When you push on something, it pushes back just as hard."
+    ],
+    [
+     "Fair test",
+     "Changing one thing and keeping everything else the same."
+    ],
+    [
+     "Optimum",
+     "The best amount. Not too much and not too little."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "fin-template.pdf",
+     "title": "Fin template",
+     "note": "Three fins and a spare, full size",
+     "teacher": false
+    },
+    {
+     "file": "launch-safety-card.pdf",
+     "title": "Launch safety card",
+     "note": "The rules and the launch steps",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, sentence starters and worked steps",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Gives away the key idea, so put it up afterwards",
+     "teacher": true
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Fly Straight",
+   "topic": "Physics",
+   "folder": "L02",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "What makes a rocket fly straight?",
+   "blurb": "Some rockets soar and some do cartwheels. Teams fire paper rockets with a puff of air, find out what fins and nose weight do, then land one on Mars.",
+   "learn": [
+    "Students will test how fins change the way a rocket flies.",
+    "Students will find the balance point of a rocket.",
+    "Students will use the results to improve a bottle rocket."
+   ],
+   "hook": [
+    "Straight or silly?",
+    "Before class, make one rocket with no fins and one with four.",
+    "Hold them up. Ask the class to vote on which will go further.",
+    "Blow each one from your own straw, across the front of the room and away from students.",
+    "Say: \"Launch day is coming. You have 50 minutes to work out how to make yours fly straight.\""
+   ],
+   "plan": [
+    [
+     "0–3",
+     "Predict",
+     "Show the big question. Students finish the sentence on their worksheet."
+    ],
+    [
+     "3–7",
+     "Hook: straight or silly?",
+     "Fire a rocket with no fins, then one with four. Vote first."
+    ],
+    [
+     "7–10",
+     "Set up",
+     "Mark the firing line. Go through the rules. Give out goggles, sheets and straws."
+    ],
+    [
+     "10–18",
+     "Build",
+     "Each student builds one paper rocket. The four in a team have 0, 2, 3 and 4 fins."
+    ],
+    [
+     "18–32",
+     "Fin test",
+     "Three flights each, fired in waves. Teams measure, find averages and score the flight."
+    ],
+    [
+     "32–42",
+     "Land on Mars",
+     "Teams build one best rocket and get three shots at the hoop."
+    ],
+    [
+     "42–51",
+     "Upgrade the bottle rocket",
+     "Teams choose two upgrades and fit them. One team at a time does the swing test at the front."
+    ],
+    [
+     "51–56",
+     "Share and explain",
+     "Share questions, science slide and the gap-fill."
+    ],
+    [
+     "56–60",
+     "Exit ticket and portfolio",
+     "Exit ticket, and finish the portfolio page at home if needed."
+    ]
+   ],
+   "equipment": [
+    [
+     "Paper rocket sheets",
+     "10",
+     "Print paper-rockets.pdf. Each page makes 3 rockets"
+    ],
+    [
+     "Paper straws, ordinary width",
+     "30",
+     "1 each and spares. They must be thinner than a pencil"
+    ],
+    [
+     "Pencils",
+     "24",
+     ""
+    ],
+    [
+     "Clear tape",
+     "6 rolls",
+     ""
+    ],
+    [
+     "Scissors",
+     "12",
+     ""
+    ],
+    [
+     "Safety goggles",
+     "24",
+     ""
+    ],
+    [
+     "Metre sticks or tape measures",
+     "6",
+     ""
+    ],
+    [
+     "Hoops or loops of string",
+     "3",
+     "These are Mars"
+    ],
+    [
+     "Modelling clay",
+     "200 g",
+     "About 30 g for each bottle rocket"
+    ],
+    [
+     "String",
+     "8 m",
+     "For the swing test"
+    ],
+    [
+     "Card, scrap paper and strong tape",
+     "A few",
+     "For upgrades"
+    ]
+   ],
+   "before": [
+    "Check that your straws slide inside a tube rolled round a pencil.",
+    "Mark a firing line with tape. Clear 6 to 8 metres in front of it. A corridor or hall is ideal.",
+    "Make the two hook rockets."
+   ],
+   "safety": [
+    "Goggles on for everyone while rockets are flying. Fire in one direction only, in waves.",
+    "Each student uses one straw, never shares it, and bins it afterwards.",
+    "Students should breathe out only through the straw. Anyone who feels light-headed should stop and rest. Offer another job to students with asthma or a chest infection.",
+    "Do the swing test one team at a time, with an empty bottle, in a clear space. Check the knot and tape.",
+    "Keep the noses soft on both kinds of rocket."
+   ],
+   "explain": "A flying rocket turns about its balance point, called the centre of mass. If the rocket swings sideways, air pushes on the fins at the back and turns it straight again. Weight at the nose moves the balance point forwards, so the fins have more turning effect. That is why good rockets are heavy at the front and have fins at the back.",
+   "expect": "The rocket with no fins usually tumbles and drops after 1 to 3 metres. Two fins often roll or wobble. Three or four fins fly straight, often 4 to 8 metres. These are estimates and depend on the puff. Three fins and four fins are close, and four may be a little shorter because of drag.",
+   "tips": [
+    "Fire in waves with a loud countdown. It is safer and much more fun.",
+    "Let students decorate their rockets only after the first flight.",
+    "Doing this lesson on its own? Use the last 9 minutes for a second Mars round with the hoop further away."
+   ],
+   "extension": "Does the size of the fins matter? Make two rockets with four fins, one with small fins and one with big ones, and compare them.",
+   "home": "Make paper darts with and without a paper clip on the nose, and explain which flies better.",
+   "keywords": [
+    [
+     "Stable",
+     "Goes back to flying straight after a wobble."
+    ],
+    [
+     "Centre of mass",
+     "The balance point of an object."
+    ],
+    [
+     "Drag",
+     "Air pushing against something that is moving."
+    ],
+    [
+     "Fin",
+     "A flat blade that keeps a rocket pointing the right way."
+    ],
+    [
+     "Average",
+     "Add up the results and divide by how many there are."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "paper-rockets.pdf",
+     "title": "Paper rocket sheet",
+     "note": "Three rockets on each page, full size",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, sentence starters and worked steps",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Gives away the key idea, so put it up afterwards",
+     "teacher": true
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Launch Day",
+   "topic": "Earth and space",
+   "folder": "L03",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 25,
+   "laptops": false,
+   "big": "How high did it really go?",
+   "blurb": "Mission control is go. Teams launch their upgraded rockets, track them with home-made height finders and use one bit of maths to prove who touched the sky.",
+   "learn": [
+    "Students will make a tool that measures the height of a rocket.",
+    "Students will run a safe launch as a crew.",
+    "Students will compare a prediction with a measurement."
+   ],
+   "hook": [
+    "Go or no go?",
+    "Set up a pretend pad at the front of the room: an empty rocket on two bricks, with three mistakes. For example, one fin is hanging off, your goggles are on your head, and you are leaning over the rocket.",
+    "Read out the go or no go list in your best mission control voice.",
+    "Teams shout \"NO GO!\" and name the mistake.",
+    "Fix all three. Say: \"All stations are go. Now let us do it for real.\""
+   ],
+   "plan": [
+    [
+     "0–3",
+     "Predict",
+     "Show the big question. Teams choose their water and predict a height."
+    ],
+    [
+     "3–7",
+     "Hook: go or no go?",
+     "Teams spot three mistakes at a pretend launch pad."
+    ],
+    [
+     "7–17",
+     "Make a height finder",
+     "Two for each team. Practise on the ceiling."
+    ],
+    [
+     "17–22",
+     "Set up",
+     "Show the range plan, read the safety card aloud, and walk to the pitch."
+    ],
+    [
+     "22–45",
+     "Launch",
+     "Two launches for each team, one pad at a time, with the go or no go check."
+    ],
+    [
+     "45–49",
+     "Walk back",
+     "Clear the pitch and go inside."
+    ],
+    [
+     "49–55",
+     "Share and explain",
+     "Work out heights, fill in the awards board, science slide."
+    ],
+    [
+     "55–60",
+     "Exit ticket and awards",
+     "Exit ticket, awards and certificates. Finish the portfolio page at home."
+    ]
+   ],
+   "equipment": [
+    [
+     "Bottle rockets",
+     "6",
+     "From Lesson 1, with upgrades"
+    ],
+    [
+     "Launch kits",
+     "2",
+     "Each: a pump with a pressure gauge, a ball needle, a cork cut to about 2 cm, 2 bricks and 3 garden canes"
+    ],
+    [
+     "Safety goggles",
+     "8",
+     "For everyone at a pad"
+    ],
+    [
+     "Height finder sheets",
+     "12",
+     "Print height-finder.pdf on card. 2 for each team"
+    ],
+    [
+     "Straws",
+     "12",
+     ""
+    ],
+    [
+     "String and washers or paper clips",
+     "12 of each",
+     "25 cm of string each"
+    ],
+    [
+     "Mission control sheets",
+     "6",
+     "Print mission-control.pdf"
+    ],
+    [
+     "Stopwatches",
+     "6",
+     ""
+    ],
+    [
+     "Measuring jugs and buckets of water",
+     "2 of each",
+     "1 at each pad"
+    ],
+    [
+     "Clipboards",
+     "6",
+     ""
+    ],
+    [
+     "Cones and a long tape measure",
+     "8 and 1",
+     "To mark the 10 m ring and the 20 m line"
+    ],
+    [
+     "Tape and spare card",
+     "1 set",
+     "For repairs"
+    ]
+   ],
+   "before": [
+    "Check the forecast. Have a second date ready.",
+    "Measure and mark the 20 m line with cones.",
+    "Check every bottle. Do not fly one that is dented, scratched or creased.",
+    "Test both launchers. Bring spare corks and a spare needle.",
+    "Fill in the team names on the certificates."
+   ],
+   "safety": [
+    "Do your own risk assessment first, and ask for permission to use the pitch. You need open grass at least 60 m across, away from roads, cars, windows and overhead wires. NPL warns that rockets can land up to 100 m away, so check downwind too.",
+    "The teacher controls both pads. Launch from one pad at a time. Nobody walks onto the range until you call it clear.",
+    "Use only fizzy drink bottles, which are made to hold pressure. Throw out any bottle that is dented or scratched, or that has had about 10 launches.",
+    "Use a pump with a gauge. Stop at 50 psi (3.4 bar). NASA advises about 50 psi for bottles like these.",
+    "If a rocket does not launch, it is still under pressure. Everyone stays back for 60 seconds. Then you, in goggles, open the hose at the pump end to let the air out before you go near it.",
+    "The pumper wears goggles, stands at the full length of the hose and never leans over the rocket. A longer hose is better.",
+    "No hard or sharp noses. Use soft material only.",
+    "Do not launch in strong wind or near thunder.",
+    "Never point a height finder at the sun. Stand with the sun behind the trackers."
+   ],
+   "explain": "The launch pad, the rocket and the tracker's eye make a right-angled triangle. The tracker stands 20 metres away and measures the angle up to the rocket. Maths, or the table, turns that angle into a height. Then you add 1.5 metres for the height of the tracker's eyes. The hang time gives a second check, because a rocket that goes higher takes longer to come down.",
+   "expect": "Most rockets should reach about 10 to 25 metres, with a hang time of 3 to 4.5 seconds. That gives angles of about 25° to 50° from 20 metres. Two trackers often differ by 5° or more. These figures come from a computer model and have not been measured in a school. Extra nose weight usually makes a wobbly rocket go higher, but too much can lower it.",
+   "tips": [
+    "Invite another class, the principal or the first years to watch from mission control.",
+    "Take photos on the school camera for the TY noticeboard.",
+    "Launch the rocket with the most entertaining name last.",
+    "Wet or windy? Teach the height finder part inside by measuring the school building or the gym, and keep the launches for another day."
+   ],
+   "extension": "Work out the height from the hang time as well: 1.2 × time × time. How close is it to your angle answer?",
+   "home": "Make a height finder from paper and measure a tree, a house or a goalpost.",
+   "keywords": [
+    [
+     "Angle",
+     "How far you turn between two directions, in degrees."
+    ],
+    [
+     "Estimate",
+     "A sensible guess based on what you know."
+    ],
+    [
+     "Error",
+     "The gap between a measurement and the true value."
+    ],
+    [
+     "Satellite",
+     "Something that goes round a planet."
+    ],
+    [
+     "Orbit",
+     "The path of something going round a planet or star."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "height-finder.pdf",
+     "title": "Height finder and table",
+     "note": "Full-size template and height table",
+     "teacher": false
+    },
+    {
+     "file": "mission-control.pdf",
+     "title": "Mission control sheet",
+     "note": "Go or no go list and launch log",
+     "teacher": false
+    },
+    {
+     "file": "awards-board.pdf",
+     "title": "Awards board",
+     "note": "Results and awards on one page",
+     "teacher": true
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, sentence starters and worked steps",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Gives away the key idea, so put it up afterwards",
+     "teacher": true
+    }
+   ]
+  }
+ ]
+}

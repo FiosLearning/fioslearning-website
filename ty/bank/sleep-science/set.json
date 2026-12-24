@@ -1,0 +1,692 @@
+{
+ "id": "sleep-science",
+ "title": "Sleep Science",
+ "kind": "unit",
+ "icon": "😴",
+ "blurb": "Four lessons in which students become sleep scientists and run a real seven-night study on themselves. Includes a sleep-mask design contest and the most boring night shift ever.",
+ "big_idea": "Sleep is not wasted time. We can measure what it does for us, and use the evidence to change our habits.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Unit teacher guide",
+   "note": "How to run the unit",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Everything for all four lessons",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print and how many",
+   "teacher": true
+  },
+  {
+   "file": "portfolio.pdf",
+   "title": "Student portfolio",
+   "note": "One page for each lesson, and a reflection",
+   "teacher": false
+  },
+  {
+   "file": "certificate.pdf",
+   "title": "Certificate",
+   "note": "A4 landscape",
+   "teacher": false
+  },
+  {
+   "file": "note-for-home.pdf",
+   "title": "Note for home",
+   "note": "Tells parents about the sleep diary",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "title": "The Sleep Lab Opens",
+   "topic": "Biology",
+   "folder": "L01",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "How well does your class really sleep, and how could we find out?",
+   "blurb": "Teams gamble their \"Zs\" on strange claims about sleep, then design a real study. Every student becomes a scientist and a test subject for the next seven nights.",
+   "learn": [
+    "Sort sleep facts from sleep myths.",
+    "Turn a hunch into a question you can test.",
+    "Set up a fair and private seven-night study."
+   ],
+   "hook": [
+    "The boy who stayed awake",
+    "In 1964, a 17-year-old in San Diego stayed awake for a school project.",
+    "He lasted 264 hours. That is 11 days.",
+    "He got moody, forgot things and saw things that were not there.",
+    "How long do you think he slept afterwards? Write down your guess. You find out in Lesson 4."
+   ],
+   "plan": [
+    [
+     "0–3",
+     "Predict",
+     "Students write how many hours they think the class sleeps on a school night."
+    ],
+    [
+     "3–8",
+     "Hook: the boy who stayed awake",
+     "Tell the story of Randy Gardner. Students write a guess for how long he slept afterwards. Do not reveal it."
+    ],
+    [
+     "8–12",
+     "Set up",
+     "Teams of four, roles, and 20 Zs each on the score sheet."
+    ],
+    [
+     "12–28",
+     "Bet Your Zs",
+     "Eight claims at about two minutes each. 30 seconds to argue, place a bet of 1 to 5, hold up TRUE or FALSE, reveal."
+    ],
+    [
+     "28–36",
+     "The science",
+     "Sleep stages slide and key words. Students go first with \"We found...\"."
+    ],
+    [
+     "36–52",
+     "Design our study",
+     "Teams choose a question, write a hypothesis and check the diary together. Fill in a practice row. Agree the rules."
+    ],
+    [
+     "52–60",
+     "Exit ticket and portfolio",
+     "Exit ticket, Lesson 1 portfolio page. Hand out diaries and the note for home."
+    ]
+   ],
+   "equipment": [
+    [
+     "True and false cards",
+     "6 of each",
+     "From bet-cards.pdf"
+    ],
+    [
+     "Sleep diaries",
+     "24",
+     "From sleep-diary.pdf, one per student"
+    ],
+    [
+     "Note for home",
+     "24",
+     "From the shared folder"
+    ],
+    [
+     "Envelope or box",
+     "1",
+     "To collect codes and diaries"
+    ]
+   ],
+   "before": [
+    "Print and cut the true and false cards, and print the diaries.",
+    "Send the note for home, or hand it out today.",
+    "Pick your seven nights. Start tonight, and teach Lesson 4 after the seventh night."
+   ],
+   "safety": [
+    "Sleep can be a sensitive topic. Some students sleep badly because of worry, illness, caring duties, a baby in the house or where they live. Never ask why someone sleeps badly in front of the class. Have your school's support contacts ready, and suggest a parent and GP for ongoing sleep problems.",
+    "Nobody should cut their sleep for this study. Students record their normal nights.",
+    "Taking part in the diary is optional. Anyone who opts out uses the sample data in Lesson 4 and misses nothing.",
+    "Students make up their own code. Do not keep a list of who has which code."
+   ],
+   "explain": "Sleep has stages. Most deep sleep comes early in the night and most REM sleep comes near morning. Teenagers need about 8 to 10 hours, but their body clocks run late, so school mornings cut their sleep short.",
+   "expect": "Most teams lose Zs on the spiders and on \"teenagers need the same sleep as adults\". Good hypotheses name two things you can measure, such as \"Students who sleep more on school nights will feel more alert at 11 am\". Randy Gardner slept for 14 hours and 46 minutes. Keep it secret until Lesson 4.",
+   "tips": [
+    "Keep the bets quick. A loud countdown stops long arguments.",
+    "Remind the class about diaries on day 2 or 3. That is when people forget.",
+    "Fill in a diary yourself and share it. Students love to see it."
+   ],
+   "extension": "Write a ninth claim about sleep that would fool the class. Say how you would check it.",
+   "home": "Learn the sleep stages, then set up and start your own sleep diary.",
+   "keywords": [
+    [
+     "Hypothesis",
+     "An idea you can test."
+    ],
+    [
+     "Sleep diary",
+     "A daily record of your sleep."
+    ],
+    [
+     "REM sleep",
+     "The stage with the most vivid dreams."
+    ],
+    [
+     "Anonymous",
+     "Nobody can tell who it is about."
+    ],
+    [
+     "Sample",
+     "The group of people you study."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "bet-cards.pdf",
+     "title": "True and false cards",
+     "note": "One set per team",
+     "teacher": false
+    },
+    {
+     "file": "sleep-diary.pdf",
+     "title": "Sleep diary",
+     "note": "Seven nights, one per student",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, sentence starters and worked steps",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Gives away the key idea, so put it up afterwards",
+     "teacher": true
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Blackout",
+   "topic": "Physics",
+   "folder": "L02",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 15,
+   "laptops": false,
+   "big": "What does light do to your body clock, and which material blocks it best?",
+   "blurb": "A sleep company wants the darkest, comfiest mask in Ireland. Teams test materials with a home-made light meter, build a mask on a budget, and face the Blackout Test.",
+   "learn": [
+    "Test how well materials block light.",
+    "Design and build a mask to a budget.",
+    "Explain how light sets the body clock."
+   ],
+   "hook": [
+    "The strangest alarm clock",
+    "Imagine a week in a cave: no clock, no phone, no daylight.",
+    "Would you still get sleepy at the same time each day?",
+    "People who tried it drifted later, a little more each day.",
+    "So what usually resets the clock? Look out the window."
+   ],
+   "plan": [
+    [
+     "0–3",
+     "Predict",
+     "Show the materials. Students choose a winner and give a reason."
+    ],
+    [
+     "3–7",
+     "Hook: the strangest alarm clock",
+     "Ask the cave question. Take ideas. Daylight is the answer they need by the end."
+    ],
+    [
+     "7–11",
+     "Set up",
+     "Roles, safety points, and one demonstration of the paper light meter."
+    ],
+    [
+     "11–25",
+     "Test the materials",
+     "Lights down. Teams test six materials, one layer each, then one double layer of their choice."
+    ],
+    [
+     "25–43",
+     "Build the mask",
+     "€10 budget. Teams plan, buy, build and check the fit."
+    ],
+    [
+     "43–50",
+     "The Blackout Test",
+     "Swap masks with another team for a fair score. Work out the total."
+    ],
+    [
+     "50–60",
+     "Share, exit ticket and pack down",
+     "Science slide, exit ticket, Lesson 2 portfolio page and clean-up. Check diaries are going well."
+    ]
+   ],
+   "equipment": [
+    [
+     "Torches (LED)",
+     "6",
+     "All the same if you can. No lasers"
+    ],
+    [
+     "White paper, cut in 10 cm squares",
+     "60",
+     "10 per team, the \"light meter\""
+    ],
+    [
+     "Kitchen foil",
+     "1 roll",
+     ""
+    ],
+    [
+     "Black card",
+     "6 A4 sheets",
+     ""
+    ],
+    [
+     "Felt, dark",
+     "6 A4 pieces",
+     "Craft or discount shop"
+    ],
+    [
+     "Tissue paper or tissues",
+     "1 pack",
+     ""
+    ],
+    [
+     "J-cloths",
+     "1 pack",
+     ""
+    ],
+    [
+     "Cotton pads",
+     "1 pack",
+     "For padding"
+    ],
+    [
+     "Elastic or wool",
+     "10 m",
+     "40 cm per mask"
+    ],
+    [
+     "Scissors, rulers, tape",
+     "6 of each",
+     ""
+    ],
+    [
+     "Staplers",
+     "2",
+     "Cover the staples with tape"
+    ]
+   ],
+   "before": [
+    "Cut the paper squares and six 10 cm test squares of each material.",
+    "Make the room dim: blinds down, half the lights off. It does not have to be black.",
+    "Set up a shop at the front with the price list on the slide.",
+    "Try one test, so that you know what \"no light\" looks like in your room."
+   ],
+   "safety": [
+    "LED torches can be very bright. Nobody looks into the beam: students look at the paper from about 50 cm away.",
+    "Dim the room, but keep it light enough to walk safely. Clear bags first.",
+    "Cover staples with tape. Elastic should be loose. Masks are for lying still, not for walking around.",
+    "Do not share a mask between students without a clean tissue layer.",
+    "Remind students that a mask is not a cure for sleep problems."
+   ],
+   "explain": "Light travels through some materials and is stopped by others. Light entering your eyes in the evening holds back melatonin, the body's signal for sleep. In many teenagers this signal already comes later than in adults.",
+   "expect": "Foil and black card need 0 sheets: nothing gets through one layer. Felt usually needs a few sheets, because light leaks between the fibres. J-cloth and tissue need the most. Your numbers depend on the torch and the room. The usual surprise is that the best material makes a poor mask if light leaks in around the nose.",
+   "tips": [
+    "The nose gap is the real engineering problem. Let teams find it themselves.",
+    "Foil on the outside, something soft on the inside is a strong design.",
+    "Ask about diaries at the door: \"Thumbs up if yours is filled in.\" No details."
+   ],
+   "extension": "A company wants to sell your mask for €8. Work out your profit per mask, and design the slogan.",
+   "home": "Test household materials with a torch and do a light check of your bedroom.",
+   "keywords": [
+    [
+     "Opaque",
+     "Lets no light through."
+    ],
+    [
+     "Translucent",
+     "Lets some light through, scattered."
+    ],
+    [
+     "Transparent",
+     "Lets light through clearly."
+    ],
+    [
+     "Melatonin",
+     "The body's signal for sleep."
+    ],
+    [
+     "Body clock",
+     "The 24-hour timer in your brain."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, sentence starters and worked steps",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Gives away the key idea, so put it up afterwards",
+     "teacher": true
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "The Night Shift",
+   "topic": "Biology",
+   "folder": "L03",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "What happens to your attention when a job is long, dull and late at night?",
+   "blurb": "Students clock in for the most boring night shift ever, hunting for faults in a stream of numbers. Then they measure their own slip-ups and investigate six tired people in trouble.",
+   "learn": [
+    "Measure how your own attention changes over time.",
+    "Work out how far a car travels during a microsleep.",
+    "Use evidence to explain mistakes made by tired people."
+   ],
+   "hook": [
+    "Clock in",
+    "It is 3 am. You work in the control room of a power station.",
+    "Nothing has happened for five hours. Nothing ever happens.",
+    "But if you miss a fault, the lights go out all over Ireland.",
+    "Your shift starts now. No talking."
+   ],
+   "plan": [
+    [
+     "0–3",
+     "Predict",
+     "Students predict which block of the shift will be worst."
+    ],
+    [
+     "3–8",
+     "Hook: clock in",
+     "Dim the lights. Read the hook slowly. Hand out the number sheets face down."
+    ],
+    [
+     "8–18",
+     "The night shift",
+     "Practise one row. Then 40 rows, 10 seconds each, in silence (about 7 minutes). Say \"next\" in a dull voice."
+    ],
+    [
+     "18–28",
+     "Mark it",
+     "Show the answer slides. Students count their misses in each block. Add up the class totals."
+    ],
+    [
+     "28–35",
+     "Microsleep maths",
+     "Students calculate the distances, then pace one out in the corridor or yard."
+    ],
+    [
+     "35–50",
+     "The case files",
+     "One case per team. Eight minutes to investigate, then one minute each to report."
+    ],
+    [
+     "50–60",
+     "Share, exit ticket and portfolio",
+     "Science slide, gap-fill, exit ticket and Lesson 3 portfolio page."
+    ]
+   ],
+   "equipment": [
+    [
+     "Control room sheets",
+     "24",
+     "From control-room-sheet.pdf"
+    ],
+    [
+     "Case files",
+     "1 set of 6",
+     "From case-files.pdf"
+    ],
+    [
+     "Clock with a second hand",
+     "1",
+     "Or a timer on your computer"
+    ],
+    [
+     "Calculators",
+     "6",
+     ""
+    ],
+    [
+     "Metre stick or trundle wheel",
+     "1",
+     "For pacing out the microsleep. Counting big steps works too"
+    ]
+   ],
+   "before": [
+    "Print 24 control room sheets and one set of case files.",
+    "Find a safe place to pace out 14 metres: a corridor, hall or yard. Never a road or a car park.",
+    "Have a clock with a second hand where you can see it."
+   ],
+   "safety": [
+    "Sleep can be a sensitive topic. Some students sleep badly because of worry, illness, caring duties, a baby in the house or where they live. Never ask why someone sleeps badly in front of the class. Have your school's support contacts ready, and suggest a parent and GP for ongoing sleep problems.",
+    "The driving facts can upset anyone affected by a crash. Check first, and leave out the maths on cars if you need to. You can use a train instead.",
+    "Pace out distances in a corridor, hall or yard, away from traffic.",
+    "The six case files are invented."
+   ],
+   "explain": "Attention fades during long, dull jobs, and it is worse when you are short of sleep or awake at the wrong time for your body clock. A microsleep lasts only seconds, but at 100 km/h a car covers about 28 metres every second.",
+   "expect": "There are 8 faults in each block, 32 in all. Most classes miss more in blocks 3 and 4, but some improve with practice, so blocks 1 and 4 can look alike. Say so: practice and tiredness pull in opposite directions. It is only a 7-minute shift in the daytime, so the effect is small.",
+   "tips": [
+    "Be as boring as you can. It makes the test work, and they will laugh about it afterwards.",
+    "Never show one student's score. Use class totals for each block.",
+    "Fast finisher teams can take a second case file."
+   ],
+   "extension": "A drink has 160 mg of caffeine. Half is gone after 5 hours. How much is left 10 hours after you drink it? What about 15 hours?",
+   "home": "Do the short vigilance test, work out some microsleep distances, and solve one case.",
+   "keywords": [
+    [
+     "Attention",
+     "Keeping your mind on one thing."
+    ],
+    [
+     "Microsleep",
+     "A sleep of a few seconds."
+    ],
+    [
+     "Fatigue",
+     "Being very tired in body or mind."
+    ],
+    [
+     "Alert",
+     "Awake and ready to react."
+    ],
+    [
+     "Half-life",
+     "The time for half of something to go."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "control-room-sheet.pdf",
+     "title": "Control room sheet",
+     "note": "40 rows of numbers, one per student",
+     "teacher": false
+    },
+    {
+     "file": "case-files.pdf",
+     "title": "Case files",
+     "note": "Six tired people in trouble",
+     "teacher": false
+    },
+    {
+     "file": "control-room-answers.pdf",
+     "title": "Control room answers",
+     "note": "Every fault marked",
+     "teacher": true
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, sentence starters and worked steps",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Gives away the key idea, so put it up afterwards",
+     "teacher": true
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "The Big Reveal",
+   "topic": "Science skills",
+   "folder": "L04",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": true,
+   "big": "What did seven nights of data tell us, and what should change?",
+   "blurb": "The diaries come back. Teams turn a pile of numbers into graphs, find out if their hypothesis was right, and launch a campaign to help first years sleep better.",
+   "learn": [
+    "Turn raw data into a clear graph.",
+    "Decide if the evidence supports your hypothesis.",
+    "Use evidence to persuade somebody."
+   ],
+   "hook": [
+    "The answer you waited for",
+    "Remember the boy who stayed awake for 264 hours?",
+    "Find your guess from Lesson 1.",
+    "He slept for 14 hours and 46 minutes. Then he got up.",
+    "Who was closest? Now for our own data."
+   ],
+   "plan": [
+    [
+     "0–3",
+     "Predict",
+     "Students predict whether their hypothesis will hold up."
+    ],
+    [
+     "3–6",
+     "Hook: the answer you waited for",
+     "Reveal the 14 hours 46 minutes. A small prize for the closest guess."
+    ],
+    [
+     "6–14",
+     "Collect the data",
+     "Students work out their averages and write them on a slip with their code. Shuffle the slips and type them in."
+    ],
+    [
+     "14–28",
+     "Make the graph",
+     "Teams plot the class data, or the sample data, by hand or on a laptop, and judge the hypothesis."
+    ],
+    [
+     "28–34",
+     "What does it mean?",
+     "Science slide. The Critics ask the hard questions."
+    ],
+    [
+     "34–52",
+     "The campaign",
+     "Ten minutes to make a poster or a 30-second radio advert for first years. Then one-minute pitches and a vote."
+    ],
+    [
+     "52–60",
+     "Exit ticket and portfolio",
+     "Exit ticket, the last portfolio page, and certificates."
+    ]
+   ],
+   "equipment": [
+    [
+     "Completed sleep diaries",
+     "24",
+     "Brought back by students"
+    ],
+    [
+     "Paper slips",
+     "24",
+     "For the anonymous averages"
+    ],
+    [
+     "Sample data sheets",
+     "6",
+     "From sample-data.pdf"
+    ],
+    [
+     "Laptops",
+     "6",
+     "Optional, for graphs in a spreadsheet"
+    ],
+    [
+     "A3 paper",
+     "6 sheets",
+     "For the campaign"
+    ],
+    [
+     "Markers, rulers, calculators",
+     "6 of each",
+     ""
+    ]
+   ],
+   "before": [
+    "Remind students the day before to bring their diaries.",
+    "Print the sample data. Use it if you have fewer than about 12 diaries, or if anyone would rather not share.",
+    "Set up a spreadsheet with four columns: code, school nights, weekend, alertness."
+   ],
+   "safety": [
+    "Sleep can be a sensitive topic. Some students sleep badly because of worry, illness, caring duties, a baby in the house or where they live. Never ask why someone sleeps badly in front of the class. Have your school's support contacts ready, and suggest a parent and GP for ongoing sleep problems.",
+    "Shuffle the slips before you read them out. Leave out any value so unusual that it would point to one student.",
+    "If a slip worries you, follow your school's child protection and pastoral procedures.",
+    "Destroy the diaries and slips after the lesson, or give them back."
+   ],
+   "explain": "A scatter graph can show that two things, such as sleep and alertness, tend to change together. That is a correlation. It is a clue, not proof, because other things may be involved and one class is a small sample.",
+   "expect": "In the sample data, the average is 7.2 hours on school nights and 8.4 at weekends. 16 of the 24 students sleep less than 8 hours. They average 4.7 for alertness, against 6.6 for those with 8 hours or more. Your own class will be messier. A weak pattern, or none, is a real result.",
+   "tips": [
+    "If your class data shows no pattern, be delighted: it is the best chance to talk about how science really works.",
+    "Put the best posters in the first-year corridor.",
+    "Send the results to your year head. A real audience makes it matter."
+   ],
+   "extension": "Use the sample data to test another idea: do people who use a screen at bedtime on more nights sleep less?",
+   "home": "Graph the sample data, write a conclusion, and design a sleep poster.",
+   "keywords": [
+    [
+     "Average (mean)",
+     "Add up the values and divide by how many there are."
+    ],
+    [
+     "Scatter graph",
+     "A graph of points that shows how two things are linked."
+    ],
+    [
+     "Correlation",
+     "When two things change together."
+    ],
+    [
+     "Outlier",
+     "A point far away from the rest."
+    ],
+    [
+     "Conclusion",
+     "What the evidence tells you."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "sample-data.pdf",
+     "title": "Sample data",
+     "note": "A made-up class of 24, with questions",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, sentence starters and worked steps",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Gives away the key idea, so put it up afterwards",
+     "teacher": true
+    }
+   ]
+  }
+ ]
+}
