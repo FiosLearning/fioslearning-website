@@ -1,0 +1,1399 @@
+{
+ "id": "ocean-ireland",
+ "title": "Ocean Ireland",
+ "kind": "module",
+ "icon": "🌊",
+ "blurb": "Crews map a hidden seabed, beat the tide and hunt for buried plastic, picking up a secret of the sea each week. Then they build a working submersible and compete on Dive Day.",
+ "big_idea": "Most of Ireland is under the sea, and it takes clever science to explore it.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Module guide",
+   "note": "How to run the eight weeks, points, assessment and sources",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Shopping list, then every lesson",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print for a class of 24",
+   "teacher": true
+  },
+  {
+   "file": "rubric.pdf",
+   "title": "Rubric",
+   "note": "Five criteria, 20 marks",
+   "teacher": true
+  },
+  {
+   "file": "quiz-answers.pdf",
+   "title": "Quiz answers",
+   "note": "With a tiebreaker",
+   "teacher": true
+  },
+  {
+   "file": "shore-trip-guide.pdf",
+   "title": "Shore trip guide",
+   "note": "Optional trip to a real rocky shore, with a record sheet",
+   "teacher": true
+  },
+  {
+   "file": "captains-log.pdf",
+   "title": "Captain's Log",
+   "note": "Student booklet: one page a week, for the TY portfolio",
+   "teacher": false
+  },
+  {
+   "file": "role-cards.pdf",
+   "title": "Role cards",
+   "note": "One set per crew, swapped every week",
+   "teacher": false
+  },
+  {
+   "file": "support-sheets.pdf",
+   "title": "Support sheets",
+   "note": "One page a lesson for students who want more structure",
+   "teacher": false
+  },
+  {
+   "file": "quiz.pdf",
+   "title": "End-of-module quiz",
+   "note": "15 questions",
+   "teacher": false
+  },
+  {
+   "file": "leaderboard.pdf",
+   "title": "Leaderboard",
+   "note": "A3 wall chart for sea miles",
+   "teacher": false
+  },
+  {
+   "file": "certificate.pdf",
+   "title": "Certificate",
+   "note": "One for every student",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "folder": "L01",
+   "title": "Shoebox Sonar",
+   "topic": "Earth and space",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 25,
+   "laptops": false,
+   "big": "How do you map a seabed that nobody can see?",
+   "blurb": "Crews probe a sealed shoebox, turn the depths into a map and work out what is hiding on the seabed inside. Then they learn how real ships do it with sound.",
+   "learn": [
+    "Map a hidden seabed from depth readings.",
+    "Explain how sonar measures depth.",
+    "Use an echo time to work out a depth."
+   ],
+   "hook": [
+    "The other Ireland",
+    "Ask: \"Ireland owns land. It also has rights over the seabed around it. How big is that underwater part?\"",
+    "Vote with hands: about the same size as the island, 3 times bigger, or 10 times bigger.",
+    "Reveal: about 10 times the size of the island. Say: \"Most of Ireland is under the sea, and today you start exploring it.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The other Ireland. Vote, then reveal: about 10 times bigger."
+    ],
+    [
+     "5–13",
+     "Join the crew",
+     "Form crews of four. Each crew names its ship and takes role cards. Explain the mission: seven weeks of ocean science, then a dive contest with a submersible they build themselves."
+    ],
+    [
+     "13–35",
+     "Shoebox sonar",
+     "Each crew probes the 24 holes in a sealed box, records each depth and draws the seabed profile for row B."
+    ],
+    [
+     "35–43",
+     "Name that seabed",
+     "Crews match their map to the seabed cards and commit to an answer. Then lift the lids. 5 sea miles for a correct match."
+    ],
+    [
+     "43–53",
+     "Echo maths",
+     "Explain sonar (slides). Crews do the echo sums on the worksheet."
+    ],
+    [
+     "53–57",
+     "Captain's Log",
+     "Students fill in page 1 and write down Sub Secret 1."
+    ],
+    [
+     "57–60",
+     "Exit ticket and tidy",
+     "Three quick questions. Put lids back on so that boxes can be reused."
+    ]
+   ],
+   "equipment": [
+    [
+     "Shoeboxes with lids",
+     "6",
+     "All a similar depth, about 10 to 13 cm"
+    ],
+    [
+     "Things to build seabeds",
+     "See the box recipes",
+     "Books, small boxes, yogurt pots, scrunched paper, a glue stick"
+    ],
+    [
+     "Wooden skewers, points cut off",
+     "6, plus spares",
+     "Marked every 1 cm from the blunt end"
+    ],
+    [
+     "Masking tape",
+     "1 roll",
+     "Hold the seabed and the lid in place"
+    ],
+    [
+     "Seabed cards (seabed-cards.pdf)",
+     "6 sheets",
+     "One per crew"
+    ],
+    [
+     "Role cards (shared folder)",
+     "6 sets",
+     "Kept all module"
+    ],
+    [
+     "Captain's Log (shared folder)",
+     "24",
+     "One each, kept all module"
+    ],
+    [
+     "Colouring pencils",
+     "6 sets",
+     "Optional, for the depth map"
+    ]
+   ],
+   "before": [
+    "Build the six boxes using box-recipes.pdf. Tape everything down firmly.",
+    "Punch 24 holes in each lid: 3 rows (A, B, C) of 8. Label the rows and columns.",
+    "Cut the points off the skewers and mark every centimetre with a pen.",
+    "Put a letter from U to Z on each box and keep your own list of what is inside.",
+    "Print a Captain's Log for each student."
+   ],
+   "safety": [
+    "Skewers: cut the points off first. Probe gently and never point one at a face.",
+    "No peeking and no shaking: it moves the seabed.",
+    "Keep bags and boxes out of the walkways."
+   ],
+   "explain": "A ship sends a pulse of sound down to the seabed and times the echo. Sound travels at about 1,500 metres a second in sea water. The sound goes down and back, so depth = 1,500 × time ÷ 2. Modern multibeam sonar sends out a fan of many beams at once, so one ship can map a wide strip of seabed as it moves.",
+   "expect": "Depth readings are small over a high feature and large over a deep one. Most crews name the seamount, shelf edge and flat plain correctly. The shipwreck and the coral mounds are harder, because a feature can sit between the holes. That is the point: more readings make a better map. Echo sums: 3,000 m, 93 m and about 5.1 seconds.",
+   "tips": [
+    "Two students probe while one records and one plots. Swap at row B.",
+    "If boxes are scarce, make three and let two crews share, starting at opposite ends.",
+    "Do not reveal the flat plain early. Crews often convince themselves that there must be something in the box."
+   ],
+   "extension": "An echo from the deepest place on Earth, the Challenger Deep, takes about 14.7 seconds to come back. How deep is it?",
+   "home": "Draw a seabed from a set of depth readings and work out two echo depths.",
+   "keywords": [
+    [
+     "Seabed",
+     "The floor of the sea."
+    ],
+    [
+     "Sonar",
+     "Using sound and echoes to find things under water."
+    ],
+    [
+     "Echo",
+     "Sound that bounces back to you."
+    ],
+    [
+     "Profile",
+     "A side view that shows the ups and downs of the seabed."
+    ],
+    [
+     "Continental shelf",
+     "The shallow seabed around the land, before it drops away to the deep ocean."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "seabed-cards.pdf",
+     "title": "Seabed cards",
+     "note": "One sheet per crew",
+     "teacher": false
+    },
+    {
+     "file": "box-recipes.pdf",
+     "title": "Box recipes",
+     "note": "How to build the six mystery boxes. Contains answers",
+     "teacher": true
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 crew poster",
+     "note": "Optional, one per crew",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "folder": "L02",
+   "title": "Beat the Tide",
+   "topic": "Earth and space",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "How do you know when the sea is coming back?",
+   "blurb": "Crews become human moons, plot a day of tides and then run a rescue desk, where one wrong GO means somebody gets wet.",
+   "learn": [
+    "Explain what causes the tides.",
+    "Plot and read a tide graph.",
+    "Decide when it is safe to cross a tidal strand."
+   ],
+   "hook": [
+    "Cut off",
+    "Show the photo. Say: \"You used this road to reach an island this morning. Now it is under the sea. What do you do?\"",
+    "Take three answers. Do not say who is right.",
+    "Say: \"By the end of class you will be running the rescue desk.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Cut off. The road to the island is gone. What do you do?"
+    ],
+    [
+     "5–13",
+     "Human tide",
+     "Act out Earth, Moon and ocean with six students and a rope (see Tips). Everybody predicts how many high tides there are in a day."
+    ],
+    [
+     "13–28",
+     "Plot the tide",
+     "Students plot the Inis Rua tide table and mark the safe window on the worksheet."
+    ],
+    [
+     "28–45",
+     "Rescue Desk",
+     "Eight calls come in. Crews get 90 seconds for each, then all hold up GO or NO GO together. 2 sea miles for each right answer with a reason."
+    ],
+    [
+     "45–53",
+     "What's going on?",
+     "Explain the two bulges, spring and neap tides and the rule of twelfths. Go over what to do in an emergency."
+    ],
+    [
+     "53–57",
+     "Captain's Log",
+     "Page 2 and Sub Secret 2."
+    ],
+    [
+     "57–60",
+     "Exit ticket and tidy",
+     "Three quick questions."
+    ]
+   ],
+   "equipment": [
+    [
+     "Rescue Desk cards (rescue-desk-cards.pdf)",
+     "6 sets of 8",
+     "Print on card and cut out"
+    ],
+    [
+     "GO and NO GO signs (same file, last page)",
+     "6 of each",
+     "One pair per crew"
+    ],
+    [
+     "Rope or string, about 5 m, tied in a loop",
+     "1",
+     "The ocean"
+    ],
+    [
+     "Ball and a bigger ball, or two students with labels",
+     "1 set",
+     "Moon and Earth"
+    ],
+    [
+     "Rulers and sharp pencils",
+     "24",
+     ""
+    ],
+    [
+     "Stopwatch",
+     "1",
+     "For the 90-second calls"
+    ]
+   ],
+   "before": [
+    "Print and cut out the Rescue Desk cards and signs.",
+    "Tie the rope into a loop big enough for one student to turn around inside with space to spare.",
+    "Clear a space of about 3 m by 3 m, or use the corridor."
+   ],
+   "safety": [
+    "Human tide: turn slowly, and keep the rope at waist height so nobody trips.",
+    "Some students may have lost someone to drowning or been in trouble in the water. Mention the topic beforehand if you think it could upset anyone, and let students step out.",
+    "This is a classroom exercise with an invented island. Never use it to plan a real crossing. Use real tide tables and local advice."
+   ],
+   "explain": "The Moon's gravity stretches the ocean into two bulges, one facing the Moon and one on the far side. Earth spins through both, so most places get two high tides a day. The Moon moves on while Earth spins, so high tide comes about 50 minutes later each day. When the Sun and Moon line up we get bigger spring tides. When they pull at right angles we get smaller neap tides.",
+   "expect": "The graph is a smooth curve: high water at about 06:00 (4.6 m), low water at about 12:15 (0.6 m) and high water again at about 18:25. The strand is dry (below 2.0 m) from about 09:45 to 14:40. Accept answers within 15 minutes. Rescue Desk: calls 1 and 6 are GO, and the other six are NO GO.",
+   "tips": [
+    "Human tide: one student is Earth. Four more hold the rope loop around them and pull it into an egg shape. The sixth is the Moon, standing in line with the long end. Earth turns slowly on the spot and calls \"high tide\" each time they face a long end. They call it twice in each turn.",
+    "Read each call out in your best radio voice. It really helps.",
+    "Call 7 matters most. Knee-deep moving water can knock an adult over."
+   ],
+   "extension": "In the third hour after low tide the sea rises by about 3/12 of the range. If the range is 4 m, how much does it rise in that hour, and how much is that each minute?",
+   "home": "Use a short tide table to plan a safe walk, and teach somebody the emergency number.",
+   "keywords": [
+    [
+     "Tide",
+     "The regular rise and fall of the sea."
+    ],
+    [
+     "Tidal range",
+     "The difference in height between high water and low water."
+    ],
+    [
+     "Spring tide",
+     "A tide with a big range, when the Sun and Moon line up. It has nothing to do with the season."
+    ],
+    [
+     "Neap tide",
+     "A tide with a small range, when the Sun and Moon pull at right angles."
+    ],
+    [
+     "Strand",
+     "A beach or stretch of sand. A tidal strand is covered at high tide."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "rescue-desk-cards.pdf",
+     "title": "Rescue Desk cards",
+     "note": "One set of 8 per crew, with GO and NO GO signs",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 crew poster",
+     "note": "Optional, one per crew",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "folder": "L03",
+   "title": "Layer Cake Sea",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "Why doesn't the sea just mix?",
+   "blurb": "Four mystery waters, one test tube. Crews race to stack a rainbow without mixing it, then use coloured ice to find out what drives the great ocean currents.",
+   "learn": [
+    "Find the order of four waters by density.",
+    "Show how temperature and salt make water sink or float.",
+    "Link this to the current that warms Ireland."
+   ],
+   "hook": [
+    "The floating egg",
+    "Stand two identical glasses of clear water on the desk: one tap water, one very salty.",
+    "Lower an egg into each. One sinks and one floats. Say nothing.",
+    "Ask: \"Same egg, same glass, same amount of water. What did I do?\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The floating egg. Take guesses, and do not confirm any."
+    ],
+    [
+     "5–10",
+     "Set up and safety",
+     "Goggles on. Show how to trickle water slowly down the side of a test tube."
+    ],
+    [
+     "10–30",
+     "The rainbow stack",
+     "Crews work out the order of mystery waters A to D. First crew with four clear layers wins 5 sea miles."
+    ],
+    [
+     "30–43",
+     "Ice race",
+     "Coloured ice goes into warm tap water and warm salty water. Predict, watch and draw."
+    ],
+    [
+     "43–51",
+     "What's going on?",
+     "Explain density and the Atlantic conveyor (slides). Go back to the egg."
+    ],
+    [
+     "51–57",
+     "Share and Captain's Log",
+     "Compare results. Page 3 and Sub Secret 3."
+    ],
+    [
+     "57–60",
+     "Exit ticket and pack down",
+     "Three quick questions. Pour liquids down the sink, wipe benches and wash hands."
+    ]
+   ],
+   "equipment": [
+    [
+     "Table salt",
+     "About 550 g",
+     "216 g for the mystery waters, 200 g for the ice race and 100 g for the hook"
+    ],
+    [
+     "Food colouring: red, blue, green, yellow",
+     "1 small bottle each",
+     "It stains clothes and hands"
+    ],
+    [
+     "Test tubes and racks",
+     "24 tubes, 6 racks",
+     "Four tubes per crew. Narrow tubes work best"
+    ],
+    [
+     "Droppers",
+     "24",
+     "One per colour, so the waters stay clean"
+    ],
+    [
+     "Small cups or beakers",
+     "24",
+     "Four per crew, labelled A to D"
+    ],
+    [
+     "Clear cups or 250 ml beakers",
+     "12",
+     "Two per crew for the ice race"
+    ],
+    [
+     "Dark blue ice cubes",
+     "12, plus spares",
+     "Freeze the day before with plenty of colouring"
+    ],
+    [
+     "Eggs and clear glasses",
+     "2 of each",
+     "For the hook"
+    ],
+    [
+     "White paper",
+     "6 sheets",
+     "Hold it behind the tubes to see the layers"
+    ],
+    [
+     "Goggles, paper towels",
+     "24, 2 rolls",
+     ""
+    ]
+   ],
+   "before": [
+    "The day before: freeze strongly coloured blue ice cubes.",
+    "Mix four mystery waters, 600 ml each: A red with 108 g of salt, B blue with 36 g, C green with none, D yellow with 72 g. Stir until clear.",
+    "Pour about 80 ml of each into labelled cups for each crew.",
+    "For the ice race, dissolve 200 g of salt in 1 litre of warm water. Have 1 litre of warm tap water ready too.",
+    "Hook: stir about 100 g of salt into 500 ml of water. Check that an egg floats in it."
+   ],
+   "safety": [
+    "Wear goggles. Salty water stings eyes.",
+    "Do not taste anything, even though it is only salt and food colouring.",
+    "Food colouring stains. Roll up sleeves and wipe up spills straight away.",
+    "Wash hands after touching raw eggs. Keep eggs away from anyone with an egg allergy.",
+    "Mop up drips: wet floors are slippery."
+   ],
+   "explain": "Salty water is denser than fresh water, and cold water is denser than warm water. Denser water sinks. In the far North Atlantic, the sea water is both cold and salty, so it sinks and flows south deep down. Warm water moves north at the surface to replace it, and that helps to keep Ireland mild. Melting ice adds fresh water, which floats on top and could slow the whole system down.",
+   "expect": "Order from bottom to top: A (red), D (yellow), B (blue), C (green). In warm tap water, a stream of cold blue water sinks from the ice and the cup mixes. In salty water, the blue meltwater stays in a layer on top, because it is fresh and so less dense. The egg floats in the salty glass.",
+   "tips": [
+    "Trickle slowly: tilt the tube and let each drop run down the glass. Dumping it in always mixes it.",
+    "Crews that guess will get mud. Suggest that they test two colours at a time.",
+    "Do not move the ice race cups. One bump spoils the layers."
+   ],
+   "extension": "Sea water has about 35 g of salt in each kilogram. How much salt is in a 20 kg tank of sea water?",
+   "home": "Test how much salt it takes to float an egg, or work from the results given.",
+   "keywords": [
+    [
+     "Density",
+     "How much mass is packed into a certain volume."
+    ],
+    [
+     "Salinity",
+     "How salty water is."
+    ],
+    [
+     "Current",
+     "A steady flow of water."
+    ],
+    [
+     "AMOC",
+     "The big Atlantic system of warm surface currents and cold deep ones that helps to keep Ireland mild."
+    ],
+    [
+     "Meltwater",
+     "Fresh water from melting ice."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "mystery-waters-mat.pdf",
+     "title": "Mystery waters mat",
+     "note": "One per crew",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 crew poster",
+     "note": "Optional, one per crew",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "folder": "L04",
+   "title": "Rocky Shore Rumble",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": false,
+   "big": "Who can survive between the tides?",
+   "blurb": "No beach? No problem. Crews walk a paper seashore from splash zone to low water, count what lives there, then fight it out in a game of Shore Trumps.",
+   "learn": [
+    "Use a quadrat to sample a shore.",
+    "Show how life changes from the top of the shore to the bottom.",
+    "Explain how animals and seaweeds survive the tide."
+   ],
+   "hook": [
+    "Your house floods twice a day",
+    "Say: \"Imagine your house. Twice a day it floods with salt water. Then it dries out in the sun. Waves hit it like a truck. And while you are home, something tries to drill through your door and eat you.\"",
+    "Ask: \"What would you need to survive?\" Collect ideas on the board.",
+    "Show the limpet: \"This little animal manages it, with no brain to speak of. How?\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Your house floods twice a day. Collect survival ideas."
+    ],
+    [
+     "5–10",
+     "Learn the quadrat",
+     "Show how to count animals and how to work out cover: each of the 25 squares is 4%."
+    ],
+    [
+     "10–31",
+     "Walk the shore",
+     "Six stations on the wall or floor, from splash zone to low water. Three and a half minutes at each."
+    ],
+    [
+     "31–41",
+     "Draw the shore",
+     "Each crew charts two species, one from the top and one from lower down."
+    ],
+    [
+     "41–51",
+     "Shore Trumps",
+     "Play in crews of four with the species cards. Highest score takes the cards."
+    ],
+    [
+     "51–56",
+     "What's going on?",
+     "Explain zonation: drying out sets the top limit; competition and being eaten set the bottom."
+    ],
+    [
+     "56–60",
+     "Captain's Log and exit ticket",
+     "Page 4, Sub Secret 4 and three quick questions."
+    ]
+   ],
+   "equipment": [
+    [
+     "Paper shore (paper-shore.pdf)",
+     "1 set of 6 pages",
+     "Print on A3 if you can, in colour"
+    ],
+    [
+     "Shore Trumps cards (shore-trumps.pdf)",
+     "6 sets of 12",
+     "Print in colour on card and cut out"
+    ],
+    [
+     "Clipboards or something to lean on",
+     "24",
+     ""
+    ],
+    [
+     "Colouring pencils",
+     "6 sets",
+     "For the charts"
+    ],
+    [
+     "Sticky tack or tape",
+     "1 pack",
+     "To put up the paper shore"
+    ],
+    [
+     "Stopwatch",
+     "1",
+     "For the changeovers"
+    ]
+   ],
+   "before": [
+    "Put the six paper shore pages up in order along a corridor or around the room. Station 1 (splash zone) goes at one end and Station 6 (low water) at the other.",
+    "Print and cut out the Shore Trumps cards.",
+    "If you live near the coast, read shore-trip-guide.pdf in the shared folder. This lesson is perfect practice for a real trip."
+   ],
+   "safety": [
+    "Walk between stations. No running.",
+    "Leave space so nobody is squashed at a station: one crew at each."
+   ],
+   "explain": "The top of the shore is dry for most of the day, so only tough species that can hold on to water live there. Lower down, conditions are easier but the space is crowded, so species compete, and there are more predators. That is why the shore has zones, like stripes. Limpets clamp down on the rock, winkles seal themselves in, and seaweeds make slime so they do not dry out.",
+   "expect": "Channelled wrack and rough periwinkles are only near the top. Barnacles and limpets peak in the middle. Serrated wrack, oarweed and starfish are near the bottom. The counts are in the answer key. Students may be one or two out on the animals because some sit on top of seaweed. That happens on a real shore too.",
+   "tips": [
+    "Send one crew to each station to start, and move in order. Crews that start in the middle still get the full picture.",
+    "The counts are invented, but follow the usual pattern on a sheltered Irish shore.",
+    "The Trumps scores are our own ratings, made for the game. Ask students which ones they disagree with."
+   ],
+   "extension": "Design a new shore creature that could live at Station 1. Draw it and label three adaptations.",
+   "home": "Design a creature that can survive the splash zone and explain how it does it.",
+   "keywords": [
+    [
+     "Quadrat",
+     "A square frame used to sample living things."
+    ],
+    [
+     "Zonation",
+     "Different species living in bands at different heights on the shore."
+    ],
+    [
+     "Adaptation",
+     "A feature that helps a living thing to survive."
+    ],
+    [
+     "Percentage cover",
+     "How much of the ground something covers, as a percentage."
+    ],
+    [
+     "Predator",
+     "An animal that hunts and eats other animals."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "paper-shore.pdf",
+     "title": "Paper shore",
+     "note": "Six pages for the wall. Print on A3 if you can",
+     "teacher": false
+    },
+    {
+     "file": "shore-trumps.pdf",
+     "title": "Shore Trumps",
+     "note": "One set of 12 per crew, in colour",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 crew poster",
+     "note": "Optional, one per crew",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "folder": "L05",
+   "title": "Plastic Hunters",
+   "topic": "Environment",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 25,
+   "laptops": false,
+   "big": "How do you find plastic that is almost too small to see?",
+   "blurb": "Every crew gets a tub of beach sand with plastic hidden in it. They have two kinds of water, one sieve and 28 minutes to get it all back.",
+   "learn": [
+    "Separate plastic from sand using density.",
+    "Work out what percentage you recovered.",
+    "Explain why plastic turns up in every layer of the sea."
+   ],
+   "hook": [
+    "How many fish?",
+    "Say: \"Scientists on an Irish ship caught 233 fish from deep in the Atlantic, hundreds of kilometres from any beach. They looked inside their stomachs for plastic.\"",
+    "Ask: \"How many of every 10 fish had some?\" Everyone holds up fingers.",
+    "Reveal: about 7 in every 10 (73%)."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "How many fish? Show fingers, then reveal 73%."
+    ],
+    [
+     "5–10",
+     "Brief the hunt",
+     "Goggles on. Show the three stages. The rule of the day: no plastic and no sand goes down the sink."
+    ],
+    [
+     "10–38",
+     "The hunt",
+     "Stage 1: tap water. Stage 2: salty water. Stage 3: search what is left. Crews record what they find at each stage."
+    ],
+    [
+     "38–46",
+     "Crunch the numbers",
+     "Reveal that 30 pieces were hidden in each tub. Crews work out their percentage recovery. Best recovery wins 5 sea miles."
+    ],
+    [
+     "46–53",
+     "What's going on?",
+     "Explain density and why each plastic behaves differently (slides)."
+    ],
+    [
+     "53–57",
+     "Captain's Log",
+     "Page 5 and Sub Secret 5."
+    ],
+    [
+     "57–60",
+     "Exit ticket and pack down",
+     "Three quick questions. Plastic goes in the collection jar, sand in the bucket. Wash hands."
+    ]
+   ],
+   "equipment": [
+    [
+     "Dry play sand",
+     "1.2 kg",
+     "200 g per crew"
+    ],
+    [
+     "Lid plastic: bottle tops or milk bottle lids",
+     "60 pieces, about 5 mm",
+     "Marked 2 (HDPE) or 5 (PP). Cut up"
+    ],
+    [
+     "Clear or white brittle plastic marked 6 (PS)",
+     "60 pieces, about 5 mm",
+     "Some yogurt pots and plastic cups. Check the number"
+    ],
+    [
+     "Drinks bottle plastic marked 1 (PET)",
+     "60 pieces, about 5 mm",
+     "Use a colour if you can"
+    ],
+    [
+     "Salt",
+     "600 g",
+     "For 2 litres of salty water"
+    ],
+    [
+     "Tubs or 500 ml beakers",
+     "12",
+     "Two per crew"
+    ],
+    [
+     "Coffee filters and funnels",
+     "12 filters, 6 funnels",
+     "Or a very fine sieve"
+    ],
+    [
+     "Spoons, tweezers, white plates",
+     "6 of each",
+     ""
+    ],
+    [
+     "Goggles",
+     "24",
+     ""
+    ],
+    [
+     "Collection jar and sand bucket",
+     "1 of each",
+     "So nothing goes down the sink"
+    ]
+   ],
+   "before": [
+    "Cut up the plastics. The recipe is in sample-recipe.pdf. Use a different colour for each type.",
+    "Test one piece of each: 2 or 5 floats in tap water, 6 sinks in tap water but floats in salty water, and 1 sinks in both.",
+    "Mix 10 pieces of each type into 200 g of sand for each crew: 30 pieces in total. Do not tell the crews how many.",
+    "Dissolve 600 g of salt in 2 litres of warm water and let it cool."
+   ],
+   "safety": [
+    "Wear goggles. Salty water and sand sting eyes.",
+    "Cut plastic has sharp edges. Use tweezers and spoons, not fingers.",
+    "No sand or plastic down the sink. Filter everything.",
+    "Wipe up spills straight away and wash hands at the end."
+   ],
+   "explain": "Things float if they are less dense than the liquid around them. Bottle-top plastic is less dense than fresh water, so it floats. The brittle plastic marked 6 sinks in tap water but floats in very salty water. Drinks bottle plastic is denser than both, so it sinks. Real scientists use salty water in the same way. In the sea, some plastic floats, some hangs in the middle and some sinks to the bottom.",
+   "expect": "Stage 1 usually recovers 8 to 10 pieces, stage 2 another 7 to 10, and stage 3 most of the rest. Good crews get back 25 or more out of 30 (over 80%). Drinks bottle plastic is the one that gets missed. If a piece that should float has sunk, it may have a bubble or some sand stuck to it: stir again.",
+   "tips": [
+    "One drop of washing-up liquid stops small pieces from clinging to the surface or trapping bubbles.",
+    "Let the sand settle for 2 minutes at each stage. Rushing is the main reason crews lose pieces.",
+    "Keep the plastic. Rinse it, sort it and use it again next year."
+   ],
+   "extension": "A beach is 100 m long and 10 m wide. You find 4 pieces of plastic in one square metre. Estimate how many are on the whole beach. Is that a fair estimate?",
+   "home": "Do a plastic hunt in one room and test which pieces float.",
+   "keywords": [
+    [
+     "Microplastic",
+     "A piece of plastic smaller than 5 mm."
+    ],
+    [
+     "Density",
+     "How much mass is packed into a certain volume."
+    ],
+    [
+     "Recovery",
+     "The percentage of the hidden pieces that you got back."
+    ],
+    [
+     "Filter",
+     "A material that lets water through but traps solids."
+    ],
+    [
+     "Nurdle",
+     "A small plastic pellet used to make plastic things. Many are lost at sea."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "sample-recipe.pdf",
+     "title": "Beach sample recipe",
+     "note": "How to make the six tubs. Contains answers",
+     "teacher": true
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 crew poster",
+     "note": "Optional, one per crew",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "folder": "L06",
+   "title": "Under Pressure",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "What does the deep sea do to anything with air in it?",
+   "blurb": "Students crush air with a syringe, then build a tiny diver that sinks, hovers and rises when they squeeze a bottle. It is the secret behind every submarine.",
+   "learn": [
+    "Show that water pressure grows with depth.",
+    "Show that pressure squashes air.",
+    "Build a diver and explain how it sinks and rises."
+   ],
+   "hook": [
+    "Three holes",
+    "Stand a big bottle on a box over a tray. It has three holes, one above the other, covered with one strip of tape. It is full of water and has no lid.",
+    "Ask: \"When I pull off the tape, which hole will squirt the furthest: top, middle or bottom?\" Vote.",
+    "Pull the tape. The bottom one wins, because it has the most water above it."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Three holes. Vote, then pull the tape."
+    ],
+    [
+     "5–10",
+     "Brief and kit out",
+     "Explain pressure: 1 atmosphere at the surface, plus 1 more for every 10 metres. Show the diver build card."
+    ],
+    [
+     "10–20",
+     "Squash the air",
+     "Crews seal a syringe with a thumb and squash the air. They fill in the depth table on the worksheet."
+    ],
+    [
+     "20–42",
+     "Build a diver",
+     "Pairs build a diver and take on three challenges: sink it, hover it for 5 seconds, then rescue the treasure."
+    ],
+    [
+     "42–50",
+     "What's going on?",
+     "Explain why the diver sinks, and how real submarines use ballast tanks (slides)."
+    ],
+    [
+     "50–53",
+     "Share",
+     "Who hovered the longest? What was the trick?"
+    ],
+    [
+     "53–57",
+     "Captain's Log",
+     "Page 6 and Sub Secret 6."
+    ],
+    [
+     "57–60",
+     "Exit ticket and pack down",
+     "Three quick questions. Dry the benches and collect every nut and pipette."
+    ]
+   ],
+   "equipment": [
+    [
+     "Plastic droppers (3 ml)",
+     "12, plus spares",
+     "One per pair. Pen lids with a small hole blocked also work"
+    ],
+    [
+     "Metal nuts that fit on the dropper stem (often M6)",
+     "12, plus spares",
+     "Or a lump of Blu Tack"
+    ],
+    [
+     "Clear plastic bottles with lids, 500 ml to 2 litres",
+     "12",
+     "Soft-sided ones are easiest to squeeze"
+    ],
+    [
+     "60 ml plastic syringes, no needles",
+     "6",
+     "You need these again in Weeks 7 and 8"
+    ],
+    [
+     "Cups or beakers of water",
+     "12",
+     "To test the diver before it goes in"
+    ],
+    [
+     "Paper clips",
+     "24",
+     "For the treasure challenge"
+    ],
+    [
+     "Big bottle with three holes, tape, tray and box",
+     "1 set",
+     "For the hook"
+    ],
+    [
+     "Scissors, towels",
+     "6 pairs, plenty",
+     ""
+    ]
+   ],
+   "before": [
+    "Make the hook bottle: three small holes the same size, about 5 cm, 12 cm and 20 cm below the top water level. Cover them with one strip of tape.",
+    "Raise it on a box about 30 cm high, or the bottom jet will not have room to win.",
+    "Fill the 12 bottles right to the top.",
+    "Build one diver yourself, so you know how much water it needs. See diver-card.pdf."
+   ],
+   "safety": [
+    "Wipe up water straight away. Wet floors are slippery.",
+    "Syringes: no needles. Never point one at a face or squirt anyone.",
+    "Never block a syringe with anything but a thumb, and do not press hard enough to hurt.",
+    "Scissors: cut away from your hand."
+   ],
+   "explain": "Water is heavy. The deeper you go, the more water is above you and the bigger the pressure. Pressure squashes air into a smaller space but hardly squashes water at all. When you squeeze the bottle, the air bubble in the diver shrinks and water moves in. The diver gets heavier for its size, so it sinks. Let go, the air pushes the water back out, and it rises.",
+   "expect": "Hook: the bottom jet goes furthest, if the bottle is raised about 30 cm. Syringe: most students can squash 60 ml of air to about 20 to 30 ml. The depth table: 2, 11, about 10, 301 and about 1,100 atmospheres. Most pairs get a diver to sink within 10 minutes. Hovering takes a gentle, steady squeeze.",
+   "tips": [
+    "The diver should only just float in the cup, with the top barely showing. That is the whole trick.",
+    "If the bottle has an air gap at the top, it is much harder to squeeze. Fill it right up.",
+    "Ears popping in a swimming pool or a plane is the same idea. Students like that link."
+   ],
+   "extension": "A balloon holds 6 litres of air at the surface. A diver takes it down to 20 m, where the pressure is 3 atmospheres. What is its volume now?",
+   "home": "Work out the pressure at four famous depths, and make a pen-lid diver if you have a bottle.",
+   "keywords": [
+    [
+     "Pressure",
+     "How hard something pushes on each bit of a surface."
+    ],
+    [
+     "Atmosphere (atm)",
+     "The pressure of the air around us at sea level. A handy unit."
+    ],
+    [
+     "Buoyancy",
+     "The upward push of water on anything in it."
+    ],
+    [
+     "Ballast",
+     "Extra weight that helps a boat or submarine sink or stay steady."
+    ],
+    [
+     "Compress",
+     "To squash into a smaller space."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "diver-card.pdf",
+     "title": "Diver build card",
+     "note": "One per pair",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 crew poster",
+     "note": "Optional, one per crew",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "folder": "L07",
+   "title": "Build a Sub",
+   "topic": "Technology",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 25,
+   "laptops": false,
+   "big": "Can you build a submersible that dives and comes back?",
+   "blurb": "A bottle, a tube, a syringe and some coins. Crews build a working submersible with a real ballast tank, ready for Dive Day.",
+   "learn": [
+    "Design a submersible for a real mission.",
+    "Build and test a ballast tank.",
+    "Improve a design by changing one thing at a time."
+   ],
+   "hook": [
+    "No motor, no strings",
+    "Put your own finished sub in the tank. Pull the syringe: it sinks. Push the syringe: it rises. Do it twice and say nothing.",
+    "Ask: \"There is no motor and no string. How does it work?\"",
+    "Link it to last week: air in, water out, up you go."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "No motor, no strings. Show your own sub diving and rising."
+    ],
+    [
+     "5–12",
+     "Choose a mission",
+     "Each crew takes a mission card: a real place in the Atlantic, with a real reason to go. Go through the three Dive Day challenges."
+    ],
+    [
+     "12–20",
+     "Design",
+     "Crews sketch their sub on the worksheet and label the holes, tube, ballast and magnet. No sketch, no kit."
+    ],
+    [
+     "20–48",
+     "Build and trim",
+     "Build, test in the tank, and change one thing at a time. The first aim is a sub that sinks slowly when full of water."
+    ],
+    [
+     "48–54",
+     "Test log",
+     "Crews finish the test log and agree on one change to make before Dive Day."
+    ],
+    [
+     "54–57",
+     "Captain's Log",
+     "Page 7."
+    ],
+    [
+     "57–60",
+     "Exit ticket and pack down",
+     "Three quick questions. Name and store the subs. Dry the floor."
+    ]
+   ],
+   "equipment": [
+    [
+     "500 ml plastic drinks bottles with lids",
+     "6, plus 2 spares",
+     "With 3 holes made on one side (see Before class)"
+    ],
+    [
+     "Clear plastic tubing, about 4 mm inside",
+     "6 pieces, 1 m each",
+     "Aquarium airline tubing from a pet shop"
+    ],
+    [
+     "60 ml plastic syringes, no needles",
+     "6",
+     "From Week 6. They must fit the tubing"
+    ],
+    [
+     "Coins or metal washers for ballast",
+     "About 15 per crew",
+     "5 cent coins work well"
+    ],
+    [
+     "Small magnets on 5 cm of string",
+     "6",
+     "For collecting samples"
+    ],
+    [
+     "Paper clips",
+     "30",
+     "The samples"
+    ],
+    [
+     "Blu Tack and waterproof tape",
+     "6 packs, 2 rolls",
+     "For sealing and for fixing ballast"
+    ],
+    [
+     "Elastic bands, scissors, rulers",
+     "6 sets",
+     ""
+    ],
+    [
+     "Clear storage boxes, at least 30 cm of water",
+     "2 or 3",
+     "Or a deep sink. Fill them where they will stay"
+    ],
+    [
+     "Towels and a mop",
+     "Plenty",
+     ""
+    ],
+    [
+     "Mission cards (mission-cards.pdf) and build card (sub-build-card.pdf)",
+     "1 mission card and 1 build card per crew",
+     ""
+    ]
+   ],
+   "before": [
+    "Make the holes yourself: three 5 mm holes in a line along one side of each bottle (the bottom), and one hole on the opposite side that fits the tube tightly (the top).",
+    "Build and test one sub. You need it for the hook, and it shows you how much ballast your bottles need.",
+    "Check that the syringes fit the tubing. If not, wrap the end in tape.",
+    "Fill the tanks before class. A full tank is far too heavy to move."
+   ],
+   "safety": [
+    "Only the teacher makes the holes. Check for sharp edges.",
+    "Keep electrical things well away from the tanks.",
+    "Mop up water at once. Put towels under and around the tanks.",
+    "Do not blow or suck on the tubes with your mouth. Use the syringe.",
+    "Keep small magnets away from mouths. Swallowing them is dangerous. Count them back in."
+   ],
+   "explain": "The bottle is a ballast tank. When it fills with water, the sub is heavier than the water it pushes aside, so it sinks. When you push air in through the tube, the air collects at the top and forces water out through the holes at the bottom. Now the sub is lighter than the water it pushes aside, so it rises. Real submarines do the same thing with compressed air.",
+   "expect": "A 500 ml bottle usually needs about 35 to 45 g of ballast, including the magnet (about 9 to 12 five cent coins), to sink slowly when full. It then takes about 40 ml of air to lift it, so a 60 ml syringe is enough. Most crews need two or three tries. With much more than 55 g, one syringe of air will not lift it.",
+   "tips": [
+    "Filling it: take the syringe off the tube, hold the sub under water and wait until the bubbles stop. Then fit the syringe with the plunger pulled out.",
+    "The tube must end at the very top of the bottle, where the air collects. If it is too low, the sub cannot dive again.",
+    "Put the ballast low down along the bottom, between the holes. If it is high up, the sub rolls over.",
+    "Keep the ballast flat. If it is all at one end, the sub stands on its nose."
+   ],
+   "extension": "Can you add fins or a frame so that your sub goes straight down without spinning?",
+   "home": "Design a real submersible for your crew's mission, with four labelled features.",
+   "keywords": [
+    [
+     "Submersible",
+     "A small craft that works under water, often launched from a ship."
+    ],
+    [
+     "ROV",
+     "A remotely operated vehicle: a robot sub joined to the ship by a cable."
+    ],
+    [
+     "Ballast tank",
+     "A tank that fills with water to sink and with air to rise."
+    ],
+    [
+     "Trim",
+     "To adjust the weight so that a sub sits level and sinks slowly."
+    ],
+    [
+     "Prototype",
+     "A first working model that you test and improve."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "sub-build-card.pdf",
+     "title": "Submersible build card",
+     "note": "One per crew",
+     "teacher": false
+    },
+    {
+     "file": "mission-cards.pdf",
+     "title": "Mission cards",
+     "note": "One card per crew",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 crew poster",
+     "note": "Optional, one per crew",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "folder": "L08",
+   "title": "Dive Day",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "Whose submersible should Ireland send?",
+   "blurb": "Three dives, one pitch and a panel of judges. Crews put their submersibles to the test and argue for the mission Ireland should fund.",
+   "learn": [
+    "Operate a submersible under pressure.",
+    "Use evidence from tests to back up a design.",
+    "Pitch an idea clearly in 90 seconds."
+   ],
+   "hook": [
+    "Mission control",
+    "Set the room up as mission control: tanks in the middle, judges' table at the side, leaderboard on the wall.",
+    "Read out the crews and their subs like a sports announcer.",
+    "Every crew does a pre-dive check with dive-checklist.pdf. If it is not ticked, it does not dive."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: mission control",
+     "Introduce the crews. Hand out the dive checklists."
+    ],
+    [
+     "5–15",
+     "Last fixes",
+     "Crews make their one planned change, do a test dive and rehearse the pitch."
+    ],
+    [
+     "15–39",
+     "The dives",
+     "Two crews dive at a time, eight minutes a pair. Three dives each. The crews waiting score and rehearse."
+    ],
+    [
+     "39–51",
+     "The pitches",
+     "Six pitches: 90 seconds each and 30 seconds to change over. \"Why should Ireland send our sub?\""
+    ],
+    [
+     "51–56",
+     "The results",
+     "Judges add up the scores. Give out the certificates."
+    ],
+    [
+     "56–60",
+     "Looking back",
+     "Page 8 of the Captain's Log and the exit questions. Pack down."
+    ]
+   ],
+   "equipment": [
+    [
+     "Crew submersibles, syringes and tubing",
+     "6",
+     "From Week 7"
+    ],
+    [
+     "Repair kit: Blu Tack, tape, coins, elastic bands",
+     "1 box",
+     "For last fixes"
+    ],
+    [
+     "Clear storage boxes, at least 30 cm of water",
+     "2",
+     "One dive crew at each"
+    ],
+    [
+     "Paper clips",
+     "12",
+     "Six on the bottom of each tank"
+    ],
+    [
+     "Dive checklists (dive-checklist.pdf)",
+     "6",
+     "One per crew"
+    ],
+    [
+     "Judge's sheets (judge-sheet.pdf)",
+     "1 per judge",
+     "The waiting crews can judge too"
+    ],
+    [
+     "Stopwatches",
+     "2",
+     "One at each tank"
+    ],
+    [
+     "Certificates (shared folder)",
+     "24",
+     "Print on card"
+    ],
+    [
+     "Towels and a mop",
+     "Plenty",
+     ""
+    ]
+   ],
+   "before": [
+    "Invite judges: the principal, another science teacher or a few first years.",
+    "Fill two tanks where they will stay. Drop six paper clips into each.",
+    "Print the checklists, judge's sheets and certificates.",
+    "Keep one spare working sub, in case a crew has a disaster."
+   ],
+   "safety": [
+    "Keep electrical things well away from the tanks, including laptops and speakers.",
+    "Mop up water at once and keep the audience back from wet floors.",
+    "Use the syringe, never your mouth, to move air.",
+    "Count the magnets and paper clips back in."
+   ],
+   "explain": "Every dive uses the ideas from the whole module. Pressure and ballast make the sub sink and rise. Density decides how much air it needs. Good testing makes it reliable. Real missions also have to be worth the money, so scientists must explain clearly why a place matters.",
+   "expect": "Most crews manage dive 1 and dive 3. Hovering is the hardest: it needs tiny, slow pushes on the syringe. Good pitches name a real place, say what we could learn there and use a result from the crew's own tests. Total score is out of 25: 15 for the dives and 10 for the pitch.",
+   "tips": [
+    "Keep dives strictly to time. A loud countdown makes it exciting and keeps you on schedule.",
+    "Give the waiting crews a job: score the dives, or rehearse.",
+    "If a sub fails, let the crew explain what went wrong. A clear explanation earns the pitch marks."
+   ],
+   "extension": "Write a 60-word news story about today's winning mission.",
+   "home": "Watch or imagine the dives, then write your own 90-second mission pitch.",
+   "keywords": [
+    [
+     "Mission",
+     "A planned trip with a clear goal."
+    ],
+    [
+     "Pilot",
+     "The person who controls a craft."
+    ],
+    [
+     "Pitch",
+     "A short talk to win support for an idea."
+    ],
+    [
+     "Funding",
+     "Money given to make a project happen."
+    ],
+    [
+     "Evidence",
+     "Facts and results that back up what you say."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "dive-checklist.pdf",
+     "title": "Dive checklist",
+     "note": "One per crew",
+     "teacher": false
+    },
+    {
+     "file": "judge-sheet.pdf",
+     "title": "Judge's sheet",
+     "note": "One per judge",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 crew poster",
+     "note": "Optional, one per crew",
+     "teacher": false
+    }
+   ]
+  }
+ ]
+}

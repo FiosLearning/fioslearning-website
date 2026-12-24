@@ -1,0 +1,1606 @@
+{
+ "id": "grow-it-sell-it",
+ "title": "Grow It, Sell It",
+ "kind": "module",
+ "icon": "🌱",
+ "blurb": "Breda has an empty market stall and six student companies want it. Crews grow microgreens and herbs, test the science behind them, set a price, design an honest label and open for business.",
+ "big_idea": "Growing and selling both work the same way as science: ask a question, test it, measure it and change your plan.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Teacher guide",
+   "note": "How to run the module, with weekly plans and a sowing calendar",
+   "teacher": true
+  },
+  {
+   "file": "growing-guide.pdf",
+   "title": "Growing guide",
+   "note": "How to sow, water and rescue each crop",
+   "teacher": false
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Shopping and equipment lists",
+   "note": "One shopping list for the module, then a list for each lesson",
+   "teacher": true
+  },
+  {
+   "file": "safety-and-allergens.pdf",
+   "title": "Safety and allergens",
+   "note": "Allergens, hazards and a checklist for the stall",
+   "teacher": true
+  },
+  {
+   "file": "allergy-note-home.pdf",
+   "title": "Allergy check note",
+   "note": "Send home before Lesson 1",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print and how many",
+   "teacher": true
+  },
+  {
+   "file": "company-logbook.pdf",
+   "title": "Company logbook",
+   "note": "Student booklet and portfolio: one page per lesson, plus a reflection",
+   "teacher": false
+  },
+  {
+   "file": "role-cards.pdf",
+   "title": "Role cards",
+   "note": "Four roles, one set per crew",
+   "teacher": false
+  },
+  {
+   "file": "leaf-board.pdf",
+   "title": "Leaf Board",
+   "note": "A3 class scoreboard",
+   "teacher": false
+  },
+  {
+   "file": "watering-rota.pdf",
+   "title": "Watering rota",
+   "note": "A3 sheet to hang beside the pots",
+   "teacher": false
+  },
+  {
+   "file": "breda-notes.pdf",
+   "title": "Breda’s notes",
+   "note": "Eight notes to pin up, one per lesson",
+   "teacher": false
+  },
+  {
+   "file": "key-word-cards.pdf",
+   "title": "Key word cards",
+   "note": "48 words and meanings to match",
+   "teacher": false
+  },
+  {
+   "file": "module-quiz.pdf",
+   "title": "The big market quiz",
+   "note": "16 questions, two per lesson",
+   "teacher": false
+  },
+  {
+   "file": "module-quiz-answers.pdf",
+   "title": "Quiz answers",
+   "note": "For the teacher",
+   "teacher": true
+  },
+  {
+   "file": "certificate.pdf",
+   "title": "Certificate",
+   "note": "Certified Market Grower",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "folder": "L01",
+   "title": "Wake the Seeds",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "What does a seed need before it will grow?",
+   "blurb": "A market stall is empty and Breda needs growers. Crews open up a seed, set six very different wake-up tests and plant their first herbs.",
+   "learn": [
+    "Students will find the baby plant and its food store inside a seed.",
+    "Students will set up a fair class test of what seeds need to germinate.",
+    "Students will sow a herb pot that could be sold in the final lesson."
+   ],
+   "hook": [
+    "The jar that overflowed",
+    "The day before, fill a glass to the top with dried peas. Stand it on a tray and top it up with water.",
+    "Leave it overnight. The swollen peas push up and spill over the rim.",
+    "Hold a dry pea beside a soaked one.",
+    "Nobody added a single pea. So what happened in here last night?"
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Note in",
+     "Read Breda’s note (slide 2). Students write a prediction and a reason."
+    ],
+    [
+     "5–10",
+     "Hook",
+     "The jar that overflowed. Take ideas."
+    ],
+    [
+     "10–15",
+     "Set up",
+     "Form six crews of four. Each crew picks a company name and gives out roles. Go through safety."
+    ],
+    [
+     "15–45",
+     "Test",
+     "12 minutes for the seed autopsy, 8 for the wake-up test and 10 to sow the herbs."
+    ],
+    [
+     "45–51",
+     "Share and explain",
+     "Crews show their test and predict the winner. Go through the science slides and quick vote."
+    ],
+    [
+     "51–55",
+     "Reply to Breda",
+     "Crews write their advice and collect their leaves."
+    ],
+    [
+     "55–60",
+     "Clean down and exit ticket",
+     "Put pots on a bright windowsill. Wash hands. Start the watering rota."
+    ]
+   ],
+   "equipment": [
+    [
+     "Dried marrowfat or whole green peas",
+     "500 g",
+     "Supermarket. For the demo and the seed autopsy"
+    ],
+    [
+     "Radish seeds, sold for sprouting or microgreens",
+     "120 seeds (about 2 g)",
+     "20 per crew. Untreated seed only"
+    ],
+    [
+     "Basil and coriander seeds",
+     "1 packet of each",
+     "About 6 seeds a pot"
+    ],
+    [
+     "Peat-free seed compost",
+     "8 litres",
+     "Dampen it the day before"
+    ],
+    [
+     "Paper cups with 3 small holes in the base, or 9 cm pots",
+     "24",
+     "One per student, on a tray"
+    ],
+    [
+     "Zip-lock sandwich bags",
+     "8",
+     ""
+    ],
+    [
+     "Kitchen paper",
+     "1 roll",
+     ""
+    ],
+    [
+     "Dilute iodine solution (0.01 M) and droppers",
+     "30 ml",
+     "One small bottle per bench"
+    ],
+    [
+     "White tiles, blunt knives, hand lenses",
+     "6 to 12 of each",
+     ""
+    ],
+    [
+     "Table salt and one tall jar",
+     "1 teaspoon, 1 jar",
+     "For test cards 5 and 6"
+    ],
+    [
+     "Disposable gloves and safety glasses",
+     "24 of each",
+     ""
+    ],
+    [
+     "Labels or masking tape, and pens",
+     "1 roll",
+     ""
+    ]
+   ],
+   "before": [
+    "The day before: soak 30 g of peas per crew in plenty of water, and set up the overflowing glass for the hook.",
+    "Dampen the compost outdoors or beside an open window, so it is not dusty.",
+    "Make three small holes in the base of each cup.",
+    "Cut out the six wake-up test cards.",
+    "Find a fridge, a warm shelf and a dark press for the bags."
+   ],
+   "safety": [
+    "Wear gloves when you handle compost, keep it damp, open a window and wash hands afterwards. Compost can carry harmful bacteria.",
+    "Iodine stains and irritates. Wear safety glasses and use one drop.",
+    "Use untreated seed sold for eating or sprouting. Garden seed can be coated with chemicals.",
+    "Nothing gets tasted. Check for pea allergies."
+   ],
+   "explain": "A seed is a tiny plant with a packed lunch. Water makes it swell and switches on enzymes that break down the stored food. The embryo uses that food and oxygen to grow, and warmth speeds everything up. Most seeds do not need light until their first leaves open.",
+   "expect": "Iodine turns the cut pea blue-black. After a week, the window and dark tests should both do well. The fridge test shows few or no sprouts. The dry and salty tests should show none. The drowned test is the least predictable, but any sprouts are usually weak.",
+   "tips": [
+    "Let crews name their company today. A silly name buys a lot of goodwill.",
+    "Sow six spare herb pots. A few will always fail.",
+    "In a cold room, basil sulks. Keep it on the warmest bright windowsill."
+   ],
+   "extension": "Design a fair seventh wake-up test: do seeds sprout faster in cold tea or in water?",
+   "home": "Set up a seed test at home with a jar, kitchen paper and dried peas.",
+   "keywords": [
+    [
+     "Germination",
+     "When a seed starts to grow."
+    ],
+    [
+     "Embryo",
+     "The baby plant inside a seed."
+    ],
+    [
+     "Food store",
+     "The part of a seed that feeds the baby plant."
+    ],
+    [
+     "Enzyme",
+     "A protein that speeds up a reaction in living things."
+    ],
+    [
+     "Respiration",
+     "How living things release energy from food."
+    ],
+    [
+     "Dormant",
+     "Alive but resting."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "wake-up-test-cards.pdf",
+     "title": "Wake-up test cards",
+     "note": "Six cards, one per crew",
+     "teacher": false
+    },
+    {
+     "file": "practice-sheet.pdf",
+     "title": "Practice sheet",
+     "note": "Key word match and extra questions. Good for homework",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters and a word bank",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 crew poster",
+     "note": "Print on A3. One per crew, optional",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "folder": "L02",
+   "title": "The Leaf Race",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 25,
+   "laptops": false,
+   "big": "How much light does a plant need to make its food?",
+   "blurb": "Crews race tiny leaf discs that float when they make oxygen. Bright light, dim light or darkness: which cup wins?",
+   "learn": [
+    "Students will explain that plants use light, water and carbon dioxide to make food and oxygen.",
+    "Students will compare how fast leaf discs float in bright, dim and no light.",
+    "Students will work out the germination percentage from last week’s test."
+   ],
+   "hook": [
+    "The cress that ran for the window",
+    "A week before, grow two small pots of cress: one in full light, one in a shoebox with a hole at one end.",
+    "Hide them. Bring out the bright one first, then open the box.",
+    "Let students turn the box pot around and guess where the hole was.",
+    "It has no eyes. So how did it know where the window was?"
+   ],
+   "plan": [
+    [
+     "0–7",
+     "Note in",
+     "Read Breda’s note. Crews count their seeds from last week, work out the percentage and add it to the class table."
+    ],
+    [
+     "7–12",
+     "Hook",
+     "The cress that ran for the window. Take ideas."
+    ],
+    [
+     "12–16",
+     "Set up",
+     "New roles. Show the syringe trick once. Go through safety."
+    ],
+    [
+     "16–43",
+     "Test",
+     "12 minutes to sink the discs, then a 12-minute race with a few minutes to spare. Two students per crew sow the light trial during the race."
+    ],
+    [
+     "43–51",
+     "Share and explain",
+     "Fill in the class table. Go through the science slides and quick vote."
+    ],
+    [
+     "51–55",
+     "Reply to Breda",
+     "Crews write their advice and collect their leaves."
+    ],
+    [
+     "55–60",
+     "Clean down and exit ticket",
+     "Pour discs through a sieve, dry the bench, and put the trial pots in place."
+    ]
+   ],
+   "equipment": [
+    [
+     "Fresh spinach (not frozen)",
+     "1 bag",
+     "Leave it in light for an hour before class"
+    ],
+    [
+     "Paper hole punches or drinking straws",
+     "6",
+     "To cut the discs"
+    ],
+    [
+     "Plastic syringes, 10 or 20 ml, no needles",
+     "8",
+     "Pharmacy or lab. Test each for leaks"
+    ],
+    [
+     "Clear plastic cups or 100 ml beakers",
+     "18",
+     "3 per crew"
+    ],
+    [
+     "Bright desk lamps with LED bulbs",
+     "6",
+     "About 800 lumens or more"
+    ],
+    [
+     "Bicarbonate of soda",
+     "5 g",
+     "In 1 litre of water, with 2 drops of washing-up liquid"
+    ],
+    [
+     "Tinfoil, rulers and clocks",
+     "6 of each",
+     "Foil to cover the dark cup"
+    ],
+    [
+     "Cress seeds, untreated",
+     "20 g",
+     "For the light trial"
+    ],
+    [
+     "Paper cups with holes, and damp seed compost",
+     "18 cups, 3 litres",
+     "3 small pots per crew"
+    ],
+    [
+     "Shoeboxes with a 3 cm hole in one end",
+     "2 or 3",
+     "Shared"
+    ],
+    [
+     "Last week’s seed bags",
+     "6",
+     ""
+    ],
+    [
+     "Gloves for sowing",
+     "24",
+     ""
+    ]
+   ],
+   "before": [
+    "A week before: start the two pots of cress for the hook.",
+    "Mix 5 g of bicarbonate of soda into 1 litre of water. Stir in 2 drops of washing-up liquid without making suds.",
+    "Leave the spinach in bright light for an hour.",
+    "Try one syringe yourself. Discs should sink within three pulls.",
+    "Collect the wake-up test bags."
+   ],
+   "safety": [
+    "Keep lamps, plugs and wet hands apart. Put cups on a tray and keep leads dry.",
+    "Lamps can get hot. LED bulbs are the safest.",
+    "Syringes have no needles. Never point one at a face.",
+    "Gloves for compost, then wash hands. Seed bags stay closed and go in the bin."
+   ],
+   "explain": "Leaves use light to turn carbon dioxide and water into sugar, and they give off oxygen. Oxygen bubbles build up inside a leaf disc and make it float, so faster floating means faster photosynthesis. A seedling in the dark cannot make food. It spends its stores on a long, weak stem, in the hope of finding light.",
+   "expect": "In the bright cup the first discs often rise after 4 to 7 minutes, and half or more may be up by 12 minutes. The dim cup is clearly slower, and may show none. The dark cup should show none. Lamps, leaves and syringes vary, so test your set-up first.",
+   "tips": [
+    "Do a live commentary on the race. It sounds silly and it works.",
+    "One lamp can serve two crews if they sit back to back.",
+    "Take the light trial out of the press and box next lesson, in front of everyone."
+   ],
+   "extension": "Race red against green light by wrapping cups in coloured plastic.",
+   "home": "Turn a houseplant or a pot of cress and record how it leans towards light.",
+   "keywords": [
+    [
+     "Photosynthesis",
+     "How plants use light to make sugar from carbon dioxide and water."
+    ],
+    [
+     "Oxygen",
+     "The gas that leaves give off in light."
+    ],
+    [
+     "Chlorophyll",
+     "The green chemical in leaves that absorbs light."
+    ],
+    [
+     "Auxin",
+     "A plant chemical that controls growth."
+    ],
+    [
+     "Phototropism",
+     "Growing towards light."
+    ],
+    [
+     "Control",
+     "The part of a test you compare everything else with."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "practice-sheet.pdf",
+     "title": "Practice sheet",
+     "note": "Key word match and extra questions. Good for homework",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters and a word bank",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 crew poster",
+     "note": "Print on A3. One per crew, optional",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "folder": "L03",
+   "title": "Mud Lab",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "What makes a good growing mix?",
+   "blurb": "Crews pour water through sand, soil and compost to see which holds on to it. Then they blend a mix of their own to hit a secret target.",
+   "learn": [
+    "Students will measure how much water different growing mixes hold.",
+    "Students will explain why roots need air as well as water.",
+    "Students will design a mix to hit a target and test it."
+   ],
+   "hook": [
+    "The sponge and the stones",
+    "Put a dry sponge in one funnel and a handful of gravel in another, each over a jar.",
+    "Pour 100 ml of water into each at the same time.",
+    "Lift the sponge. Squeeze it over a tray.",
+    "A plant needs a drink AND a breath. Which of these would you rather be a root in?"
+   ],
+   "plan": [
+    [
+     "0–7",
+     "Note in",
+     "Read Breda’s note. Reveal the light trial from last week and measure the three pots."
+    ],
+    [
+     "7–11",
+     "Hook",
+     "The sponge and the stones. Vote for the better home for a root."
+    ],
+    [
+     "11–15",
+     "Set up",
+     "New roles. Go through the method and safety."
+    ],
+    [
+     "15–43",
+     "Test",
+     "13 minutes for the pour test. Reveal the 45 ml target, then 15 minutes to blend, test and sow."
+    ],
+    [
+     "43–51",
+     "Share and explain",
+     "Fill in the class table and find the crew closest to the target. Science slides and quick vote."
+    ],
+    [
+     "51–55",
+     "Reply to Breda",
+     "Crews write their advice and collect their leaves."
+    ],
+    [
+     "55–60",
+     "Clean down and exit ticket",
+     "Used mixes go back in a bucket for the school garden. Wash hands."
+    ]
+   ],
+   "equipment": [
+    [
+     "Peat-free seed compost",
+     "4 litres",
+     "Damp, not wet"
+    ],
+    [
+     "Washed sand",
+     "3 litres",
+     "Play sand is fine"
+    ],
+    [
+     "Garden soil, sieved",
+     "2 litres",
+     "From a clean bed, away from pets"
+    ],
+    [
+     "Plastic bottles, 500 ml, cut in half",
+     "24",
+     "The top is the funnel, the base is the jar"
+    ],
+    [
+     "Kitchen paper or coffee filters",
+     "24",
+     "To line the neck"
+    ],
+    [
+     "Measuring cylinders, 100 ml",
+     "12",
+     ""
+    ],
+    [
+     "Plastic cups marked at 100 ml",
+     "12",
+     "To measure the mixes"
+    ],
+    [
+     "Radish seeds, untreated",
+     "10 g",
+     "For the mix trial"
+    ],
+    [
+     "Paper cups with holes",
+     "24",
+     "4 small pots per crew"
+    ],
+    [
+     "Gloves, trays, spoons",
+     "24, 6, 6",
+     ""
+    ],
+    [
+     "Dry sponge, gravel, 2 funnels, 2 jars",
+     "1 set",
+     "For the demo"
+    ],
+    [
+     "The light trial pots",
+     "18",
+     "From last lesson"
+    ]
+   ],
+   "before": [
+    "Cut the bottles. Cover sharp edges with tape.",
+    "Dampen the compost and soil outdoors or beside an open window.",
+    "Set out tubs of sand, soil and compost on newspaper.",
+    "Bring back the light trial pots, but keep the dark ones hidden."
+   ],
+   "safety": [
+    "Wear gloves, keep mixes damp and open a window. Compost and soil can carry harmful bacteria.",
+    "Cover cuts. Wash hands well with soap at the end.",
+    "Cut bottle edges are sharp, so tape them.",
+    "Never tip compost or sand down a sink. Wipe wet floors."
+   ],
+   "explain": "A growing mix is full of gaps. Large gaps let water drain and air in, and tiny gaps hold water. Roots need both, because they use oxygen to respire. If every gap fills with water, the roots run out of oxygen and rot. That is how a plant in a pot can drown.",
+   "expect": "Compost usually holds the most and sand the least. Exact numbers depend on how damp and how packed the mixes are. Test your own materials first and, if you need to, move the 45 ml target to about half way between your sand and compost results.",
+   "tips": [
+    "Reveal the dark pots from the light trial slowly. It is the best moment of the first ten minutes.",
+    "Keep the 45 ml target secret until the pour test is finished. Then write it on the board.",
+    "Grit is a good swap if you have no sand."
+   ],
+   "extension": "Pour a second 100 ml through each mix and explain why the result changes.",
+   "home": "Test how well household materials hold water, using a sieve and a jug.",
+   "keywords": [
+    [
+     "Drainage",
+     "How easily water runs through a material."
+    ],
+    [
+     "Compost",
+     "Rotted plant material used for growing."
+    ],
+    [
+     "Clay",
+     "Soil with very tiny particles that hold water."
+    ],
+    [
+     "Air gaps",
+     "Spaces between particles that let roots breathe."
+    ],
+    [
+     "Waterlogged",
+     "So full of water that there is no air left."
+    ],
+    [
+     "Peat-free",
+     "Made without peat from bogs."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "practice-sheet.pdf",
+     "title": "Practice sheet",
+     "note": "Key word match and extra questions. Good for homework",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters and a word bank",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 crew poster",
+     "note": "Print on A3. One per crew, optional",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "folder": "L04",
+   "title": "The Nose Knows",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": true,
+   "big": "How do you find out what customers really want?",
+   "blurb": "A blind sniff test shows how easily noses are fooled. Then crews fix a terrible survey, question the class and choose what to sell.",
+   "learn": [
+    "Students will explain why herbs smell and why naming smells is hard.",
+    "Students will spot biased survey questions and rewrite them.",
+    "Students will use survey data to choose a product."
+   ],
+   "hook": [
+    "The worst survey ever",
+    "Ask for hands up: “You are all smart people. Smart people love cress. Who loves cress?”",
+    "Then ask: “Who would buy cress for €2 this Friday?”",
+    "Count both sets of hands. Write the two numbers on the board.",
+    "Same class, same cress. Did the number change? Why?"
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Note in",
+     "Read Breda’s note. Glance at the mix trial pots and pick the best grower."
+    ],
+    [
+     "5–10",
+     "Hook",
+     "The worst survey ever. Take ideas on why the numbers changed."
+    ],
+    [
+     "10–14",
+     "Set up",
+     "New roles. Go through safety and check allergies."
+    ],
+    [
+     "14–44",
+     "Test",
+     "13 minutes for the blind sniff, then 17 for the survey and bar chart."
+    ],
+    [
+     "44–51",
+     "Share and explain",
+     "Each crew names its product and one number to back it up. Science slides and quick vote."
+    ],
+    [
+     "51–55",
+     "Reply to Breda",
+     "Crews write their advice and collect their leaves."
+    ],
+    [
+     "55–60",
+     "Clean down and exit ticket",
+     "Bin the herbs. Collect the survey sheets."
+    ]
+   ],
+   "equipment": [
+    [
+     "Fresh herbs: basil, coriander, mint, rosemary, thyme, parsley",
+     "1 pack of each",
+     "Shop herbs, not the class crop"
+    ],
+    [
+     "Paper cups with lids, or cups covered in foil",
+     "36",
+     "6 per crew, marked 1 to 6"
+    ],
+    [
+     "Cotton wool or kitchen paper",
+     "1 pack",
+     "To hide the leaves"
+    ],
+    [
+     "Survey fix-it cards",
+     "6 sets",
+     "From the extras"
+    ],
+    [
+     "Survey sheets",
+     "12",
+     "2 per crew"
+    ],
+    [
+     "Laptops",
+     "6, optional",
+     "To make the bar chart"
+    ],
+    [
+     "The mix trial pots",
+     "24",
+     "From last lesson"
+    ]
+   ],
+   "before": [
+    "Rub each herb between your fingers and put a sprig in each cup, under cotton wool. Do this just before class.",
+    "Prick five holes in the foil or lid. Number the cups 1 to 6 and write your own key. Do not use alphabetical order.",
+    "Cut out the survey fix-it cards.",
+    "Bring back the radish pots from the mix trial."
+   ],
+   "safety": [
+    "Sniff only. No tasting and no touching the leaves.",
+    "Ask about allergies and asthma first. Students can skip any cup, or keep the score.",
+    "Hold the cup under your chin and waft. Do not breathe in hard.",
+    "Bin the herbs and wipe the desks afterwards."
+   ],
+   "explain": "Rubbing a herb leaf breaks tiny sacs of oil. Scent molecules drift into your nose, and your brain tries to match them to a memory. Without seeing the plant, that is hard. Surveys can fool you too. If you hint at the answer, or only ask your friends, your results may not show what customers will really do.",
+   "expect": "Mint is the easiest for most people. Parsley, thyme and coriander are often missed. In the hook, fewer hands usually go up when money is mentioned. In the mix trial, compost or a compost mix normally gives the best radish.",
+   "tips": [
+    "Keep the herb key in your pocket. Someone will look for it on your desk.",
+    "This is the last lesson before crews commit to a product, so push for a clear choice.",
+    "No laptops? The bar chart on the survey sheet works just as well."
+   ],
+   "extension": "Give the same mint two different names and see if people score it differently.",
+   "home": "Run a three-question survey at home, and chart the answers.",
+   "keywords": [
+    [
+     "Bias",
+     "Something that pushes results in one direction."
+    ],
+    [
+     "Leading question",
+     "A question that hints at the answer."
+    ],
+    [
+     "Sample",
+     "The group of people you ask."
+    ],
+    [
+     "Blind test",
+     "A test where people do not know which item is which."
+    ],
+    [
+     "Molecule",
+     "A tiny group of atoms joined together."
+    ],
+    [
+     "Market research",
+     "Finding out what customers want."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "survey-fix-it-cards.pdf",
+     "title": "Survey fix-it cards",
+     "note": "One set of six per crew",
+     "teacher": false
+    },
+    {
+     "file": "survey-sheet.pdf",
+     "title": "Survey sheet",
+     "note": "Two per crew, with a tally table and a bar chart grid",
+     "teacher": false
+    },
+    {
+     "file": "practice-sheet.pdf",
+     "title": "Practice sheet",
+     "note": "Key word match and extra questions. Good for homework",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters and a word bank",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 crew poster",
+     "note": "Print on A3. One per crew, optional",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "folder": "L05",
+   "title": "Stay Fresh",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "How do you keep greens crisp and safe?",
+   "blurb": "Crews race leaves against a fan to see where the crunch goes. While they wait, they hunt for the hygiene horrors on Dodgy Dan’s stall.",
+   "learn": [
+    "Students will explain that leaves go limp because they lose water.",
+    "Students will compare how packaging changes the mass that leaves lose.",
+    "Students will spot food safety hazards and suggest a fix for each."
+   ],
+   "hook": [
+    "The floppy leaf",
+    "Leave a few lettuce leaves or celery stalks out overnight until they go limp.",
+    "Stand half of them in cold water two hours before class.",
+    "Hold up one limp and one crisp stalk. Bend them both.",
+    "Same plant, same age. One of them got something back. What was it?"
+   ],
+   "plan": [
+    [
+     "0–4",
+     "Note in",
+     "Read Breda’s note. Students write a prediction."
+    ],
+    [
+     "4–8",
+     "Hook",
+     "The floppy leaf. Take ideas."
+    ],
+    [
+     "8–12",
+     "Set up",
+     "New roles. Go through the method and safety. Wash hands."
+    ],
+    [
+     "12–45",
+     "Test",
+     "9 minutes to weigh and load, 20 minutes of waiting with the hazard hunt, and 4 minutes to weigh again."
+    ],
+    [
+     "45–52",
+     "Share and explain",
+     "Fill in the class table. Agree the class stall rules. Science slides and quick vote."
+    ],
+    [
+     "52–56",
+     "Reply to Breda",
+     "Crews write their advice and collect their leaves."
+    ],
+    [
+     "56–60",
+     "Clean down and exit ticket",
+     "Compost the leaves, count the pins, wipe the benches and wash hands."
+    ]
+   ],
+   "equipment": [
+    [
+     "Baby spinach or lettuce leaves",
+     "600 g",
+     "20 g per test. Fresh and dry"
+    ],
+    [
+     "Electronic balances (0.1 g)",
+     "3 to 6",
+     ""
+    ],
+    [
+     "Paper plates",
+     "18",
+     "3 per crew"
+    ],
+    [
+     "Zip-lock bags",
+     "12",
+     ""
+    ],
+    [
+     "Desk fans, or hairdryers on cool",
+     "2 or 3",
+     "Crews share"
+    ],
+    [
+     "Pins, tape, kitchen paper, paper bags, scissors",
+     "6 sets",
+     "For the crew’s own package"
+    ],
+    [
+     "Hazard hunt sheets",
+     "12",
+     "From the extras"
+    ],
+    [
+     "Limp and crisp celery stalks",
+     "2 of each",
+     "For the demo"
+    ],
+    [
+     "Handwashing sink, soap, paper towels",
+     "Shared",
+     ""
+    ]
+   ],
+   "before": [
+    "The night before: leave celery stalks out to go limp. Two hours before class, stand half of them in cold water.",
+    "Take the leaves out of the fridge in time to reach room temperature, and dry them.",
+    "Set the fans at one side of the room and mark the still bench at the other.",
+    "Print the hazard hunt sheets."
+   ],
+   "safety": [
+    "Keep fingers, hair and leads away from the fans. Keep fans away from water.",
+    "The leaves go in the compost bin. Nothing gets eaten.",
+    "Wash hands before and after handling the leaves.",
+    "Take care with pins. Count them out and back in."
+   ],
+   "explain": "Leaf cells are packed with water, and that pressure keeps a leaf crisp. Water vapour keeps escaping through tiny holes called stomata. Wind and heat make it leave faster, while a bag traps damp air and slows it down. A cut leaf cannot replace the water. A living pot can, through its roots.",
+   "expect": "Leaves by the fan should lose clearly more than leaves on the still bench. The sealed bag loses almost nothing. As a rough guide, expect 2 to 10% by the fan, 1 to 3% on the bench and under 1% in the bag. Results depend on the fan, the leaves and how well they are spread.",
+   "tips": [
+    "Start the clock the moment the first crew is ready. The hazard hunt fills the wait.",
+    "Write the class’s stall rules on a poster. You will need it for Market Day.",
+    "Next lesson needs soaked peas. Put a reminder in your diary now."
+   ],
+   "extension": "Plan a test with petroleum jelly to find out which side of a leaf loses more water.",
+   "home": "Revive a limp vegetable at home and record how long it takes.",
+   "keywords": [
+    [
+     "Transpiration",
+     "Water vapour leaving a plant, mostly through its leaves."
+    ],
+    [
+     "Stomata",
+     "Tiny holes in a leaf that let gases in and out."
+    ],
+    [
+     "Wilting",
+     "Going limp from lack of water."
+    ],
+    [
+     "Hazard",
+     "Something that could cause harm."
+    ],
+    [
+     "Hygiene",
+     "Keeping things clean to stop germs spreading."
+    ],
+    [
+     "Shelf life",
+     "How long a product stays good enough to sell."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "hazard-hunt.pdf",
+     "title": "Dodgy Dan’s hazard hunt",
+     "note": "One per pair. Eight hazards to find",
+     "teacher": false
+    },
+    {
+     "file": "practice-sheet.pdf",
+     "title": "Practice sheet",
+     "note": "Key word match and extra questions. Good for homework",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters and a word bank",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 crew poster",
+     "note": "Print on A3. One per crew, optional",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "folder": "L06",
+   "title": "Price It Right",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": true,
+   "big": "How do you pick a price that makes a profit?",
+   "blurb": "Crews sow their stall crop, then run a five-day market against the weather, the traffic and a cheeky rival. Greedy prices and empty shelves both cost money.",
+   "learn": [
+    "Students will work out the cost of one pot and the profit it makes.",
+    "Students will use a simple model to test how price changes sales.",
+    "Students will sow the crop for Market Day."
+   ],
+   "hook": [
+    "The price is right",
+    "Hold up a pot of herbs or cress from a supermarket. Hide the price.",
+    "Everyone writes a guess on scrap paper and holds it up.",
+    "Reveal the price. Then ask what the shop had to pay for before it could sell it.",
+    "The closest guess wins. But where does all that money go?"
+   ],
+   "plan": [
+    [
+     "0–4",
+     "Note in",
+     "Read Breda’s note. Students write a prediction."
+    ],
+    [
+     "4–8",
+     "Hook",
+     "The price is right. List the hidden costs on the board."
+    ],
+    [
+     "8–12",
+     "Set up",
+     "New roles. Go through safety and show one pea pot and one radish pot."
+    ],
+    [
+     "12–44",
+     "Test",
+     "10 minutes to sow the stall crop, then five market days at about 3 minutes each, with time to do the sums."
+    ],
+    [
+     "44–52",
+     "Share and explain",
+     "Total up the class table. Ask the winners how they chose. Science slides and quick vote."
+    ],
+    [
+     "52–56",
+     "Reply to Breda",
+     "Crews write their advice and collect their leaves."
+    ],
+    [
+     "56–60",
+     "Clean down and exit ticket",
+     "Move pots to the windowsill. Update the watering rota."
+    ]
+   ],
+   "equipment": [
+    [
+     "Dried peas for shoots, untreated, soaked overnight",
+     "100 g dry weight",
+     "About a tablespoon of soaked peas a pot"
+    ],
+    [
+     "Radish seeds, untreated",
+     "15 g",
+     "¼ teaspoon a pot"
+    ],
+    [
+     "Paper cups with holes",
+     "30",
+     "3 pea pots and 2 radish pots per crew"
+    ],
+    [
+     "Damp peat-free seed compost",
+     "8 litres",
+     ""
+    ],
+    [
+     "Gloves, trays, labels",
+     "24, 6, 1 roll",
+     ""
+    ],
+    [
+     "Market event cards",
+     "1 set",
+     "From the extras"
+    ],
+    [
+     "Market price sheet",
+     "6",
+     "From the extras"
+    ],
+    [
+     "Calculators or laptops",
+     "6",
+     "A spreadsheet is a good stretch"
+    ],
+    [
+     "A shop-bought pot of herbs or cress",
+     "1",
+     "For the hook. Keep the receipt"
+    ]
+   ],
+   "before": [
+    "The night before: soak the peas in plenty of clean tap water. Drain and rinse them before class.",
+    "Cut out and shuffle the ten event cards.",
+    "Clear a bright windowsill for 30 pots. This is the crop for Market Day in two weeks.",
+    "Check the supermarket price for the hook."
+   ],
+   "safety": [
+    "Wear gloves for compost, keep it damp and wash hands afterwards.",
+    "These pots are for customers. Use clean new cups, clean hands and tap water.",
+    "Check for pea allergies before the sowing.",
+    "No tasting."
+   ],
+   "explain": "Profit is the money you take in minus everything you spend. A low price brings a crowd but earns little on each pot. A high price earns more on each pot but scares customers off. The best price is usually in the middle. A model like our game lets you test prices before you risk real money.",
+   "expect": "On an ordinary day €2 is the best price in this game. Luck still matters, so a different crew can win. Crews that grow far more than demand lose the most.",
+   "tips": [
+    "Turn over each event card with a pause. The drama carries the maths.",
+    "Radish and peas sown today will be about two weeks old on Market Day. In a warm room, sow the radish four days later.",
+    "Do not mix up the 50c game cost with the real cost in question 4."
+   ],
+   "extension": "Build the market game in a spreadsheet and test all five prices at once.",
+   "home": "Work out what a home-made snack really costs, then set a price.",
+   "keywords": [
+    [
+     "Cost",
+     "The money you spend to make something."
+    ],
+    [
+     "Profit",
+     "Money in, minus all the costs."
+    ],
+    [
+     "Demand",
+     "How many people want to buy at a certain price."
+    ],
+    [
+     "Break even",
+     "When money in exactly covers the costs."
+    ],
+    [
+     "Model",
+     "A simple version of real life, used to test ideas."
+    ],
+    [
+     "Variable",
+     "Something that can change in a test or model."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "market-event-cards.pdf",
+     "title": "Market event cards",
+     "note": "Ten cards. One set for the class",
+     "teacher": true
+    },
+    {
+     "file": "market-price-sheet.pdf",
+     "title": "Market price sheet",
+     "note": "One per crew, with prices, customers and a worked example",
+     "teacher": false
+    },
+    {
+     "file": "practice-sheet.pdf",
+     "title": "Practice sheet",
+     "note": "Key word match and extra questions. Good for homework",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters and a word bank",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 crew poster",
+     "note": "Print on A3. One per crew, optional",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "folder": "L07",
+   "title": "Brand It",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": true,
+   "big": "How do you sell something without telling lies?",
+   "blurb": "Superfood, detox, 100% natural: what can a label really say? Crews sort the facts from the fibs, then design labels and a stall sign that pass the three-second test.",
+   "learn": [
+    "Students will sort advertising claims into fine, needs proof and never allowed.",
+    "Students will design a clear, honest label for a food product.",
+    "Students will test a design and use the results to improve it."
+   ],
+   "hook": [
+    "Miracle Sprout Water",
+    "Hold up a bottle of tap water with a home-made label.",
+    "Read the advert in your best TV voice: “Miracle Sprout Water! Doctors are stunned! 100% chemical free! It melts fat, cures colds and boosts your brain by 300%!”",
+    "Students stand up each time they hear something dodgy.",
+    "How many fibs did you catch? And which one annoyed you the most?"
+   ],
+   "plan": [
+    [
+     "0–4",
+     "Note in",
+     "Read Breda’s note. Students write a prediction."
+    ],
+    [
+     "4–8",
+     "Hook",
+     "Miracle Sprout Water. Count the fibs."
+    ],
+    [
+     "8–11",
+     "Set up",
+     "New roles. Go through safety and the label checklist."
+    ],
+    [
+     "11–43",
+     "Test",
+     "13 minutes to sow the cress and sort the claims, then 19 to design, test and fix the label and sign."
+    ],
+    [
+     "43–50",
+     "Share and explain",
+     "Each crew holds up its sign for three seconds. Science slides and quick vote."
+    ],
+    [
+     "50–55",
+     "Reply to Breda",
+     "Crews write a new honest sign for Breda and collect their leaves."
+    ],
+    [
+     "55–60",
+     "Clean down and exit ticket",
+     "Water the pots. Agree who brings what for Market Day."
+    ]
+   ],
+   "equipment": [
+    [
+     "Claim cards",
+     "6 sets",
+     "From the extras"
+    ],
+    [
+     "Label templates",
+     "12, on card or stickers",
+     "From the extras"
+    ],
+    [
+     "Colouring pencils, markers, scissors, glue",
+     "6 sets",
+     ""
+    ],
+    [
+     "A3 card or paper",
+     "6",
+     "For the stall sign"
+    ],
+    [
+     "Laptops",
+     "6, optional",
+     "For logos and printing"
+    ],
+    [
+     "Cress seeds, untreated",
+     "10 g",
+     "¼ teaspoon a pot"
+    ],
+    [
+     "Paper cups with holes, damp compost",
+     "18 cups, 5 litres",
+     "3 cress pots per crew"
+    ],
+    [
+     "Gloves",
+     "24",
+     ""
+    ],
+    [
+     "Bottle of tap water with a silly label",
+     "1",
+     "For the hook"
+    ]
+   ],
+   "before": [
+    "Make the Miracle Sprout Water label.",
+    "Cut out the claim cards.",
+    "Print the label templates on card.",
+    "Set out a sowing station with cups, compost and cress seeds.",
+    "Check the pea and radish pots. Bin any that look mouldy."
+   ],
+   "safety": [
+    "Wear gloves for compost and wash hands before you touch the labels.",
+    "Nothing gets tasted, including the Miracle Sprout Water.",
+    "Take care with scissors.",
+    "Do not put students’ full names or photos on labels or signs."
+   ],
+   "explain": "Food labels are covered by law, because customers cannot test a claim in a shop. Some words are protected, such as organic. Others need measured proof, such as source of vitamin C. Saying a food cures or prevents a disease is not allowed. Good selling uses true things that people care about: fresh, local, and grown by us.",
+   "expect": "Many crews place “100% fat free” and “Organic” in the wrong pile. The answers are on the slide straight after the claim sort. In the three-second test, the price is easy to miss.",
+   "tips": [
+    "Play the advert big. The worse your acting, the better they listen.",
+    "For the school website, take pictures of pots, not people.",
+    "Ask a colleague to check the label text before you print."
+   ],
+   "extension": "Find an advert with a science claim and write three questions you would ask about it.",
+   "home": "Be a claim detective: check five packets in the kitchen.",
+   "keywords": [
+    [
+     "Claim",
+     "A statement that something is true."
+    ],
+    [
+     "Evidence",
+     "Results or facts that support a claim."
+    ],
+    [
+     "Organic",
+     "Grown to strict rules by a certified producer."
+    ],
+    [
+     "Allergen",
+     "A substance that can cause an allergic reaction."
+    ],
+    [
+     "Brand",
+     "The name, look and feel that customers remember."
+    ],
+    [
+     "Misleading",
+     "Making people believe something that is not true."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "claim-cards.pdf",
+     "title": "Claim cards",
+     "note": "One set of 12 per crew",
+     "teacher": false
+    },
+    {
+     "file": "label-templates.pdf",
+     "title": "Label templates",
+     "note": "Pot labels and care cards to fill in",
+     "teacher": false
+    },
+    {
+     "file": "practice-sheet.pdf",
+     "title": "Practice sheet",
+     "note": "Key word match and extra questions. Good for homework",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters and a word bank",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 crew poster",
+     "note": "Print on A3. One per crew, optional",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "folder": "L08",
+   "title": "Market Day",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 25,
+   "laptops": false,
+   "big": "Can you grow it, sell it and make a profit?",
+   "blurb": "Doors open. Six student companies run real stalls, tell the science behind their pots and count the takings. Then Breda gives out the awards.",
+   "learn": [
+    "Students will run a safe, honest stall as a team.",
+    "Students will explain the science of the product to a customer.",
+    "Students will work out sales, costs and profit, and review what happened."
+   ],
+   "hook": [
+    "The silent stall",
+    "Stand behind a table. Look at your shoes. Say nothing.",
+    "Ask a student to be the customer. Mumble the price.",
+    "Now do it again. Look up, smile and say: “We grew these. Want to see how they lean towards the light?”",
+    "Same pots, same price. What changed?"
+   ],
+   "plan": [
+    [
+     "0–4",
+     "Note in",
+     "Read Breda’s note. Crews predict their sales."
+    ],
+    [
+     "4–7",
+     "Hook",
+     "The silent stall. Name three things that changed."
+    ],
+    [
+     "7–9",
+     "Set up",
+     "Give out roles and the tally sheets. Safety reminder."
+    ],
+    [
+     "9–40",
+     "Test",
+     "11 minutes to build the stalls, then 20 minutes of trading. Judges go around with Breda’s inspection sheets."
+    ],
+    [
+     "40–48",
+     "Share and count",
+     "Count the money in pairs. Fill in the final accounts and the class table."
+    ],
+    [
+     "48–55",
+     "Awards",
+     "Breda’s awards, certificates and last leaves. Crews say one thing they would change."
+    ],
+    [
+     "55–60",
+     "Clean down and exit ticket",
+     "Pack up, wipe the tables and plant or compost any leftovers."
+    ]
+   ],
+   "equipment": [
+    [
+     "Living pots of pea shoots, radish, cress and herbs",
+     "About 12 per crew",
+     "Check every pot first"
+    ],
+    [
+     "Labels, care cards and stall signs",
+     "From Lesson 7",
+     ""
+    ],
+    [
+     "Tables and cloths",
+     "6 of each",
+     ""
+    ],
+    [
+     "Cash box with a €10 float",
+     "1 to 6",
+     "Coins. An adult holds the notes"
+    ],
+    [
+     "Stall tally sheets",
+     "6",
+     "From the extras"
+    ],
+    [
+     "Breda’s inspection sheets",
+     "2",
+     "From the extras. For the judges"
+    ],
+    [
+     "Play money",
+     "24 sheets",
+     "Only for a class market"
+    ],
+    [
+     "Paper bags, wipes, hand gel, bin",
+     "6 sets",
+     "Handwashing first, gel second"
+    ],
+    [
+     "Trays of water",
+     "3",
+     "To water the pots from below"
+    ]
+   ],
+   "before": [
+    "Two weeks before: get the principal’s permission. If you are selling food, ask your local HSE Environmental Health Service what it needs from you.",
+    "Choose a time that runs into break or lunch, and tell customers when and where.",
+    "In the morning: water the pots from below. Bin any with mould or a bad smell.",
+    "Prepare the float and ask two teachers or sixth years to judge."
+   ],
+   "safety": [
+    "Wash hands before handling pots. Anyone with a tummy bug stays off the stall.",
+    "Sell living pots only, not cut leaves. Every pot carries a label with “Rinse before eating” and an allergy note.",
+    "No tasting samples.",
+    "An adult looks after the cash. Keep walkways clear and wipe up water."
+   ],
+   "explain": "Everything on the stall started as a seed that needed water, warmth and air. Light drove photosynthesis, which built the plant. The right mix gave roots both water and air. The survey, the price model and the label test were science too: ask a question, collect evidence and use it to decide.",
+   "expect": "With 12 pots at about €1.50 to €2, a crew could take around €18 to €24 if everything sells. Expect a slow start and a rush at the end. Leftovers are normal and make a good discussion.",
+   "tips": [
+    "Invite first years, the staffroom or grandparents. A friendly crowd buys.",
+    "Let Breda appear in person if a colleague is brave enough. A hat and a clipboard will do.",
+    "Agree where the profit goes before the stall opens."
+   ],
+   "extension": "Work out how much profit you made for every euro you spent.",
+   "home": "Watch how a real shop or market sells, and write a report for Breda.",
+   "keywords": [
+    [
+     "Takings",
+     "All the money customers pay you."
+    ],
+    [
+     "Float",
+     "Coins you start with so you can give change."
+    ],
+    [
+     "Pitch",
+     "A short talk to sell an idea. Also the spot where a stall stands."
+    ],
+    [
+     "Stock",
+     "The products you have ready to sell."
+    ],
+    [
+     "Customer",
+     "A person who buys from you."
+    ],
+    [
+     "Review",
+     "Looking back to see what worked."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "stall-tally-sheet.pdf",
+     "title": "Stall tally sheet",
+     "note": "One per crew",
+     "teacher": false
+    },
+    {
+     "file": "breda-inspection-sheet.pdf",
+     "title": "Breda’s inspection sheet",
+     "note": "Judges’ scores out of 16",
+     "teacher": false
+    },
+    {
+     "file": "play-money.pdf",
+     "title": "Play money",
+     "note": "For a class market with no real cash. One sheet per student",
+     "teacher": false
+    },
+    {
+     "file": "practice-sheet.pdf",
+     "title": "Practice sheet",
+     "note": "Key word match and extra questions. Good for homework",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Sentence starters and a word bank",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 crew poster",
+     "note": "Print on A3. One per crew, optional",
+     "teacher": false
+    }
+   ]
+  }
+ ]
+}

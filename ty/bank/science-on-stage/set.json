@@ -1,0 +1,754 @@
+{
+ "id": "science-on-stage",
+ "title": "Science on Stage",
+ "kind": "unit",
+ "icon": "🎭",
+ "blurb": "Teams audition six spectacular demonstrations, write a script, rehearse through disasters and perform a live science show for first years.",
+ "big_idea": "A great science show surprises people first and then shares the secret.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Unit teacher guide",
+   "note": "How to run the unit",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Everything for all four lessons",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print and how many",
+   "teacher": true
+  },
+  {
+   "file": "portfolio.pdf",
+   "title": "Student portfolio",
+   "note": "One page for each lesson, and a reflection",
+   "teacher": false
+  },
+  {
+   "file": "certificate.pdf",
+   "title": "Certificate",
+   "note": "A4 landscape",
+   "teacher": false
+  },
+  {
+   "file": "invitation.pdf",
+   "title": "Invitation",
+   "note": "For the first-year class and their teacher",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Audition Day",
+   "topic": "Chemistry",
+   "folder": "L01",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 35,
+   "laptops": false,
+   "big": "What makes a science demonstration unforgettable?",
+   "blurb": "Six spectacular acts are up for grabs, from an air cannon to a foam monster. Teams try them all, score them like talent-show judges, and win the act they will perform for first years.",
+   "learn": [
+    "Carry out six demonstrations safely.",
+    "Judge what makes a demonstration work.",
+    "Choose an act for our show."
+   ],
+   "hook": [
+    "Do you trust science?",
+    "This is a bag of water. This is a very sharp pencil.",
+    "I need a volunteer to sit under it.",
+    "What will happen when I stab the bag? Hands up.",
+    "(Stab!) Now: how did that make you feel?"
+   ],
+   "plan": [
+    [
+     "0–3",
+     "Predict",
+     "Students finish the sentence. Take two or three answers."
+    ],
+    [
+     "3–7",
+     "Hook: do you trust science?",
+     "Do the Leakproof Bag over a brave volunteer in a raincoat, or over yourself. Do not explain it yet."
+    ],
+    [
+     "7–11",
+     "Set up",
+     "Roles, safety glasses, and the rules for the peroxide station."
+    ],
+    [
+     "11–41",
+     "The auditions",
+     "Six stations, five minutes each. Read, try, score, reset. Run the Foam Monster yourself, or stand beside it."
+    ],
+    [
+     "41–47",
+     "Share and explain",
+     "Compare scores. What makes an act unforgettable? Show the science slide."
+    ],
+    [
+     "47–53",
+     "The act draft",
+     "Each team ranks its top three. Draw lots for the order, then pick. One act per team."
+    ],
+    [
+     "53–60",
+     "Exit ticket and pack down",
+     "Exit ticket, Lesson 1 portfolio page and clean-up."
+    ]
+   ],
+   "equipment": [
+    [
+     "Large cardboard box and strong tape",
+     "1",
+     "Air Cannon. A nappy box is ideal"
+    ],
+    [
+     "Paper cups",
+     "20",
+     "Air Cannon"
+    ],
+    [
+     "Red cabbage",
+     "1",
+     "Magic Potion. Makes about 2 litres"
+    ],
+    [
+     "Vinegar, lemon juice, bread soda, liquid soap",
+     "1 small bottle or tub of each",
+     "Magic Potion"
+    ],
+    [
+     "Clear glasses or beakers",
+     "8",
+     "Magic Potion and Egg Drop"
+    ],
+    [
+     "Eggs, hard-boiled",
+     "4",
+     "Egg Drop, with spares"
+    ],
+    [
+     "Light plastic tray and kitchen-roll tube",
+     "2 of each",
+     "Egg Drop"
+    ],
+    [
+     "Zip freezer bags",
+     "20",
+     "Leakproof Bag. One for each try"
+    ],
+    [
+     "Round pencils, sharpened",
+     "12",
+     "Leakproof Bag"
+    ],
+    [
+     "2-litre clear bottle, pen lids, reusable putty",
+     "2, 4 and 1 pack",
+     "Mind Reader"
+    ],
+    [
+     "Hydrogen peroxide, 6% (20 volume)",
+     "400 cm³",
+     "Foam Monster. From a school supplier. 50 cm³ each time"
+    ],
+    [
+     "Dried yeast, washing-up liquid, food colouring",
+     "8 sachets, 1 bottle, 1 bottle",
+     "Foam Monster"
+    ],
+    [
+     "500 cm³ plastic bottles, funnel, large trays",
+     "3, 1 and 3",
+     "Foam Monster"
+    ],
+    [
+     "Safety glasses, gloves",
+     "24 and 1 box",
+     "Glasses for all. Gloves for the Foam Monster"
+    ],
+    [
+     "Towels, basins, mop",
+     "4, 2 and 1",
+     "For spills"
+    ]
+   ],
+   "before": [
+    "Boil the cabbage: chop it, cover it with boiling water, wait 15 minutes, sieve and cool.",
+    "Boil the eggs. Build the air cannon box (it takes 5 minutes).",
+    "Set up six stations with an act card at each. Put wet stations near the sinks.",
+    "Try every act yourself once, especially the Foam Monster.",
+    "Agree a date with the first-year class for Lesson 4."
+   ],
+   "safety": [
+    "Eye protection for everyone while the Foam Monster and Magic Potion are out. 6% hydrogen peroxide irritates eyes and skin: a teacher measures and pours it, and handlers wear gloves. Rinse any splash with plenty of water.",
+    "No flames anywhere in this unit. The foam contains oxygen, which makes fires burn faster.",
+    "Water on the floor is the most likely accident. Give one student the mop.",
+    "Nobody eats or drinks any of the materials, including the eggs.",
+    "Check each act against the safety data sheet and your school's own risk assessment before students try it."
+   ],
+   "explain": "A great demonstration is surprising, reliable and safe, and it shares its secret. Each act shows a real idea: moving air, indicators, inertia, polymers, density or enzymes.",
+   "expect": "The Foam Monster and the Leakproof Bag usually win on wow. The Egg Drop fails most often at first, because students hit upwards or too gently. The Mind Reader gets low scores at first and high ones when someone performs it well: a good lesson in showmanship.",
+   "tips": [
+    "Use 50 cm³ of peroxide each time and swap in a clean bottle. Six runs use 300 cm³.",
+    "If two teams want the same act, let both have it and turn it into a battle.",
+    "A shy student makes a brilliant stage manager. Not everyone has to perform."
+   ],
+   "extension": "Invent a seventh act using only things in your schoolbag. Score it for wow, works and safe.",
+   "home": "Try two safe demonstrations at home and score them.",
+   "keywords": [
+    [
+     "Demonstration",
+     "Showing how something works, live."
+    ],
+    [
+     "Inertia",
+     "Objects resist a change in how they move."
+    ],
+    [
+     "Polymer",
+     "A long, chain-like molecule, as in plastic."
+    ],
+    [
+     "Indicator",
+     "It changes colour in acids and bases."
+    ],
+    [
+     "Enzyme",
+     "It speeds up reactions in living things."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "act-cards.pdf",
+     "title": "Act cards",
+     "note": "Method, science and safety for all six acts",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, sentence starters and worked steps",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Gives away the key idea, so put it up afterwards",
+     "teacher": true
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Kill the Jargon",
+   "topic": "Science skills",
+   "folder": "L02",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "How do you explain hard science so that a 12-year-old gets it, and wants more?",
+   "blurb": "A fast and noisy banned-words game shows teams how to explain science without hiding behind big words. Then they write a script with a hook, a wow and a why.",
+   "learn": [
+    "Explain a science idea in plain words.",
+    "Build a script that holds attention.",
+    "Get ready for tricky questions."
+   ],
+   "hook": [
+    "What did I just say?",
+    "\"The catalytic decomposition of an aqueous peroxide produces an effervescent, surfactant-stabilised oxygen dispersion.\"",
+    "Who understood that? Who cares?",
+    "Now try: \"Yeast makes gas. Soap traps it. Foam monster!\"",
+    "Same science. Which one would you watch?"
+   ],
+   "plan": [
+    [
+     "0–3",
+     "Predict",
+     "Students share the most boring way to start a show."
+    ],
+    [
+     "3–7",
+     "Hook: what did I just say?",
+     "Read the first line in a grand, serious voice. Then the plain one."
+    ],
+    [
+     "7–10",
+     "Set up",
+     "Explain the game with the \"gravity\" card. Give out roles."
+    ],
+    [
+     "10–22",
+     "Banned words",
+     "Pairs of teams compete. One minute per turn. Say the banned word and lose the card."
+    ],
+    [
+     "22–28",
+     "The shape of a great act",
+     "Show the excitement graph and the five parts. Watch for the pause."
+    ],
+    [
+     "28–48",
+     "Write the script",
+     "Teams fill in the script sheet. The \"First Year\" stops them at every hard word. Read it aloud and time it: 3 minutes."
+    ],
+    [
+     "48–60",
+     "Share, exit ticket and portfolio",
+     "Each team reads its opening line. Exit ticket and Lesson 2 portfolio page."
+    ]
+   ],
+   "equipment": [
+    [
+     "Banned-word cards",
+     "3 sets of 18",
+     "One set for each pair of teams"
+    ],
+    [
+     "Script sheets",
+     "6, and spares",
+     "One per team"
+    ],
+    [
+     "Act cards",
+     "1 set",
+     "From Lesson 1"
+    ],
+    [
+     "Timer",
+     "1",
+     ""
+    ]
+   ],
+   "before": [
+    "Print and cut three sets of banned-word cards.",
+    "Practise the jargon sentence. It is funnier if you say it perfectly.",
+    "Have a props box ready for anything small that students want to use."
+   ],
+   "safety": [
+    "Keep it kind. Comedy is great, but not about a classmate, a teacher or a first year.",
+    "Check the scripts for any new idea that changes the safety of an act. No new chemicals, no flames.",
+    "Some students dread performing. Offer stage manager, sound, props or narrator from behind the curtain."
+   ],
+   "explain": "People listen when they are surprised, when they have made a guess, and when new ideas are linked to things they know. Jargon breaks that link.",
+   "expect": "The game gets loud. \"Energy\" and \"inertia\" are the hardest cards. Most first drafts of the script explain the science before the wow. Ask teams to move the reveal earlier and the explanation after it.",
+   "tips": [
+    "Join a team as the most annoying first year ever: \"Why? What does that mean? Why?\"",
+    "Three minutes is about 300 spoken words, and the demonstration takes half of that time. Short scripts win.",
+    "Say \"Show me\" more often than \"Tell me\"."
+   ],
+   "extension": "Explain your act in exactly ten words. Then in five.",
+   "home": "Rewrite some jargon in plain words, and write a hook.",
+   "keywords": [
+    [
+     "Jargon",
+     "Special words that only experts use."
+    ],
+    [
+     "Analogy",
+     "Explaining something by comparing it to something familiar."
+    ],
+    [
+     "Cue",
+     "The signal for someone to speak or act."
+    ],
+    [
+     "Script",
+     "The written plan of what is said and done."
+    ],
+    [
+     "Audience",
+     "The people you are talking to."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "banned-word-cards.pdf",
+     "title": "Banned-word cards",
+     "note": "18 cards for the game",
+     "teacher": false
+    },
+    {
+     "file": "script-sheet.pdf",
+     "title": "Script sheet",
+     "note": "The five parts of an act, with cues",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, sentence starters and worked steps",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Gives away the key idea, so put it up afterwards",
+     "teacher": true
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Dress Rehearsal",
+   "topic": "Science skills",
+   "folder": "L03",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 25,
+   "laptops": false,
+   "big": "How do you make sure that it works when it really matters?",
+   "blurb": "Teams rehearse with real props while disaster cards wreck their plans. Honest feedback and one more run turn a shaky act into a show.",
+   "learn": [
+    "Carry out a risk assessment for our act.",
+    "Give and use helpful feedback.",
+    "Improve the act after each run."
+   ],
+   "hook": [
+    "Worst case scenario",
+    "You are on stage. Sixty first years are watching.",
+    "You swipe the tray. The egg flies into the crowd.",
+    "What do you say? You have five seconds.",
+    "Every great show has a plan for this moment."
+   ],
+   "plan": [
+    [
+     "0–3",
+     "Predict",
+     "Teams name the thing that is most likely to go wrong."
+    ],
+    [
+     "3–6",
+     "Hook: worst case scenario",
+     "Read it out. Point at a student: five seconds to answer. Repeat with two more."
+    ],
+    [
+     "6–14",
+     "Risk assessment and set-up",
+     "Teams fill in the risk assessment. You sign it before they touch the props."
+    ],
+    [
+     "14–26",
+     "Run 1",
+     "Pairs of teams perform for each other: 4 minutes each, then 2 minutes of feedback."
+    ],
+    [
+     "26–32",
+     "Fix one thing",
+     "Choose one comment. Change one thing. Practise that part only."
+    ],
+    [
+     "32–48",
+     "Run 2, with disasters",
+     "Perform again for a different team. The audience plays one disaster card at any moment."
+    ],
+    [
+     "48–60",
+     "Share, exit ticket and pack down",
+     "Agree the running order. Science slide, exit ticket, Lesson 3 portfolio page, and label the prop boxes."
+    ]
+   ],
+   "equipment": [
+    [
+     "Props for each act",
+     "1 set per team",
+     "Use the Lesson 1 list"
+    ],
+    [
+     "Prop boxes",
+     "6",
+     "Any cardboard box, with a label"
+    ],
+    [
+     "Disaster cards",
+     "1 set of 12",
+     ""
+    ],
+    [
+     "Risk assessment sheets",
+     "6",
+     ""
+    ],
+    [
+     "Feedback slips",
+     "24",
+     "From feedback-slips.pdf"
+    ],
+    [
+     "Masking tape",
+     "1 roll",
+     "For the audience line"
+    ],
+    [
+     "Safety glasses, gloves",
+     "24 and a few pairs",
+     ""
+    ],
+    [
+     "Towels and a mop",
+     "4 and 1",
+     ""
+    ]
+   ],
+   "before": [
+    "Set out the props for each act. Replace anything that was used up.",
+    "Measure out peroxide in 50 cm³ portions and keep them beside you. You need two or three for the Foam Monster team.",
+    "Print the risk assessments, slips and disaster cards.",
+    "Confirm the date, the room and the number of first years."
+   ],
+   "safety": [
+    "Eye protection for everyone while the Foam Monster and Magic Potion are out. 6% hydrogen peroxide irritates eyes and skin: a teacher measures and pours it, and handlers wear gloves. Rinse any splash with plenty of water.",
+    "No flames anywhere in this unit. The foam contains oxygen, which makes fires burn faster.",
+    "Water on the floor is the most likely accident. Give one student the mop.",
+    "Nobody eats or drinks any of the materials, including the eggs.",
+    "Check each act against the safety data sheet and your school's own risk assessment before students try it.",
+    "No team starts until you have signed its risk assessment.",
+    "Disaster cards are acted out. Nobody creates a real spill or a real hazard."
+   ],
+   "explain": "Rehearsal works like an experiment: test, gather evidence, change one thing, then test again. A risk assessment does the same job for safety by finding problems before they happen.",
+   "expect": "Run 1 is usually too fast, too quiet and has backs to the audience. That is normal. Run 2 should be clearly better. The disaster cards get laughs, and show that a calm team can save almost anything.",
+   "tips": [
+    "Say one thing you liked first, every time. Then one thing to fix.",
+    "Film nothing: no phones. Use a second team as a mirror instead.",
+    "Put the messiest act last in the running order. It saves you mopping in the middle."
+   ],
+   "extension": "Write a 30-second introduction for another team's act.",
+   "home": "Do a risk assessment for a kitchen demonstration, and plan for disasters.",
+   "keywords": [
+    [
+     "Hazard",
+     "Something that could cause harm."
+    ],
+    [
+     "Risk",
+     "The chance that it does cause harm."
+    ],
+    [
+     "Risk assessment",
+     "A list of hazards and how you will control them."
+    ],
+    [
+     "Rehearsal",
+     "A practice of the full show."
+    ],
+    [
+     "Feedback",
+     "Comments that help you to improve."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "risk-assessment.pdf",
+     "title": "Risk assessment",
+     "note": "One per team, signed before the props come out",
+     "teacher": false
+    },
+    {
+     "file": "disaster-cards.pdf",
+     "title": "Disaster cards",
+     "note": "12 cards to play during Run 2",
+     "teacher": false
+    },
+    {
+     "file": "feedback-slips.pdf",
+     "title": "Feedback slips",
+     "note": "Four to a page",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, sentence starters and worked steps",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Gives away the key idea, so put it up afterwards",
+     "teacher": true
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Showtime!",
+   "topic": "Science skills",
+   "folder": "L04",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 30,
+   "laptops": false,
+   "big": "Can you make a room full of first years gasp, laugh and learn?",
+   "blurb": "The doors open. Six teams perform live for first years, who predict, gasp and vote for the best act. Then the crew takes a bow and looks back at what they learned.",
+   "learn": [
+    "Perform our act for a real audience.",
+    "Explain the science in plain words.",
+    "Judge how well we did, with evidence."
+   ],
+   "hook": [
+    "Five minutes to curtain",
+    "Props ready? Check.",
+    "Lines ready? Say your first one to your partner now.",
+    "Breathe in for four. Out for six. Twice.",
+    "Nerves and excitement feel the same. Call it excitement."
+   ],
+   "plan": [
+    [
+     "0–8",
+     "Get ready",
+     "Predict in one line. Teams set up, check the props and do a breathing exercise. MCs practise their links."
+    ],
+    [
+     "8–10",
+     "Doors open",
+     "First years sit behind the tape. Hand out the programmes and pencils."
+    ],
+    [
+     "10–43",
+     "The show",
+     "Welcome, then six acts of about 5 minutes each, including the change-over. The MC fills the gaps."
+    ],
+    [
+     "43–47",
+     "Vote and bow",
+     "First years vote and answer the question on the programme. Applause. First years leave."
+    ],
+    [
+     "47–54",
+     "Review and tidy",
+     "Count the votes, read some answers aloud, mop and pack."
+    ],
+    [
+     "54–60",
+     "Exit ticket and awards",
+     "Science slide if there is time, exit ticket, Lesson 4 portfolio page and certificates."
+    ]
+   ],
+   "equipment": [
+    [
+     "Props for each act",
+     "1 set and 1 spare set",
+     "Use the Lesson 1 list"
+    ],
+    [
+     "Programmes",
+     "1 per first year",
+     "From programme.pdf"
+    ],
+    [
+     "Pencils",
+     "1 per first year",
+     ""
+    ],
+    [
+     "MC script",
+     "2",
+     "From mc-script.pdf"
+    ],
+    [
+     "Safety glasses",
+     "24, and more for the front row",
+     ""
+    ],
+    [
+     "Masking tape",
+     "1 roll",
+     "Audience line"
+    ],
+    [
+     "Mop, towels, bin",
+     "1, 4 and 1",
+     ""
+    ],
+    [
+     "Ballot box",
+     "1",
+     "Any box"
+    ]
+   ],
+   "before": [
+    "Set up the room, tape line and seats. Check that the exits are clear.",
+    "Lay out the prop boxes in the running order. Keep peroxide with you.",
+    "Print the programmes and the MC script.",
+    "Tell the first-year teacher the time, place and length (about 35 minutes), and ask about allergies or needs such as noise.",
+    "No audience? Perform for another TY class, or for each other."
+   ],
+   "safety": [
+    "Eye protection for everyone while the Foam Monster and Magic Potion are out. 6% hydrogen peroxide irritates eyes and skin: a teacher measures and pours it, and handlers wear gloves. Rinse any splash with plenty of water.",
+    "No flames anywhere in this unit. The foam contains oxygen, which makes fires burn faster.",
+    "Water on the floor is the most likely accident. Give one student the mop.",
+    "Nobody eats or drinks any of the materials, including the eggs.",
+    "Check each act against the safety data sheet and your school's own risk assessment before students try it.",
+    "You are responsible for two groups at once. Have the first-year teacher in the room, and count students in and out.",
+    "Audience volunteers put on safety glasses before they come up, and never handle peroxide.",
+    "Warn the audience that there will be surprises and loud cheering."
+   ],
+   "explain": "A show works because surprise grabs attention, a prediction makes people care, and a clear explanation turns the surprise into understanding.",
+   "expect": "Expect nerves, one failure and a lot of noise. The Foam Monster usually wins the vote, but the best programme answers often come from the Leakproof Bag and the Egg Drop. Teams are usually amazed by how much the first years remember.",
+   "tips": [
+    "Stand near the peroxide and the mop, and let the students run everything else.",
+    "If you run late, cut the vote, not an act.",
+    "Send the photos and a thank-you to parents, if your school policy allows photos."
+   ],
+   "extension": "Write a short review of the show for the school website.",
+   "home": "Watch or remember a live show or demonstration, and review it like a critic.",
+   "keywords": [
+    [
+     "Running order",
+     "The list of acts, first to last."
+    ],
+    [
+     "MC",
+     "The host who introduces each act."
+    ],
+    [
+     "Projection",
+     "Making your voice reach the back row."
+    ],
+    [
+     "Evaluate",
+     "To judge how well something went."
+    ],
+    [
+     "Finale",
+     "The last and biggest act."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "programme.pdf",
+     "title": "Programme and vote",
+     "note": "For the first years in the audience",
+     "teacher": false
+    },
+    {
+     "file": "mc-script.pdf",
+     "title": "MC script",
+     "note": "Links between the acts, and what to say if it all goes wrong",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, sentence starters and worked steps",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Gives away the key idea, so put it up afterwards",
+     "teacher": true
+    }
+   ]
+  }
+ ]
+}
