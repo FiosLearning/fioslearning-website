@@ -2920,6 +2920,429 @@
    ]
   },
   {
+   "id": "grow-it-sell-it",
+   "title": "Grow It, Sell It",
+   "kind": "module",
+   "icon": "🌱",
+   "blurb": "Breda has an empty market stall and six student companies want it. Crews grow microgreens and herbs, test the science behind them, set a price, design an honest label and open for business.",
+   "shared": [
+    {
+     "file": "teacher-guide.pdf",
+     "title": "Teacher guide",
+     "note": "How to run the module, with weekly plans and a sowing calendar",
+     "teacher": true
+    },
+    {
+     "file": "growing-guide.pdf",
+     "title": "Growing guide",
+     "note": "How to sow, water and rescue each crop",
+     "teacher": false
+    },
+    {
+     "file": "equipment-lists.pdf",
+     "title": "Shopping and equipment lists",
+     "note": "One shopping list for the module, then a list for each lesson",
+     "teacher": true
+    },
+    {
+     "file": "safety-and-allergens.pdf",
+     "title": "Safety and allergens",
+     "note": "Allergens, hazards and a checklist for the stall",
+     "teacher": true
+    },
+    {
+     "file": "allergy-note-home.pdf",
+     "title": "Allergy check note",
+     "note": "Send home before Lesson 1",
+     "teacher": true
+    },
+    {
+     "file": "printing-checklist.pdf",
+     "title": "Printing checklist",
+     "note": "What to print and how many",
+     "teacher": true
+    },
+    {
+     "file": "company-logbook.pdf",
+     "title": "Company logbook",
+     "note": "Student booklet and portfolio: one page per lesson, plus a reflection",
+     "teacher": false
+    },
+    {
+     "file": "role-cards.pdf",
+     "title": "Role cards",
+     "note": "Four roles, one set per crew",
+     "teacher": false
+    },
+    {
+     "file": "leaf-board.pdf",
+     "title": "Leaf Board",
+     "note": "A3 class scoreboard",
+     "teacher": false
+    },
+    {
+     "file": "watering-rota.pdf",
+     "title": "Watering rota",
+     "note": "A3 sheet to hang beside the pots",
+     "teacher": false
+    },
+    {
+     "file": "breda-notes.pdf",
+     "title": "Breda’s notes",
+     "note": "Eight notes to pin up, one per lesson",
+     "teacher": false
+    },
+    {
+     "file": "key-word-cards.pdf",
+     "title": "Key word cards",
+     "note": "48 words and meanings to match",
+     "teacher": false
+    },
+    {
+     "file": "module-quiz.pdf",
+     "title": "The big market quiz",
+     "note": "16 questions, two per lesson",
+     "teacher": false
+    },
+    {
+     "file": "module-quiz-answers.pdf",
+     "title": "Quiz answers",
+     "note": "For the teacher",
+     "teacher": true
+    },
+    {
+     "file": "certificate.pdf",
+     "title": "Certificate",
+     "note": "Certified Market Grower",
+     "teacher": false
+    }
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "folder": "L01",
+     "title": "Wake the Seeds",
+     "topic": "Biology",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 20,
+     "laptops": false,
+     "big": "What does a seed need before it will grow?",
+     "blurb": "A market stall is empty and Breda needs growers. Crews open up a seed, set six very different wake-up tests and plant their first herbs.",
+     "extras": [
+      {
+       "file": "wake-up-test-cards.pdf",
+       "title": "Wake-up test cards",
+       "note": "Six cards, one per crew",
+       "teacher": false
+      },
+      {
+       "file": "practice-sheet.pdf",
+       "title": "Practice sheet",
+       "note": "Key word match and extra questions. Good for homework",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters and a word bank",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 crew poster",
+       "note": "Print on A3. One per crew, optional",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "folder": "L02",
+     "title": "The Leaf Race",
+     "topic": "Biology",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 25,
+     "laptops": false,
+     "big": "How much light does a plant need to make its food?",
+     "blurb": "Crews race tiny leaf discs that float when they make oxygen. Bright light, dim light or darkness: which cup wins?",
+     "extras": [
+      {
+       "file": "practice-sheet.pdf",
+       "title": "Practice sheet",
+       "note": "Key word match and extra questions. Good for homework",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters and a word bank",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 crew poster",
+       "note": "Print on A3. One per crew, optional",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "folder": "L03",
+     "title": "Mud Lab",
+     "topic": "Science skills",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 20,
+     "laptops": false,
+     "big": "What makes a good growing mix?",
+     "blurb": "Crews pour water through sand, soil and compost to see which holds on to it. Then they blend a mix of their own to hit a secret target.",
+     "extras": [
+      {
+       "file": "practice-sheet.pdf",
+       "title": "Practice sheet",
+       "note": "Key word match and extra questions. Good for homework",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters and a word bank",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 crew poster",
+       "note": "Print on A3. One per crew, optional",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "folder": "L04",
+     "title": "The Nose Knows",
+     "topic": "Science skills",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 20,
+     "laptops": true,
+     "big": "How do you find out what customers really want?",
+     "blurb": "A blind sniff test shows how easily noses are fooled. Then crews fix a terrible survey, question the class and choose what to sell.",
+     "extras": [
+      {
+       "file": "survey-fix-it-cards.pdf",
+       "title": "Survey fix-it cards",
+       "note": "One set of six per crew",
+       "teacher": false
+      },
+      {
+       "file": "survey-sheet.pdf",
+       "title": "Survey sheet",
+       "note": "Two per crew, with a tally table and a bar chart grid",
+       "teacher": false
+      },
+      {
+       "file": "practice-sheet.pdf",
+       "title": "Practice sheet",
+       "note": "Key word match and extra questions. Good for homework",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters and a word bank",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 crew poster",
+       "note": "Print on A3. One per crew, optional",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "folder": "L05",
+     "title": "Stay Fresh",
+     "topic": "Biology",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 20,
+     "laptops": false,
+     "big": "How do you keep greens crisp and safe?",
+     "blurb": "Crews race leaves against a fan to see where the crunch goes. While they wait, they hunt for the hygiene horrors on Dodgy Dan’s stall.",
+     "extras": [
+      {
+       "file": "hazard-hunt.pdf",
+       "title": "Dodgy Dan’s hazard hunt",
+       "note": "One per pair. Eight hazards to find",
+       "teacher": false
+      },
+      {
+       "file": "practice-sheet.pdf",
+       "title": "Practice sheet",
+       "note": "Key word match and extra questions. Good for homework",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters and a word bank",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 crew poster",
+       "note": "Print on A3. One per crew, optional",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "folder": "L06",
+     "title": "Price It Right",
+     "topic": "Science skills",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 15,
+     "laptops": true,
+     "big": "How do you pick a price that makes a profit?",
+     "blurb": "Crews sow their stall crop, then run a five-day market against the weather, the traffic and a cheeky rival. Greedy prices and empty shelves both cost money.",
+     "extras": [
+      {
+       "file": "market-event-cards.pdf",
+       "title": "Market event cards",
+       "note": "Ten cards. One set for the class",
+       "teacher": true
+      },
+      {
+       "file": "market-price-sheet.pdf",
+       "title": "Market price sheet",
+       "note": "One per crew, with prices, customers and a worked example",
+       "teacher": false
+      },
+      {
+       "file": "practice-sheet.pdf",
+       "title": "Practice sheet",
+       "note": "Key word match and extra questions. Good for homework",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters and a word bank",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 crew poster",
+       "note": "Print on A3. One per crew, optional",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "folder": "L07",
+     "title": "Brand It",
+     "topic": "Science skills",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 15,
+     "laptops": true,
+     "big": "How do you sell something without telling lies?",
+     "blurb": "Superfood, detox, 100% natural: what can a label really say? Crews sort the facts from the fibs, then design labels and a stall sign that pass the three-second test.",
+     "extras": [
+      {
+       "file": "claim-cards.pdf",
+       "title": "Claim cards",
+       "note": "One set of 12 per crew",
+       "teacher": false
+      },
+      {
+       "file": "label-templates.pdf",
+       "title": "Label templates",
+       "note": "Pot labels and care cards to fill in",
+       "teacher": false
+      },
+      {
+       "file": "practice-sheet.pdf",
+       "title": "Practice sheet",
+       "note": "Key word match and extra questions. Good for homework",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters and a word bank",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 crew poster",
+       "note": "Print on A3. One per crew, optional",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "folder": "L08",
+     "title": "Market Day",
+     "topic": "Science skills",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 25,
+     "laptops": false,
+     "big": "Can you grow it, sell it and make a profit?",
+     "blurb": "Doors open. Six student companies run real stalls, tell the science behind their pots and count the takings. Then Breda gives out the awards.",
+     "extras": [
+      {
+       "file": "stall-tally-sheet.pdf",
+       "title": "Stall tally sheet",
+       "note": "One per crew",
+       "teacher": false
+      },
+      {
+       "file": "breda-inspection-sheet.pdf",
+       "title": "Breda’s inspection sheet",
+       "note": "Judges’ scores out of 16",
+       "teacher": false
+      },
+      {
+       "file": "play-money.pdf",
+       "title": "Play money",
+       "note": "For a class market with no real cash. One sheet per student",
+       "teacher": false
+      },
+      {
+       "file": "practice-sheet.pdf",
+       "title": "Practice sheet",
+       "note": "Key word match and extra questions. Good for homework",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Sentence starters and a word bank",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 crew poster",
+       "note": "Print on A3. One per crew, optional",
+       "teacher": false
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "ai-and-science",
    "title": "AI and Science",
    "kind": "unit",
