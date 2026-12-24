@@ -4850,6 +4850,585 @@
    ]
   },
   {
+   "id": "sleep-science",
+   "title": "Sleep Science",
+   "kind": "unit",
+   "icon": "😴",
+   "blurb": "Four lessons in which students become sleep scientists and run a real seven-night study on themselves. Includes a sleep-mask design contest and the most boring night shift ever.",
+   "shared": [
+    {
+     "file": "teacher-guide.pdf",
+     "title": "Unit teacher guide",
+     "note": "How to run the unit",
+     "teacher": true
+    },
+    {
+     "file": "equipment-lists.pdf",
+     "title": "Equipment lists",
+     "note": "Everything for all four lessons",
+     "teacher": true
+    },
+    {
+     "file": "printing-checklist.pdf",
+     "title": "Printing checklist",
+     "note": "What to print and how many",
+     "teacher": true
+    },
+    {
+     "file": "portfolio.pdf",
+     "title": "Student portfolio",
+     "note": "One page for each lesson, and a reflection",
+     "teacher": false
+    },
+    {
+     "file": "certificate.pdf",
+     "title": "Certificate",
+     "note": "A4 landscape",
+     "teacher": false
+    },
+    {
+     "file": "note-for-home.pdf",
+     "title": "Note for home",
+     "note": "Tells parents about the sleep diary",
+     "teacher": false
+    }
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "folder": "L01",
+     "title": "The Sleep Lab Opens",
+     "topic": "Biology",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 10,
+     "laptops": false,
+     "big": "How well does your class really sleep, and how could we find out?",
+     "blurb": "Teams gamble their \"Zs\" on strange claims about sleep, then design a real study. Every student becomes a scientist and a test subject for the next seven nights.",
+     "extras": [
+      {
+       "file": "bet-cards.pdf",
+       "title": "True and false cards",
+       "note": "One set per team",
+       "teacher": false
+      },
+      {
+       "file": "sleep-diary.pdf",
+       "title": "Sleep diary",
+       "note": "Seven nights, one per student",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, sentence starters and worked steps",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Gives away the key idea, so put it up afterwards",
+       "teacher": true
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "folder": "L02",
+     "title": "Blackout",
+     "topic": "Physics",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 15,
+     "laptops": false,
+     "big": "What does light do to your body clock, and which material blocks it best?",
+     "blurb": "A sleep company wants the darkest, comfiest mask in Ireland. Teams test materials with a home-made light meter, build a mask on a budget, and face the Blackout Test.",
+     "extras": [
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, sentence starters and worked steps",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Gives away the key idea, so put it up afterwards",
+       "teacher": true
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "folder": "L03",
+     "title": "The Night Shift",
+     "topic": "Biology",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 10,
+     "laptops": false,
+     "big": "What happens to your attention when a job is long, dull and late at night?",
+     "blurb": "Students clock in for the most boring night shift ever, hunting for faults in a stream of numbers. Then they measure their own slip-ups and investigate six tired people in trouble.",
+     "extras": [
+      {
+       "file": "control-room-sheet.pdf",
+       "title": "Control room sheet",
+       "note": "40 rows of numbers, one per student",
+       "teacher": false
+      },
+      {
+       "file": "case-files.pdf",
+       "title": "Case files",
+       "note": "Six tired people in trouble",
+       "teacher": false
+      },
+      {
+       "file": "control-room-answers.pdf",
+       "title": "Control room answers",
+       "note": "Every fault marked",
+       "teacher": true
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, sentence starters and worked steps",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Gives away the key idea, so put it up afterwards",
+       "teacher": true
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "folder": "L04",
+     "title": "The Big Reveal",
+     "topic": "Science skills",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 15,
+     "laptops": true,
+     "big": "What did seven nights of data tell us, and what should change?",
+     "blurb": "The diaries come back. Teams turn a pile of numbers into graphs, find out if their hypothesis was right, and launch a campaign to help first years sleep better.",
+     "extras": [
+      {
+       "file": "sample-data.pdf",
+       "title": "Sample data",
+       "note": "A made-up class of 24, with questions",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, sentence starters and worked steps",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Gives away the key idea, so put it up afterwards",
+       "teacher": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "science-on-stage",
+   "title": "Science on Stage",
+   "kind": "unit",
+   "icon": "🎭",
+   "blurb": "Teams audition six spectacular demonstrations, write a script, rehearse through disasters and perform a live science show for first years.",
+   "shared": [
+    {
+     "file": "teacher-guide.pdf",
+     "title": "Unit teacher guide",
+     "note": "How to run the unit",
+     "teacher": true
+    },
+    {
+     "file": "equipment-lists.pdf",
+     "title": "Equipment lists",
+     "note": "Everything for all four lessons",
+     "teacher": true
+    },
+    {
+     "file": "printing-checklist.pdf",
+     "title": "Printing checklist",
+     "note": "What to print and how many",
+     "teacher": true
+    },
+    {
+     "file": "portfolio.pdf",
+     "title": "Student portfolio",
+     "note": "One page for each lesson, and a reflection",
+     "teacher": false
+    },
+    {
+     "file": "certificate.pdf",
+     "title": "Certificate",
+     "note": "A4 landscape",
+     "teacher": false
+    },
+    {
+     "file": "invitation.pdf",
+     "title": "Invitation",
+     "note": "For the first-year class and their teacher",
+     "teacher": false
+    }
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "folder": "L01",
+     "title": "Audition Day",
+     "topic": "Chemistry",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 35,
+     "laptops": false,
+     "big": "What makes a science demonstration unforgettable?",
+     "blurb": "Six spectacular acts are up for grabs, from an air cannon to a foam monster. Teams try them all, score them like talent-show judges, and win the act they will perform for first years.",
+     "extras": [
+      {
+       "file": "act-cards.pdf",
+       "title": "Act cards",
+       "note": "Method, science and safety for all six acts",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, sentence starters and worked steps",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Gives away the key idea, so put it up afterwards",
+       "teacher": true
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "folder": "L02",
+     "title": "Kill the Jargon",
+     "topic": "Science skills",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 10,
+     "laptops": false,
+     "big": "How do you explain hard science so that a 12-year-old gets it, and wants more?",
+     "blurb": "A fast and noisy banned-words game shows teams how to explain science without hiding behind big words. Then they write a script with a hook, a wow and a why.",
+     "extras": [
+      {
+       "file": "banned-word-cards.pdf",
+       "title": "Banned-word cards",
+       "note": "18 cards for the game",
+       "teacher": false
+      },
+      {
+       "file": "script-sheet.pdf",
+       "title": "Script sheet",
+       "note": "The five parts of an act, with cues",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, sentence starters and worked steps",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Gives away the key idea, so put it up afterwards",
+       "teacher": true
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "folder": "L03",
+     "title": "Dress Rehearsal",
+     "topic": "Science skills",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 25,
+     "laptops": false,
+     "big": "How do you make sure that it works when it really matters?",
+     "blurb": "Teams rehearse with real props while disaster cards wreck their plans. Honest feedback and one more run turn a shaky act into a show.",
+     "extras": [
+      {
+       "file": "risk-assessment.pdf",
+       "title": "Risk assessment",
+       "note": "One per team, signed before the props come out",
+       "teacher": false
+      },
+      {
+       "file": "disaster-cards.pdf",
+       "title": "Disaster cards",
+       "note": "12 cards to play during Run 2",
+       "teacher": false
+      },
+      {
+       "file": "feedback-slips.pdf",
+       "title": "Feedback slips",
+       "note": "Four to a page",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, sentence starters and worked steps",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Gives away the key idea, so put it up afterwards",
+       "teacher": true
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "folder": "L04",
+     "title": "Showtime!",
+     "topic": "Science skills",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 30,
+     "laptops": false,
+     "big": "Can you make a room full of first years gasp, laugh and learn?",
+     "blurb": "The doors open. Six teams perform live for first years, who predict, gasp and vote for the best act. Then the crew takes a bow and looks back at what they learned.",
+     "extras": [
+      {
+       "file": "programme.pdf",
+       "title": "Programme and vote",
+       "note": "For the first years in the audience",
+       "teacher": false
+      },
+      {
+       "file": "mc-script.pdf",
+       "title": "MC script",
+       "note": "Links between the acts, and what to say if it all goes wrong",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, sentence starters and worked steps",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Gives away the key idea, so put it up afterwards",
+       "teacher": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "science-careers",
+   "title": "Careers in Science",
+   "kind": "unit",
+   "icon": "🩺",
+   "blurb": "Students try three science jobs for real: vet, game designer and biomedical engineer. Then they find the job, and the route, that could suit them.",
+   "shared": [
+    {
+     "file": "teacher-guide.pdf",
+     "title": "Unit teacher guide",
+     "note": "How to run the unit",
+     "teacher": true
+    },
+    {
+     "file": "equipment-lists.pdf",
+     "title": "Equipment lists",
+     "note": "Everything for all four lessons",
+     "teacher": true
+    },
+    {
+     "file": "printing-checklist.pdf",
+     "title": "Printing checklist",
+     "note": "What to print and how many",
+     "teacher": true
+    },
+    {
+     "file": "portfolio.pdf",
+     "title": "Student portfolio",
+     "note": "One page for each lesson, and a reflection",
+     "teacher": false
+    },
+    {
+     "file": "certificate.pdf",
+     "title": "Certificate",
+     "note": "A4 landscape",
+     "teacher": false
+    }
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "folder": "L01",
+     "title": "Vet on Call",
+     "topic": "Biology",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 10,
+     "laptops": false,
+     "big": "Eight sick animals, one clinic. Could you do the job?",
+     "blurb": "The waiting room is full and everyone thinks their animal comes first. Teams read vital signs, make a diagnosis, work out the dose and break the news to a worried owner.",
+     "extras": [
+      {
+       "file": "patient-cards.pdf",
+       "title": "Patient cards",
+       "note": "Eight animals with vital signs",
+       "teacher": false
+      },
+      {
+       "file": "clinic-handbook.pdf",
+       "title": "Clinic handbook",
+       "note": "Normal ranges, diseases and medicines",
+       "teacher": false
+      },
+      {
+       "file": "owner-cards.pdf",
+       "title": "Owner cards",
+       "note": "For the role play",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, sentence starters and worked steps",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Gives away the key idea, so put it up afterwards",
+       "teacher": true
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "folder": "L02",
+     "title": "Fix the Broken Game",
+     "topic": "Technology",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 10,
+     "laptops": false,
+     "big": "What makes a game fair, and what makes it fun?",
+     "blurb": "A games studio has a disaster: in Dragon Dash, the dragon nearly always wins. Teams play-test it, find the problem in the data, change the rules and test again.",
+     "extras": [
+      {
+       "file": "dragon-dash.pdf",
+       "title": "Dragon Dash",
+       "note": "The board and the rules for version 1",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, sentence starters and worked steps",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Gives away the key idea, so put it up afterwards",
+       "teacher": true
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "folder": "L03",
+     "title": "Build a Helping Hand",
+     "topic": "Technology",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 15,
+     "laptops": false,
+     "big": "Can you build a hand that really grips, for less than €10?",
+     "blurb": "Aoife is 12 and needs a hand that can hold a cup and wave at a match. Teams build a working hand from card, straws and string, then put it through her tests.",
+     "extras": [
+      {
+       "file": "client-letter.pdf",
+       "title": "Aoife's letter",
+       "note": "What she needs, and how to test it",
+       "teacher": false
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, sentence starters and worked steps",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Gives away the key idea, so put it up afterwards",
+       "teacher": true
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "folder": "L04",
+     "title": "What's My Job?",
+     "topic": "Science skills",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 10,
+     "laptops": true,
+     "big": "Which job in science could suit you, and how would you get there?",
+     "blurb": "Every student has a mystery job stuck to their back and must work out what it is. Then they match jobs to their own strengths, research one, and pitch for it.",
+     "extras": [
+      {
+       "file": "job-cards.pdf",
+       "title": "Job cards",
+       "note": "24 jobs that use science",
+       "teacher": false
+      },
+      {
+       "file": "job-fact-sheet.pdf",
+       "title": "Job fact sheet",
+       "note": "A no-laptop version of the research",
+       "teacher": false
+      },
+      {
+       "file": "job-clues.pdf",
+       "title": "Clues and routes",
+       "note": "Two clues for every job, and the line-up answers",
+       "teacher": true
+      },
+      {
+       "file": "support-sheet.pdf",
+       "title": "Support sheet",
+       "note": "Key words, sentence starters and worked steps",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "Gives away the key idea, so put it up afterwards",
+       "teacher": true
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "one-off-lessons",
    "title": "One-off Lessons",
    "kind": "one-off",
