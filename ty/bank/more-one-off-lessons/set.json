@@ -1,0 +1,1769 @@
+{
+ "id": "more-one-off-lessons",
+ "title": "More One-off Lessons",
+ "kind": "one-off",
+ "icon": "🕵️",
+ "blurb": "Eight more single 60-minute lessons, from a museum murder to a marshmallow Moon landing. Pick any one, any week.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Teacher guide",
+   "note": "Which lesson to pick and how they all run",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Kit for all eight lessons, class of 24",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print and how many",
+   "teacher": true
+  },
+  {
+   "file": "role-cards.pdf",
+   "title": "Role cards",
+   "note": "Four roles for each lesson",
+   "teacher": false
+  },
+  {
+   "file": "portfolio.pdf",
+   "title": "Student portfolio",
+   "note": "Cover, tracker and all eight portfolio pages",
+   "teacher": false
+  },
+  {
+   "file": "certificates.pdf",
+   "title": "Certificates",
+   "note": "Six awards to print",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "folder": "L01",
+   "title": "Murder at the Museum",
+   "topic": "Chemistry",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 25,
+   "laptops": false,
+   "big": "Three clues, six suspects. Who did in Professor Bones?",
+   "blurb": "A lab whodunnit. Groups test the poisoned tea, a strange puddle and a trace of powder, then make an arrest.",
+   "learn": [
+    "Use pH to sort acids, alkalis and neutral liquids.",
+    "Work out density to identify a mystery liquid.",
+    "Use a flame test to name the metal in a powder."
+   ],
+   "hook": [
+    "The body in the dinosaur hall",
+    "Dim the lights. Read the police report from the case file in your best detective voice.",
+    "Show the scene slide, then the six suspects. Take a gut-feeling vote and write the tally on the board.",
+    "Say: \"One of them did it. The lab will tell us who.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: The body in the dinosaur hall",
+     "Dim the lights. Read the police report from the case file in your best detective voice. Show the scene slide, then the six suspects. Take a gut-feeling vote and write the tally on the board. Say: \"One of them did it. The lab will tell us who.\""
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Show each group its first station."
+    ],
+    [
+     "14–23",
+     "Do it: Station 1: the tea",
+     "Dip a fresh strip of pH paper in Kits 1, 2 and 3, then in the Teacup. Match each colour to the chart and write down the pH. Which kit matches the Teacup? Rule out every suspect who used a different kit."
+    ],
+    [
+     "23–32",
+     "Do it: Station 2: the puddle",
+     "Put the empty cylinder on the balance and set it to zero. Pour in exactly 50 ml of Puddle. Read the mass, then pour the liquid back. Density = mass ÷ volume. Match your answer to the case file and rule suspects out."
+    ],
+    [
+     "32–41",
+     "Do it: Station 3: the powder",
+     "Dip a wet splint in Sample X. Hold it in the edge of the blue flame for a few seconds only. Note the first flash of colour. Drop the splint in water. Repeat for Y and Z. Now test the Scene powder. Which sample matches?"
+    ],
+    [
+     "41–46",
+     "Do it: Make your arrest",
+     "Compare your three clues with the six suspects. Write the name, seal your verdict and hand it to the teacher."
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"The puddle looked just like tap water. How did you know it was not?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Rinse the pH and puddle kit. Pour copper solution into the waste bottle. Check all splints are out and cold, then wash your hands."
+    ]
+   ],
+   "equipment": [
+    [
+     "Universal indicator paper and colour chart",
+     "2 packs",
+     "4 strips per group, plus spares"
+    ],
+    [
+     "Dropping bottles or small beakers",
+     "8",
+     "pH station: two sets of 4 (Kits 1 to 3 and the Teacup)"
+    ],
+    [
+     "Vinegar",
+     "50 ml",
+     "Kit 1. Dilute with 200 ml of water"
+    ],
+    [
+     "Washing soda (sodium carbonate)",
+     "1 teaspoon",
+     "Kit 3 and the Teacup. Dissolve in 500 ml of water"
+    ],
+    [
+     "Table salt",
+     "150 g",
+     "For the puddle, plus a pinch for the flame station"
+    ],
+    [
+     "Balance, reading to 0.1 g or 1 g",
+     "2",
+     "Puddle station"
+    ],
+    [
+     "50 ml or 100 ml measuring cylinders",
+     "2",
+     "Puddle station"
+    ],
+    [
+     "Bunsen burners and heatproof mats",
+     "2 of each",
+     "Flame station. Blue flame"
+    ],
+    [
+     "Wooden splints",
+     "40",
+     "Soak overnight in plain water"
+    ],
+    [
+     "Copper chloride or copper sulfate solution",
+     "50 ml",
+     "About 0.5 mol/L. Sample X and the Scene powder"
+    ],
+    [
+     "Lithium chloride solution",
+     "25 ml",
+     "About 0.5 mol/L. Sample Z. No lithium? Use calcium chloride, which burns orange-red"
+    ],
+    [
+     "Beakers of water",
+     "2",
+     "For used splints"
+    ],
+    [
+     "Eye protection",
+     "24",
+     ""
+    ]
+   ],
+   "before": [
+    "Soak the wooden splints in water overnight. Dry splints just catch fire.",
+    "Print one case file and one set of suspect cards per group. Print two sets of station cards.",
+    "Change any suspect name that sounds like a real person in your school.",
+    "Set up two copies of each station, so six groups can rotate through three stations.",
+    "Set up the secret parts. The steps are in the teacher guide."
+   ],
+   "safety": [
+    "Wear eye protection at every station, not just your own.",
+    "Tie back long hair and loose sleeves near the Bunsen burner. Put used splints into water.",
+    "Never taste or sniff a sample. Washing soda and copper salts are irritants.",
+    "Wash your hands at the end. Copper solution goes into a waste bottle, not down the sink."
+   ],
+   "explain": "An indicator changes colour with pH, so it tells acids from alkalis. Density is mass divided by volume, so dissolved salt gives water away. Each metal gives a flame its own colour. One clue fits several people, but three clues fit only one.",
+   "expect": "The killer is Mona Loosa: alkaline tea, Dead Sea brine and copper powder. Nobody else fits all three. Dr Petra Fide: 1: Brine: X: Tea. Justin Thyme: 2: Brine: X: Tea. Dusty Shelves: 3: Tap water: Y: Puddle and powder. Anna Conda: 3: Brine: Z: Powder. Sir Loin Steake: 3: Sugar syrup: X: Puddle. Mona Loosa: 3: Brine: X: Fits all three. Kit 1, 2, 3, Teacup: pH about 3, about 7, about 11, about 11. Puddle: 50 ml has a mass of about 58 to 59 g, so the density is about 1.17 g/ml. Sample X (copper): Green or blue-green flash. Sample Y (sodium): Bright yellow-orange. Sample Z (lithium): Crimson red. Calcium looks orange-red. Scene powder: Same as X.",
+   "tips": [
+    "Stay in character all class. A trench coat or a magnifying glass is worth it.",
+    "Give the last three minutes to the arrest. The race is what they remember.",
+    "Hold a quick courtroom: one group accuses, another defends the suspect.",
+    "Every flame looks yellow: The splint is burning, or salt got onto it. Use a fresh wet splint, and look at the first second only.",
+    "The puddle comes out near 1.0: The cylinder was not set to zero, or it still had water in it. Dry it and repeat.",
+    "Two groups are stuck at one station: Let them test on alternate sides of the mat, or swap early.",
+    "No Bunsen burners: Do the flame test as a demonstration, and have groups record it."
+   ],
+   "extension": "Invent a seventh suspect who matches two clues but not the third.",
+   "home": "Weigh 100 ml of tap water and of salty water, work out the densities, then see which one floats a piece of potato.",
+   "keywords": [
+    [
+     "pH",
+     "A scale from about 0 to 14 that shows how acidic or alkaline a liquid is."
+    ],
+    [
+     "Alkali",
+     "A base that dissolves in water. Its pH is above 7."
+    ],
+    [
+     "Density",
+     "How much mass is packed into each millilitre."
+    ],
+    [
+     "Flame test",
+     "Using the colour of a flame to identify a metal."
+    ],
+    [
+     "Evidence",
+     "Facts that help to show what happened."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "suspect-cards.pdf",
+     "title": "Suspect cards",
+     "note": "One set per group",
+     "teacher": false
+    },
+    {
+     "file": "case-file.pdf",
+     "title": "Case file",
+     "note": "Police report and density chart. One per group",
+     "teacher": false
+    },
+    {
+     "file": "station-cards.pdf",
+     "title": "Station cards",
+     "note": "Two sets, one card at each station",
+     "teacher": false
+    },
+    {
+     "file": "confession.pdf",
+     "title": "The confession",
+     "note": "Read it out at the end",
+     "teacher": true
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "folder": "L02",
+   "title": "Invisible Ink Spies",
+   "topic": "Chemistry",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 25,
+   "laptops": false,
+   "big": "Can you read a rival team's secret message before they read yours?",
+   "blurb": "Write a secret message in kitchen-cupboard ink, work out which chemical reveals which ink, then crack a rival team's note.",
+   "learn": [
+    "Write with acids and bases that cannot be seen.",
+    "Find out which developer reveals which ink.",
+    "Use a small test before risking the whole message."
+   ],
+   "hook": [
+    "The note that is not blank",
+    "Hold up a blank sheet. Say a spy was caught with it and swears it is just paper.",
+    "Brush cabbage juice over it. The words TRUST NO ONE appear in pink.",
+    "Say: \"There is a double agent in this room. By the end of class, you will all be spies.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: The note that is not blank",
+     "Hold up a blank sheet. Say a spy was caught with it and swears it is just paper. Brush cabbage juice over it. The words TRUST NO ONE appear in pink. Say: \"There is a double agent in this room. By the end of class, you will all be spies.\""
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–22",
+     "Do it: Write your message",
+     "Choose ONE ink: A, B or C. Do not let any other team see. Dip a cotton bud and write your mission message in big, thick letters. Add one smudge of the same ink in the bottom corner. Write your team name in pencil on the back. Leave the message to dry."
+    ],
+    [
+     "22–34",
+     "Do it: Crack the ink code",
+     "Take your two test strips. Look closely first. Can you see anything? Brush cabbage juice over one strip and turmeric over the other. Use a new bud for each. Fill in the key. Which ink never shows up? What do you think it is?"
+    ],
+    [
+     "34–46",
+     "Do it: Break the enemy message",
+     "Swap messages with a rival team. Do not touch it with a developer yet. Test ONE developer on the smudge in the corner. Use your key to work out the ink. Brush the right developer over the whole page. Read the message and work out your score."
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"Why did you test the corner before the whole page?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Put used cotton buds, gloves and newspaper in the bin. Return leftover turmeric to the teacher, and wash your hands."
+    ]
+   ],
+   "equipment": [
+    [
+     "White cartridge or watercolour paper",
+     "12 sheets of A4",
+     "Cut into A5. Cheap copier paper often contains chalk and can turn cabbage juice blue"
+    ],
+    [
+     "Cotton buds",
+     "60",
+     "A new one for each ink and developer"
+    ],
+    [
+     "Lemon juice",
+     "50 ml",
+     "Ink A"
+    ],
+    [
+     "Bread soda",
+     "1 tablespoon",
+     "Ink B. Dissolve in 125 ml of water"
+    ],
+    [
+     "White wax candle or crayon",
+     "6 pieces",
+     "Ink C"
+    ],
+    [
+     "Red cabbage",
+     "A quarter",
+     "Developer 1. Chop, cover with hot water for 15 minutes and strain"
+    ],
+    [
+     "Turmeric",
+     "1 teaspoon",
+     "Developer 2. Stir into 125 ml of surgical spirit (from a chemist)"
+    ],
+    [
+     "Bun cases or small cups",
+     "30",
+     "5 per group"
+    ],
+    [
+     "Hairdryer",
+     "1 or 2",
+     "Optional. It speeds up drying"
+    ],
+    [
+     "Eye protection and gloves",
+     "24",
+     "Turmeric stains skin and clothes"
+    ],
+    [
+     "Newspaper",
+     "6 sheets",
+     "To cover desks"
+    ]
+   ],
+   "before": [
+    "The day before, paint the test strips (two for each group). The steps are in the secret box below.",
+    "Write TRUST NO ONE in lemon juice on a sheet for the hook. Let it dry.",
+    "Make both developers. Test them on the same paper you will use in class.",
+    "Cut out the mission cards. Pour the inks into labelled bun cases: A, B and D. Ink C is the candle.",
+    "Set up the secret parts. The steps are in the teacher guide."
+   ],
+   "safety": [
+    "Surgical spirit catches fire easily. No flames or hot irons in the room while the turmeric is out, and open a window.",
+    "Wear eye protection when you use the developers.",
+    "Turmeric and cabbage stain. Wear gloves and keep sleeves back.",
+    "Never taste the inks. Tell your teacher if you have a cut on your hand, as lemon juice stings."
+   ],
+   "explain": "Cabbage juice and turmeric are indicators. Their colour depends on whether they meet an acid or a base. Lemon juice is an acid and bread soda is a base, so each needs the right developer. Wax is not a reaction at all. It simply keeps the liquid out.",
+   "expect": "A: lemon juice: Pink: No change (yellow). B: bread soda: Blue or green, often faint: Red or orange, strong. C: wax: Letters stay white: Letters stay pale. D: tap water: No difference from the page: No difference from the page. The page itself turns purple with cabbage juice and yellow with turmeric. Most teams crack the message. Wet paper and thin writing are the usual reasons for failure.",
+   "tips": [
+    "Use code names all class. The spy ID cards take two minutes, and break the ice.",
+    "Play spy film music while messages dry.",
+    "Seat rival teams far apart. The secrecy is half the fun.",
+    "The whole page goes blue-green with cabbage juice: The paper contains chalk, which is a base. Lemon still shows pink. Use cartridge paper next time.",
+    "The turmeric change is weak: Use a fresh, stronger bread soda solution, and write with thick strokes.",
+    "The message is still wet: Use the hairdryer on low, or blot gently. Wet ink smears.",
+    "The message is unreadable: Give the team one hint word from the mission card and half points."
+   ],
+   "extension": "Design a message with two layers: one that shows with turmeric and a different one that shows with cabbage juice.",
+   "home": "Write a message with a white candle and reveal it by brushing on weak paint or strong tea. Explain why it works.",
+   "keywords": [
+    [
+     "Indicator",
+     "A dye that changes colour with acids and bases."
+    ],
+    [
+     "Acid",
+     "A substance with a pH below 7, such as lemon juice."
+    ],
+    [
+     "Base",
+     "A substance that neutralises acids, such as bread soda."
+    ],
+    [
+     "Developer",
+     "A chemical that makes a hidden mark show up."
+    ],
+    [
+     "Control",
+     "A test where you leave out the thing you are studying, to compare."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "mission-cards.pdf",
+     "title": "Mission cards",
+     "note": "Six secret messages. Give one to each team",
+     "teacher": true
+    },
+    {
+     "file": "spy-id-cards.pdf",
+     "title": "Spy ID cards",
+     "note": "One each, with a code name to choose",
+     "teacher": false
+    },
+    {
+     "file": "test-strips.pdf",
+     "title": "Test strip template",
+     "note": "Paint these before class",
+     "teacher": true
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "folder": "L03",
+   "title": "Reaction Time Olympics",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 5,
+   "laptops": false,
+   "big": "Who has the fastest reflexes in the class?",
+   "blurb": "Catch a falling ruler in four events, turn centimetres into milliseconds, then race the whole class in a human chain.",
+   "learn": [
+    "Measure your reaction time with a ruler.",
+    "Compare sight, sound and touch.",
+    "See what distraction does to your brain."
+   ],
+   "hook": [
+    "Catch the fiver",
+    "Hold a €5 note upright by its top edge. A student holds finger and thumb open around the middle of it, without touching.",
+    "Say: \"If you catch it, you keep it.\" Drop it without warning. Try three students.",
+    "Nearly everybody misses. Ask: \"Why can you not catch it, even when you know it is coming?\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: Catch the fiver",
+     "Hold a €5 note upright by its top edge. A student holds finger and thumb open around the middle of it, without touching. Say: \"If you catch it, you keep it.\" Drop it without warning. Try three students. Nearly everybody misses. Ask: \"Why can you not catch it, even when you know it is coming?\""
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–23",
+     "Do it: Event 1: sight",
+     "Rest your arm on the desk, with your hand over the edge. Your partner holds the ruler, with the 0 cm mark between your open finger and thumb. Your partner drops it without warning. Catch it. Read the distance just above your thumb. Do one practice, then five real tries. Swap over."
+    ],
+    [
+     "23–32",
+     "Do it: Events 2 and 3: sound and touch",
+     "Sound: close your eyes. Your partner says \"Go!\" as they let go. Do three tries. Touch: close your eyes. Your partner taps your other hand as they let go. Do three tries. Swap over."
+    ],
+    [
+     "32–38",
+     "Do it: Event 4: the distracted brain",
+     "Eyes open again. Count back from 100 in sevens, out loud, while you catch. Do three tries, then swap. Use the chart to turn every average into a time."
+    ],
+    [
+     "38–46",
+     "Do it: Grand final: the human chain",
+     "Stand in a circle. Hold hands and close your eyes. The teacher starts the clock and squeezes one hand. Pass the squeeze on as fast as you can, until it gets back to the teacher. Divide the total time by the number of people. Try to beat your record three times."
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"Why did you take five tries and not just one?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Count the rulers back in. There should be 12. Hand out the medals. Loud applause, please."
+    ]
+   ],
+   "equipment": [
+    [
+     "30 cm rulers",
+     "12",
+     "1 per pair"
+    ],
+    [
+     "Reaction time charts",
+     "12",
+     "Printed, 1 per pair"
+    ],
+    [
+     "Event cards",
+     "1 set",
+     "Printed, for the teacher"
+    ],
+    [
+     "Medal cards",
+     "1 set",
+     "Printed, colour if possible"
+    ],
+    [
+     "Stopwatch or wall clock",
+     "1",
+     "For the human chain"
+    ],
+    [
+     "€5 note, or paper cut to the same size",
+     "1",
+     "For the hook. A €5 note is 12 cm long"
+    ]
+   ],
+   "before": [
+    "Print and cut the medal cards.",
+    "Check that every ruler starts at 0 cm close to its end.",
+    "Clear a space for a circle of 24, or plan a line around the room."
+   ],
+   "safety": [
+    "Sit down to catch, so nobody lunges.",
+    "Drop the ruler over the desk, not over feet.",
+    "Check that everyone is happy to hold hands in the human chain. If not, tap shoulders or pass a tap along the desk.",
+    "Reaction time is affected by tiredness, injury and disability. It does not measure how smart you are. Nobody has to share their time."
+   ],
+   "explain": "When the ruler drops, your eye sends a signal along nerves to your brain. The brain decides, then sends a signal down the spinal cord to your hand muscles. That chain takes about a fifth of a second. The further the ruler falls, the longer you took. Distraction makes the brain's part slower.",
+   "expect": "Sight: 15 to 25 cm: 175 to 226 ms. Sound and touch: Often a little shorter, but messy: In lab tests: sound 140 to 160 ms, touch about 155 ms, sight 180 to 200 ms. Distracted: Usually several cm longer: Often 20 to 60 ms slower. Human chain: 24 people: about 4 to 8 seconds: About 0.2 to 0.3 s each. Sound and touch depend on the dropper letting go at exactly the same moment as the word or tap. If your class finds that sight wins, that is a great discussion about fair tests.",
+   "tips": [
+    "Play a fanfare and hold a real medal ceremony.",
+    "Give the starter's job to a student who hates sitting still.",
+    "Let students keep their times private. Only medal winners go on the board.",
+    "They miss the ruler completely: Write 30+ and do not count that try. Move the dropper's hand down, so that more ruler is above the catcher.",
+    "They catch it at 2 or 3 cm: That is a guess, not a reaction. Call a false start and vary the wait.",
+    "The chain keeps breaking: Do a slow practice with eyes open first.",
+    "Groups finish early: Try the other hand, or cross your fingers and thumbs."
+   ],
+   "extension": "Does practice make you faster? Do ten more drops and plot your times on a graph.",
+   "home": "Do the ruler drop in a quiet room and then while distracted. Use the results to write a road safety message.",
+   "keywords": [
+    [
+     "Reaction time",
+     "The time between a signal and your response."
+    ],
+    [
+     "Neuron",
+     "A nerve cell that carries electrical messages."
+    ],
+    [
+     "Stimulus",
+     "Something that makes you react, such as a sound."
+    ],
+    [
+     "Reflex",
+     "A very fast response that does not need the thinking part of your brain."
+    ],
+    [
+     "Average",
+     "Add up the results and divide by how many there are."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "reaction-time-chart.pdf",
+     "title": "Reaction time chart",
+     "note": "One per pair",
+     "teacher": false
+    },
+    {
+     "file": "event-cards.pdf",
+     "title": "Event cards",
+     "note": "Read out at the start of each event",
+     "teacher": false
+    },
+    {
+     "file": "medal-cards.pdf",
+     "title": "Medal cards",
+     "note": "Gold, silver and bronze",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "folder": "L04",
+   "title": "Lava Lamp Lab",
+   "topic": "Chemistry",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 15,
+   "laptops": false,
+   "big": "How do you make the longest-lasting lava lamp?",
+   "blurb": "Stack four liquids, build a fizzing lava lamp, then change one thing to make it last longer than anyone else's.",
+   "learn": [
+    "Predict which liquids float on others.",
+    "Make a gas that carries coloured water through oil.",
+    "Change one variable to improve the lamp."
+   ],
+   "hook": [
+    "One drop, one tablet",
+    "Have a tall lamp ready: oil on top, coloured water below. Turn off the lights and shine a torch up through the base.",
+    "Drop in half a fizzy tablet and say nothing for 20 seconds.",
+    "Say: \"Mine lasted about a minute. I bet you cannot beat it.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: One drop, one tablet",
+     "Have a tall lamp ready: oil on top, coloured water below. Turn off the lights and shine a torch up through the base. Drop in half a fizzy tablet and say nothing for 20 seconds. Say: \"Mine lasted about a minute. I bet you cannot beat it.\""
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–23",
+     "Do it: The liquid tower",
+     "Guess the order first. Then pour 20 ml of each down the side of the tall glass, slowly: syrup, washing-up liquid, coloured water, oil. Drop in the grape, then the cork. Where does each one stop? Draw your tower."
+    ],
+    [
+     "23–31",
+     "Do it: Build your lamp",
+     "Pour 50 ml of coloured water into a jar. Fill with oil up to 200 ml. Wait until it is clear. Turn down the lights. Add half a tablet and start the clock. Watch ONE blob go up and down. Stop the clock when the last blob stops."
+    ],
+    [
+     "31–46",
+     "Do it: Tune it up",
+     "Read your tune-up card. It tells you the ONE thing to change. Keep everything else the same. Build the second lamp. Time it and compare it with your first one. Is it a real difference? Use your last half tablet to repeat the better lamp."
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"Oil is thicker than water, so why does it float?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Pour the oil layer through the funnel into the waste bottle. No oil down the sink. Wipe the jars with a paper towel, then wash them in hot, soapy water. Dry the floor."
+    ]
+   ],
+   "equipment": [
+    [
+     "Clear jars or bottles, about 250 ml",
+     "12",
+     "2 per group. No lids"
+    ],
+    [
+     "Tall narrow glasses or 100 ml cylinders",
+     "6",
+     "For the liquid tower"
+    ],
+    [
+     "Cheap vegetable oil",
+     "2.5 litres",
+     "About 320 ml per group"
+    ],
+    [
+     "Fizzy vitamin C tablets",
+     "2 tubes of 20",
+     "Any tablet that fizzes in water. Snap them in half"
+    ],
+    [
+     "Golden syrup",
+     "1 bottle",
+     "20 ml per group"
+    ],
+    [
+     "Washing-up liquid",
+     "1 bottle",
+     "20 ml per group"
+    ],
+    [
+     "Food colouring",
+     "1 or 2 colours",
+     "Mix into 1 litre of water"
+    ],
+    [
+     "Grapes and pieces of cork",
+     "6 of each",
+     "For dropping into the tower"
+    ],
+    [
+     "Table salt",
+     "A few spoons",
+     "For one tune-up card"
+    ],
+    [
+     "Stopwatches",
+     "6",
+     ""
+    ],
+    [
+     "Torch",
+     "1 to 6",
+     "To light the lamps from below"
+    ],
+    [
+     "Trays, paper towels, funnel",
+     "6 trays, 1 roll, 1 funnel",
+     "For spills, and for saving the oil"
+    ],
+    [
+     "Eye protection",
+     "24",
+     ""
+    ]
+   ],
+   "before": [
+    "Colour 1 litre of water. Keep half warm (not hot, about 40 °C) and half cold.",
+    "Snap the tablets in half. Keep them dry.",
+    "Cut out the tune-up cards. Put a tray on every desk.",
+    "Label an empty bottle WASTE OIL and leave the funnel in it."
+   ],
+   "safety": [
+    "Never put a lid on a fizzing jar. The gas can burst it.",
+    "Wipe up oil straight away. It makes the floor very slippery.",
+    "Wear eye protection. The fizz can spit.",
+    "Nothing here is for eating or drinking, including the grapes and the vitamin tablets."
+   ],
+   "explain": "Oil is less dense than water, so it floats, and the two do not mix. The tablet reacts with the water to make carbon dioxide gas. Bubbles stick to blobs of coloured water and lift them. At the top the bubbles pop, and the heavier water sinks. When the tablet runs out, the lamp stops.",
+   "expect": "Tower, from the bottom: syrup, washing-up liquid, coloured water, oil. The grape sinks through the oil and water and stops at or above the syrup. The cork floats on top. 1. Hot start: Faster and wilder, but shorter. 2. Cold start: Slower blobs, and it lasts longer. 3. Dust: One big burst, then over. Shorter. 4. Double: Many more blobs. The time is often similar. 5. Deep sea: Less room for the blobs, so it looks less impressive. The time varies. 6. No fizz: Oil goes down with the salt and floats back up. Short and gentle. Times depend on the brand of tablet. Expect about 1 to 4 minutes for a standard lamp. Cold water is the usual winner.",
+   "tips": [
+    "Turn off the lights and use torches. It changes the mood of the room.",
+    "Keep a leaderboard of times on the board from the first lamp on.",
+    "Ask one student to call the action live, like a sports commentator.",
+    "The oil stays cloudy: It was poured too fast. Leave it for two minutes.",
+    "Tiny bubbles but no blobs: There is too little water. Add 20 ml more.",
+    "The layers mix in the tower: Tilt the glass and pour down the side, or over the back of a spoon.",
+    "The tablet floats: Push it through the oil with a spoon."
+   ],
+   "extension": "Your lamp has stopped. How could you restart it without adding any water or oil?",
+   "home": "Sprinkle salt onto a layer of oil floating on water. Watch the oil sink and rise, and explain why.",
+   "keywords": [
+    [
+     "Density",
+     "How much mass is packed into each millilitre."
+    ],
+    [
+     "Immiscible",
+     "Liquids that do not mix, such as oil and water."
+    ],
+    [
+     "Carbon dioxide",
+     "The gas in fizzy drinks and in our breath."
+    ],
+    [
+     "Variable",
+     "Something you can change in an experiment."
+    ],
+    [
+     "Reaction",
+     "A change that makes a new substance."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "tune-up-cards.pdf",
+     "title": "Tune-up cards",
+     "note": "One card per group",
+     "teacher": false
+    },
+    {
+     "file": "lava-judges.pdf",
+     "title": "Judge's score cards",
+     "note": "For the best-looking lamp",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "folder": "L05",
+   "title": "Marshmallow Moon Landing",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "Can you land two marshmallow astronauts on the Moon without losing them?",
+   "blurb": "Teams get a budget, a shop and two marshmallow astronauts in an open cup. The highest safe landing for the least money wins.",
+   "learn": [
+    "Build a landing gear that absorbs energy.",
+    "Work inside a budget.",
+    "Test, fix and test again."
+   ],
+   "hook": [
+    "Houston, we have a splat",
+    "Put two marshmallows in an open paper cup. Introduce them by name. Buzz and Mallow are nice names.",
+    "Drop the cup from shoulder height onto the desk. The astronauts bounce out. Hold a short silence.",
+    "Say: \"They have families. You have €100 million and 14 minutes. Do better.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: Houston, we have a splat",
+     "Put two marshmallows in an open paper cup. Introduce them by name. Buzz and Mallow are nice names. Drop the cup from shoulder height onto the desk. The astronauts bounce out. Hold a short silence. Say: \"They have families. You have €100 million and 14 minutes. Do better.\""
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–19",
+     "Do it: Test your springs",
+     "Fold an index card like a concertina. Press it down and let go. Try a straw, a rubber band and a mini marshmallow from the sample tray. Which one squashes slowly? Which one bounces?"
+    ],
+    [
+     "19–33",
+     "Do it: Design, shop, build",
+     "Sketch your lander. Agree what to buy, then send ONE person to the shop. No refunds. Build the landing gear under the card base. Tape the cup on top, with the open end up. Put the astronauts in. They must sit loose, with nothing holding them down."
+    ],
+    [
+     "33–46",
+     "Do it: Landing trials",
+     "Drop from 30 cm. Let go with both hands and keep it level. Both astronauts still in the cup? Move up to 60, 100, then 150 cm. If anybody falls out, you get one repair and one more try at that height. Write down your highest safe landing and work out your score."
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"How did your landing gear protect the crew?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Pull landers apart and save the straws, bands and card for another class. Count the astronauts. Bin all marshmallows and check the floor."
+    ]
+   ],
+   "equipment": [
+    [
+     "Small paper cups",
+     "7",
+     "1 per group and 1 for the hook"
+    ],
+    [
+     "Large marshmallows",
+     "20",
+     "2 per group, plus spares. Vegetarian brands work too"
+    ],
+    [
+     "Mini marshmallows",
+     "1 bag",
+     "From the shop"
+    ],
+    [
+     "Stiff card, 10 cm x 12 cm",
+     "6",
+     "1 per group. Cereal boxes are perfect"
+    ],
+    [
+     "Index cards or squares of thin card",
+     "36",
+     "For folding into springs"
+    ],
+    [
+     "Paper straws",
+     "60",
+     ""
+    ],
+    [
+     "Rubber bands",
+     "30",
+     ""
+    ],
+    [
+     "Cotton wool balls",
+     "40",
+     ""
+    ],
+    [
+     "Sticky tape",
+     "2 rolls",
+     "Sold in 20 cm lengths"
+    ],
+    [
+     "Scissors",
+     "6",
+     ""
+    ],
+    [
+     "Metre sticks",
+     "2",
+     "Tape them to a wall, one above the other"
+    ]
+   ],
+   "before": [
+    "Set out the shop on one table with the price list.",
+    "Tape two metre sticks to a wall. Mark 30, 60, 100 and 150 cm.",
+    "Print one mission budget per group and one landing pad. Cut out the mission control cards.",
+    "Check for food allergies. Some marshmallows contain egg or beef or pork gelatine."
+   ],
+   "safety": [
+    "Keep both feet on the floor to drop. No standing on chairs or desks.",
+    "Do not eat the marshmallows. They have been on the floor and handled by everyone.",
+    "Keep the landing zone clear. Pick up rubber bands and straws, so nobody slips.",
+    "Cut away from your fingers, and pass scissors handle first."
+   ],
+   "explain": "A falling lander has kinetic energy. Landing gear that folds or squashes takes in that energy and makes the stop last longer, so the force is smaller. A springy part gives the energy back, so the crew bounce out. On the Moon gravity is about one sixth of Earth's, but there is no air, so parachutes are useless.",
+   "expect": "30 cm: Most groups succeed after one repair. 60 cm: About half succeed. Tipping is the main problem. 100 cm: Only landers with wide, soft legs. 150 cm: Rare. Have a cheer ready. Folded index cards at the corners, with mini marshmallows as feet, usually do well for the money. Rubber bands on their own bounce the crew out. A typical spend is €30 to €60 million, so expect scores of about 100 to 170. The 60 cm rule stops a team from building nothing and living off the savings.",
+   "tips": [
+    "Do a full countdown before every drop. The whole class joins in.",
+    "Let teams name and decorate their astronauts. They will care more.",
+    "Read the mission control cards over a pretend radio.",
+    "The lander tips over in the air: Hold it level and let go with both hands at once. Move the cup to the centre.",
+    "The crew bounce out every time: The legs are too springy. Add something that squashes, such as cotton wool or mini marshmallows.",
+    "A group spends everything at once: Let them trade with another group, at whatever price they can agree.",
+    "A group is ready very early: Let them do secret tests at 20 cm."
+   ],
+   "extension": "From 1 metre up, a lander hits the ground at about 4.4 m/s on Earth and 1.8 m/s on the Moon. How many times faster is Earth?",
+   "home": "Drop an open cup with two small astronauts, first with no landing gear, then with paper springs. Compare them.",
+   "keywords": [
+    [
+     "Kinetic energy",
+     "The energy something has because it is moving."
+    ],
+    [
+     "Shock absorber",
+     "A part that takes in energy to soften a landing."
+    ],
+    [
+     "Force",
+     "A push or a pull, measured in newtons."
+    ],
+    [
+     "Stable",
+     "Hard to tip over."
+    ],
+    [
+     "Prototype",
+     "A first version that you build to test."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "mission-budget.pdf",
+     "title": "Mission budget and price list",
+     "note": "One per group",
+     "teacher": false
+    },
+    {
+     "file": "mission-control-cards.pdf",
+     "title": "Mission control cards",
+     "note": "Surprise messages to read out during the build",
+     "teacher": true
+    },
+    {
+     "file": "landing-pad.pdf",
+     "title": "Landing pad",
+     "note": "A target for the floor",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "folder": "L06",
+   "title": "Crystal Kingdom",
+   "topic": "Chemistry",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 15,
+   "laptops": false,
+   "big": "How do you grow the best crystal in the kingdom?",
+   "blurb": "Grow frost on black card in minutes, then set up two crystal jars, one for the fridge and one for the windowsill. Judge the winner next week.",
+   "learn": [
+    "Make a very strong solution using warm water.",
+    "Grow crystals quickly and slowly.",
+    "Use shape to tell one crystal from another."
+   ],
+   "hook": [
+    "Diamonds in your lunchbox",
+    "Pass around salt and sugar on black card with a magnifying glass. Do not say what they are.",
+    "Ask: \"Which of these is worth stealing?\" Then tell them they came from a shop shelf.",
+    "Say: \"Salt, sugar, snow, diamonds and the chips in a computer are all crystals. Today you grow your own.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: Diamonds in your lunchbox",
+     "Pass around salt and sugar on black card with a magnifying glass. Do not say what they are. Ask: \"Which of these is worth stealing?\" Then tell them they came from a shop shelf. Say: \"Salt, sugar, snow, diamonds and the chips in a computer are all crystals. Today you grow your own.\""
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–21",
+     "Do it: The dissolving race",
+     "Put 50 ml of cold water in one cup and 50 ml of warm water in the other. Add 3 level teaspoons of Epsom salts to each. Stir both at the same speed. Which one goes clear first? Time them both."
+    ],
+    [
+     "21–31",
+     "Do it: Crystal soup and frost",
+     "Take 100 ml of hot water from the teacher. Add 100 ml of Epsom salts, measured in the same jug. Stir for 3 minutes. Add one drop of washing-up liquid. Paint a very thin layer over two black cards. Draw a pattern if you like. Leave the cards to dry, or use the hairdryer on low."
+    ],
+    [
+     "31–38",
+     "Do it: Set up the jars",
+     "Pour half the soup into each jar. Leave any undissolved grains behind. Tie string to a pencil and hang it in the middle of each jar. Label them A (fridge) and B (windowsill), with your group name. Do not shake them."
+    ],
+    [
+     "38–46",
+     "Do it: Crystal detectives",
+     "Look at salt, sugar and Epsom salts under the magnifying glass. Match each one to a shape card. Now look at your frost. Which shape can you see? Draw the best part and enter your best card for the crown."
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"Why did you use hot water to make the crystal soup?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Carry the jars slowly to the fridge or the windowsill. Do not bump them. Rinse cups and brushes with lots of water, and wash your hands."
+    ]
+   ],
+   "equipment": [
+    [
+     "Epsom salts (magnesium sulfate)",
+     "1.5 kg",
+     "From a chemist, health shop or garden centre"
+    ],
+    [
+     "Clear cups",
+     "12",
+     "For the dissolving race"
+    ],
+    [
+     "Jars or beakers, about 200 ml",
+     "12",
+     "2 per group. They stay in use for a week"
+    ],
+    [
+     "Kettle of hot water, cooled to about 60 °C",
+     "1 litre",
+     "Teacher pours"
+    ],
+    [
+     "Black card or paper",
+     "12 half sheets of A4",
+     "For the frost"
+    ],
+    [
+     "Paint brushes",
+     "6",
+     "Soft and wide is best"
+    ],
+    [
+     "Washing-up liquid",
+     "1 bottle",
+     "One drop per group"
+    ],
+    [
+     "String and pencils",
+     "2 m and 12",
+     "15 cm of string per jar"
+    ],
+    [
+     "Table salt and caster sugar",
+     "A few spoons",
+     "To look at under the magnifying glass"
+    ],
+    [
+     "Magnifying glasses or a microscope",
+     "6",
+     ""
+    ],
+    [
+     "Hairdryer",
+     "1 or 2",
+     "To dry the frost"
+    ],
+    [
+     "Teaspoons and measuring jugs",
+     "6 of each",
+     ""
+    ],
+    [
+     "Labels, eye protection",
+     "12 labels, 24 pairs",
+     ""
+    ]
+   ],
+   "before": [
+    "Boil the kettle about 15 minutes before you need it, so the water cools to about 60 °C.",
+    "Clear a shelf in a fridge that is not used for food in the lab. A cold outdoor windowsill works in winter.",
+    "Paint one frost card yourself to check how long it takes to dry in your room.",
+    "Book five minutes next week for the judging."
+   ],
+   "safety": [
+    "The teacher pours the hot water. Carry cups on a tray and hold them by the rim.",
+    "Wear eye protection when you stir and pour.",
+    "Do not taste the crystals. Epsom salts are a strong laxative.",
+    "Label every jar. Never put these jars in a fridge with food."
+   ],
+   "explain": "Hot water dissolves a lot of Epsom salt. When the water cools or dries up, it cannot hold it all, so the particles leave the water and lock together in a repeating pattern. That pattern gives the crystal its shape. Fast cooling makes many tiny crystals. Slow growth makes fewer, bigger ones.",
+   "expect": "Dissolving race: Warm water goes clear first, often in half the time or less. Frost: Long, feathery needles as the layer dries. A thin layer takes about 5 to 15 minutes with a hairdryer, and longer without. Shapes: Salt: little cubes. Sugar: chunky blocks with slanted ends. Epsom salts: long needles. Jar A, fridge: A mass of thin needles, often within a few hours. Jar B, windowsill: Little for the first few days, then fewer and thicker crystals. If the frost is not dry by the bell, leave the cards flat and judge them next class.",
+   "tips": [
+    "Crown the Best Frost with a real paper crown.",
+    "Put the jars where every class can see them. Students will check them all week.",
+    "Ask students to bet on jar A or jar B, and keep the bets for the judging.",
+    "Nothing grows in the fridge jar: The soup was too weak. Next time stir in more Epsom salts while it is hot, or drop in a few grains as seeds.",
+    "The frost looks like white dust: The layer was too thin. Paint a second coat.",
+    "The frost is still wet: The layer was too thick. Tilt the card to drain it, then dry it on low.",
+    "The jar is one solid lump: It was a very strong soup. It still counts, but measure one crystal only."
+   ],
+   "extension": "How could you turn a small crystal into a much bigger one?",
+   "home": "Dry salty water on two plates, one in a warm place and one in a cool place. Compare the crystals over three days.",
+   "keywords": [
+    [
+     "Crystal",
+     "A solid whose particles are arranged in a repeating pattern."
+    ],
+    [
+     "Solute",
+     "The solid that dissolves."
+    ],
+    [
+     "Solvent",
+     "The liquid that does the dissolving."
+    ],
+    [
+     "Saturated",
+     "Holding as much dissolved solid as it can."
+    ],
+    [
+     "Evaporate",
+     "To turn from a liquid into a gas."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "shape-cards.pdf",
+     "title": "Crystal shape cards",
+     "note": "One set per group",
+     "teacher": false
+    },
+    {
+     "file": "crystal-log.pdf",
+     "title": "Crystal log",
+     "note": "A one-week record with the judging sheet",
+     "teacher": false
+    },
+    {
+     "file": "jar-labels.pdf",
+     "title": "Jar labels",
+     "note": "Two per group",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "folder": "L07",
+   "title": "Science Taskmaster",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "Can you out-think the other teams when the rules are this silly?",
+   "blurb": "Five sealed tasks, one strict judge and a lot of lateral thinking. Every task has real science hiding inside it.",
+   "learn": [
+    "Solve open problems under time pressure.",
+    "Spot the science behind a trick.",
+    "Learn from how other teams did it."
+   ],
+   "hook": [
+    "The sealed envelope",
+    "Put on a serious face. Sit in the best chair in the room, holding five sealed envelopes.",
+    "Read out the rules. Say that bribes will be accepted but ignored.",
+    "Hand the first envelope to a student. Say: \"Read it aloud. Your time starts when you finish.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: The sealed envelope",
+     "Put on a serious face. Sit in the best chair in the room, holding five sealed envelopes. Read out the rules. Say that bribes will be accepted but ignored. Hand the first envelope to a student. Say: \"Read it aloud. Your time starts when you finish.\""
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–20",
+     "Do it: Task 1: the untouchable ball",
+     "Get the ball from your desk into the cup on the floor. No part of any body may touch the ball. Fastest wins. You have 1 minute to plan, 3 minutes to do it."
+    ],
+    [
+     "20–26",
+     "Do it: Task 2: the ice cube must die",
+     "Melt your ice cube. Smallest ice cube after 3 minutes wins. No mouths, no hot water and no salt. The water must stay in the bowl."
+    ],
+    [
+     "26–32",
+     "Do it: Task 3: the paper bang",
+     "Make the loudest noise with ONE sheet of A4 paper. No voices. Paper only. You have 3 minutes to practise. Each team then gets one go."
+    ],
+    [
+     "32–38",
+     "Do it: Task 4: do not come down",
+     "Make ONE sheet of A4 stay in the air for as long as possible. Let go from shoulder height. No throwing. You have 3 minutes, then one official drop."
+    ],
+    [
+     "38–43",
+     "Do it: Task 5: the silent scientist",
+     "One player mimes science words. The team guesses. No sounds, no pointing at objects. Two rounds of 1 minute, with a new player each time. Most words wins."
+    ],
+    [
+     "43–46",
+     "Do it: Tie-break: one perfect minute",
+     "Everybody stands with eyes closed. Sit down when you think exactly 60 seconds have passed. Closest wins a bonus point for the team."
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"Pick the best solution you saw for the ball. What science made it work?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Put the junk table back in its box. Recycle the paper. Mop up all water. Shake hands with the winners."
+    ]
+   ],
+   "equipment": [
+    [
+     "Task envelopes",
+     "5",
+     "Printed, folded and sealed"
+    ],
+    [
+     "Ping-pong balls",
+     "6",
+     "Or balls of kitchen foil"
+    ],
+    [
+     "Plastic cups",
+     "18",
+     "3 per group"
+    ],
+    [
+     "A4 paper",
+     "60 sheets",
+     "Scrap is fine"
+    ],
+    [
+     "Ice cubes",
+     "8",
+     "The same size. Keep them in a flask or cool box until Task 2"
+    ],
+    [
+     "Saucers or bowls",
+     "6",
+     "For the ice"
+    ],
+    [
+     "Junk table: string, straws, tape, foil, cardboard, spoons, elastic bands",
+     "1 table",
+     "Anything safe. Odd items make it funnier. No salt: with ice it can burn skin"
+    ],
+    [
+     "Paper towels",
+     "1 roll",
+     ""
+    ],
+    [
+     "Stopwatch",
+     "1",
+     ""
+    ],
+    [
+     "Mime cards",
+     "1 set per group",
+     "Printed"
+    ]
+   ],
+   "before": [
+    "Print and seal the task cards in five envelopes, numbered 1 to 5.",
+    "Lay out the junk table. Add two or three useless items. Keep salt out of the room, because salt and ice on skin can cause a cold burn.",
+    "Freeze the ice cubes the day before and keep them cold.",
+    "Mark a start line. Put one empty cup on the floor for each team, 2 metres past it.",
+    "Warn the class next door about Task 3."
+   ],
+   "safety": [
+    "Task 2: never put salt and ice on skin. Together they can cause a cold burn in seconds. Swap hands often, and use no mouths and no hot water.",
+    "Task 3 is loud. Tell the class first, and let anyone who dislikes noise step outside or be the judge. Never bang near an ear.",
+    "Mop up melted ice at once.",
+    "Keep both feet on the floor. No chairs or desks."
+   ],
+   "explain": "Each silly task hides an idea. Air can push a ball. Heat flows into ice faster when it has more surface. Paper that opens suddenly makes a sound wave. A shape that catches more air falls more slowly. Lateral thinking means looking for an answer in a direction that nobody else has tried.",
+   "expect": "1. Ball: Blow it off the desk down a paper chute into the cup. Tip the desk. Or cover the ball with a cup, swirl it, and carry it while it spins. 2. Ice: Smash it in foil, then rub it on metal with warm hands. 3. Bang: A folded paper banger flicked open. Or blow up a paper bag shape and burst it. 4. Drop: A paper helicopter, a wide tray shape, or one tiny scrap torn from the sheet. Decide whether the scrap counts!. 5. Mime: 4 to 8 words a minute is good. Tie-break: Most people sit down early. There is no single right answer. Reward ideas, and be inconsistent in a funny way. Never be unkind.",
+   "tips": [
+    "Be the Taskmaster. Deadpan is funnier than shouting.",
+    "Give the assistant's job, with a clipboard, to the student who is hardest to reach.",
+    "Start each task the second the last scores go up. Pace is everything.",
+    "A team claims a loophole: If the card does not ban it and it is safe, allow it. Then give the point to whoever argued best.",
+    "One team is far ahead: Make Task 5 worth double.",
+    "You are running late: Skip the tie-break, or drop Task 3.",
+    "Someone will not perform: Give them the clock, or make them assistant to the Taskmaster."
+   ],
+   "extension": "Write a new task for the class. It must be safe, take 3 minutes and hide some science.",
+   "home": "Do the paper drop and the ice task at home, and explain the science behind one of them.",
+   "keywords": [
+    [
+     "Lateral thinking",
+     "Solving a problem by looking at it in a new way."
+    ],
+    [
+     "Air resistance",
+     "The push of the air against something that moves through it."
+    ],
+    [
+     "Conductor",
+     "A material that heat passes through easily, such as metal."
+    ],
+    [
+     "Sound wave",
+     "A vibration that travels through a material such as air."
+    ],
+    [
+     "Surface area",
+     "How much outside something has."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "task-cards.pdf",
+     "title": "Sealed task cards",
+     "note": "One set for the class. Seal them in envelopes",
+     "teacher": true
+    },
+    {
+     "file": "mime-cards.pdf",
+     "title": "Mime cards",
+     "note": "One set per group, face down",
+     "teacher": false
+    },
+    {
+     "file": "scoreboard.pdf",
+     "title": "Scoreboard and judge's notes",
+     "note": "For the Taskmaster",
+     "teacher": true
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "folder": "L08",
+   "title": "The Memory Heist",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "You saw the whole crime. Can you trust your own memory?",
+   "blurb": "Students witness a cartoon robbery, give statements and pick the thief from a line-up. Then they find out how easily memory was tricked.",
+   "learn": [
+    "Test how much you really remember.",
+    "See how a question can change a memory.",
+    "Write questions that do not lead a witness."
+   ],
+   "hook": [
+    "You are now a witness",
+    "Do not explain what the lesson is testing. Just tell the class to watch carefully and keep silent.",
+    "Show the robbery slide for exactly 20 seconds. Then move on to the next slide.",
+    "Say: \"You have just seen a crime. The Gardaí will be with you in a few minutes.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: You are now a witness",
+     "Do not explain what the lesson is testing. Just tell the class to watch carefully and keep silent. Show the robbery slide for exactly 20 seconds. Then move on to the next slide. Say: \"You have just seen a crime. The Gardaí will be with you in a few minutes.\""
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason on scrap paper. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Check that every desk has a statement, face down."
+    ],
+    [
+     "14–23",
+     "Do it: Your witness statement",
+     "Count down from 50 in threes, in your head, until the teacher says stop. Turn over your statement. Fill it in on your own. No talking and no looking around. Now look at the picture again. Mark your answers."
+    ],
+    [
+     "23–29",
+     "Do it: The line-up",
+     "Look at the six faces with your partner. Do not talk yet. Each write down the number of the thief, or write NOT HERE. How sure are you, from 0 to 100%? Compare with your partner."
+    ],
+    [
+     "29–37",
+     "Do it: The word trap",
+     "Listen to 15 words. Do not write until the teacher finishes. You have 1 minute. Write down every word that you remember. Tick the ones that were really on the list. Did any extra words sneak in?"
+    ],
+    [
+     "37–46",
+     "Do it: Question doctor",
+     "Take a card with a bad question. Spot the part that puts an idea into the witness's head. Rewrite it so that it is fair. Pass it on and do the next one. Pick your best rewrite to read out."
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"Form B asked, \"What colour was the thief's hat?\" Why is that a bad question?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Collect both forms and the line-up sheets, so that the next class cannot see them. Check that everybody understands the trick. Swear the class to secrecy."
+    ]
+   ],
+   "equipment": [
+    [
+     "Witness statements, Form A and Form B",
+     "12 of each",
+     "Printed. Mix them, so that neighbours have different forms"
+    ],
+    [
+     "Line-up sheets",
+     "12",
+     "Printed, 1 per pair"
+    ],
+    [
+     "Question doctor cards",
+     "6 sets",
+     "Printed"
+    ],
+    [
+     "The robbery picture",
+     "1",
+     "On the slides. Print on A3 if you have no projector"
+    ],
+    [
+     "Scrap paper and pencils",
+     "24 of each",
+     ""
+    ],
+    [
+     "Stopwatch or wall clock",
+     "1",
+     ""
+    ]
+   ],
+   "before": [
+    "Print the forms and stack them A, B, A, B. They look alike on purpose. Form B has a small dot in the bottom corner.",
+    "Put a statement face down on every desk. Keep the worksheets back until the statements are finished, because they give the game away.",
+    "Practise the first two slides, so that you can move on after exactly 20 seconds.",
+    "Decide how you will tell the class about the trick. The words are in the notes.",
+    "Set up the secret parts. The steps are in the teacher guide."
+   ],
+   "safety": [
+    "This lesson uses a harmless trick. Explain it fully before the bell, so that nobody leaves feeling foolish.",
+    "Some students may have seen or suffered a real crime. Keep it cartoonish, and let anyone sit out.",
+    "Nobody has to share their score. Bad scores are normal, and that is the point."
+   ],
+   "explain": "Your brain does not record like a camera. It keeps the main pieces, then rebuilds the memory each time and fills the gaps with likely guesses. New information, such as a leading question, can be built in by accident. That is why honest people can be sure about things that never happened.",
+   "expect": "The facts: clock 4:40, yellow bag, a dog, a blue van, shop name GEMS, three people. False ideas on Form B: a hat, a smashed window and a black car. Statement: Most people get 2 to 4 facts of the 6. Form B people report more hats, smashed windows and black cars. Line-up: Many choose number 3. More people choose somebody when the sheet says the thief is there. Word trap: 6 to 9 words. In a famous 1995 study, about 4 in 10 people wrote down the missing word. With a small class, the numbers may not come out neatly. If Form A and Form B look the same, ask how you could make the test better.",
+   "tips": [
+    "Keep a straight face for the first 25 minutes. The reveal is worth it.",
+    "Let students argue over the line-up before you tell them the truth.",
+    "Never read out who got what. Count hands instead.",
+    "Someone notices the two forms: Ask them to keep the secret, and make them your assistant.",
+    "Nobody is fooled: Say well done, then ask why. They may have written \"I do not know\", which is what good witnesses do.",
+    "Students feel tricked: Explain that it works on almost everybody, including judges and teachers.",
+    "Low numbers: Put the results of two classes together."
+   ],
+   "extension": "In a famous 1974 study, people watched a car crash. Asked how fast the cars \"smashed\", the average answer was 40.8 mph. For \"contacted\" it was 31.8 mph. What was going on?",
+   "home": "Test two people on a tray of 10 objects, one with a fair question and one with a leading question. Compare them.",
+   "keywords": [
+    [
+     "Witness",
+     "A person who saw or heard what happened."
+    ],
+    [
+     "Leading question",
+     "A question that suggests an answer."
+    ],
+    [
+     "False memory",
+     "Remembering something that did not happen."
+    ],
+    [
+     "Encode",
+     "To get information into your memory."
+    ],
+    [
+     "Bias",
+     "Something that pushes a result in one direction."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "witness-statements.pdf",
+     "title": "Witness statements, Form A and Form B",
+     "note": "Mix them up before you hand them out",
+     "teacher": true
+    },
+    {
+     "file": "line-up.pdf",
+     "title": "Line-up sheets",
+     "note": "Two versions on one sheet. Cut and mix",
+     "teacher": true
+    },
+    {
+     "file": "question-doctor.pdf",
+     "title": "Question doctor cards",
+     "note": "One set per group",
+     "teacher": false
+    },
+    {
+     "file": "robbery-picture.pdf",
+     "title": "The robbery picture",
+     "note": "Only if you have no projector",
+     "teacher": true
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  }
+ ]
+}
