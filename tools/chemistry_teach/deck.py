@@ -15,6 +15,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.pat
 from anim import add_timing
 CHEM = os.path.join(ROOT, 'chemistry'); CACHE = os.environ.get('ART_CACHE', '/tmp/chem_art'); SITE = 'https://fioslearning.github.io/fioslearning-website/chemistry/'
 J = lambda f: json.load(open(os.path.join(CHEM, f), encoding='utf-8'))
+from extra import TITLES as HLT, PARTS as HLP
 DEFS, NOTES, QUIZ, EXPS, NUM = J('defs.json'), J('notes.json'), J('quiz.json'), J('exps.json'), J('practice.json')['num']
 TITLES = {c['n']: c['title'] for c in J('manifest.json')['chapters']}
 W, H, M = 13.333, 7.5, 0.6
@@ -119,7 +120,10 @@ class Deck:
             s.text(f'FIOS Learning · Leaving Cert Chemistry · Chapter {s.n}', M, 7.08, 6, .28, 11, 11, c='5A6B80')
             s.number()
         sl.notes_slide.notes_text_frame.text = notes.strip()
+        if any(title.startswith(t) for t in HLT.get(s.n, [])): s.hl()
         return sl
+
+    def hl(s): s.box('Higher Level', W - M - 1.75, .36, 1.75, .36, '5B3E96', WHITE, 15, 15, b=1, al='c', r=.5, ln=None, pad=.05, name='Higher Level')
 
     def number(s):
         b = s.text('0', 11.73, 7.08, 1, .28, 11, 11, c='5A6B80', al='r'); pa = b.text_frame.paragraphs[0]._p; r = pa.find(qn('a:r'))
@@ -237,7 +241,7 @@ class Deck:
         k = 4 if len(ds) == 8 else 3; w = (W - 2 * M - .25 * (k - 1)) / k; bk = []
         for i, d in enumerate(ds):
             x = M + (i % k) * (w + .25); y = 1.8 + (i // k) * 2.55
-            f = s.box(d['t'], x, y, w, 2.35, s.c, WHITE, 28, 17, b=1, al='c', r=.18, name='Card ' + d['t'])
+            f = s.box(d['t'] + (' (HL)' if d.get('hl') else ''), x, y, w, 2.35, s.c, WHITE, 28, 17, b=1, al='c', r=.18, name='Card ' + d['t'])
             b = s.box(d['p'] if len(d['p']) > 25 else d['d'], x, y, w, 2.35, WHITE, INK, 22, 15, al='c', r=.18, name='Meaning of ' + d['t']); s.on(f, b); bk.append(b)
         s.show(*bk); s.done()
 
@@ -335,6 +339,7 @@ class Deck:
         P = [next(x for x in NUM if x['n'] == n) for n in nums]
         s.slide(title, 'Calculate', '(8 minutes)\nStudents work alone, then compare with a partner. Click a green button, or press Next, for each full answer.\nMore of these are in Calculation practice on the site.\n' + '\n'.join(f"{p['q']}\nWorking: " + '; '.join(p['w']) for p in P))
         n = len(P); w = (W - 2 * M - .3 * (n - 1)) / n
+        if all(p.get('hl') for p in P) and not any(title.startswith(t) for t in HLT.get(s.n, [])): s.hl()
         for i, p in enumerate(P):
             x = M + i * (w + .3); s.box('', x, 1.75, w, 5.1, WHITE, r=.16); s.box(['First', 'Then', 'Challenge'][i], x + .15, 1.9, 1.5, .4, [s.c, INK, '5B3E96'][i], WHITE, 16, 14, b=1, al='c', r=.5, ln=None)
             s.text(p['q'].replace('N_A', 'Avogadro constant'), x + .2, 2.4, w - .4, 1.95, 22, 14, va='t'); wk = [z for z in p['w']]; full = '\n'.join(wk) + ('' if re.sub(r'\s', '', p['a']) in re.sub(r'\s', '', wk[-1]) else '\n' + p['a'])
@@ -353,6 +358,7 @@ class Deck:
         """i is the position of the question among the chapter's quiz questions."""
         q = [x for x in QUIZ if x['c'] == s.n][i]; L = 'ABCD'
         s.slide('Vote: A, B, C or D', 'Hands up', f"(3 minutes)\nStudents hold up cards or fingers. Click the option the class picked: it shows a tick or a cross.\nPress Next for the answer.\n{q['q']}\nAnswer: {L[q['a']]}, {q['o'][q['a']]}. {q['e']}\n{extra}")
+        if q.get('hl'): s.hl()
         s.box(q['q'], M, 1.75, W - 2 * M, 1.2, mix(s.c, .13), INK, 28, 18, b=1, al='c'); ok = None
         for k, o in enumerate(q['o']):
             x = M + (k % 2) * 6.17; y = 3.15 + (k // 2) * 1.38; g = s.box(o, x, y, 5.96, 1.2, WHITE, INK, 25, 16, pad=1.05, name='Option ' + L[k]); d = s.disc(L[k], x + .2, y + .25, .7, s.c, z=26)
@@ -368,7 +374,7 @@ class Deck:
         s.done()
 
     def mistakes(s, person):
-        ms = NOTES[str(s.n)]['m'][:4]; s.slide('Spot the mistake', 'Fix it', '(5 minutes)\nEach student below has made a common mistake. The class corrects it in their own words, then click the bubble.\n' + '\n'.join(f'{a} Correct: {b}' for a, b in ms)); n = len(ms); h = 5.1 / n; s.pic(person, M, 1.75, 2.9, 5.1, cover=False)
+        ms = [m[:2] for m in NOTES[str(s.n)]['m'][:4]]; s.slide('Spot the mistake', 'Fix it', '(5 minutes)\nEach student below has made a common mistake. The class corrects it in their own words, then click the bubble.\n' + '\n'.join(f'{a} Correct: {b}' for a, b in ms)); n = len(ms); h = 5.1 / n; s.pic(person, M, 1.75, 2.9, 5.1, cover=False)
         for i, (a, b) in enumerate(ms):
             y = 1.75 + i * h; g = s.box('“' + a + '”', 3.8, y, 8.93, h - .14, WHITE, INK, 24, 16, b=1, al='c', r=.3); s.box('', 3.55, y + h / 2 - .2, .26, .26, WHITE, shape=S.ISOSCELES_TRIANGLE).rotation = 270
             v = s.box('✓  ' + b, 3.8, y, 8.93, h - .14, GREEN, WHITE, 24, 15, b=1, al='c', r=.3, name='Correction'); s.on(g, v); s.show(v)
@@ -387,11 +393,12 @@ class Deck:
             pts = (i % 3 + 1) * 100
             if 'q' in e:
                 q = e['q']; ans = 'ABCD'[q['a']] + ': ' + q['o'][q['a']]; sl = s.slide(q['q'] if False else f"{e['k']} for {pts}", 'Game', f"{q['q']}\nAnswer: {ans}. {q['e']}")
+                if q.get('hl'): s.hl()
                 s.box(q['q'], M, 1.75, W - 2 * M, 1.35, mix(s.c, .13), INK, 28, 18, b=1, al='c')
                 for k, o in enumerate(q['o']): x = M + (k % 2) * 6.17; y = 3.3 + (k // 2) * .95; s.box(o, x, y, 5.96, .8, WHITE, INK, 23, 14, pad=.8); s.disc('ABCD'[k], x + .13, y + .14, .52, s.c, z=20)
                 t = f'{ans}. {q["e"]}'
             else:
-                d = e['d']; sl = s.slide(f"Key words for {pts}", 'Game', f"Which word means: {d['d']}\nAnswer: {d['t']}"); s.box('Which key word means this?', M, 1.75, W - 2 * M, .7, mix(s.c, .13), INK, 26, 18, b=1, al='c')
+                d = e['d']; sl = s.slide(f"Key words for {pts}", 'Game', f"Which word means: {d['d']}\nAnswer: {d['t']}"); s.hl() if d.get('hl') else None; s.box('Which key word means this?', M, 1.75, W - 2 * M, .7, mix(s.c, .13), INK, 26, 18, b=1, al='c')
                 s.box(d['d'], M, 2.6, W - 2 * M, 2.45, WHITE, INK, 32, 18, al='c', r=.2, pad=.5); t = d['t']
             g = s.box('Click for the answer', M, 5.3, W - 2 * M, .95, mix(GREEN, .15), GREEN, 22, 18, b=1, al='c'); v = s.box(t, M, 5.3, W - 2 * M, .95, GREEN, WHITE, 26, 15, b=1, al='c', name='Answer'); s.on(g, v); s.show(v)
             bk = s.box('Back to the board', 9.7, 6.42, 3.03, .52, GOLD, INK, 19, 16, b=1, al='c', r=.5, name='Back to the board'); s.link(bk, b); s.done(); made.append(sl)
@@ -402,6 +409,7 @@ class Deck:
         return b, end
 
     def exam(s, parts, scheme, tip):
+        parts = [(('(HL) ' if i in HLP.get(s.n, []) else '') + q, m) for i, (q, m) in enumerate(parts)]
         s.slide('Exam-style question', 'Write it', '(10 minutes, in silence)\nThis is an original question in the style of the exam, not a past paper question.\nThe next slide has the marking.\n' + '\n'.join(f'{q} ({m})' for q, m in parts)); first = s.s
         n = len(parts); tot = sum(m for _, m in parts); h = 4.35 / n
         for i, (q, m) in enumerate(parts):
