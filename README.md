@@ -33,6 +33,10 @@ The homepage asks "I'm a teacher" or "I'm a student". The choice is saved on the
 - Hiding is not security: the site is public, so a student can still switch to the teacher view.
 - The exam date for the student countdown is `EXAM` in `learn/index.html`. The paper dates for 3rd and 6th Years are in `PAPERS` beside it. Both are from the SEC's 2027 timetables: update them each year.
 
+## Junior Cycle Science year planner
+
+`jc-themes/planner/` asks for the year group, weeks, classes a week and class length, and plans the year from the twelve units. `planner.js` makes the plan, `page.js` and `planner.css` run the page, and the form is `jc-themes/_build/planner_body.html`. `jc-themes/_build/build.py` writes `index.html` and `planner-data.json` from the lesson cards. School holidays are shared with the TY planner and are at the top of `ty/planner/planner.js`. After any change, run `node jc-themes/_build/test_planner.js`.
+
 ## Colours
 
 Every subject shares one base, so the site feels like one product:

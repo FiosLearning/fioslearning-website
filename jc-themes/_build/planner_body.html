@@ -1,0 +1,28 @@
+<link rel="stylesheet" href="planner.css">
+<div class="wrap yp">
+<p class="crumb noprint"><a href="../">JC Science by Theme</a> › Year planner</p>
+<h1>Plan your Junior Science year</h1>
+<p class="lead noprint">Answer four questions and get a week-by-week plan for your class, with every lesson linked, school holidays skipped and time kept for tests and the CBA.</p>
+<noscript><p class="note">The planner needs JavaScript. You can still use the <a href="../">week-by-week plan on each unit page</a>.</p></noscript>
+<form class="card ask noprint" id="ask" novalidate>
+<fieldset class="q"><legend>1. Which year group?</legend><div class="chips2" id="year"></div></fieldset>
+<div class="q"><label class="lg" for="weeks">2. How many weeks do you have?</label><p class="hint" id="weeks-h">Teaching weeks only. We've counted the weeks from your start date to the end of May. Change it if yours is different.</p>
+<div class="num"><input type="number" id="weeks" min="1" max="40" step="1" inputmode="numeric" aria-describedby="weeks-h weeks-e"><span>weeks, starting</span><input type="date" id="start" aria-label="Start date"><button class="tbtn" type="button" id="sept">Next September</button></div><p class="err" id="weeks-e" role="alert"></p></div>
+<fieldset class="q"><legend>3. How many science classes a week?</legend><p class="hint">Count a double class as two.</p><div class="chips2" id="classes"></div></fieldset>
+<fieldset class="q"><legend>4. How long is each class?</legend><p class="hint">If your exact time isn't here, pick the nearest.</p><div class="chips2" id="minutes"></div></fieldset>
+<fieldset class="q"><legend>Which units do you still have to teach?</legend><p class="hint">We've ticked the ones normally still to come on your start date.</p><div class="chips2" id="units"></div><p class="err" id="units-e" role="alert"></p></fieldset>
+<fieldset class="q"><legend>What else should the plan make room for?</legend><div class="chips2" id="extras"></div></fieldset>
+<div class="btns"><button class="btn go2" type="submit">Make my plan</button></div>
+</form>
+<div id="out" hidden>
+<section aria-labelledby="plan-h"><h2 class="s" id="plan-h" tabindex="-1">Your plan</h2><div id="summary"></div>
+<div class="tools noprint"><button class="tbtn" type="button" id="print">Print</button><button class="tbtn" type="button" id="csv">Download for Excel</button><button class="tbtn" type="button" id="copy">Copy link to this plan</button><span class="said" id="said" role="status"></span></div>
+<h3 class="sub">Units in order</h3><ol class="ublocks" id="blocks"></ol></section>
+<section aria-labelledby="w-h"><h2 class="s" id="w-h">Week by week</h2><p class="lead noprint">Exams, a trip or a school event? Press “No classes” on that week and everything after it moves on by a week.</p><div id="weekly"></div></section>
+<section class="ready" aria-labelledby="r-h"><h2 class="s" id="r-h">Get ready</h2><p class="lead">The equipment for each lesson in your plan, in the order you'll need it. Ticks are saved on this device.</p><div class="tools noprint"><button class="tbtn" type="button" id="clear">Clear ticks</button></div><div id="kit"></div></section>
+</div>
+<p class="fine">Lessons run in the order of the programme. Holidays follow the Department's standard school calendar, so check them against your own school's. Safety notes and the full plan for each lesson are on its lesson card.</p>
+</div>
+<script src="../../ty/planner/planner.js"></script>
+<script src="planner.js"></script>
+<script src="page.js"></script>
