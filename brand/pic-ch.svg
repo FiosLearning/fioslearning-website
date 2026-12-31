@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" preserveAspectRatio="xMaxYMid slice">
+      <defs>
+        <radialGradient id="cv" cx=".7" cy=".25" r="1"><stop offset="0" stop-color="#c9531f"/><stop offset=".5" stop-color="#8f3014"/><stop offset="1" stop-color="#35110a"/></radialGradient>
+        <radialGradient id="cgl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd166" stop-opacity=".55"/><stop offset="1" stop-color="#ffd166" stop-opacity="0"/></radialGradient>
+        <linearGradient id="cliq" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd166"/><stop offset="1" stop-color="#ff8a4c"/></linearGradient>
+      </defs>
+      <rect width="600" height="640" fill="url(#cv)"/>
+      <g fill="none" stroke="#fff" stroke-opacity=".09" stroke-width="2"><path id="chx" d="M60 40l35 20v40l-35 20-35-20V60z"/><use href="#chx" x="70"/><use href="#chx" x="140"/><use href="#chx" x="35" y="60"/><use href="#chx" x="105" y="60"/><use href="#chx" x="0" y="120"/><use href="#chx" x="70" y="120"/><use href="#chx" x="35" y="180"/></g>
+      <circle cx="370" cy="190" r="190" fill="url(#cgl)"/>
+      <g transform="translate(150 12) scale(.66)">
+      <g stroke="#fbe3d8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M278 252 L250 304 Q240 330 268 330 H392 Q420 330 410 304 L382 252Z" fill="url(#cliq)" stroke="none"/>
+        <path d="M300 90 V205 L246 306 Q236 332 266 332 H394 Q424 332 414 306 L360 205 V90" fill="#ffffff" fill-opacity=".1"/><path d="M288 90 H372"/>
+      </g>
+      <g fill="#fff3c4"><circle cx="305" cy="300" r="8"/><circle cx="345" cy="282" r="6"/><circle cx="370" cy="306" r="9"/><circle cx="326" cy="236" r="6" opacity=".8"/><circle cx="342" cy="190" r="5" opacity=".7"/><circle cx="322" cy="140" r="7" opacity=".6"/><circle cx="338" cy="62" r="6" opacity=".5"/></g>
+      </g>
+      
+    </svg>

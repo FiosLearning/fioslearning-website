@@ -65,8 +65,8 @@ function trail(y,s,h){
 }
 function start(){
   const card=k=>`<a class="pick" href="#${k}"><b>${k==='ty'?'TY':k}</b><span>${k==='ty'?'General science':k<'4'?'Junior science':'4 subjects'}</span></a>`;
-  return `<header class="hh"><div class="tx"><h1 tabindex="-1">Holiday science</h1><p>Quizzes, puzzles and challenges for the last class before the break. All science, all themed.</p></div><div class="strip">${Object.keys(HOL).map(scene).join('')}</div></header>
-  <h2 class="q">Which year group?</h2><div class="two"><section><h3>Junior Cycle</h3><p>Pick a year, then a holiday.</p><div class="yrs">${['1st','2nd','3rd'].map(card).join('')}</div></section><section><h3>Senior Cycle</h3><p>5th and 6th year pick a subject too.</p><div class="yrs">${['ty','5th','6th'].map(card).join('')}</div></section></div>`}
+  return `<header class="hh"><div class="tx"><h1 tabindex="-1">Holiday science</h1><p>Quizzes and puzzles for the last class before the break.</p></div><div class="strip">${Object.keys(HOL).map(scene).join('')}</div></header>
+  <h2 class="q">Which year group?</h2><div class="yrs">${['1st','2nd','3rd','ty','5th','6th'].map(card).join('')}</div>`}
 const subjects=y=>trail(y)+`<h1 class="q" tabindex="-1">Which subject?</h1><div class="four">${Object.keys(SUBJ).map(s=>`<a class="pick" href="#${y}-${s}"><svg viewBox="-20 -9 88 66" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="background:${SC[s]}" aria-hidden="true">${SI[s]}</svg><span class="txt"><b>${SUBJ[s][0]}</b><span>${SUBJ[s][1]}</span></span></a>`).join('')}</div>`;
 const holidays=(y,s)=>{const k=s?y+'-'+s:y;return trail(y,s)+`<h1 class="q" tabindex="-1">Which holiday?</h1><div class="four">${Object.keys(HOL).map(h=>`<a class="pick" href="#${k}-${h}">${scene(h)}<span class="txt"><b>${HOL[h][0]}</b><span>${esc(SETS[k+'-'+h].title)}</span></span></a>`).join('')}</div>`};
 const PLAY=['quiz-1','quiz-2','fact-or-fib'],has=(m,r)=>!r[4]||!!m.board;

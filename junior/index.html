@@ -10,6 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../brand/hub.css">
+<link rel="stylesheet" href="../lib/simple.css">
 </head>
 <body>
 <header class="top"><div class="in">
@@ -19,11 +20,10 @@
 </div></header>
 <main id="main">
 <div class="lead"><h1>Junior Cycle Science</h1><p>How do you want to work through the course?</p></div>
-<div class="grid" style="margin-top:12px">
-  <a class="card opt" href="../jc/"><b>By chapter</b><span>37 chapters in textbook order. Revision notes, Bronze, Silver and Gold worksheets, practicals, quizzes and flashcards.</span><em>For example, Chapter 12: Human health →</em></a>
-  <a class="card opt" href="../jc-themes/" style="border-top-color:var(--jt)"><b>By theme</b><span id="thd">12 units across three years, following the specification strands. Lesson cards with slides, practicals, year planner and CBA support.</span><em style="color:var(--jt)">For example, Unit 7: The Human Body →</em></a>
+<div class="pcs" style="margin-top:12px">
+  <a class="pc" style="--p:var(--jc)" href="../jc/"><img src="../brand/pic-jc.svg" alt=""><span><b>By chapter</b><small>37 chapters in textbook order</small></span></a>
+  <a class="pc" style="--p:var(--jt)" href="../jc-themes/"><img src="../brand/pic-jc.svg" alt=""><span><b>By theme</b><small>12 units over three years, with lesson cards and slides</small></span></a>
 </div>
-<div class="tip">Each chapter links to its theme units, and each unit links back to its chapters, so you can move between the two at any time.</div>
 </main>
 <footer class="foot"><div class="w">FIOS Learning: free science resources for Irish schools, with no sign-up and no ads. Your choices on this page are saved on this device only.</div></footer>
 <script>
@@ -32,7 +32,7 @@ function g(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return nul
 var m=/[?&]for=(teacher|student)/.exec(location.search),mode=m?m[1]:g("fios-mode");
 var b=document.querySelector(".top .back");
 if(mode==="teacher"){b.href="../teach/";b.lastChild.textContent=" Teacher page";document.querySelector(".top .in").insertAdjacentHTML("beforeend",'<span class="pill">Teacher</span>')}
-else if(mode==="student"){b.href="../learn/";b.lastChild.textContent=" Student page";document.getElementById("thd").textContent="12 units across three years, following the specification strands, with lesson slides and practicals for each topic."}
+else if(mode==="student"){b.href="../learn/";b.lastChild.textContent=" Student page"}
 })();
 </script>
 <script src="../site.js" defer></script>

@@ -11,6 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../brand/hub.css">
 <link rel="stylesheet" href="tracker.css">
+<link rel="stylesheet" href="../lib/simple.css">
 </head>
 <body>
 <header class="top"><div class="in">
@@ -19,45 +20,42 @@
   <span class="pill">Teacher</span>
 </div></header>
 <main id="main">
-<div class="lead"><h1>For teachers</h1><p>Free to print, project and use in class. No sign-up.</p></div>
-
-<h2 class="sh">My classes <small>saved on this device</small></h2>
-<div class="list" id="pins"></div>
-
-<h2 class="sh">Topic tracker <small>tick off chapters as you teach them</small></h2>
-<div id="track"></div>
-
-<h2 class="sh">Pick your course</h2>
-<div class="grid">
-  <a class="card course" style="--c:var(--jc)" href="../junior/?for=teacher"><b>Junior Cycle Science</b><span>37 chapters or 12 themed units: worksheets, practicals, lesson cards with slides and plans, year planner, CBA support</span></a>
-  <a class="card course" style="--c:var(--ty)" href="../ty/"><b>TY Science</b><span>Modules, one-off lessons and missions: slides, worksheet and teacher plan for every class</span></a>
-  <a class="card course" style="--c:var(--ph)" href="../physics/#teach"><b>Leaving Cert Physics</b><span>31 chapters: pick a chapter to see its slides, lesson plans, worksheets, tests and experiments together</span></a>
-  <a class="card course" style="--c:var(--ch)" href="../chemistry/#teach"><b>Leaving Cert Chemistry</b><span>26 chapters: plan your year, or pick a chapter to see its slides, notes, worksheets, tests, A3 poster and experiments together</span></a>
-  <a class="card course" style="--c:var(--ag)" href="../ag/#res"><b>Leaving Cert Ag Science</b><span>32 chapters: plan my year, slides, exam questions with marking schemes, practicals, SPAs and the IIS</span></a>
-  <a class="card course" style="--c:var(--bi)" href="../biology/#res"><b>Leaving Cert Biology</b><span>35 chapters: teaching slides, year planner, scheme of work, worksheets, exam-style questions with marking schemes, practicals and the investigation guide</span></a>
-</div>
-
+<div class="lead"><h1>For teachers</h1></div>
 <form id="tf" action="../find/" role="search">
-  <label class="lb" for="tq">Or search all resources</label>
+  <label class="lb" for="tq">Search all resources</label>
   <div class="card search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#56635A" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
   <input id="tq" name="q" type="search" placeholder="Try: Ohm's law worksheet" autocomplete="off"><button type="submit">Search</button></div>
 </form>
 
-<h2 class="sh">For your classroom</h2>
-<div class="grid2 w4">
-  <div class="card tile"><b>Share with class</b><span>Open any chapter, then Teacher tools: a QR code and link that open in the student view</span></div>
-  <div class="card tile"><b>Projector mode</b><span>Teacher tools on any page: bigger text, no menus. Press Esc to leave</span></div>
-  <button type="button" class="card tile" data-tool="timer"><b>⏱️ Countdown timer</b><span>Big digits for the board. Also in Teacher tools and Projector mode</span></button>
-  <button type="button" class="card tile" data-tool="picker"><b>🎲 Random name picker</b><span>Paste your class list and pick someone to answer</span></button>
-  <a class="card tile" href="../this-day/"><b>This Day in Science</b><span>A ready-made starter for every school day</span></a>
-  <a class="card tile" href="../find/"><b>Resource Finder</b><span>Every printable, filtered by course, type and chapter</span></a>
-  <a class="card tile" href="../holidays/" style="grid-column:span 2"><b>Holiday science</b><span>Quizzes, games and printable activities for every class for Halloween, Christmas, Easter and summer</span></a>
+<h2 class="sh">Pick your course</h2>
+<div class="pcs two">
+  <a class="pc" style="--p:var(--jc)" href="../junior/?for=teacher"><img src="../brand/pic-jc.svg" alt=""><span><b>Junior Cycle</b><small>By chapter or theme</small></span></a>
+  <a class="pc" style="--p:var(--ty)" href="../ty/"><img src="../brand/pic-ty.svg" alt=""><span><b>TY Science</b><small>Modules and missions</small></span></a>
+  <a class="pc" style="--p:var(--ph)" href="../physics/#teach"><img src="../brand/pic-ph.svg" alt=""><span><b>Physics</b><small>31 chapters</small></span></a>
+  <a class="pc" style="--p:var(--ch)" href="../chemistry/#teach"><img src="../brand/pic-ch.svg" alt=""><span><b>Chemistry</b><small>26 chapters</small></span></a>
+  <a class="pc" style="--p:var(--ag)" href="../ag/#res"><img src="../brand/pic-ag.svg" alt=""><span><b>Ag Science</b><small>32 chapters</small></span></a>
+  <a class="pc" style="--p:var(--bi)" href="../biology/#res"><img src="../brand/pic-bi.svg" alt=""><span><b>Biology</b><small>35 chapters</small></span></a>
 </div>
+
+<h2 class="sh">My classes <small>saved on this device</small></h2>
+<div id="track"></div>
+<div class="list" id="pins" style="margin-top:10px"></div>
+
+<h2 class="sh">Classroom tools</h2>
+<div class="grid2 w4">
+  <button type="button" class="card tile" data-tool="timer"><b>⏱️ Countdown timer</b></button>
+  <button type="button" class="card tile" data-tool="picker"><b>🎲 Name picker</b></button>
+  <a class="card tile" href="tracker/"><b>✅ Topic tracker</b></a>
+  <a class="card tile" href="../find/"><b>🔎 Resource Finder</b></a>
+  <a class="card tile" href="../this-day/"><b>📅 This Day in Science</b></a>
+  <a class="card tile" href="../holidays/"><b>🎃 Holiday science</b></a>
+</div>
+<details class="card fold"><summary>Share a chapter, pin it or show it on the board</summary><div><p>Open any chapter and choose <b>Teacher tools</b>.</p><ul><li><b>Share with class:</b> a QR code and link that open in the student view.</li><li><b>Pin to My classes:</b> keeps the chapter on this page.</li><li><b>Projector mode:</b> bigger text and no menus. Press Esc to leave.</li></ul></div></details>
 
 <section id="news" hidden><h2 class="sh">What’s new <small id="newsn"></small></h2>
 <div class="card news" id="newsl"></div></section>
 
-<div class="note"><b>No XP, levels or games anywhere on the teacher side, including inside each course.</b><span>Students see their own version, without marking schemes, answer keys or lesson plans.</span><button type="button" id="sw">Switch to the student page</button></div>
+<div class="note"><span>Students see their own version, without marking schemes, answer keys or lesson plans.</span><button type="button" id="sw">Switch to the student page</button></div>
 </main>
 <footer class="foot"><div class="w">FIOS Learning: free science resources for Irish schools, with no sign-up and no ads. Your choices on this page are saved on this device only.</div></footer>
 <script>
@@ -69,7 +67,7 @@ function put(p){try{localStorage.setItem("fios-pins",JSON.stringify(p))}catch(e)
 var C={"Junior Cycle Science":"var(--jc)","JC Science by Theme":"var(--jt)","TY Science":"var(--ty)","Leaving Cert Physics":"var(--ph)","Leaving Cert Chemistry":"var(--ch)","Leaving Cert Ag Science":"var(--ag)","Leaving Cert Biology":"var(--bi)"};
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function draw(){var p=get(),b=document.getElementById("pins");
-  if(!p.length){b.innerHTML='<div class="empty">Nothing pinned yet. Open a chapter, unit or module you are teaching, then choose <b>Teacher tools</b> and <b>Pin to My classes</b>. It will appear here next time.</div>';return}
+  if(!p.length){b.innerHTML='';return}
   b.innerHTML=p.map(function(x,i){return '<div class="card row" style="--c:'+(C[x.c]||"var(--line)")+'"><a class="t" href="'+esc(x.u)+'" style="text-decoration:none;color:inherit"><b>'+esc(x.t)+'</b><span>'+esc(x.c||"")+'</span></a><button type="button" data-i="'+i+'" aria-label="Unpin '+esc(x.t)+'">✕</button></div>'}).join("");
   [].forEach.call(b.querySelectorAll("button[data-i]"),function(k){k.onclick=function(){var q=get();q.splice(+k.dataset.i,1);put(q);draw()}})}
 draw();
