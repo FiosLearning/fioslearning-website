@@ -154,11 +154,20 @@ function pageTitle(){var t=document.title.split(/ [·|] /)[0].replace(/\s+/g," "
 var TONLY=/\b(marking schemes?|model answers?|answer keys?|answer sheets?|lesson( \d+)? plans?|teacher'?s? (guides?|notes)|schemes? of work|solutions? sheets?)\b/i;
 var TONLY_ANY=/\b(marking schemes?|model answers?|answer keys?)\b/i; /* also checked against a link's description, e.g. "Answer, then check the marking scheme" */
 var TONLY_HREF=/(answer[-_ ]?key|marking[-_ ]?scheme|lesson[-_ ]?plan|teacher[-_ ]?guide|scheme[-_ ]of[-_ ]work)/i;
+/* Junior Science by Theme: the teacher's retrieval quiz has the answers on its last page, so students get the copy
+   without answers (retrieval-quiz-student.pdf, one in every unit folder) */
+function quizCopy(a){
+  var h=a.getAttribute("href")||"";if(!/(^|\/)retrieval-quiz\.pdf([?#]|$)/.test(h))return;
+  a.setAttribute("href",h.replace("retrieval-quiz.pdf","retrieval-quiz-student.pdf"));
+  var w=document.createTreeWalker(a,NodeFilter.SHOW_TEXT,null),n;
+  while((n=w.nextNode()))n.nodeValue=n.nodeValue.replace(/, answers on the last page.*$/," to print · PDF");
+}
 function sweep(root){
   if(!root.querySelectorAll)return;
   var L=[].slice.call(root.querySelectorAll("a[href]"));if(root.matches&&root.matches("a[href]"))L.push(root);
   L.forEach(function(a){
     if(a.hasAttribute("data-fm"))return;a.setAttribute("data-fm","");
+    quizCopy(a);
     var h=a.querySelector("b,strong,h3,h4"),lab=(h?h.textContent:a.textContent)||"";
     if(!TONLY.test(lab)&&!TONLY_ANY.test(a.textContent||"")&&!TONLY_HREF.test(a.getAttribute("href")||""))return;
     var t=a,li=a.closest("li");if(li&&li.querySelectorAll("a").length===1)t=li;
