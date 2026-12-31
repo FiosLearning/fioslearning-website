@@ -186,13 +186,17 @@ html.intro .hero .logo{visibility:hidden}
 @media(max-width:520px){.visit{font-size:.95rem}.visit b{font-size:1.15rem}}
 @media(max-width:380px){.visit .va{display:none}}
 .hero h1{font-size:clamp(30px,4.4vw,48px);font-weight:800;max-width:22ch}
+.stats{display:flex;flex-wrap:wrap;gap:10px 26px;margin:16px 0 0;color:var(--muted);font-size:1rem}
+.stats b{display:block;font-family:'Sora',sans-serif;font-size:1.5rem;color:var(--ink)}
+@media(max-width:560px){.stats{display:grid;grid-template-columns:repeat(5,auto);justify-content:space-between;gap:6px;font-size:.82rem;line-height:1.3}.stats b{font-size:1.1rem}}
 </style>
 <header class="wrap hero">
   <div class="kicker"><a class="logo" href="./" aria-label="FIOS Learning home"><svg viewBox="0 0 64 64" width="46" height="46" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#16324F"/><path d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/><path d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/><path d="M15 33.5h26" stroke="#4FC3C3" stroke-width="5.5" stroke-linecap="round"/><circle cx="48" cy="33.5" r="3.8" fill="#FFD166"/></svg><span class="wm"><b>fios</b> learning</span></a><span class="tagl">Grow what you know</span>
     <a class="visit" id="visit" href="#" target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></svg><span class="vn"><b id="vnum"></b> <span id="vlab">visits</span></span><span class="vw">See countries</span><span class="va" aria-hidden="true">→</span></a></div>
   <div class="hero-main">
   <h1>Free science resources for Irish schools</h1>
-  <p class="sub">Over 7,000 free resources. Choose your page or pick a subject.</p>
+  <p class="sub">Choose your page or pick a subject.</p>
+  <div class="stats" id="stats"><div><b>161</b>chapters</div><div><b>7,626</b>resources</div><div><b>2,702</b>key words</div><div><b>113</b>lesson cards</div><div><b>6</b>courses</div></div>
   <div class="who" id="who">
     <a class="pick" href="teach/" data-m="teacher"><span class="pe" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0B1A2B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M7 9h6M7 12h4"/></svg></span><strong>Teacher</strong></a>
     <a class="pick st" href="learn/" data-m="student"><span class="pe" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0B1A2B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg></span><strong>Student</strong></a>
@@ -510,9 +514,18 @@ function loadExtra(){
     D.r.push([s,2,hol+' science: '+m.title,(p[0]==='ty'?'TY':p[0]+' year')+' holiday quizzes, word search, crossword, bingo, board game and challenges: '+m.rounds.concat(m.quiz2.topics).join(', '),s==='t'?950:0,'','holidays/#'+id,'Holiday set'])}});
   return Promise.all([jt,ty,mi,bk,pk,ho].map(p=>p.catch(e=>console.error(e))));
 }
+/* JC Science by Theme is not in the search index, so its totals are added here.
+   files = PDFs and PowerPoints in jc-themes/files/ and jc-themes/slides/; tools/build_pages.py refreshes them. */
+const JT={files:693,lessons:113};
+/* TY Science is not in the search index either: files = PDFs and PowerPoints under ty/. Subjects (7) = Ag, Physics, Chemistry, Biology, JC Science, JC Science by Theme, TY Science. */
+const TY={files:4104};
+/* Holiday science: 48 sets, each with up to 3 quizzes and 13 printable sheets */
+const HS={files:48*16};
 Promise.all([fetch('search.json').then(r=>r.json()),fetch('search-j.json').then(r=>r.json()).catch(()=>({ch:[],r:[]}))]).then(([d,j])=>{
   d.ch.j=j.ch;d.r=d.r.concat(j.r);
   D=d;for(const s of ['a','p','c','b','j'])for(const [n,t] of d.ch[s])CH[s][n]=t;
+  const kw=d.r.filter(r=>r[1]===3).length,rs=d.r.filter(r=>r[1]===2).length+JT.files+TY.files+HS.files;
+  $('stats').innerHTML=`<div><b>${d.ch.a.length+d.ch.p.length+d.ch.c.length+d.ch.b.length+d.ch.j.length}</b>chapters</div><div><b>${rs.toLocaleString()}</b>resources</div><div><b>${kw.toLocaleString()}</b>key words</div><div><b>${JT.lessons}</b>lesson cards</div><div><b>6</b>courses</div>`;
   if(q.value)search(q.value);
   loadExtra().then(()=>{if(q.value)search(q.value)});
 }).catch(()=>{res.innerHTML='<div class="none">Search is unavailable right now.</div>';res.classList.add('on')});
