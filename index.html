@@ -176,17 +176,30 @@ html.intro .hero .logo{visibility:hidden}
 .wm{font-family:'Source Sans 3',sans-serif;font-size:1.45rem;font-weight:600;color:var(--ag);white-space:nowrap}
 .wm b{font-family:'Sora',sans-serif;font-weight:800;font-size:1.75rem;color:var(--ink);letter-spacing:-.02em;margin-right:2px}
 .tagl{color:var(--gold);font-weight:700;font-size:.95rem;padding-left:18px;border-left:1px solid var(--line)}
-@media(max-width:520px){.tagl{border:0;padding:0}}
+@media(max-width:660px){.tagl{border:0;padding:0;line-height:46px}.kicker{column-gap:8px}.kicker .logo{margin-right:calc(100% - 215px)}}
+/* visitor counter: sits at the end of the logo row, at the logo's height so nothing moves when the number arrives */
+.visit{display:inline-flex;align-items:center;gap:10px;min-height:46px;margin-left:auto;padding:4px 18px 4px 12px;border-radius:999px;background:rgba(10,22,30,.84);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,209,102,.5);color:var(--ink);font-size:1rem;font-weight:600;text-decoration:none;white-space:nowrap;animation:v-in .5s ease-out;transition:border-color .2s,background .2s}
+.visit[hidden]{display:none}
+.visit:hover,.visit:focus-visible{border-color:var(--gold);background:rgba(255,255,255,.12)}
+.visit svg{flex:none;color:var(--ph)}
+.visit b{font-family:'Sora',sans-serif;font-weight:800;font-size:1.35rem;color:var(--gold);font-variant-numeric:tabular-nums;margin-right:2px}
+.visit .vw{padding-left:12px;border-left:1px solid var(--line);color:var(--muted)}
+.visit .va{color:var(--gold);font-size:1.15rem}
+@keyframes v-in{from{opacity:0;transform:translateY(-6px)}}
+@media(max-width:700px){.visit{gap:8px;padding:4px 14px 4px 10px}.visit .vw{position:absolute;width:1px;height:1px;padding:0;border:0;overflow:hidden;clip-path:inset(50%)}}
+@media(max-width:520px){.visit{font-size:.95rem}.visit b{font-size:1.15rem}}
+@media(max-width:380px){.visit .va{display:none}}
 .hero h1{font-size:clamp(34px,5.6vw,58px);font-weight:800;max-width:16ch}
 .hero h1 span{display:block;color:var(--muted);font-weight:700;font-size:.5em;margin-top:10px}
 .stats{display:flex;flex-wrap:wrap;gap:10px 26px;margin:20px 0 0;color:var(--muted);font-size:1rem}
 .stats b{display:block;font-family:'Sora',sans-serif;font-size:1.5rem;color:var(--ink)}
 </style>
 <header class="wrap hero">
-  <div class="kicker"><a class="logo" href="./" aria-label="FIOS Learning home"><svg viewBox="0 0 64 64" width="46" height="46" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#16324F"/><path d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/><path d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/><path d="M15 33.5h26" stroke="#4FC3C3" stroke-width="5.5" stroke-linecap="round"/><circle cx="48" cy="33.5" r="3.8" fill="#FFD166"/></svg><span class="wm"><b>fios</b> learning</span></a><span class="tagl">Grow what you know</span></div>
+  <div class="kicker"><a class="logo" href="./" aria-label="FIOS Learning home"><svg viewBox="0 0 64 64" width="46" height="46" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#16324F"/><path d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/><path d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/><path d="M15 33.5h26" stroke="#4FC3C3" stroke-width="5.5" stroke-linecap="round"/><circle cx="48" cy="33.5" r="3.8" fill="#FFD166"/></svg><span class="wm"><b>fios</b> learning</span></a><span class="tagl">Grow what you know</span>
+    <a class="visit" id="visit" href="#" target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></svg><span class="vn"><b id="vnum"></b> <span id="vlab">visits</span></span><span class="vw">See countries</span><span class="va" aria-hidden="true">→</span></a></div>
   <div class="hero-main">
   <h1>Free science resources for Irish schools<span>Tell us who you are and we&#8217;ll show you what you need.</span></h1>
-  <div class="stats" id="stats"><div><b>161</b>chapters</div><div><b>5,076</b>resources</div><div><b>2,659</b>key words</div><div><b>113</b>lesson cards</div><div><b>6</b>courses</div></div>
+  <div class="stats" id="stats"><div><b>161</b>chapters</div><div><b>7,581</b>resources</div><div><b>2,659</b>key words</div><div><b>113</b>lesson cards</div><div><b>6</b>courses</div></div>
   <div class="who" id="who">
     <a class="pick" href="teach/" data-m="teacher"><span class="pe" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0B1A2B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M7 9h6M7 12h4"/></svg></span><span class="pt"><strong>I&#8217;m a teacher</strong><small>Lesson plans, slides, worksheets, tests and schemes of work. No games or points.</small></span><span class="pa" aria-hidden="true">→</span></a>
     <a class="pick st" href="learn/" data-m="student"><span class="pe" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0B1A2B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg></span><span class="pt"><strong>I&#8217;m a student</strong><small>Revise chapter by chapter with notes, quizzes, flashcards and games.</small></span><span class="pa" aria-hidden="true">→</span></a>
@@ -502,8 +515,8 @@ html.intro .hero .logo{visibility:hidden}
     </svg>
     <div class="txt">
       <h3>TY Science</h3>
-      <p>Full modules such as CSI, Medical Detectives and space, plus one-off lessons, short units and physics missions for when you need a single class.</p>
-      <ul class="tyo" aria-label="TY Science options"><li><a href="ty/#modules"><span aria-hidden="true">🚀</span> 21 modules</a></li><li><a href="ty/#missions"><span aria-hidden="true">🎯</span> 11 missions</a></li><li><a href="ty/#bank"><span aria-hidden="true">🧲</span> 45 one-off lessons</a></li><li><a href="ty/#bank-units"><span aria-hidden="true">🗂️</span> Short units</a></li><li><a href="find/?s=ty&amp;t=ppt"><span aria-hidden="true">📊</span> PowerPoints</a></li><li><a href="find/?s=ty&amp;t=ws"><span aria-hidden="true">✏️</span> Worksheets</a></li><li><a href="find/?s=ty&amp;t=act"><span aria-hidden="true">🧪</span> Activities</a></li><li><a href="find/?s=ty&amp;t=plan"><span aria-hidden="true">📝</span> Lesson plans</a></li><li><a href="ty/#missions-easy"><span aria-hidden="true">⚡</span> Quick classes</a></li><li><a href="ty/#missions-pack"><span aria-hidden="true">🏅</span> Certificates</a></li><li><a href="ty/#missions-home"><span aria-hidden="true">🏠</span> Missed a class?</a></li><li><a href="ty/#plan"><span aria-hidden="true">🗓️</span> Plan your year</a></li></ul>
+      <p>Full modules such as CSI, Medical Detectives and space, plus one-off lessons, short units and missions for when you need a single class.</p>
+      <ul class="tyo" aria-label="TY Science options"><li><a href="ty/#modules"><span aria-hidden="true">🚀</span> 35 modules</a></li><li><a href="ty/#missions"><span aria-hidden="true">🎯</span> 41 missions</a></li><li><a href="ty/#bank"><span aria-hidden="true">🧲</span> 80 one-off lessons</a></li><li><a href="ty/#bank-units"><span aria-hidden="true">🗂️</span> Short units</a></li><li><a href="find/?s=ty&amp;t=ppt"><span aria-hidden="true">📊</span> PowerPoints</a></li><li><a href="find/?s=ty&amp;t=ws"><span aria-hidden="true">✏️</span> Worksheets</a></li><li><a href="find/?s=ty&amp;t=act"><span aria-hidden="true">🧪</span> Activities</a></li><li><a href="find/?s=ty&amp;t=plan"><span aria-hidden="true">📝</span> Lesson plans</a></li><li><a href="ty/#missions-easy"><span aria-hidden="true">⚡</span> Quick classes</a></li><li><a href="ty/#missions-pack"><span aria-hidden="true">🏅</span> Certificates</a></li><li><a href="ty/#missions-home"><span aria-hidden="true">🏠</span> Missed a class?</a></li><li><a href="ty/#plan"><span aria-hidden="true">🗓️</span> Plan your year</a></li></ul>
       <a class="go" href="ty/">Open TY Science <span aria-hidden="true">→</span></a>
     </div>
   </div>
@@ -535,17 +548,6 @@ html.intro .hero .logo{visibility:hidden}
   <div class="word b" id="wb"><span class="lab">🧬 Biology key word of the day</span><h3>…</h3><p></p></div>
   <div class="word j" id="wj"><span class="lab">🔬 Junior Cycle Science key word of the day</span><h3>…</h3><p></p></div>
 </section>
-<style>
-.visit{display:none;grid-template-columns:auto minmax(0,1fr);gap:clamp(16px,3vw,36px);align-items:center;margin-bottom:30px;padding:22px 26px;border-radius:20px;background:var(--glass);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line)}
-.visit.on{display:grid}
-@media(max-width:620px){.visit{grid-template-columns:minmax(0,1fr)}}
-.vnum{font-family:'Sora',sans-serif;font-weight:800;font-size:clamp(40px,6vw,56px);line-height:1;color:var(--gold);font-variant-numeric:tabular-nums}
-.vlab{color:var(--muted);font-weight:600;margin-top:6px}
-.vwhere h3{font-size:1.15rem;margin:0 0 6px}
-.vwhere p{margin:0 0 12px;color:var(--muted)}
-.vbtn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px;border-radius:12px;background:var(--gold);color:#0B1A2B;font-weight:700;text-decoration:none}
-.vbtn:hover{filter:brightness(1.06)}
-</style>
 <style>
 .about{margin-bottom:30px;padding:clamp(22px,3vw,34px);border-radius:24px;background:var(--glass);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line)}
 .about-top{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(16px,2.6vw,30px);align-items:center;margin-bottom:clamp(18px,2.4vw,26px)}
@@ -590,16 +592,8 @@ html.intro .hero .logo{visibility:hidden}
     <div class="acard">
       <h3><span aria-hidden="true">🌱</span> The name and the logo</h3>
       <p>The logo is a small <b>f</b>. Its stem grows into a <b style="color:var(--ag)">leaf</b> for the living world, and a <b style="color:var(--ph)">ray of light</b> crosses it for the physical world, ending in a spark: the moment something clicks.</p>
-      <p><b>Free to use</b>, with no sign-up and no ads. Your progress is saved on your own device only.</p>
+      <p><b>Free to use</b>, with no sign-up and no ads. Your progress is saved on your own device only. Visits are counted without cookies, and no one is personally tracked.</p>
     </div>
-  </div>
-</div></section>
-<section class="wrap" aria-label="Visitors"><div class="visit" id="visit">
-  <div><div class="vnum" id="vnum">–</div><div class="vlab" id="vlab">visits to FIOS Learning</div></div>
-  <div class="vwhere">
-    <h3>Where our visitors come from</h3>
-    <p>See which countries FIOS Learning is being used in. No cookies, and no one is personally tracked.</p>
-    <a class="vbtn" id="vlink" href="#" target="_blank" rel="noopener">See visitor locations <span aria-hidden="true">→</span></a>
   </div>
 </div></section>
 <footer class="foot"><span class="fmk"><svg viewBox="0 0 64 64" width="22" height="22" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#16324F"/><path d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/><path d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/><path d="M15 33.5h26" stroke="#4FC3C3" stroke-width="5.5" stroke-linecap="round"/><circle cx="48" cy="33.5" r="3.8" fill="#FFD166"/></svg><strong>FIOS Learning</strong></span> · Grow what you know · Bookmark this page to get back to all your subjects.</footer>
@@ -702,12 +696,11 @@ const GC='fioslearning';
   if(!GC||/claude\.ai|claudeusercontent/.test(location.hostname))return;
   const base='https://'+GC+'.goatcounter.com';
   const sc=document.createElement('script');sc.async=true;sc.src='https://gc.zgo.at/count.js';sc.dataset.goatcounter=base+'/count';document.body.appendChild(sc);
-  $('vlink').href=base;
   fetch(base+'/counter/TOTAL.json').then(r=>r.ok?r.json():Promise.reject()).then(d=>{
-    const n=d.count_unique||d.count;if(!n)return;
-    $('vnum').textContent=String(n);
-    $('vlab').textContent=d.count_unique?'visitors to FIOS Learning':'visits to FIOS Learning';
-    $('visit').classList.add('on');
+    const n=String(d.count||'').replace(/\D/g,'');if(!+n)return;
+    $('vnum').textContent=(+n).toLocaleString('en-IE');
+    $('vlab').textContent=+n===1?'visit':'visits';
+    $('visit').href=base;$('visit').hidden=false;
   }).catch(()=>{});
 })();
 
@@ -726,7 +719,7 @@ function loadExtra(){
       D.r.push(['t',1,'Lesson '+l.n+': '+l.title,(l.aim||'')+' '+(l.activity||''),i+1,'','ty/'+m.folder+'/','Lesson'])}).catch(()=>{});})));
   const bk=J('ty/bank/index.json').then(B=>B.sets.forEach((s,i)=>{const n=12+i,u='ty/#m-bank-'+s.id;CH.t[n]=s.title;D.r.push(['t',0,s.title,s.blurb,n,'',u,s.kind==='module'?'Module':s.kind==='unit'?'Short unit':'One-off lessons']);
     for(const l of s.lessons)D.r.push(['t',1,l.title,l.big+' '+l.blurb+' '+l.topic,n,'',u+'-'+l.n,'Lesson'])}));
-  const mi=J('ty/missions/missions.json').then(M=>{const n=11;CH.t[n]='TY Missions';D.r.push(['t',0,'TY Physics Missions','One-off 50-minute missions with a PowerPoint, worksheet and teacher guide',n,'','ty/#missions','Missions']);
+  const mi=J('ty/missions/missions.json').then(M=>{const n=11;CH.t[n]='TY Missions';D.r.push(['t',0,'TY Science Missions','One-off 50-minute missions with a PowerPoint, worksheet and teacher guide',n,'','ty/#missions','Missions']);
     for(const x of M.missions)D.r.push(['t',1,'Mission '+x.n+': '+x.title,x.big+' '+x.blurb+' '+x.strand,n,'','ty/#m-missions-'+x.n,'Mission'])});
   const pk=J('ty/packs/index.json').then(P=>P.packs.forEach((p,i)=>{const n=901+i,u='ty/#packs-'+p.id;CH.t[n]=p.title;D.r.push(['t',0,p.title,p.blurb+' '+p.files.map(f=>f.title).join(' '),n,'',u,'Pack'])}));
   /* Holiday science: one row per set, listed under the subject it belongs to */
@@ -739,7 +732,7 @@ function loadExtra(){
    files = PDFs and PowerPoints in jc-themes/files/ and jc-themes/slides/; tools/build_pages.py refreshes them. */
 const JT={files:693,lessons:113};
 /* TY Science is not in the search index either: files = PDFs and PowerPoints under ty/. Subjects (7) = Ag, Physics, Chemistry, Biology, JC Science, JC Science by Theme, TY Science. */
-const TY={files:2367};
+const TY={files:4104};
 /* Holiday science: 48 sets, each with up to 3 quizzes and 13 printable sheets */
 const HS={files:48*16};
 Promise.all([fetch('search.json').then(r=>r.json()),fetch('search-j.json').then(r=>r.json()).catch(()=>({ch:[],r:[]}))]).then(([d,j])=>{
