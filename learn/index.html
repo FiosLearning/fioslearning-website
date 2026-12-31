@@ -10,6 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../brand/hub.css">
+<link rel="stylesheet" href="../lib/simple.css">
 </head>
 <body>
 <header class="top"><div class="in">
@@ -32,16 +33,16 @@
 <div id="next"></div>
 <div id="count"></div>
 <div id="rev"></div>
-<div id="chs"></div>
 
 <h2 class="sh" id="subh">Your subjects</h2>
-<div class="grid2 w4" id="subs"></div>
+<div class="pcs two" id="subs"></div>
+<div id="other"></div>
 
-<h2 class="sh">Quick practice <small id="qpl"></small></h2>
-<div class="grid2 w4" id="qp"></div>
-<a class="card tile" href="../holidays/" style="margin-top:10px"><b>Holiday science</b><span>Quizzes and puzzles for Halloween, Christmas, Easter and summer</span></a>
+<section id="qps"><h2 class="sh">Quick practice <small id="qpl"></small></h2>
+<div class="grid2 w4" id="qp"></div></section>
+<a class="card tile" href="../holidays/" style="margin-top:10px"><b>🎃 Holiday science</b></a>
 
-<div class="note"><b>Teachers: lesson plans, slides and marking schemes are on the teacher page.</b><button type="button" id="sw">Switch to the teacher page</button></div>
+<div class="note"><button type="button" id="sw">Switch to the teacher page</button></div>
 </main>
 <footer class="foot"><div class="w">FIOS Learning: free science resources for Irish schools, with no sign-up and no ads. Your choices on this page are saved on this device only.</div></footer>
 <script>
@@ -59,7 +60,7 @@ var EXAM=[2027,5,9],EXAMTXT="Starts Wed 9 June 2027",PAPERS={
   "6":[["Biology","Tue 15 June","2:00 to 4:30"],["Ag Science","Mon 21 June","2:00 to 4:30"],["Chemistry","Tue 22 June","2:00 to 4:30"],["Physics","Wed 23 June","9:30 to 12:00"]]};
 var SUB={
   jc:{n:"Junior Cycle Science",c:"var(--jc)",u:"../junior/",d:"By chapter or by theme",q:[["Take a quiz","Self-marking, any chapter","../jc/#quiz"],["Flashcards","Learn the key words","../jc/#cards"],["Games","Bingo, crosswords, card sorts","../jc/#games"],["Worksheets","Bronze, Silver and Gold","../jc/#res-ws"]]},
-  ty:{n:"TY Science",c:"var(--ty)",u:"../ty/",d:"Modules, missions and one-off lessons",q:[["All modules","Pick a module","../ty/#modules"],["Missions","Single-class science challenges","../ty/#missions"],["One-off lessons","Contests and mysteries","../ty/#bank"],["Missed a mission?","Do it at home","../ty/#missions-home"],["Resource Finder","Search every printable","../find/?s=ty"]]},
+  ty:{n:"TY Science",c:"var(--ty)",u:"../ty/",d:"Modules and missions",q:[["All modules","Pick a module","../ty/#modules"],["Missions","Single-class science challenges","../ty/#missions"],["One-off lessons","Contests and mysteries","../ty/#bank"],["Missed a mission?","Do it at home","../ty/#missions-home"],["Resource Finder","Search every printable","../find/?s=ty"]]},
   ph:{n:"Leaving Cert Physics",c:"var(--ph)",u:"../physics/",d:"31 chapters",q:[["Take a quiz","Self-marking, any chapter","../physics/#quiz"],["Revise","Revision planner and tools","../physics/#study"],["Games","Quick-fire physics games","../physics/#games"],["Daily challenge","A new question every day","../physics/#daily"]]},
   ch:{n:"Leaving Cert Chemistry",c:"var(--ch)",u:"../chemistry/",d:"26 chapters",q:[["Take a quiz","Self-marking, any chapter","../chemistry/#quiz"],["Revise","Revision planner and tools","../chemistry/#study"],["Games","Quick-fire chemistry games","../chemistry/#games"],["Daily challenge","A new question every day","../chemistry/#daily"]]},
   ag:{n:"Leaving Cert Ag Science",c:"var(--ag)",u:"../ag/",d:"32 chapters",q:[["Take a quiz","Self-marking, any chapter","../ag/#quiz"],["Revise","Revision planner and tools","../ag/#study"],["Games","Quick-fire Ag games","../ag/#games"],["Daily challenge","A new question every day","../ag/#daily"]]},
@@ -74,33 +75,23 @@ function render(){
   var L=g("fios-last",null),nx;
   if(L&&L.u&&L.t){nx='<a class="next" href="'+esc(L.u)+'"><small>Study this next</small><b>'+esc(L.c)+' · '+esc(L.t)+'</b><span class="w">You were here last. Read over the notes, then try the quiz to check what stuck.</span><span class="go">Carry on</span></a>'}
   else if(y){var m=SUB[mine[0]];nx='<a class="next" href="'+m.u+'"><small>Study this next</small><b>'+esc(m.n)+'</b><span class="w">Open a chapter you are doing in class. Next time, it will be waiting for you here.</span><span class="go">Choose a chapter</span></a>'}
-  else nx='<div class="card" style="padding:16px;margin-top:16px">Pick your year above and we will put your subjects first.</div>';
+  else nx='<div class="card" style="padding:16px;margin-top:16px">Pick your year above to see your subjects first.</div>';
   $("next").innerHTML=nx;
   /* exam years: countdown and revision first */
   if(exam){var t=new Date(),d=Math.round((new Date(EXAM[0],EXAM[1],EXAM[2])-new Date(t.getFullYear(),t.getMonth(),t.getDate()))/864e5),w=y==="6"?"the Leaving Cert":"the Junior Cycle exams";
-    $("count").innerHTML='<div class="card count"><b>'+(d>0?d.toLocaleString():"🍀")+'</b><span><strong>'+(d>0?"days to "+w:"Exams are here. Good luck!")+'</strong><small>'+EXAMTXT+'</small></span></div>'+'<dl class="card papers">'+PAPERS[y].map(function(p){return '<div><dt>'+p[0]+'</dt><dd>'+p[1]+', '+p[2]+'</dd></div>'}).join("")+'</dl>';
-    var R=y==="6"?[["Weakest topics first","Physics: from your quiz scores","../physics/#weak"],["Weakest topics first","Chemistry: from your quiz scores","../chemistry/#weak"],["Weakest topics first","Ag Science: from your quiz scores","../ag/#weak"],["Weakest topics first","Biology: from your quiz scores","../biology/#weak"],["AAC investigation","Chemistry: 40% of your grade","../chemistry/#aac"],["Exam questions by chapter","Physics","../physics/#res-tests"],["Exam questions by chapter","Chemistry","../chemistry/#res-tests"],["Exam questions by chapter","Ag Science","../ag/#res-tests"],["Exam questions by chapter","Biology","../biology/#res-tests"]]
-      :[["Whole course revision","Revision notes and key words for every chapter","../jc/#course"],["Quizzes","Self-marking, every chapter","../jc/#quiz"],["Flashcards","Every key word","../jc/#cards"]];
-    $("rev").innerHTML='<h2 class="sh">Revision for your exam year</h2><div class="list">'+R.map(function(r){return '<a class="card row" href="'+r[2]+'"><span class="t"><b>'+r[0]+'</b><span>'+r[1]+'</span></span><span aria-hidden="true">›</span></a>'}).join("")+'</div>'}
+    $("count").innerHTML='<div class="card count"><b>'+(d>0?d.toLocaleString():"🍀")+'</b><span><strong>'+(d>0?"days to "+w:"Exams are here. Good luck!")+'</strong><small>'+EXAMTXT+'</small></span></div>'+'<details class="card fold"><summary>Exam dates</summary><dl class="papers">'+PAPERS[y].map(function(p){return '<div><dt>'+p[0]+'</dt><dd>'+p[1]+', '+p[2]+'</dd></div>'}).join("")+'</dl></details>';
+    var X=function(n,u){return '<div class="card rv"><b>'+n+'</b><a href="../'+u+'/#weak">Weak spots</a><a href="../'+u+'/#res-tests">Exam questions</a></div>'};
+    $("rev").innerHTML='<h2 class="sh">Revise for your exams</h2>'+(y==="6"?'<div class="list">'+X("Ag Science","ag")+X("Biology","biology")+X("Chemistry","chemistry")+X("Physics","physics")+'<a class="card row" href="../aac/"><span class="t"><b>AAC investigations</b><span>40% of your grade in Biology, Chemistry and Physics</span></span><span aria-hidden="true">›</span></a></div>'
+      :'<div class="list"><a class="card row" href="../jc/#course"><span class="t"><b>Whole course revision</b><span>Notes and key words for every chapter</span></span><span aria-hidden="true">›</span></a></div>')}
   else{$("count").innerHTML="";$("rev").innerHTML=""}
-  /* other years: their chapters first */
-  $("chs").innerHTML="";
-  if(y&&!exam)chapters(y);
   $("subh").textContent=y?"Your subjects":"Subjects";
-  var order=mine.concat(["jc","ty","ph","ch","ag","bi"].filter(function(k){return mine.indexOf(k)<0}));
-  $("subs").innerHTML=order.map(function(k,i){var m=SUB[k];return '<a class="sub" style="--c:'+m.c+(y&&i>=mine.length?';opacity:.8':'')+'" href="'+m.u+'"><b>'+m.n+'</b><span>'+m.d+'</span></a>'}).join("");
+  var P={jc:"jc",ty:"ty",ph:"ph",ch:"ch",ag:"ag",bi:"bi"},tile=function(k){var m=SUB[k];return '<a class="pc" style="--p:'+m.c+'" href="'+m.u+'"><img src="../brand/pic-'+P[k]+'.svg" alt=""><span><b>'+m.n.replace("Leaving Cert ","").replace("Cycle Science","Cycle")+'</b><small>'+m.d+'</small></span></a>'};
+  $("subs").innerHTML=mine.map(tile).join("");
+  var rest=["jc","ty","ph","ch","ag","bi"].filter(function(k){return mine.indexOf(k)<0});
+  $("other").innerHTML=rest.length?'<details class="card fold"><summary>Other subjects</summary><div class="pcs two">'+rest.map(tile).join("")+'</div></details>':"";
+  $("qps").hidden=!y;
   var q=SUB[mine[0]];$("qpl").textContent=q.n;
   $("qp").innerHTML=q.q.map(function(x){return '<a class="card tile" href="'+x[2]+'"><b>'+x[0]+'</b><span>'+x[1]+'</span></a>'}).join("");
-}
-function chapters(y){
-  var box=$("chs"),src=y==="ty"?["../ty/modules.json","ty"]:y==="5"?["../physics/manifest.json","ph"]:["../jc/data.json","jc"];
-  fetch(src[0]).then(function(r){return r.json()}).then(function(D){
-    var L,all,hd;
-    if(src[1]==="ty"){L=D.modules.map(function(m){return [m.title,"","../ty/#m-"+m.id]});hd="TY Science modules";all=["../ty/#modules","See all modules"]}
-    else if(src[1]==="ph"){L=D.chapters.map(function(c){var p=("0"+c.n).slice(-2);return ["Ch "+c.n+": "+c.title,"","../physics/#ch"+p]});hd="Physics chapters";all=["../physics/","See all 31 Physics chapters, or pick another subject below"]}
-    else{L=D.chapters.map(function(c){var p=("0"+c.n).slice(-2);return ["Ch "+c.n+": "+c.t,c.s,"../jc/#ch"+p]});hd="Junior Cycle Science chapters";all=["../junior/","See all chapters, or work by theme"]}
-    box.innerHTML='<h2 class="sh">Your chapters <small>'+hd+'</small></h2><div class="list">'+L.slice(0,5).map(function(x){return '<a class="card row" href="'+x[2]+'"><span class="t"><b>'+esc(x[0])+'</b>'+(x[1]?'<span>'+esc(x[1])+'</span>':'')+'</span><span aria-hidden="true">›</span></a>'}).join("")+'</div><p style="margin:10px 0 0"><a href="'+all[0]+'" style="font-weight:700">'+all[1]+' →</a></p>';
-  }).catch(function(){box.innerHTML=""});
 }
 [].forEach.call(document.querySelectorAll("input[name=yr]"),function(r){r.onchange=function(){s("fios-year",r.value);render()}});
 $("sw").onclick=function(){s("fios-mode","teacher");location.href="../teach/"};

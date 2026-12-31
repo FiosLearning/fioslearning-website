@@ -8,7 +8,7 @@ function track(){
   if(L.length)h='<div class="grid">'+L.map(function(c){var co=F.course(c.k);if(!co)return "";var n=F.count(c),t=c.total||0;
     return '<a class="card tk-card" style="--c:var('+co[3]+')" href="tracker/#'+esc(c.id)+'"><b>'+esc(c.name)+'</b><span>'+co[1]+'</span>'+F.bar(n,t)+
       '<span>'+(t?n+" of "+t+" taught":"Not started")+(c.next?" · Next: "+esc(c.next):t&&n>=t?" · All done":"")+'</span></a>'}).join("")+'</div>';
-  else h='<div class="empty">Add a class, such as “5th Year Physics”, then tick each chapter as you finish it. You will see how far along each class is here.</div>';
+  else h='<div class="empty">Add a class, then tick off each chapter as you teach it.</div>';
   /* courses that already have something pinned but no class yet */
   var seen={},pins=[];try{pins=JSON.parse(localStorage.getItem("fios-pins"))||[]}catch(e){}
   var sug=pins.map(function(p){return F.byName(p.c)}).filter(function(c){if(!c||seen[c[0]]||L.some(function(x){return x.k===c[0]}))return false;return seen[c[0]]=1});
@@ -23,7 +23,7 @@ document.getElementById("pins").addEventListener("click",function(){setTimeout(t
 [].forEach.call(document.querySelectorAll("[data-tool]"),function(b){b.onclick=function(){if(window.FIOS&&FIOS.classroom)FIOS.classroom(b.dataset.tool)}});
 
 /* what's new: "New" marks anything added since this device last opened the page. No marks on a first visit. */
-var SHOW=5,SK="fios-news-seen";
+var SHOW=3,SK="fios-news-seen";
 fetch("new.json").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
   var L=d.items.slice().sort(function(a,b){return a.d<b.d?1:a.d>b.d?-1:0}),ids=L.map(function(x){return x.t}),prev=null;
   try{prev=JSON.parse(sessionStorage.getItem(SK)||localStorage.getItem(SK));

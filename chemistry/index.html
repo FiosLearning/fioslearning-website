@@ -107,6 +107,7 @@ button{font-family:inherit}
 .nts{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin-top:14px}.nts h3{color:var(--c);margin:18px 0 4px}.nts h3:first-child{margin-top:0}.nts li{margin:5px 0}.nts ul{padding-left:22px;margin:4px 0}html[data-th=dark] .nts h3{color:var(--accent)}@media (prefers-color-scheme:dark){html:not([data-th=light]) .nts h3{color:var(--accent)}}
 .kwt{display:grid;gap:8px}.kwt div{border-top:1px solid var(--line);padding-top:8px}.kwt small{color:var(--muted);display:block}
 </style>
+<link rel="stylesheet" href="../lib/simple.css">
 </head>
 <body>
 <script>(function(){function go(){var m=/^#pdf-(\d{3})$/.exec(location.hash);if(m)location.replace('f/'+m[1]+'.pdf')}go();window.addEventListener('hashchange',go)})();</script>
@@ -498,6 +499,7 @@ html[data-th=dark] .card .n,html[data-th=dark] .stg b{color:color-mix(in srgb,va
 @media print{.nav,.noprint,.foot,#viewer,.crumb{display:none!important}body{background:#fff!important}.sheet{border:0;margin:0;padding:0;max-width:none;box-shadow:none}@page{size:A4;margin:10mm}.sheet{font-size:8.3pt;line-height:1.22}.sheet header{font-size:10pt;padding-bottom:3px;margin-bottom:4px}.sheet h3{margin:6px 0 3px;font-size:9.5pt}.sheet .sg{column-gap:10px}.sheet .sg div{margin-bottom:2px}.sheet .sf td,.sheet .sf th{font-size:7.8pt;padding:2px 5px;line-height:1.2}.sheet footer{margin-top:5px;font-size:7pt}.sheet.dense{font-size:7.3pt;line-height:1.18}.sheet.dense .sf td,.sheet.dense .sf th{font-size:7pt;padding:1px 4px}.sheet.dense h3{margin:4px 0 2px}}
 </style>
 <div id="viewer" role="dialog" aria-label="Document viewer"><div id="vbar"><span id="vt"></span><small id="vn"></small><button id="vc" type="button">Back to site</button></div><div id="vpages"></div></div>
+<script src="../lib/simple-home.js"></script>
 <script src="../vendor/pdfjs-3.11.174/pdf.min.js"></script>
 <script>
 var COLS=[[1,4,'#A83A17'],[5,7,'#1D4E89'],[8,10,'#5B3E96'],[11,16,'#8A5A00'],[17,19,'#0B6E6E'],[20,22,'#1B6B3A'],[23,26,'#9B1C31']];
@@ -3836,7 +3838,8 @@ route=function(){
   _routeR();
 };
 var _homeR=home;
-home=function(){_homeR();rStrip(true);app.insertAdjacentHTML('afterbegin',rPanel());rWire()};
+/* the simple home page: lib/simple-home.js rearranges what the functions above draw */
+home=function(){_homeR();rStrip(false);app.insertAdjacentHTML('afterbegin',rPanel());simpleHome('ch')};
 var _navR=nav;
 nav=function(on){_navR(on);['res','exp'].forEach(function(k){var e=document.getElementById('n-'+k);if(e)e.classList.toggle('on',k===on)})};
 </script>
