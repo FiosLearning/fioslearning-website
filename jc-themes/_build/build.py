@@ -521,7 +521,7 @@ def build_index(units, master):
     b = '<section class="hero"><div class="wrap"><div><span class="eyebrow">Junior Cycle Science · for teachers</span><h1>Teach by <em>theme</em>, not by chapter.</h1>'
     b += "<p>A complete three-year Junior Cycle Science programme built as twelve themed units. Every one of the %d lessons has a ready-to-teach lesson card with success criteria, a timed lesson flow, a hands-on active task, preparation and equipment lists, safety notes and support and stretch ideas, plus editable teaching slides.</p>" % nl
     b += '<div class="facts"><div><b>12</b><span>themed units</span></div><div><b>%d</b><span>lesson cards</span></div><div><b>3</b><span>years, 1st to 3rd</span></div><div><b>46</b><span>learning outcomes mapped</span></div></div>' % nl
-    b += '<div class="btns"><a class="btn p" href="#units">Choose a unit →</a><a class="btn g" href="%s" target="_blank" rel="noopener">Getting started guide (PDF)</a><a class="btn g" href="students/">Student revision pages</a></div></div>%s</div></section>' % (rel(GETTING_STARTED, 0), hero)
+    b += '<div class="btns"><a class="btn p" href="#units">Choose a unit →</a><a class="btn g" href="planner/">Plan your year</a><a class="btn g" href="%s" target="_blank" rel="noopener">Getting started guide (PDF)</a><a class="btn g" href="students/">Student revision pages</a></div></div>%s</div></section>' % (rel(GETTING_STARTED, 0), hero)
 
     b += '<section class="sec wrap" id="units"><h2>The twelve units</h2><p class="lead">Four units a year. Nature of Science runs through every unit, and the contextual strands are woven together around the big ideas of Energy and Sustainability. Open a unit for its week-by-week plan, lesson cards, practicals and slides.</p>'
     blurbs = {"1st Year": ("Foundations", "Core scientific language, practical routines, measurement, observation and simple models. High scaffolding; students learn to work safely and scientifically."),
@@ -560,7 +560,7 @@ def build_index(units, master):
 
     b += '<section class="sec wrap" id="planning"><h2>Planning across the programme</h2><p class="lead">Whole-programme pages for departments and planning meetings.</p><div class="g4">'
     for ic, t, p, href in [("🔎", "Find a lesson", "Search all lessons by topic, key word, outcome, strand or activity, with every printable file one click away.", "finder/"),
-                           ("🗓️", "Year planner", "Make a dated, printable week-by-week plan for your own timetable, holidays and number of periods.", "planner/"),
+                           ("🗓️", "Plan your year", "Give your year group, weeks, classes a week and class length, and get a dated week-by-week plan with every lesson linked.", "planner/"),
                            ("🚦", "Getting started guide", "One printable page for departments moving from chapters to themes: what changes, what stays the same, and six steps to switch.", rel(GETTING_STARTED, 0)),
                            ("🎒", "Student revision pages", "A page per unit for students: an “I can” checklist, key words, revision notes and a quiz, with no teacher material.", "students/"),
                            ("🎓", "Classroom-Based Assessments", "Guidance, three-week timelines and planning templates for the EEI and the SSI.", "cba/"),
@@ -1078,95 +1078,64 @@ def build_finder(units):
     return data
 
 
-# ---------------------------------------------------------------- pacing planner
+# ---------------------------------------------------------------- year planner
+MONTH_END = {"Sept": 9, "Oct": 10, "Nov": 11, "Dec": 12, "Jan": 13, "Feb": 14, "Mar": 15, "Apr": 16, "May": 17, "Jun": 18}
+KEEP = {(1, 2)}  # laboratory safety is never left out of a plan
+
+
 def planner_data(units):
+    """planner/planner-data.json: each unit's lessons in teaching order, with what the planner needs from the lesson cards."""
+    index = {(x["u"], x["n"]): x for x in lesson_index(units)}
     out = []
     for u in units:
         ic, col, _ = UNITS_META[u["n"]]
-        items, flex = [], []
-        last = None
+        order, two, p2, flex = [], set(), set(), ""
         for r in u["planner"][1:]:
-            wk, p1, p2 = r[0], r[1], r[2]
-            for cell in (p1, p2):
-                m = re.match(r"L(\d+)(?::\s*(.*)| continued.*)", cell)
-                if wk.startswith("Flex"):
-                    flex.append({"t": re.sub(r"^Period \d: ", "", cell), "l": 0, "k": "flex"})
-                    continue
-                if m:
-                    ln = int(m.group(1))
-                    last = ln
-                    title = m.group(2) or (lesson(u, ln)["title"] + " (continued)")
-                    items.append({"t": title, "l": ln, "k": "cont" if "continued" in cell else "lesson"})
+            if r[0].startswith("Flex"):
+                flex = clean(r[3]).lstrip("\u2605 ")
+                continue
+            for cell in r[1:3]:
+                m = re.match(r"L(\d+)(.*)", cell)
+                if m and "continued" in m.group(2):
+                    two.add(int(m.group(1)))
+                elif m:
+                    order.append(int(m.group(1)))
                 elif cell.startswith("Consolidate"):
-                    items.append({"t": "L%d consolidate and extend (Period 2 plan)" % last if last else "Consolidate and extend", "l": last or 0, "k": "p2"})
+                    p2.add(order[-1])
                 else:
-                    items.append({"t": cell, "l": last or 0, "k": "other"})
-        out.append({"u": u["n"], "t": u["title"], "y": int(u["year"][0]), "c": col, "i": ic, "tm": u["timing"], "items": items, "flex": flex})
+                    sys.exit("Unit %d: the planner doesn't know the period %r" % (u["n"], cell))
+        L = []
+        for n in order:
+            l, x = lesson(u, n), index[(u["n"], n)]
+            c = l["card"]
+            t, steps = 0, []
+            for m in re.finditer(r"^(Starter|\d+)[:.]\s*\(~?(\d+) min\)", c["Lesson flow"], re.M):
+                t += int(m.group(2))
+                steps.append([t, "the starter" if m.group(1) == "Starter" else "step " + m.group(1)])
+            d = {"n": n, "t": l["title"], "ty": x["ty"], "a": re.sub(r"\s*\((?:[^()]|\([^()]*\))*\)\s*$", "", active_name(c)), "o": x["o"], "s": steps,
+                 "e": re.sub(r"[.\s]*\n\s*", ". ", clean(c.get("Equipment / materials", "")))}
+            if n in two: d["two"] = 1
+            if n in p2: d["p2"] = 1
+            if (u["n"], n) in KEEP: d["keep"] = 1
+            if x["care"]: d["care"] = 1
+            if os.path.exists(os.path.join(OUT, "files", "unit-%02d" % u["n"], "L%02d-risk-assessment.pdf" % n)): d["risk"] = 1
+            if x["ty"] == "Fieldwork" and re.search(r"indoor|winter|alternative", " ".join(c.values()), re.I): d["alt"] = 1  # the card says what to do in bad weather
+            L.append(d)
+        if sorted(order) != sorted(l["n"] for l in u["lessons"]):
+            sys.exit("Unit %d: the week-by-week table and the lesson cards don't match" % u["n"])
+        out.append({"u": u["n"], "t": u["title"], "y": int(u["year"][0]), "c": col, "i": ic, "tm": u["timing"],
+                    "ends": MONTH_END[re.split("\u2013", u["timing"])[-1]], "flex": flex, "L": L})
     return out
 
 
-PLANNER_JS = r"""
-(function(){
-var U=window.PLAN,K="jcthemes-planner-v1",$=function(i){return document.getElementById(i)};
-var st=JSON.parse(localStorage.getItem(K)||"null")||{};
-function fmt(d){return d.toLocaleDateString("en-IE",{day:"numeric",month:"short"})}
-function iso(d){return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2)}
-function monday(s){var d=new Date(s+"T12:00:00");var k=(d.getDay()+6)%7;d.setDate(d.getDate()-k);return d}
-function defaults(){var now=new Date(),y=now.getMonth()>=6?now.getFullYear():now.getFullYear()-1;return{year:"1",start:y+"-09-01",end:(y+1)+"-05-28",ppw:"2",flex:false,assess:true,off:[iso(monday(y+"-12-25")),iso(monday((y+1)+"-01-01"))],units:null}}
-st=Object.assign(defaults(),st);
-$("py").value=st.year;$("ps").value=st.start;$("pe").value=st.end;$("pp").value=st.ppw;$("pf").checked=st.flex;$("pa").checked=st.assess;
-function unitBoxes(){var h="";U.filter(function(u){return u.y==st.year}).forEach(function(u){var on=!st.units||st.units.indexOf(u.u)>=0;h+='<label class="pu"><input type="checkbox" value="'+u.u+'"'+(on?" checked":"")+'> <span style="background:'+u.c+'"></span>'+u.i+" Unit "+u.u+": "+u.t+"</label>"});$("pun").innerHTML=h;
- [].forEach.call($("pun").querySelectorAll("input"),function(x){x.addEventListener("change",function(){st.units=[].map.call($("pun").querySelectorAll("input:checked"),function(y){return+y.value});save()})})}
-function save(){localStorage.setItem(K,JSON.stringify(st));draw()}
-function weeks(){var a=[],d=monday(st.start),end=new Date(st.end+"T12:00:00");for(var i=0;i<60&&d<=end;i++){a.push(new Date(d));d.setDate(d.getDate()+7)}return a}
-function draw(){
- var W=weeks(),ppw=+st.ppw,seq=[];
- U.filter(function(u){return u.y==st.year&&(!st.units||st.units.indexOf(u.u)>=0)}).forEach(function(u){
-  u.items.forEach(function(it){seq.push({u:u,it:it})});
-  if(st.flex)u.flex.forEach(function(it){seq.push({u:u,it:it})});
-  if(st.assess)seq.push({u:u,it:{t:"End-of-unit assessment and review",l:0,k:"assess"}});
- });
- var wl="";W.forEach(function(w,i){var k=iso(w),off=st.off.indexOf(k)>=0;wl+='<label class="pw'+(off?" off":"")+'"><input type="checkbox" value="'+k+'"'+(off?"":" checked")+'> '+fmt(w)+"</label>"});$("pwk").innerHTML=wl;
- [].forEach.call($("pwk").querySelectorAll("input"),function(x){x.addEventListener("change",function(){var k=x.value,i=st.off.indexOf(k);if(x.checked){if(i>=0)st.off.splice(i,1)}else if(i<0)st.off.push(k);save()})});
- var avail=W.filter(function(w){return st.off.indexOf(iso(w))<0}),cap=avail.length*ppw,p=0,h="",cur=null,tw=0;
- W.forEach(function(w){var k=iso(w);
-  if(st.off.indexOf(k)>=0){h+='<tr class="hol"><td>'+fmt(w)+'</td><td colspan="2">No classes (holiday, exams or other)</td></tr>';return}
-  tw++;var cells=[];for(var j=0;j<ppw;j++){var s=seq[p++];if(!s){cells.push('<span class="spare">Spare period: revision, catch-up or retrieval</span>');continue}
-   var href="../unit-"+("0"+s.u.u).slice(-2)+"/"+(s.it.l?"#lesson-"+s.it.l:""),lab=(s.it.l&&s.it.k!="p2"&&s.it.k!="other"?"L"+s.it.l+": ":"")+s.it.t;
-   cells.push('<a class="k-'+s.it.k+'" href="'+href+'"><i style="background:'+s.u.c+'"></i>'+lab+"</a>")}
-  var us=[];for(var q=p-ppw;q<p;q++){if(seq[q]&&us.indexOf(seq[q].u)<0)us.push(seq[q].u)}
-  h+="<tr><td>"+fmt(w)+'<span class="wn">Week '+tw+"</span></td><td>"+us.map(function(u){return u.i+" Unit "+u.u}).join(", ")+"</td><td>"+cells.join("")+"</td></tr>"});
- $("ptb").innerHTML=h;
- var need=seq.length,msg=need<=cap?"<b>The plan fits.</b> "+need+" periods planned in "+cap+" available ("+(cap-need)+" spare for revision and catch-up).":"<b>Not enough time.</b> The plan needs "+need+" periods but you have "+cap+". "+(need-cap)+" periods will not fit: untick a unit, untick flex weeks, or add more periods a week.";
- $("psum").innerHTML=msg;$("psum").className="note "+(need<=cap?"ok":"warn");
- var left=seq.slice(cap);$("pleft").innerHTML=left.length?"<h3>Does not fit</h3><ul>"+left.map(function(s){return"<li>Unit "+s.u.u+": "+s.it.t+"</li>"}).join("")+"</ul>":"";
- $("ptitle").textContent=["","1st","2nd","3rd"][st.year]+" Year Science plan, "+fmt(new Date(st.start+"T12:00:00"))+" to "+fmt(new Date(st.end+"T12:00:00"))+", "+ppw+" periods a week";
-}
-$("py").addEventListener("change",function(){st.year=this.value;st.units=null;unitBoxes();save()});
-$("ps").addEventListener("change",function(){st.start=this.value;save()});$("pe").addEventListener("change",function(){st.end=this.value;save()});
-$("pp").addEventListener("change",function(){st.ppw=this.value;save()});$("pf").addEventListener("change",function(){st.flex=this.checked;save()});$("pa").addEventListener("change",function(){st.assess=this.checked;save()});
-$("pprint").addEventListener("click",function(){window.print()});
-$("preset").addEventListener("click",function(){localStorage.removeItem(K);st=defaults();$("py").value=st.year;$("ps").value=st.start;$("pe").value=st.end;$("pp").value=st.ppw;$("pf").checked=st.flex;$("pa").checked=st.assess;unitBoxes();save()});
-unitBoxes();draw();})();
-"""
-
-
 def build_planner(units):
-    data = planner_data(units)
-    b = '<div class="wrap"><p class="crumb noprint"><a href="../">JC Science by Theme</a> › Year planner</p><h1 class="noprint" style="font-size:clamp(26px,4vw,38px);margin-bottom:8px">Year planner</h1>'
-    b += '<p class="lead noprint">Turn the programme into a dated week-by-week plan for your class. Set your start and end dates, how many science periods you have each week, and untick any week with no classes (mid-term, Easter, exams, school trips). The two Christmas weeks start unticked. The plan updates as you go and is saved in this browser.</p>'
-    b += ('<div class="planner noprint"><div class="pc"><label><span>Year group</span><select id="py"><option value="1">1st Year</option><option value="2">2nd Year</option><option value="3">3rd Year</option></select></label>'
-          '<label><span>First week of classes</span><input id="ps" type="date"></label><label><span>Last week of classes</span><input id="pe" type="date"></label>'
-          '<label><span>Science periods a week</span><select id="pp"><option value="2">2 (as the scheme assumes)</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select></label>'
-          '<label class="ck"><input id="pf" type="checkbox"> Include each unit\'s flex week</label><label class="ck"><input id="pa" type="checkbox"> Add an end-of-unit assessment period</label></div>'
-          '<div class="pc"><h3>Units to include</h3><div id="pun"></div><h3 style="margin-top:14px">Weeks with classes</h3><p class="small">Untick any week with no science classes.</p><div id="pwk" class="pwk"></div>'
-          '<p style="margin-top:12px"><button class="tbtn" id="pprint" type="button">🖨️ Print the plan</button> <button class="tbtn" id="preset" type="button">Start again</button></p></div></div>')
-    b += '<div id="psum" class="note"></div><div id="pleft" class="noprint"></div>'
-    b += '<h2 class="s" id="ptitle"></h2><div class="tw"><table class="t ptab"><thead><tr><th>Week of</th><th>Unit</th><th>Periods</th></tr></thead><tbody id="ptb"></tbody></table></div>'
-    b += '<p class="small" style="margin-top:10px">Each unit runs in the order of the scheme. Where a week has one lesson, its second period is the lesson card\'s ready-made Period 2 plan (consolidate and extend). Lesson links open the lesson card.</p></div>'
-    b += "<script>window.PLAN=%s;</script><script>%s</script>" % (json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"), PLANNER_JS)
-    page("planner/index.html", "Year planner · JC Science by Theme · FIOS Learning", "Make a dated, printable week-by-week Junior Cycle Science plan for your own timetable and school calendar.", b, on="planner", depth=2)
-
+    # planner.js and page.js in planner/ are written by hand; this writes the data and the page around them
+    os.makedirs(os.path.join(OUT, "planner"), exist_ok=True)
+    with open(os.path.join(OUT, "planner", "planner-data.json"), "w", encoding="utf-8") as f:
+        json.dump(planner_data(units), f, ensure_ascii=False, separators=(",", ":"))
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "planner_body.html"), encoding="utf-8") as f:
+        body = f.read()
+    page("planner/index.html", "Plan your Junior Science year \u00b7 JC Science by Theme \u00b7 FIOS Learning", "Free Junior Cycle Science year planner: enter your year group, weeks, classes a week and class length, and get a dated week-by-week plan with every lesson linked.", body, on="planner", depth=2)
 
 
 # ---------------------------------------------------------------- student pages (no teacher material)
@@ -1276,7 +1245,7 @@ def build_getting_started(nl):
     for i, (t, x) in enumerate([
         ("Agree where to start", "A simple approach is to start with 1st Year in September and move each later year group over as it begins a new year. A class already part-way through can join at the next unit."),
         ("Check what is already covered", "For classes that have done some chapters, use the outcome map to find overlaps, then use those lessons as retrieval rather than reteaching."),
-        ("Make your year plan", "Open the Year planner, choose the year group, enter your dates and periods a week, and untick the weeks with no classes. Print it for the department plan."),
+        ("Make your year plan", "Open the Year planner and enter the year group, your weeks, classes a week and class length. Take out any week with no classes, then print it for the department plan."),
         ("Get the lab ready", "Give the practicals page and each unit's preparation list to your technician. Audit equipment first and print the risk assessments for the Care practicals."),
         ("Teach the first unit", "Open a lesson card, then print the lesson plan and student sheets or use the slides. Set out the support and stretch sheets so each student can work at the right level."),
         ("Review and share", "At the end of each unit, use the review prompts and the revision quiz, share the student page for revision, and plan the CBAs using the CBA page."),
