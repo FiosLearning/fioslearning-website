@@ -1,0 +1,1589 @@
+{
+ "id": "survival-island",
+ "title": "Survival Island",
+ "kind": "module",
+ "icon": "🏝️",
+ "blurb": "A school boat trip ends on the rocks of Inis Fadó. Over eight lessons, rival crews build shelters, make fresh water, find north, signal, patch each other up and launch a raft, while a lost diary leads them to a hidden box.",
+ "big_idea": "Survival is applied science: stay warm, find safe water, be seen and work together.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Teacher guide",
+   "note": "How to run the module, week by week, with sources",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Shopping list and a list for each lesson",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print and how many",
+   "teacher": true
+  },
+  {
+   "file": "safety-notes.pdf",
+   "title": "Safety and wellbeing notes",
+   "note": "All eight lessons in one place",
+   "teacher": true
+  },
+  {
+   "file": "survivors-log.pdf",
+   "title": "Survivor's log",
+   "note": "One per student, kept for all eight lessons",
+   "teacher": false
+  },
+  {
+   "file": "island-map.pdf",
+   "title": "Island map",
+   "note": "One per student. Used in every lesson",
+   "teacher": false
+  },
+  {
+   "file": "island-map-poster.pdf",
+   "title": "Island map poster (A3)",
+   "note": "For the classroom wall",
+   "teacher": false
+  },
+  {
+   "file": "role-cards.pdf",
+   "title": "Crew role cards",
+   "note": "One set per crew",
+   "teacher": false
+  },
+  {
+   "file": "leaderboard.pdf",
+   "title": "Leaderboard (A3)",
+   "note": "Class poster for points and ranks",
+   "teacher": false
+  },
+  {
+   "file": "castaway-stories.pdf",
+   "title": "Real castaways",
+   "note": "Four true survival stories with questions",
+   "teacher": false
+  },
+  {
+   "file": "support-pack.pdf",
+   "title": "Support pack",
+   "note": "One extra-help page per lesson",
+   "teacher": false
+  },
+  {
+   "file": "keywords.pdf",
+   "title": "Key words list",
+   "note": "Every key word in the module",
+   "teacher": false
+  },
+  {
+   "file": "career-cards.pdf",
+   "title": "Career cards",
+   "note": "Eight jobs that use these skills",
+   "teacher": false
+  },
+  {
+   "file": "quiz.pdf",
+   "title": "End-of-module quiz",
+   "note": "16 questions",
+   "teacher": false
+  },
+  {
+   "file": "quiz-answers.pdf",
+   "title": "Quiz and castaway answers",
+   "note": "Answers and marking",
+   "teacher": true
+  },
+  {
+   "file": "rubric.pdf",
+   "title": "Teamwork and skills rubric",
+   "note": "For Rescue Day, or the whole module",
+   "teacher": false
+  },
+  {
+   "file": "portfolio-reflection.pdf",
+   "title": "Portfolio reflection",
+   "note": "For the TY portfolio",
+   "teacher": false
+  },
+  {
+   "file": "certificate.pdf",
+   "title": "Certificate",
+   "note": "One per student",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "title": "First Night",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "It's getting dark, it's lashing rain and you have a bin bag. How do you make it to morning?",
+   "blurb": "A school boat trip ends on the rocks of Inis Fadó. Crews pick a safe camp, then build a model shelter that has to keep a paper survivor dry in a classroom storm.",
+   "learn": [
+    "Explain how wind, wet and cold ground take heat from the body.",
+    "Choose a safe place to camp and give reasons.",
+    "Build and test a shelter against wind, rain and wet ground."
+   ],
+   "hook": [
+    "One wet hand",
+    "Wipe the back of one hand with a damp paper towel. Leave the other hand dry.",
+    "Everyone waves both hands in the air for ten seconds.",
+    "Ask: \"Which one is colder? Now imagine that is your whole body, all night.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "One wet hand. Students feel how wind and water cool the skin."
+    ],
+    [
+     "5–12",
+     "The wreck",
+     "Read out the story on the slide. Form six crews of four, choose a crew name and hand out the island maps. Start the two-bottle test."
+    ],
+    [
+     "12–20",
+     "Pick your spot",
+     "Crews sort the six site cards and choose one camp. Quick vote and reasons."
+    ],
+    [
+     "20–38",
+     "Build",
+     "Crews design and build a shelter for Sandy, their paper survivor, using the fixed kit."
+    ],
+    [
+     "38–50",
+     "The storm",
+     "Test each shelter with wind, rain and wet ground. Check Sandy and score. Read the bottles again."
+    ],
+    [
+     "50–56",
+     "Nora's log",
+     "Read Day 1 of the log, find the clue and cross one place off the map."
+    ],
+    [
+     "56–60",
+     "Exit ticket",
+     "Exit ticket and survival points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Plastic trays, about 30 × 40 cm",
+     "6",
+     "The shelter is built and tested in the tray"
+    ],
+    [
+     "Bin bags, cut into 30 × 30 cm squares",
+     "6 squares",
+     "One bag is enough"
+    ],
+    [
+     "Straws or thin twigs",
+     "48",
+     "8 per crew"
+    ],
+    [
+     "String",
+     "3 m",
+     "50 cm per crew"
+    ],
+    [
+     "Sticky tape",
+     "6 × 30 cm strips",
+     "Pre-cut, so everyone gets the same"
+    ],
+    [
+     "Dry leaves, straw or shredded paper",
+     "6 handfuls",
+     "For the bed"
+    ],
+    [
+     "Small stones or modelling clay",
+     "6 handfuls",
+     "To hold down the edges"
+    ],
+    [
+     "Paper towels",
+     "2 rolls",
+     "2 sheets for each Sandy, plus drying up"
+    ],
+    [
+     "Spray bottle of water",
+     "1 or 2",
+     "The rain"
+    ],
+    [
+     "Stiff card, A3",
+     "1",
+     "To fan the wind"
+    ],
+    [
+     "Small plastic bottles, thermometers and old socks",
+     "2 of each",
+     "For the two-bottle test"
+    ],
+    [
+     "Warm water, about 45 °C",
+     "500 ml",
+     "Warm tap water. Teacher pours"
+    ],
+    [
+     "Scissors and rulers",
+     "6 of each",
+     ""
+    ]
+   ],
+   "before": [
+    "Cut the bin bag squares and tape strips. Put one kit in each tray.",
+    "Make a Sandy: roll one sheet of paper towel into a body about 10 cm long, and twist a second strip around it for arms. Show it as the model.",
+    "Wet one sock and leave the other dry. Have the bottles and warm water ready for the two-bottle test.",
+    "Print and cut the site cards."
+   ],
+   "safety": [
+    "Mop up water at once. Do the storm test in one place, with paper towels on the floor.",
+    "Keep electrical equipment away from the spray. If you use a fan in place of card, keep it well away from water.",
+    "Use warm water, not hot. The teacher fills the bottles.",
+    "Never put a bin bag over anyone's head. Collect every piece at the end.",
+    "If a student has been in a boat accident or lost someone at sea, talk to them before the module starts. You can change the story to a broken-down bus."
+   ],
+   "explain": "Your body makes heat all the time. Outdoors you lose it in three main ways. Wind blows away the thin layer of warm air beside your skin. Water conducts heat far better than air does, and it cools you again as it evaporates. Cold ground takes heat by conduction wherever you touch it. A good shelter stops all three. It's small, so there is less air to keep warm. It has a sloping roof with its back to the wind, and a thick dry bed.",
+   "expect": "Site cards: E, behind the wall of the hut, is the best choice. A floods at high tide, B is the windiest place on the island, C has falling rocks, D can flood and cold air collects there, and F has dead branches that can fall. Shelters: low, sloping roofs with weighted edges do best. Tall tents blow over. The most common failure is water running in underneath, so crews with a thick bed or a raised rim score well. Two-bottle test: both start at about 45 °C. The bottle in the wet sock is usually several degrees colder after 40 minutes. The exact gap depends on the room and on any draught.",
+   "tips": [
+    "Give the same storm to every crew: ten strong fans of the card from 50 cm away, 20 sprays from 30 cm, then 50 ml of water poured into the uphill end of the tray.",
+    "Pull Sandy out with dry hands and count the wet patches together. Arguing over the score is half the fun.",
+    "If time is short, test three shelters at once at the front of the room.",
+    "Keep one good shelter on show for the rest of the module."
+   ],
+   "extension": "Your crew has no bin bag. Design a shelter that uses only things growing on, or washed up on, an Irish island. What is each material for? (Look for: bracken, heather or dry seaweed for the bed, driftwood for the frame, a low stone wall for the wind.)",
+   "home": "Build a mini shelter for a paper survivor and test it with a cup of water and a magazine.",
+   "keywords": [
+    [
+     "Conduction",
+     "Heat moving through things that touch."
+    ],
+    [
+     "Evaporation",
+     "A liquid turning into a gas. It takes heat away as it goes."
+    ],
+    [
+     "Insulation",
+     "A material that slows down heat."
+    ],
+    [
+     "Hypothermia",
+     "When the body gets dangerously cold, below 35 °C."
+    ],
+    [
+     "Windward",
+     "The side that the wind is coming from."
+    ]
+   ],
+   "folder": "L01",
+   "extras": [
+    {
+     "file": "site-cards.pdf",
+     "title": "Camp site cards",
+     "note": "One set per crew. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "noras-log.pdf",
+     "title": "Nora's log: Day 1",
+     "note": "One per crew. Holds today's clue",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Thirsty",
+   "topic": "Chemistry",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "You're surrounded by water and you could die of thirst. How do you turn sea into a drink?",
+   "blurb": "Crews build a still that pulls fresh water out of salty, dyed 'sea', then use a tiny light to prove that the salt is gone. They also match six island water sources to the right treatment.",
+   "learn": [
+    "Build a still and explain how it separates water from salt.",
+    "Use a simple circuit to test whether water is salty.",
+    "Match a water problem to the treatment that fixes it."
+   ],
+   "hook": [
+    "The magic light",
+    "Set up the LED tester and a cup of tap water. Dip the two foil strips in. The light stays off, or glows very faintly.",
+    "Stir in a spoon of salt. The light comes on.",
+    "Ask: \"What does the light tell us? How could it save your life on an island?\""
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "The LED lights up in salty water. Agree what the test shows."
+    ],
+    [
+     "6–12",
+     "Briefing",
+     "Show the still. Go through safety. The teacher pours the hot water."
+    ],
+    [
+     "12–20",
+     "Build the still",
+     "Crews set up the bowl, glass, cling film and ice, and start the timer."
+    ],
+    [
+     "20–36",
+     "Island water sort",
+     "While the still works, crews match six water sources to a treatment, and do the rain sum."
+    ],
+    [
+     "36–46",
+     "Test it",
+     "Crews collect the drops and test three samples with the LED."
+    ],
+    [
+     "46–55",
+     "Nora's log",
+     "Read Day 2. Share results. Explain the science. Cross off a place."
+    ],
+    [
+     "55–60",
+     "Clean up and exit ticket",
+     "Pour water away, wipe benches, exit ticket and points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Large mixing bowls",
+     "6",
+     "Heatproof plastic or glass, about 20 cm wide"
+    ],
+    [
+     "Small, heavy glasses or egg cups",
+     "6",
+     "Shorter than the bowl"
+    ],
+    [
+     "Cling film",
+     "1 roll",
+     ""
+    ],
+    [
+     "Ice cubes in small sealed bags",
+     "6 bags",
+     "4 or 5 cubes each"
+    ],
+    [
+     "Table salt",
+     "About 100 g",
+     "8 g (a heaped teaspoon) per crew, plus some for the hook"
+    ],
+    [
+     "Food colouring",
+     "1 bottle",
+     "3 drops per crew"
+    ],
+    [
+     "Hot water, about 60 °C",
+     "1.5 litres",
+     "250 ml per crew. Teacher pours"
+    ],
+    [
+     "LED testers",
+     "6, or 1 to share",
+     "2 AA batteries in a holder, a red LED, a 100 ohm resistor, 2 foil strips and crocodile leads"
+    ],
+    [
+     "Small plastic lids or spotting tiles",
+     "18",
+     "To hold the samples"
+    ],
+    [
+     "Droppers or teaspoons",
+     "6",
+     ""
+    ],
+    [
+     "Tap water",
+     "1 jug",
+     ""
+    ],
+    [
+     "Eye protection and tea towels",
+     "24 and 6",
+     ""
+    ]
+   ],
+   "before": [
+    "Build and check the LED testers. The long leg of the LED goes to the + side. The resistor goes in the same line. The foil strips are the two open ends.",
+    "Start one still yourself about 40 minutes before class. You will then have a sure sample if a crew gets only a drop or two.",
+    "Freeze the ice. Boil a kettle and mix with cold water to reach about 60 °C.",
+    "Print and cut the water cards."
+   ],
+   "safety": [
+    "No tasting. Lab glassware is never safe to drink from, even if the water is clean.",
+    "The teacher pours the hot water. Use 60 °C, never boiling. Carry nothing hot across the room.",
+    "Wear eye protection when working with hot and salty water.",
+    "Batteries only. Never use mains electricity near water. Dip the strips for a few seconds only, and don't let them touch each other.",
+    "Mop up spills and melted ice at once."
+   ],
+   "explain": "Sea water makes you thirstier, because your body has to use up fresh water to get rid of the salt. In a still, warm water evaporates and leaves the salt and dye behind. The vapour meets the cold cling film, condenses into drops and falls into the glass. That's called distillation. The LED test works because salt splits into charged particles, called ions, when it dissolves. Ions carry the current. Pure water has almost none, so the light stays off.",
+   "expect": "After 15 to 20 minutes most crews have between a few drops and a teaspoon of clear water. LED test: the salty water lights the LED clearly. The distilled water leaves it dark. Tap water leaves it dark or very faint, because it has only a few ions. If a crew's distilled water lights the LED, some salty water has splashed into the glass. Water sort: see the answer key. Rain sum: 3 square metres × 5 mm = 15 litres. The crew needs 8 litres a day, so 15 litres is nearly two days' supply.",
+   "tips": [
+    "Pull the cling film loose enough to sag, then sit the bag of ice right above the glass. Seal the edge all the way round.",
+    "Don't let anyone lift the film to look. Every peek lets vapour out.",
+    "Tilt the lid so that a small sample makes a deep enough pool for both strips.",
+    "This is a different job from filtering. If your class has made a sand filter before, ask what it would do to salt. (Nothing.)"
+   ],
+   "extension": "Our still uses hot water from a kettle. On an island you would use the Sun. Design a solar still from a bin bag, a pot and a hole in the ground. Why would it be slow on a cloudy day?",
+   "home": "Watch distillation happen in a pot at home, or in a bowl on a sunny windowsill, and solve the water sort.",
+   "keywords": [
+    [
+     "Distillation",
+     "Separating a liquid by evaporating it and then cooling it."
+    ],
+    [
+     "Condensation",
+     "A gas turning back into a liquid."
+    ],
+    [
+     "Dissolve",
+     "To mix completely into a liquid, like salt in water."
+    ],
+    [
+     "Ion",
+     "A particle with an electric charge."
+    ],
+    [
+     "Desalination",
+     "Taking the salt out of sea water."
+    ]
+   ],
+   "folder": "L02",
+   "extras": [
+    {
+     "file": "water-cards.pdf",
+     "title": "Island water cards",
+     "note": "One set per crew. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "noras-log.pdf",
+     "title": "Nora's log: Day 2",
+     "note": "One per crew. Holds today's clue",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Which Way Is North?",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "No phone, no map app, no signs. How do you find north, and then find your way?",
+   "blurb": "Crews turn a sewing needle into a working compass, read a day of shadows, and follow Nora's bearings across the island to spell out what she buried.",
+   "learn": [
+    "Make a compass and explain why it points north.",
+    "Use shadows to find direction.",
+    "Follow bearings and distances on a map."
+   ],
+   "hook": [
+    "Point north",
+    "Everyone closes their eyes and points to where they think north is. Then they open them.",
+    "Enjoy the chaos. Don't say who is right.",
+    "Show the needle and the bowl of water. Say: \"In ten minutes this will tell you.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Eyes closed, point north. Nobody agrees."
+    ],
+    [
+     "5–20",
+     "Make a compass",
+     "Crews magnetise a needle, float it and mark north on the desk. Check it against a real compass."
+    ],
+    [
+     "20–28",
+     "Shadow stick",
+     "Crews use the shadow marks on the worksheet to find north without a magnet."
+    ],
+    [
+     "28–34",
+     "How bearings work",
+     "Learn the three-step method with the paper dial."
+    ],
+    [
+     "34–50",
+     "Nora's trail",
+     "Crews follow five bearings across the map and collect five letters."
+    ],
+    [
+     "50–56",
+     "Nora's log",
+     "Read Day 3 and cross off a place."
+    ],
+    [
+     "56–60",
+     "Exit ticket",
+     "Exit ticket, points and counting the needles back in."
+    ]
+   ],
+   "equipment": [
+    [
+     "Steel sewing needles, large",
+     "6, plus 2 spare",
+     "Push the tip into a bit of cork or clay when not in use"
+    ],
+    [
+     "Bar magnets",
+     "6",
+     "Stronger is better"
+    ],
+    [
+     "Plastic bowls of water",
+     "6",
+     "Not steel"
+    ],
+    [
+     "Thin paper, leaves or slices of cork",
+     "6 small pieces",
+     "To float the needle"
+    ],
+    [
+     "Real compass",
+     "1 or 2",
+     "To check the result"
+    ],
+    [
+     "String or thread",
+     "6 × 20 cm",
+     "For the bearing dials"
+    ],
+    [
+     "Drawing pins or tape, and card",
+     "1 set per crew",
+     "To fix the string to the dial"
+    ],
+    [
+     "Rulers and pencils",
+     "12",
+     ""
+    ],
+    [
+     "Steel scissors",
+     "1",
+     "For the 'spoil the compass' test"
+    ]
+   ],
+   "before": [
+    "Try the needle yourself. Check which way north is in your room with a real compass, and put a small hidden mark there.",
+    "Find where the desks have steel frames. A steel frame can pull the needle off line.",
+    "Print the bearing map at 100% and the bearing dial on card. Cut out the dials.",
+    "Count the needles."
+   ],
+   "safety": [
+    "Needles are sharp. Give out one per crew and count them all back in.",
+    "Keep magnets away from phones, bank cards, and pacemakers or other medical devices. Ask students quietly before the lesson if anyone has a medical implant.",
+    "Never look straight at the Sun, even to find a direction.",
+    "Mop up spilled water."
+   ],
+   "explain": "Earth acts like a giant magnet. When you stroke a steel needle one way with a magnet, tiny magnetic regions inside the steel line up, and the needle becomes a magnet too. Floating lets it turn freely, so it swings round to line up with Earth's magnetic field. The Sun can help as well. In Ireland it is due south at about the middle of the day, so the shortest shadow points north. A bearing is an angle measured clockwise from north, always written with three figures: east is 090, south is 180 and west is 270.",
+   "expect": "A well-stroked needle settles within a few seconds, close to the real compass. The needle shows a line, so crews need the Sun or the real compass to tell which end is north. The end where the strokes finish becomes north if the south end of the magnet was used. Shadow marks: the shortest shadow is at 12:30, and it points almost exactly north. The shadow moves from west to east during the day. Nora's trail spells FLINT, the stone that sparks a fire. In Ireland, magnetic north is now only a few degrees from true north, and the gap changes slowly every year.",
+   "tips": [
+    "Stroke in one direction only, and lift the magnet away in a wide loop to come back.",
+    "If the paper sticks to the side of the bowl, add a drop of washing-up liquid.",
+    "The most common mistake with bearings is measuring from the wrong place. Say it every time: \"Centre on where I am, north to north, read clockwise.\"",
+    "If it's sunny, put a real shadow stick outside at the start and mark it again at the end."
+   ],
+   "extension": "Work out the bearing home from the last letter to Wreck Cove. Then write a three-leg trail for another crew. (Answer: about 154 degrees and 300 m.)",
+   "home": "Find north at home using the Sun or the stars, and practise bearings on the small map.",
+   "keywords": [
+    [
+     "Compass",
+     "A magnet that is free to turn, so it lines up north to south."
+    ],
+    [
+     "Magnetic field",
+     "The area around a magnet where its force acts."
+    ],
+    [
+     "Bearing",
+     "A direction as an angle, measured clockwise from north."
+    ],
+    [
+     "Magnetise",
+     "To turn something into a magnet."
+    ],
+    [
+     "Solar noon",
+     "When the Sun is due south and highest in the sky."
+    ]
+   ],
+   "folder": "L03",
+   "extras": [
+    {
+     "file": "bearing-map.pdf",
+     "title": "Bearing map",
+     "note": "One per pair. Print at 100%",
+     "teacher": false
+    },
+    {
+     "file": "bearing-dial.pdf",
+     "title": "Bearing dials",
+     "note": "Six on a page. Print on card and cut out",
+     "teacher": false
+    },
+    {
+     "file": "noras-log.pdf",
+     "title": "Nora's log: Day 3",
+     "note": "One per crew. Holds today's clue",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Get Seen",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "A helicopter is 1,500 metres away and you're the size of an ant. How do you get seen?",
+   "blurb": "Crews measure how small a shape can be before the eye loses it, then use that number to work out how big a rescue sign must be. After that, it's a race to send secret words by torch.",
+   "learn": [
+    "Measure how size and distance affect what we can see.",
+    "Use a ratio to scale up a signal.",
+    "Send and read a message in Morse code."
+   ],
+   "hook": [
+    "The vanishing Sandy",
+    "Stand a 1 cm tall paper figure at the front of the room. Students at the back describe what it's wearing.",
+    "They can't. Say: \"That's you, from a helicopter 1,500 metres away.\"",
+    "Ask: \"What could you do in the next ten minutes that would change that?\" (A 1 cm figure from 8 to 9 m away looks as big as a 1.7 m person from about 1,500 m.)"
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "The tiny figure at the front. How do you get seen?"
+    ],
+    [
+     "6–24",
+     "How big is big enough?",
+     "Crews find the furthest distance at which they can read each symbol, and work out their ratio."
+    ],
+    [
+     "24–32",
+     "Scale it up",
+     "Use the ratio to size a rescue sign. Choose a shape and colours."
+    ],
+    [
+     "32–38",
+     "Learn the code",
+     "Distress signals and Morse. Practise SOS by tapping."
+    ],
+    [
+     "38–51",
+     "Torch relay",
+     "Half of each crew sends a secret word to the other half."
+    ],
+    [
+     "51–57",
+     "Nora's log",
+     "Read Day 4 and cross off a place."
+    ],
+    [
+     "57–60",
+     "Exit ticket",
+     "Exit ticket and points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Signal cards",
+     "6 sets",
+     "Printed at 100%"
+    ],
+    [
+     "Tape measures or metre sticks",
+     "6",
+     ""
+    ],
+    [
+     "Masking tape",
+     "1 roll",
+     "To mark distances on the floor"
+    ],
+    [
+     "Calculators",
+     "12",
+     ""
+    ],
+    [
+     "Torches",
+     "6",
+     "Or tap on the desk if you have none"
+    ],
+    [
+     "Morse charts",
+     "12",
+     "One per pair"
+    ],
+    [
+     "Paper figure, 1 cm tall",
+     "1",
+     "For the hook"
+    ]
+   ],
+   "before": [
+    "Clear an 8 m line in the room, corridor or hall. Mark every metre with tape.",
+    "Print the signal cards at 100%. Check with a ruler that the largest E is 12 mm tall.",
+    "Cut up the message cards and keep them hidden.",
+    "Cut out a 1 cm paper figure."
+   ],
+   "safety": [
+    "Never shine a torch into anyone's eyes. Aim at a wall, or at the receiver's chest.",
+    "No strobe or fast flashing. Slow Morse only. Check if anyone is sensitive to flashing light, and use tapping if so.",
+    "Eyesight is personal. Only volunteers read the cards, with their glasses on. Others hold, measure or record. Use one crew result, never individual scores.",
+    "Keep the corridor clear so nobody trips.",
+    "Real distress signals are for real emergencies only."
+   ],
+   "explain": "How big something looks depends on its size and its distance. If you double the distance, it looks half as tall. The ratio of distance to height at which you can just read a shape stays about the same for near and far things. So a small test in a classroom can tell you how big a sign needs to be on a hillside. Contrast matters too: a white sign on dark grass stands out, but a green one disappears. Straight lines and patterns of three also help, because nature rarely makes them.",
+   "expect": "With normal vision in good light, an E can just be read when the distance is around 500 to 700 times its height. That means about 1.5 to 2 m for the 3 mm card and 6 to 8 m for the 12 mm card. Dim light gives a lower ratio. At a ratio of 600, a sign 1,500 m away must be 1,500 ÷ 600 = 2.5 m tall. That matches the international rule, which says ground signals must be at least 2.5 m long. In real life, bigger is better: haze, movement and tiredness all make it harder to see. Morse: most crews send one or two words correctly in the time.",
+   "tips": [
+    "The holder turns the E to a new direction each time. The reader points up, down, left or right. Three correct in a row counts.",
+    "Start far away and walk forward. If they start close, they remember the answer.",
+    "In the relay, leave a clear gap between letters. Speed comes later.",
+    "The receiver says \"got it\" after each letter."
+   ],
+   "extension": "A sailor on a boat 5 km away needs to read your sign. How tall must it be? What could you use instead of building it? (At a ratio of 600, about 8.3 m. A mirror, smoke or a fire is easier.)",
+   "home": "Find your own ratio with a drawn letter E, and write a message in Morse.",
+   "keywords": [
+    [
+     "Ratio",
+     "How many times bigger one number is than another."
+    ],
+    [
+     "Contrast",
+     "How much something stands out from its background."
+    ],
+    [
+     "Scale up",
+     "To make bigger while keeping the same proportions."
+    ],
+    [
+     "Morse code",
+     "A code of dots and dashes for letters."
+    ],
+    [
+     "Distress signal",
+     "A signal that means someone is in danger."
+    ]
+   ],
+   "folder": "L04",
+   "extras": [
+    {
+     "file": "signal-cards.pdf",
+     "title": "Signal cards",
+     "note": "One set per crew. Print at 100% and cut up",
+     "teacher": false
+    },
+    {
+     "file": "morse-chart.pdf",
+     "title": "Morse chart",
+     "note": "One per pair",
+     "teacher": false
+    },
+    {
+     "file": "message-cards.pdf",
+     "title": "Secret message cards",
+     "note": "Cut up. Hidden from students online",
+     "teacher": true
+    },
+    {
+     "file": "noras-log.pdf",
+     "title": "Nora's log: Day 4",
+     "note": "One per crew. Holds today's clue",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Crew Down!",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": false,
+   "big": "Somebody is hurt and the nearest ambulance is across the sea. What do you do first?",
+   "blurb": "Crews stop a 'bleeding' bottle, race to cool a 'burn' and learn the recovery position. Then they make an emergency call that could really bring help.",
+   "learn": [
+    "Put the first steps of an emergency in the right order.",
+    "Test how pressure slows bleeding and how water cools a burn.",
+    "Make a clear emergency call."
+   ],
+   "hook": [
+    "First thing first",
+    "Read this out: \"Sandy is climbing below the cliff. A rock falls. Sandy is on the ground and not moving. What is the very first thing you do?\"",
+    "Give ten seconds. Students write one thing and hold it up.",
+    "Then say: \"Another rock is about to fall.\" Ask who would now be hurt as well. The first step is always to check for danger."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "What do you do first? Most people run in."
+    ],
+    [
+     "5–12",
+     "Briefing",
+     "Danger, Response, Airway, Breathing, Call. Set up the stations and safety rules."
+    ],
+    [
+     "12–39",
+     "Three stations",
+     "Nine minutes each: Leaky Bottle, Cool It, Roll and Sling. Two sets of stations, one crew at each."
+    ],
+    [
+     "39–50",
+     "Make the call",
+     "Crews get a casualty card and make an emergency call. The teacher is the operator."
+    ],
+    [
+     "50–56",
+     "Nora's log",
+     "Read Day 5. Cross off a place."
+    ],
+    [
+     "56–60",
+     "Exit ticket",
+     "Exit ticket, points and a quick check-in."
+    ]
+   ],
+   "equipment": [
+    [
+     "500 ml plastic bottles with a 3 mm hole near the bottom",
+     "2",
+     "Tape over the hole until needed"
+    ],
+    [
+     "Trays, jugs and measuring jugs or cylinders",
+     "2 of each",
+     "To catch and measure the water"
+    ],
+    [
+     "Clean cloths or pads of gauze",
+     "4",
+     ""
+    ],
+    [
+     "Small zip bags with 100 ml of warm water, about 45 °C",
+     "4 per round, 12 in all",
+     "The 'burnt hands'"
+    ],
+    [
+     "Basins of cool tap water",
+     "2",
+     "Change the water each round"
+    ],
+    [
+     "Thermometers",
+     "4",
+     ""
+    ],
+    [
+     "Stopwatches",
+     "4",
+     ""
+    ],
+    [
+     "Triangular bandages, or 1 m squares of cloth folded in half",
+     "4",
+     ""
+    ],
+    [
+     "A floor mat or blanket",
+     "2",
+     "For the recovery position"
+    ],
+    [
+     "Station cards, recovery cards and casualty cards",
+     "2 sets",
+     ""
+    ],
+    [
+     "Paper towels and a mop",
+     "Plenty",
+     ""
+    ]
+   ],
+   "before": [
+    "Make the hole in each bottle with a hot nail or drill, about 3 cm from the bottom. Teacher only. Tape it closed. You can add a few drops of red food colouring.",
+    "Fill the zip bags with warm water just before class and keep them in a cool box or a bowl of warm water.",
+    "Set out two identical sets of the three stations.",
+    "Shuffle the recovery cards. Find out if a student or staff member is a trained first aider and would like to help."
+   ],
+   "safety": [
+    "This lesson teaches ideas, not a qualification. For real training, contact the Irish Red Cross, the Order of Malta Ireland or St John Ambulance Ireland.",
+    "Nobody has to be touched or be a patient. Use a volunteer who is happy to do it, or a rolled-up coat. Ask before every touch.",
+    "Never tie anything around a neck, except a sling tied by the rules on the card. Never tie anything tightly.",
+    "Do not practise chest compressions on people.",
+    "Some students have been through accidents, or live with a medical condition. Give a quiet warning at the start and let anyone step out or take the timekeeper job.",
+    "Use warm water, not hot. Mop up at once. The teacher makes the bottle holes."
+   ],
+   "explain": "First aid works because of simple science. Blood flows out because it is under pressure. Pressing hard on the wound pushes back, slows the flow and gives the blood time to clot. A burn goes on damaging the skin while the skin is still hot. Water carries heat away much faster than air, so cool running water for 20 minutes limits the harm. Someone who is unresponsive but breathing can choke on their own tongue or vomit. Rolling them on their side, with the head tilted back, keeps the airway open.",
+   "expect": "Leaky Bottle: with a 3 mm hole, about 100 to 150 ml comes out in 20 seconds with no pressure. A cloth on its own slows it a little. Firm pressure cuts it to a few drops. Cool It: in air, the bag usually drops by only a degree or two in 4 minutes. In cool water it falls quickly, and most of the drop is in the first minute or two. Recovery cards: the order is in the answer key. Many students want to roll the person first. Go back to 'check for danger' every time.",
+   "tips": [
+    "Ring a bell at 9 minutes. Crews reset their station before they move.",
+    "At Leaky Bottle, refill to the same line each time or the test isn't fair.",
+    "Play the operator with a calm, slow voice. Ask \"Where are you?\" first, even if they start with something else.",
+    "If a crew panics on the call, stop, smile and let them start again. That's what practice is for."
+   ],
+   "extension": "Why do rescuers use wide pads and not thin string to stop bleeding? Use the words force, area and pressure. (Wide pads press on the whole wound without cutting into the skin. A thin string puts high pressure on a narrow line, which can harm healthy tissue.)",
+   "home": "Do the cooling test with two cups, and write out the emergency call for your own home.",
+   "keywords": [
+    [
+     "Casualty",
+     "The person who is hurt or ill."
+    ],
+    [
+     "Airway",
+     "The path that air takes from the mouth to the lungs."
+    ],
+    [
+     "Pressure",
+     "How hard a force pushes on each bit of area."
+    ],
+    [
+     "Unresponsive",
+     "Doesn't answer or move when you speak or tap their shoulder."
+    ],
+    [
+     "Recovery position",
+     "Lying on the side with the head tilted back, to keep the airway open."
+    ]
+   ],
+   "folder": "L05",
+   "extras": [
+    {
+     "file": "station-cards.pdf",
+     "title": "First aid station cards",
+     "note": "Two sets, one card on each table",
+     "teacher": false
+    },
+    {
+     "file": "recovery-cards.pdf",
+     "title": "Recovery position cards",
+     "note": "Two sets. Cut up and shuffle",
+     "teacher": false
+    },
+    {
+     "file": "casualty-cards.pdf",
+     "title": "Casualty cards",
+     "note": "One card per crew. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "noras-log.pdf",
+     "title": "Nora's log: Day 5",
+     "note": "One per crew. Holds today's clue",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Island Menu",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "A crate of food has washed in, but you can only carry 5 kg. What do you take?",
+   "blurb": "Crews set fire to snacks to find out how much energy is hiding inside, then use real food values to pack the best 5 kg they can. Watch out for the plants that look like dinner and aren't.",
+   "learn": [
+    "Measure the energy in food by burning it.",
+    "Explain why different foods store different amounts of energy.",
+    "Use data to plan food for a crew."
+   ],
+   "hook": [
+    "How long will it burn?",
+    "Hold up one crisp. Ask: \"If I light this, how many seconds will it burn?\" Take bets.",
+    "Light it on a mounted needle over a heatproof mat, with the lights low.",
+    "Ask: \"Where is all that energy when you eat it?\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The burning crisp. Take bets on the time."
+    ],
+    [
+     "5–10",
+     "Briefing",
+     "Go through the set-up and safety. Goggles on."
+    ],
+    [
+     "10–30",
+     "Burn it",
+     "Crews burn three foods and measure how much each one heats 10 ml of water."
+    ],
+    [
+     "30–44",
+     "Pack the crate",
+     "Crews choose 5 kg of food to feed four people for three days."
+    ],
+    [
+     "44–51",
+     "Dinner or danger?",
+     "Pairs of plants. Would you risk it?"
+    ],
+    [
+     "51–57",
+     "Nora's log",
+     "Read Day 6. Cross off a place."
+    ],
+    [
+     "57–60",
+     "Exit ticket",
+     "Exit ticket and points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Bunsen burners or spirit burners, and heatproof mats",
+     "6 of each",
+     "To light the food. Never hold food in the burner for long"
+    ],
+    [
+     "Boiling tubes, stands and clamps",
+     "6 of each",
+     "3 tubes per crew if you have them"
+    ],
+    [
+     "10 ml measuring cylinders",
+     "6",
+     ""
+    ],
+    [
+     "Thermometers, 0 to 110 °C",
+     "6",
+     ""
+    ],
+    [
+     "Mounted needles with wooden handles",
+     "6",
+     "Or a fork stuck in a cork"
+    ],
+    [
+     "Balance, to 0.1 g",
+     "1 or 2",
+     ""
+    ],
+    [
+     "Plain potato crisps",
+     "1 bag",
+     "Nut-free"
+    ],
+    [
+     "Plain rice cakes",
+     "1 pack",
+     "Broken into 1 g pieces"
+    ],
+    [
+     "Dry toast or melba toast",
+     "1 pack",
+     "Contains wheat. Broken into 1 g pieces"
+    ],
+    [
+     "Eye protection",
+     "24",
+     ""
+    ],
+    [
+     "Calculators",
+     "12",
+     ""
+    ],
+    [
+     "Crate cards",
+     "6 sets",
+     "Cut up"
+    ]
+   ],
+   "before": [
+    "Read every label for nuts. Check allergies, including wheat and coeliac disease. If anyone is at risk, leave out the toast and use a second flavour of rice cake.",
+    "Break the foods into pieces of about 1 g.",
+    "Try each food once yourself, with the windows open or the fume cupboard on.",
+    "Cut up the crate cards."
+   ],
+   "safety": [
+    "No eating. Food in a lab is never for eating, even the leftovers.",
+    "No nuts of any kind. Check all allergies first.",
+    "Eye protection on for everyone, hair tied back, sleeves up, and stand to work.",
+    "Hot drips burn. Hold food over the mat, never over a hand. Let tubes cool in the clamp for two minutes.",
+    "Keep the room well aired. Burnt food goes in a dish of water, then in the bin.",
+    "Talk about fuel for the crew, never about anyone's own weight or eating. The numbers are for a survival story, not a diet plan.",
+    "This lesson does not teach foraging. Never eat a wild plant or mushroom because of a picture on a slide."
+   ],
+   "explain": "Food stores chemical energy. Burning it releases that energy quickly, as heat and light. Your cells release the same energy slowly, in many small steps, in a process called respiration. Fat stores more than twice as much energy per gram as starch, sugar or protein. That's why oily food burns for so long, and why a bottle of oil is worth so much in a survival crate. Our set-up catches only part of the energy. The rest heats the air, the glass and the room.",
+   "expect": "With 10 ml of water, the energy in joules is 42 × the temperature rise. A 1 g piece usually warms the water by somewhere between 20 and 60 °C. Crisps normally win, because about a third of a crisp is fat. Rice cake and toast come out lower and closer together. All results are far below the packet value, often less than a quarter of it. This is a good result to talk about, not a mistake. If water boils, that crew should use 20 ml and 84 instead of 42. Crate: the full crate holds more than a crew can carry. Every pack that works contains the oil and at least one bag of oats. One of the best is oil, two bags of oats, rice, sunflower seeds and dried fruit: 97,000 kJ and exactly 5 kg.",
+   "tips": [
+    "Light the food in the flame, then move it under the tube quickly. If it goes out, relight it.",
+    "Use fresh, cold water each time, or let the tube cool fully.",
+    "If you have little time, give each crew one food and share the results on the board.",
+    "For the crate, let crews argue first and count later."
+   ],
+   "extension": "A packet says that crisps have 2,200 kJ in 100 g. How many joules is that in 1 g? What percentage did your crew catch? (22,000 J. If the water rose by 50 °C, the crew caught 2,100 J, or about 10%.)",
+   "home": "Compare the energy on food packets, and pack your own survival crate.",
+   "keywords": [
+    [
+     "Kilojoule (kJ)",
+     "A unit of energy. 1 kJ is 1,000 joules."
+    ],
+    [
+     "Respiration",
+     "How cells release energy from food."
+    ],
+    [
+     "Fuel",
+     "Something that stores energy we can use."
+    ],
+    [
+     "Ration",
+     "A fixed share of food or water."
+    ],
+    [
+     "Nutrient",
+     "A substance in food that your body needs."
+    ]
+   ],
+   "folder": "L06",
+   "extras": [
+    {
+     "file": "crate-cards.pdf",
+     "title": "Crate cards",
+     "note": "One set per crew. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "noras-log.pdf",
+     "title": "Nora's log: Day 6",
+     "note": "One per crew. Holds today's clue",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Raft Day",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 15,
+   "laptops": false,
+   "big": "You have twelve straws and a crew to carry. Will your raft float, or will it sink?",
+   "blurb": "Crews build a raft from paper straws, predict its load with one simple sum, and then pile on the coins until the sea wins. The final test is a crossing through waves.",
+   "learn": [
+    "Explain why things float.",
+    "Predict how much a raft can carry before testing it.",
+    "Improve a design so that it's stable as well as strong."
+   ],
+   "hook": [
+    "The bottle that fights back",
+    "Push an empty, sealed 500 ml bottle under water in a basin. Let a student try it. It pushes back.",
+    "Fill it with water and seal it. Now it hangs there with no fight at all.",
+    "Ask: \"Same bottle. What changed? How could you ride on that push?\""
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "The bottle that fights back."
+    ],
+    [
+     "6–12",
+     "The float rule",
+     "1 ml moved aside holds up 1 g. Do the prediction sum together."
+    ],
+    [
+     "12–30",
+     "Build",
+     "Crews design and build a raft from the kit, and predict its load."
+    ],
+    [
+     "30–40",
+     "Load test",
+     "Add coins one at a time. Record the last number that floated."
+    ],
+    [
+     "40–48",
+     "The crossing",
+     "Tow the raft 50 cm through waves with six coins aboard."
+    ],
+    [
+     "48–54",
+     "Nora's log",
+     "Read Day 7. Discuss: would you leave the island?"
+    ],
+    [
+     "54–60",
+     "Tidy and exit ticket",
+     "Dry the coins and trays. Exit ticket and points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Paper straws, 20 cm long and 6 mm wide",
+     "72, plus spares",
+     "12 per crew. Check the size and see 'Before class'"
+    ],
+    [
+     "Waterproof tape or electrical tape",
+     "6 × 1 m strips",
+     "The same for every crew"
+    ],
+    [
+     "String",
+     "6 × 1 m",
+     "To lash the raft and tow it"
+    ],
+    [
+     "Cling film",
+     "6 pieces, 25 × 25 cm",
+     ""
+    ],
+    [
+     "Large trays, basins or storage boxes of water",
+     "3 to 6",
+     "At least 50 cm long and 5 cm deep"
+    ],
+    [
+     "2 cent coins",
+     "180",
+     "30 per crew. Each one is about 3 g"
+    ],
+    [
+     "Balance",
+     "1 or 2",
+     "To weigh each raft"
+    ],
+    [
+     "Empty 500 ml bottle with a lid",
+     "1",
+     "For the hook"
+    ],
+    [
+     "Scissors and rulers",
+     "6 of each",
+     ""
+    ],
+    [
+     "Towels and a mop",
+     "Plenty",
+     ""
+    ]
+   ],
+   "before": [
+    "Build one raft yourself and load it.",
+    "Check your straws. The worksheet uses 5.5 ml for each straw. For a different size: 3.14 × radius × radius × length, in cm.",
+    "Fill the trays where they will stay. A full tray is too heavy to move safely.",
+    "Count the coins into bags of 30."
+   ],
+   "safety": [
+    "Real rafts are not a game. Never go out on open water on something homemade or inflatable.",
+    "Mop up water at once. Keep electrical equipment well away.",
+    "Lift trays with two people, and only when they are nearly empty.",
+    "Count the coins out and back in. Wash hands afterwards.",
+    "If you see someone in trouble in water, don't go in. Ring 112 or 999, ask for the Coast Guard and throw something that floats."
+   ],
+   "explain": "When a raft sits in water, it pushes some of the water aside. The water pushes back up with a force equal to the weight of the water that was moved. This is Archimedes' principle. 1 ml of water has a mass of 1 g, so every ml of water that you push aside holds up 1 g. Sealed straws are mostly air. They push aside a lot of water and weigh very little. A raft sinks when it weighs more than all the water it can push aside. Wide, low rafts are harder to tip over.",
+   "expect": "Twelve sealed straws can push aside about 66 ml. A finished raft usually weighs 18 to 25 g, so there is room for about 40 to 48 g, or 13 to 16 coins. Most crews hold fewer, often 8 to 13, because water gets into a straw, the load is off-centre or a corner dips. Straws left open at the ends fill up and lose their lift. Paper straws go soft after about 10 to 15 minutes in water, so test quickly. Crews that wrap the straws in cling film do well. In the crossing, tall piles of coins fall first.",
+   "tips": [
+    "The sheet says 'sealed' but not how to do it. Let crews work that out. If the ends are still open by minute 20, ask: \"What's inside your straws? What will be in there in five minutes?\"",
+    "Load coins from the middle out, one at a time, with a slow count.",
+    "Keep the waves the same for everyone: ten dips of a ruler at the end of the tray.",
+    "Prizes for the best load, the closest prediction and the most magnificent sinking."
+   ],
+   "extension": "Your crew of four has a total mass of 240 kg. Each sealed 2-litre bottle can hold up about 2 kg. How many bottles do you need just to float? Why would you want at least twice as many? (Answer: 120 just to float level with the water. Double it for the weight of the raft, for waves and for staying dry.)",
+   "home": "Build a raft from things in the recycling and predict its load.",
+   "keywords": [
+    [
+     "Buoyancy",
+     "The upward push from a liquid."
+    ],
+    [
+     "Displace",
+     "To push something, such as water, out of the way."
+    ],
+    [
+     "Density",
+     "How much mass is packed into each ml."
+    ],
+    [
+     "Stable",
+     "Hard to tip over."
+    ],
+    [
+     "Prediction",
+     "What you expect to happen, with a reason."
+    ]
+   ],
+   "folder": "L07",
+   "extras": [
+    {
+     "file": "raft-card.pdf",
+     "title": "Raft challenge card",
+     "note": "One per crew. Rules, kit and points",
+     "teacher": false
+    },
+    {
+     "file": "noras-log.pdf",
+     "title": "Nora's log: Day 7",
+     "note": "One per crew. Holds today's clue",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Rescue Day",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 25,
+   "laptops": false,
+   "big": "There's a helicopter ten minutes out. Can your crew signal it, find it and get everyone off?",
+   "blurb": "Six stations, six letters, one rescue code. Crews use every skill from the module, find Nora's box at last, and finish by winching their survivors off the cliff.",
+   "learn": [
+    "Use skills from the whole module to solve new problems.",
+    "Work as a crew under time pressure.",
+    "Send a clear rescue message."
+   ],
+   "hook": [
+    "Engine noise",
+    "Lights low. Read out the radio script, with a crackle in your voice: \"Inis Fadó, Inis Fadó, this is the rescue helicopter. We are ten minutes from you. The cloud is low. We can't see you. We need your code word and your position. Over.\"",
+    "Start the countdown clock.",
+    "Say: \"Go.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The radio call. Explain the rotation and the code."
+    ],
+    [
+     "5–35",
+     "Six stations",
+     "Five minutes each. Every station gives one letter."
+    ],
+    [
+     "35–40",
+     "The code and the box",
+     "Put the letters in order. Use the seven clues to find Nora's box."
+    ],
+    [
+     "40–50",
+     "The winch",
+     "Crews winch four survivors from the cliff to the helipad."
+    ],
+    [
+     "50–55",
+     "Radio in",
+     "Each crew sends its rescue message. Open the sealed page of the log."
+    ],
+    [
+     "55–60",
+     "Awards",
+     "Final points, ranks and certificates."
+    ]
+   ],
+   "equipment": [
+    [
+     "Station cards",
+     "1 set",
+     "Stick one on each of six tables"
+    ],
+    [
+     "Bearing map and bearing dial",
+     "2 of each",
+     "For station 3"
+    ],
+    [
+     "Island maps with the clues crossed off",
+     "6",
+     "Students' own maps"
+    ],
+    [
+     "Rulers and calculators",
+     "4 of each",
+     "For stations 3 and 6"
+    ],
+    [
+     "Small elastic bands",
+     "6, plus spares",
+     "They must fit tightly around a cup"
+    ],
+    [
+     "String",
+     "24 × 60 cm",
+     "Four pieces tied to each elastic band"
+    ],
+    [
+     "Paper cups",
+     "24",
+     "4 per crew. Draw a face on each one"
+    ],
+    [
+     "Paper plates",
+     "6",
+     "The helipads"
+    ],
+    [
+     "Piles of books or boxes, about 20 cm high",
+     "6",
+     "The cliffs"
+    ],
+    [
+     "Stopwatches",
+     "6",
+     ""
+    ],
+    [
+     "Sealed log page",
+     "1",
+     "In an envelope"
+    ]
+   ],
+   "before": [
+    "Tie four strings, evenly spaced, to each elastic band. Test one: pull all four strings to stretch the band, lower it over a cup and relax. It should lift the cup.",
+    "Set out the stations on six tables, in order around the room.",
+    "Set up a cliff and a helipad for each crew, about 1 m apart.",
+    "Seal Nora's last page in an envelope. Print the certificates."
+   ],
+   "safety": [
+    "Walk between stations. No running.",
+    "Check elastic bands for cracks. Never stretch them near a face.",
+    "Keep string off the floor.",
+    "Give every student a job at the winch. Someone who finds string hard to hold can be the caller, who gives the instructions.",
+    "If the countdown makes anyone anxious, turn the clock away and give calm time calls."
+   ],
+   "explain": "Rescue is science under pressure. Every step this module has practised helps the next one: a warm, dry crew can think clearly, a clear signal gets seen, and an exact position saves time. The winch works because of balanced forces. When all four people pull evenly, the band opens and the cup stays level. If one person pulls harder, the forces are unbalanced and the cup swings to that side.",
+   "expect": "The letters from stations 1 to 6 spell BEACON. The box is at Cairn Hill, square D6, the only place that the seven clues leave. At the winch, most crews need three or four tries for their first cup and then speed up. A crew that chooses one caller usually beats one where everybody shouts.",
+   "tips": [
+    "Start each crew at a different station. The letters will come out of order, so the station number tells them where each one goes.",
+    "If a crew has a wrong letter, tell them which station to recheck, but not the answer.",
+    "A crew that finishes a station early can plan its radio message.",
+    "Keep the last five minutes for the awards. They matter."
+   ],
+   "extension": "Winch a cup that is half full of water, or have three people close their eyes while the fourth gives directions.",
+   "home": "Solve the paper version of Rescue Day and plan a real emergency kit.",
+   "keywords": [
+    [
+     "Position",
+     "Exactly where you are, such as a map square."
+    ],
+    [
+     "Winch",
+     "A machine that lifts by winding a cable."
+    ],
+    [
+     "Balanced forces",
+     "Forces that cancel out, so nothing changes speed or direction."
+    ],
+    [
+     "Evidence",
+     "Facts that help you decide what is true."
+    ],
+    [
+     "Teamwork",
+     "Sharing jobs and listening, to reach the same goal."
+    ]
+   ],
+   "folder": "L08",
+   "extras": [
+    {
+     "file": "rescue-stations.pdf",
+     "title": "Rescue station cards",
+     "note": "One set. One card on each table",
+     "teacher": false
+    },
+    {
+     "file": "station-answers.pdf",
+     "title": "Station answers and radio script",
+     "note": "Teacher only",
+     "teacher": true
+    },
+    {
+     "file": "noras-last-page.pdf",
+     "title": "Nora's last page",
+     "note": "Seal it in an envelope. Hidden from students online",
+     "teacher": true
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  }
+ ]
+}

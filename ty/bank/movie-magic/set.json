@@ -1,0 +1,1560 @@
+{
+ "id": "movie-magic",
+ "title": "Movie Magic",
+ "kind": "module",
+ "icon": "🎬",
+ "blurb": "Six film crews make one monster film live, with no computers. They build every sound, storm, shadow, mask and stunt by hand, then stage Night of the Giant Sheep.",
+ "big_idea": "Film effects work because they use real science to give your brain the clues it expects.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Teacher guide",
+   "note": "How to run the module, week by week, with sources",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Shopping list and a list for each lesson",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print and how many",
+   "teacher": true
+  },
+  {
+   "file": "safety-notes.pdf",
+   "title": "Safety and wellbeing notes",
+   "note": "All eight lessons on one sheet",
+   "teacher": true
+  },
+  {
+   "file": "film-script.pdf",
+   "title": "Film script",
+   "note": "Night of the Giant Sheep. Six scenes, one per crew",
+   "teacher": false
+  },
+  {
+   "file": "production-notebook.pdf",
+   "title": "Production notebook",
+   "note": "One per student, kept for all eight lessons",
+   "teacher": false
+  },
+  {
+   "file": "role-cards.pdf",
+   "title": "Crew role cards",
+   "note": "One set per crew",
+   "teacher": false
+  },
+  {
+   "file": "crew-passes.pdf",
+   "title": "Crew passes",
+   "note": "One per student. Cut up",
+   "teacher": false
+  },
+  {
+   "file": "effects-poster.pdf",
+   "title": "Effects toolkit poster (A3)",
+   "note": "For the classroom wall",
+   "teacher": false
+  },
+  {
+   "file": "leaderboard.pdf",
+   "title": "Box office leaderboard (A3)",
+   "note": "Class poster for tickets and ranks",
+   "teacher": false
+  },
+  {
+   "file": "support-pack.pdf",
+   "title": "Support pack",
+   "note": "One extra-help page per lesson",
+   "teacher": false
+  },
+  {
+   "file": "keywords.pdf",
+   "title": "Key words list",
+   "note": "Every key word in the module",
+   "teacher": false
+  },
+  {
+   "file": "career-cards.pdf",
+   "title": "Career cards",
+   "note": "Eight jobs behind the scenes",
+   "teacher": false
+  },
+  {
+   "file": "quiz.pdf",
+   "title": "End-of-module quiz",
+   "note": "18 questions",
+   "teacher": false
+  },
+  {
+   "file": "quiz-answers.pdf",
+   "title": "Quiz answers",
+   "note": "Answers and marking",
+   "teacher": true
+  },
+  {
+   "file": "rubric.pdf",
+   "title": "Premiere rubric",
+   "note": "For the Lesson 8 scenes",
+   "teacher": false
+  },
+  {
+   "file": "portfolio-reflection.pdf",
+   "title": "Portfolio reflection",
+   "note": "For the TY portfolio",
+   "teacher": false
+  },
+  {
+   "file": "certificate.pdf",
+   "title": "Certificate",
+   "note": "One per student",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Sounds Like Trouble",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": false,
+   "big": "How do film-makers fool your ears, and why does your brain fall for it?",
+   "blurb": "Students form six film crews and become Foley artists, the people who make film sounds by hand. They invent live sounds for a storm, a bog and a very large sheep, then test them on another crew.",
+   "learn": [
+    "Explain that sounds are vibrations, and link the size and speed of a vibration to loudness and pitch.",
+    "Make sounds by hand that an audience believes.",
+    "Run a listening test and spot what makes it unfair."
+   ],
+   "hook": [
+    "What's behind the screen?",
+    "Before class, set up behind a screen or an open folder. Say: \"Eyes closed. Tell me where you are.\"",
+    "Squeeze the bag of cornflour slowly, eight times, like footsteps. Take guesses. Then crumple cellophane gently.",
+    "Lift the screen: a bag of cornflour and a crisp bag. Say: \"You have just heard snow and a fire. Welcome to the film business.\""
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "Mystery sounds behind a screen. Students guess where they are."
+    ],
+    [
+     "6–14",
+     "Meet the film",
+     "Form six crews and share out roles. Read the story of Night of the Giant Sheep. Each crew gets one scene."
+    ],
+    [
+     "14–19",
+     "Learn it",
+     "Big and small vibrations. How do you make a sheep sound enormous?"
+    ],
+    [
+     "19–37",
+     "Foley lab",
+     "Crews test the sound kit and choose sounds for their scene. They fill in the cue sheet."
+    ],
+    [
+     "37–49",
+     "The blind test",
+     "Pair up crews. Listeners hear each sound twice: first with no clue, then with the line from the script."
+    ],
+    [
+     "49–56",
+     "Read it live",
+     "Each crew performs one line from its scene, with sound."
+    ],
+    [
+     "56–60",
+     "Exit ticket",
+     "Exit ticket, tickets for the crew and production notebook."
+    ]
+   ],
+   "equipment": [
+    [
+     "Plastic cups, small",
+     "12",
+     "Hooves. Two per crew"
+    ],
+    [
+     "Large plastic tub or bucket",
+     "2",
+     "Giant hooves. Crews take turns"
+    ],
+    [
+     "Foil trays or thin baking trays",
+     "6",
+     "Thunder, when you wobble them"
+    ],
+    [
+     "Dry rice",
+     "About 600 g",
+     "100 g per crew in a lidded tub, for rain"
+    ],
+    [
+     "Cornflour in zip-lock bags",
+     "6 × 200 g",
+     "Snow. Seal the zip with tape"
+    ],
+    [
+     "Clean crisp bags or cellophane",
+     "6",
+     "Fire"
+    ],
+    [
+     "Damp sponges in a tub",
+     "6",
+     "Bog footsteps"
+    ],
+    [
+     "Rubber or fabric gloves",
+     "6 pairs",
+     "Wings. Choose latex-free"
+    ],
+    [
+     "Cardboard tubes",
+     "6",
+     "Makes a voice boom"
+    ],
+    [
+     "Celery sticks",
+     "12",
+     "Snapping branches. Not for eating"
+    ],
+    [
+     "Paper, keys, rulers, biscuit tin",
+     "1 set per crew",
+     "Anything safe that makes a noise"
+    ],
+    [
+     "Screen or large folders",
+     "6",
+     "To hide the sounds in the test"
+    ]
+   ],
+   "before": [
+    "Put a sound kit in a box for each crew.",
+    "Double-bag the cornflour and tape the zip shut.",
+    "Print the story sheets, and one scene per crew from the film script.",
+    "Practise the wobble: hold the foil tray by one short edge and shake it slowly."
+   ],
+   "safety": [
+    "No tasting. The celery, rice and cornflour are props.",
+    "Sweep up spilled rice and cornflour straight away, because both are slippery.",
+    "Keep loud sounds away from ears. Never shout into a tube beside someone's head.",
+    "Some students find sudden or loud noise hard. Warn the class first, and offer them the cue sheet or timer.",
+    "Check for latex, celery and wheat allergies before you give out the kit."
+   ],
+   "explain": "Every sound starts with something vibrating. Bigger vibrations sound louder. Faster vibrations sound higher, and slower ones sound lower. Large objects usually vibrate more slowly, so we expect a giant to sound low, loud and slow. Your brain also uses clues from your eyes and from the story to decide what you are hearing. That is why cornflour becomes snow as soon as someone on screen steps outside.",
+   "expect": "Most sounds score better on the second listen, when listeners have the line from the script. Rain, thunder and hooves are often guessed without help. Bog steps and snow usually need the clue. The test is not fair, because the second listen is also a repeat. A fairer test would give the clue to one group and not to another. A large tub gives lower hooves than a small cup, and slowing the steps down makes the animal seem heavier.",
+   "tips": [
+    "Keep the kits closed until the instructions are finished.",
+    "If the room gets too loud, use a 'cut!' signal: arm up, everyone silent.",
+    "Listeners must sit with their backs turned. Folders fall over at the wrong moment.",
+    "The best sound is often not the real thing. Praise odd choices that work."
+   ],
+   "extension": "Make Dolores grow using sound alone. Perform 15 seconds in which she goes from lamb to monster. What did you change: pitch, loudness, speed or all three?",
+   "home": "Make three sound effects from things at home and test them on someone.",
+   "keywords": [
+    [
+     "Foley",
+     "Sound effects made by hand to match what happens on screen."
+    ],
+    [
+     "Vibration",
+     "A fast back-and-forth movement. Every sound starts with one."
+    ],
+    [
+     "Pitch",
+     "How high or low a sound is."
+    ],
+    [
+     "Loudness",
+     "How strong a sound seems. Bigger vibrations sound louder."
+    ],
+    [
+     "Cue",
+     "The signal that tells you when to start your effect."
+    ]
+   ],
+   "folder": "L01",
+   "extras": [
+    {
+     "file": "story.pdf",
+     "title": "Story and crew sheet",
+     "note": "One per crew",
+     "teacher": false
+    },
+    {
+     "file": "sound-ideas.pdf",
+     "title": "Foley ideas",
+     "note": "Hint sheet. Give it to a crew that gets stuck",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "The Flip Side",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 25,
+   "laptops": false,
+   "big": "Films don't move. They are piles of still pictures. So what is moving?",
+   "blurb": "Every student makes a 24-page flip book for the film's opening titles. Crews find the speed at which still pictures come alive, and use the spacing of a falling object to make drawings feel heavy.",
+   "learn": [
+    "Explain how the brain turns still pictures into movement.",
+    "Find out how the number of pictures per second changes what we see.",
+    "Use spacing to show speed and falling."
+   ],
+   "hook": [
+    "Which sheep is real?",
+    "Give each crew flip book A and flip book B. Say nothing about the difference.",
+    "In both, a sheep falls and bounces. Ask: \"Which one feels real? Which one feels wrong?\"",
+    "Vote with hands. Say: \"They have the same number of drawings. Your brain spotted something, and you'll find out what.\""
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "Crews flip books A and B and vote for the one that feels real."
+    ],
+    [
+     "6–15",
+     "How fast is a film?",
+     "Crews flip book B at three speeds and work out frames per second."
+    ],
+    [
+     "15–21",
+     "Learn it",
+     "Why it moves, and the secret of spacing."
+    ],
+    [
+     "21–48",
+     "Make your own",
+     "Each student plans and draws a 24-page flip book for the opening titles."
+    ],
+    [
+     "48–56",
+     "Flip book festival",
+     "Swap books around the crew. Choose the best for the premiere foyer."
+    ],
+    [
+     "56–60",
+     "Exit ticket",
+     "Exit ticket, tickets for the crew and production notebook."
+    ]
+   ],
+   "equipment": [
+    [
+     "Sticky notes, 76 × 76 mm",
+     "576 (6 pads of 100)",
+     "24 sheets each, kept in one block"
+    ],
+    [
+     "Fine black pens",
+     "24",
+     "Must show through one sheet"
+    ],
+    [
+     "Coloured pencils",
+     "6 sets",
+     "For finishing touches only"
+    ],
+    [
+     "Demo flip books A and B",
+     "6 of each",
+     "Cut out and stapled before class. Reuse them every year"
+    ],
+    [
+     "Spacing guide",
+     "24",
+     "One per student"
+    ],
+    [
+     "Stopwatch or wall clock",
+     "6",
+     "Any clock with a second hand"
+    ],
+    [
+     "Stapler or small bulldog clips",
+     "6",
+     "To hold the sticky edge together"
+    ]
+   ],
+   "before": [
+    "Print, cut and staple 6 copies of each demo flip book. It takes about 20 minutes the first time.",
+    "Split the sticky note pads into blocks of 24.",
+    "Make one flip book yourself, so that you can show how to trace from the back.",
+    "Print the spacing guide at 100%."
+   ],
+   "safety": [
+    "Take care with scissors and staples.",
+    "Hand flip books are gentle, but don't flash bright lights or use strobes. Flashing light can cause seizures in some people.",
+    "If flicker makes a student feel unwell, let them draw and leave the flipping to a partner.",
+    "Large pads or bigger cards help students who find small drawing hard."
+   ],
+   "explain": "A film is a set of still pictures called frames. When the pictures change quickly enough and each one is only a little different, your brain links them and you see movement. At about 4 pictures a second you see separate drawings. At about 12 a second most people see smooth movement. Cinema films usually show 24 frames a second. Spacing matters too. A falling object speeds up, so the gap between one drawing and the next must keep growing.",
+   "expect": "Book B feels real, because the gaps grow as the sheep falls and shrink as it bounces up. Book A has even gaps, so the sheep seems to float. At 4 frames a second nearly everyone sees jerky pictures. At 8 it is usually on the edge. At 12 most say it moves. Timing by hand is rough, so accept anything close. For the fall question: after 1, 2, 3 and 4 steps the total distances are 1, 4, 9 and 16, so the gaps are 1, 3, 5 and 7.",
+   "tips": [
+    "Draw from the back page towards the front. Then you can see the last drawing through the sheet and trace it.",
+    "Keep shapes simple: a dot, a word or a blob with legs. Good timing beats good drawing.",
+    "Students who finish 12 drawings can use every second page. It still works.",
+    "The usual fault is moving the picture too far each time. About 3 to 5 mm works for most things."
+   ],
+   "extension": "Animators squash a ball when it lands and stretch it when it is fast. Add squash and stretch to your last few pages. What does it do to the feeling of weight?",
+   "home": "Make a 12-page flip book in the corner of an old copybook.",
+   "keywords": [
+    [
+     "Frame",
+     "One still picture in a film."
+    ],
+    [
+     "Frames per second (fps)",
+     "How many pictures are shown each second."
+    ],
+    [
+     "Apparent motion",
+     "Movement that you see even though each picture is still."
+    ],
+    [
+     "Spacing",
+     "How far the drawing moves from one frame to the next."
+    ],
+    [
+     "Accelerate",
+     "To speed up."
+    ]
+   ],
+   "folder": "L02",
+   "extras": [
+    {
+     "file": "flip-book-a.pdf",
+     "title": "Flip book A",
+     "note": "Even gaps. Print on card, cut out and staple. Hidden from students online, because it gives away the vote",
+     "teacher": true
+    },
+    {
+     "file": "flip-book-b.pdf",
+     "title": "Flip book B",
+     "note": "Growing gaps. Print on card, cut out and staple. Hidden from students online",
+     "teacher": true
+    },
+    {
+     "file": "spacing-guide.pdf",
+     "title": "Spacing guide",
+     "note": "Print at 100%. One per student",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Small World, Big Screen",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": false,
+   "big": "How can a sheep the size of your hand tower over a village?",
+   "blurb": "Crews measure how things shrink with distance, find the rule, then build a village in a shoebox that looks three times as deep as it is. Finally, they make Dolores look enormous.",
+   "learn": [
+    "Measure how the apparent size of an object changes with distance.",
+    "Use a rule to predict how big something will look.",
+    "Build a set that tricks one eye into seeing depth and size."
+   ],
+   "hook": [
+    "The giant thumb",
+    "Say: \"Close one eye. Hold up your thumb. Now squash my head.\"",
+    "Walk slowly towards the class until your head no longer fits behind a thumb.",
+    "Ask: \"Did I grow? Did your thumb shrink? So how did a thumb beat a teacher?\""
+   ],
+   "plan": [
+    [
+     "0–4",
+     "Hook",
+     "Squash the teacher's head with a thumb."
+    ],
+    [
+     "4–18",
+     "Find the rule",
+     "Crews measure how tall a 20 cm door looks from five distances."
+    ],
+    [
+     "18–24",
+     "Learn it",
+     "The size rule, and how film-makers use it."
+    ],
+    [
+     "24–47",
+     "Build the box",
+     "Crews build a deep-looking village in a shoebox, with Dolores in it."
+    ],
+    [
+     "47–55",
+     "Peephole tour",
+     "Crews visit each other's boxes with one eye and leave a review."
+    ],
+    [
+     "55–60",
+     "Exit ticket",
+     "Exit ticket, tickets for the crew and production notebook."
+    ]
+   ],
+   "equipment": [
+    [
+     "Shoeboxes with lids",
+     "6",
+     "About 30 cm long. Ask students to bring them"
+    ],
+    [
+     "Set pieces sheet",
+     "6",
+     "Print on thin card at 100%"
+    ],
+    [
+     "20 cm card doors",
+     "6",
+     "On the set pieces sheet"
+    ],
+    [
+     "Metre sticks or tape measures",
+     "6",
+     ""
+    ],
+    [
+     "30 cm rulers",
+     "6",
+     ""
+    ],
+    [
+     "Scissors, glue sticks, clear tape",
+     "6 of each",
+     ""
+    ],
+    [
+     "Modelling clay or Blu Tack",
+     "6 small pieces",
+     "To stand things up and hold the ruler"
+    ],
+    [
+     "Green, brown and grey paper",
+     "A few sheets",
+     "Fields, road and sky"
+    ],
+    [
+     "Torches",
+     "6",
+     "To light the box through the lid"
+    ],
+    [
+     "Coloured pencils or markers",
+     "6 sets",
+     ""
+    ]
+   ],
+   "before": [
+    "Make a 1 cm peephole in the middle of one short end of each box, 6 cm above the base. Cover the edge with tape.",
+    "Cut a 5 cm window in each lid, near the far end, to let in light.",
+    "Print the set pieces on card.",
+    "Mark 60, 90, 120, 150 and 180 cm on a bench or on the floor for each crew."
+   ],
+   "safety": [
+    "Look through the peephole gently. Don't push the box against your eye.",
+    "Never shine a torch into anyone's eyes or through the peephole at someone.",
+    "Use scissors to cut, and an adult makes the peepholes.",
+    "Students who use one eye, or who have low vision, can judge the box as well as anyone. The trick is made for one eye. Offer a larger peephole if that helps."
+   ],
+   "explain": "The further away something is, the smaller it looks. Double the distance and it looks half as tall. Your brain normally knows how far away things are, partly because your two eyes see slightly different views. A camera has only one eye, and so does a peephole. Take away the clues about distance, and a small thing nearby looks the same as a big thing far away. Film-makers call this forced perspective.",
+   "expect": "With the ruler 30 cm from the eye, a 20 cm door looks 10.0 cm tall at 60 cm, 6.7 at 90, 5.0 at 120, 4.0 at 150 and 3.3 at 180. Expect readings to be out by up to half a centimetre, mainly because heads move. In the box, the 5 cm pole is 20 cm from the eye. It looks like a full 10 cm pole at 40 cm. The 3 cm pole at 30 cm looks like a 10 cm pole at 100 cm, so the box looks about 1 m deep.",
+   "tips": [
+    "Rest your chin on the desk, or on a stack of books, to keep the eye in the same place each time.",
+    "Most crews put the large pieces at the back. Let them look, then ask: 'What does a far-away house look like?'",
+    "The road matters most. Cut it as a long thin triangle, wide at the peephole.",
+    "Light the back of the box from above and keep the front darker."
+   ],
+   "extension": "Your model door is 16 cm tall and 50 cm from the camera. An actor is 160 cm tall. How far away must they stand to look the same height as the door? (Answer: 160 ÷ 16 = 10 times as tall, so 10 × 50 cm = 5 m.)",
+   "home": "Set up a forced perspective scene with toys and draw what you see with one eye.",
+   "keywords": [
+    [
+     "Apparent size",
+     "How big something looks from where you are."
+    ],
+    [
+     "Forced perspective",
+     "Using size and distance to trick a viewer about how big or far away something is."
+    ],
+    [
+     "Miniature",
+     "A small model that stands in for something big."
+    ],
+    [
+     "Scale",
+     "How the size of a model compares with the real thing."
+    ],
+    [
+     "Depth",
+     "How far back a scene seems to go."
+    ]
+   ],
+   "folder": "L03",
+   "extras": [
+    {
+     "file": "set-pieces.pdf",
+     "title": "Set pieces",
+     "note": "Print on thin card at 100%. One set per crew",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Fake Weather Warning",
+   "topic": "Chemistry",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 25,
+   "laptops": false,
+   "big": "What makes the best fake snow, and why did Hollywood stop using some of it?",
+   "blurb": "Crews put four kinds of fake snow through a film test: how it falls, how it sounds and how hard it is to clean. Then they make real fog in a jar and learn why film rain has to be lit from behind.",
+   "learn": [
+    "Compare materials using a fair test and more than one measure.",
+    "Explain how air resistance slows small, light objects.",
+    "Describe how fog forms when water vapour cools."
+   ],
+   "hook": [
+    "Now you see it",
+    "Dim the room. Hold the pin-hole bottle over a basin and let it 'rain'.",
+    "Shine a torch at the drops from the front, where the class is sitting. Ask: \"Can you see the rain?\" Then shine it from behind, low down and pointing at the drops, not at eyes.",
+    "Say: \"Film rain has to be lit from behind. Gene Kelly's famous rain scene was water with a bright light behind it. The story that it was milk is a myth.\""
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "Rain that appears when the light moves behind it."
+    ],
+    [
+     "6–12",
+     "Snow that kills",
+     "The strange history of film snow, and what a good fake needs."
+    ],
+    [
+     "12–33",
+     "The snow test",
+     "Crews drop, squeeze and sweep four kinds of snow, then score them."
+    ],
+    [
+     "33–45",
+     "Fog in a jar",
+     "Crews make fog, then take one ingredient away."
+    ],
+    [
+     "45–55",
+     "Weather for your scene",
+     "Crews choose and rehearse a safe weather effect. Clean up."
+    ],
+    [
+     "55–60",
+     "Exit ticket",
+     "Exit ticket, tickets for the crew and production notebook."
+    ]
+   ],
+   "equipment": [
+    [
+     "White tissue paper, cut into 1 cm bits",
+     "6 small cups",
+     "Snow 1"
+    ],
+    [
+     "Table salt",
+     "6 small cups",
+     "Snow 2"
+    ],
+    [
+     "Instant mashed potato flakes",
+     "6 small cups",
+     "Snow 3"
+    ],
+    [
+     "Cotton wool, pulled into small wisps",
+     "6 small cups",
+     "Snow 4"
+    ],
+    [
+     "Large trays or sheets of sugar paper",
+     "6",
+     "To catch the snow"
+    ],
+    [
+     "Metre sticks and stopwatches",
+     "6 of each",
+     "Wrist or wall clocks are not exact enough"
+    ],
+    [
+     "Eye protection",
+     "24",
+     "Whenever snow is falling"
+    ],
+    [
+     "Large glass jars or 400 ml beakers",
+     "6",
+     "Heatproof"
+    ],
+    [
+     "Warm water, about 50 °C",
+     "1.2 litres",
+     "200 ml a crew, from a kettle cooled with tap water"
+    ],
+    [
+     "Ice in sealed bags, and small metal trays or foil dishes",
+     "6 of each",
+     "The cold lid"
+    ],
+    [
+     "Matches",
+     "1 box",
+     "Teacher only"
+    ],
+    [
+     "Torches and black paper",
+     "6 of each",
+     "To see the fog"
+    ],
+    [
+     "Plastic bottle with 10 pin holes, and a basin",
+     "1 of each",
+     "Rain demonstration"
+    ],
+    [
+     "Dustpans and brushes",
+     "2 or 3",
+     ""
+    ]
+   ],
+   "before": [
+    "Put the four snows in labelled cups.",
+    "Freeze the ice bags the day before.",
+    "Make the rain bottle. Keep the cap on tight until you need it: loosen the cap and it rains.",
+    "Mark 1.5 m on the wall beside each crew's tray.",
+    "Check that one match won't set off a smoke alarm. Work near an open window."
+   ],
+   "safety": [
+    "Eye protection on while snow is falling. Drop it at arm's length, never over anyone's head.",
+    "Salt, potato flakes and water make floors slippery. Sweep as you go.",
+    "Water is warm, not boiling. Mix it to about 50 °C before you hand it out.",
+    "Only the teacher lights matches. Keep tissue and cotton wool well away, because both burn easily.",
+    "Smoke, even a little, can affect asthma. Do the jars near a window, and let students step back.",
+    "No tasting. Check for allergies to potato starch or added milk in the flakes."
+   ],
+   "explain": "Air pushes back on anything that falls. A light piece with a large surface is slowed the most, so tissue floats and salt drops like a stone. Real snowflakes usually fall at about one metre a second. Fog is different. Warm water sends invisible water vapour into the air. When the vapour cools, it turns into millions of tiny drops, and those drops form most easily on specks of dust or smoke. Clouds form in the same way.",
+   "expect": "From 1.5 m, salt takes about 0.6 seconds (2.5 metres a second). Potato flakes take roughly 1 to 1.3 seconds. Tissue and cotton wool take roughly 1.5 to 2 seconds, which is closest to real snow. These are estimates, and size matters, so try your own before class. Salt often looks best on the ground and worst in the air. Cotton wool clumps. There's no single winner, and that is the point: a falling snow and a lying snow are different jobs. In the jar, fog appears near the top within a minute of adding smoke. Without smoke there is little or no fog. Without ice it is thin.",
+   "tips": [
+    "Drop a pinch, not a handful. Time the middle of the cloud, not the first piece.",
+    "Do three drops of each and take the middle value. It is faster than an average.",
+    "A torch shone through the jar from the side, with black paper behind, makes faint fog clear.",
+    "Teacher drops the spent match into each jar and closes it at once. Six jars take about two minutes."
+   ],
+   "extension": "Snow on screen in 'It's a Wonderful Life' had to be quiet, so that actors could be recorded while they walked. Design a test that gives a number for how noisy a snow is, without any electronic equipment.",
+   "home": "Test three safe kinds of fake snow or rain sound at home.",
+   "keywords": [
+    [
+     "Air resistance",
+     "The push of air against something that is moving through it."
+    ],
+    [
+     "Water vapour",
+     "Water as an invisible gas in the air."
+    ],
+    [
+     "Condensation",
+     "When water vapour cools and turns into drops of liquid."
+    ],
+    [
+     "Fair test",
+     "Changing one thing and keeping everything else the same."
+    ],
+    [
+     "Criteria",
+     "The things you judge by, decided before you start."
+    ]
+   ],
+   "folder": "L04",
+   "extras": [
+    {
+     "file": "snow-files.pdf",
+     "title": "The snow files",
+     "note": "Cards on the history of film snow. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "weather-menu.pdf",
+     "title": "Stage weather menu",
+     "note": "Safe effects for premiere night. One per crew",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Lights, Shadows, Scream",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": false,
+   "big": "How can one torch make the same face look kind, sad or terrifying?",
+   "blurb": "Crews light a cup-faced actor from four directions, measure how light spreads out, and find out why a red jumper can vanish. Then they design the lighting for their own scene.",
+   "learn": [
+    "Explain how the direction of light changes the shadows on a face.",
+    "Measure how light spreads out as it travels.",
+    "Predict how a coloured object looks under coloured light."
+   ],
+   "hook": [
+    "The campfire face",
+    "Turn off the lights. Hold a torch under your chin and say, in your best film-trailer voice: \"In a village where nothing ever happened...\"",
+    "Move the torch to the side, then above your head, and say the same line again.",
+    "Ask: \"I'm the same person with the same words. What changed?\" Keep the beam out of your own eyes."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "One face, one torch, three different people."
+    ],
+    [
+     "5–21",
+     "Four directions",
+     "Crews light a cup actor from the front, side, below and back. They run a mood test on another crew."
+    ],
+    [
+     "21–33",
+     "The spreading test",
+     "Crews shine a square of light on a grid at three distances and count the squares."
+    ],
+    [
+     "33–42",
+     "The vanishing jumper",
+     "Crews test colours under red and green light."
+    ],
+    [
+     "42–55",
+     "Light your scene",
+     "Crews write a lighting plan and rehearse one line with light and sound."
+    ],
+    [
+     "55–60",
+     "Exit ticket",
+     "Exit ticket, tickets for the crew and production notebook."
+    ]
+   ],
+   "equipment": [
+    [
+     "Torches with one small bulb",
+     "12",
+     "Two per crew. Torches with many bulbs give fuzzy edges"
+    ],
+    [
+     "White paper cups",
+     "6",
+     "The actor. Turn the cup upside down"
+    ],
+    [
+     "Modelling clay",
+     "6 small lumps",
+     "For a nose and a heavy brow"
+    ],
+    [
+     "Red and green cellophane or sweet wrappers",
+     "6 pieces of each",
+     "Fold until the light is strongly coloured"
+    ],
+    [
+     "Card with a 4 × 4 cm square hole",
+     "6",
+     "Cut before class"
+    ],
+    [
+     "Light grid",
+     "6",
+     "Printed at 100%"
+    ],
+    [
+     "Colour test card",
+     "6",
+     "Printed in colour"
+    ],
+    [
+     "Metre sticks",
+     "6",
+     ""
+    ],
+    [
+     "Mood cards",
+     "1 set per crew",
+     "Cut up"
+    ],
+    [
+     "Books or clay to hold the torch and card",
+     "As needed",
+     ""
+    ]
+   ],
+   "before": [
+    "Check how dark the room can go. A dim corner or an open box on its side works too.",
+    "Try the square hole with your torch. The edges should be clear at 80 cm.",
+    "Print the colour test card in colour, not in grey.",
+    "Fold the cellophane and test it. Two or three layers usually work best."
+   ],
+   "safety": [
+    "Never shine a torch into anyone's eyes. No lasers.",
+    "No strobes or fast flashing, which can cause seizures in some people.",
+    "Clear bags and chairs before the lights go down. Leave one light on near the door.",
+    "Offer a dim light or a seat near the door to anyone who dislikes the dark.",
+    "Switch the torches off between tests, because some get warm."
+   ],
+   "explain": "Light travels in straight lines, so a nose or an eyebrow blocks it and leaves a shadow. Move the light and the shadows move, and shadows are how we read a face. Light also spreads out. At twice the distance, the same light covers four times the area, so each part gets only a quarter as much. Colours depend on light too. A red jumper looks red because it reflects red light. Give it only green light and it has almost nothing to reflect, so it looks dark.",
+   "expect": "Light from below is usually called scary, because we're used to light from above and the shadows are upside down. Light from the side gives drama, light beside the viewer gives a flat, safe face, and light from behind gives a mystery outline. In the grid test, the 4 cm square at 20 cm becomes about 8 cm at 40 cm, 12 cm at 60 cm and 16 cm at 80 cm. That gives 64, 144 and 256 square centimetres. Real readings are often a little high, because the bulb isn't a perfect point. Under red light, red and white look alike, and green and blue look dark. Cheap filters leak other colours, so expect 'darker' and not 'black'.",
+   "tips": [
+    "Build the brow first. No brow, no scary shadow.",
+    "Hold the distances from the torch bulb, not from the card.",
+    "If the grid edges are fuzzy, use a smaller torch or move the hole further from the bulb.",
+    "Let the crews do the mood test in the dark at the same time, so the room only changes once."
+   ],
+   "extension": "Film crews often use three lights: a main light at one side, a weaker one to soften the shadows, and one behind to pick out the edges. Build it with two torches and a sheet of white paper. What does the paper do?",
+   "home": "Light a toy or a potato from four directions and draw the shadows.",
+   "keywords": [
+    [
+     "Beam",
+     "A stream of light travelling in one direction."
+    ],
+    [
+     "Shadow",
+     "The dark area where an object blocks the light."
+    ],
+    [
+     "Reflect",
+     "To bounce light back."
+    ],
+    [
+     "Filter",
+     "A see-through material that lets some colours pass and stops others."
+    ],
+    [
+     "Key light",
+     "The main light in a scene."
+    ]
+   ],
+   "folder": "L05",
+   "extras": [
+    {
+     "file": "mood-cards.pdf",
+     "title": "Mood cards",
+     "note": "One card per crew. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "light-grid.pdf",
+     "title": "Light grid",
+     "note": "Print at 100%. One per crew",
+     "teacher": false
+    },
+    {
+     "file": "colour-test.pdf",
+     "title": "Colour test card",
+     "note": "Print in colour. One per crew",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Monster Make-Up",
+   "topic": "Chemistry",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "What recipe makes the best fake monster skin?",
+   "blurb": "Crews make three versions of fake skin from two cheap ingredients, test them to destruction, and use the winner to build a mask of Dolores at her worst.",
+   "learn": [
+    "Make mixtures with different ratios and compare them fairly.",
+    "Link how a mixture behaves to what is in it.",
+    "Use test results to choose a material for a job."
+   ],
+   "hook": [
+    "Would you touch it?",
+    "Before class, make a lump of putty in a skin or grey colour. Shape it into a wet-looking snout and leave it under a cloth.",
+    "Lift the cloth: \"This came off a sheep in Ballybaa last night.\" Invite one brave volunteer to touch it with a gloved finger.",
+    "Ask what it's made of. Then hold up the two ingredients: petroleum jelly and cornflour."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The thing under the cloth."
+    ],
+    [
+     "5–10",
+     "Briefing",
+     "Ratios, the three tests and the safety points."
+    ],
+    [
+     "10–29",
+     "The skin test",
+     "Crews mix three recipes and run the slide, bend and blend tests."
+    ],
+    [
+     "29–50",
+     "Build the mask",
+     "Crews make a bigger batch of their winner and build a mask of Dolores for their scene."
+    ],
+    [
+     "50–56",
+     "Screen test",
+     "Each mask is lit from below and from the side. Clean up."
+    ],
+    [
+     "56–60",
+     "Exit ticket",
+     "Exit ticket, tickets for the crew and production notebook."
+    ]
+   ],
+   "equipment": [
+    [
+     "Petroleum jelly",
+     "About 400 g",
+     "Two 250 ml tubs are plenty"
+    ],
+    [
+     "Cornflour",
+     "About 1 kg",
+     "Kitchen brands vary a little"
+    ],
+    [
+     "Cocoa powder",
+     "1 small tub",
+     "For colour. Not for eating"
+    ],
+    [
+     "Teaspoons and lolly sticks",
+     "12 and 24",
+     "Use level spoons"
+    ],
+    [
+     "Small bowls or paper cups",
+     "24",
+     "Four per crew"
+    ],
+    [
+     "Disposable gloves, latex-free",
+     "24 pairs",
+     ""
+    ],
+    [
+     "Card, cut into 10 × 15 cm pieces",
+     "18",
+     "For the slide test"
+    ],
+    [
+     "Card strips, 3 × 15 cm",
+     "18",
+     "For the bend test"
+    ],
+    [
+     "Clean tins or bottles, about 7 cm wide",
+     "6",
+     "To bend the strips around"
+    ],
+    [
+     "Printed mask on card, or paper plates",
+     "6, plus spares",
+     ""
+    ],
+    [
+     "Cotton wool, wool, tissue, buttons, scrap card",
+     "1 set per crew",
+     "Wool, horns, teeth and eyes"
+    ],
+    [
+     "PVA glue, tape, lolly sticks for handles",
+     "6 sets",
+     ""
+    ],
+    [
+     "Paper towels, newspaper and bin bags",
+     "2 rolls, 1 pile, 6 bags",
+     ""
+    ]
+   ],
+   "before": [
+    "Make the thing under the cloth the day before.",
+    "Give each crew a cup with 9 level teaspoons of jelly, so that the tubs don't go around the room.",
+    "Print the mask outline on card.",
+    "Cover the benches with newspaper."
+   ],
+   "safety": [
+    "The putty goes on card, never on anyone's face or skin. Some people react to ingredients, and it's hard to wash off.",
+    "No tasting, even though some of it comes from the kitchen.",
+    "Petroleum jelly is very slippery. Wipe up drops on the floor at once.",
+    "Keep it away from flames and hot plates. No Bunsen burners today.",
+    "Wipe hands, spoons and bowls with paper towels first, then wash them. Never put the putty down a sink. It goes in the bin.",
+    "Keep it monstrous and silly. No scars, skin conditions or real injuries, and never base a monster on a real person."
+   ],
+   "explain": "The putty is a mixture. Petroleum jelly is a soft grease that sticks and flows slowly. Cornflour is made of tiny dry grains. The jelly coats the grains and holds them together. With too few grains, the grease can flow, so the putty slides and shines. With too many, there isn't enough jelly to coat them all, so it crumbles and cracks. The best recipe is in between, and the right one depends on the job.",
+   "expect": "At 2 to 1, the putty is soft, shiny and sticky. It may slide a few millimetres, more in a warm room. At 3 to 1, it usually shapes well, stays put and has a few cracks at most. At 4 to 1, it is firm, holds sharp shapes and cracks when it is bent. Results depend on the brand and on how level the spoons are. Some crews will prefer 4 to 1 for horns and teeth and 3 to 1 for skin, which is a very good answer.",
+   "tips": [
+    "Mix the cocoa into the dry cornflour first, or it streaks.",
+    "Start with a lolly stick, then knead with gloves on. It looks hopeless for a minute, and then it comes together.",
+    "Build big shapes in card and cover them with a thin layer. Thick lumps fall off.",
+    "Drag a comb or the edge of a spoon across the putty for skin texture."
+   ],
+   "extension": "Prosthetics that actors wear for hours are often made of silicone or foam. Write a list of five things that a real face material must do that ours doesn't.",
+   "home": "Design a monster that is suited to where it lives, and choose materials for it.",
+   "keywords": [
+    [
+     "Mixture",
+     "Two or more materials together, not chemically joined."
+    ],
+    [
+     "Ratio",
+     "How much of one thing there is compared with another."
+    ],
+    [
+     "Texture",
+     "How a surface looks and feels."
+    ],
+    [
+     "Flexible",
+     "Able to bend without breaking."
+    ],
+    [
+     "Prosthetic",
+     "In film make-up, a shaped piece added to change an actor's face or body."
+    ]
+   ],
+   "folder": "L06",
+   "extras": [
+    {
+     "file": "mask-outline.pdf",
+     "title": "Mask outline",
+     "note": "Print on card. One per crew, plus spares",
+     "teacher": false
+    },
+    {
+     "file": "dolores-stages.pdf",
+     "title": "The six faces of Dolores",
+     "note": "How she looks in each scene. One per crew",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Take the Fall",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": false,
+   "big": "How can someone fall off a building and walk away?",
+   "blurb": "Meet Stan, a stunt double made of clay. Crews design a landing mat that saves his face, compare the flat spots, and learn the one rule behind every air bag and crash helmet.",
+   "learn": [
+    "Explain why stopping slowly makes a landing gentler.",
+    "Design, test and improve a landing mat.",
+    "Estimate a landing force from the fall and the stopping distance."
+   ],
+   "hook": [
+    "Meet Stan",
+    "Hold up a clay ball with a drawn-on face. \"This is Stan. He does his own stunts.\"",
+    "Drop him from 1.5 m onto the floor. Pick him up and show the class his flat face. Take a moment of silence.",
+    "Say: \"Stan has a brother. You have 25 minutes to save him.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Stan falls, and Stan suffers."
+    ],
+    [
+     "5–12",
+     "Learn it",
+     "The stopping-distance rule, and how air bags and box mats work."
+    ],
+    [
+     "12–32",
+     "Save Stan",
+     "Crews build a first mat, test it, measure the damage and rebuild."
+    ],
+    [
+     "32–42",
+     "The big drop",
+     "Every crew drops a fresh Stan from 2 m in front of the class."
+    ],
+    [
+     "42–54",
+     "Stunt school",
+     "Crews practise a touch-free stunt and add Stan's fall to their scene."
+    ],
+    [
+     "54–60",
+     "Exit ticket",
+     "Force sums, exit ticket and production notebook."
+    ]
+   ],
+   "equipment": [
+    [
+     "Modelling clay",
+     "About 600 g",
+     "12 balls of 40 g, plus spare. The oil-based kind that stays soft"
+    ],
+    [
+     "Kitchen scales",
+     "1 or 2",
+     "So that every Stan is 40 g"
+    ],
+    [
+     "Small empty boxes, such as cereal and tissue boxes",
+     "24",
+     "Four per crew"
+    ],
+    [
+     "Newspaper",
+     "1 large pile",
+     "12 sheets per crew"
+    ],
+    [
+     "Zip-lock sandwich bags",
+     "12",
+     "For small air bags"
+    ],
+    [
+     "Bubble wrap",
+     "6 pieces, A4",
+     ""
+    ],
+    [
+     "Masking tape and scissors",
+     "6 of each",
+     ""
+    ],
+    [
+     "Metre sticks and 30 cm rulers",
+     "6 of each",
+     ""
+    ],
+    [
+     "Strong tape on the wall",
+     "A few strips",
+     "To mark 1.5 m and 2 m"
+    ]
+   ],
+   "before": [
+    "Roll the clay into 40 g balls. Keep them at room temperature, because cold clay hardly dents.",
+    "Mark 1.5 m and 2 m on the wall.",
+    "Sort the mat materials into six equal kits.",
+    "Clear a space for stunt school, with bags under desks."
+   ],
+   "safety": [
+    "Only Stan falls. No student jumps, falls, dives, is lifted or lands on a mat, today or on premiere night.",
+    "Nobody stands on chairs or tables. Drop from a raised hand, or let the teacher do the 2 m drop.",
+    "Stunt school has no contact. Stay at least an arm's length apart and keep both feet on the floor.",
+    "Don't act out fights, weapons or anything that a classmate finds upsetting.",
+    "Some students have been in crashes or bad falls. Keep the talk about Stan, not about real accidents.",
+    "Pick up clay and bags from the floor straight away."
+   ],
+   "explain": "When Stan lands, something has to stop him. If he stops in a very short distance, the force is huge. If the mat gives way and he stops over a longer distance, the force is much smaller. The energy of the fall is the same both times, but it is shared out over more distance. Stunt performers use this rule. Cardboard boxes crush, and air bags let air rush out through vents, so the person slows down bit by bit and doesn't bounce.",
+   "expect": "On a hard floor, a 40 g ball dropped from 1.5 m usually gets a flat spot of about 1.5 to 3 cm, depending on how soft the clay is. On a good mat there is little or no flat spot. Boxes with air space inside work better than the same card packed flat. Tight, solid newspaper is poor and loose, crumpled newspaper is good. A sealed air bag often throws Stan off, and a few pen holes let it sink and catch him. For the sums: 100 cm ÷ 1 cm = 100 times his weight, and 100 ÷ 10 = 10 times. The simple rule leaves out the extra bit of falling while he sinks in, so real answers are slightly higher.",
+   "tips": [
+    "Mark where each Stan landed, and re-roll him after each drop so that every test starts with a round face.",
+    "Drop, don't throw. Let go with the face pointing down.",
+    "The best question of the day: 'Where did he stop, and how far did he sink?'",
+    "For the sinking distance, press a ruler into the dent, or watch from the side at eye level."
+   ],
+   "extension": "A performer falls 20 m onto an air bag and stops in 2 m. Roughly how many times their own weight is the force? Why is a real air bag so tall? (Answer: 20 ÷ 2 = 10 times, or 11 with the extra distance. A tall bag gives more room to stop.)",
+   "home": "Save an egg-shaped or clay stunt double at home, or solve the stunt planner's problems.",
+   "keywords": [
+    [
+     "Force",
+     "A push or a pull."
+    ],
+    [
+     "Stopping distance",
+     "How far something moves while it is being stopped."
+    ],
+    [
+     "Impact",
+     "The moment when one thing hits another."
+    ],
+    [
+     "Crumple",
+     "To crush in a way that slows something down."
+    ],
+    [
+     "Vent",
+     "A hole that lets air out."
+    ]
+   ],
+   "folder": "L07",
+   "extras": [
+    {
+     "file": "landing-ideas.pdf",
+     "title": "Landing ideas",
+     "note": "Hint cards for crews that get stuck. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "stunt-cards.pdf",
+     "title": "Stunt school cards",
+     "note": "Touch-free stunts. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Premiere Night",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 30,
+   "laptops": false,
+   "big": "Can you make an audience believe in a giant sheep, live, with no computers?",
+   "blurb": "The foyer opens, the lights go down, and six crews perform Night of the Giant Sheep from start to finish. After each scene, the crew reveals the science behind one effect.",
+   "learn": [
+    "Bring sound, light, weather, make-up and stunts together on cue.",
+    "Explain the science behind an effect in plain words.",
+    "Give fair, useful feedback to other crews."
+   ],
+   "hook": [
+    "The foyer is open",
+    "Set out the flip books and shoebox villages on a table before class, with title cards. Dim the lights and stick up the film poster.",
+    "Hand out programmes at the door: \"Welcome to Ballybaa. Please keep your sheep on a lead.\"",
+    "Students get four minutes to tour the foyer with one eye closed, and then go to their crews."
+   ],
+   "plan": [
+    [
+     "0–4",
+     "Foyer",
+     "Flip books and peephole villages on show. Programmes at the door."
+    ],
+    [
+     "4–14",
+     "Set up and dress rehearsal",
+     "Crews lay out their effects, check the running order and run every cue once."
+    ],
+    [
+     "14–47",
+     "The premiere",
+     "Six scenes of about 2 minutes. After each one, a one-minute science reveal and a quick changeover."
+    ],
+    [
+     "47–54",
+     "The Golden Fleece Awards",
+     "Everyone votes. Announce the winners and the final ranks."
+    ],
+    [
+     "54–60",
+     "Credits",
+     "Exit ticket, certificates and a tidy-up."
+    ]
+   ],
+   "equipment": [
+    [
+     "Everything made in Lessons 1 to 7",
+     "6 sets",
+     "Sound kits, flip books, shoebox villages, masks, Stans and mats"
+    ],
+    [
+     "Run sheet",
+     "6, plus 1 for the teacher",
+     ""
+    ],
+    [
+     "Programmes",
+     "24",
+     "Fold in half"
+    ],
+    [
+     "Ballot papers",
+     "24",
+     "Cut up"
+    ],
+    [
+     "Award certificates",
+     "1 set",
+     ""
+    ],
+    [
+     "Torches and coloured cellophane",
+     "6 sets",
+     ""
+    ],
+    [
+     "Tissue snow in small bags",
+     "6",
+     "Prepared in advance"
+    ],
+    [
+     "Rice in sealed tubs, foil trays, cups",
+     "6 sets",
+     "From Lesson 1"
+    ],
+    [
+     "White sheet or bare wall",
+     "1",
+     "For shadows"
+    ],
+    [
+     "Masking tape",
+     "1 roll",
+     "To mark the stage"
+    ],
+    [
+     "Dustpan and brush",
+     "2",
+     "For the snow between scenes"
+    ],
+    [
+     "Timer",
+     "1",
+     "A clock with a second hand is fine"
+    ]
+   ],
+   "before": [
+    "Mark the stage, the sound desk and the light desk with tape, using the stage plan.",
+    "Lay out the foyer table.",
+    "Check each mask and mat. Repair them or print spares.",
+    "Put the running order on the board: scenes 1 to 6.",
+    "Decide who reads for anyone who is absent. The narrator's part can be read by anybody, or by you."
+   ],
+   "safety": [
+    "Keep one light on and a clear path to the door at all times.",
+    "No smoke, water, salt or flames on stage. Tissue snow is swept up after every scene.",
+    "Only Stan falls. No jumping, lifting, pushing or fighting.",
+    "No strobes. Torches point at the stage, never at the audience.",
+    "Nobody has to act. Sound, light, snow, narration and timekeeping are all full jobs.",
+    "Warn the audience about loud sounds and darkness before you start."
+   ],
+   "explain": "An audience believes a scene when all the clues agree. If the hooves are low and slow, the shadow is huge, the light comes from below and the villagers lean away, the brain adds up the clues and sees a giant. One wrong clue, such as a late sound, can break the spell. That is why timing matters as much as the effects.",
+   "expect": "Expect the first scene to run long and the last to be the best. The science reveals should mention one real idea each: bigger, slower vibrations; still frames; near and small looks like far and big; air resistance or condensation; direction of light or spreading out; ratios; or stopping distance. Accept plain words. If a cue goes wrong and the crew keeps going, praise it, because that is what live performers do.",
+   "tips": [
+    "Keep the changeovers to 90 seconds. The next crew sets up while the last crew does its science reveal.",
+    "Sit near the light switch. You are the emergency stage crew.",
+    "Short of time? Drop the changeover, not the science reveal.",
+    "With fewer than six crews, you read the missing scenes as the narrator, with the class making the sounds.",
+    "Invite another class or the principal. An audience changes everything."
+   ],
+   "extension": "Write a 100-word review of the premiere for the school website. Mention one effect and the science that made it work.",
+   "home": "Stage one scene at home as a radio play, or write the story of what happens next.",
+   "keywords": [
+    [
+     "Dress rehearsal",
+     "A full practice with all the effects, just before the real show."
+    ],
+    [
+     "Run sheet",
+     "A list of everything that happens, in order."
+    ],
+    [
+     "Practical effect",
+     "An effect made for real in front of the camera or audience, not added by computer."
+    ],
+    [
+     "Illusion",
+     "Something that seems real but isn't."
+    ],
+    [
+     "Feedback",
+     "Comments that help someone to improve."
+    ]
+   ],
+   "folder": "L08",
+   "extras": [
+    {
+     "file": "run-sheet.pdf",
+     "title": "Premiere run sheet",
+     "note": "One per crew and one for the teacher",
+     "teacher": false
+    },
+    {
+     "file": "programme.pdf",
+     "title": "Programme",
+     "note": "One per person. Fold in half",
+     "teacher": false
+    },
+    {
+     "file": "ballot-papers.pdf",
+     "title": "Ballot papers",
+     "note": "24 votes. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "award-certificates.pdf",
+     "title": "Golden Fleece award certificates",
+     "note": "Six awards. One set per class",
+     "teacher": false
+    },
+    {
+     "file": "film-poster.pdf",
+     "title": "Film poster",
+     "note": "A3. Fill in the place and time",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  }
+ ]
+}

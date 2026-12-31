@@ -13,8 +13,18 @@ def pages(p):
         return sum(1 for n in zipfile.ZipFile(p).namelist() if re.fullmatch(r"ppt/slides/slide\d+\.xml", n))
     return int(re.search(r"Pages:\s+(\d+)", subprocess.run(["pdfinfo", p], capture_output=True, text=True, check=True).stdout)[1])
 
+UP = str.maketrans("0123456789.−-", "⁰¹²³⁴⁵⁶⁷⁸⁹·⁻⁻")
+
+def plain(t):
+    """The TY page shows set.json as plain text, so <sup> becomes real superscripts and other tags go."""
+    t = re.sub(r"<sup>(.*?)</sup>", lambda m: m[1].translate(UP), t)
+    return re.sub(r"</?(b|i|em|strong)>", "", t)
+
+def clean(v):
+    return plain(v) if isinstance(v, str) else [clean(x) for x in v] if isinstance(v, list) else v
+
 def main(src):
-    D = json.load(open(os.path.join(src, "set.json")))
+    D = json.loads(json.dumps(json.load(open(os.path.join(src, "set.json"))), ensure_ascii=False), object_hook=lambda o: {k: clean(v) for k, v in o.items()})
     if not re.fullmatch(r"[a-z]+(-[a-z]+)*", D["id"]): sys.exit("set id must be lower-case words joined by hyphens")
     files = ["shared/" + x["file"] for x in D.get("shared", [])]
     for l in D["lessons"]:
@@ -45,4 +55,4 @@ def main(src):
     open(hp, "w").write(re.sub(r"const TY=\{files:\d+\}", "const TY={files:%d}" % n, h))
     print("%s: %d lessons, %d files" % (D["title"], len(D["lessons"]), len(files)))
 
-main(sys.argv[1])
+if __name__ == "__main__": main(sys.argv[1])

@@ -1,0 +1,1451 @@
+{
+ "id": "robot-workshop",
+ "title": "Robot Workshop",
+ "kind": "module",
+ "icon": "🦾",
+ "blurb": "Teams become human robots, build toys that follow a secret program and make a robot arm powered by water. Then they give it a gripper and a sense of touch, and compete in the Robot Games.",
+ "big_idea": "A robot senses, thinks and acts, and people decide what it is for.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Module guide",
+   "note": "How to run the eight weeks, points, assessment and sources",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Shopping list, then every lesson",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print for a class of 24",
+   "teacher": true
+  },
+  {
+   "file": "rubric.pdf",
+   "title": "Rubric",
+   "note": "Five criteria, 20 marks",
+   "teacher": true
+  },
+  {
+   "file": "quiz-answers.pdf",
+   "title": "Quiz answers",
+   "note": "With a tiebreaker",
+   "teacher": true
+  },
+  {
+   "file": "engineers-logbook.pdf",
+   "title": "Engineer's Logbook",
+   "note": "Student booklet: one page a week, for the TY portfolio",
+   "teacher": false
+  },
+  {
+   "file": "role-cards.pdf",
+   "title": "Role cards",
+   "note": "One set per team, swapped every week",
+   "teacher": false
+  },
+  {
+   "file": "support-sheets.pdf",
+   "title": "Support sheets",
+   "note": "One page a lesson for students who want more structure",
+   "teacher": false
+  },
+  {
+   "file": "quiz.pdf",
+   "title": "End-of-module quiz",
+   "note": "15 questions",
+   "teacher": false
+  },
+  {
+   "file": "leaderboard.pdf",
+   "title": "Leaderboard",
+   "note": "A3 wall chart for bolts",
+   "teacher": false
+  },
+  {
+   "file": "certificate.pdf",
+   "title": "Certificate",
+   "note": "One for every student",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "folder": "L01",
+   "title": "Human Robots",
+   "topic": "Technology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "What does a machine need before we can call it a robot?",
+   "blurb": "Three students become one robot: one can only see, one can only think and one can only move. Getting three paper balls into a cup has never been so hard.",
+   "learn": [
+    "Explain what makes a machine a robot.",
+    "Act out the sense, think, act loop.",
+    "Show why robots need feedback."
+   ],
+   "hook": [
+    "Stand up for the robot",
+    "Read out three machines: a robot vacuum, a remote-control car and a washing machine.",
+    "Each time, students stand if they think it is a robot.",
+    "Ask one person standing and one person sitting to defend their choice. Do not settle it yet.",
+    "Say: \"You cannot agree. By the end of class you will have a test for it.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Stand up for the robot. Three machines, three votes."
+    ],
+    [
+     "5–15",
+     "Robot or not?",
+     "Form six workshops of four, name them and take role cards. Sort the 12 machine cards using the sense, think, act test."
+    ],
+    [
+     "15–37",
+     "Human robot",
+     "Each team becomes one robot and moves three paper balls into a cup. Three rounds: chat, code words, Mars delay."
+    ],
+    [
+     "37–45",
+     "The science",
+     "Explain the loop and feedback (slides). Go back to the washing machine."
+    ],
+    [
+     "45–53",
+     "Design a robot",
+     "Students choose a job and design a robot for it on the worksheet."
+    ],
+    [
+     "53–57",
+     "Logbook",
+     "Students fill in page 1 and write down Build Secret 1."
+    ],
+    [
+     "57–60",
+     "Exit ticket and tidy",
+     "Three quick questions."
+    ]
+   ],
+   "equipment": [
+    [
+     "Machine cards (machine-cards.pdf)",
+     "6 sets of 12",
+     "Print on card and cut out"
+    ],
+    [
+     "Paper or plastic cups",
+     "6",
+     ""
+    ],
+    [
+     "Scrap paper",
+     "18 sheets",
+     "Scrunched into balls, three per team"
+    ],
+    [
+     "Stopwatches or a clock",
+     "6 or 1",
+     "The Timer needs to see it"
+    ],
+    [
+     "Role cards (shared folder)",
+     "6 sets",
+     "Kept all module"
+    ],
+    [
+     "Engineer's Logbook (shared folder)",
+     "24",
+     "One each, kept all module"
+    ]
+   ],
+   "before": [
+    "Print and cut out the machine cards.",
+    "Set out six tables with space on all sides.",
+    "Print an Engineer's Logbook for each student and a set of role cards for each team."
+   ],
+   "safety": [
+    "The Motor keeps their eyes closed but stays in one place and moves only one hand. Nobody walks with their eyes closed.",
+    "Clear bags, bottles and anything sharp off the tables first.",
+    "The Timer calls \"Freeze!\" if anything looks unsafe.",
+    "Nobody touches the Motor. Orders are spoken only."
+   ],
+   "explain": "A robot senses what is around it, uses rules to decide what to do, and then acts. After it acts, it senses again to see what changed. This is called feedback, and it lets a robot fix its own mistakes. Slow messages break the loop: a radio signal takes between 3 and 22 minutes to reach Mars, so nobody can steer a rover live. It has to do some of the thinking itself.",
+   "expect": "Round 1 is noisy, but most teams get two or three balls in. Round 2 is slow at first, then often neater than Round 1. In Round 3 most teams get one ball or none, because the hand has moved on before the order arrives. Clear robots on the cards: robot vacuum, Mars rover, factory arm and self-driving taxi. The washing machine, automatic door and surgical robot are open to argument.",
+   "tips": [
+    "Watch for a Sensor who gives orders, such as \"move left\". The Sensor may only describe what is there, such as \"the ball is left of the hand\".",
+    "If a team finishes early, put the cup upside down on the table so that they have to turn it over first.",
+    "Engineers do not all agree on what counts as a robot. Accept any answer with a good reason."
+   ],
+   "extension": "Write the rules for a robot goalkeeper. Use three lines that start with IF.",
+   "home": "Find five machines at home and test each one: does it sense, think and act?",
+   "keywords": [
+    [
+     "Robot",
+     "A machine that can sense, make decisions and act."
+    ],
+    [
+     "Sensor",
+     "A part that detects something, such as light, touch or sound."
+    ],
+    [
+     "Processor",
+     "The part that follows the rules and decides. The \"brain\"."
+    ],
+    [
+     "Actuator",
+     "A part that makes something move, such as a motor."
+    ],
+    [
+     "Feedback",
+     "Checking what happened, then using that to decide what to do next."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "machine-cards.pdf",
+     "title": "Machine cards",
+     "note": "One set of 12 per team",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 team poster",
+     "note": "Optional, one per team",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "folder": "L02",
+   "title": "The Long Arm",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": false,
+   "big": "Why do robot arms struggle when they reach out?",
+   "blurb": "Balance coins to crack the rule behind every lever, then build a folding arm that shoots out and steals a ring from across the desk.",
+   "learn": [
+    "Find the rule that makes a lever balance.",
+    "Build an arm that turns a small squeeze into a long reach.",
+    "Explain why reaching out costs force."
+   ],
+   "hook": [
+    "The bottle challenge",
+    "Two volunteers each hold a full 500 ml bottle. One holds it close to the chest. The other holds it out at arm's length.",
+    "Ask the class to predict who gives up first. Stop after 60 seconds.",
+    "Ask: \"Same bottle, same weight. So why is one arm shaking?\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The bottle challenge. Same weight, but one arm shakes."
+    ],
+    [
+     "5–20",
+     "Balance lab",
+     "Pairs balance coins on a ruler and find the rule that links coins and distance."
+    ],
+    [
+     "20–44",
+     "Build the long arm",
+     "Each team builds a folding arm from eight card strips and paper fasteners."
+    ],
+    [
+     "44–49",
+     "Ring raid",
+     "Each team gets three tries to steal a paper ring from as far away as possible."
+    ],
+    [
+     "49–54",
+     "The science",
+     "Explain turning effect and why reach costs force (slides). Go back to the bottle."
+    ],
+    [
+     "54–57",
+     "Logbook",
+     "Page 2 and Build Secret 2."
+    ],
+    [
+     "57–60",
+     "Exit ticket and tidy",
+     "Three quick questions. Keep the arms for display."
+    ]
+   ],
+   "equipment": [
+    [
+     "30 cm rulers",
+     "12",
+     "One per pair"
+    ],
+    [
+     "Pencils and sticky tape",
+     "12 pencils, 6 rolls",
+     "Tape the pencil down so that it cannot roll"
+    ],
+    [
+     "2 cent coins",
+     "120",
+     "Ten per pair, all the same kind"
+    ],
+    [
+     "Stiff card (cereal box or 300 gsm)",
+     "About 12 A4 sheets",
+     "Two per team"
+    ],
+    [
+     "Paper fasteners",
+     "72",
+     "10 for each arm, plus spares"
+    ],
+    [
+     "Hole punch, or a pencil and Blu Tack",
+     "6",
+     "For making the holes"
+    ],
+    [
+     "Scissors",
+     "12",
+     ""
+    ],
+    [
+     "Strip template (strip-template.pdf)",
+     "6",
+     "Real size. Do not scale when printing"
+    ],
+    [
+     "Paper clips",
+     "12",
+     "The hook at the tip"
+    ],
+    [
+     "Paper rings, about 5 cm across",
+     "6",
+     "A strip of paper taped in a loop"
+    ],
+    [
+     "500 ml bottles of water",
+     "2",
+     "For the hook"
+    ]
+   ],
+   "before": [
+    "Print the strip template at 100% size and check that the holes are 13 cm apart.",
+    "Build one arm yourself. It takes about 15 minutes and shows you which joints jam.",
+    "Make the paper rings and count out the coins.",
+    "Short of time? Cut the strips and punch the holes yourself."
+   ],
+   "safety": [
+    "Scissors and pencil points: push holes into Blu Tack, never into a hand.",
+    "Paper fasteners have sharp ends. Fold them flat and count them back in.",
+    "The arm shoots out quickly. Never point it at a face.",
+    "Bottle challenge: stop as soon as it hurts. Nobody with an injured arm or shoulder takes part."
+   ],
+   "explain": "A lever turns around a pivot. The turning effect is the force multiplied by its distance from the pivot, so a small load far out can balance a big load close in. When a robot arm reaches three times further, the same load has three times the turning effect at the shoulder. The folding arm works the other way around: your hands move a little with a big force, and the tip moves a long way with a small force. You can gain distance or force, but never both.",
+   "expect": "On the ruler, coins × distance is the same on both sides. Real rulers can be out by about half a centimetre, because coins are wide and pencils are round. The folding arm stretches from about 20 cm to nearly 50 cm. While the handles close by about 8 cm, the tip moves nearly 30 cm, which is between three and four times as far. The tip feels weak, and that is the point.",
+   "tips": [
+    "Balance the empty ruler first. If it does not balance at 15 cm, slide it until it does and measure from there.",
+    "Measure to the middle of the coins, not the edge.",
+    "If the arm jams, loosen every fastener a little. Tight joints are the usual cause."
+   ],
+   "extension": "A robot arm holds 200 g at 10 cm from its shoulder. How far out could it hold 50 g with the same effort?",
+   "home": "Use a ruler and coins to test the lever rule, then hunt for levers in the kitchen.",
+   "keywords": [
+    [
+     "Lever",
+     "A stiff bar that turns around a point."
+    ],
+    [
+     "Pivot",
+     "The point that a lever turns around."
+    ],
+    [
+     "Load",
+     "The thing you are trying to move or hold."
+    ],
+    [
+     "Turning effect",
+     "Force × distance from the pivot. Also called a moment."
+    ],
+    [
+     "Linkage",
+     "Levers joined together to change a movement."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "strip-template.pdf",
+     "title": "Strip template",
+     "note": "Real size. Print at 100%, one per team",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 team poster",
+     "note": "Optional, one per team",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "folder": "L03",
+   "title": "Toys That Dance",
+   "topic": "Technology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 25,
+   "laptops": false,
+   "big": "How did machines follow a program before there were computers?",
+   "blurb": "Turn a handle and a cardboard character bobs, jumps or shivers. The secret program is hidden in the shape of a wheel.",
+   "learn": [
+    "Explain how a cam changes turning into up-and-down movement.",
+    "Match the shape of a cam to the dance it makes.",
+    "Build a moving toy that performs on cue."
+   ],
+   "hook": [
+    "The boy who writes",
+    "Say: \"In Switzerland there is a mechanical boy, finished in about 1774. He dips a pen in ink and writes any message up to 40 letters long. There is no electricity and no computer.\"",
+    "Ask: \"So where is the program?\" Take guesses.",
+    "Hold up a cardboard cam. Say: \"It is in shapes like this one. Today you write a program with scissors.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The boy who writes. Where is his program?"
+    ],
+    [
+     "5–13",
+     "Read the dance",
+     "Teams match four cams to four dance graphs."
+    ],
+    [
+     "13–43",
+     "Build a toy",
+     "Each team builds a box toy with one or two cams and a character."
+    ],
+    [
+     "43–49",
+     "Showtime",
+     "Each team performs for another team, who guess the cam without looking inside."
+    ],
+    [
+     "49–54",
+     "The science",
+     "Cams, followers and stored programs (slides)."
+    ],
+    [
+     "54–57",
+     "Logbook",
+     "Page 3 and Build Secret 3."
+    ],
+    [
+     "57–60",
+     "Exit ticket and tidy",
+     "Three quick questions."
+    ]
+   ],
+   "equipment": [
+    [
+     "Small strong boxes, about 20 × 15 × 10 cm",
+     "6",
+     "Shoebox size or a bit smaller. Cut off one long side"
+    ],
+    [
+     "Corrugated card",
+     "About 12 A4 pieces",
+     "For cams, follower discs and cranks"
+    ],
+    [
+     "Thin card and colouring pencils",
+     "6 sets",
+     "For the characters"
+    ],
+    [
+     "Wooden skewers, points cut off",
+     "24",
+     "One axle and one or two followers per team, plus spares"
+    ],
+    [
+     "Paper straws",
+     "24",
+     "Guides for the followers"
+    ],
+    [
+     "Cam templates (cam-templates.pdf)",
+     "6",
+     "Real size. Do not scale when printing"
+    ],
+    [
+     "Cam and dance sheet (cam-match.pdf)",
+     "6",
+     "One per team"
+    ],
+    [
+     "Blu Tack, sticky tape, glue sticks",
+     "6 of each",
+     ""
+    ],
+    [
+     "Coins",
+     "24",
+     "Extra weight on the follower discs"
+    ],
+    [
+     "Scissors",
+     "12",
+     ""
+    ]
+   ],
+   "before": [
+    "Cut the points off the skewers and one long side off each box.",
+    "Make two holes for the axle in each box, facing each other, about 5.5 cm up from the base.",
+    "Build one toy. Use it for the hook and to check your boxes.",
+    "Optional: cut out a spare set of cams for teams that run late."
+   ],
+   "safety": [
+    "Cut the points off the skewers before class.",
+    "Corrugated card is tough to cut. Cut away from your fingers and take your time.",
+    "Make holes by pushing into Blu Tack, never towards a hand.",
+    "If you use a glue gun, only the teacher uses it."
+   ],
+   "explain": "A cam is a shaped wheel. As it turns, the follower that rests on it goes up where the cam is wide and down where it is narrow. So the shape of the cam stores a set of moves, just as a program does. Change the cam and you change the dance. Machines used cams like this for centuries, and car engines still use them to open and close valves.",
+   "expect": "Matches: Dance 1 is the flower (C), Dance 2 is the off-centre circle (A), Dance 3 is the pear (D) and Dance 4 is the snail (B). The circle is the easiest cam to build with. The snail gives a slow rise and a sudden drop, but it jams if you turn it backwards. Most teams finish one cam, and quick teams manage two.",
+   "tips": [
+    "The follower disc must be wider than the cam is thick, or it slips off the side.",
+    "If the follower does not drop, tape a coin on top of the disc.",
+    "Fix the cam to the axle with a lump of Blu Tack on each side, or it will spin loose."
+   ],
+   "extension": "Design a cam that makes the toy jump twice in each turn, then rest.",
+   "home": "Read a cam as a program, then draw one of your own.",
+   "keywords": [
+    [
+     "Cam",
+     "A shaped wheel that pushes another part as it turns."
+    ],
+    [
+     "Follower",
+     "The part that rests on the cam and copies its shape as movement."
+    ],
+    [
+     "Axle",
+     "The rod that a wheel or cam turns on."
+    ],
+    [
+     "Crank",
+     "A handle that turns an axle."
+    ],
+    [
+     "Automaton",
+     "A machine that moves by itself and often looks alive. The plural is automata."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "cam-match.pdf",
+     "title": "Match the cams",
+     "note": "One per team",
+     "teacher": false
+    },
+    {
+     "file": "cam-templates.pdf",
+     "title": "Cam templates",
+     "note": "Real size. Print at 100%, one per team",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 team poster",
+     "note": "Optional, one per team",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "folder": "L04",
+   "title": "Water Muscles",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 30,
+   "laptops": false,
+   "big": "How can water make a robot arm strong?",
+   "blurb": "Fill two syringes, join them with a tube and you have a muscle. Teams build a water-powered arm that they will take all the way to the Robot Games.",
+   "learn": [
+    "Show that water passes on a push but air squashes.",
+    "Build a working hydraulic arm.",
+    "Use pressure to explain how a small push becomes a big one."
+   ],
+   "hook": [
+    "Beat the teacher",
+    "Join a 10 ml syringe to a 60 ml syringe with a tube full of water.",
+    "A volunteer pushes on the big one. You hold the small one with your thumb. You win easily.",
+    "Ask: \"Did I get stronger over the weekend? What is going on?\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Beat the teacher. A thumb beats a whole hand."
+    ],
+    [
+     "5–13",
+     "Air or water?",
+     "Teams try a pair of syringes with air, then fill them with water and get rid of the bubbles."
+    ],
+    [
+     "13–43",
+     "Build the arm",
+     "Build from the card: carton, arm, syringe, tube. Test it, then fix it."
+    ],
+    [
+     "43–49",
+     "Lift test",
+     "Hang a cup at the tip and add coins until the arm cannot lift it."
+    ],
+    [
+     "49–54",
+     "The science",
+     "Pressure, area and the hidden lever (slides)."
+    ],
+    [
+     "54–57",
+     "Logbook",
+     "Page 4 and Build Secret 4."
+    ],
+    [
+     "57–60",
+     "Exit ticket and pack down",
+     "Three quick questions. Label the arms and store them for Week 5."
+    ]
+   ],
+   "equipment": [
+    [
+     "10 ml plastic syringes, no needles",
+     "12, plus 1 for the hook",
+     "Two per team"
+    ],
+    [
+     "60 ml plastic syringe, no needle",
+     "1",
+     "For the hook"
+    ],
+    [
+     "Soft clear tubing, about 4 mm inside",
+     "6 pieces, 50 cm each, plus 1",
+     "Silicone aquarium airline tubing bends best"
+    ],
+    [
+     "Empty 1-litre milk or juice cartons, 7 × 7 cm base",
+     "6",
+     "Washed, with the tops cut off"
+    ],
+    [
+     "Strong corrugated card, 30 × 30 cm",
+     "6",
+     "The base"
+    ],
+    [
+     "Corrugated card strips, 35 × 3 cm",
+     "12",
+     "Two per arm. Cut along the ridges"
+    ],
+    [
+     "Sealed bags of sand or rice, 500 g",
+     "6",
+     "Weight for the carton"
+    ],
+    [
+     "Wooden skewers, points cut off",
+     "12",
+     "Two per team"
+    ],
+    [
+     "Strong tape, elastic bands, scissors, rulers",
+     "6 sets",
+     ""
+    ],
+    [
+     "Paper cups, string and 2 cent coins",
+     "6 cups, 6 strings, 120 coins",
+     "For the lift test. A 2 cent coin is about 3 g"
+    ],
+    [
+     "Basins of water and paper towels",
+     "3 or 6, 2 rolls",
+     "For filling the syringes"
+    ],
+    [
+     "Arm build card (arm-build-card.pdf)",
+     "6",
+     "One per team"
+    ]
+   ],
+   "before": [
+    "Collect the cartons in good time. Ask students to bring them in.",
+    "Cut the bases and the arm strips. Cut the strips along the ridges so that they stay stiff.",
+    "Check that the tubing fits tightly on the syringes.",
+    "Build one arm yourself, up to the end of Week 5. Allow 40 minutes."
+   ],
+   "safety": [
+    "Use new syringes with no needles. Nobody puts a syringe or tube in their mouth.",
+    "Point syringes at the basin, not at people. No squirting.",
+    "Mop up water at once and keep it away from plugs and sockets.",
+    "Make skewer holes on the bench, with Blu Tack behind the card.",
+    "Do not force a stuck plunger. The tube can pop off."
+   ],
+   "explain": "When you push one syringe, the water passes the push on to the other. The pressure is the same all through the water. A bigger piston has more area for that pressure to push on, so it gives a bigger force, but it moves a shorter distance. Air is different: it squashes, so some of your push is lost. In your arm the two syringes match, so force is not multiplied. The syringe pushes close to the pivot, so the tip moves a long way but can lift only a small load.",
+   "expect": "With air the second syringe feels springy and lags behind. With water it moves at once. The tip of the arm should swing up and down by about 25 cm. Expect roughly 50 to 150 g at the tip, which is about 15 to 50 two cent coins. If the cup hangs halfway along, the arm lifts roughly twice as much.",
+   "tips": [
+    "Fill under water: draw up 10 ml, fill the tube, push the second plunger fully in, then join them. Tap out the bubbles.",
+    "Fix the syringe to the carton last. Push its plunger right in, let the arm hang down, and tape the syringe where the plunger just meets the bar.",
+    "Loop an elastic band around the plunger and the bar, so that the syringe can pull the arm down as well as push it up."
+   ],
+   "extension": "A piston of 2 cm² is pushed with 8 N. It is joined to a piston of 10 cm². What force comes out?",
+   "home": "Work out some piston sums and spot hydraulics on your street.",
+   "keywords": [
+    [
+     "Hydraulics",
+     "Using a liquid to pass on a push."
+    ],
+    [
+     "Pressure",
+     "How much force acts on each square centimetre."
+    ],
+    [
+     "Piston",
+     "The part that slides inside a cylinder. In a syringe it is the end of the plunger."
+    ],
+    [
+     "Cylinder",
+     "The tube that a piston slides in."
+    ],
+    [
+     "Compress",
+     "To squash something into a smaller space."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "arm-build-card.pdf",
+     "title": "Arm build card",
+     "note": "One per team. Keep it for Week 5",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 team poster",
+     "note": "Optional, one per team",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "folder": "L05",
+   "title": "Get a Grip",
+   "topic": "Technology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": false,
+   "big": "Why is picking things up so hard for a robot?",
+   "blurb": "Build a gripper from a clothes peg, test which fingertips hold on best and fit it to your arm. Along the way, find out why a bag of coffee can be a robot hand.",
+   "learn": [
+    "Build a gripper that opens and closes on command.",
+    "Run a fair test on grip pads.",
+    "Explain why friction matters more than squeezing."
+   ],
+   "hook": [
+    "Oven glove Olympics",
+    "Two volunteers put on oven gloves and race to pick up five coins from a desk. The class counts down 30 seconds.",
+    "Ask: \"Why was that so hard? Your hands are just as strong as before.\"",
+    "Say: \"You could not feel the coins and your fingertips could not grip. Most robots have both problems.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Oven glove Olympics. Strong hands, no grip."
+    ],
+    [
+     "5–10",
+     "The coffee hand",
+     "Show the vacuum-packed coffee and explain the jamming gripper."
+    ],
+    [
+     "10–32",
+     "Build the gripper",
+     "Peg, lolly-stick jaws, string and bendy straw. Fit it to the arm."
+    ],
+    [
+     "32–47",
+     "Pad test",
+     "Test three fingertips: bare wood, elastic bands and sponge. Add water to the cup until it slips."
+    ],
+    [
+     "47–52",
+     "The science",
+     "Friction, levers and why industrial grippers hold on (slides)."
+    ],
+    [
+     "52–56",
+     "Logbook",
+     "Page 5 and Build Secret 5."
+    ],
+    [
+     "56–60",
+     "Exit ticket and tidy",
+     "Three quick questions. Store the arms."
+    ]
+   ],
+   "equipment": [
+    [
+     "Arms from Week 4",
+     "6",
+     ""
+    ],
+    [
+     "Wooden clothes pegs with strong springs",
+     "12",
+     "One per team, plus spares"
+    ],
+    [
+     "Wooden lolly sticks",
+     "24",
+     "Two per gripper, plus spares"
+    ],
+    [
+     "Corrugated card, 9 × 8 cm",
+     "6",
+     "The hand plate"
+    ],
+    [
+     "String",
+     "6 pieces, 60 cm each",
+     "Smooth string slides best"
+    ],
+    [
+     "Bendy straws",
+     "6",
+     "They guide the string around a corner"
+    ],
+    [
+     "Elastic bands and thin sponge",
+     "30 bands, 1 sponge cloth",
+     "The grip pads"
+    ],
+    [
+     "Smooth plastic strips, 2 × 10 cm, with a hole at one end",
+     "6",
+     "Cut from a plastic folder. The test piece"
+    ],
+    [
+     "Paper cups, string, paper clips",
+     "6 of each",
+     "Hang the cup from the strip"
+    ],
+    [
+     "Water, and 10 ml syringes or measuring cylinders",
+     "6",
+     "1 ml of water is 1 g"
+    ],
+    [
+     "Trays and paper towels",
+     "6, 1 roll",
+     "Under the pad test"
+    ],
+    [
+     "Vacuum-packed ground coffee",
+     "1 small pack",
+     "Unopened, hard as a brick"
+    ],
+    [
+     "Oven gloves and coins",
+     "2 pairs, 10 coins",
+     "For the hook"
+    ],
+    [
+     "Gripper build card (gripper-card.pdf)",
+     "6",
+     "One per team"
+    ]
+   ],
+   "before": [
+    "Buy a hard, vacuum-packed brick of coffee and leave it sealed.",
+    "Cut the plastic strips and punch a hole in each.",
+    "Build one gripper and fit it to your own arm.",
+    "Put out the arms, build cards and kit."
+   ],
+   "safety": [
+    "Pegs and elastic bands: no snapping and no pinching. Nobody ties string around fingers.",
+    "Use strong glue or tape, not superglue.",
+    "Mop up drips from the pad test.",
+    "The coffee is for the demonstration only. Nobody tastes it. Keep the bag closed around anyone with a coffee allergy."
+   ],
+   "explain": "Friction is the force that stops surfaces sliding. It depends on how rough or rubbery the surfaces are and on how hard they are pressed together. A robot that squeezes harder may crush the object, so engineers improve the fingertips instead. The jaws are also levers: longer jaws open wider but squeeze less. This gripper is held shut by a spring, so if somebody lets go of the string it does not drop its load. Some factory grippers are built the same way for safety.",
+   "expect": "Bare wood on smooth plastic slips first. Elastic bands and sponge usually hold two or three times as much, but pegs vary a lot, so compare results within a team. Longer jaws hold less. Strings that rub on the bend in the straw are the most common reason for a gripper that will not open.",
+   "tips": [
+    "Get the peg opening and closing on the desk before fitting it to the arm.",
+    "The jaws must open sideways, like a crab's claw, so lay the peg flat on its side.",
+    "Knot the string around the end of the free leg and add a dab of glue or tape so that it cannot slide off."
+   ],
+   "extension": "Your gripper has to lift a ripe strawberry. What would you change, and why?",
+   "home": "Test how well five surfaces grip, using a ruler and a coin.",
+   "keywords": [
+    [
+     "Gripper",
+     "The \"hand\" at the end of a robot arm."
+    ],
+    [
+     "Friction",
+     "The force that stops two surfaces sliding past each other."
+    ],
+    [
+     "Jaws",
+     "The parts of a gripper that close on an object."
+    ],
+    [
+     "Fair test",
+     "A test where you change only one thing."
+    ],
+    [
+     "Fail-safe",
+     "Designed to stay safe if something goes wrong."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "gripper-card.pdf",
+     "title": "Gripper build card",
+     "note": "One per team",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 team poster",
+     "note": "Optional, one per team",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "folder": "L06",
+   "title": "Robot Senses",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "How does a robot know what is happening?",
+   "blurb": "Turn foil, card and a buzzer into a sense of touch. Then set your sensor to guard the treasure while another team tries to steal it.",
+   "learn": [
+    "Build a sensor that switches a circuit on.",
+    "Write an IF, THEN rule for a sensor.",
+    "Explain the difference between a miss and a false alarm."
+   ],
+   "hook": [
+    "Do not touch",
+    "Before class, put a finished press sensor under a cloth on a chair, with the buzzer hidden.",
+    "Ask a volunteer to sit down, or drop a book on it. BUZZ!",
+    "Ask: \"How did the chair know?\" Lift the cloth and show the foil and sponge."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Do not touch. The chair that knows."
+    ],
+    [
+     "5–12",
+     "Make it buzz",
+     "Teams join the battery and buzzer, then find out what makes the circuit work."
+    ],
+    [
+     "12–32",
+     "Build a press sensor",
+     "Build it, then test it 10 times. This becomes the big red button for the Robot Games."
+    ],
+    [
+     "32–46",
+     "The heist",
+     "Teams use a press, lift or tilt sensor to guard an object. Another team has 90 seconds to steal it."
+    ],
+    [
+     "46–52",
+     "The science",
+     "Circuits, rules, misses and false alarms (slides)."
+    ],
+    [
+     "52–56",
+     "Logbook",
+     "Page 6 and Build Secret 6."
+    ],
+    [
+     "56–60",
+     "Exit ticket and pack down",
+     "Three quick questions. Take the batteries out. Keep the sensors."
+    ]
+   ],
+   "equipment": [
+    [
+     "3 V buzzers",
+     "6",
+     "Red wire to the + side"
+    ],
+    [
+     "2 × AA battery holders with batteries",
+     "6",
+     ""
+    ],
+    [
+     "Wires with crocodile clips",
+     "18, plus spares",
+     "Three per team"
+    ],
+    [
+     "Kitchen foil",
+     "1 roll",
+     ""
+    ],
+    [
+     "Stiff card",
+     "12 A5 pieces",
+     "Two per team"
+    ],
+    [
+     "Washing-up sponge, about 1 cm thick",
+     "3",
+     "Cut into 2 cm squares, four per team"
+    ],
+    [
+     "Glue sticks, tape, scissors",
+     "6 sets",
+     ""
+    ],
+    [
+     "Cardboard tubes or clear cups",
+     "6",
+     "For tilt sensors"
+    ],
+    [
+     "\"Treasure\": a small beanbag or a full 330 ml can",
+     "6",
+     "It must be heavy enough to hold a strip of card down"
+    ],
+    [
+     "Sensor build card (sensor-card.pdf)",
+     "6",
+     "One per team"
+    ],
+    [
+     "Stopwatch",
+     "1",
+     "For the heist"
+    ]
+   ],
+   "before": [
+    "Build a press sensor and hide it for the hook.",
+    "Test every buzzer and battery.",
+    "Cut the sponge into squares and check the thickness: if it is too thick the foil will not meet.",
+    "Clear space so that teams can move between tables."
+   ],
+   "safety": [
+    "Use AA batteries only. Never use the mains.",
+    "Do not join the two ends of a battery with foil or a bare wire. It gets hot.",
+    "Take the batteries out at the end.",
+    "Heist rules: no running, no throwing and no touching people.",
+    "Some students find buzzers stressful. Warn the class, keep buzzes short and put tape over the buzzer hole to make it quieter."
+   ],
+   "explain": "A circuit works only when it is a complete loop. In the press sensor, sponge holds two sheets of foil apart. When you press, the sheets touch, the loop closes and the buzzer sounds. The rule is: IF pressed THEN buzz. Every sensor makes mistakes. A miss is when something happens and the sensor stays quiet. A false alarm is when it goes off for no reason. Making a sensor more sensitive gives fewer misses, but more false alarms.",
+   "expect": "A good press sensor scores 9 or 10 out of 10. The usual faults are sponge that is too thick, foil that is torn or glued over, and foil sheets that touch all the time. In the heist the lift sensor is the hardest to beat. Expect false alarms when somebody bumps the table: that is the best teaching moment.",
+   "tips": [
+    "Check the circuit first by touching two bare clips together. If that does not buzz, the problem is not the sensor.",
+    "Glue the foil shiny side up and leave a tail of foil for the clip. Glue on top of foil stops it working.",
+    "Buzzers work only one way round. Swap the wires if there is no sound."
+   ],
+   "extension": "Draw a circuit that buzzes only if two press sensors are pressed at the same time.",
+   "home": "Go on a sensor hunt and decide which mistake matters more: a miss or a false alarm.",
+   "keywords": [
+    [
+     "Sensor",
+     "A part that detects something and sends a signal."
+    ],
+    [
+     "Circuit",
+     "A complete loop that electricity can flow around."
+    ],
+    [
+     "Switch",
+     "A gap in a circuit that can be opened and closed."
+    ],
+    [
+     "Miss",
+     "Something happened, but the sensor did not notice."
+    ],
+    [
+     "False alarm",
+     "The sensor went off, but nothing had happened."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "sensor-card.pdf",
+     "title": "Sensor build card",
+     "note": "One per team",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 team poster",
+     "note": "Optional, one per team",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "folder": "L07",
+   "title": "The Robot Hearing",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "A robot can do the job. But should it?",
+   "blurb": "A nursing home wants three robots that lift, chat and watch. Six groups with very different views make their case at a town hearing, and then the class votes.",
+   "learn": [
+    "Weigh up what robots should and should not do.",
+    "Argue a point of view using facts from a case.",
+    "Write a clear rule for robots in public places."
+   ],
+   "hook": [
+    "Would you let it?",
+    "Point to one wall for YES and the other for NO. Students move, or point if space is tight.",
+    "Read out: \"Would you let a robot bring your dinner? Cut your hair? Mind your baby cousin? Operate on you?\"",
+    "Ask one person at each side for a reason. Say: \"Same robot, different job. So where is your line?\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Would you let it? Four questions, two walls."
+    ],
+    [
+     "5–14",
+     "Sort the jobs",
+     "Teams sort 12 job cards: robot, person, or both together."
+    ],
+    [
+     "14–22",
+     "Prepare",
+     "Each team gets a role in the Carrigbeg hearing and plans a one-minute speech."
+    ],
+    [
+     "22–42",
+     "The hearing",
+     "Six speeches of one minute, with one or two questions after each. Then everybody votes."
+    ],
+    [
+     "42–50",
+     "Robot rules",
+     "Each team writes one rule. The class votes for its top three."
+    ],
+    [
+     "50–56",
+     "Logbook",
+     "Page 7 and Build Secret 7."
+    ],
+    [
+     "56–60",
+     "Exit ticket and tidy",
+     "Three quick questions. Check that the arms are ready for next week."
+    ]
+   ],
+   "equipment": [
+    [
+     "Job cards (job-cards.pdf)",
+     "6 sets of 12",
+     "Print on card and cut out"
+    ],
+    [
+     "Case file and role cards (hearing-pack.pdf)",
+     "6 case files, 1 set of roles",
+     "One role per team"
+    ],
+    [
+     "Voting slips (last page of the same file)",
+     "24",
+     ""
+    ],
+    [
+     "Large paper or sticky notes",
+     "6",
+     "For the robot rules"
+    ],
+    [
+     "Stopwatch and a bell",
+     "1 of each",
+     "Keeps the speeches short"
+    ],
+    [
+     "Box for the votes",
+     "1",
+     ""
+    ]
+   ],
+   "before": [
+    "Print the hearing pack. Cut out the roles and the voting slips.",
+    "Set the room up like a town hearing, with a speaker's spot at the front.",
+    "Check for students whose family members live in care, and let them choose their role."
+   ],
+   "safety": [
+    "No practical risks. Keep the walkways clear for the hook.",
+    "Some students have a relative in care, or have lost one. Mention the topic beforehand and let students step out.",
+    "Students play a role, so judge the argument and not the person.",
+    "Carrigbeg and its nursing home are invented."
+   ],
+   "explain": "A robot does what it was built and programmed to do. It cannot be blamed, so people have to decide who is responsible when something goes wrong. Good questions to ask are: Is it safe? Who does it help? Who loses out? What does it record? Can a person say no? In the EU, some uses are already against the law. Since February 2025, for example, schools and employers may not use AI to read people's emotions, except for medical or safety reasons.",
+   "expect": "Most classes vote for \"yes, with conditions\". Strong conditions include: no cameras in bedrooms, a person always in charge of lifting, residents can refuse, and no staff cuts. In the job sort, cleaning and searching collapsed buildings usually go to robots. Minding a baby and keeping somebody company cause the most argument.",
+   "tips": [
+    "Ring the bell at one minute, every time. Short speeches keep the energy up.",
+    "If a team is quiet, ask the question printed at the bottom of its role card.",
+    "Take the vote on paper. Students often vote differently when nobody is watching."
+   ],
+   "extension": "A self-driving delivery robot knocks over a cyclist. Who is responsible: the owner, the maker, the programmer or the robot? Argue for one.",
+   "home": "Interview somebody older than you about robots, then write your own rule.",
+   "keywords": [
+    [
+     "Ethics",
+     "Working out what is right and wrong, and why."
+    ],
+    [
+     "Responsible",
+     "Being the one who has to answer for what happens."
+    ],
+    [
+     "Privacy",
+     "Being able to choose what others know about you."
+    ],
+    [
+     "Consent",
+     "Agreeing freely, when you know what you are agreeing to."
+    ],
+    [
+     "Stakeholder",
+     "Anybody who is affected by a decision."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "job-cards.pdf",
+     "title": "Job cards",
+     "note": "One set of 12 per team",
+     "teacher": false
+    },
+    {
+     "file": "hearing-pack.pdf",
+     "title": "Hearing pack",
+     "note": "Case file, six role cards and voting slips",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 team poster",
+     "note": "Optional, one per team",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "folder": "L08",
+   "title": "Robot Games",
+   "topic": "Technology",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "Whose robot can do the job?",
+   "blurb": "The arms are built, the grippers are ready and the button is waiting. Three events, one design talk and a winner.",
+   "learn": [
+    "Control a robot as a team, under pressure.",
+    "Improve a machine using test results.",
+    "Explain a design clearly to an audience."
+   ],
+   "hook": [
+    "Robots, take your places",
+    "Set the room up as an arena, with the leaderboard on the wall. Play some music if you can.",
+    "Announce each team and its robot like a sports commentator.",
+    "Every robot has a pit check with games-checklist.pdf. No ticks, no games."
+   ],
+   "plan": [
+    [
+     "0–4",
+     "Hook",
+     "Robots, take your places. Announce the teams."
+    ],
+    [
+     "4–14",
+     "Pit stop",
+     "Teams finish the checklist, make their fixes and do one practice lift."
+    ],
+    [
+     "14–38",
+     "The games",
+     "Three rounds of 8 minutes. Teams pair up: one competes while the other referees, then they swap."
+    ],
+    [
+     "38–50",
+     "Design talks",
+     "Six talks: 90 seconds each and 30 seconds to change over."
+    ],
+    [
+     "50–55",
+     "The results",
+     "Add up the scores and give out the certificates."
+    ],
+    [
+     "55–60",
+     "Looking back",
+     "Page 8 of the Logbook and the exit questions. Take the robots apart or show them off."
+    ]
+   ],
+   "equipment": [
+    [
+     "Finished robot arms and grippers",
+     "6",
+     "From Weeks 4 and 5"
+    ],
+    [
+     "Press sensors with buzzers and batteries",
+     "3 working ones, plus spares",
+     "From Week 6. The big red button"
+    ],
+    [
+     "Arena sheets (arena.pdf)",
+     "3 sets of 2 pages",
+     "One set for each pair of teams"
+    ],
+    [
+     "Objects, each about 3 cm wide",
+     "5 for each arena",
+     "Cork stood on its end, foil ball, sponge cube, folded paper cube, marker lid"
+    ],
+    [
+     "Repair kit: tape, string, syringes, skewers, pegs, water",
+     "1 box",
+     "For the pit stop"
+    ],
+    [
+     "Score sheets (score-sheet.pdf)",
+     "6",
+     "One per referee team"
+    ],
+    [
+     "Games checklists (games-checklist.pdf)",
+     "6",
+     "One per team"
+    ],
+    [
+     "Stopwatches",
+     "3",
+     "One for each arena"
+    ],
+    [
+     "Certificates (shared folder)",
+     "24",
+     "Print on card"
+    ],
+    [
+     "Towels",
+     "6",
+     ""
+    ]
+   ],
+   "before": [
+    "Set up three arenas on smooth tables, with one team on each side.",
+    "Top up the water in any syringe that has leaked.",
+    "Test the three best press sensors.",
+    "Invite an audience: another class, the principal or some first years.",
+    "Keep your own robot ready as a spare."
+   ],
+   "safety": [
+    "Mop up leaks at once, and keep the water away from the batteries and from plugs.",
+    "Keep faces back from moving arms and skewer ends.",
+    "The audience stays behind a line.",
+    "Count the batteries, skewers and syringes back in."
+   ],
+   "explain": "Each robot uses everything from the module. Your hands on the syringe and string are its muscles, and its joints are levers. Your eyes are its sensors and your brain is its processor. That makes it a remote-controlled machine, not a true robot. To become one, it would have to sense and decide for itself.",
+   "expect": "Pressing the button is the easiest event. The rescue is harder: teams need to talk to each other and take turns. The bullseye rewards slow, steady work. Good talks name a real test result and one change. The total is out of 25: 15 for the games and 10 for the talk.",
+   "tips": [
+    "Keep the rounds strict. Four minutes a team, then swap, with a loud countdown.",
+    "The person on the base may slide and turn it by the back edge. Nobody may touch the arm, the jaws or the objects.",
+    "If a robot breaks, the team can borrow the spare and still earn full marks for the talk."
+   ],
+   "extension": "List three things you would add to turn your arm into a true robot.",
+   "home": "Write the design talk for your own robot, real or imagined.",
+   "keywords": [
+    [
+     "Operator",
+     "The person who controls a machine."
+    ],
+    [
+     "Iteration",
+     "Making something better by testing it and changing it, again and again."
+    ],
+    [
+     "Autonomous",
+     "Able to work by itself, without a person in control."
+    ],
+    [
+     "Precision",
+     "Being exact, and able to do it again."
+    ],
+    [
+     "Payload",
+     "The thing that a robot carries."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "games-checklist.pdf",
+     "title": "Games checklist",
+     "note": "One per team",
+     "teacher": false
+    },
+    {
+     "file": "arena.pdf",
+     "title": "Arena sheets",
+     "note": "Two pages for each of the three arenas",
+     "teacher": false
+    },
+    {
+     "file": "score-sheet.pdf",
+     "title": "Score sheet",
+     "note": "One per team, filled in by the referees",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 team poster",
+     "note": "Optional, one per team",
+     "teacher": false
+    }
+   ]
+  }
+ ]
+}

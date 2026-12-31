@@ -1,0 +1,1376 @@
+{
+ "id": "future-city",
+ "title": "Future City",
+ "kind": "module",
+ "icon": "🏙️",
+ "blurb": "Teams plan an Irish city for the year 2100. They test ideas about ground, homes, water, power, walking and rain, then build a model and defend it at City Hall.",
+ "big_idea": "A good city works for everyone in it, even on its worst day.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Module guide",
+   "note": "How to run the eight weeks, votes, assessment and sources",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Shopping list, then every lesson",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print for a class of 24",
+   "teacher": true
+  },
+  {
+   "file": "rubric.pdf",
+   "title": "Rubric",
+   "note": "Five criteria, 20 marks",
+   "teacher": true
+  },
+  {
+   "file": "quiz-answers.pdf",
+   "title": "Quiz answers",
+   "note": "With a tiebreaker",
+   "teacher": true
+  },
+  {
+   "file": "street-walk-guide.pdf",
+   "title": "Street walk guide",
+   "note": "Optional walk near the school, with a record sheet",
+   "teacher": true
+  },
+  {
+   "file": "city-plan.pdf",
+   "title": "City Plan",
+   "note": "Student booklet: one page a week, for the TY portfolio",
+   "teacher": false
+  },
+  {
+   "file": "role-cards.pdf",
+   "title": "Role cards",
+   "note": "One set per team, swapped every week",
+   "teacher": false
+  },
+  {
+   "file": "support-sheets.pdf",
+   "title": "Support sheets",
+   "note": "One page a lesson for students who want more structure",
+   "teacher": false
+  },
+  {
+   "file": "quiz.pdf",
+   "title": "End-of-module quiz",
+   "note": "15 questions",
+   "teacher": false
+  },
+  {
+   "file": "leaderboard.pdf",
+   "title": "Leaderboard",
+   "note": "A3 wall chart for votes",
+   "teacher": false
+  },
+  {
+   "file": "certificate.pdf",
+   "title": "Certificate",
+   "note": "One for every student",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "folder": "L01",
+   "title": "Where Would You Build It?",
+   "topic": "Earth and space",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": false,
+   "big": "Where is the best place to build a new city?",
+   "blurb": "Six sites, four secret reports and no perfect answer. Teams test the ground, score each site and defend their choice for a brand new Irish city.",
+   "learn": [
+    "Read a map to find good and bad places to build.",
+    "Test how well different ground holds up a load.",
+    "Use evidence to choose between two good options."
+   ],
+   "hook": [
+    "Six pins in a map",
+    "Show the map of Inver Nua. Say: \"It is the year 2100. Ireland needs a new city for 60,000 people, about the size of Waterford today. You are going to plan it.\"",
+    "Everybody points to one site, with no discussion. Count the votes and write them on the board.",
+    "Say: \"Remember your vote. Most people change it.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Six pins in a map. Everybody votes for a site before they know anything about it."
+    ],
+    [
+     "5–12",
+     "Form your city team",
+     "Teams of four. Name the city, take role cards and hand out the City Plan booklets. Explain the mission: seven weeks of planning, then a public hearing at City Hall."
+    ],
+    [
+     "12–25",
+     "Sink test",
+     "Teams push the same load into compost, sand and gravel, and measure how far it sinks."
+    ],
+    [
+     "25–45",
+     "The four reports",
+     "Hand out one report every five minutes: ground, water, travel, nature and people. Teams score every site from 0 to 3 each time."
+    ],
+    [
+     "45–53",
+     "Stand by your site",
+     "Students stand at the wall sign for their site. One reason each, then a last chance to move."
+    ],
+    [
+     "53–57",
+     "City Plan",
+     "Students fill in page 1 and write down City Rule 1."
+    ],
+    [
+     "57–60",
+     "Exit ticket and tidy",
+     "Three quick questions. Empty the cups back into the tubs."
+    ]
+   ],
+   "equipment": [
+    [
+     "Map of Inver Nua (site-map.pdf)",
+     "6",
+     "A3 if you can, one per team"
+    ],
+    [
+     "Report cards (site-reports.pdf)",
+     "6 sets of 4",
+     "Cut out. Keep the four reports in separate piles"
+    ],
+    [
+     "Site signs, numbers 1 to 6",
+     "1 set",
+     "Write them on scrap paper"
+    ],
+    [
+     "Clear plastic cups or small beakers",
+     "18",
+     "Three per team"
+    ],
+    [
+     "Compost, play sand and small gravel",
+     "About 1.5 litres of each",
+     "Damp the compost first"
+    ],
+    [
+     "Glue sticks with the lid on",
+     "6",
+     "The \"building\""
+    ],
+    [
+     "Kitchen scales that read up to 2 kg",
+     "6",
+     "Or 3, shared by two teams"
+    ],
+    [
+     "Rulers",
+     "6",
+     ""
+    ],
+    [
+     "Role cards and City Plan booklets (shared folder)",
+     "6 sets and 24",
+     "Kept all module"
+    ]
+   ],
+   "before": [
+    "Fill 18 cups to the same height, about 7 cm: 6 with damp compost, 6 with sand, 6 with gravel. Do not press the compost down.",
+    "Try the sink test once yourself.",
+    "Cut out the report cards and sort them into four piles.",
+    "Stick site signs 1 to 6 around the room.",
+    "Print a City Plan booklet for each student."
+   ],
+   "safety": [
+    "Do not breathe in dust from compost or dry sand. Keep both slightly damp, and keep faces back.",
+    "Wash hands after touching compost.",
+    "Push straight down and slowly, so the cup does not tip. One student holds the cup.",
+    "Sweep up spilled sand and gravel at once. It is slippery."
+   ],
+   "explain": "A building pushes down on the ground. Firm gravel and rock spread that load well. Peat and loose compost are full of water and air, so they squash and the building sinks. Water matters too: a city needs clean water nearby, but it must stay above floods. Real planners never find a perfect site. They collect evidence, compare the options and decide which problems they can live with.",
+   "expect": "Sink test: compost sinks the most (often 2 to 4 cm), sand sinks a little and gravel hardly moves. Your numbers depend on how damp and loose each one is. Sites 3 and 5 come out on top, close to level, so expect a real argument. Site 3 has the best water but no railway. Site 5 has the railway but covers the best farmland. Site 6 comes next. Sites 1, 2 and 4 each have a serious problem. Either 3 or 5 is a good answer with reasons.",
+   "tips": [
+    "Hand out the reports one at a time. The scores should swing, and that is the fun of it.",
+    "If a team says that two sites are equal, ask which problem would be cheaper to fix.",
+    "Every team plans its own city, so teams can choose different sites."
+   ],
+   "extension": "Each square on the map is 500 m wide. How big is the whole map in square kilometres?",
+   "home": "Score three sites for a new playground and choose the best one.",
+   "keywords": [
+    [
+     "Site",
+     "The piece of land where something is built."
+    ],
+    [
+     "Flood plain",
+     "Flat land beside a river that fills with water in a flood."
+    ],
+    [
+     "Foundation",
+     "The part under a building that spreads its weight into the ground."
+    ],
+    [
+     "Peat",
+     "Dark, wet soil made from dead plants. It is soft and squashes easily."
+    ],
+    [
+     "Trade-off",
+     "Giving up one good thing to get another."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "site-map.pdf",
+     "title": "Map of Inver Nua",
+     "note": "One per team, A3 if you can",
+     "teacher": false
+    },
+    {
+     "file": "site-reports.pdf",
+     "title": "Site report cards",
+     "note": "One set of 4 per team",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 team poster",
+     "note": "Optional, one per team",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "folder": "L02",
+   "title": "Squeeze Them In",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "How do you fit everyone in and still leave room to breathe?",
+   "blurb": "Forty households, one plot of land and not enough room. Teams juggle houses, flats, streets and grass until everybody has a home that suits them.",
+   "learn": [
+    "Work out how many homes a city needs.",
+    "Compare ways of housing people using density.",
+    "Design a street that suits different people."
+   ],
+   "hook": [
+    "The big squeeze",
+    "Hold up the plot sheet from the homes kit. Say: \"This is a piece of your city, about two thirds of a football pitch. Forty households want to live here. Can everyone have a house with a garden?\"",
+    "Hands up for yes, then for no.",
+    "Say: \"You have 22 minutes to prove it.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The big squeeze. Can 40 households all have a house with a garden on one small plot?"
+    ],
+    [
+     "5–13",
+     "How many homes?",
+     "Work out together how many homes a city of 60,000 needs. Teams meet the eight households."
+    ],
+    [
+     "13–35",
+     "Squeeze them in",
+     "Teams cut out the homes and arrange them on the plot until they have 40 homes and keep all five rules."
+    ],
+    [
+     "35–43",
+     "Street inspection",
+     "Teams swap desks, check each other's five rules and count the score."
+    ],
+    [
+     "43–53",
+     "What's going on?",
+     "Density sums, then shadows: why a tower needs space around it, above all in an Irish winter."
+    ],
+    [
+     "53–57",
+     "City Plan",
+     "Page 2 and City Rule 2."
+    ],
+    [
+     "57–60",
+     "Exit ticket and tidy",
+     "Three quick questions. Stick the best layout down and keep it for Week 7."
+    ]
+   ],
+   "equipment": [
+    [
+     "Plot and home pieces (homes-kit.pdf)",
+     "6 sets",
+     "Plot on paper, homes on coloured card if you can"
+    ],
+    [
+     "Household cards (household-cards.pdf)",
+     "6 sets of 8",
+     "Cut out"
+    ],
+    [
+     "Scissors",
+     "12",
+     ""
+    ],
+    [
+     "Glue sticks",
+     "6",
+     "Only for the final layout"
+    ],
+    [
+     "Colouring pencils",
+     "6 sets",
+     "Green for grass, grey for streets"
+    ],
+    [
+     "Calculators",
+     "6",
+     "Basic ones, not phones"
+    ]
+   ],
+   "before": [
+    "Print the homes kit. Print at 100%, not \"fit to page\", so that each square is 1 cm.",
+    "Cut out the household cards.",
+    "Make one layout yourself. The answer key shows one that works."
+   ],
+   "safety": [
+    "Scissors: cut sitting down, and pass them handle first.",
+    "Talk about homes with care. Some students may be living in emergency housing, or be worried about it. Never ask students to describe their own home."
+   ],
+   "explain": "Density means how many homes there are on each hectare of land. A hectare is 10,000 square metres, a bit bigger than a football pitch. Houses with big gardens give low density, so the city spreads out and swallows fields. Flats fit many homes on a small patch, which leaves room for parks. Height has a cost: in Dublin on the shortest day the midday Sun is only about 13 degrees above the horizon, so a building 24 metres tall throws a shadow of about 100 metres.",
+   "expect": "With houses alone, nobody gets near 40. The usual answer is one tower (24 homes), one low block (8) and eight terraced houses: 40 homes, with 67 green squares left. One tower, two low blocks and six terraced houses gives 46 homes and 63 green squares. City sums: 60,000 ÷ 2.74 is about 21,900 homes. The plot is 0.48 hectares, so 40 homes is about 83 homes per hectare.",
+   "tips": [
+    "Do not tell teams that they need the tower. Let them run out of room first.",
+    "The street can be a straight line, an L or a loop, as long as every home touches it.",
+    "Keep the finished layouts. They become the plan for the model in Week 7."
+   ],
+   "extension": "At 83 homes per hectare, how many hectares do 21,900 homes need? What about 23 homes per hectare, with houses only?",
+   "home": "Design a small street on squared paper for five different households.",
+   "keywords": [
+    [
+     "Household",
+     "The people who live together in one home."
+    ],
+    [
+     "Density",
+     "How many homes there are on each hectare of land."
+    ],
+    [
+     "Hectare",
+     "10,000 square metres, such as a square 100 m by 100 m."
+    ],
+    [
+     "Step-free",
+     "You can get in without climbing any steps."
+    ],
+    [
+     "Footprint",
+     "The area of ground that a building covers."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "homes-kit.pdf",
+     "title": "Homes kit",
+     "note": "Plot and home pieces, one per team. Print at 100%",
+     "teacher": false
+    },
+    {
+     "file": "household-cards.pdf",
+     "title": "Household cards",
+     "note": "One set of 8 per team",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 team poster",
+     "note": "Optional, one per team",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "folder": "L03",
+   "title": "Pipe Dreams",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "How does water get to every home without a pump?",
+   "blurb": "A bottle on a shelf, a few tubes and three thirsty districts. Teams build a gravity water system, share the water fairly, then find out what one small leak costs.",
+   "learn": [
+    "Explain how height pushes water through pipes.",
+    "Share water fairly between high and low districts.",
+    "Measure a leak as a percentage."
+   ],
+   "hook": [
+    "No pump, no plug",
+    "Fill the bottle of your demo network and let go of the tube. Water runs into the cup.",
+    "Ask: \"What is pushing it? There is no pump and no electricity.\"",
+    "Lift the end of the tube until it is level with the water in the bottle. The flow stops. Ask: \"Why?\" Take three ideas and do not judge them."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "No pump, no plug. Lift the tube until the water stops."
+    ],
+    [
+     "5–10",
+     "Show the kit",
+     "Point out the tank, the T-pieces and the pegs that work as valves. Agree who mops up."
+    ],
+    [
+     "10–30",
+     "Build and share",
+     "Teams build a network for three districts at three heights, then adjust it until each one gets a fair share."
+    ],
+    [
+     "30–42",
+     "The leak",
+     "Swap the link pipe for an old pipe with a hole. Measure how much water never arrives."
+    ],
+    [
+     "42–52",
+     "What's going on?",
+     "Height and pressure, then the leak sums for your city and for Ireland."
+    ],
+    [
+     "52–57",
+     "City Plan and mop up",
+     "Page 3 and City Rule 3. Dry the benches and the floor."
+    ],
+    [
+     "57–60",
+     "Exit ticket",
+     "Three quick questions."
+    ]
+   ],
+   "equipment": [
+    [
+     "500 ml plastic bottles with the bottom cut off",
+     "6",
+     "The water tanks, used upside down"
+    ],
+    [
+     "Aquarium airline tubing, about 4 mm inside",
+     "10 metres",
+     "Cut into lengths, see below"
+    ],
+    [
+     "Aquarium T-pieces to fit the tubing",
+     "12",
+     "Two per team, plus a few spares"
+    ],
+    [
+     "Clamp stands",
+     "6",
+     "Or tape the tank to a stack of boxes"
+    ],
+    [
+     "Blu Tack",
+     "1 pack",
+     "Seals the tube into the bottle cap"
+    ],
+    [
+     "Clothes pegs",
+     "18",
+     "The valves"
+    ],
+    [
+     "Measuring cylinders, 100 ml",
+     "6",
+     ""
+    ],
+    [
+     "Plastic cups or 250 ml beakers",
+     "18",
+     "The three districts"
+    ],
+    [
+     "Boxes or books, about 4 cm and 10 cm high",
+     "6 of each",
+     "Middle Town and Hilltop"
+    ],
+    [
+     "Trays, jugs, towels and a mop",
+     "6 trays",
+     "Water will spill"
+    ],
+    [
+     "Network build card (network-card.pdf)",
+     "6",
+     "One per team"
+    ]
+   ],
+   "before": [
+    "Cut the bottom off each bottle. Make a hole in each cap that the tube just fits through.",
+    "For each team, cut tubes of 30 cm (main pipe), 30 cm (link pipe) and three of 25 cm (district pipes). Push one end of the main pipe 1 cm through the cap and seal both sides with Blu Tack.",
+    "Make six \"old pipes\": 30 cm of tube with one small notch, about 2 mm wide, snipped halfway along. Hide them.",
+    "Build one network and test it. Change the height of the tank if it runs too fast or too slowly."
+   ],
+   "safety": [
+    "Water and electricity: keep sockets, plugs and laptops well away.",
+    "Mop up spills straight away. Wet floors are the main risk in this lesson.",
+    "Cut bottles can be sharp. Put tape over the edges.",
+    "Never suck on a tube to start the flow.",
+    "Goggles are not needed, but keep faces away from open tube ends."
+   ],
+   "explain": "Water in a high tank presses down on the water in the pipes. The bigger the height between the tank and the tap, the greater the pressure and the faster the flow. A hilltop tap is closer to the level of the tank, so it gets less. That is why real water towers and reservoirs sit on high ground. Closing a valve a little slows the flow to one place and leaves more for the others. A leak lets water escape all day and all night, even when every tap is turned off.",
+   "expect": "At first the Harbour cup, which is lowest, fills fastest, and Hilltop gets least. To even it out, teams peg the Harbour pipe partly closed, or raise the tank. Within 20 ml of each other is a very good result. The old pipe usually loses between 10% and 40%, depending on the notch. Sums: 60,000 people at about 130 litres each need 7.8 million litres a day. If 36% leaks away, the city must treat about 12 million litres.",
+   "tips": [
+    "Fill the pipes and get rid of air bubbles before the first measured run. Tap the tube to move them.",
+    "A peg halfway along its grip pinches less than a peg at the tip.",
+    "Drip, Drip, Drip in Climate Action Lab looks at saving water in school. This lesson is about getting water there."
+   ],
+   "extension": "A town loses 36% of its water. How many litres must it send out so that 640 litres arrive?",
+   "home": "Trace how water gets to your tap, and do two leak sums.",
+   "keywords": [
+    [
+     "Gravity",
+     "The force that pulls everything, including water, downwards."
+    ],
+    [
+     "Water pressure",
+     "How hard water pushes. It gets bigger the deeper you go."
+    ],
+    [
+     "Reservoir",
+     "A lake or tank that stores water for people to use."
+    ],
+    [
+     "Valve",
+     "A part that opens or closes to control flow."
+    ],
+    [
+     "Leakage",
+     "Water that escapes from pipes before it reaches anyone."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "network-card.pdf",
+     "title": "Network build card",
+     "note": "One per team",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 team poster",
+     "note": "Optional, one per team",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "folder": "L04",
+   "title": "Keep the Lights On",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "Can a city run all day on power that comes and goes?",
+   "blurb": "Teams buy a power system for their city with 26 coins, then face a storm, a freezing calm and a heatwave. One bad choice and the lights go out.",
+   "learn": [
+    "Read a graph of electricity demand through a day.",
+    "Match supply and demand hour by hour.",
+    "Explain why a city needs a mix of power sources."
+   ],
+   "hook": [
+    "The kettle moment",
+    "Say: \"It is a freezing Wednesday in January. The whole country breaks its electricity record. What time is it?\"",
+    "Every student writes down a time. Line up in order of guess, if there is room.",
+    "Reveal: 5:47 in the evening, on 8 January 2025. Ask what everybody is doing at that time."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The kettle moment. Guess the time that Ireland broke its electricity record."
+    ],
+    [
+     "5–13",
+     "A day in the city",
+     "Read the demand graph. Teams work out what causes each rise and fall."
+    ],
+    [
+     "13–20",
+     "Go shopping",
+     "Teams spend up to 26 coins on power cards."
+    ],
+    [
+     "20–40",
+     "Three test days",
+     "Teams run their city through a windy day, a cold still day and a sunny day, block by block."
+    ],
+    [
+     "40–48",
+     "Upgrade",
+     "Swap any two kinds of card, stay under 26 coins and run the cold, still day again."
+    ],
+    [
+     "48–53",
+     "What's going on?",
+     "Why one source is never enough. Batteries, cables and moving demand."
+    ],
+    [
+     "53–57",
+     "City Plan",
+     "Page 4 and City Rule 4."
+    ],
+    [
+     "57–60",
+     "Exit ticket and tidy",
+     "Three quick questions. Return the cards."
+    ]
+   ],
+   "equipment": [
+    [
+     "Power cards (power-cards.pdf)",
+     "6 sets of 16",
+     "Cut out"
+    ],
+    [
+     "Day cards (same file, last page)",
+     "1 set of 3",
+     "Reveal them one at a time"
+    ],
+    [
+     "Calculators",
+     "12",
+     "Basic ones, not phones"
+    ],
+    [
+     "Coins, counters or paper clips",
+     "6 sets of about 30",
+     "Optional. Move them to show the battery level"
+    ]
+   ],
+   "before": [
+    "Print the power cards on card and cut them out.",
+    "Play one day yourself using the example in the answer key, so that you can explain the battery row.",
+    "Draw a results table on the board: six teams, three days."
+   ],
+   "safety": [
+    "No practical hazards. If you talk about blackouts, some students or relatives may depend on powered medical equipment, so treat it with care."
+   ],
+   "explain": "Electricity has to be made at the same moment it is used. Demand is low at night, rises in the morning and peaks at about 5 to 7 in the evening, when people get home, cook and turn on lights and heating. Wind and Sun do not follow that pattern. A steady city uses a mix: wind and solar when they are there, batteries to save the extra, cables to share power with other countries, a source that can be switched on when needed, and smart switches that move jobs like car charging to the middle of the night.",
+   "expect": "Nearly every city stays lit on the windy day and the sunny day. The cold, still day catches most teams, usually between 16:00 and midnight. A city with only wind, solar and batteries goes dark there. Cities that work have about four steady cards (cables and biogas) or three steady cards with batteries and wind. One city that stays lit in all 18 blocks: 2 wind farms, 2 batteries, 1 cable and 2 biogas stations, for 25 coins.",
+   "tips": [
+    "Do the first block of the windy day together on the board.",
+    "Split the work: two students run the day and two check it, then swap.",
+    "The numbers are invented for the game. The pattern is real."
+   ],
+   "extension": "Your city uses 120 MW at its peak and has 60,000 people. How many watts is that each?",
+   "home": "Keep a one-day diary of what uses electricity at home, and move one job away from the peak.",
+   "keywords": [
+    [
+     "Demand",
+     "How much electricity people are using at one moment."
+    ],
+    [
+     "Supply",
+     "How much electricity is being made at one moment."
+    ],
+    [
+     "Peak",
+     "The time of highest demand."
+    ],
+    [
+     "Megawatt (MW)",
+     "One million watts. Enough to run about 500 kettles at once."
+    ],
+    [
+     "Interconnector",
+     "A cable that lets two countries share electricity."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "power-cards.pdf",
+     "title": "Power cards and day cards",
+     "note": "One set of 16 per team, and one set of day cards for the class",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 team poster",
+     "note": "Optional, one per team",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "folder": "L05",
+   "title": "Fifteen Minutes on Foot",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "Can everyone reach what they need without a car?",
+   "blurb": "Teams measure how fast people really walk, then place schools, clinics and parks so that nobody is left out. Then a bridge closes, and everything changes.",
+   "learn": [
+    "Measure walking speed and turn it into a distance.",
+    "Plan services so that every neighbourhood can reach them.",
+    "Spot who gets left out of a plan."
+   ],
+   "hook": [
+    "Four minutes from the door",
+    "Say: \"Think of the nearest place to your home where you could buy a carton of milk. Could you walk there and back in half an hour?\"",
+    "Hands up for yes, no and not sure. In a rural school, expect plenty of no, and say that this is normal for the countryside.",
+    "Ask: \"What about somebody aged 85? What about you with a broken leg?\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Four minutes from the door. Who could walk to a shop, and who could not?"
+    ],
+    [
+     "5–17",
+     "How fast do people walk?",
+     "Teams time a 10-metre walk three ways and work out each speed."
+    ],
+    [
+     "17–40",
+     "Place the services",
+     "Teams put three schools, three clinics and two parks on the map of the new city, then count who can reach them."
+    ],
+    [
+     "40–48",
+     "The bridge closes",
+     "The only bridge shuts for repairs. Teams find out who is cut off and choose where to build a footbridge."
+    ],
+    [
+     "48–53",
+     "What's going on?",
+     "Streets are longer than straight lines. A good city is planned for the slowest walker."
+    ],
+    [
+     "53–57",
+     "City Plan",
+     "Page 5 and City Rule 5."
+    ],
+    [
+     "57–60",
+     "Exit ticket and tidy",
+     "Three quick questions."
+    ]
+   ],
+   "equipment": [
+    [
+     "City map (city-map.pdf)",
+     "6",
+     "A3 if you can, one per team"
+    ],
+    [
+     "Service tokens (same file, page 2)",
+     "6 sets of 8",
+     "Cut out"
+    ],
+    [
+     "Stopwatches",
+     "6",
+     "Not phones"
+    ],
+    [
+     "Metre stick or measuring tape",
+     "2",
+     "To mark the 10-metre walk"
+    ],
+    [
+     "Masking tape",
+     "1 roll",
+     "Start and finish lines"
+    ],
+    [
+     "Heavy school bags",
+     "6",
+     "For the shopping walk"
+    ],
+    [
+     "Calculators",
+     "6",
+     "Basic ones, not phones"
+    ]
+   ],
+   "before": [
+    "Mark two or three 10-metre lanes with tape, in the corridor or the hall.",
+    "Print the city map and cut out the service tokens.",
+    "Look at the answer key: it shows one plan that reaches everybody with schools."
+   ],
+   "safety": [
+    "Walk, do not run. Keep the lanes clear of bags and doors.",
+    "Carrying a bag: no heavier than a normal school bag. Anyone with an injury can be the timekeeper.",
+    "The slow walk is there to learn from, not to make fun of anyone. Do not act out a disability."
+   ],
+   "explain": "Speed is distance divided by time. A healthy adult walks at about 1.2 to 1.4 metres a second, so in 15 minutes they cover about 1,100 metres. Many people over 65 walk at about 0.9 metres a second and cover only about 800 metres. People also have to follow streets and cross rivers at bridges, so the real walk is longer than a straight line on the map. If you plan for the slowest walker, the city works for everybody.",
+   "expect": "Normal walks are about 1.2 to 1.5 metres a second. Heel-to-toe walks are far slower. On the map, three well-placed schools can reach all 9 neighbourhoods within 4 squares. Three clinics can reach at most 8 of 9 within 3 squares, so nobody gets everything. Two parks can reach at most 8 of 9 within 4 squares. The best possible total is 25. Scores of 19 or more are very good. When the bridge closes, anyone who used it to reach a service is cut off.",
+   "tips": [
+    "Count squares like a rook in chess: along and up, never diagonal.",
+    "Ask each team to name the one neighbourhood that they left out, and what they would say to the people there.",
+    "Traffic Jam! is a separate one-off lesson that goes well with this one."
+   ],
+   "extension": "Neighbourhoods C and H are about 1.5 km apart in a straight line. How far is the walk along the streets, using the bridge?",
+   "home": "Make a map of the walks from your own front door.",
+   "keywords": [
+    [
+     "Speed",
+     "How far something travels in a certain time."
+    ],
+    [
+     "Service",
+     "Something people need, such as a school, a clinic or a library."
+    ],
+    [
+     "Neighbourhood",
+     "A small part of a town where people live."
+    ],
+    [
+     "Accessible",
+     "Easy for everyone to reach and use."
+    ],
+    [
+     "Detour",
+     "A longer way around."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "city-map.pdf",
+     "title": "City map and service tokens",
+     "note": "One per team, A3 if you can",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 team poster",
+     "note": "Optional, one per team",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "folder": "L06",
+   "title": "Sponge City",
+   "topic": "Environment",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "Where does the rain go when the ground is covered in concrete?",
+   "blurb": "Teams pour a cloudburst onto roads, gravel, soil and green roofs, then design a street that can swallow a storm without flooding.",
+   "learn": [
+    "Compare how different surfaces deal with heavy rain.",
+    "Run a fair test and share data with other teams.",
+    "Design a street that slows water down."
+   ],
+   "hook": [
+    "Two hours of rain",
+    "Say: \"On 2 July 2011, a storm hit Copenhagen. In about two hours, roughly two months of rain fell. Basements, main roads and even a hospital were flooded.\"",
+    "Ask: \"The rain stopped after two hours. Why did it do so much damage?\"",
+    "Take three ideas. Look for: it had nowhere to go."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Two hours of rain. Why did one storm do so much damage?"
+    ],
+    [
+     "5–20",
+     "Test the surfaces",
+     "Every team tests bare road. Then each team tests one other surface, so that two teams test each one."
+    ],
+    [
+     "20–25",
+     "Share the data",
+     "Fill in the class table. Which surface slows the water the most?"
+    ],
+    [
+     "25–41",
+     "Design a sponge street",
+     "Teams spend up to 12 coins on layers and build a street in their bottle."
+    ],
+    [
+     "41–46",
+     "The big storm",
+     "All six designs get the same storm. The lowest run-off in 10 seconds wins."
+    ],
+    [
+     "46–53",
+     "What's going on?",
+     "Soak, store and slow. Work out how much rain lands on a car park."
+    ],
+    [
+     "53–57",
+     "City Plan",
+     "Page 6 and City Rule 6."
+    ],
+    [
+     "57–60",
+     "Exit ticket and tidy",
+     "Three quick questions. Used soil and gravel go in the bucket, never down the sink."
+    ]
+   ],
+   "equipment": [
+    [
+     "2-litre plastic bottles, cut in half",
+     "6",
+     "The top is turned upside down and stands in the bottom half"
+    ],
+    [
+     "Gauze, netting or a piece of old tights",
+     "6 pieces",
+     "Tied over the neck to hold the layers in"
+    ],
+    [
+     "Elastic bands",
+     "6",
+     ""
+    ],
+    [
+     "Kitchen sponges, cut into 2 cm cubes",
+     "6 sponges",
+     "Rinsed and squeezed out. These are the green roof"
+    ],
+    [
+     "Small gravel, rinsed",
+     "About 1.5 litres",
+     "Permeable paving"
+    ],
+    [
+     "Compost or soil, damp",
+     "About 1.5 litres",
+     "Garden or park"
+    ],
+    [
+     "Plastic cups with small holes in the bottom",
+     "6",
+     "The rain cloud"
+    ],
+    [
+     "Measuring cylinders, 100 ml",
+     "6",
+     ""
+    ],
+    [
+     "Stopwatches",
+     "6",
+     "Not phones"
+    ],
+    [
+     "Trays, jugs and towels",
+     "6 of each",
+     ""
+    ],
+    [
+     "Bucket for used soil and gravel",
+     "1",
+     "Reuse it on a flower bed"
+    ]
+   ],
+   "before": [
+    "Cut the bottles and tie gauze over each neck. Tape the cut edges.",
+    "Make each rain cup: about 10 holes, each 2 mm wide, made with a skewer. 150 ml should fall in 8 to 10 seconds.",
+    "Rinse the gravel until the water runs clear. Dampen the compost and squeeze out the sponges.",
+    "Run bare road and sponge once yourself."
+   ],
+   "safety": [
+    "Mop up spills straight away.",
+    "Cut plastic edges can be sharp. Tape them, and let the teacher do the cutting.",
+    "Keep compost damp so there is no dust. Wash your hands afterwards.",
+    "Keep water away from sockets."
+   ],
+   "explain": "Rain that lands on soil and plants soaks in and moves slowly. Rain that lands on roofs and roads runs straight off, so it all reaches the drains at the same time and they overflow. A sponge city copies nature. Green roofs, rain gardens, gravel paving and parks that are allowed to flood soak up some water, store some and slow down the rest. Warmer air can hold more water, so very heavy downpours are expected more often in Ireland.",
+   "expect": "Bare road lets nearly all of the water through straight away. Gravel holds back a little and slows it a little. Damp compost slows it a lot and drips for minutes. Sponge usually holds the most, until it is full. The best street designs mix sponge near the top with compost and gravel underneath. Car park sum: 135 mm of rain on one hectare is 1,350 cubic metres, over half of a 50-metre swimming pool.",
+   "tips": [
+    "Damp soil and sponge work better than bone-dry ones. Very dry compost can repel water.",
+    "Do not press the compost down, or water will sit on top.",
+    "Pour the same way every time: that is the fair test."
+   ],
+   "extension": "60 mm of rain falls on a flat school roof of 2,000 m². How many litres is that?",
+   "home": "Find the hard and soft surfaces around you and plan one rain garden.",
+   "keywords": [
+    [
+     "Run-off",
+     "Rain that flows over the surface instead of soaking in."
+    ],
+    [
+     "Permeable",
+     "Lets water pass through."
+    ],
+    [
+     "Impermeable",
+     "Does not let water through, like a road or a roof."
+    ],
+    [
+     "Rain garden",
+     "A dip full of plants that catches rain and lets it soak away."
+    ],
+    [
+     "Cloudburst",
+     "A very heavy fall of rain in a short time."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "street-card.pdf",
+     "title": "Sponge street card",
+     "note": "Test steps and shop prices, one per team",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 team poster",
+     "note": "Optional, one per team",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "folder": "L07",
+   "title": "Build Your City",
+   "topic": "Technology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": false,
+   "big": "Can you turn six rules into one real place?",
+   "blurb": "Cardboard, glue and 35 minutes. Teams build a scale model of their city centre that has to pass a ten-point inspection.",
+   "learn": [
+    "Use a scale to make model buildings the right size.",
+    "Turn ideas from six lessons into one design.",
+    "Plan jobs and time as a team."
+   ],
+   "hook": [
+    "How tall is a person?",
+    "Hold up a full-size cereal box. Say: \"In this model, 1 centimetre stands for 5 metres. If this box were a building, how tall would it be?\"",
+    "Take guesses, then measure it. A 30 cm box would be 150 metres tall.",
+    "Say: \"That would be about 50 storeys. Scale matters.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "How tall is a person? If the box were a building, it would be 150 metres tall."
+    ],
+    [
+     "5–13",
+     "Plan it",
+     "Teams do the scale sums, sketch the model and give everyone a job."
+    ],
+    [
+     "13–48",
+     "Build",
+     "Teams build on an A2 base. Call out the time at 10, 20 and 30 minutes."
+    ],
+    [
+     "48–53",
+     "Inspection",
+     "Teams swap models and check the ten points."
+    ],
+    [
+     "53–57",
+     "City Plan",
+     "Page 7 and City Rule 7."
+    ],
+    [
+     "57–60",
+     "Exit ticket and tidy",
+     "Put models somewhere safe. All scraps go in the recycling."
+    ]
+   ],
+   "equipment": [
+    [
+     "A2 card or the side of a large box, about 60 cm × 42 cm",
+     "6",
+     "The base"
+    ],
+    [
+     "Clean cardboard: cereal boxes, tubes, egg boxes",
+     "2 bags",
+     "Ask students to bring some in"
+    ],
+    [
+     "Coloured paper and card",
+     "1 pack",
+     "Grass, water, roofs and solar panels"
+    ],
+    [
+     "Scissors",
+     "12",
+     ""
+    ],
+    [
+     "Glue sticks and sticky tape",
+     "6 of each",
+     ""
+    ],
+    [
+     "Rulers and pencils",
+     "12",
+     ""
+    ],
+    [
+     "Kitchen sponges",
+     "3",
+     "Green ones make good trees and green roofs"
+    ],
+    [
+     "String and straws",
+     "Some",
+     "Water pipes, power lines and bridges"
+    ],
+    [
+     "Inspection sheets (inspection-sheet.pdf)",
+     "6",
+     "One per team"
+    ],
+    [
+     "Best layouts from Week 2",
+     "6",
+     "The plan for the homes"
+    ]
+   ],
+   "before": [
+    "Ask students a week ahead to bring in clean cardboard.",
+    "Cut the bases to size.",
+    "Print the inspection sheets.",
+    "Find a safe place to keep six models until next week."
+   ],
+   "safety": [
+    "Scissors only, no craft knives. The teacher can cut thick card beforehand.",
+    "No hot glue guns for students.",
+    "Keep the floor clear of scraps, because card is slippery.",
+    "Pack away sharp things before models are carried."
+   ],
+   "explain": "A scale model shrinks everything by the same amount. Here 1 cm stands for 5 m, which is a scale of 1 to 500. Because everything shrinks by the same amount, you can see real problems on the model: a tower that puts a park in shadow, or a clinic that is too far from the flats. Fixing a mistake in cardboard is quick and nearly free. Fixing it in concrete is not.",
+   "expect": "Scale sums: one storey of 3 m is 0.6 cm, an 8-storey tower is 4.8 cm, a 12 m bus is 2.4 cm and an adult is about 0.3 cm. Most teams make buildings far too tall, so check the first one early. Models are rough after 35 minutes, and that is fine. A good model shows where people live, how they move, and where the water and power come from.",
+   "tips": [
+    "Start with the big things: river, street and park. Then the homes. Details come last.",
+    "At 20 minutes, ask: \"Which rule can I not see yet?\"",
+    "No time for everything? Labels on paper flags are fine."
+   ],
+   "extension": "The Spire in Dublin is 121 metres tall. How tall would it be in your model?",
+   "home": "Draw or build one building to scale and work out its real size.",
+   "keywords": [
+    [
+     "Scale",
+     "How much smaller the model is than the real thing."
+    ],
+    [
+     "Model",
+     "A small copy that helps you test an idea."
+    ],
+    [
+     "Storey",
+     "One floor of a building."
+    ],
+    [
+     "Landmark",
+     "A building or place that everyone recognises."
+    ],
+    [
+     "Inspection",
+     "A careful check against a list."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "inspection-sheet.pdf",
+     "title": "Inspection sheet",
+     "note": "One per team",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 team poster",
+     "note": "Optional, one per team",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "folder": "L08",
+   "title": "City Hall",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "Would people want to live in your city?",
+   "blurb": "Six cities, one public hearing and a room full of citizens with awkward questions. The best answers win the vote.",
+   "learn": [
+    "Present a design clearly in two minutes.",
+    "Answer hard questions using evidence.",
+    "Judge other people's ideas fairly."
+   ],
+   "hook": [
+    "All rise",
+    "Set the room up as City Hall: models around the walls, a table and chairs at the front, a \"Public hearing\" sign on the door.",
+    "Deal out the citizen cards. Each student is now a citizen of Inver Nua, as well as a planner.",
+    "Read out the opening line: \"This public hearing is now in session. The people of 2100 want to know: is this a good place to live?\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: all rise",
+     "Open the hearing and deal out the citizen cards."
+    ],
+    [
+     "5–10",
+     "Last rehearsal",
+     "Teams practise the pitch out loud and choose who says what."
+    ],
+    [
+     "10–40",
+     "The hearings",
+     "Six teams, five minutes each: two minutes to pitch, two for questions from citizens and one to change over."
+    ],
+    [
+     "40–46",
+     "The vote",
+     "Citizens place their votes beside the best cities, but not their own."
+    ],
+    [
+     "46–51",
+     "The result",
+     "Count the votes, add the judges' scores and give out the certificates."
+    ],
+    [
+     "51–57",
+     "Looking back",
+     "Page 8 of the City Plan and a quick chat: what would you change in your own town?"
+    ],
+    [
+     "57–60",
+     "Exit ticket and tidy",
+     "Three quick questions."
+    ]
+   ],
+   "equipment": [
+    [
+     "City models",
+     "6",
+     "From Week 7"
+    ],
+    [
+     "Citizen cards (citizen-cards.pdf)",
+     "24",
+     "One per student"
+    ],
+    [
+     "Voting tokens: counters, buttons or paper squares",
+     "72",
+     "Three per student"
+    ],
+    [
+     "Paper cups",
+     "6",
+     "Ballot boxes, one beside each model"
+    ],
+    [
+     "Judge's sheets (judge-sheet.pdf)",
+     "1 per judge",
+     "Optional"
+    ],
+    [
+     "Stopwatch and a bell",
+     "1 of each",
+     ""
+    ],
+    [
+     "Certificates (shared folder)",
+     "24",
+     "Print on card"
+    ]
+   ],
+   "before": [
+    "Invite judges if you can: the principal, a local councillor or somebody from the council's planning office.",
+    "Print and cut out the citizen cards. Print the certificates.",
+    "Set out the models with a paper cup beside each.",
+    "Put up the names of the six cities."
+   ],
+   "safety": [
+    "Keep the walkway around the models clear.",
+    "Questions must be about the plan, never about the person.",
+    "Let nervous students speak from cards, sit down or answer one question instead of pitching."
+   ],
+   "explain": "In Ireland, councils must ask the public before they change the plan for a county or city, and anyone can write in. The law says that children and groups who speak for children can send in their views too. Good planning needs evidence, but it also needs the people who will live there. They notice things that experts miss.",
+   "expect": "Strong pitches show how the City Rules fit together, such as a park that is also a sponge. Good answers use evidence: \"We tested it, and...\" or \"The Week 5 map showed...\". It is also fine to say \"We did not think of that, and we would fix it by...\". Judges score each city out of 25.",
+   "tips": [
+    "Ring the bell at two minutes, even in the middle of a sentence. It keeps things fair.",
+    "If questions dry up, choose a citizen card and ask it yourself.",
+    "Photograph the models with the school camera for the TY portfolio before they go in the recycling."
+   ],
+   "extension": "Write a 60-word letter to your real council about one thing you would change.",
+   "home": "Write a short submission to your own council about one change where you live.",
+   "keywords": [
+    [
+     "Public hearing",
+     "A meeting where people can ask about a plan and give their views."
+    ],
+    [
+     "Submission",
+     "A letter or message that gives your view on a plan."
+    ],
+    [
+     "Councillor",
+     "A person elected to make decisions for a local area."
+    ],
+    [
+     "Evidence",
+     "Facts and results that back up what you say."
+    ],
+    [
+     "Compromise",
+     "An answer that gives each side part of what it wants."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "citizen-cards.pdf",
+     "title": "Citizen cards",
+     "note": "24 cards, one per student",
+     "teacher": false
+    },
+    {
+     "file": "judge-sheet.pdf",
+     "title": "Judge's sheet",
+     "note": "One per judge",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 team poster",
+     "note": "Optional, one per team",
+     "teacher": false
+    }
+   ]
+  }
+ ]
+}

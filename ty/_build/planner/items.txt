@@ -391,3 +391,69 @@ Dust mask|HW|R|: dust mask*
 Dog hair and a scrap of fake fur|HOME|S|small bag: dog hair*; fake fur*
 Twigs and moss|HOME|S|box:
 School camera (optional)|SCH|R|:
+Frozen blackberries|SM|C|g: frozen blackberries
+Raisins (small box)|SM|S|box: raisins
+Plain crisps, rice cakes and melba toast|SM|S|pack of each:
+Milk chocolate (bar)|SM|S|bar: milk chocolate
+Instant mashed potato flakes|SM|S|pack:
+Porridge oats|SM|C|g:
+Peppermint essence and vanilla extract|SM|S|bottle of each:
+Ketchup|SM|S|bottle: ketchup
+Cola (330 ml cans)|SM|C|cans: cola
+Lemons|SM|C|: lemons
+Fresh leafy twigs, such as rosemary|SM|C|sprigs:
+Cabbage|SM|C|:
+Cling film for wrapping (roll)|SM|S|roll:
+Glycerine|SM|C|ml: glycerine
+Clear nail varnish|SM|S|bottles: clear nail varnish
+Takeaway tubs, 500 ml|SM|R|:
+Guar gum|ON|S|small bag: guar gum
+Petroleum jelly|PH|C|g:
+Fragrance-free moisturising cream|PH|S|tub:
+Surgical spirit or methylated spirits|PH|C|ml:
+Triangular bandages, or 1 m squares of cloth|PH|R|: triangular bandages*
+Essential oils (lemon, lavender, cedarwood)|PH|S|bottle of each:
+Beeswax pellets|ON|C|g:
+Air-activated hand warmer|DS|C|:
+Hook-and-loop tape|CR|C|m:
+Poster paint, green, washable|CR|S|bottle: washable poster paint*
+Fine black pens|CR|R|: fine black pens
+Silver mirror card (A4)|CR|C|sheets:
+Beads and sequins (tub)|CR|S|tub:
+Coloured cellophane or sweet wrappers|CR|S|pack:
+Googly eyes|CR|S|bag:
+Clear plastic craft balls that open in two, 8 cm|CR|R|:
+Stretchy jersey sheets, about 2 m wide|HOME|R|:
+Dominoes|DS|R|:
+Toy cars|HOME|R|: toy cars
+Small bells or a buzzer|DS|R|:
+Plastic forks|DS|R|:
+Small wind-up or pull-back toys|DS|C|:
+Click pens that unscrew|HOME|R|:
+Old soft toy|HOME|R|:
+Old tights|HOME|C|pairs:
+Butter knives|HOME|R|:
+Kitchen tongs|HOME|R|:
+Empty crisp tubes|HOME|R|:
+Seashells to crush|HOME|S|handful:
+Milk or juice cartons, 1 litre, empty|HOME|R|:
+Milk cartons, 2 litre, empty, with handles|HOME|R|: empty 2 litre milk cartons*
+Clean tins, about 7 cm wide|HOME|R|:
+Cotton reels|HOME|R|: cotton reels
+Push-up sports caps from water bottles|HOME|R|:
+Sweeping brush|SCH|R|: sweeping brush
+Bricks or 2 kg weights|HW|R|:
+Galvanised (zinc-coated) nails|HW|R|: galvanised*
+Steel wool, no soap|HW|C|pads: steel wool*
+Smooth broom handles|HW|R|: smooth broom*
+Smooth rope, 8 mm|HW|R|m: smooth rope*
+Aquarium T-pieces to fit the tubing|ON|R|:
+Buzzers, 3 V|ON|R|:
+Newton meters|LAB|R|: newton met*
+Bar magnets|LAB|R|: bar magnets
+Direction compass|LAB|R|: compass; real compass
+Iron filings|LAB|S|small pot:
+Iron(II) sulfate|LAB|C|g:
+Mounted needles|LAB|R|:
+1 kg masses, or bags of sugar|LAB|R|: 1 kg masses
+Pulleys|LAB|R|: pulleys

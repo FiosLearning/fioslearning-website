@@ -23,9 +23,9 @@ NOT_BOUGHT = re.compile(
     r"wall space|fan station|tables and cloths|projector|cash box|^water|warm |^tap water|bottle of tap|limp|kit order|phone charger|"
     r"school library|hoop or paper|€5|ball and a", re.I)
 UNITS = {
-    "g": [("kg", 1000), ("g", 1)], "kg": [("kg", 1), ("g", .001), ("litres?", 1.5)],
+    "g": [("kg", 1000), ("g", 1), ("teaspoons?", 5)], "kg": [("kg", 1), ("g", .001), ("litres?", 1.5)],
     "ml": [("ml", 1), ("litres?", 1000), ("cm³", 1)], "litres": [("litres?", 1)],
-    "m": [("m", 1), ("cm", .01)], "cm": [("cm", 1), ("m", 100)],
+    "m": [("m", 1), ("cm", .01), ("ball", 20)], "cm": [("cm", 1), ("m", 100)],
     "tablespoons": [("tablespoons?", 1), ("teaspoons?", 1 / 3)],
 }
 
@@ -52,6 +52,8 @@ def item(start):
 def amount(text, unit, name=""):
     """The number to buy from an amount such as '3 to 6' or '1.5 litres'. None if it can't be read."""
     text = text.replace(",", "").replace("½", "0.5")
+    if unit == "ml" and "drops" in text:
+        return 10
     if unit in UNITS:
         for word, factor in UNITS[unit]:
             found = re.search(r"([\d.]+)\s*" + word + r"\b", text)
@@ -136,7 +138,7 @@ for m in json.loads((TY / "modules.json").read_text(encoding="utf-8"))["modules"
     sets.append({"id": m["folder"], "t": m["short"], "k": "module", "i": m["icon"], "u": f"#m-{m['id']}",
                  "whole": int(m["folder"] != "csi"),  # its kit is listed for the module, not lesson by lesson
                  "L": [{"t": l["title"], "m": 60, "r": int(l["n"] in LABS.get(m["folder"], []))} for l in m["lessons"]]})
-sets.append({"id": "missions", "t": "Physics Missions", "k": "module", "i": "🎯", "u": "#m-missions",
+sets.append({"id": "missions", "t": "TY Missions", "k": "module", "i": "🎯", "u": "#m-missions",
              "L": [{"t": m["title"], "m": 50, "r": int(m["n"] in LABS["missions"]), "p": m["prep"]}
                    for m in json.loads((TY / "missions/missions.json").read_text(encoding="utf-8"))["missions"]]})
 

@@ -199,13 +199,13 @@ function loadTY(){
         });
       }).catch(function(){});
     }).concat(J("../ty/missions/missions.json").then(function(D){
-      CHS.ty.push([MN,"TY Physics Missions"]);
+      CHS.ty.push([MN,"TY Science Missions"]);
       D.missions.forEach(function(x){
-        var b={s:"ty",ch:MN,ctl:"Missions: "+x.strand,extra:"mission missions physics "+x.big+" "+x.blurb,sec:"../ty/#m-missions-"+x.n},p="../ty/missions/"+x.folder+"/",t="Mission "+x.n;
+        var b={s:"ty",ch:MN,ctl:"Missions: "+x.strand,extra:"mission missions "+x.strand+" "+x.big+" "+x.blurb,sec:"../ty/#m-missions-"+x.n},p="../ty/missions/"+x.folder+"/",t="Mission "+x.n;
         [["ppt"," slides: ","slides.pptx"],["plan"," teacher guide: ","teacher-guide.pdf"],["plan"," answer key: ","answer-key.pdf"],["ws"," worksheet: ","worksheet.pdf"],["act"," at-home version: ","missed-it.pdf"],["act"," A3 poster: ","poster.pdf"]].forEach(function(f){
           add(Object.assign({t:f[0],title:t+f[1]+x.title,url:p+f[2],tonly:f[0]==="ppt"||f[0]==="plan",fmt:/pptx$/.test(f[2])?"PowerPoint (.pptx)":"PDF"},b))});
       });
-      (D.programme||[]).forEach(function(f){add({s:"ty",t:f.teacher?"plan":"act",title:"Missions: "+f.title,url:"../ty/missions/programme/"+f.file,tonly:!!f.teacher,fmt:/zip$/.test(f.file)?"Zip, 15 MB":"PDF",ch:MN,ctl:"Missions: whole programme",extra:"mission missions physics "+f.note,sec:"../ty/#missions-pack"})});
+      (D.programme||[]).forEach(function(f){add({s:"ty",t:f.teacher?"plan":"act",title:"Missions: "+f.title,url:"../ty/missions/programme/"+f.file,tonly:!!f.teacher,fmt:/zip$/.test(f.file)?"Zip, 15 MB":"PDF",ch:MN,ctl:"Missions: whole programme",extra:"mission missions "+f.note,sec:"../ty/#missions-pack"})});
     }).catch(function(){})).concat(J("../ty/bank/index.json").then(function(B){
       B.sets.forEach(function(s,i){
         var no=MN+1+i,dir="../ty/bank/"+s.id+"/",home="../ty/#m-bank-"+s.id;CHS.ty.push([no,s.title]);

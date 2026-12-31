@@ -1,0 +1,1767 @@
+{
+ "id": "mystery-lessons",
+ "title": "Mystery Lessons",
+ "kind": "one-off",
+ "icon": "🔍",
+ "blurb": "Nine single 60-minute lessons that crack a real mystery with science, from a mid-air break-up to a dancing plague. Pick any one, any week.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Teacher guide",
+   "note": "Which lesson to pick and how they all run",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Kit for all nine lessons, class of 24",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print and how many",
+   "teacher": true
+  },
+  {
+   "file": "role-cards.pdf",
+   "title": "Role cards",
+   "note": "Four roles for each lesson",
+   "teacher": false
+  },
+  {
+   "file": "portfolio.pdf",
+   "title": "Student portfolio",
+   "note": "Cover, tracker and all nine portfolio pages",
+   "teacher": false
+  },
+  {
+   "file": "certificates.pdf",
+   "title": "Certificates",
+   "note": "Six awards to print",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "folder": "L01",
+   "title": "Air Crash Investigators",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "Flight 417 broke up in a clear blue sky. What went wrong?",
+   "blurb": "A cargo plane full of rubber ducks falls apart in mid-air. Groups read the wreckage, the flight recorder and two materials tests to name the cause.",
+   "learn": [
+    "Use a wreckage map and graphs as evidence.",
+    "Test how repeated bending breaks metal.",
+    "Find out why sharp corners are dangerous."
+   ],
+   "hook": [
+    "Mayday over Ballyquack",
+    "Bend a paper clip back and forth in silence while the class settles. When it snaps, drop it on the desk.",
+    "Show the picture and read the slides in a serious newsreader voice. Say early on that both pilots landed safely by parachute.",
+    "Say: \"You are the investigation team. The plane's owner wants an answer in one hour.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: Mayday over Ballyquack",
+     "Bend a paper clip back and forth in silence while the class settles. When it snaps, drop it on the desk. Show the picture and read the slides in a serious newsreader voice. Say early on that both pilots landed safely by parachute. Say: \"You are the investigation team. The plane's owner wants an answer in one hour.\""
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–22",
+     "Do it: Read the crash file",
+     "Look at the wreckage map. The pieces at the start of the trail broke off first. What went first? Look at the flight recorder. What changed at 14:16? What did not change until later? Read the lab notes. Remove every cause card that does not fit."
+    ],
+    [
+     "22–33",
+     "Do it: The bend test",
+     "Open out one arm of a paper clip. Bend it 90° and back. That is one bend. Count the bends until it snaps. Do it again at 45° and at 180°. Test two clips at each angle. What happens to the count when each bend is smaller?"
+    ],
+    [
+     "33–40",
+     "Do it: The corner test",
+     "Take three film strips. Leave one whole. Punch a half-circle out of the edge of one. Make one tiny snip in the edge of the last. Hold both ends and pull slowly. Score how hard each one is to break, from 0 to 5. Test a second set. Which shape would you use for a window?"
+    ],
+    [
+     "40–46",
+     "Do it: Name the cause",
+     "Put your evidence together. Which one cause is left? Write your verdict in one sentence, then hand it to the teacher."
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"The engines failed too. How do you know that they did not cause the crash?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Drop all the wire into one cup for metal recycling. Check the floor for pieces. Return the crash files and the cause cards."
+    ]
+   ],
+   "equipment": [
+    [
+     "Steel paper clips, medium (about 33 mm)",
+     "60",
+     "All from the same box. 6 per group, plus spares"
+    ],
+    [
+     "Clear cellophane or crisp packets, clean",
+     "6 sheets or packets",
+     "Cut into strips, 2 cm × 10 cm. 6 strips per group"
+    ],
+    [
+     "Hole punch",
+     "2",
+     "Makes the smooth notch"
+    ],
+    [
+     "Scissors",
+     "6",
+     ""
+    ],
+    [
+     "Protractors",
+     "6",
+     "To set the bend angle"
+    ],
+    [
+     "Eye protection",
+     "24",
+     "The end of a clip can fly off"
+    ],
+    [
+     "Small cups",
+     "6",
+     "For broken pieces"
+    ]
+   ],
+   "before": [
+    "Cut the film into strips 2 cm wide and 10 cm long. Test one kind first. It should be hard to snap until you snip it.",
+    "Print one crash file and one set of cause cards for each group.",
+    "Ask students to stay on page 1 of the worksheet until you say so. Page 2 hints at the answer.",
+    "Set up the secret parts. The steps are in the teacher guide."
+   ],
+   "safety": [
+    "Wear eye protection for the bend test. Hold the clip low, over the desk.",
+    "Broken wire is sharp. Put every piece in the cup.",
+    "Pull film strips slowly and keep them away from faces.",
+    "Some students may be nervous fliers or may know someone who was in a crash. Say clearly that this story is made up and that nobody was hurt."
+   ],
+   "explain": "Air pressure inside a plane is kept higher than the thin air outside, so the skin stretches a little on every flight. Repeating a small stretch can start a tiny crack, usually at a sharp corner. The crack grows a little each time until the metal left behind cannot hold. That is metal fatigue.",
+   "expect": "The cause is metal fatigue at a window corner. Wreckage map: The skin panel with the cracked window came off first. The engines and wings came off late. Flight recorder: Cabin pressure fell suddenly at 14:16. Everything was normal until then. Lab notes: No burn marks, no explosive, no feathers. Clear sky. The crack has old, dirty edges. Bend test: 180°: often 3 to 10 bends. 90°: often 8 to 20. 45°: often 20 to 60. Brands differ a lot, so look for the pattern. Corner test: The whole strip is hard to break, the smooth notch is a bit easier and the snipped one splits at once. Bird strike: Engines normal until after 14:16, no feathers. Bomb: No explosive or burn marks. Lightning: Clear sky, no scorch marks. Pilot error: Steady height and power. Engine fire: All four engines normal, no burning.",
+   "tips": [
+    "Stay in newsreader voice for updates: \"We are getting reports of more ducks.\"",
+    "Let teams vote on causes twice, before and after the evidence.",
+    "Give the snapping job to the student who is always bending things anyway.",
+    "The 45° clip will not break: Stop at 80 bends and record \"more than 80\". That is a real result.",
+    "Two clips give very different counts: Normal. Ask why, then use the average. Speed and angle both matter.",
+    "The film stretches and does not split: Try a crisp packet or clear cellophane. Cling film and freezer bags stretch too much.",
+    "A team finishes early: Ask them to defend a wrong cause while another team knocks it down."
+   ],
+   "extension": "A real test plane had made 1,230 flights. It then made 1,830 pretend flights in a water tank before it cracked. How many flights is that? At 4 flights a day, how many years?",
+   "home": "Count how many small bends and how many big bends it takes to snap a paper clip, then explain why planes are scanned for cracks.",
+   "keywords": [
+    [
+     "Metal fatigue",
+     "Cracking caused by many repeated bends or stretches."
+    ],
+    [
+     "Air pressure",
+     "The push of air on a surface."
+    ],
+    [
+     "Stress",
+     "How much force is packed into each bit of a material."
+    ],
+    [
+     "Flight recorder",
+     "A tough box that stores data from a flight. Also called a black box."
+    ],
+    [
+     "Evidence",
+     "Facts that help to show what happened."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "crash-file.pdf",
+     "title": "Crash file",
+     "note": "Wreckage map, flight recorder and lab notes. One per group",
+     "teacher": false
+    },
+    {
+     "file": "cause-cards.pdf",
+     "title": "Cause cards",
+     "note": "One set per group",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "folder": "L02",
+   "title": "Titanic: What Went Wrong?",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "Titanic was built to survive a leak. So why did it sink?",
+   "blurb": "Groups build a ship with watertight walls, open a hole in the bow and watch what happens. Then they fix the design and hold their own inquiry.",
+   "learn": [
+    "Explain why a ship floats.",
+    "Test how the height of the walls inside a ship affects sinking.",
+    "Weigh up several causes of one disaster."
+   ],
+   "hook": [
+    "The ship that could not sink",
+    "Ask: \"Who knows how Titanic sank?\" Everyone will say an iceberg. Say: \"That is where it starts. It is not the whole answer.\"",
+    "Read the three facts. Pause after the last one.",
+    "Show the chart of who was saved. Ask what they notice. Take answers, but do not explain yet."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: The ship that could not sink",
+     "Ask: \"Who knows how Titanic sank?\" Everyone will say an iceberg. Say: \"That is where it starts. It is not the whole answer.\" Read the three facts. Pause after the last one. Show the chart of who was saved. Ask what they notice. Take answers, but do not explain yet."
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–23",
+     "Do it: Build it like Titanic",
+     "Make 3 plasticine walls across the tub, 2 cm high. This gives you 4 equal sections. Press every edge down well. Put coins in the back 3 sections, spread out evenly. The whole ship must weigh 200 g. Float it with the tape still on. It should sit level."
+    ],
+    [
+     "23–29",
+     "Do it: Hit the iceberg",
+     "Pull off the tape and start the clock. Do not push or steady the ship. Watch the first wall. When does water go over it? Which end goes down? Stop the clock when the ship sinks, or at 3 minutes."
+    ],
+    [
+     "29–39",
+     "Do it: Fix the design",
+     "Empty and dry the ship. Tape the hole again. Make the first wall as high as the tub. Take out coins until the ship weighs 200 g again. Why does that matter? Pull the tape and time it again, for up to 3 minutes."
+    ],
+    [
+     "39–46",
+     "Do it: Hold the inquiry",
+     "Read the 8 cause cards. Could each one have changed the ending? Put them in order, from most important to least important. Pick one main cause. Be ready to defend it."
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"Why did you have to take coins out when you made the wall higher?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Dry the coins and the tubs. Roll the plasticine back into a ball. Pour the water away and wipe the floor."
+    ]
+   ],
+   "equipment": [
+    [
+     "Takeaway tubs, 500 ml, rectangular (about 17 × 11 × 5 cm)",
+     "8",
+     "1 per group, plus 2 spares. All the same kind"
+    ],
+    [
+     "Plasticine or modelling clay",
+     "1 kg",
+     "About 150 g per group. It must stay soft in water"
+    ],
+    [
+     "2 cent coins or metal washers",
+     "About 300 g",
+     "50 per group, for cargo"
+    ],
+    [
+     "Basins or storage boxes",
+     "6",
+     "Water at least 10 cm deep"
+    ],
+    [
+     "Electronic balances",
+     "2",
+     ""
+    ],
+    [
+     "Rulers",
+     "6",
+     ""
+    ],
+    [
+     "Waterproof tape",
+     "1 roll",
+     "Covers the hole until the test"
+    ],
+    [
+     "Stopwatches",
+     "6",
+     "Or one wall clock with a second hand"
+    ],
+    [
+     "Paper towels or cloths",
+     "1 roll",
+     "Wet floors are slippery"
+    ]
+   ],
+   "before": [
+    "Make one 5 mm hole in a short end of each tub, 1 cm up from the base. Use a warm skewer or a drill. Do this yourself, away from students.",
+    "Stick tape over each hole on the outside. Leave a tab for pulling.",
+    "Try it once with your own tubs. If the ship floats with low walls, add 20 g. If it sinks with high walls, take away 20 g.",
+    "Fill the basins with cold water."
+   ],
+   "safety": [
+    "Mop up spills at once. Wet floors are slippery.",
+    "Dry your hands before you touch the balance or any plug.",
+    "The ends of tubs can be sharp where the hole was made.",
+    "About 1,500 people died on Titanic, many of them Irish. Keep the building fun, and the history respectful."
+   ],
+   "explain": "A floating ship pushes water aside, and the water pushes back up. A hole floods one section, so the ship settles lower and tips. If the walls are high, the water stays in that section and the ship can still float. If they are low, water spills over each wall in turn, until the ship goes down.",
+   "expect": "Low walls, 2 cm: The front section fills and the bow dips. Water runs over the first wall and the ship goes down bow first, often within 1 to 2 minutes. High first wall: The front section fills and the bow dips by a couple of centimetres. Then it stops, and the ship floats. The numbers were worked out for a tub about 17 × 11 × 5 cm. A deeper tub can carry more. A ship heavier than about 260 g may sink even with a high wall. That is a real lesson too: walls only help if the ship is not overloaded. Inquiry: there is no single right order. Good answers separate what sank the ship from what cost lives.",
+   "tips": [
+    "Count down out loud before every tape pull. It makes a tub feel like a launch.",
+    "Keep the inquiry quick. Give each group 20 seconds to name its main cause.",
+    "Ask if anyone has family from Mayo or Cork. The Addergoole group from Mayo lost 11 of its 14 people.",
+    "The low-wall ship does not sink: Check that it weighs 200 g. Add 20 g to the front half and try again.",
+    "The high-wall ship sinks: The wall leaks at the bottom, or the ship is too heavy. Press the edges down and check the mass.",
+    "The ship tips over sideways: The coins have slid. Press them into a little plasticine.",
+    "Water will not go in: The hole is above the water, or a bubble is blocking it. Tap the bow gently."
+   ],
+   "extension": "The lifeboats had 1,178 places. Only 711 people were saved. How many places were wasted? How many people would still have had no place if every boat had been full?",
+   "home": "Load a tub boat with coins spread out, then with coins at one end. Compare how many it holds and explain what that means for Titanic.",
+   "keywords": [
+    [
+     "Buoyancy",
+     "The upward push of a liquid on an object."
+    ],
+    [
+     "Bow",
+     "The front of a ship."
+    ],
+    [
+     "Bulkhead",
+     "A wall that divides a ship into sections."
+    ],
+    [
+     "Watertight",
+     "Sealed so that water cannot get through."
+    ],
+    [
+     "Inquiry",
+     "An official search for what went wrong."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "inquiry-cards.pdf",
+     "title": "Inquiry cards",
+     "note": "Eight causes. One set per group",
+     "teacher": false
+    },
+    {
+     "file": "survival-data.pdf",
+     "title": "Survival data",
+     "note": "Who was saved, by class. One per group",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "folder": "L03",
+   "title": "The Radium Girls",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "Why did a job painting watches make healthy young women so ill?",
+   "blurb": "Students work a shift in a 1920s dial factory, hunt for the paint they left behind, track radium through bone and then put the company on trial.",
+   "learn": [
+    "Find out how radium harms the body.",
+    "Test how far paint spreads without anyone noticing.",
+    "Use evidence to decide who was responsible."
+   ],
+   "hook": [
+    "The girls who glowed",
+    "Turn the lights down. Speak quietly.",
+    "Read the three lines slowly.",
+    "Ask: \"Would you take this job?\" Then: \"It is 1920. The boss says that the paint is good for you.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: The girls who glowed",
+     "Turn the lights down. Speak quietly. Read the three lines slowly. Ask: \"Would you take this job?\" Then: \"It is 1920. The boss says that the paint is good for you.\""
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–21",
+     "Do it: The factory shift",
+     "Paint the 12 numbers and 2 hands on your dial. You have 4 minutes. Neat work only. You are paid for each dial, so work fast. Keep the brush well away from your mouth. Hold up your dial. The Forewoman counts the good ones."
+    ],
+    [
+     "21–27",
+     "Do it: The wipe test",
+     "Do not wash yet. Wipe your fingers, your sleeve and your part of the desk with a damp white tissue. Count the green smears. How many did you know about? Now wash your hands and clean your desk."
+    ],
+    [
+     "27–37",
+     "Do it: Radium in the bone",
+     "Worker B: each month, roll two dice and colour that cell green. Then every green cell damages one cell that touches it. Mark it with a red X. Play 6 months. Count the damaged cells. Worker C quits after 2 months. No new radium, but the old radium keeps firing. Play 6 months and count."
+    ],
+    [
+     "37–46",
+     "Do it: The trial",
+     "Read the 8 trial cards. Sort them: helps the workers, or helps the company. What did the company know, and when did it know it? Decide: who was responsible, and what should they have to do?"
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"Worker C left the job after 2 months. Why did the damage go on?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Wash your hands with soap. Rinse the brushes and bin the tissues. Collect the dials for a wall display."
+    ]
+   ],
+   "equipment": [
+    [
+     "Washable poster paint, green",
+     "50 ml",
+     "Watered down a little. Check that it washes off skin"
+    ],
+    [
+     "Fine paintbrushes or cotton buds",
+     "24",
+     "New or very clean"
+    ],
+    [
+     "Bottle caps or small dishes",
+     "12",
+     "For paint. 1 between 2"
+    ],
+    [
+     "White tissues or paper towel",
+     "1 roll",
+     "Damp, for the wipe test"
+    ],
+    [
+     "Dice",
+     "12",
+     "2 per group"
+    ],
+    [
+     "Coloured pencils, green and red",
+     "6 of each",
+     "For the bone game"
+    ],
+    [
+     "Newspaper",
+     "6 sheets",
+     "To cover desks"
+    ],
+    [
+     "Soap and water, or wet wipes",
+     "1 set",
+     "For cleaning up"
+    ]
+   ],
+   "before": [
+    "Print one dial sheet for each student, and one bone grid and one set of trial cards for each group.",
+    "Put out paint and brushes. Cover the desks.",
+    "Do not mention the wipe test until the painting stops.",
+    "Set up the secret parts. The steps are in the teacher guide."
+   ],
+   "safety": [
+    "Nothing goes in or near your mouth. That includes the brush, your fingers and your pen.",
+    "Use only washable, non-toxic paint. Wash your hands when the wipe test is over.",
+    "There is no radium or anything radioactive in this lesson.",
+    "This story includes painful illness and death. Warn the class, and do not show medical photos."
+   ],
+   "explain": "Radium and calcium are in the same column of the periodic table, so they behave alike. The body puts swallowed radium into bone. There it gives out alpha radiation, which travels only a tiny distance but damages every cell it hits. Because radium fades so slowly, the damage goes on for life.",
+   "expect": "Wipe test: Most students find 1 to 5 smears, often on a sleeve or the side of the hand. Many did not know about them. Worker A: 0 damaged cells. Worker B: 1 + 2 + 3 + 4 + 5 + 6 = 21 damaged cells, or slightly fewer if a green cell has no healthy cell beside it. Worker C: 1 + 2 + 2 + 2 + 2 + 2 = 11. Nine of those come after she quit. Trial cards. Helps the workers: 2, 3, 5, 6 and 8. Helps the company at first: 1, 4 and 7. Card 7 looks strong until you read card 6. Most classes find the company responsible. Accept other views, such as shared blame with the officials who did not check, if evidence backs them up.",
+   "tips": [
+    "Play the pushy boss during the shift: \"Faster, ladies and gentlemen. Time is money.\"",
+    "Drop the act completely for the trial. The change of mood does the work.",
+    "End on the women's courage, not on the illness.",
+    "No smears on the wipe test: Wipe the side of the hand and the edge of the desk. Darker paint shows better.",
+    "Someone puts a brush near their mouth: Stop at once, swap the brush and explain. That is exactly what the workers were told to do.",
+    "Dice land on a cell already used: Roll again.",
+    "A student is upset: Let them sit out. Focus on how the women won."
+   ],
+   "extension": "A sample of radium has a half-life of 1,600 years. What fraction is left after 1,600, 3,200 and 4,800 years?",
+   "home": "Put flour on one fingertip, do normal things for 5 minutes, then find where it spread. Explain who else was at risk from the workers' clothes.",
+   "keywords": [
+    [
+     "Radium",
+     "A radioactive metal, once used in glowing paint."
+    ],
+    [
+     "Radioactive",
+     "Giving out radiation from the centre of its atoms."
+    ],
+    [
+     "Alpha radiation",
+     "Heavy particles that skin can stop, but that harm cells inside the body."
+    ],
+    [
+     "Half-life",
+     "The time it takes for half of a radioactive material to break down."
+    ],
+    [
+     "Contamination",
+     "A harmful substance ending up where it should not be."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "dial-sheet.pdf",
+     "title": "Dial sheet",
+     "note": "One per student, two to a page",
+     "teacher": false
+    },
+    {
+     "file": "bone-grid.pdf",
+     "title": "Bone grid",
+     "note": "One per group",
+     "teacher": false
+    },
+    {
+     "file": "trial-cards.pdf",
+     "title": "Trial cards",
+     "note": "One set per group",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "folder": "L04",
+   "title": "Art Forgery Detectives",
+   "topic": "Chemistry",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 25,
+   "laptops": false,
+   "big": "Four old masters are for sale. How many are fakes?",
+   "blurb": "Groups test ink, date paint and match tree rings to check four paintings. Then they bid real-sounding money at an auction.",
+   "learn": [
+    "Separate the dyes in an ink with chromatography.",
+    "Date a painting using its paint and its wood.",
+    "Decide what the evidence can and cannot prove."
+   ],
+   "hook": [
+    "The fake that fooled a Nazi",
+    "Show the four paintings. Ask which one looks real. Take a vote and write it down.",
+    "Read the three facts about van Meegeren.",
+    "Say: \"Today you have a million euro to spend. Do not waste it on a fake.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: The fake that fooled a Nazi",
+     "Show the four paintings. Ask which one looks real. Take a vote and write it down. Read the three facts about van Meegeren. Say: \"Today you have a million euro to spend. Do not waste it on a fake.\""
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–24",
+     "Do it: The ink test",
+     "Tape the 5 strips to 2 splints. Hang them in 1 cm of water. The dot must stay above the water. Leave them alone for 6 to 8 minutes. Start the paint report while you wait. Take the strips out. Does each signature match the artist's own ink?"
+    ],
+    [
+     "24–31",
+     "Do it: The paint report",
+     "Read the paints found in each lot. Find each one on the timeline. All four paintings are dated 1665. Is any paint too modern?"
+    ],
+    [
+     "31–39",
+     "Do it: The tree rings",
+     "Cut out the strip for each lot. Slide it along the master pattern until every ring matches. Read the year of the last ring. That tree was still growing in that year. Could the painting really be from 1665?"
+    ],
+    [
+     "39–46",
+     "Do it: The auction",
+     "Decide as a team: real, fake or not sure. Set the most you would pay for each lot. Write one secret bid for each lot. The four bids together cannot go over €1,000,000. Highest bid wins each lot. Then the teacher reveals the true values."
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"Lot 2 is painted on wood from a tree cut down in the 1640s. Why was that not enough to prove it real?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Stick the dry ink strips on your worksheet. Pour the water away. Collect the catalogues for the next class. Bin the used tree ring strips."
+    ]
+   ],
+   "equipment": [
+    [
+     "Filter paper or coffee filters",
+     "30 strips",
+     "2 cm × 10 cm. 5 strips per group"
+    ],
+    [
+     "Water-based black felt-tip pens, two different brands",
+     "1 of each",
+     "Test them first. They must give different patterns"
+    ],
+    [
+     "Plastic cups or beakers",
+     "12",
+     "2 per group, with 1 cm of water"
+    ],
+    [
+     "Wooden splints or pencils",
+     "12",
+     "The strips hang from these"
+    ],
+    [
+     "Sticky tape",
+     "2 rolls",
+     ""
+    ],
+    [
+     "Scissors",
+     "6",
+     "For the tree ring strips"
+    ],
+    [
+     "Pencils",
+     "24",
+     "Never label strips in pen"
+    ]
+   ],
+   "before": [
+    "Test 4 or 5 black pens on filter paper. Pick two that look the same on paper but split into different colours. Call them Pen P and Pen Q.",
+    "Make 6 sets of 5 strips. Draw a thick dot 2 cm from the bottom of each and label the top in pencil.",
+    "Print one catalogue, one tree ring sheet and one page of bid slips for each group. Print the tree ring sheet at 100% size.",
+    "Set up the secret parts. The steps are in the teacher guide."
+   ],
+   "safety": [
+    "Do not sniff or taste the inks.",
+    "Pass scissors with the handles first.",
+    "Mop up spilt water, and keep it away from the printed sheets."
+   ],
+   "explain": "Water soaks up the paper and carries the dyes along. Each dye travels at its own speed, so each ink leaves its own pattern. Paints were invented at known dates, and tree rings give the date of the wood. If any clue is later than the date on the painting, something is wrong.",
+   "expect": "1: Lady with a Ferret: Match: All old: 1651: Real: €900,000. 2: Still Life with Turnip: Match: Titanium white, about 1921: 1647: Fake on old wood: €200. 3: Storm over Howth: Match: All old: 1788: Fake: €5,000. 4: The Sad Cardinal: No match: All old: 1659: Old, with a false signature: €40,000. Ink patterns depend on your pens. Pen P strips should all look alike. The Lot 4 strip should clearly differ. One simplification: a painter in 1665 would have used a brown-black ink or paint that does not split like this. The felt-tip pens are a model of the test.",
+   "tips": [
+    "Play a very posh auctioneer. Bring a wooden spoon as a hammer.",
+    "Point out that not bidding is a smart move too.",
+    "Let a team that made a loss explain what went wrong. It is the best teaching moment.",
+    "The ink does not move: It is a permanent marker. Use a water-based pen.",
+    "The dot washed into the cup: It was under the water. Use a spare strip and less water.",
+    "Tree rings will not match: Check that the sheet was printed at 100%. Match the widest rings first, and try every row.",
+    "All the teams bid the same: Highest bid wins, and a tie goes to whoever hands in the slip first."
+   ],
+   "extension": "An ink travels 40 mm while the water travels 80 mm. Another travels 60 mm. Work out distance of dye ÷ distance of water for each. This number is called Rf. Why is it useful?",
+   "home": "Split the ink of two or three felt-tip pens with paper and water, then explain how you could find the pen that wrote a secret note.",
+   "keywords": [
+    [
+     "Chromatography",
+     "Separating a mixture by letting it travel through a material such as paper."
+    ],
+    [
+     "Pigment",
+     "The coloured powder in paint."
+    ],
+    [
+     "Forgery",
+     "A fake that is made to fool people."
+    ],
+    [
+     "Dendrochronology",
+     "Dating wood by matching its tree rings."
+    ],
+    [
+     "Provenance",
+     "The history of who owned an object."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "auction-catalogue.pdf",
+     "title": "Auction catalogue",
+     "note": "Four lots, paint report and timeline. One per group",
+     "teacher": false
+    },
+    {
+     "file": "tree-rings.pdf",
+     "title": "Tree ring sheet",
+     "note": "Master pattern and strips. Print at 100% size. One per group",
+     "teacher": false
+    },
+    {
+     "file": "bid-slips.pdf",
+     "title": "Bid slips",
+     "note": "One page per group",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "folder": "L05",
+   "title": "Blight: The Science Behind the Famine",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 5,
+   "laptops": false,
+   "big": "How did one tiny living thing help to bring a whole country to its knees?",
+   "blurb": "Students run a blight outbreak through two fields, read the weather like Met Éireann and then ask the harder question: why did people die?",
+   "learn": [
+    "Model how blight spreads through a field.",
+    "Use weather data to predict blight.",
+    "Separate the causes of crop failure from the causes of famine."
+   ],
+   "hook": [
+    "Overnight",
+    "Hold up a healthy potato. Say: \"In 1845, about three million people in Ireland depended on this.\"",
+    "Read the three lines slowly and leave a silence after the last one.",
+    "Say: \"Today is about the science. It is also about real families, maybe yours.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: Overnight",
+     "Hold up a healthy potato. Say: \"In 1845, about three million people in Ireland depended on this.\" Read the three lines slowly and leave a silence after the last one. Say: \"Today is about the science. It is also about real families, maybe yours.\""
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–23",
+     "Do it: Field 1: all Lumpers",
+     "Every plant is the same kind. Roll two dice to pick the first sick plant: across, then down. Mark it with an X. Each week, roll one die. 1 or 2 is dry: nothing spreads. 3 to 6 is wet: every sick plant infects the plants above, below, left and right. In a wet week, also roll two dice twice for wind. Blight lands there too. Play 6 weeks."
+    ],
+    [
+     "23–30",
+     "Do it: Field 2: mixed potatoes",
+     "Plants marked R are a different kind. This blight cannot infect them. Start on a plant that is not R. Use the same rules for 6 weeks. Compare the two fields. What stopped the blight?"
+    ],
+    [
+     "30–37",
+     "Do it: Make a blight warning",
+     "Read the rule and the week's weather log. Which days need a blight warning? All three parts of the rule must be true. What would you tell a farmer to do?"
+    ],
+    [
+     "37–46",
+     "Do it: Why did people die?",
+     "Read the 8 cause cards. Sort them: why the potatoes failed, or why people died. Pick the two cards that you think mattered most. Finish the sentence: \"Blight killed the potatoes, but people died because...\""
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"Both fields had the same weather rules. Why did Field 2 lose fewer plants?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Collect the dice, the weather logs and the cause cards. Take one quiet minute. Ask students to think of one thing they did not know before today."
+    ]
+   ],
+   "equipment": [
+    [
+     "Dice",
+     "12",
+     "2 per group, in two colours if you can"
+    ],
+    [
+     "Coloured pencils, red",
+     "6",
+     ""
+    ],
+    [
+     "Potato, healthy",
+     "1",
+     "For the hook"
+    ]
+   ],
+   "before": [
+    "Print the field grids, the weather log and the cause cards.",
+    "Read the cause cards yourself. Think about anyone in the class for whom hunger or leaving home is close to real life."
+   ],
+   "safety": [
+    "This lesson covers hunger, death and emigration. Keep the tone respectful. No famine jokes.",
+    "Some students may have known hunger or had to leave their own country. Do not put anyone on the spot.",
+    "If you show real blighted leaves or potatoes, keep them in a sealed bag."
+   ],
+   "explain": "Blight is a water mould that spreads by spores in mild, wet weather. The Lumper potato had no defence, and nearly every plant was the same, so the disease swept through. But a failed crop does not have to become a famine. Poverty, evictions, disease and poor relief turned the loss of a crop into the loss of a million lives.",
+   "expect": "Field 1: Usually 30 to 36 sick plants. A run of dry weeks can keep it near 20. Field 2: Usually 2 to 6 sick plants. They spread only by wind. Blight warning: Monday, Friday and Saturday. Tuesday: too dry. Wednesday: too cold. Thursday: too short. Sunday: humidity just under 90%. Cause cards. Why the potatoes failed: 1, 2, 3 and 4. Why people died: 5, 6, 7 and 8. Card 4 (dependence on potatoes) fits both, so accept a good argument. Figures for deaths are estimates. About one million is the number that most historians use.",
+   "tips": [
+    "Show the class total for Field 1 on the board. Thirty-plus sick plants in every group makes the point.",
+    "Use a local story if you have one: a workhouse, a wall, a road.",
+    "End on the sentence they finished. Ask four students to read theirs.",
+    "Lots of dry weeks in Field 1: That is luck. Pool the class results to see the pattern.",
+    "Groups forget who was already sick: Use a new colour each week, or number the X marks.",
+    "Wind lands on a sick plant or on an R: Nothing happens. Move on.",
+    "The mood turns silly: Stop, and read one cause card aloud."
+   ],
+   "extension": "The population was about 8,175,000 in 1841 and 6,552,000 in 1851. How many fewer people is that, and what percentage?",
+   "home": "Play a coin-toss blight game on a 5 by 5 grid, once with identical plants and once with every second plant safe, then link it to 1845.",
+   "keywords": [
+    [
+     "Blight",
+     "A disease that quickly kills a plant's leaves and rots its potatoes."
+    ],
+    [
+     "Spore",
+     "A tiny cell that can grow into a new living thing."
+    ],
+    [
+     "Variety",
+     "A particular kind of a crop, such as the Lumper."
+    ],
+    [
+     "Monoculture",
+     "Growing only one kind of crop over a large area."
+    ],
+    [
+     "Resistant",
+     "Able to fight off a disease."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "field-grids.pdf",
+     "title": "Field grids",
+     "note": "Two fields and the rules. One per group",
+     "teacher": false
+    },
+    {
+     "file": "weather-log.pdf",
+     "title": "Weather log",
+     "note": "One week of weather. One per group",
+     "teacher": false
+    },
+    {
+     "file": "cause-cards.pdf",
+     "title": "Cause cards",
+     "note": "One set per group",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "folder": "L06",
+   "title": "The Dancing Plague of 1518",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 5,
+   "laptops": false,
+   "big": "In 1518, hundreds of people danced and could not stop. Why?",
+   "blurb": "A real medical mystery. Students test how behaviour spreads, find out how long a body can dance and put five theories up against the evidence.",
+   "learn": [
+    "Test how one person's behaviour can spread to a group.",
+    "Measure what dancing does to your pulse.",
+    "Judge rival theories against the same evidence."
+   ],
+   "hook": [
+    "It started with one woman",
+    "Before class, ask two students in secret to start tapping one foot when you begin to read.",
+    "Read the three lines. See how many people are tapping by the end. Then reveal the trick.",
+    "Say: \"That is a tiny clue. Keep it in mind.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: It started with one woman",
+     "Before class, ask two students in secret to start tapping one foot when you begin to read. Read the three lines. See how many people are tapping by the end. Then reveal the trick. Say: \"That is a tiny clue. Keep it in mind.\""
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–20",
+     "Do it: The clap test",
+     "Whole class: close your eyes. On the signal, everyone claps at their own steady speed. Open your eyes, but do not try to match. Time how long until you are clapping together. Do it again. This time, try hard to KEEP your own speed. What happens?"
+    ],
+    [
+     "20–29",
+     "Do it: The dance test",
+     "Sit still for 1 minute. Count your pulse for 30 seconds and double it. Dance on the spot for 2 minutes, standing or seated. Count your pulse again straight away. Rest for 2 minutes and count once more. Could you keep this up for days?"
+    ],
+    [
+     "29–40",
+     "Do it: The theory test",
+     "Read theories A to E on your worksheet, then lay out the 8 evidence cards. For each card, put ✓ under any theory it supports and ✗ under any theory it goes against. Leave a gap if it does neither. Count the ticks and the crosses. Which theory is left standing?"
+    ],
+    [
+     "40–46",
+     "Do it: Your diagnosis",
+     "Pick your theory. How sure are you, from 0 to 100%? Prepare a 20-second case. Use at least two evidence cards. Which piece of evidence would you most like to have?"
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"The council built a stage and hired musicians to help the dancers. Why did that make things worse?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Put the furniture back. Collect the evidence cards. Ask how many people yawned during class."
+    ]
+   ],
+   "equipment": [
+    [
+     "Stopwatches or a wall clock with a second hand",
+     "6",
+     ""
+    ],
+    [
+     "Music with a steady beat",
+     "1 track",
+     "Optional, for the dance test. Play it from the classroom computer"
+    ]
+   ],
+   "before": [
+    "Clear a space for the dance test. A corridor or hall is ideal.",
+    "Print one set of evidence cards for each group.",
+    "Brief your two secret foot tappers.",
+    "Set up the secret parts. The steps are in the teacher guide."
+   ],
+   "safety": [
+    "Students with asthma, a heart condition or an injury can dance seated or be the timekeeper. Do not ask them to explain.",
+    "Bags and chairs out of the way. No spinning, no lifting.",
+    "Stop at once if anyone feels dizzy, sick or short of breath.",
+    "Illness that comes from stress is real illness. Do not let anyone call it madness or faking."
+   ],
+   "explain": "Humans copy each other all the time, mostly without knowing it. Strasbourg had been through hunger and disease, and people truly believed that a saint could curse them with dancing. When one person began, the fear and the behaviour spread. The dancers were not faking. Their bodies were reacting to extreme stress.",
+   "expect": "Clap test: Many classes fall into one beat within 10 to 40 seconds. It often still happens when they try not to. Dance test: Resting pulse about 60 to 100. After dancing, about 110 to 160. It drops most of the way back within 2 to 4 minutes. A: Ergot: 3 (bad harvests): 1, 2, 5, 8. B: Curse: 4, 7 (what people believed): It cannot be tested by science. C: Hot blood: None: 6 (more dancing made it worse). D: Spreading stress: 1, 2, 3, 4, 6, 7, 8: None. But it is hard to prove. E: For fun: None: 1 (pain and exhaustion), 7.",
+   "tips": [
+    "Dance yourself. Badly. It gives everybody permission.",
+    "Bring back the foot-tapping trick when you explain how it spread.",
+    "Keep a straight face for Frau Troffea. The laughs come anyway, and the ending is kinder.",
+    "Nobody claps in time: Try with everyone in a circle, or for longer. A mixed result is still a result.",
+    "Students cannot find a pulse: Two fingers on the side of the neck, or on the wrist below the thumb.",
+    "Too shy to dance: Let them march, do arm moves or dance seated. Join in yourself.",
+    "Every group picks the curse: Ask: \"What result would show that you are wrong?\" If nothing could, it is not a science theory."
+   ],
+   "extension": "On day 1 there is 1 dancer. If the number doubles every 3 days, on what day would it pass 400? Do real outbreaks keep doubling?",
+   "home": "Yawn in front of other people, count who copies within 3 minutes and link it to how the dancing spread.",
+   "keywords": [
+    [
+     "Theory",
+     "An explanation that is tested against evidence."
+    ],
+    [
+     "Ergot",
+     "A mould on rye that can poison people who eat it."
+    ],
+    [
+     "Psychogenic",
+     "Starting in the mind, but with real effects on the body."
+    ],
+    [
+     "Pulse",
+     "The beat of your heart, felt in an artery."
+    ],
+    [
+     "Source",
+     "A record that tells us about the past."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "evidence-cards.pdf",
+     "title": "Evidence cards",
+     "note": "One set per group",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "folder": "L07",
+   "title": "The Great Moon Hoax",
+   "topic": "Earth and space",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 5,
+   "laptops": false,
+   "big": "In 1835 a newspaper said that there were bat-people on the Moon. How could you prove it wrong?",
+   "blurb": "Students sort real 1835 moon stories from new fakes, measure how sharp their own eyes are and use it to bust the hoax. Then they write their own.",
+   "learn": [
+    "Measure the smallest detail that your eye can see.",
+    "Scale it up to the Moon to test a claim.",
+    "Spot the tricks that make a hoax believable."
+   ],
+   "hook": [
+    "Extra! Extra!",
+    "Come in like a newspaper seller. Shout: \"Life found on the Moon! Read all about it!\"",
+    "Show the picture and read the three lines.",
+    "Ask: \"It is 1835. You have no internet and no space photos. Do you believe it?\" Take a vote."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: Extra! Extra!",
+     "Come in like a newspaper seller. Shout: \"Life found on the Moon! Read all about it!\" Show the picture and read the three lines. Ask: \"It is 1835. You have no internet and no space photos. Do you believe it?\" Take a vote."
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–19",
+     "Do it: Printed or invented?",
+     "Read the 8 headline cards. Which ones were really printed in 1835, and which did we invent? Sort them, then check. How many did you get right?"
+    ],
+    [
+     "19–28",
+     "Do it: Test your eyes",
+     "Stand 1 metre from the dot chart. Check that you can see a gap between the two dots. Walk back slowly until the two dots look like one. Stop. Measure the distance to the chart. Each person takes a turn. Wear your glasses if you have them. Write down the best distance."
+    ],
+    [
+     "28–36",
+     "Do it: Aim at the Moon",
+     "Your eye's number = distance in mm ÷ 2. For example, 5 m is 5,000 mm, so 5,000 ÷ 2 = 2,500. The Moon is 384,000 km away. Smallest thing you could see there = 384,000 ÷ your number, in km. The hoax telescope made things 42,000 times bigger. Divide by 42,000 again and change km to metres. Could it show a bat-man 1.2 m tall?"
+    ],
+    [
+     "36–46",
+     "Do it: Write a better hoax",
+     "Use the hoax kit. Write a front page with a headline, a picture and 3 sentences. Use at least 3 tricks. Swap with another team. Find their tricks. What one question would have caught them out?"
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"Which tricks made people in 1835 believe the story?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Take down the dot charts. Return the tape measures. Put the front pages on the wall under a big sign: ALL OF THESE ARE FAKE."
+    ]
+   ],
+   "equipment": [
+    [
+     "Tape measures or metre sticks",
+     "6",
+     "At least 5 m, or mark the floor every metre with tape"
+    ],
+    [
+     "Calculators",
+     "6",
+     ""
+    ],
+    [
+     "Sticky tack or tape",
+     "1",
+     "To put up the dot charts"
+    ],
+    [
+     "Blank A4 paper",
+     "12",
+     ""
+    ],
+    [
+     "Marker or coloured pencils",
+     "6 sets",
+     "For the front pages"
+    ]
+   ],
+   "before": [
+    "Print one set of headline cards, one dot chart and one hoax kit for each group. Print the dot chart at 100% size and check that the dots are 2 mm apart.",
+    "Put the dot charts up at eye level in a corridor, hall or long room. You need 8 to 10 metres.",
+    "Practise the newspaper seller voice.",
+    "Set up the secret parts. The steps are in the teacher guide."
+   ],
+   "safety": [
+    "Look where you are walking when you step backwards. Have a partner behind you.",
+    "Never look at the Sun, with or without a telescope.",
+    "Hoaxes must be about nature or space. Do not use real people."
+   ],
+   "explain": "Your eye can only separate two things if the angle between them is big enough. Moving further away makes the angle smaller. Knowing your own limit lets you work out the smallest thing you could see on the Moon. Even 42,000 times better is not enough to see a bat-man, so the hoax fails its own numbers.",
+   "expect": "Headline cards: Really printed: 1, 3, 4, 6 and 8. Invented: 2, 5 and 7. Most groups get 4 to 6 right. Eye test: Most students lose the gap between about 4 and 7 m. Bad light or weaker eyesight gives less. 4 m: 2,000: 192 km: 4.6 m. 5 m: 2,500: 154 km: 3.7 m. 6 m: 3,000: 128 km: 3.0 m. 7 m: 3,500: 110 km: 2.6 m. Every answer is bigger than 1.2 m, so the story fails. A real telescope that size would be worse still, because air and light add their own blur.",
+   "tips": [
+    "Read the headlines aloud in a very serious voice.",
+    "Send groups to the corridor two at a time while the others start their hoax.",
+    "Anyone who does not want to do the eye test can measure. Nobody has to share their eyesight result.",
+    "The dots blur very close up: Check that the light is good and the printout is sharp. Let the student use their glasses.",
+    "No long space: Use the corridor, or open the door between two rooms. Or use the pair on the chart that is 1 mm apart, and double the distance.",
+    "The sums cause panic: The worksheet has every step laid out. Do one example on the board with 5 m.",
+    "Hoaxes turn silly: Remind them that calm and specific beats wild. The aim is to fool someone."
+   ],
+   "extension": "The Eiffel Tower is about 330 m tall. How many times better than your eye would a telescope need to be to spot something that size on the Moon?",
+   "home": "Find how far away two dots, 2 mm apart and then 4 mm apart, blur into one. Explain the pattern.",
+   "keywords": [
+    [
+     "Resolution",
+     "How fine a detail you can see."
+    ],
+    [
+     "Magnify",
+     "To make something look bigger."
+    ],
+    [
+     "Hoax",
+     "A trick made to look like the truth."
+    ],
+    [
+     "Estimate",
+     "A sensible rough answer based on evidence."
+    ],
+    [
+     "Source",
+     "Where information comes from."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "headline-cards.pdf",
+     "title": "Headline cards",
+     "note": "One set per group",
+     "teacher": false
+    },
+    {
+     "file": "dot-chart.pdf",
+     "title": "Dot chart",
+     "note": "Two dots, 2 mm apart. Print at 100% size. One per group",
+     "teacher": false
+    },
+    {
+     "file": "hoax-kit.pdf",
+     "title": "Hoax kit",
+     "note": "Tricks and a front page to fill in. One per group",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "folder": "L08",
+   "title": "Why Has Ireland No Snakes?",
+   "topic": "Earth and space",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "St Patrick gets the credit. What really kept snakes out of Ireland?",
+   "blurb": "Perfect for St Patrick's week. Students put the legend on trial, drown a model landscape and race six animals north before the sea cuts them off.",
+   "learn": [
+    "Use dates to test a legend.",
+    "Model how rising seas cut off an island.",
+    "Explain why some animals reached Ireland and others did not."
+   ],
+   "hook": [
+    "Blame Patrick",
+    "Hiss as you walk in. Ask: \"Who got rid of the snakes?\" Everyone will know the answer.",
+    "Read the three lines.",
+    "Say: \"Three snakes live in Britain. The gap is only about 20 km at its narrowest. So why none here?\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: Blame Patrick",
+     "Hiss as you walk in. Ask: \"Who got rid of the snakes?\" Everyone will know the answer. Read the three lines. Say: \"Three snakes live in Britain. The gap is only about 20 km at its narrowest. So why none here?\""
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–21",
+     "Do it: Test the legend",
+     "Put the 6 source cards in order of date, from oldest to newest. When did St Patrick live? Who wrote about snakes before that? When does the story of Patrick and the snakes first appear? What does that tell you?"
+    ],
+    [
+     "21–31",
+     "Do it: Drown the land",
+     "Shape 3 blocks of land, 4 cm high: Ireland, Britain and Europe. Join Ireland to Britain with a low strip, 1 cm high. Join Britain to Europe with a strip 2.5 cm high. The ice is melting. Pour in water, 100 ml at a time. Measure the depth each time. Write down the depth when each link goes under. Which island was cut off first?"
+    ],
+    [
+     "31–41",
+     "Do it: The Great Race North",
+     "Put 6 counters on START. Each round, roll one die for each animal that is allowed to move. Check the start rounds on the board. After round 5, the sea closes the way to Ireland. Animals on spaces 10 to 15 stay in Britain. After round 8, the sea cuts off Britain. Who made it?"
+    ],
+    [
+     "41–46",
+     "Do it: The verdict",
+     "Use all three tests. Why has Ireland no snakes? Write your answer in two sentences. Do not mention Patrick."
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"The snakes were gone before Patrick was born. Which source card proves that people already knew?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Pour off the water first. Then lift out the plasticine and dry it with a cloth. Count the counters and dice back in."
+    ]
+   ],
+   "equipment": [
+    [
+     "Deep trays or lunchboxes, about 30 × 20 cm",
+     "6",
+     "At least 5 cm deep"
+    ],
+    [
+     "Plasticine",
+     "1.5 kg",
+     "About 250 g per group"
+    ],
+    [
+     "Measuring jugs or 100 ml beakers",
+     "6",
+     ""
+    ],
+    [
+     "Jugs of water",
+     "6",
+     "About 2 litres each"
+    ],
+    [
+     "Dice",
+     "6",
+     ""
+    ],
+    [
+     "Counters or buttons",
+     "36",
+     "6 colours for each group"
+    ],
+    [
+     "Rulers",
+     "6",
+     ""
+    ],
+    [
+     "Cloths",
+     "6",
+     ""
+    ]
+   ],
+   "before": [
+    "Print the source cards and race boards. A3 is best for the board.",
+    "Fill the jugs. Put a cloth on every table.",
+    "Make one tray yourself to check how much water it takes to reach 2.5 cm."
+   ],
+   "safety": [
+    "Mop up spills straight away.",
+    "Keep water away from the race boards and electric sockets.",
+    "Wash your hands after using plasticine."
+   ],
+   "explain": "About 20,000 years ago, ice covered most of Ireland. Nothing cold-blooded could live here. When the ice melted, the sea rose and filled the deep channel between Ireland and Britain. The shallow land between Britain and Europe stayed dry for thousands of years longer, so three kinds of snake walked, or slid, into Britain. None reached us.",
+   "expect": "Legend: Order: Solinus (200s), Patrick (400s), Bede (731), Jocelin (about 1185), Gerald (about 1188), fossil record (today). Jocelin and Gerald are only a few years apart, so accept either order. Tray: Ireland is cut off at just over 1 cm and Britain at just over 2.5 cm. The volume depends on the tray. Hare, stoat: 1: About 7 in 10: Certain. Common lizard: 2: About 1 in 3: Nearly certain. Adder: 4: None: Nearly certain. Grass snake: 5: None: About 9 in 10. Smooth snake: 6: None: About 6 in 10. The race is a simple model. Real animals did not roll dice, and people probably brought some of them by boat.",
+   "tips": [
+    "Run it in the week of 17 March and wear something green.",
+    "Commentate on the race like a match at Croke Park.",
+    "Respect the legend as a story. Ask what people might have meant by it. Snakes were often a sign for evil or old beliefs.",
+    "The plasticine link floats or leaks: Press it down hard on a dry tray. Seal the edges with your thumb.",
+    "Water runs under the land: It does not matter. Read the depth on the ruler.",
+    "The race runs long: Let each player roll for one or two animals at the same time.",
+    "Someone lands past 16: Stop at Ireland. No need for an exact roll."
+   ],
+   "extension": "At the coldest point, the world's sea level was about 120 m lower. It took roughly 12,000 years to rise to nearly today's level. How many cm is that each year, on average?",
+   "home": "Flood a small model with two links, note when each one goes under, then write a kind reply to someone who says that St Patrick drove out the snakes.",
+   "keywords": [
+    [
+     "Ice Age",
+     "A long cold time when ice sheets covered much of the land."
+    ],
+    [
+     "Cold-blooded",
+     "Needing heat from outside to stay warm and active."
+    ],
+    [
+     "Sea level",
+     "The average height of the sea."
+    ],
+    [
+     "Land bridge",
+     "A strip of dry land that joins two larger pieces of land."
+    ],
+    [
+     "Native",
+     "Living in a place naturally, not brought by people."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "source-cards.pdf",
+     "title": "Source cards",
+     "note": "One set per group",
+     "teacher": false
+    },
+    {
+     "file": "race-board.pdf",
+     "title": "Race board",
+     "note": "The board, the rules and the animals. One per group",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "folder": "L09",
+   "title": "Is It Alive?",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "A virus, a flame, a robot and a 2,000-year-old seed. Which of them are alive?",
+   "blurb": "Four mystery cups fizz, dance and sit still, but which are living? Then six suspects stand trial for the crime of being alive.",
+   "learn": [
+    "Test something for signs of life.",
+    "Find out why one sign is never enough.",
+    "Argue a case that scientists still debate."
+   ],
+   "hook": [
+    "The dance of the raisins",
+    "Drop a few raisins into a tall glass of sparkling water. Say nothing. Wait.",
+    "They will sink, rise and sink again. Ask: \"Are they alive? They are moving.\"",
+    "Say: \"Prove to me that they are not.\" Then: \"Prove to me that YOU are.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: The dance of the raisins",
+     "Drop a few raisins into a tall glass of sparkling water. Say nothing. Wait. They will sink, rise and sink again. Ask: \"Are they alive? They are moving.\" Say: \"Prove to me that they are not.\" Then: \"Prove to me that YOU are.\""
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–23",
+     "Do it: The mystery cups",
+     "Put 1 teaspoon of sugar in A1 only. Add 50 ml of warm water to A1 and A2 and stir each one. Start the clock. Look at cup C and cup D. Then drop the tablet into 50 ml of water in cup B. What do you see? Fill in the signs of life for each cup. Which would you say are alive?"
+    ],
+    [
+     "23–30",
+     "Do it: The feeding test",
+     "At 8 minutes, measure the foam in A1 and in A2, in mm. Is cup B still fizzing? What could make it start again? Which cup gives the best proof of life, and why?"
+    ],
+    [
+     "30–37",
+     "Do it: Prepare your case",
+     "Each group gets one suspect. Read the file. Two people argue that it IS alive, and two argue that it is NOT. Pick your two strongest points for each side."
+    ],
+    [
+     "37–46",
+     "Do it: The trial",
+     "Each group has 60 seconds: 30 for alive, 30 for not alive. The class votes on each suspect: alive, not alive or not sure. Did any suspect split the jury?"
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"The raisins moved. The seeds did not. Why does that not tell you which is alive?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Pour the liquids down the sink with plenty of water. Bin the raisins. Wipe the desks and wash your hands."
+    ]
+   ],
+   "equipment": [
+    [
+     "Fast-action dried yeast",
+     "6 sachets (7 g)",
+     "1 per group, half in each A cup. Take off the label"
+    ],
+    [
+     "Sugar",
+     "6 teaspoons",
+     "For cup A1 only"
+    ],
+    [
+     "Clear plastic cups, all the same size",
+     "30",
+     "5 per group"
+    ],
+    [
+     "Warm water, about 40 °C",
+     "1.2 litres",
+     "Mix kettle water with cold water. Use a thermometer"
+    ],
+    [
+     "Effervescent vitamin tablets",
+     "6",
+     "Cup B. 1 per group"
+    ],
+    [
+     "Sparkling water or clear fizzy drink",
+     "1 litre",
+     "Cup C. Open it just before class"
+    ],
+    [
+     "Raisins",
+     "1 small box",
+     "About 5 per group"
+    ],
+    [
+     "Dry seeds, such as cress or mustard",
+     "1 packet",
+     "Cup D. A pinch per group"
+    ],
+    [
+     "Rulers and stopwatches",
+     "6 of each",
+     ""
+    ],
+    [
+     "Teaspoons",
+     "6",
+     ""
+    ]
+   ],
+   "before": [
+    "Label the cups A1, A2, B, C and D for each group. Put half a sachet of yeast in A1 and in A2. Call it \"mystery powder\".",
+    "Keep warm water ready in a flask at about 40 °C. Water over 60 °C kills yeast.",
+    "Check for allergies. Some people react to yeast, sulfites on raisins or mustard seeds. Use cress if you are not sure.",
+    "Print one page of suspect files for the class and one voting page per group.",
+    "Set up the secret parts. The steps are in the teacher guide."
+   ],
+   "safety": [
+    "No eating or drinking in the lab, not even the raisins.",
+    "Your teacher pours the warm water. It should be about 40 °C, never hotter.",
+    "Do not put a lid on a fizzing cup. Gas builds up.",
+    "Wash your hands at the end. Tell your teacher about any allergies."
+   ],
+   "explain": "Life is not one thing that you can see. It is a set of signs that go together: feeding, respiring, growing, moving, responding, getting rid of waste and reproducing. All of it happens in cells. Many non-living things show one or two signs. Some living things hide most of theirs while they rest.",
+   "expect": "A1: yeast and sugar: A creamy foam starts at about 5 minutes. Often 5 to 20 mm by 8 to 10 minutes, and still rising: Alive. A2: yeast, no sugar: Little or no foam. It may bubble a bit: Alive, but hungry. B: vitamin tablet: Fizzes hard for 1 to 3 minutes, then stops: Not alive. C: raisins: Bob up and down for 10 minutes or more while the water stays fizzy: Not alive. D: seeds: Nothing at all: Alive, but resting. Verdicts: ancient seed and mule are alive. Fire, the robot vacuum and the salt crystal are not. The virus has no agreed answer, so mark the quality of the argument.",
+   "tips": [
+    "Start the A cups first. They need every minute.",
+    "Give the virus to a group that loves an argument.",
+    "Wear a black gown or a mop for a wig. You are the judge.",
+    "No foam in A1: The water was too hot or too cold, or the yeast is old. Check the date and use 40 °C. Keep one good cup of your own going from before class.",
+    "Foam in A2 as well: Some yeast has a little food mixed in. Compare the heights, not yes or no.",
+    "Raisins will not dance: The drink is flat, or the raisins are too big. Cut them in half and use a fresh bottle.",
+    "Students know the smell of yeast: Great. Ask them to prove that it is alive."
+   ],
+   "extension": "Design a third cup that would prove that the yeast has to be alive to make foam.",
+   "home": "Find six things at home that are alive, once alive or never alive, tick their signs of life and explain the difference between dead and non-living.",
+   "keywords": [
+    [
+     "Respiration",
+     "Releasing energy from food inside cells."
+    ],
+    [
+     "Cell",
+     "The smallest living part of any living thing."
+    ],
+    [
+     "Dormant",
+     "Alive, but resting."
+    ],
+    [
+     "Reproduce",
+     "To make new living things of the same kind."
+    ],
+    [
+     "Virus",
+     "A tiny package of genes that can only copy itself inside a living cell."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "suspect-files.pdf",
+     "title": "Suspect files",
+     "note": "Six suspects, one for each group",
+     "teacher": false
+    },
+    {
+     "file": "voting-page.pdf",
+     "title": "Voting page",
+     "note": "Signs of life and six votes. One per group",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  }
+ ]
+}
