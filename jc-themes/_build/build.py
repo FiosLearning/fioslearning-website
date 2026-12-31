@@ -571,7 +571,10 @@ def build_index(units, master):
                            ("🖨️", "Student resource sheets", "Practical records, planning templates, CER frames, data cards, role cards, word walls and rubrics, ready to print.", "resources/")]:
         b += '<a class="card" href="%s"><div class="e" aria-hidden="true">%s</div><h3>%s</h3><p>%s</p></a>' % (href, ic, t, p)
     b += "</div></section>"
-    page("index.html", "FIOS Learning · Junior Cycle Science by Theme", "A free three-year Junior Cycle Science teaching programme in twelve themed units, with %d lesson cards, practicals, equipment lists and editable slides for teachers." % nl, b, on="units", depth=1)
+    # The home page was simplified by hand (Dec 2026): index.html and programme/index.html are edited directly.
+    # This older version is only written if there is no home page, so a rebuild never undoes the simple one.
+    if not os.path.exists(os.path.join(OUT, "index.html")):
+        page("index.html", "FIOS Learning · Junior Cycle Science by Theme", "A free three-year Junior Cycle Science teaching programme in twelve themed units, with %d lesson cards, practicals, equipment lists and editable slides for teachers." % nl, b, on="units", depth=1)
 
 
 def build_unit(units, i, master_links, slides, info=None):
