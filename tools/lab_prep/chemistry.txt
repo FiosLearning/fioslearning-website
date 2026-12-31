@@ -263,7 +263,6 @@ c Iron(III) chloride solution, 0.1 M {fecl3@0.1}|~5 cm3
 c Potassium thiocyanate solution, 0.1 M {kscn@0.1}|~5 cm3
 c Sodium chloride, solid {salt}|~2 g
 G
-x Use solid sodium chloride, not concentrated hydrochloric acid. Thiocyanates can give off a very toxic gas with strong acids.
 #ch 20
 e pH sensor and data logger|1
 e Magnetic stirrer and bar|1
