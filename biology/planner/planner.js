@@ -36,9 +36,10 @@ function calendar(start, weeks) {
   return out;
 }
 
+// hours for each stage, from the NCCA guidelines: about 20 hours over the two years
 var STAGES = {
-  5: [["Read the brief and research the topic", 2], ["Write the question and hypothesis", 1], ["Plan the method and the risk assessment", 1], ["Trial the method and improve it", 1], ["Carry out the experiment", 3]],
-  6: [["Finish and repeat the experiment", 2], ["Analyse the results and draw the graph", 2], ["Write the report", 4], ["Check the report and hand it in", 1]]
+  5: [["Read and discuss the brief", 1.5], ["Research the topic and choose a question", 2.5], ["Write the hypothesis, plan the method and assess the risks", 2.5], ["Trial the method and start the experiment", 3]],
+  6: [["Finish and repeat the experiment", 3], ["Analyse the results and draw the graph", 2], ["Write the report", 3.5], ["Check the report and hand it in", 0.5]]
 };
 var PRACTICE = ["worksheet", "cards", "exam", "mcq"];
 
@@ -125,7 +126,7 @@ function Planner(data) {
       var goal = Math.min(600, all * 0.12, sum(ok, function (s) { return s.mins; }) * 0.45), weeks = [];
       ok.forEach(function (s) { if (weeks.indexOf(s.week) < 0) weeks.push(s.week); });
       var best = weeks.map(function (w) { return ok.filter(function (s) { return s.week === w; }).sort(function (a, b) { return b.mins - a.mins; }); });
-      var per = best.length ? best[0][0].mins : 1, count = Math.max(1, Math.round(goal / per)), chosen = [];
+      var per = best.length ? best[0][0].mins : 1, count = Math.max(1, Math.min(Math.round(goal / per), Math.floor(600 / per))), chosen = [];
       if (best.length && goal >= o.minutes * 0.75) {
         for (var r = 0; chosen.length < count && r < o.classes; r++) {
           var row = best.filter(function (b) { return b[r]; }), k = Math.min(count - chosen.length, row.length);
