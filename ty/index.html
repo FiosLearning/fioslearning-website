@@ -393,17 +393,19 @@ function missionsPage(sub){
   document.title="TY Missions · TY Science · FIOS Learning";
   var P=MI.programme||[];
   var h='<div class="wrap"><p class="crumb"><a href="#">TY Science</a> › Missions</p><div class="mhead" style="background:#1f5a34"><span class="ic" aria-hidden="true">🎯</span><div><span class="eyebrow" style="margin:0;color:#ffe7a8">'+MI.missions.length+' missions · 50 minutes each</span><h1>TY Science Missions</h1><p>Every mission stands alone, so students can join in any week. Basic equipment, the same routine each time, and a stamp for everyone who finishes.</p></div></div>'+
-   '<section class="sec" id="missions-topic" style="padding-top:28px"><h2>Choose a mission</h2><p class="lead">New to missions? Start with 1, 2, 15 or 28. They need very little. Leave 7 until you have the circuit kits.</p>'+chips("mis","")+'<div class="rows" id="mlist" style="margin-top:14px">'+items("mis").map(function(o){return row(o)}).join("")+'</div></section>'+
+   '<section class="sec" id="missions-topic" style="padding-top:28px"><h2>Choose a mission</h2><p class="lead">New to missions? Start with 1, 2, 15 or 28. They need very little. Leave 7 until you have the circuit kits.</p>'+chips("mis","")+'<div class="rows" id="mlist" style="margin-top:14px">'+items("mis").map(function(o){return row(o)}).join("")+'</div><button type="button" class="more" id="mmore"></button></section>'+
    '<div style="height:20px"></div>'+fold("missions-how","How every mission runs",'<p class="lead">The same 50 minutes each week, so students always know what comes next.</p><div class="tbar" aria-hidden="true">'+MI.routine.map(function(r){return '<span>'+r[1].split(" ")[0]+'</span>'}).join("")+'</div><div class="how">'+MI.routine.map(function(r){return '<div class="card"><h3 style="margin-top:0">'+r[1]+'</h3><p><b>'+r[0]+' min.</b> '+r[2]+'</p></div>'}).join("")+'</div>'+
    '<h2 class="s">Group roles</h2><p style="margin:0 0 10px;color:var(--muted)">Swap roles each week. In a group of three, the Timer also records. In a group of five, add a Safety Officer.</p><div class="kw">'+MI.roles.map(function(r){return '<div>'+r[0]+'</div><div>'+r[1]+'</div>'}).join("")+'</div>')+
    (P.length?fold("missions-pack","Passport, certificates and class packs",'<p class="lead">These packs were made for Missions 1 to 11. Each finished mission earns a stamp. Six stamps earn a certificate and all eleven earn gold, so a student can miss five weeks and still get there. For Missions 12 to '+MI.missions.length+', use the kit list on each mission page.</p><div class="mods">'+P.map(function(f){return fileLink("missions/programme/"+f.file,f.icon,f.title,f.note).replace('class="file"','class="file'+(f.teacher?" fios-tonly":"")+'"')}).join("")+'</div>'):'')+
    fold("missions-home","Missed a class? Do it at home",'<p class="lead">Each version uses things found around the house. Hand it in to earn the stamp.</p><div class="lessons">'+MI.missions.map(function(x){return '<a class="lrow" href="'+mf(x,"missed-it.pdf")+'" target="_blank" rel="noopener"><span class="n" style="background:'+x.colour+'">'+x.n+'</span><span><b>'+esc(x.title)+'</b><span>'+esc(x.home)+'</span></span><span class="res">Home sheet (PDF) →</span></a>'}).join("")+'</div>')+'</div>';
   app.innerHTML=h;
-  var M=items("mis"),T=[].slice.call(app.querySelectorAll(".tabs button"));
-  function filt(f){T.forEach(function(b){b.setAttribute("aria-pressed",String(b.getAttribute("data-f")===f))});
-    [].forEach.call(document.querySelectorAll("#mlist .row"),function(c,i){c.hidden=!passes(M[i],f)})}
-  T.forEach(function(b){b.onclick=function(){filt(b.getAttribute("data-f"))}});
-  if(sub==="easy")filt("prep");
+  var M=items("mis"),T=[].slice.call(app.querySelectorAll(".tabs button")),shown=first(),cur="",mb=document.getElementById("mmore");
+  function filt(f){cur=f;T.forEach(function(b){b.setAttribute("aria-pressed",String(b.getAttribute("data-f")===f))});
+    var k=0;[].forEach.call(document.querySelectorAll("#mlist .row"),function(c,i){c.hidden=!passes(M[i],f);if(!c.hidden)k++;c.classList.toggle("later",k>shown)});
+    var left=k-shown;mb.style.display=left>0?"":"none";mb.textContent="Show "+(left>20?"20 more of "+left:left+" more")}
+  T.forEach(function(b){b.onclick=function(){shown=first();filt(b.getAttribute("data-f"))}});
+  mb.onclick=function(){var i=shown,r;shown+=20;filt(cur);r=document.querySelectorAll("#mlist .row:not([hidden])")[i];if(r)r.focus({preventScroll:true})};
+  filt(sub==="easy"?"prep":"");
   if(!sub||!openTo("missions-"+(sub==="easy"?"topic":sub)))window.scrollTo(0,0);
 }
 function missionPage(n){
