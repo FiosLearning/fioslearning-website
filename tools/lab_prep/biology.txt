@@ -1,0 +1,264 @@
+#bi 1
+e Test tubes|~18
+e +Test tube rack|~2
+e +Test tube holder|1
+e Dropper|~8
+e Water bath at about 90 °C|~/2
+e +Mortar and pestle|~1
+m Bread|~5 g
+m Milk|~10 cm3
+m Egg white, diluted|~10 cm3
+m Grape juice|~10 cm3
+m Oil|~5 cm3
+m Brown paper|~1 sheet
+c Iodine solution {iodine}|~2 cm3
+c Benedict's solution {benedict}|~15 cm3
+c Biuret solution {biuret}|~15 cm3
+G
+V
+#bi 2
+e Test tubes|~12
+e +Test tube rack|1
+e Water bath at 90 °C|~/2
+e Pipette or syringe, 5 cm3|~2
+e +Small funnel|~6
+e Colorimeter with red filter|~/3
+e +Cuvettes|~7
+m Filter paper|6
+c Glucose solution, 0.5% {glucose%0.5}|2 cm3
+c Glucose solution, 1.0% {glucose%1}|2 cm3
+c Glucose solution, 1.5% {glucose%1.5}|2 cm3
+c Glucose solution, 2.0% {glucose%2}|2 cm3
+c Unknown glucose solution {glucose%1.2}|2 cm3
+c Benedict's solution {benedict}|30 cm3
+c Distilled water (the 0% standard, and to zero) {water}|~10 cm3
+G
+p Pick an unknown between 0.5% and 2%, such as 1.2%, and keep a note of it.
+#bi 3
+e Light microscope|~1
+e Slides|~4
+e Cover slips|~4
+e Forceps|1
+e Mounted needle|1
+e Clear plastic ruler|1
+e +Dropper|~2
+m Onion|~=2
+m Cotton bud, sterile|1
+m +Filter paper or tissue|~2 piece
+c Iodine solution {iodine}|~1 cm3
+c Methylene blue, 1% {mb}|~1 cm3
+c +Beaker of disinfectant for used cotton buds {disinfectant}|~=1
+G
+V
+x Some schools do not allow cheek cell sampling. Prepared slides are an easy swap.
+d Leave used cotton buds and cheek cell slides in fresh disinfectant, then bag them for the bin.
+#bi 4
+e Graduated cylinder, 100 cm3|~7
+e +Test tubes|~7
+e Water bath at 25 °C|~/2
+e Timer|1
+e Syringe, 5 cm3|~1
+e Syringe or graduated cylinder, 20 cm3|~1
+e +Balance (0.1 g)|~/3
+e +Knife and board|1
+e +Dropper|1
+m Celery|~45 g
+c Buffer solutions pH 4, 5, 6, 7, 8, 9 and 10 {buffer}|20 cm3 each
+c Hydrogen peroxide, 20 volume {h2o2}|~20 cm3
+c Washing-up liquid|~1 cm3
+G
+V
+p Boil a small batch of celery and let it cool, for the control. If cylinders are short, give each group two or three pH values and pool results.
+#bi 5
+e Test tubes|~14
+e +Test tube rack|1
+e Spotting tile|~2
+e Water baths at 10 to 60 °C|~=6
+e +Thermometer|~1
+e Timer|1
+e Dropper|~3
+e +Syringe, 5 cm3|~2
+m +Ice for the 10 °C bath|~=500 g
+c Starch solution, 1% {starch%1}|~35 cm3
+c Amylase solution, 1% {amylase}|~10 cm3
+c Buffer solution, pH 7 {buffer}|~10 cm3
+c Iodine solution {iodine}|~5 cm3
+G
+V
+p Test the amylase first. Aim for starch gone in 1 to 2 minutes at 40 °C, and dilute it if it is faster.
+#bi 6
+e Cork borer|1
+e Scalpel and board|1
+e Balance (0.01 g)|~/3
+e Boiling tubes|6
+e +Test tube rack|1
+e +Ruler|1
+e +Forceps|1
+m Potato, large|~1
+m Paper towels|~4
+c Distilled water (the 0 mol/L solution) {water}|~20 cm3
+c Sucrose solution, 0.2 mol/L {sucrose@0.2}|~20 cm3
+c Sucrose solution, 0.4 mol/L {sucrose@0.4}|~20 cm3
+c Sucrose solution, 0.6 mol/L {sucrose@0.6}|~20 cm3
+c Sucrose solution, 0.8 mol/L {sucrose@0.8}|~20 cm3
+c Sucrose solution, 1.0 mol/L {sucrose@1}|~20 cm3
+p Make the sucrose solutions the day before at the earliest. They go off quickly, so keep them in the fridge.
+#bi 7
+e Conical flask, 100 or 250 cm3|~2
+e Stopper with delivery tube|~2
+e +Test tube for limewater|~2
+e Water baths at a range of temperatures|~=5
+e +Thermometer|1
+e Timer|1
+e +Graduated cylinder, 50 cm3|~1
+m Yeast, dried|~5 g
+m Oil|~10 cm3
+c Glucose solution, 5%, boiled and cooled {glucose%5}|~100 cm3
+c Limewater {limewater}|~20 cm3
+G
+p Boil and cool the glucose solution on the day. Boil some yeast for the control.
+#bi 8
+e Beaker, 500 cm3|~1
+e Test tube|1
+e Lamp (LED if possible)|1
+e Metre stick|1
+e +Scissors|1
+e +Thermometer|1
+e Water bath at 25 °C|~1
+e Light meter|~=1
+e Timer|1
+m Elodea (pondweed) stem|~2
+c Sodium hydrogencarbonate {nahco3@s}|~1 g
+p Leave the pondweed in bright light for an hour before class. A large beaker of water at 25 °C works as the water bath.
+#bi 9
+e +Beaker, 250 cm3|~2
+e +Knife and board|1
+e Water bath at 60 °C|~/2
+e Ice bath|~/2
+e Blender|~=1
+e +Funnel|1
+e Test tube|1
+e +Dropper|1
+e Glass rod|1
+m Kiwi fruit|~1
+m Coffee filter paper|~1
+m Salt|~3 g
+c Washing-up liquid|~10 cm3
+c Protease solution {protease}|~1 cm3
+c Ethanol, ice-cold {ethanol}|~10 cm3
+G
+p Put the ethanol in a freezer that is safe for flammables, or stand the closed bottle in ice and salt. Never use an ordinary freezer.
+#bi 10
+e Opaque bag|2
+e Beads, colour 1 (T)|40
+e Beads, colour 2 (t)|40
+#bi 11 data
+e Data table (on the sheet)|1
+m Graph paper|s1 sheet
+#bi 12
+e Quadrat, 0.5 m × 0.5 m|1
+e Long tape|2
+e Random number table|1
+e Plant key|1
+e +Clipboard and pencil|1
+e Light meter|~/3
+e Soil thermometer|~/3
+e pH kit|~/3
+m Recording sheet|1
+#bi 13
+e Bag with about 200 beads|~1
+e Marker, or beads of another colour|1
+e Cup for sampling|1
+e Calculator|1
+p Count the beads in each bag and keep a list of the true numbers.
+#bi 14
+e Inoculating loop|1
+e Bunsen burner|1
+e +Heatproof mat|1
+e Incubators or places at different temperatures|~=3
+m Sterile nutrient agar plate|~3
+m Tape|~=1 roll
+c Bacillus subtilis broth culture {bacillus}|~1 cm3
+c Disinfectant {disinfectant}|~50 cm3
+G
+p Order the culture 1 to 2 weeks ahead from a school supplier. Pour the plates a day or two before class.
+d Sterilise all plates in an autoclave or pressure cooker before they go in the bin.
+#bi 15
+e Cork borer|1
+e +Forceps|1
+e +Cutting board or tile|1
+m Malt agar plate|~3
+m Fresh leaves from each site|~3 each
+m Petroleum jelly|~2 g
+m Tape|~=1 roll
+c Disinfectant {disinfectant}|~50 cm3
+p Collect leaves on the day. Pour the plates a day or two before class.
+d Sterilise all plates in an autoclave or pressure cooker before they go in the bin.
+#bi 16
+e Bubble potometer|1
+e +Large basin or sink|~1
+e +Secateurs or scalpel|1
+e +Retort stand and clamp|~1
+e Fan|~/3
+e Lamp|~/3
+e Timer|1
+e Ruler|1
+m Leafy shoot|1
+m Clear plastic bag|1
+m Petroleum jelly|~2 g
+m +Paper towels|~3
+p Cut the shoots on the day and keep the cut ends under water.
+#bi 17
+e Petri dish|3
+e +Test tube or small bottle|1
+e Fridge at about 4 °C|~=1
+m Radish or cress seeds|80
+m Cotton wool|~3 piece
+m Oil|~5 cm3
+m Labels|4
+m Boiled and cooled water|~20 cm3
+p Boil the water and cool it with a lid on, on the day.
+#bi 18
+e Dissecting board|1
+e Scalpel or scissors|1
+e Forceps|1
+e Seeker|1
+e Ruler|1
+e +Tray|~1
+m Fresh heart (sheep or pig)|1
+m Flag labels|~10
+c Disinfectant {disinfectant}|~100 cm3
+V
+p Order hearts from a butcher a few days ahead. Ask for the blood vessels to be left on. Keep them in a fridge that is not used for food.
+x Tell the class beforehand and have another task ready for students who do not want to dissect. Count the blades out and back in.
+d Double-bag the tissue and dispose of it as your school or butcher advises.
+#bi 19
+e Timer|1
+e Step (optional)|~1
+e Pulse monitor (optional)|~1
+#bi 20
+e Timer|1
+#bi 21
+e Ruler, 30 cm|1
+e Chair and table|1
+#bi 22
+e Hand lens|1
+e Forceps|1
+e White tile|1
+e Backed blade or scissors|1
+e Microscope|~/2
+e Slides|~2
+m Insect-pollinated flowers, such as buttercup|~2
+m Wind-pollinated flowers, such as grass or hazel catkins|~2
+m Clear tape|~=1 roll
+m Card|~1 sheet
+V
+p Pick flowers on the day and stand them in water. Buttercup suits a class better than foxglove, which is poisonous.
+#bi 23 data
+e Computer or tablet with internet|1
+m Results table and table of codons|1
+#bi 24 data
+e Data table (on the sheet)|1
+e Ruler|s1
+e Coloured pencils|~1 set
+m Graph paper|s1 sheet

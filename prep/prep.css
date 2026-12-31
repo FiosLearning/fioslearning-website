@@ -1,0 +1,37 @@
+/* Lab prep list */
+.tt{display:none!important}
+.pick{display:grid;grid-template-columns:1fr;gap:12px;padding:16px;margin:16px 0}
+.pick label{display:flex;flex-direction:column;gap:4px;font-weight:700;font-size:15px;min-width:0}
+.pick select,.pick input{font:inherit;font-size:17px;font-weight:400;min-height:48px;padding:0 10px;border:1px solid #8b978d;border-radius:10px;background:#fff;color:var(--ink);width:100%;min-width:0}
+.pick button{font:inherit;font-weight:700;min-height:48px;padding:0 20px;border:0;border-radius:12px;background:var(--navy);color:#fff;cursor:pointer;align-self:end}
+@media(min-width:760px){.pick{grid-template-columns:230px 1fr 84px 94px auto}}
+.sheet{padding:20px;--c:var(--navy);border-top:5px solid var(--c)}
+.sheet h2{font-size:24px}
+.sheet h3{font-size:18px;margin:22px 0 6px}
+.sheet .what{margin:4px 0 0;color:var(--muted)}
+.sheet .fill{display:flex;flex-wrap:wrap;gap:8px 28px;margin:12px 0 0;font-size:15px}
+.sheet .fill span{flex:1 1 140px;border-bottom:1px solid #8b978d;padding-bottom:2px}
+.sheet table{width:100%;border-collapse:collapse;font-size:16px}
+.sheet th{text-align:left;font-size:14px;color:var(--muted);border-bottom:2px solid var(--ink);padding:4px 8px 4px 0;vertical-align:bottom}
+.sheet td{border-bottom:1px solid var(--line);padding:6px 8px 6px 0;vertical-align:top;line-height:1.35}
+.sheet .q{width:17%}.sheet .tot{width:17%;font-weight:700}
+.sheet td.bx,.sheet th.bx{width:26px;padding-right:6px}
+.bx i{display:inline-block;width:15px;height:15px;border:1.5px solid var(--ink);border-radius:3px;vertical-align:-2px}
+.sheet small{display:block;font-size:14px;color:#3d4a41;margin-top:2px}
+.sheet ul{margin:0;padding-left:20px}.sheet li{margin:3px 0}
+.key{margin:18px 0 0;padding:12px 14px;background:#fdf3d7;border-radius:10px;font-size:15px}
+.key p{margin:0}.key p+p{margin-top:6px}
+.none{font-size:18px}
+.more{color:var(--muted);font-size:15px}
+@media(max-width:520px){.sheet{padding:16px 14px}.sheet table{font-size:15px}.sheet .q,.sheet .tot{width:21%}}
+@page{size:A4;margin:12mm}
+@media print{
+  .noprint,.top,.foot,.skip{display:none!important}
+  body{background:#fff;font-size:10.5pt;line-height:1.35}
+  main{max-width:none;padding:0}
+  .sheet{border:0;border-radius:0;padding:0}
+  .sheet h2{font-size:16pt}.sheet h3{font-size:12pt;margin:10px 0 3px;break-after:avoid}
+  .sheet table{font-size:10.5pt}.sheet th,.sheet small,.sheet .fill{font-size:9pt}.sheet td{padding:3px 6px 3px 0}
+  .sheet tr,.sheet li,.key{break-inside:avoid}.sheet thead{display:table-header-group}
+  .key{font-size:9pt;border:1px solid #999;background:none;padding:6px 8px;margin-top:10px}
+}

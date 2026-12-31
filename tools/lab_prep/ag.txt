@@ -1,0 +1,678 @@
+#ag 1
+e Petri dishes or small trays|15
+e Balance (0.01 g)|~/3
+e Volumetric flask or measuring cylinder, 100 cm3|~1
+e +Beaker, 250 cm3|~5
+e Ruler (mm)|1
+m Cress seeds|300
+m Cotton wool or paper towel|15 piece
+m Labels|15
+c Soluble general fertiliser {fert}|~2 g
+c Distilled water {water}|~600 cm3
+G
+V
+p Start 7 days before results are needed. Allow extra solution for topping up.
+#ag 2
+e Beaker, 100 cm3|~3
+e Stirring rod|~3
+e pH meter|~/2
+e Wash bottle|1
+e +Balance (0.1 g)|~/3
+e +Spotting tile or test tubes|~1 set
+m Dried, sieved soil, 3 samples|~30 g each
+m Tissues|~5
+c Universal indicator and colour chart {ui}|~5 cm3
+c Buffer solutions, pH 4 and pH 7 {buffer}|~20 cm3 each
+c Distilled water {water}|~150 cm3
+G
+#ag 3
+e Clipboard|1
+e Camera (with permission)|1
+m Risk assessment template|1
+m Risk matrix|1
+m HSA farm safety checklist|1
+p For a farm visit, agree the date and route with the farmer.
+#ag 4
+e Containers with lids|5
+e Freezer at about -18 °C|~=1
+e Balance (0.01 g)|~/3
+e Sieve, 2 mm|~/2
+e Drying oven at 105 °C|~=1
+e Tongs|~/2
+e Heat-resistant gloves|~/2 pair
+m Porous rock pieces, 30 to 50 g|15
+m Filter paper|~5
+p Takes about 11 days: 1 day to dry, 1 day to soak, then up to 8 freeze and thaw cycles of 24 hours.
+#ag 5
+e Spotting tile or small dishes|~2
+e Spatula|1
+e Hand lens|1
+e Dropper bottle|1
+e Wash bottle of water|1
+e +pH kit or meter for the soils|~/2
+m Rock samples (limestone, chalk, granite, sandstone, shale)|1 set
+m Air-dried soil samples|~3
+m Sand or a glass bead|1
+c Hydrochloric acid, 1 M {hcl@1}|~10 cm3
+G
+#ag 6
+e Spade|~/2
+e Trowel|1
+e Measuring tape or metre stick|1
+e Munsell colour chart or colour card|1
+e Wash bottle of water|1
+e Dropper bottle|1
+e pH kit or universal indicator|~/2
+e Camera or phone|1
+e Clipboard|1
+e Hi-vis vest|s1
+m Labelled sample bags|~3
+m Marker|1
+m Recording sheet|1
+c Hydrochloric acid, 1 M {hcl@1}|~10 cm3
+G
+V
+#ag 7
+e Wash bottle of water|1
+e +Ruler|1
+m Air-dried, sieved soil samples|~3 bag
+m Hand-texturing flow chart|1
+m Paper towels|~5
+p Air-dry and sieve the soils a few days ahead. Pick soils of known texture.
+#ag 8
+e Graduated cylinder with stopper, 250 or 500 cm3 (plastic is safer)|1
+e Spatula|1
+e Ruler|1
+m Air-dried, sieved soil|~150 g
+c Sodium hexametaphosphate {shmp}|~2 g
+p The cylinders stay in place for 24 to 48 hours, so pick a bench that is free.
+#ag 9
+e Nest of sieves with lid and pan|~/2
+e Balance (0.01 g)|~/3
+e Pestle and mortar|1
+e Brush|1
+m Oven-dried soil|100 g
+G
+p Dry the soil at 105 °C the day before. Few schools have a sieve set for each group, so plan to take turns.
+#ag 10
+e Clear tube, 50 cm|2
+e Tamping rod|1
+e Clamp stand|~2
+e Trough of water|1
+e Ruler|1
+e Stopwatch|1
+e Funnel or cylinder for infiltration|2
+e Measuring cylinder, 100 cm3|~3
+m Muslin square|4
+m +Elastic bands or string|~4
+m Dry, sieved soil|~1 kg
+#ag 11
+e Evaporating dish or crucible|3
+e Balance (0.01 g)|~/3
+e Oven at 105 °C|~=1
+e Desiccator|~/3
+e Tongs|~/2
+e Heat-resistant gloves|~/2 pair
+m Fresh soil in a sealed bag|~90 g
+p The dishes need 24 hours in the oven, then a second drying and weighing.
+#ag 12
+e Measuring cylinder, 100 cm3|2
+e Burette with stand (or a measuring cylinder)|1
+e Tamping rod|1
+m Dry, sieved soil|~400 g
+p The amount of soil is for one run. The sheet asks for three runs.
+#ag 13
+e Graduated cylinder with stopper, 100 cm3|2
+e Balance (0.1 g)|~/3
+e Spatula|1
+e Stopwatch|1
+m Clay soil or kaolin|10 g
+m Labels|2
+c Limewater {limewater}|20 cm3
+c Distilled water {water}|120 cm3
+G
+#ag 14
+e Filter funnel|2
+e Conical flask|2
+e +Test tubes|~4
+e +Balance (0.1 g)|~/3
+e +Measuring cylinder, 50 cm3|~1
+e Clamp stand|~1
+m Filter paper|2
+m Air-dried loam or clay soil|40 g
+m Labels|~6
+c Potassium chloride solution, 1 M {kcl@1}|~60 cm3
+c Ammonium oxalate solution, 0.1 M {amox@0.1}|~3 cm3
+c Distilled water {water}|~60 cm3
+G
+V
+#ag 15
+e Beaker, 100 cm3|~3
+e Stirring rod|1
+e Balance (0.1 g)|~/3
+e pH meter|~/2
+e +Wash bottle|1
+m Air-dried, sieved soil|30 g each sample
+m +Tissues|~5
+c Buffer solutions, pH 4 and pH 7 {buffer}|~20 cm3 each
+c Distilled water {water}|~150 cm3
+c Barium sulfate (indicator method only) {baso4}|~1 g
+c Universal indicator and chart (indicator method only) {ui}|~2 cm3
+G
+#ag 16
+e Forceps|1
+e Scalpel and tile|1
+e Inoculating loop|1
+e Glass rod|1
+e Bunsen burner|1
+e Heatproof mat|1
+e Hand lens|1
+e Sterile beaker or universal bottle|~4
+e Incubator at 25 °C|~=1
+m Clover plant with roots|1
+m Sterile plate of YEMA or nutrient agar|3
+m Tape|~=1 roll
+m Marker|1
+c Bleach, 1 part domestic bleach to 9 parts water {bleach10}|~20 cm3
+c Sterile distilled water {water}|~60 cm3
+c Disinfectant {disinfectant}|~50 cm3
+G
+V
+p Pour the plates and sterilise the water a day or two ahead. Dig the clover on the day.
+x Use the dilute bleach, not ethanol, because a Bunsen burner is lit.
+d Autoclave all plates before they go in the bin.
+#ag 17
+e Crucible and lid|1
+e Balance (0.01 g)|~/3
+e Oven at 105 °C|~=1
+e Bunsen burner|1
+e Tripod|1
+e Pipe-clay triangle|1
+e Heatproof mat|1
+e Desiccator|~/3
+e Tongs|1
+e Stirring rod (metal)|1
+m Air-dried, sieved soil|10 g
+G
+p Dry the soil in the crucibles for 24 hours first. The soil amount is for one sample.
+#ag 18
+e Wormery|2
+e Quadrat, 0.5 m × 0.5 m|1
+e Shears|~/2
+e Watering can, 5 L or more|~1
+e Basin of clean water|1
+e Tray|1
+e Water spray|1
+m Sand|~1 kg
+m Garden soil|~1 kg
+m Chalk or light-coloured soil|~300 g
+m Leaf litter|~1 handful
+m Earthworms|6 to 10
+m Black paper or cloth|~1 sheet
+m Mustard powder|50 g for each quadrat
+G
+V
+p Allow 5 L of water for each quadrat. The wormeries run for 3 weeks.
+#ag 19
+e Soil corer or trowel, marked at 10 cm|1
+e Clean plastic bucket|1
+e Field map|1
+m Sample bag|1
+m Label|1
+m Permanent marker|1
+m Example soil test report|1
+V
+#ag 20
+e Clear plastic bottles or jars, over 500 cm3|5
+e Balance (0.01 g)|~/3
+e Graduated cylinder, 250 or 500 cm3|~1
+e Colour chart, light sensor or colorimeter (optional)|~1
+m Pond water with algae|2.5 L
+m Labels|5
+c Compound fertiliser {fert}|1.8 g
+G
+V
+p Runs for 2 weeks on a bright windowsill.
+d Pour the water down a foul drain, not into a stream.
+#ag 21
+e Metal or plastic ring, about 15 cm across|1
+e Mallet and wooden block|1
+e Ruler|1
+e Measuring jug|1
+e Stopwatch|1
+m Water|~6 L
+V
+p A 15 cm ring filled to 5 cm holds about 0.9 L, and the sheet asks for six runs.
+#ag 22
+e Beaker, 250 cm3|~1
+e Boiling tube|1
+e White tile|1
+e Forceps|1
+e Dropper|1
+e Kettle|~=1
+m Potted plant, such as geranium|~/2
+m Aluminium foil strip|~1
+m Paper clips|~2
+c Ethanol {ethanol}|~15 cm3
+c Iodine solution {iodine}|~5 cm3
+G
+V
+p Put the plants in a dark cupboard for 48 hours, then in bright light for 6 to 8 hours.
+#ag 23
+e Cork borer|1
+e Scalpel and tile|1
+e Ruler|1
+e Boiling tubes or beakers|6
+e +Test tube rack|1
+e Balance (0.01 g)|~/3
+e Stopwatch|1
+m Potato, large|~2
+m Paper towels|~4
+c Distilled water (the 0 M solution) {water}|20 cm3
+c Sucrose solution, 0.2 M {sucrose@0.2}|20 cm3
+c Sucrose solution, 0.4 M {sucrose@0.4}|20 cm3
+c Sucrose solution, 0.6 M {sucrose@0.6}|20 cm3
+c Sucrose solution, 0.8 M {sucrose@0.8}|20 cm3
+c Sucrose solution, 1.0 M {sucrose@1}|20 cm3
+p Make the sucrose solutions the day before at the earliest, and keep them in the fridge.
+#ag 24
+e Bubble potometer|1
+e Large basin of water|1
+e +Secateurs or scalpel and tile|1
+e Clamp stand|1
+e Ruler|1
+e Stopwatch|1
+e Electric fan|~/3
+e Lamp|~/3
+m Leafy shoot (ash, laurel or privet)|1
+m Petroleum jelly|~2 g
+m +Clear plastic bag|~1
+m +Paper towels|~3
+p Cut the shoots on the day and keep the cut ends under water.
+#ag 25
+e Vacuum flask|2
+e Thermometer|2
+e +Clamp stand|~2
+m Peas or barley seeds|~200 g
+m Cotton wool|2 piece
+m Labels|2
+c Dilute disinfectant (such as Milton) {disinfectant}|~200 cm3
+G
+V
+p Soak the seeds for 24 hours. Boil half of them for 5 minutes and let them cool.
+#ag 26
+e Pots or growing system|~4
+e Continuous lighting (for Fast Plants)|~=1
+e Fine forceps|1
+e Small paintbrush or bee-stick|~2
+e Hand lens|1
+m Seeds of two pure-breeding varieties|~20 each
+m Compost|~2 L
+m Small paper bags or mesh, with ties|~6
+m Seed envelopes|~3
+m Labels|~8
+c Fertiliser {fert}|~2 g
+V
+p This runs for months, over two generations. Order seed well ahead.
+#ag 27 data
+e DAFM Recommended List (printed or online)|1
+e Farm scenario card|1
+#ag 28
+e Hand lens|1
+e Scalpel|1
+e White tile|1
+e Key to grasses|1
+e Field guide|1
+e Camera|1
+m Fresh grasses, clovers, cereals and weeds|~5
+m Recording sheet|1
+V
+p Collect the samples on the day, or the day before and keep them damp in the fridge.
+x Do not bring hemlock water dropwort or ragwort into the lab. Use photographs.
+#ag 29
+e Hand lens|1
+e Forceps|1
+e Scalpel|1
+e Tile|1
+m Large simple flower|1
+m Grass head in flower|1
+m Sticky tape|~=1 roll
+m Paper|~1 sheet
+V
+x Lily pollen stains, and lilies are very poisonous to cats. Do not send them home.
+#ag 30
+e Seed trays or deep pots|2
+e Petri dishes|~2
+e Thermometer|~2
+e Fridge or cold place|~=1
+e Warm room or incubator|~=1
+e Ruler|1
+e Marked dibber|1
+e Water spray|1
+m Seed of one crop|100
+m Compost or soil|~5 L
+m Filter paper|~2
+m Labels|~4
+c Buffer solutions (pH test only) {buffer}|~20 cm3 each
+G
+V
+p The amounts are for one factor with two treatments. The depth test needs four pots and 200 seeds. It runs for 2 weeks.
+#ag 31
+e Seed trays|2
+e Ruler (mm)|1
+e Hand lens|1
+m Certified seeds|100
+m Uncertified seeds of the same crop|100
+m Compost or soil|~5 L
+m Labels|2
+V
+p Runs for 2 to 3 weeks. Sharing one pair of trays between two groups saves space.
+#ag 32
+e Water culture troughs or jars, 1 L|~8
+e Scissors|1
+e Oven at 70 to 100 °C|~=1
+e Balance (0.01 g)|~/3
+e Ruler|1
+m Seedlings of species 1|40
+m Seedlings of species 2|40
+m Foil to cover the jars|~8 sheet
+m Polystyrene or cotton wool supports|~80
+m Paper bags|16
+m Labels|~8
+c Complete nutrient solution {nutr}|~2 L
+c Solution with no nitrogen {nutr}|~2 L
+c Solution with no phosphorus {nutr}|~2 L
+c Solution with no potassium {nutr}|~2 L
+G
+V
+p Runs for 4 to 6 weeks, plus growing the seedlings. The amounts are for the first fill. Sharing species between groups halves the work.
+#ag 33
+e Balance (0.01 g)|~/3
+e Counting board or tray|1
+e Calculator|1
+m Barley seed|~100 g
+V
+p Use untreated seed.
+#ag 34
+e Balance (0.01 g)|~/3
+e Forceps|1
+e White tile|1
+e Hand lens|1
+e Petri dishes|4
+e Incubator or warm room at 20 °C|~=1
+m Barley seed|~75 g
+m Filter paper or cotton wool|~4
+m Labels|4
+V
+p Use untreated seed. The dishes take 7 days.
+#ag 35
+e Knife or grater|1
+e Chopping board|1
+e Evaporating dishes or foil trays|3
+e Balance (0.01 g)|~/3
+e Oven at 100 to 105 °C|~=1
+e Desiccator (optional)|~/3
+e Tongs|~/2
+e Oven gloves|~/2 pair
+m Potatoes, named variety|~3
+p The dishes need about 24 hours in the oven, then a second drying and weighing.
+#ag 36
+e Quadrat, 1 m2|1
+e Knife or shears|1
+e Spring balance or scales|1
+e Chopping board|1
+e Foil tray|~1
+e Balance (0.01 g)|~/3
+e Oven at 80 to 100 °C|~=1
+m Large bags|~5
+V
+p Ask the farmer to turn off electric fences.
+#ag 37
+e Secateurs|1
+e Foil trays|~6
+e Balance (0.01 g)|~/3
+e Oven at 100 to 105 °C|~=1
+e Oven gloves|~/2 pair
+e Tongs|~/2
+m Miscanthus, straw or wood chips, 2 samples|~150 g each
+#ag 38
+e Quadrat divided into 100 squares|1
+e Plant keys and photographs|1
+e Hand lens|1
+e Clipboard|1
+e Map of the field|1
+e Random number table (optional)|1
+m Record sheet|1
+V
+#ag 39
+e Scissors or shears|1
+e Balance (0.01 g)|~/3
+e Foil trays|3
+e Oven at about 100 °C|~=1
+e Oven gloves|~/2 pair
+e Tongs|~/2
+m Plastic bag|1
+m Fresh grass|~350 g
+p The trays need 24 hours in the oven. Keep the cut grass sealed and cool.
+#ag 40
+e Quadrat, 0.25 or 0.5 m2|1
+e Shears or battery clippers|1
+e Balance (0.01 g)|~/3
+e Kitchen scales (kg)|~/3
+e Oven or microwave|~=1
+e Rising plate meter|~=1
+m Plastic bags|~5
+m Labels|~5
+V
+#ag 41
+e Seed trays|2
+e Ruler|1
+e Grid for ground cover|1
+e Tweezers|1
+e Watering can|~/3
+e Balance (0.01 g)|~/3
+e Oven|~=1
+e Camera|1
+m Perennial ryegrass seeds|100
+m Seeds of the second crop, such as barley|100
+m Compost or soil|~10 L
+m Labels|2
+V
+p Runs for 6 weeks.
+#ag 42
+e +Scissors|1
+e Syringe or measuring cylinder|1
+e Balance (0.1 g)|~/3
+e Oven at about 80 °C|~=1
+e pH meter or narrow-range pH paper|~/2
+e Beaker, 250 cm3|~4
+m Fresh leafy grass|~3 kg
+m Strong freezer bags or airtight jars|12
+m Masking tape|~=1 roll
+c Molasses, mixed 1:1 with water {molasses}|~30 cm3
+c Distilled water {water}|~1.2 L
+V
+p Runs for 3 to 4 weeks. Two groups can share one set of 12 bags.
+d Double-bag the opened silage and bin it.
+#ag 43
+e pH meter or pH paper|~/2
+e Beaker, 100 or 250 cm3|~3
+e Balance (0.1 g)|~/3
+e Oven at 80 °C|~=1
+e Evaporating dishes|~3
+m Silage samples|~500 g
+m Plastic bags|~2
+m Score card|1
+c Distilled water {water}|~150 cm3
+V
+x Anyone with asthma or a mould allergy should not handle mouldy silage.
+#ag 44
+e Test tubes|~20
+e Test tube rack|~2
+e Droppers|~8
+e Water bath at about 80 °C|~/2
+e +Test tube holder|1
+m Feed samples, ground|~5 g each
+m Brown paper|~1 sheet
+c Iodine solution {iodine}|~2 cm3
+c Benedict's reagent {benedict}|~15 cm3
+c Biuret reagent {biuret}|~15 cm3
+G
+V
+#ag 45
+e Boiling tube|1
+e +Clamp stand|1
+e Thermometer|1
+e Graduated cylinder, 25 or 50 cm3|~1
+e Balance (0.01 g)|~/3
+e Mounted needle|1
+e Bunsen burner|1
+e +Heatproof mat|1
+m Dry feed pieces (no nuts)|~5
+G
+#ag 46
+e Crucible and lid|1
+e Balance (0.01 g)|~/3
+e Oven at 100 °C|~=1
+e Bunsen burner|1
+e +Tripod|1
+e Pipe-clay triangle|1
+e Desiccator|~/3
+e Tongs|1
+e +Heatproof mat|1
+m Fresh grass|10 g
+G
+p Dry the grass in the crucibles for 24 hours first. The amount is for one sample.
+#ag 47
+e Spotting tile|~2
+e Droppers|~3
+e Water baths at 20, 37 and 60 °C|=3
+e +Beaker for the ice bath|~1
+e Test tubes|~12
+e +Test tube rack|1
+e Thermometer|1
+e Stopwatch|1
+m +Ice|~100 g
+c Starch solution, 1% {starch%1}|25 cm3
+c Amylase solution, 1% {amylase}|5 cm3
+c Iodine solution {iodine}|~5 cm3
+c Benedict's reagent {benedict}|~5 cm3
+G
+V
+p Boil and cool some amylase for the control. Test the strength of the amylase first.
+x Use bottled amylase, not saliva.
+#ag 48
+e Dissecting board|1
+e Hand lens|1
+e Ruler|1
+e Camera|1
+m Blanket, honeycomb and book tripe|1 piece each
+m Pig stomach (if available)|~=1
+m Diagram worksheet|1
+c +Disinfectant {disinfectant}|~100 cm3
+V
+p Order from a butcher a few days ahead. Keep it in a fridge that is not used for food.
+#ag 49 data
+e Herd record table|1
+e Calculator or spreadsheet|s1
+m Graph paper|s1 sheet
+#ag 50 data
+e Sample flock record|1
+e Calendar or spreadsheet|1
+#ag 51
+e Opaque bag|2
+e Beads, colour 1 (P)|40
+e Beads, colour 2 (p)|40
+e Calculator|1
+m Results table|1
+#ag 52 data
+e ICBF Active Bull List or table of 8 bulls|1
+e Calculator|1
+#ag 53
+e Clipboard, notebook, pencil and ruler|s1
+e Phone or camera (with permission)|1
+e Measuring tape|1
+e Compass|1
+e High-visibility vest|s1
+e Boots|s1 pair
+e Hand sanitiser|~=2 bottle
+m Graph or squared paper|s1 sheet
+m HSA risk assessment template (optional)|1
+V
+#ag 54
+e Teagasc BCS chart|1
+e Photographs or videos of cows|1 set
+m Recording sheet|1
+#ag 55
+e Test tubes with caps, sterile|~9
+e +Test tube rack|1
+e Pipette or syringe, 10 cm3|~1
+e Dropper or 1 cm3 pipette|1
+e Water bath at 37 °C|~/3
+e Thermometer|1
+e Refrigerator|~=1
+e Resazurin colour chart|1
+e Stopwatch|1
+e +Sterile bottles for storing the milk|2
+m Fresh pasteurised milk|~500 cm3
+m +Labels|~9
+c Resazurin solution, 0.005% {resazurin}|7 cm3 for each test day
+c Disinfectant {disinfectant}|~50 cm3
+G
+V
+p Testing is on days 0, 1, 2, 3, 5 and 7, so start on a Monday. The tube count is for one test day. Boil and cool some milk for the control.
+#ag 56 data
+e Data table (on the sheet)|1
+e Calculator|s1
+m Graph paper|s1 sheet
+#ag 57 data
+e Data table (on the sheet)|1
+e Calculator|s1
+m Graph paper|s1 sheet
+#ag 58 data
+e Data table (on the sheet)|1
+e Calculator|s1
+#ag 59 data
+e Data table (on the sheet)|1
+e Calculator|s1
+m Graph paper|s1 sheet
+#ag 60 data
+e Scanning results and feeding guide (on the sheet)|1
+e Calculator|s1
+#ag 61 data
+e Calculator|s1
+m Graph paper|s1 sheet
+#ag 62 data
+e Data table (on the sheet)|1
+e Calculator|s1
+m Graph paper|s1 sheet
+#ag 63
+e Balance (0.1 g)|~/3
+e Beaker, 100 cm3|2
+e Measuring cylinder, 50 cm3|1
+e Tea strainer or sieve|1
+e Stirring rod|1
+e Pipette|1
+e McMaster slide|1
+e Microscope (×100)|~1
+e Lab coat|s1
+m Fresh faecal sample|3 g
+c Saturated salt solution {brine}|42 cm3
+c Disinfectant {disinfectant}|~50 cm3
+G
+V
+p Keep samples sealed in a fridge that is not used for food, and use them within a day or two.
+d Soak slides and beakers in disinfectant. Bag the samples before they go in the bin.
+#ag 64
+e Clear jars or bottles, over 500 cm3|5
+e Measuring cylinder, 250 or 500 cm3|1
+e Syringe, 10 cm3|1
+e Colour scale or colorimeter|~1
+e White card with a black cross|1
+m Pond water with algae|2.5 L
+m Labels|5
+c Fertiliser solution, at label strength {fert}|15 cm3
+G
+V
+p Runs for 2 to 3 weeks on a bright windowsill.
+d Pour the water down a foul drain, not into a stream.

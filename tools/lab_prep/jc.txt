@@ -1,0 +1,363 @@
+#jc 3
+e Light microscope|~1
+e Slides|~2
+e Cover slips|~2
+e Dropper|1
+e Forceps|1
+e Mounting needle|1
+e Pencil and ruler|1
+m Onion|~=2
+m Filter paper|~2 piece
+c Iodine solution {iodine}|~1 cm3
+G
+#jc 4
+e Test tubes|~15
+e Test tube rack|~2
+e Water bath at about 80 °C|~/2
+e +Test tube holder or tongs|1
+e Dropper|~4
+e Spatula|1
+m Potato|~=2
+m Egg white, diluted|~10 cm3
+m Butter or oil|~5 g
+m Milk|~10 cm3
+m Brown paper|~1 sheet
+m Labels|~15
+c Glucose solution, 1% {glucose%1}|~10 cm3
+c Iodine solution {iodine}|~2 cm3
+c Benedict's solution {benedict}|~15 cm3
+c Biuret reagent {biuret}|~15 cm3
+G
+V
+#jc 5
+e Stopwatch|1
+e Chair|1
+m Results table and pencil|1
+#jc 6
+e Boiling tubes or flasks|2
+e Two-holed stoppers|2
+e Glass tubing, short and long|~2 each
+e Rubber tubing and T-piece|~1 set
+e Stopwatch|1
+e +Test tube rack or clamp stand|1
+m Clean mouthpiece|s1
+c Limewater, fresh {limewater}|~20 cm3
+G
+p Test each set-up before class. Breathing in must draw air through tube A only.
+#jc 7
+e Boiling tubes or small flasks|4
+e Thermometer|1
+e Stopwatch|1
+e Measuring cylinder, 50 cm3|~1
+e Marker pen|1
+e +Water baths, including 40 and 70 °C|~=4
+e +Balance (0.1 g)|~/3
+e +String and ruler|~1
+m Dried yeast|8 g
+m Sugar|5 g
+m Balloons|4
+G
+p Two of the baths can be a tray of iced water and a tray at room temperature.
+x Balloons may contain latex. Check for allergies.
+#jc 8
+e Large beaker or boiling tube|1
+e Lamp (LED if possible)|1
+e Metre stick|1
+e Stopwatch|1
+e Thermometer|1
+e Scissors|1
+m Pondweed (Elodea) stem|~2
+c Sodium hydrogencarbonate {nahco3@s}|~1 g
+p Leave the pondweed in bright light for an hour before class.
+#jc 9 data
+e Pencil and ruler|s1
+e Calculator|s1
+e Rubber|s1
+#jc 10
+e Funnel|1
+e Boiling tube or glass|1
+e +Beaker, 250 cm3|~1
+e +Measuring cylinder, 25 cm3|~1
+m Strawberries (or 1 kiwi)|2
+m Zip-lock bag|1
+m Filter paper or coffee filter|1
+m Wooden stick|1
+m Table salt|~2 g
+m Warm water at about 50 °C|~20 cm3
+c Washing-up liquid|~3 cm3
+c Ethanol, ice-cold {ethanol}|~10 cm3
+G
+p Mix the washing-up liquid, salt and water once for the class: 10 cm3, a pinch and 90 cm3 serves 5 groups. Chill the closed ethanol bottle in ice.
+#jc 11
+e Forceps|1
+e Stopwatch|1
+e Cup|1
+m Coloured or patterned paper sheet|1
+m Paper dots, colour 1|50
+m Paper dots, colour 2|50
+m Paper dots, colour 3|50
+p Punch extra dots of each colour for the "reproduction" step.
+#jc 12
+e Test tubes|~5
+e Test tube rack|1
+e Syringe, 1 cm3, or dropper|~5
+e Measuring cylinder, 10 cm3|1
+m Fruit juices, 3 or 4 kinds|~5 cm3 each
+m Labels|~5
+c DCPIP solution, 0.1% {dcpip}|~10 cm3
+c Vitamin C solution, 0.1% {vitc}|~5 cm3
+G
+#jc 13
+e Water spray bottle|~/2
+e Fridge|~=1
+e Marker pen|1
+e Ruler|1
+e Transparent grid, 1 cm squares|1
+m Bread slice|4
+m Zip-lock bag|4
+p Runs for 7 days. Bread without preservatives works best.
+x Never open the bags once mould has grown. Some moulds cause allergies.
+d Bin the sealed bags unopened, inside a second bag.
+#jc 14
+e Quadrat|1
+e Measuring tape, 10 m or more|1
+e Plant key or guide|1
+e Clipboard and pencil|1
+e Thermometer, light meter and moisture probe (optional)|~/3 set
+e Pitfall trap (optional)|~1
+#jc 15
+e Quadrat, 0.5 m × 0.5 m|1
+e Identification guide|1
+e Clipboard|1
+e Tape measure|1
+e Hand lens|1
+#jc 16
+e Copper wire|1
+e Iron nail|1
+e Aluminium foil|1 piece
+e Plastic ruler|1
+e Wood strip|1
+e Glass rod|1
+e Rubber band|1
+e Graphite (pencil lead)|1
+e Battery|1
+e Bulb in holder|1
+e Connecting wires|~3
+e Bar magnet|1
+e Steel nail for scratching|1
+m Labels|~8
+G
+#jc 17
+e Hard glass test tube with bung and delivery tube|1
+e Test tube|1
+e Bunsen burner|1
+e Heatproof mat|1
+e Test tube holder|1
+e Spatula|1
+e +Test tube rack|1
+c Copper carbonate powder {cuco3}|~2 g
+c Limewater {limewater}|~5 cm3
+G
+#jc 18
+e Beaker, 250 cm3|~1
+e Stirring rod|1
+e Test tubes or small beakers|5
+e Measuring cylinder, 10 cm3|1
+e Thermometer|1
+e Water bath, hot|~/2
+e Balance (0.01 g)|~/3
+e Spatula|1
+e Stopwatch|1
+m Ice|~100 g
+c Potassium chloride {salt}|~40 g
+G
+p Potassium chloride shows a clear change with temperature. Table salt hardly changes at all, so it gives a flat graph.
+#jc 19
+e Beaker or tall jar|1
+e Pencil and ruler|1
+e Paper clip|1
+e Stick or pencil to hang the paper|1
+m Chromatography paper strip|~2
+m Water-soluble felt-tip pens|~4
+p Try the pens first. Many black pens are permanent and will not separate. Pick one pen as the unknown.
+#jc 20
+e Spotting tile|~2
+e Dropper|~8
+m Lemon juice|~5 cm3
+m Vinegar|~5 cm3
+m Baking soda solution|~5 cm3
+m Soapy water|~5 cm3
+m Milk|~5 cm3
+c Red cabbage indicator|~10 cm3
+c Universal indicator and colour chart {ui}|~5 cm3
+c Hydrochloric acid, 0.1 M {hcl@0.1}|~5 cm3
+c Sodium hydroxide solution, 0.1 M {naoh@0.1}|~5 cm3
+G
+p Boil chopped red cabbage in water, cool and strain it. Make it the day before at the earliest and keep it in the fridge.
+#jc 21
+e Conical flask, 250 cm3|1
+e Electronic balance (0.1 g)|~/3
+e Measuring cylinder, 50 cm3|~1
+e +Small funnel|~1
+e +Spatula|1
+m Balloon|1
+c Vinegar {vinegar}|50 cm3
+c Sodium hydrogencarbonate {nahco3@s}|~3 g
+G
+p Expect a small drop in the reading as the balloon fills, because the air pushes up on it. A sealed bottle avoids this.
+x Balloons may contain latex. Check for allergies.
+#jc 22
+e Beaker, 250 cm3|~4
+e Thermometer|1
+e Stopwatch|1
+e Measuring cylinder, 100 cm3|1
+e +Kettle|~=1
+m Effervescent tablets, same brand|4
+m +Ice|~100 g
+G
+#jc 23
+e Burette with stand, or dropper bottle|1
+e Conical flask|1
+e Evaporating dish|1
+e Bunsen burner|1
+e +Tripod, gauze and heatproof mat|1 set
+e +Measuring cylinder, 25 cm3|~1
+e +White tile|1
+c Hydrochloric acid, 0.1 mol/L {hcl@0.1}|25 cm3
+c Sodium hydroxide solution, 0.1 mol/L {naoh@0.1}|~40 cm3
+c Universal indicator {ui}|~1 cm3
+G
+#jc 24
+e Polystyrene cup with lid|2
+e Thermometer|1
+e Measuring cylinder, 25 cm3|~1
+e Stopwatch|1
+e +Spatula|1
+c Magnesium ribbon, 3 cm {mg}|1
+c Hydrochloric acid, 0.5 mol/L {hcl@0.5}|20 cm3
+c Citric acid solution, 0.4 mol/L {citric@0.4}|20 cm3
+c Sodium hydrogencarbonate {nahco3@s}|~3 g
+G
+#jc 25
+e Beads or counters in 3 colours|~20 each
+e Periodic Table|1
+e Paper plates or drawn circles|~2
+e Pipe cleaners or string (optional)|~3
+#jc 26
+e Bunsen burner|1
+e Heatproof mat|1
+e Nichrome wire loop|1
+e +Watch glass|~7
+c Hydrochloric acid, 1 M {hcl@1}|~10 cm3
+c Lithium chloride {licl}|~1 g
+c Sodium chloride {salt}|~1 g
+c Potassium chloride {salt}|~1 g
+c Calcium chloride {cacl2}|~1 g
+c Copper(II) sulfate {cuso4@s}|~1 g
+c Unknown salt (one of the above)|~1 g
+G
+p Wooden splints soaked in water overnight can replace the wire loops.
+#jc 27
+e Test tubes|4
+e Test tube rack|1
+e Measuring cylinder, 10 cm3|1
+e Stopwatch|1
+e Bunsen burner (or matches)|~=1
+m Splints|~2
+c Hydrochloric acid, 0.5 mol/L {hcl@0.5}|20 cm3
+c Magnesium ribbon, 2 cm {mg}|1
+c Zinc granules {zn}|~1
+c Iron nail or filings {fe}|~1
+c Copper turnings {cu}|~1 piece
+G
+#jc 28
+e Test tubes|4
+e Test tube rack|1
+e Stoppers|~1
+m Iron nails, clean|4
+m Boiled and cooled water|~10 cm3
+m Oil|~3 cm3
+m +Salt|~1 g
+m Cotton wool|~1 piece
+m Labels|4
+c Calcium chloride {cacl2}|~2 g
+G
+p Rub the nails with emery paper and wipe off grease. Runs for a week.
+#jc 29
+e Ruler or metre stick|1
+e Callipers|~/2
+e Graduated cylinder, 100 cm3|1
+e Electronic balance|~/3
+e Thermometer|1
+e Beaker of water|1
+m Small objects: pencil, wooden block, marble|1 set
+m String|~50 cm
+#jc 30
+e Electronic balance|~/3
+e Ruler|1
+e Regular solid blocks|~2
+e Stone or key|1
+e Graduated cylinder, 100 cm3|1
+m Cooking oil|50 cm3
+m String|~30 cm
+#jc 31
+e Toy car|1
+e Metre stick and tape|~2
+e Stopwatch|~2
+e +Block to stop the car|1
+m Masking tape|~=1 roll
+#jc 32
+e Spring|1
+e Retort stand, boss and clamp|1
+e Hanger|1
+e Slotted mass, 10 g|~6
+e Metre stick or ruler|1
+e +G-clamp to hold the stand to the bench|1
+m Pointer (flag of tape)|1
+G
+#jc 33
+e Bouncy ball|1
+e Metre stick|1
+e Retort stand and clamp (optional)|~1
+e Phone or camera (optional)|~1
+#jc 34
+e Batteries or 3 V supply|1
+e Bulb in holder, identical|2
+e Connecting wires|~8
+e Ammeter|1
+e Voltmeter|1
+e Switch|1
+p Test the bulbs first. They need to be the same type.
+#jc 35
+e Variable power supply (0 to 6 V)|1
+e Resistor, 10 Ω (5 W or more)|1
+e Ammeter (0 to 1 A)|1
+e Voltmeter|1
+e Connecting wires|~7
+e Switch|1
+p At 6 V a 10 Ω resistor gives out 3.6 W. A small resistor will burn, so use one rated at 5 W or more.
+x The resistor gets hot. Do not touch it.
+#jc 36
+e Dominoes|50
+e Wooden blocks or card strips|~5
+e Stopwatch|1
+e Camera or phone (optional)|~1
+#jc 37
+e Marker pen|1
+e Calculator|1
+m Toilet roll or long tape (at least 3.1 m)|1
+#jc 38
+e Lamp|~=1
+e Globe (optional)|~=1
+m Polystyrene ball on a pencil|~s1
+m Moon phases sheet|s1
+p The room must be dark.
+#jc 39
+e Clear plastic bottle, identical|2
+e Thermometer|2
+e Lamp|1
+e Stopwatch|1
+m Modelling clay|~1 piece
+c Sodium hydrogencarbonate {nahco3@s}|~5 g
+c Vinegar {vinegar}|~30 cm3
+G

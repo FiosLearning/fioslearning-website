@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lab prep list · FIOS Learning</title>
+<meta name="description" content="Pick a science practical and the number of groups, and print a list of equipment, chemicals and safety notes for the lab.">
+<link rel="canonical" href="https://fioslearning.github.io/fioslearning-website/prep/">
+<link rel="icon" href="../brand/fios-mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../brand/hub.css">
+<link rel="stylesheet" href="prep.css">
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="back" href="../"><span aria-hidden="true">←</span> Home</a>
+  <a class="brand" href="../" aria-label="FIOS Learning home"><svg viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" style="flex:none"><rect width="64" height="64" rx="15" fill="#16324F" stroke="rgba(255,255,255,.25)" stroke-width="2"/><path d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/><path d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/><path d="M15 33.5h26" stroke="#4FC3C3" stroke-width="5.5" stroke-linecap="round"/><circle cx="48" cy="33.5" r="3.8" fill="#FFD166"/></svg>fios <span>learning</span></a>
+  <span class="pill">Teacher</span>
+</div></header>
+<main id="main">
+<div class="lead noprint"><h1>Lab prep list</h1><p>Pick a practical and the number of groups, then print what to set out.</p></div>
+<form class="card pick noprint" id="f">
+  <label>Course<select id="s"></select></label>
+  <label class="wide">Practical<select id="p"></select></label>
+  <label>Groups<input id="g" type="number" min="1" max="40" inputmode="numeric" value="6"></label>
+  <label>Students<input id="n" type="number" min="1" max="200" inputmode="numeric" value="24"></label>
+  <button type="submit">Print the list</button>
+</form>
+<article class="card sheet" id="out" aria-live="polite"><p>Loading the practicals…</p></article>
+<p class="more noprint">JC Science by Theme has its own <a href="../jc-themes/practicals/">equipment lists</a>, and so has each <a href="../ty/">TY Science</a> mission.</p>
+<noscript><p>This page needs JavaScript to work out the amounts.</p></noscript>
+</main>
+<footer class="foot noprint"><div class="w">FIOS Learning: free science resources for Irish schools, with no sign-up and no ads.</div></footer>
+<script src="prep.js"></script>
+<script src="../site.js" defer></script>
+</body>
+</html>

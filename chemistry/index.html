@@ -2641,6 +2641,7 @@ function labRun(arg){
     function save(){LS.set(key,st)}
     var h='<div class="crumb"><a href="#study">Study</a><span>/</span><a href="#labs">Experiment lab</a><span>/</span><span>Experiment '+n+'</span></div>';
     h+='<div class="ban" style="--c:#0b6e6e"><span class="em">🧪</span><div><h2>Experiment '+n+': '+esc(e.title)+'</h2><p>'+esc(e.ref||'')+'</p></div></div>';
+    h+='<p class="fios-tonly">For teachers: <a href="../prep/#ch-'+n+'">lab prep list</a> (equipment, chemicals and safety notes for your number of groups)</p>';
     h+='<div class="labcols"><section class="labbox"><h3>Aim</h3><p>'+esc(e.aim)+'</p><h3>Apparatus</h3><p>'+esc(e.app)+'</p></section><section class="labbox"><h3>Method</h3><ol>'+e.method.map(function(m){return '<li>'+esc(m)+'</li>'}).join('')+'</ol></section></div>';
     h+='<section class="labbox" id="bench"></section>';
     h+='<section class="labbox"><h3>2. Record your results</h3><p class="hint">Type what you measured or saw. For numbers, type the number only. Work out any calculated columns yourself. Add rows if you need them.</p><div class="tbw"><table class="tb lt" id="lt"><thead><tr>'+e.hdr.map(function(c){return '<th>'+esc(c)+'</th>'}).join('')+'</tr></thead><tbody></tbody></table></div><button class="qbtn alt" id="addr" type="button">+ Add row</button><button class="qbtn alt" id="clr" type="button">Clear table</button></section>';
