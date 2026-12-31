@@ -67,6 +67,7 @@ a{color:inherit}button{font-family:inherit}
 .search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:#5c6a5f;pointer-events:none}
 .sbtn{display:none;align-items:center;justify-content:center;width:44px;height:44px;border-radius:10px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);color:#fff;cursor:pointer}
 .sbtn:hover,.sbtn[aria-expanded=true]{background:rgba(255,255,255,.18)}
+@media (min-width:1200px){.nav .bar{gap:7px}.nav a.back .t{display:none}.links{gap:0}.links a{padding:9px 7px;font-size:.88rem}}
 @media (min-width:1200px){.sbtn{display:inline-flex}.sbar{display:none}.nav.sopen .sbar{display:block}}
 @media (max-width:1199px){
   .menu-b{display:inline-flex}
@@ -242,8 +243,10 @@ a.lvc:hover{border-color:var(--lc);box-shadow:var(--sh-2)}
 .vaim b{font-family:var(--font-d)}
 .pgi{position:relative;overflow:hidden;width:100%;max-width:860px;aspect-ratio:827/1170;margin:0 auto 16px;background:#fff;border:1px solid var(--line);border-radius:6px;box-shadow:var(--sh-2)}
 .pgi img{position:absolute;left:0;width:100%;display:block}
+.pgi.land{aspect-ratio:1170/827;max-width:1100px}
+@page sheet{size:A4;margin:0}@page land{size:A4 landscape;margin:0}
 .vnav{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:860px;margin:18px auto 0}
-@media print{.nav,.vtop .btn,.vlv,.vaim,.vnav,.crumb,.foot,footer,.jump,#toasts{display:none!important}main{padding:0}.wrap{max-width:none;padding:0}.pgi{margin:0;border:0;border-radius:0;box-shadow:none;max-width:100%;break-after:page}}
+@media print{.nav,.vtop .btn,.vlv,.vaim,.vnav,.crumb,.foot,footer,.jump,#toasts{display:none!important}main{padding:0}.wrap{max-width:none;padding:0}.pgi{page:sheet;margin:0;border:0;border-radius:0;box-shadow:none;max-width:none;width:210mm;height:296.5mm;aspect-ratio:auto;break-after:page}.pgi.land{page:land;width:297mm;height:209.5mm;max-width:none;aspect-ratio:auto}.pgi:last-child{break-after:auto}body:has(.pgi) .vtop{display:none!important}}
 
 /* ---------- quiz, flashcards, search (shared with games) ---------- */
 .qwrap{max-width:720px;margin:0 auto}
@@ -647,13 +650,34 @@ function search(raw){
 }
 
 /* ---------- printable viewer ---------- */
+/* one tall JPEG holds every page of a printable: put it in a PDF once and show one page's slice on each A4 page */
+function jpgPdf(jpg,cnt,a,b,title){
+  var W=0,H=0,i=2,N=/[^\x20-\x7e]/g;
+  while(i<jpg.length){if(jpg[i]!==255){i++;continue}var m=jpg[i+1];if(m===255){i++;continue}if(m>=0xC0&&m<=0xCF&&m!==0xC4&&m!==0xC8&&m!==0xCC){H=jpg[i+5]*256+jpg[i+6];W=jpg[i+7]*256+jpg[i+8];break}i+=2+jpg[i+2]*256+jpg[i+3]}
+  if(!W||!H)throw 0;
+  var land=H/cnt<W,enc=new TextEncoder(),parts=[],off=[],len=0,np=b-a+1,pw=land?841.89:595.28,ph=land?595.28:841.89;
+  function put(x){var y=typeof x==="string"?enc.encode(x):x;parts.push(y);len+=y.length}
+  function obj(k,body){off[k]=len;put(k+" 0 obj\n"+body+"\nendobj\n")}
+  put("%PDF-1.4\n");
+  var kids=[];for(var p=0;p<np;p++)kids.push((5+p*2)+" 0 R");
+  obj(1,"<</Type/Catalog/Pages 2 0 R/Lang(en-IE)/ViewerPreferences<</DisplayDocTitle true>>>>");
+  obj(2,"<</Type/Pages/Count "+np+"/Kids["+kids.join(" ")+"]>>");
+  obj(3,"<</Title("+title.replace(/·/g,"-").replace(/[’‘]/g,"'").replace(N,"").replace(/[\\()]/g,"\\$&")+")/Author(FIOS Learning)>>");
+  off[4]=len;put("4 0 obj\n<</Type/XObject/Subtype/Image/Width "+W+"/Height "+H+"/ColorSpace/DeviceRGB/BitsPerComponent 8/Filter/DCTDecode/Length "+jpg.length+">>\nstream\n");put(jpg);put("\nendstream\nendobj\n");
+  for(p=0;p<np;p++){var full=ph*cnt,y=ph*(a+p)-full,c="q "+pw+" 0 0 "+full.toFixed(2)+" 0 "+y.toFixed(2)+" cm /I Do Q";
+    obj(5+p*2,"<</Type/Page/Parent 2 0 R/MediaBox[0 0 "+pw+" "+ph+"]/Resources<</XObject<</I 4 0 R>>>>/Contents "+(6+p*2)+" 0 R>>");
+    obj(6+p*2,"<</Length "+c.length+">>\nstream\n"+c+"\nendstream")}
+  var n=5+np*2,x=len,s="xref\n0 "+n+"\n0000000000 65535 f \n";for(i=1;i<n;i++)s+=("0000000000"+off[i]).slice(-10)+" 00000 n \n";
+  put(s+"trailer\n<</Size "+n+"/Root 1 0 R/Info 3 0 R>>\nstartxref\n"+x+"\n%%EOF");
+  return new Blob(parts,{type:"application/pdf"});
+}
 var PG=null;
 function viewer(id,lv){
   var kinds=D.kinds||{},m=/^(\d+)-([a-z]+)$/.exec(id),n=m?+m[1]:0,k=m?m[2]:"",c=CH[n],L=lv?LV[lv]:null,P=LVP[pad(n)];
   if(L&&(k!=="ws"||!P)){L=null;lv=""}
   var name=L?L.name+" worksheet":(kinds[k]||k),t=(c?c.n+'. '+c.t:'Chapter')+' · '+name;
   var h='<p class="crumb"><a href="#chapters">All chapters</a> › <a href="#ch'+pad(n)+'">Chapter '+n+'</a> › <span>'+esc(name)+'</span></p>';
-  h+='<div class="vtop"><div><h2>'+esc(name)+'</h2><div class="sub">'+(c?'Chapter '+c.n+': '+esc(c.t):'')+'</div></div><div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn sm o" href="#ch'+pad(n)+'">← Back to chapter</a><button type="button" id="pr" class="btn sm g">🖨️ Print these pages</button></div></div>';
+  h+='<div class="vtop"><div><h2>'+esc(name)+'</h2><div class="sub">'+(c?'Chapter '+c.n+': '+esc(c.t):'')+'</div></div><div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn sm o" href="#ch'+pad(n)+'">← Back to chapter</a><button type="button" id="pr" class="btn sm g">🖨️ Print these pages</button><button type="button" id="dl" class="btn sm g">⬇️ Download PDF</button><span class="sr" id="dls" role="status"></span></div></div>';
   if(k==="ws"&&P){
     h+='<nav class="vlv" aria-label="Worksheet level">'+["b","s","g"].map(function(x){var X=LV[x];return '<a class="'+X.cls+(lv===x?' on':'')+'" style="--lc:var(--'+({b:"bronze",s:"silver",g:"goldl"})[x]+')" href="'+pdf(n,"ws",x)+'">'+X.name+'</a>'}).join("")+'<a class="'+(!lv?'on':'')+'" href="'+pdf(n,"ws")+'">All levels</a></nav>';
     if(L)h+='<div class="vaim '+L.cls+'"><span><b>'+L.name+': '+L.aim+'.</b> '+L.sheet+'. '+L.who+'</span></div>';
@@ -668,11 +692,20 @@ function viewer(id,lv){
   app.innerHTML=h;
   hero.style.display="none";setNav("");document.title=t+" · Junior Cycle Science";window.scrollTo(0,0);
   document.getElementById('pr').onclick=function(){try{window.print()}catch(e){}};
+  document.getElementById('dl').onclick=function(){
+    var B=this,s=document.getElementById('dls'),T="⬇️ Download PDF";if(B.disabled)return;B.disabled=true;B.textContent="Making the PDF…";
+    function end(x,msg){B.disabled=false;B.textContent=x;s.textContent=msg}
+    (PG?Promise.resolve(PG):fetch('pages.json').then(function(r){return r.json()})).then(function(j){PG=j;return fetch('q/'+id+'.jpg')}).then(function(r){if(!r.ok)throw 0;return r.arrayBuffer()}).then(function(buf){
+      var cnt=PG[id],li=L?["b","s","g"].indexOf(lv):-1,a=L?P[li]:1,b=L&&li<2?P[li+1]-1:cnt;
+      var u=URL.createObjectURL(jpgPdf(new Uint8Array(buf),cnt,a,b,t)),x=document.createElement('a');
+      x.href=u;x.download=('fios-jc-science-ch'+pad(n)+'-'+name).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'.pdf';document.body.appendChild(x);x.click();x.remove();setTimeout(function(){URL.revokeObjectURL(u)},60000);end(T,'The PDF has downloaded.');
+    }).catch(function(){end("⚠️ Try the download again",'The PDF could not be made. Please try again.')});
+  };
   function draw(){
     var cnt=PG[id]||0,a=1,b=cnt,out='';
     if(!cnt){document.getElementById('pgs').innerHTML='<p class="empty">Sorry, that resource could not be found.</p>';return}
     if(L){a=P[["b","s","g"].indexOf(lv)];b=lv==="g"?cnt:P[["b","s","g"].indexOf(lv)+1]-1}
-    for(var i=a-1;i<b;i++)out+='<div class="pgi" role="img" aria-label="'+esc(t)+', page '+(i-a+2)+' of '+(b-a+1)+'"><img src="q/'+id+'.jpg" alt="" loading="'+(i-a<2?'eager':'lazy')+'" onerror="var g=document.getElementById(\'pgs\');if(g)g.innerHTML=\'<p class=empty>This printable could not load. Please refresh the page.</p>\'" style="height:'+(cnt*100)+'%;top:-'+(i*100)+'%"></div>';
+    for(var i=a-1;i<b;i++)out+='<div class="pgi'+(k==="kw"?" land":"")+'" role="img" aria-label="'+esc(t)+', page '+(i-a+2)+' of '+(b-a+1)+'"><img src="q/'+id+'.jpg" alt="" loading="'+(i-a<2?'eager':'lazy')+'" onerror="var g=document.getElementById(\'pgs\');if(g)g.innerHTML=\'<p class=empty>This printable could not load. Please refresh the page.</p>\'" style="height:'+(cnt*100)+'%;top:-'+(i*100)+'%"></div>';
     document.getElementById('pgs').innerHTML=out;
   }
   if(PG)draw();else fetch('pages.json').then(function(r){return r.json()}).then(function(j){PG=j;draw()}).catch(function(){document.getElementById('pgs').innerHTML='<p class="empty">Sorry, the pages could not load. Please refresh.</p>'});
