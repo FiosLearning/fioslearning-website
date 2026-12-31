@@ -254,6 +254,16 @@ html.intro .hero .logo{visibility:hidden}
 <section class="wrap"><div class="res" id="res" aria-live="polite"></div></section>
 
 <style>
+/* This Day in Science: a small version of the card, directly under the search box. The min-height keeps the subject cards still while it loads */
+.today{margin-top:16px;max-width:820px;min-height:186px}
+.today .tdm-s{display:none}
+.today .tdm-foot{margin-top:4px}
+@media(min-width:641px){.today{min-height:135px}.today .tdm{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 20px;align-items:center}.today .tdm-top{grid-column:1/-1}.today .tdm-foot{margin:0;gap:16px}}
+</style>
+<section class="wrap" aria-label="This Day in Science"><div class="today"><div id="tdis" data-root="" data-mode="compact" hidden></div></div></section>
+<script src="this-day/tdis.js" defer></script>
+
+<style>
 .lvl{font-size:clamp(20px,2vw,24px);font-weight:800;margin:clamp(24px,3vw,36px) 0 12px}
 .cards{display:grid;gap:clamp(10px,1.6vw,20px)}
 .cards.four{grid-template-columns:repeat(4,minmax(0,1fr))}.cards.three{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -410,7 +420,7 @@ html.intro .hero .logo{visibility:hidden}
 .flinks a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);font-weight:600}
 </style>
 
-<footer class="foot"><nav class="flinks" aria-label="More pages"><a href="about/">About FIOS Learning</a><a href="this-day/">This Day in Science</a></nav><span class="fmk"><svg viewBox="0 0 64 64" width="22" height="22" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#16324F"/><path d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/><path d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/><path d="M15 33.5h26" stroke="#4FC3C3" stroke-width="5.5" stroke-linecap="round"/><circle cx="48" cy="33.5" r="3.8" fill="#FFD166"/></svg><strong>FIOS Learning</strong></span> · Grow what you know</footer>
+<footer class="foot"><nav class="flinks" aria-label="More pages"><a href="about/">About FIOS Learning</a></nav><span class="fmk"><svg viewBox="0 0 64 64" width="22" height="22" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#16324F"/><path d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/><path d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/><path d="M15 33.5h26" stroke="#4FC3C3" stroke-width="5.5" stroke-linecap="round"/><circle cx="48" cy="33.5" r="3.8" fill="#FFD166"/></svg><strong>FIOS Learning</strong></span> · Grow what you know</footer>
 
 <script>
 {
