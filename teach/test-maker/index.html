@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Test and homework maker · FIOS Learning</title>
+<meta name="description" content="Free test and homework maker for Irish science teachers: tick the chapters, choose how many questions, and print a class test or homework sheet with separate answers.">
+<link rel="canonical" href="https://fioslearning.github.io/fioslearning-website/teach/test-maker/">
+<link rel="icon" href="../../brand/fios-mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../brand/hub.css">
+<link rel="stylesheet" href="maker.css">
+</head>
+<body>
+<header class="top"><div class="in">
+  <a class="back" href="../"><span aria-hidden="true">←</span> Teacher page</a>
+  <a class="brand" href="../../" aria-label="FIOS Learning home"><svg viewBox="0 0 64 64" width="30" height="30" aria-hidden="true" style="flex:none"><rect width="64" height="64" rx="15" fill="#16324F" stroke="rgba(255,255,255,.25)" stroke-width="2"/><path d="M25 52V27c0-8.5 5.2-13.5 13-13.5" fill="none" stroke="#FFD166" stroke-width="6.5" stroke-linecap="round"/><path d="M37.5 13.5C41 6.5 49 4.8 55 6.5c-.6 7-5.6 12.6-13 12.9-2.6.1-4.6-2.2-4.5-5.9z" fill="#8CC152"/><path d="M15 33.5h26" stroke="#4FC3C3" stroke-width="5.5" stroke-linecap="round"/><circle cx="48" cy="33.5" r="3.8" fill="#FFD166"/></svg>fios <span>learning</span></a>
+  <span class="pill">Teacher</span>
+</div></header>
+<main id="main">
+<div class="lead"><h1 id="h">Test and homework maker</h1><p>Tick your chapters, choose how many questions, and print. The answers print separately.</p></div>
+<div id="stud" class="card pad" hidden><p><b>This page is for teachers.</b> It shows answers, so it is closed in the student view.</p><p><a href="../../learn/">Go to your student page</a></p></div>
+<div id="app">
+<fieldset class="years sw2"><legend>What are you making?</legend>
+  <label><input type="radio" name="mode" value="test"><span>Class test</span></label>
+  <label><input type="radio" name="mode" value="homework"><span>Homework</span></label></fieldset>
+<h2 class="sh">1. Subject</h2>
+<div class="years" id="crs" role="radiogroup" aria-label="Subject"></div>
+<p id="msg" role="status"></p>
+<div id="work" hidden>
+<h2 class="sh">2. Chapters <button type="button" id="clr" class="lk">Clear</button></h2>
+<div class="chs" id="chs" role="group" aria-label="Chapters"></div>
+<h2 class="sh">3. Questions</h2>
+<div class="cnt" id="cnt"></div>
+<div class="opts">
+  <label id="hlw"><input type="checkbox" id="hl"> Leave out questions marked Higher Level</label>
+  <label><input type="checkbox" id="space"> Leave space to write on the sheet</label>
+  <label><input type="checkbox" id="marks"> Show marks</label>
+</div>
+<h2 class="sh">4. Heading <small>optional</small></h2>
+<div class="hd"><label>Title <input type="text" id="ti" maxlength="90" autocomplete="off"></label><label><span id="wl">Date</span> <input type="text" id="wh" maxlength="40" autocomplete="off"></label></div>
+<h2 class="sh">5. Check and print</h2>
+<p class="hint">Read each question before you print. Swap or remove any that don't suit your class. The questions come from the quizzes, key words and worksheets on this site, so some students may have seen them.</p>
+<div class="bar" id="bar" hidden>
+  <div class="seg"><button type="button" data-view="paper" id="vp">Test</button><button type="button" data-view="scheme" id="vs">Marking scheme</button></div>
+  <span id="sum"></span>
+  <button type="button" class="btn2" id="mixb">Choose new questions</button>
+  <button type="button" class="btn1" id="pp">Print test</button>
+  <button type="button" class="btn1" id="ps">Print marking scheme</button>
+</div>
+<p id="say" class="vh" role="status"></p>
+<div class="empty" id="none"></div>
+<article class="sheet" id="paper"></article>
+<article class="sheet" id="scheme" hidden></article>
+</div>
+</div>
+</main>
+<footer class="foot"><div class="w">FIOS Learning: free science resources for Irish schools, with no sign-up and no ads. Your last test and homework are saved on this device only.</div></footer>
+<script src="maker.js"></script>
+<script src="../../site.js" defer></script>
+</body>
+</html>
