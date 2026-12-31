@@ -6,7 +6,8 @@
    5. A "Back to top" button on phones once the page has been scrolled a long way.
    6. Teacher and student views. The choice made on the homepage is saved on this device only (no login).
       Teacher view hides XP, levels and games. Student view hides marking schemes, answer keys, lesson plans
-      and teacher guides. Teachers also get Share with class, Pin to My classes and Projector mode.
+      and teacher guides. Teachers also get Share with class, Pin to My classes, Projector mode,
+      a countdown timer and a random name picker (the last two are in lib/classroom.js, loaded when first opened).
    The reporting address is stored scrambled below and is never displayed on the page. Empty FB hides the button. */
 (function(){
 var FB = "686c316e72726f777872437c68716875696d77"; /* reporting address, scrambled so it is not readable in the code or shown on the page */
@@ -147,7 +148,7 @@ window.FIOS={mode:mode,setMode:setMode,pins:function(){return lget(PK,[])},setPi
 function courseOf(){var here=location.href.split("#")[0].split("?")[0],best=null;
   SUBJECTS.forEach(function(x){if(x[0]&&x[0]!=="find/"&&here.indexOf(ROOT+x[0])===0&&(!best||x[0].length>best[0].length))best=x});
   return best?best[1]:""}
-function hubPage(){var p=location.href.split("#")[0].split("?")[0];return p===ROOT||p===ROOT+"index.html"||/\/(teach|learn|junior|parents|aac)\/(index\.html)?$/.test(p)}
+function hubPage(){var p=location.href.split("#")[0].split("?")[0];return p===ROOT||p===ROOT+"index.html"||/\/(teach|teach\/tracker|learn|junior|parents|aac)\/(index\.html)?$/.test(p)}
 function pageTitle(){var t=document.title.split(/ [·|] /)[0].replace(/\s+/g," ").trim();return t||"This page"}
 
 /* student view: hide teacher-only resources wherever they appear, including search results that load later */
@@ -223,7 +224,15 @@ function viewNote(){
   var f=document.querySelector(".sitefoot,footer");if(f)(f.querySelector(".wrap,.w,.fw")||f).appendChild(p);
 }
 
-/* teacher tools: Share with class, Pin to My classes, Projector mode */
+/* countdown timer and random name picker, fetched the first time a teacher opens one */
+function classroom(which){
+  if(window.FIOSClass)return FIOSClass[which]();
+  var s=document.createElement("script");s.src=ROOT+"lib/classroom.js";s.onload=function(){FIOSClass[which]()};
+  s.onerror=function(){s.remove();alert("This tool could not load. Check the internet connection and try again.")};document.head.appendChild(s);
+}
+FIOS.classroom=classroom;
+
+/* teacher tools: Share with class, Pin to My classes, Projector mode, timer and name picker */
 function teacherTools(){
   if(mode()!=="teacher"||hubPage())return;
   var st=document.createElement("style");
@@ -238,12 +247,13 @@ function teacherTools(){
   ".sh-row .pri{background:#16324F;color:#fff}.sh-note{margin:0;font-size:.9rem;color:#4d5d70}"+
   ".sh-dlg.big{width:100vw;max-width:100vw;height:100vh;max-height:100vh;border-radius:0}.sh-dlg.big form{height:100%;box-sizing:border-box;justify-content:center;align-items:center;text-align:center}.sh-dlg.big .sh-qr svg{width:min(70vh,86vw);height:min(70vh,86vw)}.sh-dlg.big .sh-url{font-size:1.6rem}.sh-dlg.big .sh-hide{display:none}"+
   ".fios-proj body{zoom:1.35}.fios-proj nav.nav,.fios-proj .nav,.fios-proj .topbar,.fios-proj header.site,.fios-proj .sitefoot,.fios-proj footer,.fios-proj .fb-fix,.fios-proj .totop,.fios-proj .tt,.fios-proj .skip,.fios-proj .mbtn{display:none!important}"+
-  ".pj-x{position:fixed;top:10px;right:10px;z-index:90;font:700 16px 'Source Sans 3',system-ui,sans-serif;min-height:44px;padding:0 16px;border-radius:12px;border:0;background:#FFD166;color:#0B1A2B;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.3)}"+
-  "@media print{.tt,.sh-dlg,.pj-x{display:none!important}}";
+  ".pj-b{position:fixed;top:10px;right:10px;z-index:90;display:flex;gap:8px}.pj-b .pj-i{background:#16324F;color:#fff}"+
+  ".pj-x{font:700 16px 'Source Sans 3',system-ui,sans-serif;min-height:44px;padding:0 16px;border-radius:12px;border:0;background:#FFD166;color:#0B1A2B;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.3)}"+
+  "@media print{.tt,.sh-dlg,.pj-b{display:none!important}}";
   document.head.appendChild(st);
   var w=document.createElement("div");w.className="tt";
   w.innerHTML='<button type="button" aria-expanded="false" aria-controls="tt-m">Teacher tools</button><ul id="tt-m" hidden>'+
-    '<li><button type="button" data-a="share">📲 Share with class</button></li><li><button type="button" data-a="pin"></button></li><li><button type="button" data-a="proj">📽️ Projector mode</button></li></ul>';
+    '<li><button type="button" data-a="share">📲 Share with class</button></li><li><button type="button" data-a="pin"></button></li><li><button type="button" data-a="proj">📽️ Projector mode</button></li><li><button type="button" data-a="timer">⏱️ Countdown timer</button></li><li><button type="button" data-a="picker">🎲 Random name picker</button></li></ul>';
   document.body.appendChild(w);
   var tb=w.firstChild,menu=w.querySelector("ul"),pinB=w.querySelector("[data-a=pin]");
   function here(){return location.href.replace(/[?&]as=\w+/,"")}
@@ -252,14 +262,16 @@ function teacherTools(){
   function shut(){menu.hidden=true;tb.setAttribute("aria-expanded","false")}
   tb.onclick=function(){var o=menu.hidden;menu.hidden=!o;tb.setAttribute("aria-expanded",String(o));if(o){pinLabel();menu.querySelector("button").focus()}};
   document.addEventListener("click",function(e){if(!w.contains(e.target))shut()});
-  document.addEventListener("keydown",function(e){if(e.key==="Escape"){shut();if(document.documentElement.classList.contains("fios-proj"))proj(false)}});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape"){shut();if(document.documentElement.classList.contains("fios-proj")&&!document.querySelector("dialog.ct[open]:not(.mini)"))proj(false)}});
   pinB.onclick=function(){var p=FIOS.pins(),u=here();
     if(pinned())p=p.filter(function(x){return x.u!==u});else{p.unshift({t:pageTitle(),c:courseOf(),u:u});p=p.slice(0,12)}
     FIOS.setPins(p);pinLabel()};
   w.querySelector("[data-a=proj]").onclick=function(){shut();proj(true)};
+  ["timer","picker"].forEach(function(t){w.querySelector("[data-a="+t+"]").onclick=function(){shut();classroom(t)}});
   var px=null;
   function proj(on){document.documentElement.classList.toggle("fios-proj",on);
-    if(on){px=document.createElement("button");px.type="button";px.className="pj-x";px.textContent="Exit projector mode";px.onclick=function(){proj(false)};document.body.appendChild(px);px.focus();
+    if(on){px=document.createElement("div");px.className="pj-b";px.innerHTML='<button type="button" class="pj-x pj-i" aria-label="Countdown timer" title="Countdown timer">⏱️</button><button type="button" class="pj-x pj-i" aria-label="Random name picker" title="Random name picker">🎲</button><button type="button" class="pj-x">Exit projector mode</button>';
+      var pb=px.children;pb[0].onclick=function(){classroom("timer")};pb[1].onclick=function(){classroom("picker")};pb[2].onclick=function(){proj(false)};document.body.appendChild(px);pb[2].focus();
       if(document.documentElement.requestFullscreen)document.documentElement.requestFullscreen().catch(function(){})}
     else{if(px)px.remove();px=null;if(document.fullscreenElement&&document.exitFullscreen)document.exitFullscreen().catch(function(){})}}
   document.addEventListener("fullscreenchange",function(){if(!document.fullscreenElement&&px)proj(false)});
