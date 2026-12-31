@@ -241,7 +241,7 @@ function qty(n, unit) {
   return Math.ceil(n) + " " + (n > 1 ? unit.replace(/^(bottle|pack|bag|jar|tub|roll|box|set|pot)\b(?!s)/, function (w) { return w === "box" ? "boxes" : w + "s"; }) : unit);
 }
 
-var api = { Planner: Planner, calendar: calendar, defaultStart: defaultStart, monday: monday, fit: fit, qty: qty };
+var api = { Planner: Planner, termEnds: TERM_ENDS, calendarEnd: CALENDAR_END, calendar: calendar, defaultStart: defaultStart, monday: monday, fit: fit, qty: qty };
 if (typeof module !== "undefined" && module.exports) { module.exports = api; return; }
 root.TYPlanner = api;
 })(typeof self !== "undefined" ? self : this);
