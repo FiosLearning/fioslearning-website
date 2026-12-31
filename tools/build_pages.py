@@ -147,7 +147,7 @@ LC = {
     "ag": dict(code="a", name="LC Ag Science", long="Leaving Cert Agricultural Science", accent="#4f7d1f",
                order=["Student Notes", "Revision Notes", "Key Words", "Diagrams", "Worksheets", "Practical Activities",
                       "Case Studies", "Multiple Choice Questions", "Examination Questions", "Marking Schemes", "Exam Preparation",
-                      "Exam preparation", "Flashcards", "Teaching PowerPoints"]),
+                      "Exam preparation", "Flashcards", "Teaching PowerPoints", "2027 specification", "2027 marking schemes"]),
     "biology": dict(code="b", name="LC Biology", long="Leaving Cert Biology", accent="#8a2a62",
                order=["Student Notes", "Key Words", "Worksheets", "Practical Activities", "Multiple Choice Questions",
                       "Examination Questions", "Marking Schemes", "Flashcards", "Teaching PowerPoints"]),
@@ -321,10 +321,29 @@ def bank():
         URLS.append(page(folder, "%s – TY Science %s | FIOS Learning" % (s["title"], kind), desc, s["title"], "Transition Year Science " + kind,
                          [("Home", ""), ("TY Science", "ty/"), (s["title"], folder + "/")], body, "#6a3fa0", up))
 
-lc("physics"); lc("chemistry"); lc("ag"); lc("biology"); jc(); ty(); missions()
+# ---------------- Ag Science: the specification for students starting 5th Year from September 2027 ----------------
+def ag_2027():
+    rows = json.load(open(os.path.join(ROOT, "ag", "spec2027.json"))); up = "../../"; folder = "ag/2027"
+    titles = {int(c["n"]): c["title"] for c in json.load(open(os.path.join(ROOT, "ag", "manifest.json")))["chapters"]}
+    f = lambda p, t, c: '<a%s href="../%s">%s</a><span class="fmt%s">%s</span>' % (' class="%s"' % c if c else "", p, t, " " + c if c else "", E(fmeta("ag/" + p)))
+    body = '<p class="lead">A new Leaving Cert Agricultural Science specification starts in September 2027. These %d resources cover learning outcomes that this site did not cover before.</p>' % len(rows)
+    body += '<p class="spec"><b>Who is this for?</b> Students who start 5th Year from September 2027, and their teachers. If you started before then, you follow the current specification and can keep using the <a href="../">32 chapters</a>.</p>'
+    body += section("New resources", '<ol class="lessons">' + "".join(
+        '<li><h3>%s</h3><p>%s</p><p><b>Learning outcome %s:</b> %s</p><div class="lf">%s%s<a href="../#ch%s">Chapter %d: %s</a></div></li>' % (
+            E(r["title"]), E(r["lead"]), r["ref"], E(r["lo"]), f(r["notes"], "Notes and questions", ""), f(r["ms"], "Marking scheme", "fios-tonly"), pad(r["ch"]), r["ch"], E(titles[r["ch"]])) for r in rows) + "</ol>", "resources")
+    body += section("What is changing", """<ul><li><b>Written exam:</b> 60% of the marks, at Higher and Ordinary Level.</li>
+<li><b>Agricultural Science in Practice Investigation:</b> 40% of the marks, based on a common brief. It takes the place of the Individual Investigative Study, which is worth 25%.</li>
+<li><b>Sample papers:</b> check examinations.ie. The practice questions here are our own and are not SEC questions.</li></ul>
+<p>Most of the new course is already covered by the 32 chapters. Some chapters cover a new outcome only in part, so check your notes against the specification.</p>
+<p><a href="https://ncca.ie/en/senior-cycle/curriculum-developments/agricultural-science">Read about the new specification on the NCCA website</a></p>""", "changes")
+    page(folder, "New Ag Science specification 2027 | FIOS Learning",
+         "Free resources for the new Leaving Cert Agricultural Science specification from September 2027: colostrum, grass sugar, invasive plants, pig systems, soil trade-offs and more.",
+         "New specification from September 2027", "Leaving Cert Agricultural Science", [("Home", ""), ("LC Ag Science", "ag/"), ("2027 specification", folder + "/")], body, LC["ag"]["accent"], up)
+
+lc("physics"); lc("chemistry"); lc("ag"); ag_2027(); lc("biology"); jc(); ty(); missions()
 bank()
 
-top = ["", "find/", "this-day/", "jc/", "physics/", "physics/planner/", "chemistry/", "chemistry/planner/", "ag/", "ag/planner/", "biology/", "biology/planner/", "ty/", "aac/", "holidays/", "parents/"]
+top = ["", "find/", "this-day/", "jc/", "physics/", "physics/planner/", "chemistry/", "chemistry/planner/", "ag/", "ag/2027/", "ag/planner/", "biology/", "biology/planner/", "ty/", "aac/", "holidays/", "parents/"]
 # JC Science by Theme is hand-built, not generated here, so list its home page and every sub-page on disk
 _JTD = os.path.join(ROOT, "jc-themes")
 if os.path.exists(os.path.join(_JTD, "index.html")):
