@@ -1,0 +1,1907 @@
+{
+ "id": "make-and-test-lessons",
+ "title": "Make-and-Test Lessons",
+ "kind": "one-off",
+ "icon": "🛠️",
+ "blurb": "Nine single 60-minute lessons where students build something, test it and make it better, from a balloon hovercraft to a one-minute bubble show. Pick any one, any week.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Teacher guide",
+   "note": "Which lesson to pick and how they all run",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Kit for all nine lessons, class of 24",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print and how many",
+   "teacher": true
+  },
+  {
+   "file": "role-cards.pdf",
+   "title": "Role cards",
+   "note": "Four roles for each lesson",
+   "teacher": false
+  },
+  {
+   "file": "portfolio.pdf",
+   "title": "Student portfolio",
+   "note": "Cover, tracker and all nine portfolio pages",
+   "teacher": false
+  },
+  {
+   "file": "certificates.pdf",
+   "title": "Certificates",
+   "note": "Seven awards to print",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "folder": "L01",
+   "title": "Hovercraft Derby",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "How can an old CD and a balloon glide across a desk with almost no friction?",
+   "blurb": "Turn an old CD and a balloon into a working hovercraft, tune it up, then race it in a class derby.",
+   "learn": [
+    "Build a craft that floats on a cushion of air.",
+    "Change one thing at a time to improve it.",
+    "Explain how less friction means a longer glide."
+   ],
+   "hook": [
+    "The laziest puck in the world",
+    "Flick a plain CD across the front desk. It scrapes to a stop. Ask the class to rate it out of 10.",
+    "Put on the hovercraft you made earlier. Give it the same gentle push and let it glide.",
+    "Say: \"Same disc. Same push. What changed?\" Do not answer yet."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: The laziest puck in the world",
+     "Flick a plain CD across the front desk. It scrapes to a stop. Ask the class to rate it out of 10. Put on the hovercraft you made earlier. Give it the same gentle push and let it glide. Say: \"Same disc. Same push. What changed?\" Do not answer yet."
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–23",
+     "Do it: Build your hovercraft",
+     "Flick your bare CD across the desk three times. Measure each glide. This is your control. Roll putty into a sausage. Press the cap over the hole in the CD and seal all the way round. Push the cap shut. Blow up the balloon, twist its neck and stretch it over the cap."
+    ],
+    [
+     "23–36",
+     "Do it: Tune it up",
+     "Set it on the desk, untwist the balloon and pull the cap open. Time how long it hovers. Give it a gentle push. How does the glide compare with the bare CD? Take a tune-up card. Change only that ONE thing and test it three times. Keep what works."
+    ],
+    [
+     "36–46",
+     "Do it: Derby time",
+     "Round 1: all craft start together on the word GO. The last one still hovering wins. Round 2: one gentle push each from the start line. The closest stop to the bullseye wins."
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"Why does the hovercraft glide so much further than the bare CD?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Peel off the putty and caps, and keep them with the CDs for the next class. Bin used balloons. Check the floor for pieces."
+    ]
+   ],
+   "equipment": [
+    [
+     "Old CDs or DVDs",
+     "8",
+     "1 per group, plus the demo and a spare. No CDs? Use the disc template and stiff, flat card"
+    ],
+    [
+     "Push-up sports caps from water bottles",
+     "8",
+     "The kind you pull open and push shut"
+    ],
+    [
+     "Round balloons, about 25 to 30 cm",
+     "24",
+     "3 per group, plus spares. Use latex-free if anybody has an allergy"
+    ],
+    [
+     "Balloon pump",
+     "2 or more",
+     "Optional, but better than blowing"
+    ],
+    [
+     "Sticky putty (such as Blu Tack)",
+     "2 packs",
+     "Makes an airtight seal in seconds. No glue gun needed"
+    ],
+    [
+     "Sticky tape",
+     "6 rolls",
+     ""
+    ],
+    [
+     "Coins or metal washers",
+     "30",
+     "For the tune-up cards"
+    ],
+    [
+     "Metre sticks",
+     "6",
+     ""
+    ],
+    [
+     "Stopwatches",
+     "6",
+     "Or use the classroom clock"
+    ]
+   ],
+   "before": [
+    "Collect sports caps and old CDs a week or two ahead. Ask the class to bring them in.",
+    "Build one hovercraft for the hook and test it on your own desks. Very rough desks need a sheet of smooth card on top.",
+    "Tape the bullseye to a smooth table or floor, with a start line 1 metre away.",
+    "Cut out the tune-up cards. Check for latex allergies."
+   ],
+   "safety": [
+    "Latex allergy? Tell your teacher. Use latex-free balloons or let somebody else handle them.",
+    "Use the pump if you can. Never share a balloon that has been in somebody's mouth.",
+    "Pick up burst balloon pieces straight away. They are a choking risk.",
+    "Keep the glide lane clear of bags and feet. Broken CDs have sharp edges, so hand them to your teacher."
+   ],
+   "explain": "Friction slows a sliding CD down. The balloon squeezes air out through the hole and under the disc, which lifts it onto a very thin cushion of air. The surfaces hardly touch, so there is very little friction, and one small push goes a long way. It works only while the push of the air can hold up the weight.",
+   "expect": "Bare CD: Slides a short way and stops, often under 50 cm with a gentle push. Hovercraft: Hovers for roughly 10 to 40 seconds and crosses a desk with a light tap. Bigger balloon: Longer hover, but it can wobble or tip. Half-closed cap: Usually a longer hover, because the air leaves more slowly. Too closed and it will not lift. Coins: A few coins are fine. A big pile sinks it. These are rough figures. They depend on the cap, the balloon and the desk, so try your own first. Compare teams with each other and not with this table.",
+   "tips": [
+    "Name the craft and give each one a number. Commentate on the derby like a horse race.",
+    "Give the starting whistle to a student who would rather not build.",
+    "Let teams borrow ideas from each other. That is how real racing teams work.",
+    "It will not lift: Check for a leak in the putty. Then check that the cap is fully open and the disc is flat.",
+    "The balloon flops and drags: Use less air, or tape a short card collar around the cap to hold the balloon up.",
+    "It goes in circles: The balloon is leaning. Straighten it, or move the putty so the weight is even.",
+    "The air is gone in 3 seconds: Push the cap half shut so that the air leaves more slowly."
+   ],
+   "extension": "A craft glides 90 cm in 3 seconds. What is its average speed in cm/s? Now work out the speed of your own craft.",
+   "home": "Flick a coin across three surfaces, measure the slides and work out which has the least friction.",
+   "keywords": [
+    [
+     "Friction",
+     "A force that slows things down when surfaces rub."
+    ],
+    [
+     "Air cushion",
+     "A thin layer of air that holds something up."
+    ],
+    [
+     "Pressure",
+     "How hard something pushes on each bit of a surface."
+    ],
+    [
+     "Weight",
+     "The pull of gravity on an object."
+    ],
+    [
+     "Control",
+     "The plain version you compare everything with."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "tune-up-cards.pdf",
+     "title": "Tune-up cards",
+     "note": "One card per group. Everyone tests a different change",
+     "teacher": false
+    },
+    {
+     "file": "bullseye.pdf",
+     "title": "Bullseye",
+     "note": "The target for round 2",
+     "teacher": false
+    },
+    {
+     "file": "disc-template.pdf",
+     "title": "Card disc template",
+     "note": "Use this if you have no CDs",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "folder": "L02",
+   "title": "Bath Bomb Business",
+   "topic": "Chemistry",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": false,
+   "big": "What is the perfect recipe for a bath bomb, and could you make money from it?",
+   "blurb": "Find the fizziest mix, press a batch of bath bombs, then work out the price and pitch your brand.",
+   "learn": [
+    "Test which mix of acid and base fizzes most.",
+    "Follow and adapt a recipe with care.",
+    "Work out the cost, price and profit."
+   ],
+   "hook": [
+    "Shed to shop",
+    "Hold up a bath bomb, or a ball of the dry mix. Ask how something dry can go wild in water.",
+    "Drop it into a clear bowl of warm water. Let everyone watch and listen for 30 seconds.",
+    "Say: \"You have one hour to start a bath bomb company. Your first job is to find the best fizz.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: Shed to shop",
+     "Hold up a bath bomb, or a ball of the dry mix. Ask how something dry can go wild in water. Drop it into a clear bowl of warm water. Let everyone watch and listen for 30 seconds. Say: \"You have one hour to start a bath bomb company. Your first job is to find the best fizz.\""
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–25",
+     "Do it: Find the fizz",
+     "Put 50 ml of warm water and one drop of washing-up liquid in each container. Mix the dry scoops for A, B and C on paper: always 4 scoops in total. The worksheet shows the mix. Tip in one mix at a time. Mark the highest point of the foam and measure it."
+    ],
+    [
+     "25–37",
+     "Do it: Make your batch",
+     "Mix 4 tablespoons of bread soda, 2 of citric acid and 2 of cornflour. Break up any lumps. Stir in 1 teaspoon of oil and the colour. Add water a FEW DROPS at a time, until it clumps like damp sand. Press it hard into 4 moulds. Leave them alone to set."
+    ],
+    [
+     "37–46",
+     "Do it: Do the business",
+     "Fill in the cost sheet. What does one bath bomb cost to make? What will you charge? Pick a name, sketch a label and get a 20-second pitch ready."
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"Why does nothing happen until the powders get wet?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Rinse everything with plenty of water. The leftovers can go down the sink. Put each bath bomb in a bag with a name on it. Let it dry for a day before use."
+    ]
+   ],
+   "equipment": [
+    [
+     "Bread soda (bicarbonate of soda)",
+     "600 g",
+     "About 4 tablespoons per group, plus the fizz test"
+    ],
+    [
+     "Citric acid",
+     "300 g",
+     "Chemist, ethnic food shop or home-brew shop"
+    ],
+    [
+     "Cornflour",
+     "200 g",
+     "Slows the fizz and helps the shape to hold"
+    ],
+    [
+     "Sunflower oil",
+     "50 ml",
+     "1 teaspoon per group"
+    ],
+    [
+     "Food colouring",
+     "2 bottles",
+     "A few drops per group"
+    ],
+    [
+     "Tall clear containers, 250 ml or more",
+     "18",
+     "3 per group. Measuring cylinders, or drinks bottles with the tops cut off"
+    ],
+    [
+     "Trays",
+     "6",
+     "To catch overflow"
+    ],
+    [
+     "Lab spatulas or tiny salt spoons",
+     "6",
+     "About half a gram a scoop, all the same size"
+    ],
+    [
+     "Washing-up liquid",
+     "1 bottle",
+     "One drop per test"
+    ],
+    [
+     "Mixing bowls, tablespoons and teaspoons",
+     "6 of each",
+     ""
+    ],
+    [
+     "Water spray or droppers",
+     "6",
+     ""
+    ],
+    [
+     "Silicone bun cases or an ice cube tray",
+     "24 spaces",
+     "One bath bomb per student"
+    ],
+    [
+     "Paper bags or paper bun cases",
+     "24",
+     "For taking them home"
+    ],
+    [
+     "Eye protection",
+     "24",
+     "Citric acid stings eyes"
+    ]
+   ],
+   "before": [
+    "Weigh out the powders into labelled tubs, one set per group. Keep them completely dry.",
+    "Try the fizz test once with your own scoop and containers. If it overflows, use a smaller scoop. If it is tiny, use a bigger one.",
+    "Have warm tap water ready, about 40 °C.",
+    "Check for allergies and for students with eczema or sore hands. They can lead the business side."
+   ],
+   "safety": [
+    "Wear eye protection. Citric acid and bread soda sting eyes.",
+    "Do not touch the powders if you have cuts, eczema or sore skin. Wash your hands afterwards.",
+    "Never seal the mix in a closed jar or bottle. The gas could burst it.",
+    "No tasting. Mop up spills at once, because oily water is slippery.",
+    "Taking one home? Keep it dry, show an adult, and do not use it if you have sensitive skin."
+   ],
+   "explain": "A bath bomb is a dry acid mixed with a dry base. In water they dissolve and react, making carbon dioxide gas. The reaction stops as soon as one of them runs out, so the best fizz comes from a balanced mix. Many recipes add extra bread soda, because it is cheap and leaves no acid behind. Cornflour and oil slow the fizz down.",
+   "expect": "Mix A: acid to bread soda: 1 to 3; foam: middle; left over: bread soda. Mix B: acid to bread soda: 2 to 2; foam: most; left over: a little acid. Mix C: acid to bread soda: 3 to 1; foam: least, or close to A; left over: acid. By weight, 3 g of citric acid needs about 4 g of bread soda, so equal scoops are close to a perfect match. Scoops vary, so A and C may swap places. The recipe in part 2 uses twice as much bread soda as acid, which is kinder to skin. Cost sheet at lesson prices: bread soda 40c + citric acid 40c + cornflour 10c + oil and colour 8c = 98c a batch. Four bags and labels at 10c make it €1.38, so one bath bomb costs about 35c.",
+   "tips": [
+    "Run the pitches like a TV show, with a strict 20 seconds each and a bell.",
+    "Give the bowl to the student who never gets to mix.",
+    "Quiet artists can do the label while others measure.",
+    "The mix fizzes and swells in the bowl: Too much water. Stir quickly, add a spoon of cornflour and press it in fast.",
+    "It crumbles out of the mould: It is too dry or was not pressed hard enough. Add 2 or 3 drops of water and press again.",
+    "All the foam heights look the same: The scoops were heaped. Use level scoops and start again with clean containers.",
+    "It is still soft at the end of class: That is normal. Send it home in the mould or in a bun case."
+   ],
+   "extension": "You want to earn €100. Your profit is 80c on each bath bomb. How many must you sell?",
+   "home": "Add different amounts of vinegar to bread soda, see which fizzes most, and find out which ran out first.",
+   "keywords": [
+    [
+     "Acid",
+     "A sour substance with a pH below 7, such as citric acid."
+    ],
+    [
+     "Base",
+     "A substance that reacts with acids, such as bread soda."
+    ],
+    [
+     "Reaction",
+     "When substances change into new ones."
+    ],
+    [
+     "Carbon dioxide",
+     "The gas in the bubbles."
+    ],
+    [
+     "Profit",
+     "The price minus the cost."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "cost-sheet.pdf",
+     "title": "Cost sheet",
+     "note": "One per group",
+     "teacher": false
+    },
+    {
+     "file": "customer-cards.pdf",
+     "title": "Customer cards",
+     "note": "Who is your bath bomb for? One card per group",
+     "teacher": false
+    },
+    {
+     "file": "label-templates.pdf",
+     "title": "Label templates",
+     "note": "One page makes four labels",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "folder": "L03",
+   "title": "Lip Balm Lab",
+   "topic": "Chemistry",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "How do you make a balm that spreads on skin, but does not melt in your pocket?",
+   "blurb": "Melt beeswax and oil in three different mixes, put them through four tests, then match each one to a customer.",
+   "learn": [
+    "Melt and mix a wax and an oil safely.",
+    "See how the amount of wax changes a balm.",
+    "Match test results to what a customer needs."
+   ],
+   "hook": [
+    "The balm that failed",
+    "Hold up two pots: plain oil, and plain beeswax. Do not say what they are.",
+    "Ask a volunteer to try to spread each one on a sheet of paper. One runs everywhere and one will not budge.",
+    "Say: \"One of these is too soft and one is too hard. Your job is to find the one that is just right.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: The balm that failed",
+     "Hold up two pots: plain oil, and plain beeswax. Do not say what they are. Ask a volunteer to try to spread each one on a sheet of paper. One runs everywhere and one will not budge. Say: \"One of these is too soft and one is too hard. Your job is to find the one that is just right.\""
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–26",
+     "Do it: Melt your mix",
+     "Weigh the wax and the oil for YOUR mix into the small beaker. The amounts are on the worksheet. Stand it in the hot water bath. Stir until you cannot see any wax, for about 5 minutes. Spoon a small blob onto each of 3 foil squares. Write S, M or F on them. Leave them to set for 4 minutes."
+    ],
+    [
+     "26–39",
+     "Do it: Put it to the test",
+     "Swap foil squares so that your desk has a Soft, a Medium and a Firm. Press each balm with a clean finger. Then rub each one on brown paper. Score both tests. Drip water on each rubbed patch. Then float the foils on 40 °C water for 2 minutes. What melts?"
+    ],
+    [
+     "39–46",
+     "Do it: Match the customers",
+     "Read the four customer cards. Choose a balm for each one. Write down the test result that proves it. No proof, no points."
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"What does the wax do in the balm? What does the oil do?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Wipe the warm beakers with paper towel BEFORE washing. Wax blocks sinks. Put waxy towels and foils in the bin. Wash your hands with soap."
+    ]
+   ],
+   "equipment": [
+    [
+     "Beeswax pellets, or a grated block",
+     "40 g",
+     "Vegan? Use candelilla wax. It sets harder, so use about half as much"
+    ],
+    [
+     "Sunflower oil",
+     "100 ml",
+     ""
+    ],
+    [
+     "Balances, reading to 0.1 g",
+     "3 to 6",
+     ""
+    ],
+    [
+     "100 ml beakers",
+     "6",
+     "1 per group, for the mix"
+    ],
+    [
+     "250 ml or 400 ml beakers",
+     "12",
+     "1 per group for the hot water bath and 1 for the pocket test"
+    ],
+    [
+     "Kettle",
+     "1 or 2",
+     "The teacher pours"
+    ],
+    [
+     "Wooden stirrers",
+     "12",
+     ""
+    ],
+    [
+     "Kitchen foil squares, about 5 cm",
+     "24",
+     "Samples for testing"
+    ],
+    [
+     "Brown paper or sugar paper",
+     "6 sheets",
+     "For the glide and rain tests"
+    ],
+    [
+     "Droppers and thermometers",
+     "6 of each",
+     ""
+    ],
+    [
+     "Tongs or heatproof gloves",
+     "6",
+     ""
+    ],
+    [
+     "Eye protection",
+     "24",
+     ""
+    ],
+    [
+     "Paper towels",
+     "2 rolls",
+     "Wipe out waxy beakers while they are still warm"
+    ]
+   ],
+   "before": [
+    "Grate the beeswax if it is a block. Pellets melt faster.",
+    "Fill the kettle. Mark out a pouring spot that students stay back from.",
+    "Give each pair of groups a mix: groups 1 and 2 make Soft, 3 and 4 make Medium, 5 and 6 make Firm.",
+    "Check for allergies to bee products such as beeswax, honey or propolis."
+   ],
+   "safety": [
+    "Allergic to bee products? Tell your teacher before you start.",
+    "Your teacher pours the hot water. Wear eye protection. Stand up while the water is hot.",
+    "Hot wax sticks to skin and burns. Use tongs, and never carry a hot beaker around the room.",
+    "This balm is for testing, not for lips. It was made in a lab. No tasting, and none on your face.",
+    "Never melt wax over a flame, because it can catch fire. Use hot water only."
+   ],
+   "explain": "Beeswax is a solid that melts at a little over 60 °C. Sunflower oil is a liquid. Melt them together and let them cool, and the wax sets into a net that holds the oil. More wax makes a firmer balm that survives heat. More oil makes one that spreads easily. Both keep water out, and they also keep it in, which stops skin from drying.",
+   "expect": "Soft, 10% wax: press: deep dent; glide: very easy, a bit greasy; rain: drops sit on top; pocket, 40 °C: very soft or runny. Medium, 20% wax: press: small dent; glide: easy; rain: drops sit on top; pocket, 40 °C: soft, but holds its shape. Firm, 40% wax: press: hardly any; glide: stiff, may drag or crumble; rain: drops sit on top; pocket, 40 °C: stays solid. This is the usual pattern, so try the three mixes once yourself. Good matches are: skier, Soft. Surfer, Firm or Medium. Hurler, Medium. Shop owner, Firm. Accept any match with a fair reason from the tests. All three should pass the rain test, which is a finding in itself: the amount of wax hardly changes it.",
+   "tips": [
+    "Call the students product testers and give them clipboards.",
+    "Read the customers aloud in character. Bring a woolly hat and sunglasses.",
+    "Want a balm to take home? Run this in a Home Economics kitchen, with food-only equipment and new pots, and never in the lab.",
+    "The wax will not melt: The water has cooled below about 70 °C. Change it for fresh hot water from the kettle.",
+    "The mix sets in the beaker: Put it back in the hot water and stir. It will melt again.",
+    "Water got into the mix: The balm will be lumpy. Start again with a dry beaker.",
+    "The blobs are still soft: Stand the foils on a cold desk or on a bag of ice for 2 minutes."
+   ],
+   "extension": "Your best mix is 20% wax. How much wax and oil do you need to make 50 g?",
+   "home": "Test how well butter and oil keep water out of paper, and what warmth does to butter.",
+   "keywords": [
+    [
+     "Mixture",
+     "Two or more things together that have not become a new substance."
+    ],
+    [
+     "Melting point",
+     "The temperature at which a solid turns into a liquid."
+    ],
+    [
+     "Barrier",
+     "A layer that stops something from getting through."
+    ],
+    [
+     "Waterproof",
+     "Does not let water in."
+    ],
+    [
+     "Formulation",
+     "A recipe that is designed to do a job."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "customer-cards.pdf",
+     "title": "Customer cards",
+     "note": "One set per group",
+     "teacher": false
+    },
+    {
+     "file": "test-mat.pdf",
+     "title": "Test mat",
+     "note": "Lay the samples on this to keep the tests fair. One per group",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "folder": "L04",
+   "title": "Kaleidoscope Makers",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": false,
+   "big": "How can three small mirrors turn a few beads into endless patterns?",
+   "blurb": "Crack the hidden rule behind mirror images, then build a kaleidoscope to take home.",
+   "learn": [
+    "Find the rule that links mirror angle and images.",
+    "Build a working kaleidoscope.",
+    "Explain how light bounces between mirrors."
+   ],
+   "hook": [
+    "One coin, many coins",
+    "Stand two hinged mirrors behind a coin, wide open. Ask a student how many coins they see.",
+    "Slowly close the mirrors. Ask them to keep counting out loud.",
+    "Say: \"I have one coin, and you can see eight. I would like that to work with my wages.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: One coin, many coins",
+     "Stand two hinged mirrors behind a coin, wide open. Ask a student how many coins they see. Slowly close the mirrors. Ask them to keep counting out loud. Say: \"I have one coin, and you can see eight. I would like that to work with my wages.\""
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–25",
+     "Do it: The rule hunt",
+     "Stand the hinged mirrors on the 120° lines. Put the coin on the dot. Count ALL the coins, real and reflected. Do the same at 90° and 60°. Look for the pattern. PREDICT 45° and 30° before you test them. Write it down first. No peeking!"
+    ],
+    [
+     "25–39",
+     "Do it: Build it",
+     "In pairs, lay 3 strips side by side, shiny face DOWN, with tiny gaps. Tape, then fold into a triangle, shiny side in. Tape clear plastic over one end. Drop on some beads. Tape baking paper over them, a little loose. Roll card around the outside and tape it. Leave the other end open to look through."
+    ],
+    [
+     "39–46",
+     "Do it: Pattern gallery",
+     "Point it at a lamp or a bright window, NOT the Sun. Turn it slowly. Sketch your best pattern. Swap with another pair, then vote."
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"What happened to the number of coins when you made the angle smaller?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Sweep up beads and scraps of mirror card. Check the floor. Put your name on your kaleidoscope. Save the hinged mirrors for another class."
+    ]
+   ],
+   "equipment": [
+    [
+     "Silver mirror card, A4",
+     "10 sheets",
+     "Craft shop. Thin acrylic mirror also works. Do not use glass"
+    ],
+    [
+     "Clear plastic (acetate or clean packaging)",
+     "3 A4 sheets",
+     "Cut into 6 cm squares, one for each kaleidoscope"
+    ],
+    [
+     "Baking paper or tracing paper",
+     "1 roll",
+     "Cut into 8 cm squares"
+    ],
+    [
+     "Beads, sequins, bits of coloured plastic",
+     "1 tub",
+     "See-through ones look best"
+    ],
+    [
+     "Black or coloured card, A4",
+     "12 sheets",
+     "For the outside of the tube"
+    ],
+    [
+     "Sticky tape",
+     "6 rolls",
+     ""
+    ],
+    [
+     "Scissors",
+     "12",
+     ""
+    ],
+    [
+     "Coins",
+     "6",
+     ""
+    ],
+    [
+     "Lamps or a bright window",
+     "1 or 2",
+     "To look towards. Never the Sun"
+    ]
+   ],
+   "before": [
+    "Cut the mirror card. For each group: two rectangles, 10 cm x 14 cm, and six strips, 4 cm x 14 cm. Seven sheets are enough for the class.",
+    "Tape each pair of rectangles together along a 10 cm side, shiny faces in, to make a hinge.",
+    "Cut the plastic and the baking paper into squares.",
+    "Make one kaleidoscope yourself, so you know where it goes wrong."
+   ],
+   "safety": [
+    "Never point a kaleidoscope or a mirror at the Sun. It can damage your eyes for life.",
+    "Use mirror card or plastic, not glass. The cut edges can still be sharp.",
+    "Cut away from your fingers, and pass scissors handle first.",
+    "Beads on the floor are slippery. Pick them up straight away."
+   ],
+   "explain": "Light bounces off a mirror at the same angle as it hits it. When two mirrors stand at an angle, light bounces back and forth, so you see reflections of reflections. They fit around a full circle, so the number you see is 360 divided by the angle. Three mirrors in a triangle repeat the pattern in every direction.",
+   "expect": "120°: 3. 90°: 4. 60°: 6. 45°: 8. 30°: 12. The rule is 360 ÷ angle. The coin must sit halfway between the mirrors, most of all at 120°. Students often forget to count the real coin, so they are one short every time. At 30°, mirror card gets dim and wavy, so anything from 10 to 12 is a good count.",
+   "tips": [
+    "Dim the room for the gallery and put on calm music.",
+    "Let each student take a turn at the coin count. It feels like magic up close.",
+    "Ask finished pairs to be technicians and rescue other tubes.",
+    "The images are blurry or bendy: The mirror card is curling. Tape it to stiff card so that it stays flat.",
+    "The kaleidoscope is dark: It needs light through the end. Use one layer of baking paper and look towards a window or a lamp.",
+    "The beads do not move: The pocket is too tight or too full. Take out half of the beads.",
+    "The counts are one too low: Remind them to count the real coin too."
+   ],
+   "extension": "You count 10 coins. What is the angle between the mirrors?",
+   "home": "Hunt for letters and words that look the same in a mirror, then use what you find to explain mirror images.",
+   "keywords": [
+    [
+     "Reflection",
+     "Light bouncing off a surface."
+    ],
+    [
+     "Angle",
+     "How far open two lines are, measured in degrees."
+    ],
+    [
+     "Image",
+     "The copy of an object that you see in a mirror."
+    ],
+    [
+     "Symmetry",
+     "When one part matches another part exactly."
+    ],
+    [
+     "Predict",
+     "To say what you think will happen, with a reason."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "angle-sheet.pdf",
+     "title": "Angle sheet",
+     "note": "Stand the mirrors on the lines. One per group",
+     "teacher": false
+    },
+    {
+     "file": "build-guide.pdf",
+     "title": "Build guide",
+     "note": "Pictures that show how to build it. One per group",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "folder": "L05",
+   "title": "The Ridiculous Machine",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "How many steps can you use to do one very simple job?",
+   "blurb": "Teams build a silly chain reaction from desk junk to do one tiny job, with as many steps and as little sense as possible.",
+   "learn": [
+    "Build a chain reaction where each step starts the next.",
+    "Name the energy change at each step.",
+    "Test, find the weak link and fix it."
+   ],
+   "hook": [
+    "How to ring a bell",
+    "Put a bell on your desk. Ring it with one finger. Say it was far too easy.",
+    "Set off a tiny machine you made earlier: a domino knocks a marble, which rolls down a ruler and hits the bell.",
+    "Say: \"That is three steps. The record at a contest is 300. Let us be ridiculous.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: How to ring a bell",
+     "Put a bell on your desk. Ring it with one finger. Say it was far too easy. Set off a tiny machine you made earlier: a domino knocks a marble, which rolls down a ruler and hits the bell. Say: \"That is three steps. The record at a contest is 300. Let us be ridiculous.\""
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–21",
+     "Do it: Step school",
+     "Pick a job card. That is the LAST thing your machine must do. Try some quick steps: dominoes, a marble on a ramp, a ruler lever, a weight on a string. Pick your favourites."
+    ],
+    [
+     "21–37",
+     "Do it: Build backwards",
+     "Build the last step first. Test it. It must work three times out of three. Add the step before it. Test both together. Keep adding steps, one at a time. Leave a gap in the chain while you work, so one bump does not set it all off."
+    ],
+    [
+     "37–46",
+     "Do it: The grand run",
+     "Each team gets two runs. The commentator names the energy changes. Only one finger may start it. Each extra touch loses 2 points."
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"Pick one step. What energy did it start with and what did it change into?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Take a bow, then knock it down on a count of three. Count the marbles and dominoes back in. Everything else goes to recycling."
+    ]
+   ],
+   "equipment": [
+    [
+     "Dominoes or small wooden blocks",
+     "60 to 90",
+     "10 to 15 per group. Jenga blocks are great"
+    ],
+    [
+     "Marbles",
+     "15",
+     "2 per group, plus spares"
+    ],
+    [
+     "Rulers, 30 cm",
+     "12",
+     "Ramps and levers"
+    ],
+    [
+     "Cardboard tubes",
+     "12",
+     "Kitchen roll and wrapping paper tubes"
+    ],
+    [
+     "Paper cups",
+     "18",
+     ""
+    ],
+    [
+     "String",
+     "1 ball",
+     ""
+    ],
+    [
+     "Card or old cereal boxes",
+     "12 sheets",
+     ""
+    ],
+    [
+     "Masking tape",
+     "6 rolls",
+     ""
+    ],
+    [
+     "Toy cars",
+     "6",
+     "Or cotton reels"
+    ],
+    [
+     "Paper clips and clothes pegs",
+     "1 box of each",
+     ""
+    ],
+    [
+     "Small bells",
+     "2",
+     "Or a glass and a spoon"
+    ],
+    [
+     "Books",
+     "From schoolbags",
+     "For height"
+    ]
+   ],
+   "before": [
+    "Build a three-step demo for the hook. Practise it.",
+    "Set out a junk table. Allow each group one visit at a time.",
+    "Cut out the job cards and the step idea cards.",
+    "Push desks together so each group has a big, steady surface."
+   ],
+   "safety": [
+    "Pick up marbles straight away. They are easy to slip on.",
+    "No fire, no water near sockets, nothing sharp and nothing thrown.",
+    "Keep heavy things low. Nothing heavier than a schoolbook goes above desk height.",
+    "No standing on chairs or desks."
+   ],
+   "explain": "Energy is never made or destroyed. It changes from one kind to another. Lifting a marble or standing up a domino stores potential energy. One small push lets it go as kinetic energy, and each step passes some on. A little leaks away as heat and sound every time, so a long chain needs fresh stored energy along the way.",
+   "expect": "Expect about 4 to 6 steps from most teams, and a helping hand or two on the first run. A working machine with 5 steps, 3 bonus items and no touches scores 10 + 9 + 10 = 29. Domino falls: Potential to kinetic, with some sound. Marble rolls down a ramp: Potential to kinetic. Marble hits a lever: Kinetic energy of the marble to movement and height at the other end. Cup drops on a string: Potential to kinetic. Bell rings: Kinetic to sound.",
+   "tips": [
+    "Celebrate failures out loud. The run that goes wrong is often the funniest.",
+    "Ask commentators for their best film-trailer voice. It helps shy groups to laugh.",
+    "Put a careful student in charge of the gap in the chain. It is the most powerful job in the room.",
+    "It keeps going off early: Take out two dominoes in the middle, or put a ruler across as a gate, until you are ready.",
+    "The marble misses: Add side walls of folded card, or use a tube in place of a ramp.",
+    "The lever does not tip: Move the balance point away from the marble, so the marble has more turning effect.",
+    "A team is stuck: Give them an idea card, or halve the plan. Three steps that work beat eight that do not."
+   ],
+   "extension": "Each step works 9 times out of 10. What is the chance that a machine with 5 steps works first time?",
+   "home": "Build a three-step machine at home that does one tiny job, and name the energy changes.",
+   "keywords": [
+    [
+     "Potential energy",
+     "Energy that is stored, such as in a raised marble."
+    ],
+    [
+     "Kinetic energy",
+     "The energy of something that is moving."
+    ],
+    [
+     "Chain reaction",
+     "A set of steps where each one starts the next."
+    ],
+    [
+     "Lever",
+     "A bar that turns about a point to move something."
+    ],
+    [
+     "Weak link",
+     "The step most likely to fail."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "job-cards.pdf",
+     "title": "Job cards",
+     "note": "Eight silly jobs. One card per group",
+     "teacher": false
+    },
+    {
+     "file": "idea-cards.pdf",
+     "title": "Step idea cards",
+     "note": "Six steps that nearly always work. Hand one to a team that is stuck",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "folder": "L06",
+   "title": "Solar Oven Cook-Off",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": false,
+   "big": "Can you make a cardboard box hot enough to melt chocolate, using only light?",
+   "blurb": "Six teams build six ovens, each with one part changed. Place your bets, then see which one melts the chocolate first.",
+   "learn": [
+    "Build an oven that traps energy from light.",
+    "Compare designs with a fair test.",
+    "Record temperatures and draw a line graph."
+   ],
+   "hook": [
+    "Cooking with a cardboard box",
+    "Hold up an empty pizza box. Say it is an oven, and that you would like your chocolate melted, please.",
+    "Show a square of chocolate. Ask what else in the room could cook it with no plug and no flame.",
+    "Say: \"Over 250 years ago, a scientist made a box like this hotter than boiling water. He used only sunshine.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: Cooking with a cardboard box",
+     "Hold up an empty pizza box. Say it is an oven, and that you would like your chocolate melted, please. Show a square of chocolate. Ask what else in the room could cook it with no plug and no flame. Say: \"Over 250 years ago, a scientist made a box like this hotter than boiling water. He used only sunshine.\""
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–26",
+     "Do it: Build your oven",
+     "Read your design card. Build the standard oven, but with the ONE change on your card. Foil on the walls and the flap. Black paper on the floor. Rolled newspaper around the inside edge. Tape cling film tightly over the window. Put the chocolate and thermometer on the black paper."
+    ],
+    [
+     "26–40",
+     "Do it: Place your bets, then cook",
+     "Look at all six ovens. Bet on the hottest and the coolest. No changing your mind. Record the start temperature. Point every flap at the light in the same way. Read the temperature every 2 minutes for 12 minutes. Do not open the lid!"
+    ],
+    [
+     "40–46",
+     "Do it: The big reveal",
+     "Open the ovens together. Poke the chocolate with a straw: hard, soft or melted? Work out how much each oven warmed up. Plot your line graph."
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"Which missing part made the biggest difference? Why do you think so?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Switch off any lamps first and let them cool. Bin the chocolate and foil. Flatten and recycle the boxes."
+    ]
+   ],
+   "equipment": [
+    [
+     "Pizza boxes, or shoe boxes with lids",
+     "6",
+     "All the same size"
+    ],
+    [
+     "Kitchen foil",
+     "1 roll",
+     ""
+    ],
+    [
+     "Cling film",
+     "1 roll",
+     ""
+    ],
+    [
+     "Black paper, A4",
+     "8 sheets",
+     ""
+    ],
+    [
+     "White paper, A4",
+     "2 sheets",
+     "For design 4"
+    ],
+    [
+     "Newspaper",
+     "1 pile",
+     "Rolled up along the walls as insulation"
+    ],
+    [
+     "Thermometers, 0 to 100 °C",
+     "6",
+     "One in each oven"
+    ],
+    [
+     "Milk chocolate",
+     "1 bar",
+     "1 square each, on foil. Not for eating"
+    ],
+    [
+     "Tape and scissors",
+     "6 of each",
+     ""
+    ],
+    [
+     "Pencils or straws",
+     "6",
+     "To prop up the flap"
+    ],
+    [
+     "Stopwatch",
+     "1",
+     "One clock for the whole class"
+    ],
+    [
+     "Lamps, only if there is no sun",
+     "6 the same",
+     "Halogen or infrared heat lamps. LED bulbs do not give enough heat"
+    ]
+   ],
+   "before": [
+    "Pick a sunny day if you can, between about 11 a.m. and 3 p.m., from April to September. Find a spot out of the wind.",
+    "No sun? Set up 6 identical lamps, 30 cm above where each box will sit. Test one oven under a lamp first.",
+    "Cut a three-sided flap in each lid yourself, 3 cm in from the edge. Use a craft knife and a cutting board.",
+    "Cut out the design cards. Check for milk, nut and soya allergies, or use a small piece of candle wax or butter in place of chocolate."
+   ],
+   "safety": [
+    "Never look at the Sun. Do not look at its reflection in the foil either.",
+    "Lamps get very hot. Keep them 30 cm from the box, never touch the bulb, and switch off when you leave.",
+    "The inside of the oven can be hot. Open it with care, and let foil cool before you touch it.",
+    "Nobody eats the chocolate. It has been in a cardboard box with tape and a thermometer."
+   ],
+   "explain": "Light carries energy. Foil reflects extra light into the box, and black paper absorbs it and gets hot. Cling film lets the light in but stops the warm air from floating away. Newspaper insulates the walls. The box keeps warming up until it loses heat as fast as it gains it, so the graph starts steep and then levels off.",
+   "expect": "Double window (6), Standard (1): The top two, often close together. No insulation (5): A little cooler. The effect grows with a longer test. No flap (2), White floor (4): In the middle. A flap that is badly aimed makes no difference. No window film (3): Usually the coolest, most of all in a breeze. The order is a guide, and yours may differ. That is worth talking about. Milk chocolate goes soft at about 30 °C, so a good oven softens it even on a mild sunny day. In thin cloud the ovens warm by only a few degrees, so use the lamps. Test one on the day.",
+   "tips": [
+    "Run the bets like a day at the races, with a commentary at every reading.",
+    "Give the class clock to a student who likes to be in charge.",
+    "Bring sunscreen and hats if you are outside for long.",
+    "The Sun goes in: Carry on, and note it on the graph. If it stays dull, move to the lamps.",
+    "Every oven is the same: Look for gaps in the cling film, and check that the flaps face the light.",
+    "The thermometer reads very high at once: The bulb is in direct light. Shade the tip with a small fold of foil.",
+    "There is not enough time: Boxes with foil already glued in save about 5 minutes."
+   ],
+   "extension": "Your oven went from 20 °C to 44 °C in 12 minutes. How many degrees a minute is that? Would it reach 100 °C if you left it? Why, or why not?",
+   "home": "Wrap one glass of water in black and one in white, leave them in the sun and compare.",
+   "keywords": [
+    [
+     "Reflect",
+     "To bounce light or heat away."
+    ],
+    [
+     "Absorb",
+     "To soak up light or heat."
+    ],
+    [
+     "Insulator",
+     "A material that slows down heat."
+    ],
+    [
+     "Solar",
+     "From the Sun."
+    ],
+    [
+     "Control",
+     "The standard version you compare the others with."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "design-cards.pdf",
+     "title": "Design cards",
+     "note": "Six ovens. One card per group",
+     "teacher": false
+    },
+    {
+     "file": "build-guide.pdf",
+     "title": "Build guide",
+     "note": "How to build the standard oven. One per group",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "folder": "L07",
+   "title": "Twisted Loops",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "What happens when you cut a loop that has only one side?",
+   "blurb": "Twist, tape and cut your way to loops that knot themselves, then turn two circles into a pair of linked hearts.",
+   "learn": [
+    "Count the sides and edges of a twisted loop.",
+    "Find a rule that links twists to sides.",
+    "Use the rule to predict what a cut will do."
+   ],
+   "hook": [
+    "The magic belts",
+    "Hold up two paper loops made before class. One is plain and one has a hidden half twist.",
+    "Cut the plain one along the middle. It falls into two belts. Hand them to two students.",
+    "Say: \"And one each for you two.\" Cut the twisted one. It opens into a single giant loop. Look puzzled."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: The magic belts",
+     "Hold up two paper loops made before class. One is plain and one has a hidden half twist. Cut the plain one along the middle. It falls into two belts. Hand them to two students. Say: \"And one each for you two.\" Cut the twisted one. It opens into a single giant loop. Look puzzled."
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–24",
+     "Do it: Hunt for the rule",
+     "Make four loops, with 0, 1, 2 and 3 half twists. Tape right across each join. Draw a line along the middle until you meet your start. Is there a bare side left? Count the sides. Look at the table. What do the one-sided loops have in common?"
+    ],
+    [
+     "24–36",
+     "Do it: Cut and gasp",
+     "Write down a prediction for each loop: how many pieces, and what will they look like? Cut along your line, one loop at a time, from 0 twists up to 3. Untangle each one gently. Look closely at the last one. What is hiding in it?"
+    ],
+    [
+     "36–46",
+     "Do it: Linked hearts",
+     "Make two loops with one half twist each. Tape one across the other, like a plus sign. Predict. Then cut both along the middle. Not hearts? Look at which way you twisted, and try again."
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"How can you show that a Möbius strip has only one side?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Keep your best loops for the wall or your portfolio. Recycle the rest. Count the scissors back in."
+    ]
+   ],
+   "equipment": [
+    [
+     "Paper strips, about 5 cm x 60 cm",
+     "60",
+     "10 per group, with spares. Use a plain paper roll, or tape A3 strips end to end"
+    ],
+    [
+     "Sticky tape",
+     "6 rolls",
+     ""
+    ],
+    [
+     "Scissors",
+     "12",
+     "2 per group"
+    ],
+    [
+     "Markers in two colours",
+     "6 of each",
+     ""
+    ],
+    [
+     "Coloured paper strips, 5 cm x 30 cm",
+     "24",
+     "For the linked hearts. Red looks best"
+    ]
+   ],
+   "before": [
+    "Cut the strips, or ask the first students in to do it. Long strips matter: short ones will not take three twists.",
+    "Make the two loops for the hook. Draw the cutting line on both.",
+    "Make a set of linked hearts yourself. The teacher notes show how.",
+    "Set up the secret parts. The steps are in the teacher guide."
+   ],
+   "safety": [
+    "Cut away from your fingers. Pinch the loop to start the cut and do not stab at it.",
+    "Pass scissors handle first, and put them down when you are not cutting.",
+    "Pick up scraps of paper as you go. They are slippery on a hard floor."
+   ],
+   "explain": "A half twist joins the front of the strip to the back. That leaves one side and one edge, so a cut along the middle makes one long loop. Another half twist brings the front back to the front, so there are two sides again. Odd numbers give one side and even numbers give two. Mathematicians call this kind of puzzle topology.",
+   "expect": "0 half twists: sides: 2; edges: 2; after the cut: two separate loops, the same length as before. 1 half twist: sides: 1; edges: 1; after the cut: one loop, twice as long, with 4 half twists in it. 2 half twists: sides: 2; edges: 2; after the cut: two loops, linked together like a chain. 3 half twists: sides: 1; edges: 1; after the cut: one loop, twice as long, with a knot in it (a trefoil). Linked hearts: they link only if one loop is twisted to the left and the other to the right. If both go the same way, the two pieces come apart. Most teams get this wrong the first time, so keep spare strips. Grab-and-Go lesson 12, Walk Through a Postcard, also cuts Möbius strips. If your class did that one, start at 2 half twists and spend the extra time on the hearts.",
+   "tips": [
+    "Play the hook as a bad magician. The worse the patter, the better it works.",
+    "Hang the finished loops from a string across the room.",
+    "Pair a careful cutter with somebody who likes to guess out loud.",
+    "The strip tears at the join: Tape right across the join, on both faces.",
+    "They lost count of the twists: Mark one face with a dot. If the dots meet, the number is even. If not, it is odd.",
+    "The knot will not show: Lay the loop on the desk and spread it out slowly. Do not pull it tight.",
+    "A team finishes very early: Give them 5 half twists, or ask for three linked hearts."
+   ],
+   "extension": "Predict what you will get if you cut a loop with 5 half twists. Then make one and check. Use a very long strip.",
+   "home": "Make a plain loop and a Möbius strip, cut both along the middle and explain the difference.",
+   "keywords": [
+    [
+     "Möbius strip",
+     "A loop with one half twist. It has one side and one edge."
+    ],
+    [
+     "Half twist",
+     "Turning one end of the strip upside down before you join it."
+    ],
+    [
+     "Edge",
+     "The rim of a shape, where the paper stops."
+    ],
+    [
+     "Topology",
+     "The maths of shapes that are bent, stretched or twisted."
+    ],
+    [
+     "Odd and even",
+     "Odd: 1, 3, 5. Even: 0, 2, 4."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "loop-cards.pdf",
+     "title": "Loop cards",
+     "note": "How to make each loop. One set per group",
+     "teacher": false
+    },
+    {
+     "file": "linked-hearts.pdf",
+     "title": "Linked hearts notes",
+     "note": "How the trick works, with pictures",
+     "teacher": true
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "folder": "L08",
+   "title": "Origami in Space",
+   "topic": "Technology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "How do you fit a huge solar panel into a small rocket?",
+   "blurb": "Fold a paper solar panel small enough for a rocket nose, then open it in one pull, just as a real satellite does.",
+   "learn": [
+    "Design a fold that packs flat and small.",
+    "Make a Miura fold from a template.",
+    "Work out a packing score from two areas."
+   ],
+   "hook": [
+    "The rocket is too small",
+    "Hold up an A4 sheet: your solar panel. Hold up the 8 cm nose cone circle: your rocket.",
+    "Scrunch the sheet into a ball. It fits! Now try to open it smoothly with one pull. It is ruined.",
+    "Say: \"In space, nobody can reach in and flatten out the creases. It has to open the first time, on its own.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: The rocket is too small",
+     "Hold up an A4 sheet: your solar panel. Hold up the 8 cm nose cone circle: your rocket. Scrunch the sheet into a ball. It fits! Now try to open it smoothly with one pull. It is ruined. Say: \"In space, nobody can reach in and flatten out the creases. It has to open the first time, on its own.\""
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–22",
+     "Do it: Round 1: your own fold",
+     "Fold a sheet of A4 any way you like. It must fit inside the nose cone circle and be under 2 cm high. Now hold two corners and pull once. Did it open flat? Work out your packing score."
+    ],
+    [
+     "22–37",
+     "Do it: Round 2: the space fold",
+     "Cut out the template. Fold along the five long strips like a fan, back and forth. Press hard. Keep it folded. Now fold the thin strip back and forth along the slanted lines. Press hard again. Open it out. Pinch every line the right way: red folds up, blue folds down. Push it shut from the corners."
+    ],
+    [
+     "37–46",
+     "Do it: Round 3: launch test",
+     "Does it fit the nose cone? Tape a paper tab to two opposite corners. Pull once to open. Push once to close. Measure the packed shape and work out the score. Can yours open and close ten times?"
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"Your own fold may be small too. Why is the Miura fold better for space?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Keep your Miura fold flat inside a book, so the creases stay sharp. Recycle the round 1 sheets."
+    ]
+   ],
+   "equipment": [
+    [
+     "A4 paper",
+     "50 sheets",
+     "For round 1, plus spares"
+    ],
+    [
+     "Miura templates",
+     "30",
+     "1 each, plus spares. Print on ordinary paper, as card is too stiff"
+    ],
+    [
+     "Rulers",
+     "12",
+     "For measuring and for sharp creases"
+    ],
+    [
+     "Scissors",
+     "12",
+     ""
+    ],
+    [
+     "Calculators",
+     "6",
+     "Not phones"
+    ],
+    [
+     "Sticky tape",
+     "6 rolls",
+     "For the pull tabs"
+    ],
+    [
+     "Stopwatches",
+     "6",
+     "Optional"
+    ]
+   ],
+   "before": [
+    "Print the templates at 100%. Do not use \"fit to page\", or the areas on the worksheet will be wrong.",
+    "Fold one Miura panel yourself. It takes about 10 minutes the first time. Keep it for the hook and as a model.",
+    "Print one nose cone gauge per group."
+   ],
+   "safety": [
+    "Cut away from your fingers, and pass scissors handle first.",
+    "Pull the panels open gently, and keep them away from faces. Paper edges can cut."
+   ],
+   "explain": "Rockets are narrow, so big things have to be folded. The Miura fold is a pattern of parallelograms. All of its creases are linked, so pulling two corners opens the whole sheet at once. Only the creases bend and the panels stay flat, which is ideal for stiff solar cells. The slanted lines also stop the folds from piling up in one place.",
+   "expect": "Halves, five times: packed area: about 20 cm²; score: about 30; one pull: no. Fan, then fan again: packed area: about 20 to 30 cm²; score: about 20 to 30; one pull: partly. Miura fold from the template: packed area: about 20 to 25 cm²; score: about 20 to 25; one pull: yes. The class often finds that its own fold packs as small as the Miura, or smaller. That is the point of the bonus: a tiny packet is no use in space if it will not open. For the packed area, treat the shape as a rectangle and use its longest length and width.",
+   "tips": [
+    "Count down each launch test together: 3, 2, 1, deploy!",
+    "Ask the first student who gets it to become the class expert.",
+    "Put on some calm music for round 2. It is slow work, and it suits quiet students.",
+    "The creases will not go the right way: Flatten it, and pinch one slanted line at a time from one end. All of the creases on one slanted line go the same way.",
+    "It jams halfway: One crease is backwards. Look for the spot that will not move and swap that fold.",
+    "The template came out too small: It was printed at \"fit to page\". Print it at 100%, or measure your own open area.",
+    "A team gives up: Swap in a sheet you have folded once and opened out. The paper remembers."
+   ],
+   "extension": "Fold a sheet in half again and again. How many layers are there after 7 folds? Why does it get so hard?",
+   "home": "Fold three sheets in three ways, then compare how small they pack and how easily they open.",
+   "keywords": [
+    [
+     "Deploy",
+     "To open out and get ready for use."
+    ],
+    [
+     "Parallelogram",
+     "A four-sided shape with two pairs of parallel sides."
+    ],
+    [
+     "Mountain fold",
+     "A crease that points up at you."
+    ],
+    [
+     "Valley fold",
+     "A crease that points away from you."
+    ],
+    [
+     "Satellite",
+     "Something that goes around a planet, such as a weather spacecraft."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "miura-template.pdf",
+     "title": "Miura fold template",
+     "note": "One each. Print at 100%, not \"fit to page\"",
+     "teacher": false
+    },
+    {
+     "file": "fold-guide.pdf",
+     "title": "Fold guide",
+     "note": "Step-by-step pictures. One per group",
+     "teacher": false
+    },
+    {
+     "file": "nose-cone-gauge.pdf",
+     "title": "Nose cone gauge",
+     "note": "The rocket's size limit. One per group",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "folder": "L09",
+   "title": "The Bubble Show",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 25,
+   "laptops": false,
+   "big": "Can you make a bubble that is not round?",
+   "blurb": "Blow giant domes, pull strange shapes out of soap, then put on a one-minute bubble show for the class.",
+   "learn": [
+    "Test which bubble mix lasts longest.",
+    "See the shapes that soap film makes on a frame.",
+    "Explain why free bubbles are always round."
+   ],
+   "hook": [
+    "The square bubble bet",
+    "Hold up a square wand and a round wand. Ask for bets: what shape will each bubble be?",
+    "Blow one of each. Both are round. Collect your winnings.",
+    "Say: \"Now watch.\" Dip the cube frame and lift it out. A small square film floats in the middle."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: The square bubble bet",
+     "Hold up a square wand and a round wand. Ask for bets: what shape will each bubble be? Blow one of each. Both are round. Collect your winnings. Say: \"Now watch.\" Dip the cube frame and lift it out. A small square film floats in the middle."
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–25",
+     "Do it: Battle of the mixes",
+     "Wet the tray with mix A. Dip your straw, touch it to the tray and blow slowly to make a dome. Stop when it is about 10 cm wide. Time it until it pops. Do this three times. Wipe the tray and test mixes B and C in the same way. Which one lasts longest?"
+    ],
+    [
+     "25–35",
+     "Do it: Shapes that should not exist",
+     "Make a cube or a pyramid from pipe cleaners. Add a handle. Leave no gaps at the corners. Dip the whole frame in your best mix. Lift it out slowly. Draw what you see inside. Count how many films meet along each line. Is it always the same number?"
+    ],
+    [
+     "35–46",
+     "Do it: The bubble show",
+     "Pick a show card. Plan one minute with at least one shape, one dome and one science fact. Practise once. Each team performs. The class votes, but not for its own team."
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"Why is every free bubble round, whatever the shape of the wand?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Pour the mix down the sink with plenty of water. Rinse the frames and keep them. Mop and dry the floor before anybody leaves. Bin the blowing straws."
+    ]
+   ],
+   "equipment": [
+    [
+     "Washing-up liquid",
+     "500 ml",
+     "A good brand makes a big difference"
+    ],
+    [
+     "Glycerine",
+     "150 ml",
+     "Baking aisle or chemist"
+    ],
+    [
+     "Guar gum",
+     "10 g",
+     "Health food shop. No guar gum? Leave out mix C and test mix B at two strengths"
+    ],
+    [
+     "Baking powder",
+     "1 teaspoon",
+     "For mix C"
+    ],
+    [
+     "Large bottles or jugs for the mixes",
+     "3",
+     "1.5 litres each, labelled A, B and C"
+    ],
+    [
+     "Cups",
+     "18",
+     "3 per group"
+    ],
+    [
+     "Trays with smooth bases",
+     "6",
+     ""
+    ],
+    [
+     "Paper straws",
+     "60",
+     "1 each for blowing, plus straws for frames and wands"
+    ],
+    [
+     "Pipe cleaners",
+     "75",
+     "12 make a cube"
+    ],
+    [
+     "Deep tubs or cut-down milk cartons",
+     "6",
+     "Deep enough to dip a frame"
+    ],
+    [
+     "String or wool",
+     "1 ball",
+     "For the big wands"
+    ],
+    [
+     "Old towels and paper towels",
+     "6 and 2 rolls",
+     "For the floor and the desks"
+    ],
+    [
+     "Rulers and stopwatches",
+     "6 of each",
+     ""
+    ]
+   ],
+   "before": [
+    "Mix the three liquids the day before, using the recipe card. They work better after a night's rest.",
+    "Make one cube frame and one square wand for the hook. Test them.",
+    "Cover the floor with towels, or book a hall or a yard. Bubble mix makes a hard floor very slippery.",
+    "Check for skin allergies to washing-up liquid. Gloves are fine for this lesson."
+   ],
+   "safety": [
+    "Bubble mix makes floors VERY slippery. Stay on the towels, walk slowly and mop up drips at once.",
+    "Use your own straw only. Blow out, and never suck in. Bin it at the end.",
+    "Keep mix out of your eyes. If it stings, rinse with plenty of water.",
+    "Sore skin or eczema? Wear gloves, or be the Timer."
+   ],
+   "explain": "A bubble is a thin layer of water with soap on both sides. Surface tension pulls the film in, so it takes the shape with the smallest surface. For air on its own, that is a ball. On a frame, the film has to reach all of the edges, so you get flat sheets that meet in threes. Glycerine slows the drying, and guar gum makes the film stretchy.",
+   "expect": "Mix A, plain: Pops first, often in under 30 seconds. Mix B, glycerine: Lasts longer, sometimes for minutes. Mix C, guar gum: The best for big, stretchy bubbles. On the tray it may be close to B. Cube frame: Films slope in from every edge to a small square in the middle. Pyramid frame (4 corners): Six films meet at one point in the middle. Along any line: Always three films, evenly spread. Times vary a lot with the brand, the air and draughts. Bubbles last much longer in damp air than beside a radiator. The order matters more than the numbers.",
+   "tips": [
+    "Dim the lights and shine a lamp from the side for the show. The colours are wonderful.",
+    "Hand out the parts of announcer, assistant and stage crew. Everyone has a job.",
+    "On a damp, calm day, go outside and try the giant wand from the recipe card.",
+    "Domes pop at once: Something is dry. Wet the tray, the straw and the ruler. Move away from heaters and draughts.",
+    "There is too much froth: Skim it off with a card. Froth bursts bubbles. Stir and never shake.",
+    "The frame has no film in it: There is a gap at a corner, or the tub is too shallow. Twist the corners tight.",
+    "The guar gum goes lumpy: Wet it with the glycerine first, then add the water slowly while you stir."
+   ],
+   "extension": "Join two domes together on the tray, then add a third. What angle do the walls make where they meet?",
+   "home": "Test a plain bubble mix against one with sugar, and explain why bubbles are round. Blow out only, and never suck in.",
+   "keywords": [
+    [
+     "Surface tension",
+     "The pull in the surface of a liquid that makes it shrink."
+    ],
+    [
+     "Film",
+     "A very thin layer."
+    ],
+    [
+     "Sphere",
+     "A ball shape."
+    ],
+    [
+     "Evaporate",
+     "To dry out: liquid water turns into gas."
+    ],
+    [
+     "Polymer",
+     "A very long molecule, like a chain. Guar gum is one."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "recipe-card.pdf",
+     "title": "Bubble recipes",
+     "note": "The three mixes and the giant wand. Make them the day before",
+     "teacher": true
+    },
+    {
+     "file": "frame-guide.pdf",
+     "title": "Frame guide",
+     "note": "How to make a cube, a pyramid and a wand. One per group",
+     "teacher": false
+    },
+    {
+     "file": "show-cards.pdf",
+     "title": "Show cards",
+     "note": "A theme for each team's show",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  }
+ ]
+}

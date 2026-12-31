@@ -1,0 +1,1681 @@
+{
+ "id": "big-ideas-and-seasonal-lessons",
+ "title": "Big Ideas and Seasonal Lessons",
+ "kind": "one-off",
+ "icon": "🦣",
+ "blurb": "Eight single 60-minute lessons. Four chase big ideas, from mammoths to black holes, and four are made for Halloween, Christmas, Valentine's Day and Easter.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Teacher guide",
+   "note": "Which lesson to pick and how they all run",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Kit for all eight lessons, class of 24",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print and how many",
+   "teacher": true
+  },
+  {
+   "file": "role-cards.pdf",
+   "title": "Role cards",
+   "note": "Four roles for each lesson",
+   "teacher": false
+  },
+  {
+   "file": "portfolio.pdf",
+   "title": "Student portfolio",
+   "note": "Cover, tracker and all eight portfolio pages",
+   "teacher": false
+  },
+  {
+   "file": "certificates.pdf",
+   "title": "Certificates",
+   "note": "Six awards to print",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "folder": "L01",
+   "title": "Bring Back the Mammoth?",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "Could we bring back the woolly mammoth, and should we?",
+   "blurb": "Rebuild a scrap of mammoth DNA, choose the edits that would turn an elephant into something woolly, then fight over the money at a public hearing.",
+   "learn": [
+    "Piece together broken DNA.",
+    "Choose which genes to edit, and why.",
+    "Decide what is worth paying for."
+   ],
+   "hook": [
+    "They were here",
+    "Show the first line only. Ask for a show of hands: true or false?",
+    "Reveal the rest. Mammoth bones really were found in Castlepook Cave, near Doneraile in Co. Cork.",
+    "Take a quick vote and write it on the board: \"Should we bring them back?\" You will vote again at the end."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: They were here",
+     "Show the first line only. Ask for a show of hands: true or false? Reveal the rest. Mammoth bones really were found in Castlepook Cave, near Doneraile in Co. Cork. Take a quick vote and write it on the board: \"Should we bring them back?\" You will vote again at the end."
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–26",
+     "Do it: Rebuild the DNA",
+     "Slide each fragment along the elephant strip until nearly all its letters match. Stick it in place. Find the 4 letters that are different in the mammoth. Circle them. Which gene is each one in? Two letters have no fragment at all. Decide how you would fill that gap."
+    ],
+    [
+     "26–34",
+     "Do it: Pick your edits",
+     "Your calf must survive at minus 40 °C. Read the 8 edit cards. You can afford only 5 edits. Choose them and give a reason for each one. Is your animal a mammoth now, or a hairy elephant? Agree on an answer."
+    ],
+    [
+     "34–46",
+     "Do it: The €100 million hearing",
+     "Read your hearing card. Plan a 45-second speech in character. Speakers take turns. Everyone else writes down one good point from each speech. Step out of character. Decide how you would split the €100 million, then vote."
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"Why did the mammoth DNA come in short pieces?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Put the fragments and cards back into their envelopes. Put paper scraps in the recycling."
+    ]
+   ],
+   "equipment": [
+    [
+     "DNA strips",
+     "6 sets",
+     "Printed. One elephant strip and six fragments for each group"
+    ],
+    [
+     "Edit cards",
+     "6 sets",
+     "Printed and cut, 8 cards in a set"
+    ],
+    [
+     "Hearing cards",
+     "1 set",
+     "Printed. One character for each group"
+    ],
+    [
+     "Scissors",
+     "6",
+     "If groups cut out their own fragments"
+    ],
+    [
+     "Glue sticks or tape",
+     "6",
+     ""
+    ],
+    [
+     "Coloured pencils",
+     "6",
+     "To mark the changed letters"
+    ]
+   ],
+   "before": [
+    "Print and cut the DNA fragments. Keep each set in an envelope, or let the groups cut them.",
+    "Cut out the edit cards and the hearing cards.",
+    "Write FOR, AGAINST and NOT SURE on the board, ready for the two votes."
+   ],
+   "safety": [
+    "Take care with scissors.",
+    "This is a debate. Challenge the idea and not the person.",
+    "Some students have strong views on animals or religion. Every view gets a fair hearing."
+   ],
+   "explain": "DNA breaks into pieces after death, so scientists line up the pieces against the DNA of a living relative. They can then edit elephant cells to match some of the mammoth letters. The animal would be mostly elephant. Whether to do it is not only a science question. It is also about money, animal welfare and what we value.",
+   "expect": "DNA: each fragment has one best place, with no more than one letter that does not match. The four changes fall one in each gene: HAIR, FAT, EARS and BLOOD. Letters 20 and 21 have no fragment. The worked strip is in the answer key. Edits: the useful five are the woolly coat, small ears, the fat layer, cold-proof blood and less feeling of cold. Curly tusks, giant size and ginger hair are mostly for looks. Accept a good argument. Hearing: there is no right answer. Votes often move towards \"not sure\" as students hear more, and that is a good sign. Where the real project stands: the company Colossal has said it is aiming for a calf in late 2028. No calf had been born when this was written in December 2026, and many scientists doubt the date. Check the news before class.",
+   "tips": [
+    "Run the hearing like a real one. Stand up, state your name, no interrupting.",
+    "Let quieter students be the judge who asks one question after each speech.",
+    "Compare the first and last votes on the board. The change is the story.",
+    "A fragment will not match: Slide it one letter at a time. Look for 7 or 8 matches out of 8.",
+    "Cutting takes too long: Give each student one or two fragments, or cut them before class.",
+    "A speaker freezes: Let them read the three facts on the card. That is a full speech.",
+    "Everybody agrees: Ask the strongest supporter to argue the other side for 30 seconds."
+   ],
+   "extension": "Which would be easier to bring back: a dodo, a Tyrannosaurus or an Irish wolf? Put them in order and explain.",
+   "home": "Pick an extinct animal, interview one person about bringing it back, and give a verdict with a reason on each side.",
+   "keywords": [
+    [
+     "DNA",
+     "The molecule that carries the instructions for a living thing."
+    ],
+    [
+     "Gene",
+     "A section of DNA that affects a feature, such as hair."
+    ],
+    [
+     "Gene editing",
+     "Changing chosen letters in the DNA of a living cell."
+    ],
+    [
+     "De-extinction",
+     "Trying to bring back a lost species, or something like it."
+    ],
+    [
+     "Surrogate",
+     "An animal that carries a baby for another."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "dna-strips.pdf",
+     "title": "DNA strips",
+     "note": "One set per group",
+     "teacher": false
+    },
+    {
+     "file": "edit-cards.pdf",
+     "title": "Edit cards",
+     "note": "One set per group",
+     "teacher": false
+    },
+    {
+     "file": "hearing-cards.pdf",
+     "title": "Hearing cards",
+     "note": "One character for each group",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "folder": "L02",
+   "title": "Black Hole on a Bedsheet",
+   "topic": "Earth and space",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "How close can you get to a black hole and still escape?",
+   "blurb": "Stretch a sheet, drop in some mass and roll marbles around the dent. Race the longest orbit, then find the point of no return.",
+   "learn": [
+    "Use a stretched sheet as a model of gravity.",
+    "Find what makes a marble orbit longer.",
+    "Find the closest pass that still escapes."
+   ],
+   "hook": [
+    "Nothing gets out",
+    "Turn down the lights. Hold up a grape or a marble, about 18 mm across.",
+    "Say: \"If you squashed the whole Earth down to this size, it would become a black hole. Every mountain, every ocean and your school, in here.\"",
+    "Ask: \"Would the Moon get sucked in?\" Take votes, and do not give the answer. (It would not. The mass is the same, so the Moon would keep orbiting as before.)"
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: Nothing gets out",
+     "Turn down the lights. Hold up a grape or a marble, about 18 mm across. Say: \"If you squashed the whole Earth down to this size, it would become a black hole. Every mountain, every ocean and your school, in here.\" Ask: \"Would the Moon get sucked in?\" Take votes, and do not give the answer. (It would not. The mass is the same, so the Moon would keep orbiting as before.)"
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Split the class into two halves, with three groups at each sheet. One group launches while the other two hold. Swap every 3 minutes."
+    ],
+    [
+     "14–22",
+     "Do it: Bend space",
+     "Eight people hold the sheet tight at waist height. The launch team rolls a marble across the flat sheet. What path does it take? Lower 1 kg into the middle. Roll the marble again, off to one side. What changed? Try a gentle roll and a fast roll. Which one bends more?"
+    ],
+    [
+     "22–31",
+     "Do it: Orbit derby",
+     "Each group gets 3 launches. Send the marble round the mass, not at it. Time each orbit until the marble hits the middle. Change ONE thing for your last launch: speed or angle. Swap launch teams every 3 minutes."
+    ],
+    [
+     "31–40",
+     "Do it: The point of no return",
+     "Use the chute, so every marble has the same speed. Aim it to pass 40 cm from the centre. Is it caught, bent or straight? Move in: 30, 20, then 10 cm. Where does it first get caught? Add the second 1 kg and repeat. Swap launch teams every 3 minutes."
+    ],
+    [
+     "40–46",
+     "Do it: Squash it",
+     "Back at your desk, match each object to the size it would need to be to become a black hole. Put them in order, from smallest to biggest. Were you surprised?"
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"What happened to the danger zone when you doubled the mass?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Count the marbles back in. You need 10 for each sheet. Take the tape off the sheets and fold them."
+    ]
+   ],
+   "equipment": [
+    [
+     "Stretchy sheets, about 2 m wide",
+     "2",
+     "Single jersey fitted sheets, or 2 m of lycra. A stiff cotton sheet will not work"
+    ],
+    [
+     "1 kg masses",
+     "4",
+     "2 per sheet. Tie 1 kg bags of sugar or rice into socks, so they sit as a ball"
+    ],
+    [
+     "Marbles",
+     "20",
+     "10 per sheet, all the same size"
+    ],
+    [
+     "Card",
+     "2 strips",
+     "Fold each into a V-shaped chute, 20 cm long"
+    ],
+    [
+     "Masking tape and pens",
+     "2 rolls",
+     "For the distance marks"
+    ],
+    [
+     "Rulers or metre sticks",
+     "2",
+     ""
+    ],
+    [
+     "Stopwatches or a wall clock",
+     "2",
+     ""
+    ],
+    [
+     "Squash cards",
+     "6 sets",
+     "Printed and cut"
+    ]
+   ],
+   "before": [
+    "Clear two spaces, each about 4 m across.",
+    "Tie each 1 kg bag into a sock. Try one on the sheet. The dent should be 10 to 20 cm deep.",
+    "Fold the card chutes. Draw a line across each one, 15 cm up, as the starting mark for marbles.",
+    "Put tape marks on each sheet at 10, 20, 30 and 40 cm from the centre, along one line."
+   ],
+   "safety": [
+    "Pick up every marble at once. They are a slipping hazard.",
+    "Hold the sheet at waist height with both hands. Lean back gently and do not yank.",
+    "Lower the mass onto the sheet. Never drop it, and keep feet out from underneath.",
+    "Students who cannot grip a sheet for long can take the timer or marker job."
+   ],
+   "explain": "Mass bends the space around it, and moving things follow the bend. That is what we call gravity. If enough mass is squashed into a small space, the bend is so steep that nothing gets out, not even light. The edge of that region is the event horizon. From far away, a black hole pulls just like any other object with the same mass.",
+   "expect": "Flat sheet: The marble rolls nearly straight. Any sag gives a small curve. 1 kg added: The path bends towards the mass. Slow marbles bend more. Orbit derby: Often 3 to 10 seconds. A sideways launch near the edge, at medium speed, lasts longest. Point of no return: Close passes are caught and wide passes are only bent. With 2 kg, marbles are caught from further out. The exact distances depend on how stretchy and how tight the sheet is, so compare 1 kg with 2 kg and do not expect a set number. You (a 60 kg student): Far smaller than one atom. The Moon: 0.2 mm, a grain of sand. Earth: 18 mm, a grape. Jupiter: 6 m, a small classroom. The Sun: 6 km, a small town. The black hole in the middle of the Milky Way: 25 million km, about 18 Suns in a row.",
+   "tips": [
+    "Do a proper commentary for the derby. It keeps the holders involved.",
+    "Give the most restless student the mass to lower in.",
+    "No room indoors? This works well in a hall. Outdoors, wind spoils it.",
+    "The marble stops halfway: The sheet is too slack. Ask everyone to take half a step back.",
+    "Every marble is caught: The chute is too low. Start the marbles higher up, but keep them all the same.",
+    "The sheet does not stretch: It is woven cotton. Use a jersey or fitted sheet, or a piece of lycra.",
+    "Holders get tired or bored: Swap roles every 3 minutes. Ask holders to call the result: caught, bent or straight."
+   ],
+   "extension": "An astronaut falls feet first towards a small black hole. Their feet are closer than their head. What happens?",
+   "home": "Roll a marble around the inside of a bowl, time the orbits, and compare it with a planet.",
+   "keywords": [
+    [
+     "Mass",
+     "How much matter is in something, in kilograms."
+    ],
+    [
+     "Gravity",
+     "The pull between things that have mass."
+    ],
+    [
+     "Orbit",
+     "The path of one thing around another."
+    ],
+    [
+     "Event horizon",
+     "The edge around a black hole. Nothing inside can get out."
+    ],
+    [
+     "Model",
+     "A simple version of something, used to explain or test an idea."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "squash-cards.pdf",
+     "title": "Squash cards",
+     "note": "One set per group",
+     "teacher": false
+    },
+    {
+     "file": "orbit-scoreboard.pdf",
+     "title": "Orbit derby scoreboard",
+     "note": "Keep one beside each sheet",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "folder": "L03",
+   "title": "The Butterfly Effect",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "Why can nobody forecast the weather a month from now?",
+   "blurb": "One tiny change, a very different ending. Run a pocket weather machine, swing a chaotic pendulum, then decide if Sports Day goes ahead.",
+   "learn": [
+    "See how a tiny change can grow.",
+    "Compare a tidy pendulum with a chaotic one.",
+    "Decide when a forecast can be trusted."
+   ],
+   "hook": [
+    "The coffee that changed science",
+    "Tell the story as you would tell gossip. Let the class guess what Lorenz did wrong.",
+    "In the winter of 1961, Edward Lorenz wanted to repeat a weather run on his computer. He typed in 0.506 and went for coffee.",
+    "The computer had been using 0.506127. When he came back, the new weather was completely different."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: The coffee that changed science",
+     "Tell the story as you would tell gossip. Let the class guess what Lorenz did wrong. In the winter of 1961, Edward Lorenz wanted to repeat a weather run on his computer. He typed in 0.506 and went for coffee. The computer had been using 0.506127. When he came back, the new weather was completely different."
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–24",
+     "Do it: The weather machine",
+     "Split into pairs. Your sheet gives two starting numbers that are only 0.1 apart. Take one each. Follow the rule for 10 days: double it. If the answer is over 100, take it away from 200. Plot both lines on the graph. On which day do they first say different weather?"
+    ],
+    [
+     "24–38",
+     "Do it: The chaos pendulum",
+     "Take the magnets away. Pull the bob to X and let go, 3 times. Is it easy to predict? Put the 3 magnets on the target. Release from X, 10 times. The Caller guesses the magnet first. Move your release point by just 1 cm. Do 5 more. Does it end up in the same place?"
+    ],
+    [
+     "38–46",
+     "Do it: The forecast office",
+     "Put your numbers for day 2 and day 8 on the class table. Look at all the groups together. On which day do they agree? On which day are they all over the place? Sports Day needs sun, which is any number over 50. Would you trust the forecast for day 2? For day 8?"
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"Your two weather machines used the same rule. Why did they end up different?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Count the magnets back in, 4 for each group. Take the tape off the desks and wind up the string."
+    ]
+   ],
+   "equipment": [
+    [
+     "Small disc magnets",
+     "24",
+     "4 per group: 3 on the desk and 1 on the string. Strong craft magnets work best"
+    ],
+    [
+     "String or thread",
+     "6 lengths of 60 cm",
+     ""
+    ],
+    [
+     "Metre sticks or long rulers",
+     "6",
+     "Each one rests across two chairs or two stacks of books"
+    ],
+    [
+     "Sticky tape and Blu Tack",
+     "6",
+     ""
+    ],
+    [
+     "Chaos targets",
+     "6",
+     "Printed on A4"
+    ],
+    [
+     "Weather machine sheets",
+     "12",
+     "Printed, 1 per pair"
+    ],
+    [
+     "Calculators",
+     "12",
+     "Optional"
+    ],
+    [
+     "Rulers",
+     "6",
+     "To measure the 1 cm shift"
+    ]
+   ],
+   "before": [
+    "Build one pendulum yourself. Tape a magnet to the string, so that it hangs 1 to 2 cm above the target.",
+    "Check that the hanging magnet is pulled towards the three on the desk. If it is pushed away, flip it over.",
+    "Keep the pendulum away from steel table legs.",
+    "Draw the class results table on the board, or use the slide."
+   ],
+   "safety": [
+    "Magnets are dangerous if swallowed. Count them out and count them back in.",
+    "Keep magnets away from phones, bank cards, pacemakers and insulin pumps. Ask about medical devices first.",
+    "Strong magnets can pinch fingers. Slide them apart."
+   ],
+   "explain": "A chaotic system follows exact rules, but tiny differences at the start grow very quickly. The weather is like this. We can never measure the air perfectly, so a forecast slowly drifts away from the truth. Forecasters run many versions with slightly different starts. When they agree, the forecast is good. When they scatter, it is a guess.",
+   "expect": "Weather machine, day by day. Over 50 is sun. Every group should agree up to day 4. After that they split. The numbers for every group are in the answer key. Group 1 has 23.1 and 23.2, group 2 has 23.2 and 23.3, and so on. Sunny days are in bold. First day with different weather, group by group: day 9, day 8, day 9, day 5, day 9, day 8. Pendulum: with no magnets it swings back and forth in the same way each time. With magnets, 10 releases from X usually end on two or three different magnets. If one magnet wins every time, move X by a few centimetres. Correct calls should be close to guessing, about 1 in 3.",
+   "tips": [
+    "Let the Caller bet out loud. Being wrong is the fun of it.",
+    "Do the pendulum on the floor if the desks wobble.",
+    "Finish by asking each student for a tiny event that changed their life.",
+    "The bob sticks to one magnet straight away: It is hanging too low. Raise it to about 2 cm.",
+    "The bob ignores the magnets: Lower it, or stack two magnets in each spot.",
+    "The bob never settles: Give it a minute. It loses energy slowly. Record the magnet it ends up over.",
+    "A pair gets the wrong number: Check with the table in the answer key. The usual slip is not taking it from 200."
+   ],
+   "extension": "If you could measure the starting number ten times more accurately, would you get ten times more days of good forecast?",
+   "home": "Run the weather machine from two starts that are 0.1 apart, then check a real forecast for tomorrow and for a later day.",
+   "keywords": [
+    [
+     "Chaos",
+     "When tiny changes at the start lead to very different endings."
+    ],
+    [
+     "Starting conditions",
+     "Exactly how things are at the beginning."
+    ],
+    [
+     "Random",
+     "With no pattern or rule behind it."
+    ],
+    [
+     "Forecast",
+     "A prediction based on evidence."
+    ],
+    [
+     "Ensemble",
+     "A big set of forecasts, each with a slightly different start."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "weather-machine.pdf",
+     "title": "Weather machine sheets",
+     "note": "One page per group. Print two sets, so that each pair has a copy",
+     "teacher": false
+    },
+    {
+     "file": "chaos-target.pdf",
+     "title": "Chaos target",
+     "note": "One per group",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "folder": "L04",
+   "title": "Happy Accidents",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "Is a mistake a failure, or a discovery that nobody has noticed yet?",
+   "blurb": "Follow a recipe that is going to go wrong, sort true accidents from tall tales, then turn a failed product into a fortune.",
+   "learn": [
+    "Notice when something odd happens.",
+    "Check whether a famous story is true.",
+    "Find a use for something that failed."
+   ],
+   "hook": [
+    "The messy desk",
+    "Hold up a clean plate and a mouldy piece of bread sealed in a clear bag. Do not open it.",
+    "Tell the story of Fleming. He came back from his holidays in September 1928 to a messy bench and a mouldy dish.",
+    "Ask: \"What would you have done with the dish?\" Most people say bin it. He looked closer."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: The messy desk",
+     "Hold up a clean plate and a mouldy piece of bread sealed in a clear bag. Do not open it. Tell the story of Fleming. He came back from his holidays in September 1928 to a messy bench and a mouldy dish. Ask: \"What would you have done with the dish?\" Most people say bin it. He looked closer."
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–26",
+     "Do it: Follow the recipe",
+     "Follow the recipe card exactly. It should make smooth paint. Something is wrong with your paint. Write down 3 odd things. Stir it slowly, then fast. Press it, then punch it gently. Test it. What makes it go hard? What makes it run? Think of one job it could do."
+    ],
+    [
+     "26–34",
+     "Do it: True accident or tall tale?",
+     "Read the 9 story cards. Sort them into three piles: TRUE ACCIDENT, HALF TRUE and TALL TALE. Pick the one you are least sure about. What evidence would settle it?"
+    ],
+    [
+     "34–46",
+     "Do it: From failure to fortune",
+     "Take a failed product card. It does its job badly. What could it be brilliant at? Give it a name, a customer and a slogan. Draw it. Pitch it in 30 seconds. Then the class votes."
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"Your recipe \"failed\". What did you find out that the recipe did not tell you?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Scrape the cornflour mix into the bin. Wipe the bowls with paper before you wash them. Wipe the desks and dry the floor."
+    ]
+   ],
+   "equipment": [
+    [
+     "Cornflour",
+     "1.5 kg",
+     "About 250 g per group, including extra"
+    ],
+    [
+     "Water",
+     "1 litre",
+     "In jugs or bottles"
+    ],
+    [
+     "Bowls",
+     "6",
+     ""
+    ],
+    [
+     "Tablespoons",
+     "6",
+     "The same size for everybody"
+    ],
+    [
+     "Food colouring",
+     "A few drops",
+     "Optional. It stains"
+    ],
+    [
+     "Newspaper and paper towels",
+     "1 roll",
+     "To cover the desks"
+    ],
+    [
+     "Recipe cards, story cards and failed product cards",
+     "6, 6 sets, 1 set",
+     "Printed and cut"
+    ],
+    [
+     "Slice of bread in a sealed bag",
+     "1",
+     "For the hook. Grow the mould for about a week. A picture is fine"
+    ]
+   ],
+   "before": [
+    "Print and cut the three sets of cards.",
+    "Make the recipe once, so that you know how it should feel. Brands differ, so check the amount of water.",
+    "Cover the desks with newspaper. Put a bin and a bucket of water near the sink.",
+    "Set up the secret parts. The steps are in the teacher guide."
+   ],
+   "safety": [
+    "No tasting, even though it is made from food.",
+    "Wipe up spills at once. Wet cornflour is slippery.",
+    "Keep the mouldy bread sealed, and put it in the bin unopened.",
+    "Put the leftover mix in the bin and never down the sink. It blocks pipes."
+   ],
+   "explain": "Many discoveries began with a mistake, but the luck was only the first step. Somebody noticed that the result was odd, asked why, and tested it again. Our \"paint\" is a good example. When you push it fast, the cornflour grains jam together and it feels solid. When you push slowly, water lets the grains slide past each other and it flows.",
+   "expect": "The recipe: 8 tablespoons of cornflour with 4 of water makes a mix that cracks when you stir it fast and runs when you stop. It feels solid when it is punched and melts through your fingers when it is held. Penicillin, 1928: True accident. Microwave oven, 1945: True accident. Mauve dye, 1856: True accident. Teflon, 1938: True accident. Post-it Notes, 1968: Half true. The weak glue was not planned, but it took years, and another person, to find a use. Velcro, 1941: Half true. It came from careful looking, followed by years of work. Play-Doh, 1956: Half true. It was made on purpose as a wallpaper cleaner, then given a new job. Crisps, 1853: Tall tale. Historians have found no evidence for the angry customer, and similar recipes were printed by 1817. Newton and the apple, 1666: Tall tale. Newton said that he saw an apple fall. Nothing hit him.",
+   "tips": [
+    "Act disappointed when the \"paint\" fails. The class will want to solve it.",
+    "Share a true mistake of your own first. It makes it safe to join in.",
+    "Let the Doubter challenge you too.",
+    "The mix is runny: Add cornflour, one spoon at a time.",
+    "The mix is dry powder: Add water, one teaspoon at a time. It changes suddenly.",
+    "A group is stuck for a pitch: Ask: who would WANT something that does this?",
+    "Hands get very messy: It dries to powder and brushes off. Keep one clean writer in each group."
+   ],
+   "extension": "Someone says: \"All great discoveries are accidents.\" Find two examples from history that show they are wrong.",
+   "home": "Interview someone about a mistake that turned out well, and find an object at home that has a new job.",
+   "keywords": [
+    [
+     "Serendipity",
+     "Finding something good when you were not looking for it."
+    ],
+    [
+     "Observation",
+     "Something that you notice with your senses or a tool."
+    ],
+    [
+     "Anomaly",
+     "A result that does not fit the pattern."
+    ],
+    [
+     "Non-Newtonian fluid",
+     "A liquid that gets thicker or thinner when you push it."
+    ],
+    [
+     "Patent",
+     "A legal right that stops others from copying an invention."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "recipe-cards.pdf",
+     "title": "Recipe cards",
+     "note": "One per group",
+     "teacher": false
+    },
+    {
+     "file": "story-cards.pdf",
+     "title": "Story cards",
+     "note": "One set per group",
+     "teacher": false
+    },
+    {
+     "file": "failed-products.pdf",
+     "title": "Failed product cards",
+     "note": "One card for each group",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "folder": "L05",
+   "title": "Haunted Lab",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "Can you explain every haunting before the bell rings?",
+   "blurb": "A hand rises from a jar, a cup screams and tiny ghosts get up and dance. Groups investigate three hauntings, then solve real ghost cases.",
+   "learn": [
+    "Investigate three hauntings like a scientist.",
+    "Explain each one with evidence.",
+    "Test other explanations before you say ghost."
+   ],
+   "hook": [
+    "The candle that burns under water",
+    "Dim the lights. Have the ghost candle ready: a clear plastic sheet, with an electric candle hidden in front and a glass of water behind.",
+    "Let the class see a candle burning inside a glass of water. Say nothing for 20 seconds.",
+    "Say: \"I need ghost hunters. Every haunting in this room has an explanation. Your job is to find it.\" Do not explain the candle yet."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: The candle that burns under water",
+     "Dim the lights. Have the ghost candle ready: a clear plastic sheet, with an electric candle hidden in front and a glass of water behind. Let the class see a candle burning inside a glass of water. Say nothing for 20 seconds. Say: \"I need ghost hunters. Every haunting in this room has an explanation. Your job is to find it.\" Do not explain the candle yet."
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Show each group its first station."
+    ],
+    [
+     "14–22",
+     "Do it: Station 1: the rising hand",
+     "Eye protection on. Pour 75 ml of vinegar into the jar. Put 1 level teaspoon of bread soda into the fingers of the glove. Stretch the glove over the jar without tipping it. Lift the glove, so that the powder falls in. How many seconds until the hand stands up?"
+    ],
+    [
+     "22–30",
+     "Do it: Station 2: the screaming cup",
+     "Hold the cup. Wrap the damp cloth around the string, near the top. Squeeze and pull down in short jerks. What does it sound like? Now do the same with the string but no cup. Then test a dry cloth. What makes it scream?"
+    ],
+    [
+     "30–38",
+     "Do it: Station 3: the dancing ghosts",
+     "Rub the balloon or comb on wool for 20 seconds. Lower it slowly over the paper ghosts. Do not touch them. What happens? From how far away can you make a ghost stand up? Measure it in centimetres."
+    ],
+    [
+     "38–46",
+     "Do it: The case files",
+     "Read the six case files. Each one was a real or typical ghost report. Match each case to its explanation. Which one was the most dangerous, and why?"
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"The hand rose with no wind and no pump. Where did the push come from?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Pour the vinegar mix down the sink with plenty of water. Put the gloves in the bin. Wipe the desks and collect the cups and ghosts."
+    ]
+   ],
+   "equipment": [
+    [
+     "Jars or conical flasks, about 250 ml",
+     "2 to 4",
+     "Rising Hand station. The neck must fit inside a glove cuff"
+    ],
+    [
+     "Disposable gloves (nitrile, not latex)",
+     "12",
+     "1 per group, plus spares"
+    ],
+    [
+     "Vinegar",
+     "600 ml",
+     "75 ml per group"
+    ],
+    [
+     "Bread soda",
+     "6 teaspoons",
+     "1 level teaspoon per group"
+    ],
+    [
+     "Paper or plastic cups, large",
+     "6",
+     "Screaming Cup. A small hole in the base"
+    ],
+    [
+     "Cotton string",
+     "6 lengths of 50 cm",
+     "Not nylon"
+    ],
+    [
+     "Damp cloths or sponges",
+     "4",
+     ""
+    ],
+    [
+     "Balloons, or plastic combs and rulers",
+     "6",
+     "Dancing Ghosts. Use combs if anyone has a latex allergy"
+    ],
+    [
+     "Tissue paper",
+     "2 sheets",
+     "Cut into ghosts 4 cm tall"
+    ],
+    [
+     "Wool hat, scarf or jumper",
+     "2",
+     "For rubbing"
+    ],
+    [
+     "Rulers and sticky tape",
+     "2 of each",
+     ""
+    ],
+    [
+     "Clear plastic sheet, electric candle, glass of water",
+     "1 of each",
+     "For the hook. A clear display stand or picture frame front works"
+    ],
+    [
+     "Eye protection",
+     "24",
+     ""
+    ],
+    [
+     "Paper towels and a tray",
+     "2 of each",
+     ""
+    ]
+   ],
+   "before": [
+    "Set up two copies of each station, so six groups can rotate through three stations.",
+    "Put a hole in the base of each cup. Knot the string inside, so that it hangs out through the base.",
+    "Cut the tissue ghosts. Tape each one to the desk by the hem, so the head can lift.",
+    "Practise the ghost candle. It works best in a dark room with a dark background.",
+    "Set up the secret parts. The steps are in the teacher guide."
+   ],
+   "safety": [
+    "Wear eye protection at the Rising Hand station. The glove can pop off.",
+    "Use the amounts on the card and no more. Never seal the jar with anything but the glove.",
+    "Balloons are latex. Check for allergies, and use a plastic comb if needed.",
+    "Halloween can bring up grief or real fear. Keep it light, and let anyone sit out.",
+    "Nothing here is for tasting. The candle must be electric."
+   ],
+   "explain": "Every haunting had an ordinary cause. A chemical reaction made gas. A sticking and slipping cloth made a string vibrate. Rubbing gave a balloon a static charge. A clear sheet reflected a hidden candle. Our brains are quick to see faces and threats, especially in the dark, so good investigators look for ordinary explanations first.",
+   "expect": "The rising hand: The hand stands up in about 5 to 20 seconds. It slowly sags as gas leaks out. The screaming cup: A loud squawk or scream with a damp cloth and a jerky pull. Hardly any sound with no cup or with a dry cloth. The dancing ghosts: Ghosts lift and wobble, often from 3 to 10 cm away. It works badly on a damp day. The ghost candle: A reflection in the clear sheet. Case files: 1 C, 2 E, 3 A, 4 F, 5 B, 6 D. The most dangerous is case 2, carbon monoxide.",
+   "tips": [
+    "Lights low, creepy music on, straight face. Never break character before the share stage.",
+    "Let students choose names for the paper ghosts.",
+    "Respect beliefs. We explain the evidence and never laugh at the person.",
+    "The hand only half fills: There is a leak at the cuff. Hold it with your hand or use an elastic band.",
+    "The cup will not scream: The cloth must be damp and the string must be cotton. Pinch harder and use short jerks.",
+    "The ghosts will not move: The air is damp. Rub for longer, use thinner tissue, or dry the balloon with a hairdryer.",
+    "Someone is upset by the ghost talk: Give them the timer job outside the station, and check in quietly afterwards."
+   ],
+   "extension": "Design a haunted corridor for first years using only science from today. What would they see, hear and feel?",
+   "home": "Look for ghosts in a dark window with the light on and then off, and explain the reflection.",
+   "keywords": [
+    [
+     "Carbon dioxide",
+     "The gas made when an acid meets bread soda."
+    ],
+    [
+     "Vibration",
+     "A fast shake, back and forth. It makes sound."
+    ],
+    [
+     "Static charge",
+     "Electric charge that builds up when things are rubbed."
+    ],
+    [
+     "Reflection",
+     "Light that bounces off a surface."
+    ],
+    [
+     "Sceptic",
+     "A person who asks for evidence before believing."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "station-cards.pdf",
+     "title": "Station cards",
+     "note": "Two sets, one card at each station",
+     "teacher": false
+    },
+    {
+     "file": "case-files.pdf",
+     "title": "Ghost case files",
+     "note": "One set per group",
+     "teacher": false
+    },
+    {
+     "file": "paper-ghosts.pdf",
+     "title": "Paper ghost template",
+     "note": "Trace onto tissue paper",
+     "teacher": true
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "folder": "L06",
+   "title": "Santa's Physics",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "What would it take to deliver every present in Ireland in one night?",
+   "blurb": "Work out Santa's speed, race a balloon-powered sleigh along a string with a load of presents, then wrap a box with the least paper.",
+   "learn": [
+    "Estimate a speed from a few rough numbers.",
+    "Test how load changes a sleigh's flight.",
+    "Wrap a box with as little waste as possible."
+   ],
+   "hook": [
+    "A very bad delivery plan",
+    "Walk in as the manager of Santa's Dublin depot. You are stressed and you have a clipboard.",
+    "Say: \"Half a million homes. Ten hours of darkness. One sleigh. Who approved this?\"",
+    "Ask for wild guesses at the speed in km/h. Write the highest and the lowest on the board."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: A very bad delivery plan",
+     "Walk in as the manager of Santa's Dublin depot. You are stressed and you have a clipboard. Say: \"Half a million homes. Ten hours of darkness. One sleigh. Who approved this?\" Ask for wild guesses at the speed in km/h. Write the highest and the lowest on the board."
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–22",
+     "Do it: Santa's sums",
+     "Fill in the delivery log. How many seconds are in 10 hours? How many homes is that every second? The homes are about 0.4 km apart. Multiply to find the total distance. Divide the distance by 10 hours. How does his speed compare with a jet plane, at 900 km/h?"
+    ],
+    [
+     "22–38",
+     "Do it: Balloon sleigh",
+     "Tape the cup under the straw. Pump up the balloon, 10 pumps. Hold it shut and tape it along the straw. Let go! Measure how far it goes with no coins. Then test 5 and 10 coins. Use 10 pumps every time. Now go for the record. Change your design, but not the 10 pumps. How many coins can you deliver the full 5 m?"
+    ],
+    [
+     "38–46",
+     "Do it: The wrap race",
+     "Measure your box and work out its surface area in cm². Wrap it in newspaper with no gaps. Measure the paper that you used and work out its area. Score = surface area ÷ paper used × 100. The closer to 100%, the less you wasted."
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"The balloon pushes air backwards. Why does the sleigh go forwards?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Take down the strings first, before anyone moves the chairs. Pick up every piece of balloon. Put the newspaper in the recycling and count the coins."
+    ]
+   ],
+   "equipment": [
+    [
+     "Smooth string or fishing line",
+     "6 lengths of 5 m",
+     "Tied between two chairs. Thread the straw on first"
+    ],
+    [
+     "Paper straws",
+     "6",
+     "1 per group, cut to 10 cm"
+    ],
+    [
+     "Long balloons",
+     "18",
+     "3 per group. Check for latex allergies"
+    ],
+    [
+     "Balloon pumps",
+     "6",
+     "Nobody blows by mouth. Count the pumps for a fair test"
+    ],
+    [
+     "Paper cups or sleigh cut-outs",
+     "6",
+     "To carry the load"
+    ],
+    [
+     "2 cent coins",
+     "120",
+     "20 per group. Each has a mass of about 3 g. Paper clips also work"
+    ],
+    [
+     "Sticky tape and scissors",
+     "6 of each",
+     ""
+    ],
+    [
+     "Small boxes, such as tea or tissue boxes",
+     "6",
+     "They do not need to match"
+    ],
+    [
+     "Old newspaper",
+     "12 sheets",
+     "Used as wrapping paper"
+    ],
+    [
+     "Rulers and metre sticks",
+     "6 of each",
+     ""
+    ],
+    [
+     "Calculators",
+     "6",
+     ""
+    ],
+    [
+     "Delivery logs",
+     "6",
+     "Printed"
+    ]
+   ],
+   "before": [
+    "Tie the strings between chairs at desk height, one per group. Pull them tight.",
+    "Test one sleigh with 10 pumps of air. It should reach the end with no load.",
+    "Put 20 coins in a cup for each group."
+   ],
+   "safety": [
+    "Keep faces away from the string and the balloons. Wear eye protection if you have it.",
+    "Mark the strings with paper flags, so that nobody walks into them.",
+    "Balloons are latex. Use a pump, and check for allergies.",
+    "Pick up burst pieces of balloon straight away."
+   ],
+   "explain": "Scientists often start with a rough estimate, to see whether an idea is even possible. Santa would need about 20,000 km/h. The balloon sleigh moves because the balloon pushes air backwards and the air pushes it forwards. The push is the same each time, so a heavier sleigh speeds up more slowly and does not get as far.",
+   "expect": "Seconds in 10 hours: 36,000. Homes every second: 500,000 ÷ 36,000 = about 14. Total distance: 500,000 × 0.4 = 200,000 km. Speed: 200,000 ÷ 10 = 20,000 km/h. Compared with a jet: About 22 times as fast. Where the guesses come from: Census 2022 counted about 1.28 million families in Ireland. We guessed that half a million homes are expecting Santa. Spread over about 70,000 km², that leaves roughly 0.4 km between homes. Balloon sleigh: an empty sleigh usually makes 5 m. Each extra load cuts the distance. Results depend a lot on the balloon and the string, so compare trips on the same string. Wrap race: most groups score 50% to 75%. Over 80% is excellent.",
+   "tips": [
+    "Stay in character as the stressed depot manager. Demand progress reports.",
+    "Some students will have younger brothers and sisters. Finish with: \"So how does he do it? That is classified.\"",
+    "Play one Christmas song for the wrap race. When the song ends, scissors down.",
+    "The sleigh spins around the string: Hang the cup lower, so that the weight sits underneath.",
+    "The balloon points the wrong way: Tape it along the straw with the neck pointing straight back.",
+    "It stops halfway: Pull the string tighter, or use fishing line.",
+    "The sums are putting people off: Do the first line together on the board. Let calculators do the rest."
+   ],
+   "extension": "Santa slows to a stop at every house and then speeds up again. If each present has a mass of 1 kg, what is the mass of the load at take-off, for 500,000 homes?",
+   "home": "Wrap a box twice in newspaper, and work out how little paper you can waste.",
+   "keywords": [
+    [
+     "Estimate",
+     "A rough answer made from sensible guesses."
+    ],
+    [
+     "Speed",
+     "Distance divided by time."
+    ],
+    [
+     "Newton's third law",
+     "Every push has an equal push in the opposite direction."
+    ],
+    [
+     "Friction",
+     "A force that slows things that rub together."
+    ],
+    [
+     "Surface area",
+     "The total area of all the outside faces."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "delivery-log.pdf",
+     "title": "Delivery log",
+     "note": "One per group",
+     "teacher": false
+    },
+    {
+     "file": "sleigh-cut-out.pdf",
+     "title": "Sleigh cut-outs",
+     "note": "Six sleighs to tape onto the cups",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "folder": "L07",
+   "title": "The Chemistry of Love",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "Is love in your heart, in your head or in your chemistry?",
+   "blurb": "Make a paper rose from hidden colours, catch your heart racing and match feelings to molecules. Then write a scientifically honest Valentine.",
+   "learn": [
+    "Separate the colours hidden in black ink.",
+    "Measure what makes a heart race.",
+    "Match feelings to body chemicals."
+   ],
+   "hook": [
+    "Love, according to your body",
+    "Draw a big heart on the board. Ask: \"What does your body do when you see somebody or something you really love? It could be your dog, your team or a chipper.\"",
+    "Write up the answers: racing heart, butterflies, sweaty hands, cannot stop smiling.",
+    "Say: \"None of that happens in your heart. Your brain starts it, and chemicals do the rest.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: Love, according to your body",
+     "Draw a big heart on the board. Ask: \"What does your body do when you see somebody or something you really love? It could be your dog, your team or a chipper.\" Write up the answers: racing heart, butterflies, sweaty hands, cannot stop smiling. Say: \"None of that happens in your heart. Your brain starts it, and chemicals do the rest.\""
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–20",
+     "Do it: Start your rose",
+     "Draw a thick black ring on a coffee filter, 2 cm out from the middle. Fold it into a cone. Stand the tip in the water, but keep the ink above the water. Leave it to climb."
+    ],
+    [
+     "20–30",
+     "Do it: Hearts racing",
+     "Sit still for a minute. Count your pulse for 15 seconds, then multiply by 4. Stay seated and listen. Your teacher has an announcement. Then count your pulse again. Do 30 star jumps. Count again, straight away. What changed your heart the most?"
+    ],
+    [
+     "30–38",
+     "Do it: Meet the molecules",
+     "Read the 6 molecule cards. Each one does a different job in your body. Match each diary card to the molecule that is doing most of the work. Can you find one diary card where two molecules could be at work?"
+    ],
+    [
+     "38–46",
+     "Do it: The honest Valentine",
+     "Take out your rose. What colours were hiding in the black? Shake it, scrunch it and tape on a stem. Write a Valentine to a friend, a pet, a team or a food. Use one real science word. Pick one from your group to read aloud."
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"Your pulse went up after the announcement, though you had not moved. Why?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Pour the water away and bin the wet paper. Sort the molecule cards and the diary cards back into sets."
+    ]
+   ],
+   "equipment": [
+    [
+     "White coffee filters",
+     "30",
+     "1 each, plus spares. Round or cone-shaped. Kitchen paper also works"
+    ],
+    [
+     "Black washable markers",
+     "6",
+     "Test them first. Permanent markers will not run"
+    ],
+    [
+     "Cups with 1 cm of water",
+     "12",
+     "2 per group"
+    ],
+    [
+     "Green straws, pipe cleaners or pencils",
+     "24",
+     "For stems"
+    ],
+    [
+     "Sticky tape and scissors",
+     "6 of each",
+     ""
+    ],
+    [
+     "Stopwatch or wall clock",
+     "1",
+     "One teacher call for the whole class works best"
+    ],
+    [
+     "Molecule cards and diary cards",
+     "6 sets",
+     "Printed and cut"
+    ],
+    [
+     "Honest Valentine cards",
+     "24",
+     "Printed, 4 on a page"
+    ],
+    [
+     "Paper towels",
+     "1 roll",
+     ""
+    ]
+   ],
+   "before": [
+    "Test your black markers on a filter. You want at least two hidden colours, such as blue and purple.",
+    "Pour 1 cm of water into each cup.",
+    "Cut the molecule cards and diary cards. Shuffle each set.",
+    "Read the secret box below. The heart test only works if nobody knows about it, so keep page 2 of the worksheet face down until then.",
+    "Set up the secret parts. The steps are in the teacher guide."
+   ],
+   "safety": [
+    "Anyone who has a heart or breathing problem, or feels unwell, sits out the exercise and times instead.",
+    "Nobody has to talk about who they like. Valentines go to a friend, a pet, a team or a food.",
+    "Valentines must be kind. Read them before they are displayed.",
+    "Some students may have lost somebody, or may find the day hard. Keep it light."
+   ],
+   "explain": "Feelings start in the brain. It sends signals and chemicals around the body, which is why your heart races when you are nervous or excited. No single molecule makes love. Several work together with your thoughts and memories. The black ink is also a mixture. Water carries some dyes further than others, so the hidden colours come apart.",
+   "expect": "Resting pulse: Mostly 60 to 100 beats per minute. After the announcement: Often up by 5 to 20 beats, but some people do not change at all. After 30 star jumps: Often 110 to 150. Black washable ink: Splits into two or more colours, often blue, purple, pink or yellow. It depends on the brand. Diary cards: 1 adrenaline, 2 dopamine, 3 oxytocin, 4 endorphins, 5 cortisol, 6 oestrogen and testosterone. Accept another answer with a good reason, because real feelings use several at once.",
+   "tips": [
+    "Set the tone in the first minute: friends, family, pets and food all count as love.",
+    "Do the announcement with a completely straight face.",
+    "Read out a few Valentines yourself, with drama. Start with one to a chicken fillet roll.",
+    "The ink does not move: It is a permanent marker, or the ink is above dry paper. Use a washable marker, and wait.",
+    "The ink washes into the cup: The ring was in the water. Only the tip should touch it.",
+    "Someone cannot find a pulse: Use two fingers on the side of the neck, beside the windpipe. Press gently.",
+    "Giggling takes over: Good. Point out that laughing releases endorphins, and move on."
+   ],
+   "extension": "In 1974 men met a woman on either a high, wobbly bridge or a low, solid one. She gave them her number. 9 of 18 from the wobbly bridge rang her, but only 2 of 16 from the solid one. What could explain it, and what is weak about the test?",
+   "home": "Measure your pulse at rest, with a fast song and with a slow one, then write a two-line science Valentine.",
+   "keywords": [
+    [
+     "Hormone",
+     "A chemical messenger that travels in the blood."
+    ],
+    [
+     "Adrenaline",
+     "The hormone that gets the body ready for action."
+    ],
+    [
+     "Dopamine",
+     "A brain chemical linked to wanting and reward."
+    ],
+    [
+     "Oxytocin",
+     "A hormone linked to closeness and trust."
+    ],
+    [
+     "Chromatography",
+     "Separating a mixture by letting it travel through paper."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "molecule-cards.pdf",
+     "title": "Molecule and diary cards",
+     "note": "One set per group",
+     "teacher": false
+    },
+    {
+     "file": "honest-valentines.pdf",
+     "title": "Honest Valentine cards",
+     "note": "Four on a page, one for each student",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "folder": "L08",
+   "title": "Egg-streme Engineering",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": false,
+   "big": "How much weight can an eggshell hold before it cracks?",
+   "blurb": "Squeeze an egg, stack books on three of them and find out whether standing up or lying down is stronger. Then build a paper dome.",
+   "learn": [
+    "Measure the load that cracks an egg.",
+    "Compare an egg standing up with one lying down.",
+    "Use the egg's secret in a paper dome."
+   ],
+   "hook": [
+    "I bet you cannot break this",
+    "Take off any rings. Put a raw egg in a clear zip bag and wrap your hand around it.",
+    "Squeeze evenly with your whole hand. It should hold. Offer a strong student a turn, with their hand in the bag of a new egg.",
+    "Say: \"So how can a wet, tiny chick get out of it?\" Do not answer yet."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: I bet you cannot break this",
+     "Take off any rings. Put a raw egg in a clear zip bag and wrap your hand around it. Squeeze evenly with your whole hand. It should hold. Offer a strong student a turn, with their hand in the bag of a new egg. Say: \"So how can a wet, tiny chick get out of it?\" Do not answer yet."
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–22",
+     "Do it: Squeeze and peck",
+     "Rings off. Put an egg in a zip bag and squeeze it evenly in one hand. Does it break? Take a clean half shell. Press a pencil point gently on the outside. Count how hard you must push. Now push from the inside, like a chick. Which is easier?"
+    ],
+    [
+     "22–36",
+     "Do it: Standing or lying?",
+     "Groups 1 to 3 stand their 3 eggs up in egg box cups. Groups 4 to 6 lay theirs on a folded towel. Write your bet. Put a towel and a board on top. Add the books one at a time, gently. Stop at the first crack. Weigh everything that was on top. Divide by 3 to get the load on one egg."
+    ],
+    [
+     "36–46",
+     "Do it: The paper dome",
+     "You have 2 sheets of A4 and 30 cm of tape. Build a dome that spreads the load like an egg. It must be at least 8 cm tall, with an empty space inside. Load it with books, one at a time. Record the heaviest load it held for 5 seconds."
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"Why does an egg break easily on the edge of a bowl, but not in your fist?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Put all the egg and shell in a bin bag and tie it. Wipe the floor and trays with hot, soapy water. Everybody washes their hands with soap."
+    ]
+   ],
+   "equipment": [
+    [
+     "Eggs",
+     "30",
+     "4 per group plus spares. All the same size. Out-of-date eggs are fine"
+    ],
+    [
+     "Egg boxes",
+     "6",
+     "Cut out a block of 3 cups in a triangle"
+    ],
+    [
+     "Trays or basins",
+     "6",
+     "To catch the mess"
+    ],
+    [
+     "Zip bags",
+     "8",
+     "For the squeeze test"
+    ],
+    [
+     "Thin boards or hardback books",
+     "6",
+     "To sit on top of the eggs"
+    ],
+    [
+     "Tea towels or folded newspaper",
+     "6",
+     "One layer between the eggs and the board"
+    ],
+    [
+     "Books or reams of paper",
+     "About 15 kg per group",
+     "A 500-sheet ream of A4 is about 2.5 kg. Three groups at a time can share"
+    ],
+    [
+     "Scales",
+     "2",
+     "Kitchen or bathroom scales"
+    ],
+    [
+     "A4 paper, tape, scissors",
+     "30 sheets, 6 of each",
+     "2 sheets and 30 cm of tape for each dome"
+    ],
+    [
+     "Clean half shells",
+     "12",
+     "For the peck test. Keep them from home baking, washed and dried"
+    ],
+    [
+     "Eye protection",
+     "24",
+     ""
+    ],
+    [
+     "Kitchen roll, bin bags, soap",
+     "2 rolls",
+     ""
+    ]
+   ],
+   "before": [
+    "Save, wash and dry 12 half shells.",
+    "Cover the floor with newspaper. All loading happens on the floor, never on a desk.",
+    "Try one test yourself, so that you know roughly how many books you need.",
+    "Check every egg for cracks. Hold it up to a torch.",
+    "Set up the secret parts. The steps are in the teacher guide."
+   ],
+   "safety": [
+    "Load the eggs on the floor. Keep the stack low, and keep toes and fingers out from underneath.",
+    "Raw egg can carry salmonella. Wash your hands with soap, and clean every surface that it touches.",
+    "Check for egg allergies before the class. Those students can weigh books or build domes.",
+    "Wear eye protection for the load test and the peck test. Shell is sharp."
+   ],
+   "explain": "An eggshell is thin, but it is curved. The curve spreads a push over the whole shell and squashes it, and shell is good at being squashed. One sharp tap puts all the force on a single point, so it cracks. From the inside, a push stretches the shell, and it is weak when it is stretched. That is how a chick gets out.",
+   "expect": "Squeeze: An even squeeze does not break a sound egg. A ring, a fingertip or a hidden crack will. Peck: The shell breaks far more easily from the inside. Three eggs, slowly loaded: In a careful lab test, one egg cracks at about 4.5 kg. Three eggs share the load, so up to 13 kg is possible. Uneven loading makes it less, so expect anything from 5 to 13 kg. Standing or lying: About the same. Small tests can go either way. Paper dome: Varies a lot. Folded ribs and a ring around the base help most.",
+   "tips": [
+    "Let the class count down before each book. The tension is the lesson.",
+    "Collect the bets before loading, and read out the wildest one.",
+    "Give a student who dislikes mess the job of Weigher or Architect.",
+    "An egg cracks at the first book: It had a hidden crack, or one egg is taller than the others. Swap it, and add more towel.",
+    "The stack leans: Stop and start again. The books must sit over the middle of the triangle.",
+    "There are not enough books: Test one group at a time, with the class counting the load.",
+    "The dome folds flat: Tape a paper ring around the base to stop it spreading."
+   ],
+   "extension": "The dome of a cathedral pushes outwards at the bottom. How could you stop it spreading, using one strip of paper?",
+   "home": "Test round, square and triangle paper tubes to see which holds the most books, and explain why.",
+   "keywords": [
+    [
+     "Force",
+     "A push or a pull, measured in newtons."
+    ],
+    [
+     "Compression",
+     "Being squashed."
+    ],
+    [
+     "Tension",
+     "Being stretched."
+    ],
+    [
+     "Dome",
+     "A rounded roof that spreads its load."
+    ],
+    [
+     "Load",
+     "The weight that a structure carries."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "bet-slips.pdf",
+     "title": "Betting slips",
+     "note": "One per group",
+     "teacher": false
+    },
+    {
+     "file": "dome-challenge.pdf",
+     "title": "Dome challenge card",
+     "note": "The rules, for each group",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  }
+ ]
+}

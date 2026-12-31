@@ -1,0 +1,1729 @@
+{
+ "id": "people-and-chance-lessons",
+ "title": "People and Chance",
+ "kind": "one-off",
+ "icon": "🎲",
+ "blurb": "Nine single 60-minute lessons on risk, luck and strange human behaviour, from ghost traffic jams to lucky socks. Pick any one, any week.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Teacher guide",
+   "note": "Which lesson to pick and how they all run",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Kit for all nine lessons, class of 24",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print and how many",
+   "teacher": true
+  },
+  {
+   "file": "role-cards.pdf",
+   "title": "Role cards",
+   "note": "Four roles for each lesson",
+   "teacher": false
+  },
+  {
+   "file": "portfolio.pdf",
+   "title": "Student portfolio",
+   "note": "Cover, tracker and all nine portfolio pages",
+   "teacher": false
+  },
+  {
+   "file": "certificates.pdf",
+   "title": "Certificates",
+   "note": "Six awards to print",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "folder": "L01",
+   "title": "Sharks or Vending Machines?",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "Are we scared of the right things?",
+   "blurb": "Rank ten risks from scary to deadly, colour the odds dot by dot, and cure some headlines that are trying to frighten you.",
+   "learn": [
+    "Compare how scary a risk feels with how big it is.",
+    "Find out what “double the risk” really means.",
+    "Rewrite a scary headline so that it is fair."
+   ],
+   "hook": [
+    "Killer in the corridor",
+    "Ask everyone to stand. One side of the room is SHARK and the other is VENDING MACHINE.",
+    "Ask: \"Which one killed more people in the United States in the 1980s?\" Students walk to a side. Take one reason from each.",
+    "Show the next slide. Then tell them that the story has a twist, and that they will hear it at the end."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: Killer in the corridor",
+     "Ask everyone to stand. One side of the room is SHARK and the other is VENDING MACHINE. Ask: \"Which one killed more people in the United States in the 1980s?\" Students walk to a side. Take one reason from each. Show the next slide. Then tell them that the story has a twist, and that they will hear it at the end."
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–24",
+     "Do it: Rank the risks",
+     "Sort the cards into WORLD and IRELAND. Put the vending machine card to one side. Put each pile in order, from most deaths a year to fewest. Agree as a group. Check with the next slide. Score 1 point for each card in the right place."
+    ],
+    [
+     "24–30",
+     "Do it: Colour the dots",
+     "Your chart has 10,000 dots. Each dot is one person in Ireland. In one colour, fill 18 dots: deaths from heart and circulation disease in a year. In a second colour, fill one third of ONE dot: deaths on the roads in a year."
+    ],
+    [
+     "30–39",
+     "Do it: The double danger cups",
+     "Cup B has DOUBLE the risk of Cup A. The danger is a marked bean. Without looking, take a bean from Cup A, check it and put it back. Shake. Do this 20 times and keep a tally. Do the same with Cup B. Could you tell which cup was more dangerous?"
+    ],
+    [
+     "39–46",
+     "Do it: Headline doctor",
+     "Read your scary headline. Underline the part that tries to frighten people. Find the real numbers in the small print. Rewrite the headline so that it is true, fair and still interesting."
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"Mosquitoes kill far more people than sharks. Why are more people afraid of sharks?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Count the beans back into the cups: 50 in each. Put the cards back in sets of 10."
+    ]
+   ],
+   "equipment": [
+    [
+     "Risk cards",
+     "6 sets of 10",
+     "Printed and cut"
+    ],
+    [
+     "Dot charts",
+     "6",
+     "Printed, 1 per group"
+    ],
+    [
+     "Headline cards",
+     "1 set of 6",
+     "Printed. One card per group"
+    ],
+    [
+     "Paper cups",
+     "12",
+     "2 per group, labelled A and B"
+    ],
+    [
+     "Dried beans or counters",
+     "600",
+     "50 per cup. About 300 g of haricot beans"
+    ],
+    [
+     "Permanent marker",
+     "1",
+     "To mark the red beans"
+    ],
+    [
+     "Coloured pencils",
+     "12",
+     "2 colours per group"
+    ]
+   ],
+   "before": [
+    "Print and cut the cards.",
+    "Count 50 beans into each cup. Cup A has 1 bean with a red mark. Cup B has 2.",
+    "Look through the risk cards. Take out any card that could upset a student who has lost someone.",
+    "Set up the secret parts. The steps are in the teacher guide."
+   ],
+   "safety": [
+    "This lesson talks about deaths. Somebody in the room may have lost a person to one of these causes. Check the cards first, and let anyone step out.",
+    "Keep the tone kind. These are real people, not only numbers.",
+    "Pick up dropped beans at once, because they are slippery. Do not eat them."
+   ],
+   "explain": "Our brains judge danger by how easily we can picture it. Sharks make great pictures, and heart disease does not. Scientists use numbers instead. They ask how many people out of 10,000 are affected, and how many were exposed. They also ask double of what, because twice a tiny risk is still a tiny risk.",
+   "expect": "Order of the cards: 1. Mosquitoes: about 760,000: Our World in Data, 2023. 2. Snakes: about 100,000: Our World in Data, 2023. 3. Dogs: about 40,000: Our World in Data, 2023. 4. Sharks: about 8: Florida Museum, average 2020 to 2024, unprovoked. 1. Heart and circulation disease: 9,784: CSO, 2023. 2. Roads: 190: RTÉ, 1 January 2026, for 2025. 3. Accidental drowning: about 79: Water Safety Ireland, 2019 to 2023. 4. Farm animals: about 4: HSA, 36 in ten years. 5. Lightning: about 1: Maynooth University, 113 from 1900 to 2024. Now far fewer. Most groups score 4 to 7 out of 9. Cups: in 20 draws the average is 0.4 marked beans for Cup A and 0.8 for Cup B, so many groups see none in either. Added together, six groups (120 draws) should get about 2 and 5.",
+   "tips": [
+    "Let groups argue about the ranking for as long as possible. The arguing is the lesson.",
+    "Ask for a dramatic reading of the scary headlines, then a very calm reading of the fair ones.",
+    "Students who like to challenge the teacher are ideal for this one. Ask them to attack every number.",
+    "A group finds no marked beans at all: Perfect. Ask if that proves the cup is safe. Then add up the whole class.",
+    "Cup A beats Cup B: That is chance. Small samples jump around. Use the class total.",
+    "Students argue about the card numbers: Praise them. Ask which source they would trust, and why.",
+    "A card upsets somebody: Take the card out quietly. The ranking still works without it."
+   ],
+   "extension": "On average, sharks kill about 8 people a year worldwide. Write one true headline that makes this sound terrifying, and one that makes it sound tiny.",
+   "home": "Survey three people about their fears, test a doubled risk with a dice, and find the missing number in a scary headline.",
+   "keywords": [
+    [
+     "Risk",
+     "The chance that something harmful will happen."
+    ],
+    [
+     "Exposure",
+     "How often people meet the danger."
+    ],
+    [
+     "Absolute risk",
+     "The actual chance, such as 2 in 10,000."
+    ],
+    [
+     "Relative risk",
+     "A comparison, such as “double the risk”."
+    ],
+    [
+     "Bias",
+     "Something that pushes our judgement in one direction."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "risk-cards.pdf",
+     "title": "Risk cards",
+     "note": "One set of 10 per group",
+     "teacher": false
+    },
+    {
+     "file": "dot-chart.pdf",
+     "title": "Dot chart",
+     "note": "10,000 dots. One per group",
+     "teacher": false
+    },
+    {
+     "file": "headline-cards.pdf",
+     "title": "Headline cards",
+     "note": "Six scary headlines. One card per group",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "folder": "L02",
+   "title": "Lottery Lies",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "Can you beat the lottery, or is every “system” a lie?",
+   "blurb": "Fake a coin toss, run a mini lotto and bust the myths about lucky numbers. Then work out how long you would wait for the jackpot.",
+   "learn": [
+    "See what real randomness looks like.",
+    "Run a small lottery and count what it costs.",
+    "Bust the myths about lucky and “due” numbers."
+   ],
+   "hook": [
+    "Tonight's numbers are...",
+    "Everyone writes down six different numbers from 1 to 45. That is one line of the Irish Lotto.",
+    "Draw six numbered slips from a bag with great drama. Ask students to sit down if they matched none, then only one.",
+    "Usually the best in the class is two or three matches. The jackpot needs all six."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: Tonight's numbers are...",
+     "Everyone writes down six different numbers from 1 to 45. That is one line of the Irish Lotto. Draw six numbered slips from a bag with great drama. Ask students to sit down if they matched none, then only one. Usually the best in the class is two or three matches. The jackpot needs all six."
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–24",
+     "Do it: Fake the flips",
+     "In pairs, write two lists of 30 coin tosses. Toss a coin for one. INVENT the other. Use H and T. Label them 1 and 2. Do not say which is real. Swap with another pair. Find the longest streak in each list. Decide which one is fake."
+    ],
+    [
+     "24–34",
+     "Do it: The mini lotto",
+     "You have 20 points. Each game costs 1 point. Pick two numbers from 1 to 6. Your partner draws two slips. Both match? Win 10 points. Put the slips back every time. Play 20 games each, then count your points. Who came out ahead?"
+    ],
+    [
+     "34–41",
+     "Do it: Lie detector",
+     "Read each card. Vote TRUE or LIE as a group. Write one reason. Check with the next slide. Score 1 point for each correct verdict."
+    ],
+    [
+     "41–46",
+     "Do it: How long would you wait?",
+     "Two lines in every draw, three draws a week, is 312 lines a year. There are 8,145,060 different lines. Divide to find how many years you would need to play them all."
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"A coin lands on heads five times in a row. What is the chance of heads next time?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Put the slips and 20 counters back in each cup. Check that no number slip is missing."
+    ]
+   ],
+   "equipment": [
+    [
+     "Coins",
+     "12",
+     "1 per pair"
+    ],
+    [
+     "Number slips 1 to 45",
+     "1 set",
+     "Printed and cut, in a bag, for the hook"
+    ],
+    [
+     "Number slips 1 to 6",
+     "12 sets",
+     "Printed on the same sheet. 1 set per pair"
+    ],
+    [
+     "Paper cups",
+     "12",
+     "1 per pair"
+    ],
+    [
+     "Counters or dried beans",
+     "240",
+     "20 per pair, used as points"
+    ],
+    [
+     "Lie detector cards",
+     "6 sets",
+     "Printed and cut"
+    ]
+   ],
+   "before": [
+    "Cut out the number slips. Fold the 1 to 45 set and put it in a bag.",
+    "Count 20 counters into each cup, with one set of slips 1 to 6.",
+    "Set up the secret parts. The steps are in the teacher guide."
+   ],
+   "safety": [
+    "Use points only. No money changes hands, not even as a joke.",
+    "Gambling is a real problem in some families. Do not ask students about it at home.",
+    "It is illegal to sell a lottery ticket to anyone under 18. Anyone worried about gambling can talk to a parent, a guidance counsellor or a GP. The HSE website lists free support."
+   ],
+   "explain": "Each draw is independent, which means that the past cannot change it. Our brains hunt for patterns, so we see hot numbers, cold numbers and lucky shops. The only thing that improves your chance is buying more lines, and each one costs more than it gives back on average.",
+   "expect": "Hook: one line each: About 40% match no numbers, 42% match one and 15% match two. In a class of 24 there is a 44% chance that somebody matches three or more. Fake the flips: Real lists: a streak of 4 or more nine times in ten, and 5 or more about six times in ten. Fakes often stop at 3. Mini lotto: Average 1.3 wins in 20 games, so about 13 points left. One player in four wins nothing. One or two in the class may finish ahead. The wait: 8,145,060 ÷ 312 = 26,106 years. The usual price is €4 for two lines, so two lines in every draw costs about €624 a year.",
+   "tips": [
+    "Be a cheesy game show host for the draw. A jacket and a bag are enough.",
+    "Pay out the mini lotto wins loudly. Then let the quiet losses add up on the board.",
+    "Let students attack each lie. Do not lecture about gambling.",
+    "The detective picks the wrong list: It happens. Use the class total. Most fakes should still be caught.",
+    "A pair wins three or four times: Congratulate them, then add up the whole class. The bank still wins.",
+    "Somebody says a relative won the lottery: Great. Somebody nearly always does, because millions of lines are sold. That is different from it being likely to be you.",
+    "Running short of time: Play 10 games of the mini lotto in place of 20."
+   ],
+   "extension": "How many ways are there to pick 2 numbers from 6? List them all, and show why the chance was 1 in 15.",
+   "home": "Compare 30 invented coin tosses with 30 real ones. Look for the longest streak and the number of switches.",
+   "keywords": [
+    [
+     "Random",
+     "Impossible to predict, with no pattern behind it."
+    ],
+    [
+     "Probability",
+     "How likely something is, from 0 to 1."
+    ],
+    [
+     "Independent",
+     "One result does not affect the next."
+    ],
+    [
+     "Gambler's fallacy",
+     "The false belief that a result is “due”."
+    ],
+    [
+     "Expected value",
+     "What you win or lose on average for each game."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "number-slips.pdf",
+     "title": "Number slips",
+     "note": "1 to 45 for the hook, and 1 to 6 for each pair",
+     "teacher": false
+    },
+    {
+     "file": "lie-detector-cards.pdf",
+     "title": "Lie detector cards",
+     "note": "One set of 8 per group",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "folder": "L03",
+   "title": "Rock, Paper, Scissors, Science",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 5,
+   "laptops": false,
+   "big": "Is rock, paper, scissors all luck, or can you read your rival's mind?",
+   "blurb": "Play 30 rounds, study your own habits, then build a strategy and test it against a robot. It ends in a loud tournament.",
+   "learn": [
+    "Collect data on how people really play.",
+    "Look for patterns after a win and after a loss.",
+    "Test a strategy against a random player."
+   ],
+   "hook": [
+    "Beat the teacher",
+    "Everybody stands. The whole class plays against you at the same time.",
+    "Sit down if you lose or draw. Keep going until one student is left.",
+    "Ask: \"Was that skill or luck?\" Take a vote and write the numbers on the board."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: Beat the teacher",
+     "Everybody stands. The whole class plays against you at the same time. Sit down if you lose or draw. Keep going until one student is left. Ask: \"Was that skill or luck?\" Take a vote and write the numbers on the board."
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–24",
+     "Do it: Thirty rounds",
+     "Two people play 30 rounds. The other two write down every move: R, P or S. Circle the winner of each round. Then swap jobs if there is time. Count how often each player used rock, paper and scissors."
+    ],
+    [
+     "24–31",
+     "Do it: Hunt for habits",
+     "Look at every round just after a WIN. Did the player stay with the same move or change? Look at every round just after a LOSS. Stay or change? Write one sentence about each player's habit."
+    ],
+    [
+     "31–39",
+     "Do it: Beat the robot",
+     "One player is the robot. It rolls a dice in secret: 1 or 2 is rock, 3 or 4 is paper, 5 or 6 is scissors. The other player follows a strategy card. Play 20 rounds. Record wins, losses and draws. Did the strategy beat the robot? Now try it on a human."
+    ],
+    [
+     "39–46",
+     "Do it: The Grand Tournament",
+     "Find anybody and play best of three. The loser joins the winner's fan club and cheers. Keep going until there are two players left, each with a huge crowd behind them. Play the final: best of five."
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"Did players use rock, paper and scissors equally? What does that tell you?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Collect the dice and count them. Put the chairs back. Shake hands with the champion."
+    ]
+   ],
+   "equipment": [
+    [
+     "Score sheets",
+     "12",
+     "Printed, 1 per pair"
+    ],
+    [
+     "Dice",
+     "12",
+     "1 per pair. No dice? Use slips numbered 1 to 6"
+    ],
+    [
+     "Strategy cards",
+     "2 sets of 6",
+     "Printed. One card for each pair"
+    ],
+    [
+     "Clear space",
+     "1",
+     "Enough to stand up and move around for the tournament"
+    ]
+   ],
+   "before": [
+    "Print the score sheets and strategy cards.",
+    "Agree one set of rules: play on “shoot”, not on “three”."
+   ],
+   "safety": [
+    "Keep hands to yourself. No slapping or pinching after a win.",
+    "Move chairs and bags out of the way before the tournament.",
+    "If a hand game does not suit somebody, they can point to a picture of rock, paper or scissors on a card."
+   ],
+   "explain": "No move is best, because each one beats one move and loses to another. If you choose at random, nobody can do better than you in the long run. But people are bad at being random. We fall into habits, and a rival who spots the habit can win more than a third of the time.",
+   "expect": "Beat the teacher: About a third survive each round, so 24 becomes about 8, then 3, then 1. Favourite move: Differs from person to person. Overall, close to a third each. After a win: Many players stay with the same move. After a loss: Many players change. Against the robot: 6 or 7 wins in 20 on average. From 3 to 10 is quite normal. The habits may not show clearly in 30 rounds. Add up the whole class to see them better.",
+   "tips": [
+    "Announce the tournament at the start. It keeps everyone going through the data part.",
+    "Make shy students umpires. They get the power without the spotlight.",
+    "Join the tournament yourself. They will love beating you.",
+    "The recorders cannot keep up: Say each move aloud after playing it, and slow the count down.",
+    "Arguments about late moves: Umpire's decision is final. Replay the round.",
+    "A student thinks the robot is cheating: Let them roll the dice themselves.",
+    "The final is over in seconds: Make it best of seven, with walk-on music from the fans."
+   ],
+   "extension": "If your rival's last move was rock and they lost, what will they probably do next? What should you play?",
+   "home": "Play 30 rounds with somebody at home, find a habit in their moves and use it in 15 more rounds.",
+   "keywords": [
+    [
+     "Strategy",
+     "A plan for how to play."
+    ],
+    [
+     "Random",
+     "With no pattern, so it cannot be predicted."
+    ],
+    [
+     "Pattern",
+     "Something that repeats or can be predicted."
+    ],
+    [
+     "Sample size",
+     "How many results you collected."
+    ],
+    [
+     "Game theory",
+     "The maths of choices, when the result depends on what others do."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "score-sheet.pdf",
+     "title": "Score sheet",
+     "note": "30 rounds. One per pair",
+     "teacher": false
+    },
+    {
+     "file": "strategy-cards.pdf",
+     "title": "Strategy cards",
+     "note": "One card for each pair",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "folder": "L04",
+   "title": "Lefties v Righties",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 5,
+   "laptops": false,
+   "big": "Are you as right-handed, or as left-handed, as you think?",
+   "blurb": "Test your hands, feet, eyes and ears, race one hand against the other, then find out why left-handers do so well in some sports.",
+   "learn": [
+    "Find out which side of your body leads.",
+    "Measure the gap between your two hands.",
+    "Use sports data to test an idea."
+   ],
+   "hook": [
+    "The arm fold",
+    "Ask everybody to fold their arms. Freeze. Now fold them the other way.",
+    "Watch the chaos. Then ask them to clasp their hands, freeze, and switch the fingers.",
+    "Ask: \"Who told your body to do it that way? And why does the other way feel so wrong?\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: The arm fold",
+     "Ask everybody to fold their arms. Freeze. Now fold them the other way. Watch the chaos. Then ask them to clasp their hands, freeze, and switch the fingers. Ask: \"Who told your body to do it that way? And why does the other way feel so wrong?\""
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–23",
+     "Do it: Six quick tests",
+     "Do each test on your worksheet: write, throw, kick, look, listen and fold. Do them without thinking. Tick LEFT or RIGHT for each. Count your lefts. Are you left or right all the way through, or a mixture?"
+    ],
+    [
+     "23–32",
+     "Do it: The dot race",
+     "On “go”, put one dot in each circle, in order, with your writing hand. Stop after 20 seconds. Do the same with your other hand. A dot only counts if it is inside the circle. Hand gap = strong hand score − weak hand score. Swap, and check each other's counting."
+    ],
+    [
+     "32–38",
+     "Do it: A right-handed world",
+     "Cut out a paper star with your OTHER hand. What goes wrong? Find three things in the room that are made for right-handers. Sketch a better design for one."
+    ],
+    [
+     "38–46",
+     "Do it: Do lefties win?",
+     "Look at the sports data card. Draw the bars on your worksheet. In which sports are there far more left-handers than the usual 1 in 10? What do those sports have in common?"
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"Were many people left or right for ALL six tests? What does that tell you?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Collect the scissors, closed, and count them. Recycle the paper balls and tubes."
+    ]
+   ],
+   "equipment": [
+    [
+     "Dot race sheets",
+     "24",
+     "Printed, 1 each"
+    ],
+    [
+     "Paper tubes",
+     "12",
+     "Or roll up an A4 sheet"
+    ],
+    [
+     "Scrap paper",
+     "24 sheets",
+     "For paper balls and cutting"
+    ],
+    [
+     "Scissors",
+     "12 pairs",
+     "Ordinary school scissors, plus a left-handed pair if you have one"
+    ],
+    [
+     "Sports data cards",
+     "12",
+     "Printed, 1 per pair"
+    ],
+    [
+     "Stopwatch or wall clock",
+     "1",
+     "Call the time for the whole class"
+    ]
+   ],
+   "before": [
+    "Print the dot race sheets and data cards.",
+    "Borrow a left-handed pair of scissors if the school has one.",
+    "Clear a little floor space so that people can kick a paper ball."
+   ],
+   "safety": [
+    "Nobody has to explain an injury, a disability or how they do something. Let anyone choose which tests to do, or work as the tester.",
+    "Carry scissors closed, and do not cut towards your fingers.",
+    "Roll or tap the paper ball gently. No hard kicks indoors."
+   ],
+   "explain": "Each side of your brain controls the opposite side of your body. Most people have one hand that is quicker and more exact, and years of practice widen the gap. Genes play a part, but there is no single left-handed gene. In very fast sports, left-handers gain because their rivals rarely meet them.",
+   "expect": "Writing hand: 0 to 5 left-handers in 24 is normal. The average is 2 or 3. Foot: About 1 in 8 is left-footed, and more use both. Eye: About a third use the left eye. Arm fold: Close to half and half, and it does not match handedness well. Dot race: The strong hand usually wins clearly. The weak hand often gets half to three quarters of the score. Sports data: everyone 10.6%, slower racket sports about 9%, table tennis 26%, baseball pitchers 30%. High-speed sports have about three times as many left-handers as the general population.",
+   "tips": [
+    "Let left-handers be the experts for the day. They have been waiting for this.",
+    "Hand out the scissors without comment, and let right-handers struggle with their left.",
+    "Never call anyone odd. The message is that mixed is normal.",
+    "No left-handers in the class: It happens in about 1 class in 15. Ask why a sample of 24 can miss them.",
+    "People dot too fast and miss the circles: Only count dots inside. Repeat the go.",
+    "The eye test is unclear: Hold the tube at arm's length in both hands, then bring it to one eye without thinking.",
+    "A student has an injured hand: Compare feet, eyes and ears, or make them the timekeeper."
+   ],
+   "extension": "Does practice shrink the gap? Plan a test with your weaker hand for one week. What would you keep the same?",
+   "home": "Run the dot race with both hands, and test two people at home for hand, foot and eye.",
+   "keywords": [
+    [
+     "Dominant",
+     "The side that you use more and control better."
+    ],
+    [
+     "Ambidextrous",
+     "Able to use both hands equally well."
+    ],
+    [
+     "Hemisphere",
+     "One half of the brain."
+    ],
+    [
+     "Percentage",
+     "A number out of 100."
+    ],
+    [
+     "Advantage",
+     "Something that makes it easier to win."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "dot-race.pdf",
+     "title": "Dot race sheet",
+     "note": "One each",
+     "teacher": false
+    },
+    {
+     "file": "sports-data.pdf",
+     "title": "Sports data cards",
+     "note": "One per pair. Two on a page",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "folder": "L05",
+   "title": "The Science of Laughter",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "Why do we laugh, and what makes something funny?",
+   "blurb": "Test whether jokes are funnier in company, try to keep a straight face, and build your own joke in the punchline factory.",
+   "learn": [
+    "Test whether people laugh more in company.",
+    "Find out how a joke works.",
+    "See if laughter can spread around a room."
+   ],
+   "hook": [
+    "The serious experiment",
+    "Say, with a perfectly straight face: “Today is a very serious lesson.”",
+    "Ask everybody to sit in silence and look at the person beside them for 30 seconds. Nobody may smile.",
+    "It will collapse. Ask: “Nobody told a joke. So why did you laugh?”"
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: The serious experiment",
+     "Say, with a perfectly straight face: “Today is a very serious lesson.” Ask everybody to sit in silence and look at the person beside them for 30 seconds. Nobody may smile. It will collapse. Ask: “Nobody told a joke. So why did you laugh?”"
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–23",
+     "Do it: Alone or together?",
+     "ALONE groups: turn your chairs away from each other. Read six jokes in silence. TOGETHER groups: take turns reading the same six aloud. Tally every time YOU smile and every time YOU laugh out loud. Add up your group's score. Share it with the class."
+    ],
+    [
+     "23–31",
+     "Do it: The straight face challenge",
+     "Sit facing a partner. One is the comedian and the other is the statue. The comedian has 60 seconds of clean jokes. No touching. Time how long the statue lasts without a smile. Swap. What finally broke you: the joke, the face or the silence?"
+    ],
+    [
+     "31–39",
+     "Do it: The punchline factory",
+     "Pick a set-up from the sheet. Everybody expects one ending. What is it? Write an ending that is a surprise but still makes sense. Try three. Choose your best one for the Golden Groan."
+    ],
+    [
+     "39–46",
+     "Do it: Catch a laugh",
+     "Stand in a circle. One person says “ha”, the next says “ha ha”, the next “ha ha ha”, and so on. Stay serious. Time how long it takes until somebody laughs for real. Did it spread? Try again. Can the class get all the way around?"
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"Did the TOGETHER groups laugh more? What else was different between the two halves?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Put the joke cards back in sets of 12. Vote for the Golden Groan. Award it with great ceremony."
+    ]
+   ],
+   "equipment": [
+    [
+     "Joke cards",
+     "6 sets of 12",
+     "Printed and cut"
+    ],
+    [
+     "Punchline factory sheets",
+     "6",
+     "Printed, 1 per group"
+    ],
+    [
+     "Stopwatch or wall clock",
+     "1",
+     ""
+    ],
+    [
+     "Clear space",
+     "1",
+     "Enough for a circle"
+    ]
+   ],
+   "before": [
+    "Print and cut the joke cards. Read them first, and take out any that would not suit your class.",
+    "Split the class in your head into two halves of three groups: ALONE and TOGETHER.",
+    "Set up the secret parts. The steps are in the teacher guide."
+   ],
+   "safety": [
+    "Keep it kind. No jokes about people in the room, or about anyone's looks, family, accent or background.",
+    "Nobody has to perform. Counting and timing are real jobs.",
+    "If somebody laughs so hard that they are short of breath, take a break. Anyone with asthma should keep an inhaler nearby."
+   ],
+   "explain": "We laugh to connect with people more than to praise jokes. A joke works by making your brain expect one thing and then switching to another. Hearing laughter gets your own face muscles ready, so it spreads. Laughing in a group may also release endorphins, the body's natural feel-good chemicals.",
+   "expect": "Alone or together: TOGETHER groups laugh more. ALONE groups may only smile. A noisy room can spoil the effect, because the ALONE groups hear the laughter. Straight face: Many last under 30 seconds. The silence or the comedian's own face often breaks them before the joke does. Punchline factory: The best ones use a double meaning or a very ordinary ending. Catch a laugh: Most groups crack within a minute. If ALONE wins, ask why. It is a small test, and people differ. That is still a good result to discuss.",
+   "tips": [
+    "Stay deadly serious yourself. It is much funnier.",
+    "Read the worst joke with total confidence. It gives everybody permission to be bad at this.",
+    "Let quiet students write punchlines and somebody else read them out.",
+    "The jokes fall flat: Groans count as a reaction. Add a groan column.",
+    "The ALONE groups can hear the others: Move them to the far side of the room, or run ALONE first.",
+    "A student never smiles: Give them the title of Champion Statue, and let them coach others.",
+    "A joke crosses a line: Stop it at once, say why in one sentence, and move on."
+   ],
+   "extension": "Redesign the Alone or Together test so that it is completely fair. What would you change, and what would you keep the same?",
+   "home": "Test four jokes on two people, one reading alone and one listening, and compare the smiles and laughs.",
+   "keywords": [
+    [
+     "Social",
+     "To do with being with other people."
+    ],
+    [
+     "Contagious",
+     "Easily passed from one person to another."
+    ],
+    [
+     "Punchline",
+     "The surprise ending of a joke."
+    ],
+    [
+     "Endorphins",
+     "Chemicals made in the body that ease pain and lift your mood."
+    ],
+    [
+     "Variable",
+     "Something that can change in a test."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "joke-cards.pdf",
+     "title": "Joke cards",
+     "note": "One set of 12 per group",
+     "teacher": false
+    },
+    {
+     "file": "punchline-factory.pdf",
+     "title": "Punchline factory",
+     "note": "Six set-ups. One sheet per group",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "folder": "L06",
+   "title": "Traffic Jam!",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "How can a traffic jam start when nothing is blocking the road?",
+   "blurb": "The class becomes the traffic. Start a ghost jam, time a green light and find the driving trick that makes jams melt away.",
+   "learn": [
+    "Act out a jam that has no cause.",
+    "Measure how a delay adds up along a line.",
+    "Test ways to keep traffic moving."
+   ],
+   "hook": [
+    "The jam with no reason",
+    "Line up eight students as a queue of cars, close together, walking slowly on the spot.",
+    "Tap the front one to stop for one second. Watch the stop travel back along the line.",
+    "Ask: \"Where did the stop go? The front car is already moving again. So who is stuck now?\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: The jam with no reason",
+     "Line up eight students as a queue of cars, close together, walking slowly on the spot. Tap the front one to stop for one second. Watch the stop travel back along the line. Ask: \"Where did the stop go? The front car is already moving again. So who is stuck now?\""
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–24",
+     "Do it: The ring road",
+     "14 to 16 drivers walk around the circle at one steady speed, an arm's length apart. No overtaking. After one lap, the controller taps the marked driver, who stops for 1 second and then walks on. Drones: which way does the stop move? Does it get smaller or bigger? Swap and repeat."
+    ],
+    [
+     "24–31",
+     "Do it: Green light",
+     "12 drivers queue at a red light, an arm's length apart. Each may move only when the person in front has moved. On “green”, time how long it takes until the LAST driver moves. Divide by 11 for the average delay. Now try it with everyone walking on “green” at the same moment. Is it possible? Is it safe?"
+    ],
+    [
+     "31–39",
+     "Do it: Melt the jam",
+     "Run A, tailgaters: walk the ring road half an arm's length apart. Tap the marked driver. Count every full stop in 1 minute. Run B, smooth drivers: fewer drivers, two arm's lengths apart. If the car in front slows, slow gently and try not to stop. Count again. Which run had fewer stops?"
+    ],
+    [
+     "39–46",
+     "Do it: The zip",
+     "Two lines of 8 meet at the narrow gate. Run A: no rules, but no touching. Time it until everyone is through. Run B: take turns, one from each line, like a zip. Time it again."
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"The cars go forwards. Why does the jam go backwards?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Lift the tape and collect the cones. Put the desks back, using the zip rule at the door."
+    ]
+   ],
+   "equipment": [
+    [
+     "Clear space",
+     "about 8 m × 8 m",
+     "Hall, yard or a classroom with the desks pushed back"
+    ],
+    [
+     "Masking tape, chalk or cones",
+     "1 roll or 12 cones",
+     "To mark the ring road and a narrow gate"
+    ],
+    [
+     "Stopwatch",
+     "1 or 2",
+     ""
+    ],
+    [
+     "Driver cards",
+     "1 set",
+     "Printed and cut"
+    ],
+    [
+     "Observer sheets",
+     "8",
+     "Printed, for the drones"
+    ],
+    [
+     "Coloured bibs or stickers",
+     "1",
+     "For the car that brakes first"
+    ]
+   ],
+   "before": [
+    "Mark a circle about 5 m across. It should fit 14 to 16 walkers with an arm's length between them.",
+    "Mark a narrow gate, 70 cm wide, with two cones or chairs.",
+    "Print the driver cards and observer sheets.",
+    "Plan to swap drivers and observers after each run, so that everyone does both."
+   ],
+   "safety": [
+    "Walking only. No running, pushing or bumping. Anyone who runs loses their licence.",
+    "Clear bags and chairs out of the space, and check that the floor is dry.",
+    "Use your own space at the gate. Nobody squeezes through.",
+    "Offer the controller, timer and drone jobs to anyone who would rather not walk. Make the ring road wide enough for wheelchair users."
+   ],
+   "explain": "Drivers cannot react instantly. When one slows down, the next notices late and brakes harder, and so on until somebody has to stop. The stopped patch moves back along the road as a wave. A bigger gap gives drivers time to slow gently, so the wave fades. Above a certain density of cars, even a tiny wobble can start a jam.",
+   "expect": "Ring road: The stop passes back around the circle against the walkers. With small gaps it can go around more than once. Green light: Usually 4 to 10 seconds until the last driver moves, so about 0.4 to 0.9 seconds each. Melt the jam: Tailgaters: many stops. Smooth drivers: few or none. Fewer drivers were used, so ask if that was fair. The zip: The zip is calmer and often faster. The times may be close with only 16 people. The two changes in “Melt the jam” (a bigger gap and fewer drivers) go together, because a circle of one size can only have bigger gaps if there are fewer cars. That is what density means.",
+   "tips": [
+    "Give out the driver cards before the second ring road run. The Daydreamer always causes chaos.",
+    "Beeping noises are allowed. They help.",
+    "Restless classes do well here, because they are moving for most of it.",
+    "The jam dies out at once: Add more drivers or make the circle smaller. A higher density makes jams stronger.",
+    "Drivers start to run: Stop the clock and give a speeding ticket: one lap as a drone.",
+    "There is no room: Do it along a corridor as a straight line, or use coins on a desk (see the at-home sheet).",
+    "The stops are hard to count: Give each drone three drivers to watch, then add the counts."
+   ],
+   "extension": "A car at 100 km/h travels about 28 metres each second. How far does it go in a 1.5 second reaction time? Why does Irish road safety advice tell drivers to keep a two second gap?",
+   "home": "Model a ghost jam with 10 coins around a circle, and mark which way the jam moves.",
+   "keywords": [
+    [
+     "Density",
+     "How many cars there are on each kilometre of road."
+    ],
+    [
+     "Reaction time",
+     "The time between seeing something and acting on it."
+    ],
+    [
+     "Wave",
+     "A disturbance that travels, while the things it passes through do not travel with it."
+    ],
+    [
+     "Flow",
+     "How many cars pass a point each minute."
+    ],
+    [
+     "Bottleneck",
+     "A narrow place that slows everything down."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "driver-cards.pdf",
+     "title": "Driver cards",
+     "note": "12 driving styles. One set for the class",
+     "teacher": false
+    },
+    {
+     "file": "observer-sheet.pdf",
+     "title": "Drone observer sheet",
+     "note": "For the students on the edge",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "folder": "L07",
+   "title": "The Perfect Penalty",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "Where should you put a penalty, and what should the keeper do?",
+   "blurb": "Test a keeper's reactions, trade speed for accuracy, dig into 286 real penalties, then settle it with a desk-top shoot-out.",
+   "learn": [
+    "Work out why a keeper has to guess.",
+    "Test whether power costs you accuracy.",
+    "Use real data to choose a strategy."
+   ],
+   "hook": [
+    "Be the keeper",
+    "A volunteer stands in front of the board as the goalkeeper. Hold a ball of paper 2 metres away.",
+    "Say: “I will roll it left or right. Do not move until it leaves my hand.” Roll it to one side quickly.",
+    "Try three keepers. Ask: “Did they react, or did they guess?”"
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: Be the keeper",
+     "A volunteer stands in front of the board as the goalkeeper. Hold a ball of paper 2 metres away. Say: “I will roll it left or right. Do not move until it leaves my hand.” Roll it to one side quickly. Try three keepers. Ask: “Did they react, or did they guess?”"
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–21",
+     "Do it: The keeper's problem",
+     "Hold a ruler so that the 0 cm mark is between the keeper's open finger and thumb. Drop it without warning. Read the distance caught. Do five tries and find the average. Turn it into a time with the table on the data sheet. A real penalty takes about 0.45 seconds. How much time is left to dive?"
+    ],
+    [
+     "21–29",
+     "Do it: Power or placement?",
+     "No keeper yet. Put the ball on the spot, 60 cm out. Aim at the TARGET box in the corner. Take 10 gentle flicks. Count the hits. Then take 10 hard flicks at the same box. Compare the two scores."
+    ],
+    [
+     "29–36",
+     "Do it: Read the data",
+     "Look at the sheet of 286 real penalties. Where did the kicks go? Where did the keepers go? Find the keeper's best choice. How often did they choose it? Decide: where will you shoot? What will your keeper do?"
+    ],
+    [
+     "36–46",
+     "Do it: The shoot-out",
+     "Two against two. Five penalties each. The keeper holds the card and picks left, centre or right. The keeper may not move until the ball is hit. The analyst records the shot, the keeper's choice and the result. Swap jobs. Highest number of goals wins the shield."
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"Why does the keeper have to guess?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Peel up the tape. Collect the balls, rulers and card keepers. Shake hands with the other team."
+    ]
+   ],
+   "equipment": [
+    [
+     "Goal sheets",
+     "6",
+     "Printed on A3. Stand each against a wall, box or pile of books"
+    ],
+    [
+     "Ping-pong balls or tight foil balls",
+     "6",
+     "1 per group"
+    ],
+    [
+     "30 cm rulers",
+     "6",
+     "1 per group"
+    ],
+    [
+     "Card strips, 8 cm × 10 cm",
+     "6",
+     "The keeper. Fold the bottom so that it stands"
+    ],
+    [
+     "Penalty data sheets",
+     "6",
+     "Printed, 1 per group"
+    ],
+    [
+     "Masking tape",
+     "1 roll",
+     "To mark the penalty spot, 60 cm from the goal"
+    ]
+   ],
+   "before": [
+    "Print the goal sheets on A3 and the data sheets on A4.",
+    "Fold and tape the card keepers.",
+    "Check that each group has a flat desk, or a piece of floor, about 1 metre long."
+   ],
+   "safety": [
+    "Flick the ball along the desk. No kicking or throwing across the room.",
+    "Pick up loose balls at once, so that nobody slips.",
+    "Work side by side, so that nobody is behind another group's goal."
+   ],
+   "explain": "The ball takes less than half a second to arrive. A keeper needs about a fifth of a second just to react, so most dives begin as a guess. Power gives the keeper less time but makes the shot less accurate. Data shows that keepers would save more by staying in the centre more often, but standing still feels wrong.",
+   "expect": "Reaction time: 15 to 25 cm, so about 0.17 to 0.23 seconds. That leaves about 0.25 seconds to move. Power or placement: Gentle flicks hit the target more often. Shoot-out: Results vary a lot. Card keepers save few shots into the corners. Where the ball went: 32%: 29%: 39%. Where the keeper went: 49%: 6%: 44%. Saves for that keeper choice: 14%: 33%: 13%. Left and right are as the keeper sees them. Only 18 keepers stayed in the centre, so treat the 33% with care. It was 6 saves.",
+   "tips": [
+    "Play a crowd noise yourself for the final penalties. The class will join in.",
+    "Let somebody commentate. It is often the student you least expect.",
+    "Ask fans to defend their favourite keeper with data.",
+    "The ball rolls everywhere: Use a tight foil ball, which rolls less. Put books at each side of the desk.",
+    "Every shot is a goal: Move the spot back to 80 cm or use a wider keeper.",
+    "Hard shots are just as accurate: It can happen with 10 tries. Add up the whole class.",
+    "Students do not like football: Call it a data puzzle, and give them the analyst's job."
+   ],
+   "extension": "A striker hits the ball at 30 metres per second. How long does it take to travel 11 metres? If the keeper reacts in 0.2 seconds, how long is left?",
+   "home": "Roll a ball of socks at a target at three speeds, and find the best balance of power and accuracy.",
+   "keywords": [
+    [
+     "Speed",
+     "How far something travels each second."
+    ],
+    [
+     "Reaction time",
+     "The time between seeing something and moving."
+    ],
+    [
+     "Accuracy",
+     "How close you get to the target."
+    ],
+    [
+     "Trade-off",
+     "Gaining one thing by giving up another."
+    ],
+    [
+     "Action bias",
+     "Preferring to do something, even when waiting is better."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "goal-sheet.pdf",
+     "title": "Goal sheet (A3)",
+     "note": "Stand it up behind each penalty area",
+     "teacher": false
+    },
+    {
+     "file": "penalty-data.pdf",
+     "title": "Penalty data sheet",
+     "note": "286 real penalties and a reaction time table",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "folder": "L08",
+   "title": "Lucky Socks",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "Why do clever people believe in lucky socks?",
+   "blurb": "Work out how to please a mysterious points box, put a lucky charm on trial, and find out how brains invent luck.",
+   "learn": [
+    "Find out how a superstition starts.",
+    "Test a lucky charm fairly.",
+    "Use a table to check if luck is real."
+   ],
+   "hook": [
+    "Is anybody brave enough?",
+    "Before class, put a “cursed” chair at the front with a sign: SIT HERE FOR SEVEN YEARS OF BAD LUCK.",
+    "Offer it to the class. Then ask: \"Who touched wood this week? Who has a lucky item for exams? Who salutes magpies?\"",
+    "Do not make fun of any answer. Do yours first."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: Is anybody brave enough?",
+     "Before class, put a “cursed” chair at the front with a sign: SIT HERE FOR SEVEN YEARS OF BAD LUCK. Offer it to the class. Then ask: \"Who touched wood this week? Who has a lucky item for exams? Who salutes magpies?\" Do not make fun of any answer. Do yours first."
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason on scrap paper. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Give each Box Keeper their secret card. Keep the worksheets back for now."
+    ],
+    [
+     "14–24",
+     "Do it: The points box",
+     "The Box Keeper reads the secret card alone. Everyone else tries actions at their desk: tap, clap, blink, whistle, fold your arms. When you hear “Point!”, tick it and note what you were doing. Try to earn as many as you can in 3 minutes. No talking to the Box Keeper. Write down your theory: what earns a point?"
+    ],
+    [
+     "24–34",
+     "Do it: The lucky charm trial",
+     "Stand 2 metres from the bin. Each player takes 5 throws WITH the charm and 5 WITHOUT it. Half the group goes WITH first. The other half goes WITHOUT first. Record the hits. Add up the group. Did the charm help?"
+    ],
+    [
+     "34–40",
+     "Do it: The lucky socks table",
+     "Aoife played 16 matches. In lucky socks she won 9 and lost 3. In ordinary socks she won 3 and lost 1. Fill in the four boxes. Work out the percentage of wins with each kind of socks. Are they lucky?"
+    ],
+    [
+     "40–46",
+     "Do it: Superstition sort",
+     "Sort the cards into three piles: SENSIBLE REASON, ONCE MADE SENSE and NO REASON. Pick one card. Explain how it could have started."
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"Why did you come up with a rule for the points box when there was none?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Collect the Box Keeper cards. Swear the class to secrecy. Recycle the paper balls. Uncurse the chair by sitting on it."
+    ]
+   ],
+   "equipment": [
+    [
+     "Box Keeper cards",
+     "6",
+     "Printed and folded. SECRET"
+    ],
+    [
+     "Clocks or stopwatches",
+     "6",
+     "Or let every Box Keeper watch the wall clock"
+    ],
+    [
+     "Scrap paper",
+     "30 sheets",
+     "5 paper balls per group"
+    ],
+    [
+     "Bins or boxes",
+     "6",
+     "Targets, 2 metres away"
+    ],
+    [
+     "Superstition cards",
+     "6 sets of 10",
+     "Printed and cut"
+    ],
+    [
+     "A lucky charm for each group",
+     "6",
+     "A coin, a pen or a sock. A clean sock is funniest"
+    ]
+   ],
+   "before": [
+    "Cut out and fold the Box Keeper cards. Do not let anybody see them.",
+    "Keep the worksheets back until after the points box, because they give the game away.",
+    "Make the sign for the cursed chair.",
+    "Set up the secret parts. The steps are in the teacher guide."
+   ],
+   "safety": [
+    "Respect beliefs. Superstitions are not the same as religious faith, so do not put anybody's faith on trial.",
+    "Some people have rituals that they cannot control and that upset them. Do not joke about this. Send anyone who is worried to the guidance counsellor.",
+    "Throw paper only, at the bin only. Actions in the points box must be safe, and done at your own desk."
+   ],
+   "explain": "Brains are built to find causes, because spotting a real one can save your life. The price is that we also find causes that are not there. If something good follows an action, we repeat the action. Then we notice when it works and forget when it does not. A fair test counts every result, with and without the charm.",
+   "expect": "Points box: Most groups form a theory, and many are sure of it. A few guess that it is on a timer. The card gives 10 points in 3 minutes. Charm trial: No real difference. A gap of up to 4 or 5 hits in 20 is common by chance. Lucky socks: 9 out of 12 = 75%. 3 out of 4 = 75%. The socks make no difference. Superstition sort: a full table is in the answer key. Accept other answers with a good reason.",
+   "tips": [
+    "Share your own silly superstition first. It makes it safe to join in.",
+    "Choose the class joker as a Box Keeper. Silence is their hardest challenge.",
+    "Save the pigeon line for the moment after the reveal.",
+    "Somebody works out that it is a timer: Give them full marks, and ask them to keep it secret until the reveal.",
+    "The charm “works”: Ask for a repeat. Then add up the whole class.",
+    "A student is really upset by the idea of a curse: Sit in the chair yourself, straight away, and move on.",
+    "A Box Keeper starts laughing: Swap them, or let them face away from the group."
+   ],
+   "extension": "Design a fair test for: “Seeing one magpie brings bad luck.” What would you count, for how long, and what would you compare it with?",
+   "home": "Test a lucky charm with paper throws into a bin, and ask an older person about a superstition.",
+   "keywords": [
+    [
+     "Superstition",
+     "A belief that an action or object brings luck, with no evidence."
+    ],
+    [
+     "Coincidence",
+     "Two things that happen together by chance."
+    ],
+    [
+     "Cause",
+     "Something that makes another thing happen."
+    ],
+    [
+     "Confirmation bias",
+     "Noticing only what fits your belief."
+    ],
+    [
+     "Control",
+     "The test without the thing you are studying, to compare."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "box-keeper-cards.pdf",
+     "title": "Box Keeper cards",
+     "note": "SECRET. One per group, folded",
+     "teacher": true
+    },
+    {
+     "file": "superstition-cards.pdf",
+     "title": "Superstition cards",
+     "note": "One set of 10 per group",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "folder": "L09",
+   "title": "Silly Science Awards",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "Can a ridiculous question lead to real science?",
+   "blurb": "Tell real research from rubbish, run a silly study of your own, then collect your prize at a very undignified awards night.",
+   "learn": [
+    "Tell real silly research from fake.",
+    "Run a fair test on a silly question.",
+    "Present a result in 60 seconds."
+   ],
+   "hook": [
+    "The world's strangest prize",
+    "Read out the real 2019 winner with great respect: “How do wombats make cube-shaped poo?”",
+    "Ask: \"Real science or a joke?\" Then say that it won a prize at a ceremony in Harvard University.",
+    "Explain that the Ig Nobel Prizes honour research that makes people laugh, and then think."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook: The world's strangest prize",
+     "Read out the real 2019 winner with great respect: “How do wombats make cube-shaped poo?” Ask: \"Real science or a joke?\" Then say that it won a prize at a ceremony in Harvard University. Explain that the Ig Nobel Prizes honour research that makes people laugh, and then think."
+    ],
+    [
+     "5–9",
+     "Predict",
+     "Show the big question slide. Students write a prediction and a reason in box 1. There are no wrong answers."
+    ],
+    [
+     "9–14",
+     "Set up",
+     "Give out roles. Go through the diagram, the kit and the safety points. Send one person per group for the kit."
+    ],
+    [
+     "14–21",
+     "Do it: Real or rubbish?",
+     "Read the 12 cards. Sort them into REAL RESEARCH and RUBBISH. Be ready to defend your choice. Check with the next slide."
+    ],
+    [
+     "21–35",
+     "Do it: Your silly study",
+     "Read your study card. Write down what you will change, what you will measure and what you will keep the same. Do a quick trial run. Then do the real test at least 10 times, or as many as the card says. Write your result in one sentence with a number in it."
+    ],
+    [
+     "35–46",
+     "Do it: Awards night",
+     "You have 3 minutes to prepare. Make up a grand name for your prize. Each group has 60 seconds: the question, the result, and why it matters. If the Bored Bell rings, stop. Collect your certificate. Everybody claps wildly."
+    ],
+    [
+     "46–55",
+     "Share and explain",
+     "Fill in the class results slide. Reporters use the pattern: \"We predicted... We found... This is because...\" Ask: \"Which silly study could be useful in real life? How?\" Explain the science, then students do sections 4 and 5."
+    ],
+    [
+     "55–60",
+     "Finish",
+     "Exit ticket. Portfolio page, or set it for homework. Bin the biscuits, spaghetti and banana skin. Dry the desks and the floor. Hang the winning certificates on the wall. Wash your hands."
+    ]
+   ],
+   "equipment": [
+    [
+     "Real or rubbish cards",
+     "6 sets of 12",
+     "Printed and cut"
+    ],
+    [
+     "Silly study cards",
+     "1 set of 6",
+     "Printed. A different one for each group"
+    ],
+    [
+     "Award certificates",
+     "6",
+     "Printed, 1 per group"
+    ],
+    [
+     "Study 1: slices of dry toast or card squares",
+     "4",
+     "Mark one side with an X"
+    ],
+    [
+     "Study 2: plain biscuits, two kinds",
+     "10 of each",
+     "Plus a cup of warm tap water and a timer"
+    ],
+    [
+     "Study 3: dry spaghetti",
+     "30 strands",
+     "Plus eye protection for 4"
+    ],
+    [
+     "Study 4: plastic cup, water, tray and measuring jug",
+     "1 of each",
+     "Plus paper towels"
+    ],
+    [
+     "Study 5: banana skin, ruler, wooden block or full matchbox, tray",
+     "1 of each",
+     "Use the tray or a big book as a ramp"
+    ],
+    [
+     "Study 6: quick quiz sheet",
+     "4 copies",
+     "It is printed on the study card"
+    ],
+    [
+     "Bell or whistle",
+     "1",
+     "For the Bored Bell"
+    ]
+   ],
+   "before": [
+    "Put the kit for each study in its own tray, with the card on top.",
+    "Check for food allergies. Biscuits and pasta contain gluten, and some biscuits contain milk or nuts.",
+    "Fill in the date on the certificates.",
+    "Set up the secret parts. The steps are in the teacher guide."
+   ],
+   "safety": [
+    "Nothing in this lesson is for eating, including the biscuits and the banana.",
+    "Wear eye protection to snap spaghetti. Small pieces fly.",
+    "Mop up water and banana at once. Never step on the banana skin.",
+    "Use warm tap water for dunking, not water from a kettle."
+   ],
+   "explain": "Science begins with curiosity, and curiosity does not care if a question sounds ridiculous. What matters is whether you can test it fairly. Change one thing, measure another, keep the rest the same and repeat it. Some playful studies turn out to be useful years later, in ways that nobody planned.",
+   "expect": "1. Toast: Nudged off a table: marked side lands down more than half of the time. In a big UK test it was nearly two thirds. Dropped on its edge: about half and half. 2. Dunking: It depends on the brand. Thin, light biscuits usually fall apart sooner, often in under 20 seconds. Warm water makes it faster. 3. Spaghetti: Most strands snap into three or more pieces, not two. 4. Coffee walk: A fuller cup spills more. Many people spill less when they walk backwards, but bump into things. 5. Banana: The block slides at a lower angle on the inside of the skin than on the bare tray. 6. Know-it-all: Many guess their score wrongly. With four people, there may be no clear pattern. Real or rubbish: 1, 2, 4, 5, 7, 8, 10 and 11 are real. 3, 6, 9 and 12 are made up.",
+   "tips": [
+    "Dress up for the ceremony. A bow tie over a hoodie is perfect.",
+    "Clap every group as if they had cured something.",
+    "Give the Bored Bell to the student who is usually told to be quiet.",
+    "The study does not “work”: A surprising result is still a result. Ask them to announce it proudly.",
+    "A group finishes early: Ask for 10 more repeats, or a change of one variable.",
+    "The speeches run over: That is what the Bored Bell is for.",
+    "No food allowed in the room: Swap studies 2 and 5 for a second toast and spaghetti group. Use card for the toast."
+   ],
+   "extension": "Invent a silly study that could be done in your school with no money. What would you change, measure and keep the same?",
+   "home": "Nudge a square of card off a table 20 times to see if “toast” lands butter side down, then compare it with a drop.",
+   "keywords": [
+    [
+     "Curiosity",
+     "Wanting to find out."
+    ],
+    [
+     "Variable",
+     "Something that can change in a test."
+    ],
+    [
+     "Fair test",
+     "A test where only one thing is changed."
+    ],
+    [
+     "Repeat",
+     "To do the same test again, to check it."
+    ],
+    [
+     "Publish",
+     "To share your results so that others can check them."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "real-or-rubbish-cards.pdf",
+     "title": "Real or rubbish cards",
+     "note": "One set of 12 per group",
+     "teacher": false
+    },
+    {
+     "file": "silly-study-cards.pdf",
+     "title": "Silly study cards",
+     "note": "Six studies. One card per group",
+     "teacher": false
+    },
+    {
+     "file": "award-certificate.pdf",
+     "title": "Award certificate",
+     "note": "One per group. Two on a page",
+     "teacher": false
+    },
+    {
+     "file": "support-sheet.pdf",
+     "title": "Support sheet",
+     "note": "Key words, steps and sentence starters",
+     "teacher": false
+    },
+    {
+     "file": "quick-quiz.pdf",
+     "title": "Quick quiz",
+     "note": "Six questions. Answers are in the answer key",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-page.pdf",
+     "title": "Portfolio page",
+     "note": "One page to keep or assess",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Group results sheet",
+     "teacher": false
+    }
+   ]
+  }
+ ]
+}

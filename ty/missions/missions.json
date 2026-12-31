@@ -1127,6 +1127,3023 @@
    "pack": "Count the marbles. They roll under radiators.",
    "extension": "Try a ping-pong ball and a steel ball. Do heavier balls go faster?",
    "home": "Roll a marble or small ball down a tilted book at two heights. Compare how far it rolls across the floor."
+  },
+  {
+   "n": 12,
+   "folder": "m12",
+   "title": "Magnet Power",
+   "icon": "🧲",
+   "strand": "Electricity",
+   "colour": "#6a3fa0",
+   "prep": 10,
+   "level": "Easy",
+   "big": "How can you make an electromagnet stronger?",
+   "blurb": "Turn an iron nail into a magnet with a coil of wire, then find out what makes it lift the most paper clips.",
+   "learn": [
+    "Build a magnet that you can switch on and off",
+    "Test how the number of turns changes its strength",
+    "Plot your results and spot the pattern"
+   ],
+   "equipment": [
+    [
+     "Iron or mild steel nails, about 10 cm",
+     "6",
+     "One per group. Not stainless steel"
+    ],
+    [
+     "Thin insulated copper wire",
+     "15 m",
+     "Cut 6 pieces of 2 m; the rest is spare"
+    ],
+    [
+     "AA batteries (1.5 V, alkaline)",
+     "12",
+     "One per group, plus spares. Not rechargeable"
+    ],
+    [
+     "AA battery holders with leads",
+     "6",
+     "Or hold the wire on with masking tape"
+    ],
+    [
+     "Steel paper clips, small",
+     "200",
+     "About 30 per group"
+    ],
+    [
+     "Stopwatches",
+     "6",
+     "For the 5-second limit"
+    ],
+    [
+     "Small tubs",
+     "6",
+     "To hold the paper clips"
+    ],
+    [
+     "Masking tape",
+     "1 roll",
+     ""
+    ],
+    [
+     "Wire strippers",
+     "1",
+     "Teacher only"
+    ]
+   ],
+   "before": [
+    "Cut six 2 m pieces of wire and strip 2 cm from each end.",
+    "Test one electromagnet with 40 turns, so you know your kit works.",
+    "Check each nail is not already magnetic. If it picks up a clip on its own, swap it.",
+    "For the hook, wind 40 turns on a spare nail and hide the battery in your hand."
+   ],
+   "hook": [
+    "The magnet with an off switch",
+    "Lower the nail into a tub of paper clips with the battery connected. Lift some out.",
+    "Hold it over the tub and disconnect the battery. Most of the clips fall.",
+    "Ask: \"What did I just switch off? And how could I make it lift more?\" Take ideas."
+   ],
+   "steps": [
+    "Leave 20 cm of wire free, then wind 10 turns around the nail. Wind them all the same way, side by side.",
+    "Leave the spare wire loose. Do not cut it, so the current stays the same in every test.",
+    "Connect the battery, dip the nail head in the clips and lift. Disconnect after 5 seconds.",
+    "Count the clips it lifted. Do 3 lifts, with a 20-second rest after each one.",
+    "Test 20, 30 and 40 turns in the same way.",
+    "Work out the average for each number of turns.",
+    "Go back and repeat 10 turns. Has your battery got weaker?"
+   ],
+   "explain": "When current flows in a wire, a magnetic field forms around it. Winding the wire into a coil adds the fields together, so more turns make a stronger magnet. The iron nail becomes a magnet too, which makes the pull much stronger. When the current stops, so does the magnetism. Scrapyard cranes and MRI scanners use electromagnets.",
+   "expect": "More turns should lift more clips, and the graph should slope upwards. The table in the answer key is a rough guide, because results depend on your nail, wire, battery and clips. The clips jump up in whole numbers, so do not expect a perfect straight line. If \"10 again\" is lower than the first test, the battery has weakened during the lesson.",
+   "tips": [
+    "Leave the spare wire on the coil, so the current stays the same in every test.",
+    "Rest the battery for 20 seconds between lifts. A tired battery spoils the pattern."
+   ],
+   "safety": [
+    "Connect the battery for 5 seconds at most, then disconnect. The wire and battery get hot.",
+    "If anything feels hot or smells, disconnect it and tell your teacher.",
+    "Use one 1.5 V AA battery only. Never use mains, a 9 V battery or a rechargeable battery.",
+    "Keep magnets away from bank cards and medical devices such as pacemakers and insulin pumps.",
+    "The nail and wire ends are sharp. Keep them pointing down."
+   ],
+   "pack": "Take the batteries out, unwind the wire and check the floor for paper clips.",
+   "extension": "Keep 40 turns but spread them out along the nail. Does it lift more or fewer?",
+   "home": "Hang a chain of paper clips from a fridge magnet. Then put paper between the magnet and the first clip. How does the chain change?"
+  },
+  {
+   "n": 13,
+   "folder": "m13",
+   "title": "Grip Test",
+   "icon": "👟",
+   "strand": "Forces",
+   "colour": "#b3541e",
+   "prep": 5,
+   "level": "Easy",
+   "big": "Which shoe has the best grip, and why?",
+   "blurb": "Drag shoes across a desk with a newton meter to find out which one grips best, then change the surface.",
+   "learn": [
+    "Measure friction with a newton meter",
+    "Compare three shoes in a fair test",
+    "Find out how the surface changes grip"
+   ],
+   "equipment": [
+    [
+     "Newton meters, 0 to 10 N or 0 to 20 N",
+     "6",
+     "One per group"
+    ],
+    [
+     "Clean shoes with different soles",
+     "18",
+     "3 per group: runner, school shoe, slipper or flat sole"
+    ],
+    [
+     "Small loads",
+     "6 sets",
+     "Masses, bags of rice or small water bottles, to go inside the shoes"
+    ],
+    [
+     "String",
+     "6 m",
+     "6 loops of about 1 m, tied through the laces"
+    ],
+    [
+     "Surfaces to test",
+     "6 sets",
+     "A towel, a sheet of sandpaper and a plastic tray"
+    ],
+    [
+     "Water in a small cup",
+     "6",
+     "For the wet tray"
+    ],
+    [
+     "Cloths",
+     "6",
+     "For drips"
+    ],
+    [
+     "Masking tape",
+     "1 roll",
+     "To fix the surfaces down"
+    ]
+   ],
+   "before": [
+    "Ask students a few days ahead to bring one clean spare shoe.",
+    "Have some spare shoes ready, so nobody has to use their own.",
+    "Set each newton meter to zero.",
+    "Wipe the desks. Dust changes the results.",
+    "For the hook, overlap the pages of two thick copybooks one by one. Allow 5 extra minutes."
+   ],
+   "hook": [
+    "The book you can't pull apart",
+    "Hold up two thick copybooks with their pages overlapped one by one. You set these up before class.",
+    "Ask two volunteers to hold one spine each and pull steadily. They cannot separate them.",
+    "Ask: \"There is no glue. So what is holding them?\" Then ask which of their shoes would grip best."
+   ],
+   "steps": [
+    "Tie string through the laces. Hang the shoe from the newton meter and add load until it reads 10 N.",
+    "Put the shoe on the desk. Pull it level and slowly. Read the force just as it starts to slip.",
+    "Do 3 pulls and find the average. Repeat for the other two shoes.",
+    "Grip number = average pull ÷ 10. A bigger number means better grip.",
+    "Take your best shoe, still loaded to 10 N.",
+    "Test it on a towel, on sandpaper, on a dry plastic tray and on the same tray when wet.",
+    "Do 3 pulls on each surface and find the average."
+   ],
+   "explain": "Friction is a force that resists sliding between two surfaces. Soft rubber presses into tiny bumps in the floor, so it grips better than a hard, worn sole. A heavier shoe is pressed down harder and has more friction, so every shoe must weigh the same for a fair test. Water gets between the surfaces and lowers friction, and tread lets the water escape.",
+   "expect": "Soft, clean rubber soles usually win, and hard, smooth or worn soles usually lose. The table in the answer key is a rough guide for a dry, smooth desk. Your numbers depend on the shoes and the surface. Sandpaper usually gives the most grip and the wet tray the least, but some soles surprise you. The force drops a little once the shoe is moving, so read it just as the shoe slips.",
+   "tips": [
+    "Load every shoe to the same total weight, then divide the pull by that weight to get the grip number.",
+    "Keep the string level with the desk. Pulling upwards lifts the shoe and lowers the reading."
+   ],
+   "safety": [
+    "Pull slowly and steadily. A jerk can send the shoe or the meter flying.",
+    "Test the wet surface inside the tray only, and wipe up drips straight away.",
+    "If you take off your own shoe, stay sitting until it is back on.",
+    "Keep feet out from under the desk edge in case a load falls.",
+    "Wash your hands at the end."
+   ],
+   "pack": "Dry the trays, return every shoe to its owner and count the newton meters.",
+   "extension": "Load your best shoe to 5 N, then 15 N. Does the friction change? Does the grip number change?",
+   "home": "Put a shoe on a tray and lift one end slowly until it slides. Measure the height. Try three shoes. Which grips best?"
+  },
+  {
+   "n": 14,
+   "folder": "m14",
+   "title": "Parachute Drop",
+   "icon": "🪂",
+   "strand": "Forces",
+   "colour": "#b3541e",
+   "prep": 10,
+   "level": "Easy",
+   "big": "What makes a parachute fall slowly?",
+   "blurb": "Test three canopy sizes from 2 m, then design the slowest parachute in the class.",
+   "learn": [
+    "Test how canopy size changes the fall time",
+    "Name the two forces on a parachute",
+    "Improve a design by changing one thing"
+   ],
+   "equipment": [
+    [
+     "Thin plastic bags or bin liners",
+     "12",
+     "2 per group"
+    ],
+    [
+     "Thread or thin string",
+     "60 m",
+     "Each parachute needs 4 pieces of 40 cm"
+    ],
+    [
+     "Steel washers or Blu-Tack",
+     "24 washers",
+     "Make a 10 g load for each parachute"
+    ],
+    [
+     "Sticky tape",
+     "6 rolls",
+     ""
+    ],
+    [
+     "Scissors",
+     "6",
+     ""
+    ],
+    [
+     "30 cm rulers",
+     "6",
+     ""
+    ],
+    [
+     "Metre sticks",
+     "2",
+     "To mark 2 m on the walls"
+    ],
+    [
+     "Stopwatches",
+     "6",
+     "One per group"
+    ],
+    [
+     "Kitchen scales",
+     "1",
+     "To check the 10 g loads"
+    ]
+   ],
+   "before": [
+    "Mark a height of 2 m on the wall at each drop spot.",
+    "Weigh out 10 g loads. Two medium washers are often about right.",
+    "Close the windows. A draught spoils the results."
+   ],
+   "hook": [
+    "Same paper, different fall",
+    "Hold up two sheets of A4. Crumple one into a ball.",
+    "Ask which will land first, then drop both together from the same height.",
+    "Ask: \"They weigh the same. So what slowed the flat one down?\""
+   ],
+   "steps": [
+    "Cut three squares of plastic: 20 cm, 30 cm and 40 cm wide.",
+    "Tape a 40 cm thread to each corner. Tie the four ends together and fix on a 10 g load.",
+    "Drop each one 3 times from 2 m. Time it from letting go to landing.",
+    "Work out the average time for each size.",
+    "Take your slowest parachute and change ONE thing: shape, string length or a small hole in the middle. Keep the 10 g load.",
+    "Drop it 3 times and find the average.",
+    "Enter your best parachute in the class drop-off."
+   ],
+   "explain": "Weight pulls a parachute down and air resistance pushes up. As the parachute speeds up, air resistance grows until it balances the weight, and then the parachute falls at a steady speed. A bigger canopy has to push more air out of the way, so the forces balance at a lower speed and it falls more slowly.",
+   "expect": "Bigger canopies fall more slowly. The times in the answer key are worked out for a 10 g load falling 2 m, so real results should be fairly close. The differences are small and reaction time adds about 0.2 s of error, so the averages matter. A lighter load falls more slowly, so keep it at 10 g. A small hole in the middle often stops the wobble but lets a little air through.",
+   "tips": [
+    "Hold the canopy by the middle of the top, so it is already open when you let go.",
+    "Finish with a drop-off: each group's best design, two at a time, last to land wins."
+   ],
+   "safety": [
+    "Drop from the floor with your arm raised. Nobody stands on a desk or chair.",
+    "Keep plastic away from faces.",
+    "Look out for others before you drop. Pick up loose string and plastic so nobody slips.",
+    "Walk with scissors closed and pointing down."
+   ],
+   "pack": "Bin the scraps of plastic and thread, and collect the washers.",
+   "extension": "Double the load to 20 g. What happens to the fall time? Can you make a canopy that brings it back to the same time?",
+   "home": "Cut a small and a big square from a plastic bag and make two parachutes with the same weight. Drop them together. Which lands last?"
+  },
+  {
+   "n": 15,
+   "folder": "m15",
+   "title": "Bounce Lab",
+   "icon": "🎾",
+   "strand": "Energy",
+   "colour": "#2e7d32",
+   "prep": 5,
+   "level": "Very easy",
+   "big": "Where does a ball's energy go when it bounces?",
+   "blurb": "Drop different balls from 1 m, measure the bounce and work out how much energy each one keeps.",
+   "learn": [
+    "Measure how high different balls bounce",
+    "Work out the percentage of energy each ball keeps",
+    "Explain where the missing energy goes"
+   ],
+   "equipment": [
+    [
+     "Tennis balls",
+     "6",
+     "One per group"
+    ],
+    [
+     "Table tennis balls",
+     "6",
+     "One per group"
+    ],
+    [
+     "Bouncy rubber balls",
+     "6",
+     "One per group"
+    ],
+    [
+     "Metre sticks",
+     "6",
+     "One per group"
+    ],
+    [
+     "Masking tape",
+     "1 roll",
+     "To fix the metre stick to a wall or desk leg"
+    ],
+    [
+     "Folded towels or gym mats",
+     "6",
+     "Soft surface"
+    ],
+    [
+     "Pieces of cardboard",
+     "6",
+     "Medium surface"
+    ],
+    [
+     "Calculators",
+     "6",
+     ""
+    ],
+    [
+     "Basketball or football",
+     "1",
+     "For the hook"
+    ]
+   ],
+   "before": [
+    "Find a hard, flat floor. Carpet spoils Test A.",
+    "Tape six metre sticks upright, with 0 at the floor.",
+    "Practise the hook somewhere with a high ceiling."
+   ],
+   "hook": [
+    "The super bounce",
+    "Drop a tennis ball from waist height. Note the bounce. Do the same with a basketball.",
+    "Now hold the tennis ball on top of the basketball and drop them together. The tennis ball shoots up high above where it started.",
+    "Ask: \"Where did it get the extra energy?\" It came from the basketball, which hardly bounces at all."
+   ],
+   "steps": [
+    "Hold the tennis ball with its bottom at 100 cm. Do one practice drop to see roughly where it reaches.",
+    "Drop it 3 times. Each time, read the height of the bottom of the ball at the top of the bounce.",
+    "Work out the average. You dropped it from 100 cm, so the average in cm is also the percentage of energy kept.",
+    "Repeat with the table tennis ball and the rubber ball.",
+    "Choose one ball. Drop it from 100 cm onto cardboard, then onto a folded towel.",
+    "Do 3 drops on each and find the average.",
+    "Compare with the hard floor. How much energy was lost each time?"
+   ],
+   "explain": "A raised ball has stored (potential) energy. As it falls, that changes to movement (kinetic) energy. When it lands it squashes and springs back, and some of the energy changes to heat and sound. That is why no ball gets back to its starting height. Energy is never destroyed. It only changes form.",
+   "expect": "No ball gets back to 100 cm. Bouncy rubber balls usually do best and tennis balls worst. The table in the answer key is a rough guide for a hard floor. Old, soft tennis balls bounce lower. The towel cuts every bounce sharply, because it squashes and does not spring back.",
+   "tips": [
+    "Do one practice drop first, so the Measurer knows where on the stick to look.",
+    "Because the drop is 100 cm, the bounce in cm is also the percentage of energy kept."
+   ],
+   "safety": [
+    "Pick up loose balls at once, as they are a slip hazard.",
+    "Drop the balls. Never throw them.",
+    "In the hook, the small ball can shoot up fast. The class stands well back, and only the teacher does it.",
+    "Tape the metre sticks firmly so they cannot fall."
+   ],
+   "pack": "Count the balls back in. They roll under radiators. Peel the tape off the walls and desks.",
+   "extension": "Let the ball keep bouncing. Predict the height of the second bounce from your percentage, then test it.",
+   "home": "Drop a ball from 100 cm onto a hard floor and then onto a rug. Measure each bounce three times. What percentage of its energy did it keep?"
+  },
+  {
+   "n": 16,
+   "folder": "m16",
+   "title": "Domino Dash",
+   "icon": "🎲",
+   "strand": "Measuring",
+   "colour": "#1d5f8a",
+   "prep": 5,
+   "level": "Easy",
+   "big": "How fast does a line of dominoes fall, and does the gap change the speed?",
+   "blurb": "Time falling dominoes, work out their speed, then use it to predict a giant class run.",
+   "learn": [
+    "Work out speed from distance and time",
+    "Test whether the gap changes the speed",
+    "Use your results to predict a bigger run"
+   ],
+   "equipment": [
+    [
+     "Dominoes, all the same size",
+     "240",
+     "40 per group. Wooden blocks such as Jenga also work"
+    ],
+    [
+     "Metre sticks",
+     "6",
+     "One per group"
+    ],
+    [
+     "Stopwatches",
+     "12",
+     "Two per group, if you can"
+    ],
+    [
+     "Calculators",
+     "6",
+     ""
+    ],
+    [
+     "Masking tape",
+     "1 roll",
+     "To mark start lines"
+    ],
+    [
+     "Books",
+     "6",
+     "To stand in a line as a stopper"
+    ]
+   ],
+   "before": [
+    "Count the dominoes into six sets of 40.",
+    "Choose steady tables or a hard floor. Wobbly desks ruin runs.",
+    "Clear a strip of floor about 8 m long for the class run. It can bend.",
+    "For the hook, stand up a row of about 15 dominoes with a book at the far end."
+   ],
+   "hook": [
+    "One little push",
+    "Show the row of 15 dominoes you set up before class.",
+    "Ask how long it will take to fall. Take guesses, then tap the first one.",
+    "Ask: \"I only pushed one. Where did the energy for all the others come from?\""
+   ],
+   "steps": [
+    "Stand 40 dominoes in a line, with 2 cm from front to front. Leave out every tenth one until the end.",
+    "Measure the length from the first domino to the last.",
+    "Tap the first domino. Time from the tap until the last one falls. Do it twice.",
+    "Do the same with gaps of 3 cm and 4 cm.",
+    "Speed = length ÷ average time.",
+    "Join all the groups' dominoes in one long run with a 3 cm gap. Leave safety gaps until the end.",
+    "Measure the length. Predict the time: length ÷ your speed for 3 cm.",
+    "Fill the safety gaps, tap the first one and time it. Whose prediction was closest?"
+   ],
+   "explain": "Speed is distance divided by time. A standing domino has stored energy because it is balanced on its edge. When it falls it hits the next one, which falls too, so the wave keeps going without any extra push. After the first few dominoes the wave moves at a steady speed. Long runs give better results, because a small timing error matters less.",
+   "expect": "Speeds should be around 0.7 to 1.1 m/s. The gap makes less difference than most people expect, and timing errors may hide it. This is for dominoes about 4.8 cm tall. Smaller ones are a little slower. A stopwatch can be out by 0.2 s, which is a big part of a 1-second run, so \"we can't be sure\" is a good answer. A class run of 240 dominoes at 3 cm is about 7 m long and takes about 7 to 10 s.",
+   "tips": [
+    "Leave out every tenth domino until the end, so one slip does not ruin the whole run.",
+    "Have two people time each run and use the average."
+   ],
+   "safety": [
+    "Pick up dropped dominoes at once, as they are a slip hazard.",
+    "Keep bags and feet away from the runs.",
+    "Kneel on a jumper or mat if you work on the floor.",
+    "Walk around the class run, never over it."
+   ],
+   "pack": "Count the dominoes back into sets of 40 and check under the desks.",
+   "extension": "Can your run climb a step, turn a corner or split in two? Which change slows it most?",
+   "home": "Line up 20 dominoes, small books or boxes. Measure the line, time it falling and work out the speed."
+  },
+  {
+   "n": 17,
+   "folder": "m17",
+   "title": "Elastic Racers",
+   "icon": "🏎️",
+   "strand": "Energy",
+   "colour": "#2e7d32",
+   "prep": 10,
+   "level": "Easy",
+   "big": "How does winding a rubber band change how far a racer goes?",
+   "blurb": "Build a racer from a cotton reel and a rubber band, find its best number of turns, then race it.",
+   "learn": [
+    "Build a racer powered by a rubber band",
+    "Test how the number of turns changes the distance",
+    "Describe the energy changes"
+   ],
+   "equipment": [
+    [
+     "Cotton reels",
+     "12",
+     "2 per group. Empty tape rolls with card ends also work"
+    ],
+    [
+     "Rubber bands",
+     "40",
+     "A bit longer than the reel, plus spares"
+    ],
+    [
+     "Pencils, unsharpened",
+     "12",
+     "One per racer"
+    ],
+    [
+     "Metal washers",
+     "12",
+     "Must fit over the band. A bead or a slice of candle also works"
+    ],
+    [
+     "Short sticks",
+     "24",
+     "Half a lollipop stick or a matchstick with the head cut off"
+    ],
+    [
+     "Sticky tape",
+     "6 rolls",
+     ""
+    ],
+    [
+     "Metre sticks",
+     "6",
+     ""
+    ],
+    [
+     "Safety glasses",
+     "24",
+     "Rubber bands can snap"
+    ],
+    [
+     "Tin with a lid, heavy nut, rubber band",
+     "1",
+     "For the hook"
+    ]
+   ],
+   "before": [
+    "Build one racer, so you know your bands and reels fit.",
+    "Make the comeback can. Put holes in the centre of the lid and base of a tin. Thread a band through, hang a heavy nut from its middle, and pin the ends outside with matchsticks.",
+    "Check for latex allergies. Use latex-free bands if you need to.",
+    "Clear a flat track about 3 m long for each group."
+   ],
+   "hook": [
+    "The comeback can",
+    "Roll the can gently away from you across the floor. It slows, stops and rolls back.",
+    "Do it again. Let the class guess what is inside.",
+    "Ask: \"Nobody touched it. Where did the energy to come back come from?\" Then open the lid."
+   ],
+   "steps": [
+    "Push the rubber band through the reel. Put the short stick through the loop at one end and tape it down so it cannot turn.",
+    "At the other end, thread the band through the washer. Put the pencil through the loop.",
+    "Slide the pencil so that one end sticks out and touches the ground.",
+    "Give it 10 turns and test it. Fix anything that slips.",
+    "Wind 10 turns. Set it down, let go and measure how far it travels. Do 3 runs.",
+    "Do the same with 20 and 30 turns.",
+    "Change ONE thing to make it grip better, such as tape or a rubber band around each rim. Test it at 20 turns.",
+    "Race: your best racer over 1 metre."
+   ],
+   "explain": "Winding the rubber band stores elastic potential energy. As it unwinds it turns the pencil, which presses on the ground, so the reel rolls and the stored energy changes to kinetic energy. More turns store more energy. Friction changes the energy to heat and sound, and the racer stops. If the rims have too little grip, the reel spins on the spot.",
+   "expect": "More turns send the racer further, until the reel slips or the band tangles. Every racer is different, so the table in the answer key is only a rough guide. Look for the pattern and not the exact numbers. Some racers go slower but further. If a racer spins on the spot, it has plenty of energy but not enough grip.",
+   "tips": [
+    "Most problems come from the short stick turning. Tape it down firmly.",
+    "A band around each rim gives much better grip."
+   ],
+   "safety": [
+    "Wear safety glasses when you wind. Rubber bands can snap.",
+    "Never wind past 40 turns, and never point a stretched band at anyone.",
+    "Latex allergy: use latex-free bands, or take the Measurer or Recorder role without touching them.",
+    "Keep racers on the floor or in the middle of the table. Pick up reels so nobody slips."
+   ],
+   "pack": "Unwind every band, count the reels and washers, and put the safety glasses back.",
+   "extension": "Can your racer climb a ramp? How steep can you go?",
+   "home": "Use a rubber band on a ruler to flick a paper ball along an empty floor. Compare a 3 cm pull with a 6 cm pull. Which goes further, and why?"
+  },
+  {
+   "n": 18,
+   "folder": "m18",
+   "title": "Pulley Power",
+   "icon": "🏗️",
+   "strand": "Forces",
+   "colour": "#b3541e",
+   "prep": 15,
+   "level": "Needs kits",
+   "big": "How can a rope help you beat someone stronger than you?",
+   "blurb": "Test pulleys with a newton meter, then use a rope and two broom handles to beat the strongest people in the class.",
+   "learn": [
+    "Measure how a pulley changes the force you need",
+    "Find out what you give up when the lift gets easier",
+    "Use loops of rope to beat a stronger team"
+   ],
+   "equipment": [
+    [
+     "Pulleys",
+     "6",
+     "One per group"
+    ],
+    [
+     "Clamp stands with clamps",
+     "6",
+     "Tall ones if you can"
+    ],
+    [
+     "500 g masses with hooks",
+     "6",
+     "Or a small bag holding 500 g"
+    ],
+    [
+     "Newton meters, 0 to 10 N",
+     "6",
+     "One per group"
+    ],
+    [
+     "Strong thin cord",
+     "12 m",
+     "6 pieces of 1.5 m; the rest is spare"
+    ],
+    [
+     "Metre sticks",
+     "6",
+     ""
+    ],
+    [
+     "Smooth broom handles",
+     "6",
+     "2 for each of 3 stations"
+    ],
+    [
+     "Smooth rope, about 8 mm thick",
+     "24 m",
+     "3 pieces of 8 m"
+    ],
+    [
+     "Heavy books or G-clamps",
+     "6",
+     "To stop the stands tipping"
+    ]
+   ],
+   "before": [
+    "Set up one clamp stand with a pulley, so you can check the heights.",
+    "Weigh down the base of every stand.",
+    "Tie one end of each 8 m rope to a broom handle.",
+    "Clear three open spaces for the tug test, with nothing behind the pullers.",
+    "Try the tug test with another adult."
+   ],
+   "hook": [
+    "Two against one",
+    "Ask two strong students to hold a broom handle each, about half a metre apart, and pull against each other.",
+    "Loop the rope back and forth between the handles 4 times. Give the loose end to one student, or take it yourself.",
+    "Ask everyone to vote. Then pull slowly. The handles come together, however hard the two students pull."
+   ],
+   "steps": [
+    "Lift A: hang the 500 g mass from the newton meter. Lift it 20 cm, slowly. Read the force.",
+    "Lift B, fixed pulley: hang the pulley from the stand and run the cord over it. Pull down to lift the mass 20 cm.",
+    "Lift C, moving pulley: tie one end of the cord to the stand. Run it under the pulley, hang the mass from the pulley and pull up.",
+    "For each lift, write down the force and how much cord you pulled.",
+    "Join with another group. Two people hold the handles, about 50 cm apart. One person pulls the rope.",
+    "Try it with 1 loop, then 2, then 4. Pull slowly.",
+    "For each one, record who won and how it felt. Swap places."
+   ],
+   "explain": "A fixed pulley only changes the direction of your pull. With a moving pulley, two strands of rope share the load, so each one needs about half the force. The price is distance: you have to pull twice as much rope, so the energy you put in is about the same. More strands make the force smaller still, which is how cranes lift heavy loads.",
+   "expect": "The moving pulley should need a bit more than half the force of a straight lift, but twice as much cord. Friction and the weight of the moving pulley explain why real readings are higher. In the tug test, most people win with 4 loops. Friction between rope and wood means that extra loops help less and less.",
+   "tips": [
+    "Set the newton meter to zero in the position you will use it, especially upside down.",
+    "In the tug test, lay the loops side by side. Crossed ropes jam."
+   ],
+   "safety": [
+    "Keep feet and faces out from under the loads, and weigh down the stands.",
+    "Tug test: pull slowly and steadily. No jerking and no leaning back.",
+    "Keep fingers on the ends of the handles, away from the rope. Never wrap the rope around your hand.",
+    "Stop at once when the teacher says stop, or if the handles get within 20 cm of each other.",
+    "Check the rope and handles for damage. Leave clear space behind everyone.",
+    "Students with a sore back, shoulder or wrist can be judges."
+   ],
+   "pack": "Take down the loads first, then the stands. Coil the ropes and check them for damage.",
+   "extension": "Work out force × distance for each lift, using metres. What do you notice?",
+   "home": "Loop string around two wooden spoons while a helper holds them apart. Pull the string. How many loops do you need to win?"
+  },
+  {
+   "n": 19,
+   "folder": "m19",
+   "title": "Syringe Lift",
+   "icon": "🚜",
+   "strand": "Forces",
+   "colour": "#b3541e",
+   "prep": 15,
+   "level": "Needs kits",
+   "big": "How can water help you lift a heavy load?",
+   "blurb": "Join two syringes with a tube of water and find out how a small push can make a big lift.",
+   "learn": [
+    "Build a lift that works by water pressure",
+    "Compare what happens with different syringe sizes",
+    "Explain how diggers and brakes multiply a force"
+   ],
+   "equipment": [
+    [
+     "10 ml plastic syringes, no needles",
+     "12",
+     "2 per group. All the same type of tip"
+    ],
+    [
+     "20 ml plastic syringes, no needles",
+     "6",
+     "One per group, with the same type of tip"
+    ],
+    [
+     "Clear plastic tubing that fits the tips",
+     "3 m",
+     "6 pieces of 50 cm. Aquarium tubing often fits"
+    ],
+    [
+     "500 g masses or bags of rice",
+     "6",
+     "The load"
+    ],
+    [
+     "Stiff card, 10 cm square",
+     "6",
+     "Platform to rest the load on"
+    ],
+    [
+     "Clamp stands",
+     "6",
+     "To hold the output syringe upright"
+    ],
+    [
+     "Trays",
+     "6",
+     "To work over"
+    ],
+    [
+     "Water, with a little food colouring",
+     "1 jug",
+     "The colour shows up air bubbles"
+    ],
+    [
+     "Rulers",
+     "6",
+     ""
+    ],
+    [
+     "Cloths",
+     "6",
+     ""
+    ]
+   ],
+   "before": [
+    "Buy new syringes. Never use ones that have been used for medicine.",
+    "Check the tubing fits tightly on both sizes of syringe.",
+    "Build one set and practise getting the air out.",
+    "Put each group's kit on a tray."
+   ],
+   "hook": [
+    "The invisible push",
+    "Join two 10 ml syringes with a tube of coloured water. Hold one in each hand, far apart.",
+    "Push one in. The other one moves out by the same amount.",
+    "Now swap one for a 20 ml syringe. Ask: \"If I push this small one, will the big one move further or less far? And which is stronger?\""
+   ],
+   "steps": [
+    "Fill a tray with water. Dip the tube in and suck water through it with a syringe until there are no bubbles.",
+    "Fill the second syringe halfway and join it to the other end of the tube underwater.",
+    "Clamp the output syringe upright. Tape the card on top of its plunger as a platform.",
+    "Put 500 g on the platform. Push the other syringe until the load rises 2 cm.",
+    "Measure how far you had to push. Score the push: 1 is easy, 5 is very hard.",
+    "Test 10 ml to 10 ml, then 10 ml to 20 ml, then 20 ml to 10 ml.",
+    "Empty the water out and try 10 ml to 20 ml with air. What is different?"
+   ],
+   "explain": "When you push the small plunger, you put pressure on the water. Water can't be squashed much, so the pressure passes all the way through it. The big plunger has a bigger area, so the same pressure gives a bigger force. The price is distance: the small plunger has to move further. Diggers, car brakes and tractor loaders all work this way.",
+   "expect": "Pushing the small syringe to lift with the big one needs the smallest push, but the longest one. A 20 ml plunger has about 1.7 times the area of a 10 ml one, so it gives about 1.7 times the force. The exact number depends on the brand. Rubber plungers also stick a little, which adds to every push.",
+   "tips": [
+    "Colour the water. It makes air bubbles easy to see.",
+    "Join the last connection underwater to keep the air out."
+   ],
+   "safety": [
+    "Syringes have no needles. Never put one in your mouth or squirt anyone.",
+    "Push slowly. If the tube pops off, water sprays out. Wear safety glasses if your school has them.",
+    "Load 500 g at most, and keep one hand near the load.",
+    "Work over the tray and wipe up spills so nobody slips."
+   ],
+   "pack": "Empty the water, take the sets apart so they dry, count the syringes and wipe the desks.",
+   "extension": "Use card, tape and your syringes to build a jaw that grips a pencil, or a lid that opens by itself.",
+   "home": "Tape a straw into the mouth of a strong plastic bag. Put a book on the bag and blow slowly. How many books can your breath lift?"
+  },
+  {
+   "n": 20,
+   "folder": "m20",
+   "title": "Water Jets",
+   "icon": "💧",
+   "strand": "Forces",
+   "colour": "#b3541e",
+   "prep": 15,
+   "level": "Easy, but wet",
+   "big": "How does the depth of water change its pressure?",
+   "blurb": "Make a hole near the bottom of a bottle and watch the jet change as the water gets shallower.",
+   "learn": [
+    "Measure how far a water jet travels at different depths",
+    "Plot a graph and describe its shape",
+    "Explain why pressure increases with depth"
+   ],
+   "equipment": [
+    [
+     "2 litre plastic bottles with straight sides",
+     "12",
+     "2 per group: one with 1 hole, one with 3 holes"
+    ],
+    [
+     "Large trays or basins",
+     "6",
+     "At least 40 cm long"
+    ],
+    [
+     "Boxes or blocks, about 10 cm high",
+     "6",
+     "To raise the bottle"
+    ],
+    [
+     "30 cm rulers",
+     "6",
+     ""
+    ],
+    [
+     "Jugs of water",
+     "6",
+     ""
+    ],
+    [
+     "Waterproof markers",
+     "6",
+     ""
+    ],
+    [
+     "Strong waterproof tape",
+     "1 roll",
+     "To cover the holes"
+    ],
+    [
+     "Cloths or paper towels",
+     "1 pack",
+     "For spills"
+    ],
+    [
+     "Nail, about 3 mm thick",
+     "1",
+     "Teacher only, to make the holes"
+    ]
+   ],
+   "before": [
+    "Bottle 1: make one clean 3 mm hole, 3 cm from the bottom. Mark lines 4, 8, 12 and 16 cm ABOVE the hole.",
+    "Bottle 2: make three 3 mm holes, 5, 10 and 15 cm from the bottom. Space them slightly to the side of each other.",
+    "Cover every hole with tape.",
+    "Plan where the water goes: near sinks, or outside on a dry day."
+   ],
+   "hook": [
+    "The bottle that won't leak",
+    "Fill a bottle that has one hole near the bottom, with the tape on. Screw the cap on tightly.",
+    "Hold it over a basin and take off the tape. Almost nothing comes out.",
+    "Loosen the cap and the jet starts. Tighten it and the jet stops. Ask: \"What is pushing the water out? What was stopping it?\""
+   ],
+   "steps": [
+    "Stand bottle 1 on the box beside the tray, with the hole facing the tray. Lay the ruler along the tray with 0 below the hole.",
+    "Fill it to above the 16 cm mark. Leave the cap off and pull off the tape.",
+    "As the water passes 16, 12, 8 and 4 cm, read where the jet lands.",
+    "Tape the hole, refill it and do it all again. Then find the averages.",
+    "Fill bottle 2 to 20 cm, with all three holes taped. Stand it on the box.",
+    "Predict: which jet will travel furthest?",
+    "Pull off all the tape together. Sketch the three jets."
+   ],
+   "explain": "Water has weight, so the water at the top presses down on the water below. The deeper you go, the greater the pressure. That pressure pushes water out of a hole, so a deeper hole gives a faster jet. As the bottle empties, the depth and the pressure drop and the jet gets shorter. Dams are thickest at the bottom for the same reason.",
+   "expect": "The deeper the water, the further the jet travels. The graph is a curve. The distances in the answer key are worked out for a hole 13 cm above the tray. Half the depth does not mean half the distance. Real jets fall short because of friction at the hole. With three holes on a 10 cm box, the lowest jet lands furthest, with the middle one close behind and the top one shortest.",
+   "tips": [
+    "Mark the depths above the hole, not from the bottom of the bottle.",
+    "Tighten the cap to pause the jet while students write down a reading."
+   ],
+   "safety": [
+    "Wipe up spills straight away so nobody slips.",
+    "Keep the trays away from sockets, plugs and laptops.",
+    "Only the teacher makes the holes. The edges can be sharp.",
+    "Lift full trays with two people, or empty them with a jug.",
+    "Do not drink the water."
+   ],
+   "pack": "Empty the trays carefully, dry the floor and desks, and keep the bottles for next time.",
+   "extension": "Take the three-hole bottle off the box and stand it level with the tray. Which jet lands furthest now?",
+   "home": "With an adult, make a small hole near the bottom of a plastic bottle. Fill it over a sink and watch the jet. What changes as it empties?"
+  },
+  {
+   "n": 21,
+   "folder": "m21",
+   "title": "Human Graphs",
+   "icon": "📈",
+   "strand": "Measuring",
+   "colour": "#1d5f8a",
+   "prep": 10,
+   "level": "Very easy",
+   "big": "Can you walk the shape of a graph?",
+   "blurb": "Turn your classroom into a graph. Walk it, plot it, then challenge another group to walk your mystery graph.",
+   "learn": [
+    "Walk a journey and plot it as a distance-time graph",
+    "Read speed from the slope of a line",
+    "Turn a mystery graph into a real walk"
+   ],
+   "equipment": [
+    [
+     "Masking tape",
+     "2 rolls",
+     "For six floor tracks"
+    ],
+    [
+     "Measuring tapes or metre sticks",
+     "6",
+     ""
+    ],
+    [
+     "Stopwatches",
+     "6",
+     "One per group"
+    ],
+    [
+     "Marker pens",
+     "6",
+     "To number the metre marks"
+    ],
+    [
+     "Squared paper or mini whiteboards",
+     "12",
+     "For the mystery graphs"
+    ],
+    [
+     "Rulers",
+     "6",
+     ""
+    ]
+   ],
+   "before": [
+    "Clear a hall, corridor or yard with room for six 6 m tracks.",
+    "Lay one track yourself, with a mark at every metre from 0 to 6.",
+    "Draw the \"impossible graph\" for the hook on the board: a line that goes straight up."
+   ],
+   "hook": [
+    "The impossible graph",
+    "Walk slowly away from the board, stop, then walk back. Ask the class to draw the shape in the air as you move.",
+    "Point to the graph with a line going straight up. Ask for a volunteer to walk it.",
+    "Nobody can. Ask: \"What would you have to do?\" You would have to be in many places at the same moment."
+   ],
+   "steps": [
+    "Lay a 6 m track with a mark at every metre. Start each walk at 0.",
+    "Look at graphs A to D. Choose three and practise each one.",
+    "Walk it. The Timer calls \"Now!\" every 2 seconds. Record the position each time, to the nearest half metre.",
+    "Plot your three walks on one graph, in different colours or styles of line.",
+    "Draw a secret 10-second graph with three parts. It must be possible to walk it.",
+    "Swap with another group. Walk their graph while they watch.",
+    "Give them a score out of 5 and explain it. Then swap back."
+   ],
+   "explain": "A distance-time graph shows how far you are from the start at each moment. The slope of the line shows your speed: a steep line is fast and a gentle line is slow. A flat line means you have stopped, and a line that falls means you are coming back. A line that goes straight up is impossible, because you would have to be in many places at once.",
+   "expect": "The answer key lists the positions of a perfect walker, in metres. Being half a metre out is a very good result. Speeds: A is 0.5 m/s. B is 1 m/s, then 0. C is 0.75 m/s, then 0, then 0.75 m/s. D is 1 m/s, then 0, then 1 m/s back. Real graphs have rounded corners, because nobody can start or stop in an instant.",
+   "tips": [
+    "Have the Reporter call out the position, so the Recorder only has to write.",
+    "Leave the four graphs on the board while groups practise."
+   ],
+   "safety": [
+    "Walk. Do not run.",
+    "Keep the tracks at least 1 m apart, and clear of bags, desks and doors.",
+    "Press the tape down flat so nobody trips.",
+    "Look where you are going when you walk backwards or turn round."
+   ],
+   "pack": "Peel up all the tape and collect the stopwatches.",
+   "extension": "Sketch a speed-time graph for walk D. How is it different from the distance-time graph?",
+   "home": "Mark six steps in a hallway. Walk out slowly, stop, then walk back fast. Note your position every 2 seconds and sketch the graph."
+  },
+  {
+   "n": 22,
+   "folder": "m22",
+   "title": "Colour Mixer",
+   "icon": "🎨",
+   "strand": "Light",
+   "colour": "#856000",
+   "prep": 10,
+   "level": "Easy",
+   "big": "Can you make white by spinning colours?",
+   "blurb": "Colour a card disc, spin it on a loop of string and watch the colours blend into something new.",
+   "learn": [
+    "Make a spinner that blends colours",
+    "Compare what different colour discs turn into",
+    "Explain why white light is a mixture of colours"
+   ],
+   "equipment": [
+    [
+     "Stiff white card, A4",
+     "12 sheets",
+     "Cereal boxes work, with the templates glued on"
+    ],
+    [
+     "Disc templates",
+     "24",
+     "Page 3 of the worksheet"
+    ],
+    [
+     "Colouring pencils or markers",
+     "6 sets",
+     "Bright ones, with all seven colours"
+    ],
+    [
+     "Thin strong string",
+     "30 m",
+     "24 pieces of about 1.1 m"
+    ],
+    [
+     "Scissors",
+     "6",
+     ""
+    ],
+    [
+     "Glue sticks",
+     "6",
+     ""
+    ],
+    [
+     "Pencils and Blu-Tack",
+     "6 of each",
+     "To make the small holes safely"
+    ],
+    [
+     "Torch",
+     "1",
+     "For the hook"
+    ],
+    [
+     "Clear glass of water or a prism",
+     "1",
+     "For the hook"
+    ]
+   ],
+   "before": [
+    "Ask privately if anyone has photosensitive epilepsy or is affected by flicker. If so, use the no-spinning version in the support section.",
+    "Make one seven-colour spinner and practise it.",
+    "Dim the room for the hook and check you can make a small rainbow on white paper."
+   ],
+   "hook": [
+    "Hidden colours",
+    "Dim the lights. Shine the torch through the prism, or through the edge of the glass of water, onto white paper until you see a small rainbow.",
+    "Ask: \"The light from the torch was white. Where did these colours come from?\"",
+    "Show your spinner, already spinning. Ask what colours are on it. Then stop it and show them."
+   ],
+   "steps": [
+    "Take one disc each, so your group has all four. Colour it brightly and evenly.",
+    "Glue it onto stiff card and cut it out neatly.",
+    "Push a pencil point through the two small circles into Blu-Tack.",
+    "Thread the string through both holes and tie the ends to make a loop.",
+    "Put a finger in each end of the loop, with the disc in the middle. Flick it round about 20 times to wind up the string.",
+    "Pull your hands apart gently, then relax. Keep going, and it will spin fast both ways.",
+    "Look at all four discs. Write down the colour you see when each one spins."
+   ],
+   "explain": "White light is a mixture of all the colours of the rainbow. When the disc spins fast, your eyes hold on to each colour for a split second, so the colours blend. The result is pale grey and not bright white, because pens and pencils soak up some of the light. Screens make white in a similar way, by mixing red, green and blue light.",
+   "expect": "The seven-colour disc turns pale grey or cream, and not bright white. The exact shade depends on the pens and on how fast it spins. If one colour is much stronger than the others, the disc takes on that tint. Try colouring that part more lightly. Green ink looks darker than yellow, so most class sets come out a little warm or a little cool.",
+   "tips": [
+    "Two layers of card spin much better than one.",
+    "Blue and yellow surprise everyone. They blend to grey, because this is light mixing and not paint."
+   ],
+   "safety": [
+    "Photosensitive epilepsy: spinning patterns can flicker. If you feel unwell, cover one eye, look away and tell your teacher.",
+    "Keep spinners away from hair, faces and other people.",
+    "Push the pencil through the card into Blu-Tack, never into your hand.",
+    "Keep the glass of water away from sockets and from the edge of the desk."
+   ],
+   "pack": "Snip the string off any broken discs, recycle the card scraps and count the scissors.",
+   "extension": "Design a two-colour disc that turns orange when it spins. Which colours will you use? How big should each part be?",
+   "home": "Make a spinning top from a circle of card and a short pencil. Colour it red, green and blue in equal parts. What do you see when it spins?"
+  },
+  {
+   "n": 23,
+   "folder": "m23",
+   "title": "Melt Race",
+   "icon": "🧊",
+   "strand": "Chemistry",
+   "colour": "#0f6e74",
+   "prep": 10,
+   "level": "Easy",
+   "big": "Which surface melts an ice cube fastest: metal, plastic, wood or ceramic?",
+   "blurb": "Touch four surfaces, predict the winner, then race ice cubes and measure the meltwater.",
+   "learn": [
+    "Compare how fast ice melts on four different surfaces.",
+    "Measure the volume of meltwater with a syringe.",
+    "Explain melting using particles and heat."
+   ],
+   "equipment": [
+    [
+     "Metal baking trays or thick foil trays",
+     "6",
+     "Same type for every group"
+    ],
+    [
+     "Plastic lids or chopping boards",
+     "6",
+     "Flat, dry and at room temperature"
+    ],
+    [
+     "Wooden boards or offcuts",
+     "6",
+     "Unvarnished if possible"
+    ],
+    [
+     "Ceramic tiles or plates",
+     "6",
+     ""
+    ],
+    [
+     "Ice cubes",
+     "48",
+     "6 per group, plus spares. All from the same tray type"
+    ],
+    [
+     "Cool box or flask",
+     "1",
+     "Keeps the ice frozen until the race"
+    ],
+    [
+     "10 ml syringes (no needles)",
+     "6",
+     "Or small measuring cylinders"
+    ],
+    [
+     "Small cups",
+     "12",
+     "One for meltwater, one for salt and spare ice"
+    ],
+    [
+     "Table salt",
+     "1 small tub",
+     "For the last round"
+    ],
+    [
+     "Stopwatches",
+     "6",
+     "Or use the classroom clock"
+    ],
+    [
+     "Paper towels",
+     "2 rolls",
+     ""
+    ]
+   ],
+   "before": [
+    "Freeze 48 ice cubes the day before, using the same size of ice cube tray.",
+    "Leave all the surfaces in the classroom overnight so that they are at the same temperature.",
+    "Keep the ice in a cool box. Take it out 2 minutes before the race so that it is not sticky.",
+    "Practise sucking up a little water with the syringe."
+   ],
+   "hook": [
+    "Which one is colder?",
+    "Pass round a metal tray and a wooden board that have both been in the room since yesterday.",
+    "Ask: \"Which one is colder?\" Nearly everyone says the metal. Do not correct them yet.",
+    "Ask: \"So which one will melt an ice cube faster?\" Take a vote and write the numbers on the board."
+   ],
+   "steps": [
+    "Touch test (4 minutes): touch each surface with your palm. Number them from 1 (feels coldest) to 4 (feels warmest).",
+    "Write down which surface you think will win.",
+    "Melt race (12 minutes): put one ice cube on each surface at the same time. Start the stopwatch.",
+    "Watch, but do not touch or move the ice for 10 minutes.",
+    "Lift off what is left of each cube. Suck up the meltwater with the syringe and record the volume.",
+    "Beat your winner (9 minutes): dry the winning surface. Put 2 new cubes on it. Leave one plain as your control.",
+    "Change ONE thing about the other cube: add salt, crush it in a paper towel, or press a second surface on top.",
+    "Measure both volumes after 5 minutes."
+   ],
+   "explain": "Heat flows from the warmer surface into the ice and frees the particles from their fixed places. Metal is a good conductor. Heat rushes in from the whole tray, not just the spot under the cube. Metal feels cold because it takes heat from your skin quickly. It is not colder than the wood. Melted ice is still water. Freeze it and you get the ice back, so this is a physical change.",
+   "expect": "Metal nearly always wins, ceramic is usually second, and plastic and wood are slow. The volumes depend on the size of the cubes, the thickness of the tray and the room. In the last round, salt and crushing both speed up melting. Crushing gives a larger surface area.",
+   "tips": [
+    "If the metal does not win clearly, use a thicker tray, or stand the tray on two pencils so that room air warms it from below.",
+    "If the ice slides off, check that the desk is level. A dry surface helps at the start.",
+    "For extra support: test metal and wood only. Give students the sentence: \"The ____ melted more ice because it is a good ____.\""
+   ],
+   "safety": [
+    "Wipe up drips at once. Wet floors are slippery.",
+    "Do not hold ice against your skin. Very cold ice can stick to it.",
+    "This ice has been on lab and desk surfaces. Nobody eats it.",
+    "Check wooden boards for splinters and ceramic tiles for sharp edges."
+   ],
+   "pack": "Pour the meltwater down the sink. Dry every surface and check the floor for ice.",
+   "extension": "Put the ice on a metal tray under a sheet of paper. What happens to the melting, and why?",
+   "home": "Leave the pan and the board in the same room for an hour. Then touch both. Which feels colder? Put one ice cube on each at the same time. Write down how long each one takes to melt completely. Which melted first? Write 3 sentences to explain why. Use the word conductor."
+  },
+  {
+   "n": 24,
+   "folder": "m24",
+   "title": "Hot or Cold?",
+   "icon": "🌡️",
+   "strand": "Chemistry",
+   "colour": "#0f6e74",
+   "prep": 15,
+   "level": "Easy",
+   "big": "Which chemical changes heat up, and which ones cool down?",
+   "blurb": "Try four kitchen and pharmacy mixtures and use a thermometer to sort the heaters from the coolers.",
+   "learn": [
+    "Measure the temperature before and after four changes.",
+    "Sort changes into exothermic and endothermic.",
+    "Work out a temperature change, including minus values."
+   ],
+   "equipment": [
+    [
+     "Tall plastic or paper cups",
+     "24",
+     "4 per group, about 300 ml each because two mixtures foam"
+    ],
+    [
+     "Thermometers",
+     "6 or more",
+     "Alcohol or digital, not mercury. With 2 per group, one can stay in cup C"
+    ],
+    [
+     "White vinegar",
+     "1 litre",
+     "50 ml per group for A, plus some for soaking the steel wool"
+    ],
+    [
+     "Baking soda (bread soda)",
+     "1 tub",
+     "1 teaspoon per group"
+    ],
+    [
+     "Hydrogen peroxide, 3%",
+     "250 ml",
+     "30 ml per group. Sold in pharmacies as \"10 volume\""
+    ],
+    [
+     "Dried yeast",
+     "6 sachets",
+     "1 teaspoon per group"
+    ],
+    [
+     "Steel wool, fine, with no soap",
+     "6 small balls",
+     "About the size of a golf ball"
+    ],
+    [
+     "Epsom salts",
+     "150 g",
+     "1 tablespoon per group"
+    ],
+    [
+     "Safety glasses",
+     "24",
+     "One each"
+    ],
+    [
+     "Trays",
+     "6",
+     "Catch the foam"
+    ],
+    [
+     "Teaspoons and measuring cups",
+     "6 of each",
+     ""
+    ],
+    [
+     "Paper towels and foil",
+     "1 roll of each",
+     "Foil covers the steel wool cup"
+    ]
+   ],
+   "before": [
+    "Leave every liquid in the room overnight so that they all start at the same temperature.",
+    "Pour the hydrogen peroxide into 6 labelled cups yourself, 30 ml each. Keep the bottle with you.",
+    "Label the cups A, B, C and D.",
+    "Check the steel wool is the plain kind with no soap in it.",
+    "Open the windows. Vinegar smells."
+   ],
+   "hook": [
+    "Heat from a packet",
+    "Open an air-activated hand warmer and pass it round. If you have none, show a photo or an empty packet.",
+    "Say: \"No battery, no flame and no hot water. The packet is full of iron powder.\"",
+    "Ask: \"So where is the heat coming from? Could a mixture do the opposite and make itself cold?\""
+   ],
+   "steps": [
+    "Test C: soak the steel wool in vinegar for 1 minute. Squeeze it out and put it in cup C.",
+    "Push the thermometer into the middle and read the start temperature. Take it out, rinse it, and cover the cup loosely with foil.",
+    "Test A: pour 50 ml of vinegar into cup A. Read it. Add 1 teaspoon of baking soda, a little at a time. Read it again.",
+    "Test B: read the hydrogen peroxide in cup B. Stir in 1 teaspoon of yeast. Read the highest temperature you see.",
+    "Test D: pour 50 ml of water into cup D. Read it. Stir in 1 tablespoon of Epsom salts. Read the lowest temperature.",
+    "Rinse and dry the thermometer between tests.",
+    "Read and sort (5 minutes): go back to test C. Push the thermometer into the wool, wait 1 minute and read it.",
+    "Work out finish minus start for every test. A minus answer means it got colder."
+   ],
+   "explain": "Energy stored in the chemicals is released as heat. Tests B and C do this. The change takes heat from the liquid around it, so the liquid cools. Tests A and D do this. Yeast contains a catalyst called catalase. It breaks peroxide into water and oxygen very quickly. Vinegar strips the coating off the steel. Then the iron slowly rusts in air and gives out heat.",
+   "expect": "A cools by about 4 to 6 °C. B heats up by 10 °C or more within a few minutes. C warms slowly, by about 2 to 5 °C. D cools by about 2 to 4 °C. Real results depend on the amounts and on how fast students read the thermometer. Test D is dissolving, not a chemical reaction, but it still takes in heat.",
+   "tips": [
+    "If test B does nothing, the peroxide may be old, or the yeast out of date. Open a new bottle. It loses strength in light.",
+    "If test C stays the same, squeeze out more vinegar. The iron needs air. Check the wool has no soap or oil on it.",
+    "For extra support: do tests A and B only. Give students a number line from −10 to +20 to mark each change on."
+   ],
+   "safety": [
+    "Wear safety glasses for every test.",
+    "Never put a lid on tests A or B. The gas needs to escape.",
+    "Hydrogen peroxide can irritate skin and eyes. Rinse off splashes with water at once.",
+    "Taste nothing.",
+    "Use 3% hydrogen peroxide only. Stronger solutions get dangerously hot with yeast and can burn skin.",
+    "Students with cuts on their hands should not handle the vinegar or the steel wool. Steel wool can leave splinters, so wear gloves if you have them.",
+    "Keep steel wool well away from batteries and flames, as it can catch fire.",
+    "If anything gets in an eye, rinse with running water for at least 15 minutes and get medical help."
+   ],
+   "pack": "Pour the liquids down the sink with plenty of water. Put cold, wet steel wool in the bin. Wipe the trays and wash your hands.",
+   "extension": "Does using two teaspoons of baking soda make test A twice as cold? Plan a test.",
+   "home": "Leave the vinegar and a cup of water in the same room for an hour. Feel the outside of both cups. Put 50 ml of vinegar in an open cup. Slowly add 1 teaspoon of baking soda. Do not put a lid on it. Feel the cup again, or read the thermometer. Compare it with the cup of water. Did it get hotter or colder? Write 3 sentences. Use the word endothermic."
+  },
+  {
+   "n": 25,
+   "folder": "m25",
+   "title": "Lemon Battery",
+   "icon": "🍋",
+   "strand": "Chemistry",
+   "colour": "#0f6e74",
+   "prep": 15,
+   "level": "Needs meters",
+   "big": "How can you get the highest voltage from fruit?",
+   "blurb": "Turn a lemon into a battery, swap the food and the metals, then link lemons to light an LED.",
+   "learn": [
+    "Build a battery from two metals and a lemon.",
+    "Test what changes the voltage: the food, the metals or the number of lemons.",
+    "Explain where the electrical energy comes from."
+   ],
+   "equipment": [
+    [
+     "Lemons",
+     "12",
+     "2 per group, cut in half to make 4 cells"
+    ],
+    [
+     "Potatoes and apples",
+     "3 of each",
+     "Half of each per group"
+    ],
+    [
+     "Galvanised (zinc-coated) nails",
+     "30",
+     "4 per group, plus spares"
+    ],
+    [
+     "Copper strips, or clean 1c, 2c or 5c coins",
+     "30",
+     "4 per group, plus spares"
+    ],
+    [
+     "Crocodile leads",
+     "30",
+     "5 per group"
+    ],
+    [
+     "Multimeters",
+     "6",
+     "Set to the 20 V DC range"
+    ],
+    [
+     "Red LEDs",
+     "6",
+     "Red needs the lowest voltage"
+    ],
+    [
+     "Knife and chopping board",
+     "1",
+     "Teacher only"
+    ],
+    [
+     "Trays or plates",
+     "6",
+     "Catch the juice"
+    ],
+    [
+     "Paper towels",
+     "1 roll",
+     ""
+    ]
+   ],
+   "before": [
+    "Cut the fruit and potatoes yourself. If you use coins, cut a small slit in each piece for the coin.",
+    "Check the batteries in the multimeters and set them to DC volts.",
+    "Test each LED with a coin cell.",
+    "Label one bag \"Do not eat\" for the used food."
+   ],
+   "hook": [
+    "The human battery",
+    "Set the multimeter to DC volts. Connect one lead to a copper strip and one to a zinc-coated nail.",
+    "Ask a volunteer with no cuts on their hands to hold the copper in one hand and the nail in the other. The meter shows a small voltage.",
+    "Ask: \"There is no battery here. What in this set-up is making a voltage?\""
+   ],
+   "steps": [
+    "Build one cell (5 minutes): push a zinc-coated nail and a copper strip into a lemon half, about 2 cm apart. They must not touch.",
+    "Connect the red meter lead to the copper and the black lead to the nail. Record the voltage.",
+    "Change one thing (10 minutes): change the food: use the same metals in the potato, then the apple.",
+    "Change the metals: go back to the lemon and use two nails, then two copper strips.",
+    "Link them up (10 minutes): join 2 lemon cells in series: copper of one to the nail of the next. Measure from end to end.",
+    "Add a third cell, then a fourth. Record each voltage.",
+    "Connect the LED with its long leg to the copper end. Shade it with your hands and look for a glow."
+   ],
+   "explain": "Zinc gives away electrons more easily than copper. That difference makes the voltage. The acid lets charged particles move between the metals. Any juicy, acidic or salty food will do. Each cell adds about 0.9 V, so 3 cells give about 2.7 V. The zinc is used up. The lemon is not the fuel, it just completes the circuit.",
+   "expect": "One zinc and copper cell gives about 0.9 V. Potato and apple are usually within 0.1 or 0.2 V of the lemon. Two of the same metal give close to 0 V. Each extra cell adds about 0.9 V, so 4 cells give about 3.6 V. The LED glow is very faint because the current is tiny.",
+   "tips": [
+    "If the meter shows a minus sign, the leads are the wrong way round. Swap them. The number is still correct.",
+    "If the voltage is close to 0, check that the metals are not touching inside the fruit, and that the clips grip bare metal.",
+    "For extra support: give each group a ready-made lemon cell to copy, and a drawing of two cells in series with the leads coloured in."
+   ],
+   "safety": [
+    "Nobody eats the food after the test. Metal has dissolved into it.",
+    "Only the teacher uses the knife.",
+    "Nail points are sharp. Push them into the food on the tray, never towards your hand.",
+    "Lemon juice stings eyes and cuts. Wash your hands afterwards.",
+    "Do not connect the lemons to any other battery or to a socket.",
+    "Food waste goes in the general bin, not the compost, because of the dissolved zinc."
+   ],
+   "pack": "Pull out the metals, rinse them and dry them. Put all the food in the \"Do not eat\" bag. Switch off the multimeters.",
+   "extension": "Join all six groups' lemons in one long chain. Predict the voltage first.",
+   "home": "Find 5 things at home that use batteries. Do not take any battery apart. Read the voltage printed on each battery, and count how many are used. If the batteries are in a row, multiply to find the total voltage. How many lemon cells (0.9 V each) would you need? Which item would need the most lemons? Write 3 sentences about how a lemon battery works."
+  },
+  {
+   "n": 26,
+   "folder": "m26",
+   "title": "Coin Clean-Up",
+   "icon": "🪙",
+   "strand": "Chemistry",
+   "colour": "#0f6e74",
+   "prep": 10,
+   "level": "Very easy",
+   "big": "What makes a dull copper coin shine again?",
+   "blurb": "Soak dull copper coins in six kitchen liquids, score the shine and invent the best cleaner.",
+   "learn": [
+    "Test six liquids and compare the results with a control.",
+    "Score results fairly using a scale from 0 to 5.",
+    "Explain how acid removes copper oxide."
+   ],
+   "equipment": [
+    [
+     "Dull 1c, 2c or 5c coins",
+     "60",
+     "10 per group. Ask the class to bring some in"
+    ],
+    [
+     "Small clear cups",
+     "36",
+     "6 per group"
+    ],
+    [
+     "White vinegar",
+     "500 ml",
+     ""
+    ],
+    [
+     "Lemon juice",
+     "250 ml",
+     "Bottled is fine"
+    ],
+    [
+     "Cola",
+     "330 ml can",
+     "Any brand"
+    ],
+    [
+     "Table salt",
+     "1 tub",
+     ""
+    ],
+    [
+     "Washing-up liquid",
+     "1 bottle",
+     ""
+    ],
+    [
+     "Teaspoons, tablespoons and tweezers",
+     "6 of each",
+     "Plastic spoons are fine"
+    ],
+    [
+     "Paper towels",
+     "2 rolls",
+     ""
+    ],
+    [
+     "Stopwatches",
+     "6",
+     "Or use the classroom clock"
+    ],
+    [
+     "Safety glasses",
+     "24",
+     "One each"
+    ],
+    [
+     "Magnet",
+     "1",
+     "For the hook"
+    ]
+   ],
+   "before": [
+    "Collect dull coins. Leave out any that are old or special, as cleaning can lower their value.",
+    "Sort the coins so that each group gets a similarly dull set.",
+    "Label the cups 1 to 6.",
+    "The day before, clean one coin in vinegar and salt and leave it wet. It should start to turn green."
+   ],
+   "hook": [
+    "The coin that gives itself away",
+    "Hold up a dull 2c coin and ask what it is made of. Most people will say copper.",
+    "Touch it with a magnet. It sticks. Copper is not magnetic, so there must be something else inside.",
+    "Say: \"It is steel with a thin copper coat.\" Then ask: \"So what is the brown stuff on the outside, and can we get it off without scrubbing?\""
+   ],
+   "steps": [
+    "Set up (5 minutes): put 2 tablespoons in each cup. Cup 1: vinegar. Cup 2: vinegar + 1 teaspoon of salt. Cup 3: lemon juice. Cup 4: cola. Cup 5: water + 1 teaspoon of salt. Cup 6: soapy water.",
+    "Pick 7 coins that are equally dull. Keep one dry. That is your control.",
+    "Soak and score (9 minutes): drop one coin into each cup at the same time. Wait 5 minutes. Do not rub them.",
+    "Lift each coin out, rinse it in water and dry it.",
+    "Compare each coin with the control. Score the shine from 0 (no change) to 5 (like new).",
+    "Invent the best cleaner (11 minutes): start with your winning liquid. Change ONE thing: more salt, a longer soak or gentle rubbing.",
+    "Test it on a new dull coin. Write down your recipe and your score.",
+    "Try to beat your score with the last two coins."
+   ],
+   "explain": "Copper reacts with oxygen in the air to make brown copper oxide. Acid + copper oxide makes a copper salt + water. The salt dissolves, so the layer is gone. Chloride from the salt grabs on to the copper in the layer and helps it dissolve faster. Soap lifts grease and dirt. The dull layer is part of the metal's surface, so soap can't lift it off.",
+   "expect": "Vinegar with salt is usually fastest and often works in under a minute. Lemon juice is good, plain vinegar is slower, and cola gives a small to medium change. Salt water and soapy water do very little. Scores are opinions, so expect some disagreement.",
+   "tips": [
+    "If nothing gets clean, the coins may be greasy. Wash them in soapy water first, then rinse and try again.",
+    "If every coin comes out shiny, the coins were not dull enough. Shorten the soak to 1 minute.",
+    "For extra support: test vinegar, vinegar + salt and soapy water only. Give photos or sample coins for scores 0, 3 and 5."
+   ],
+   "safety": [
+    "Wear safety glasses. Vinegar and lemon juice sting eyes.",
+    "Cover any cuts on your hands.",
+    "Taste nothing, not even the cola.",
+    "Wash your hands at the end.",
+    "Do not mix in bleach or any other cleaning product. Bleach and acid make a poisonous gas.",
+    "The used liquid has a little copper dissolved in it. Pour it away with plenty of water."
+   ],
+   "pack": "Rinse and dry every coin, or it will turn green. Pour the liquids away with plenty of water. Count the coins and wash your hands.",
+   "extension": "Leave a clean steel nail in the used vinegar and salt from several groups for 20 minutes or more. What do you see?",
+   "home": "Put 2 tablespoons of vinegar or lemon juice and 1 teaspoon of salt in one cup. Put soapy water in the other. Leave one coin in each cup for 5 minutes. Keep the third coin dry. Rinse and dry the coins. Score the shine from 0 to 5. Wash your hands. Which coin was the shiniest? Write 3 sentences to explain why. Use the word acid."
+  },
+  {
+   "n": 27,
+   "folder": "m27",
+   "title": "Beak Battle",
+   "icon": "🐦",
+   "strand": "Biology",
+   "colour": "#4a7a1c",
+   "prep": 10,
+   "level": "Easy",
+   "big": "What decides which birds survive when the food changes?",
+   "blurb": "Use pegs, spoons, forks and lollipop sticks as beaks, fight for food and watch one beak take over the island.",
+   "learn": [
+    "Model natural selection with four kinds of beak.",
+    "Record how a population changes over several rounds.",
+    "Explain why a different food favours a different beak."
+   ],
+   "equipment": [
+    [
+     "Clothes pegs",
+     "24",
+     "4 per group"
+    ],
+    [
+     "Plastic spoons",
+     "24",
+     "4 per group"
+    ],
+    [
+     "Plastic forks",
+     "24",
+     "4 per group"
+    ],
+    [
+     "Lollipop sticks",
+     "48",
+     "4 pairs per group"
+    ],
+    [
+     "Paper or plastic cups",
+     "24",
+     "One “stomach” each"
+    ],
+    [
+     "Trays or box lids",
+     "6",
+     "The island"
+    ],
+    [
+     "Dry pasta tubes",
+     "120",
+     "20 per group"
+    ],
+    [
+     "Paper clips",
+     "120",
+     "20 per group"
+    ],
+    [
+     "Elastic bands",
+     "120",
+     "20 per group; use latex-free if anyone has an allergy"
+    ],
+    [
+     "Stopwatches",
+     "6",
+     "Or use the classroom clock"
+    ]
+   ],
+   "before": [
+    "Bag up one set per group: 4 of each beak and 20 of each food.",
+    "Choose a drought food for each group: two groups get pasta, two get paper clips and two get elastic bands.",
+    "Try each beak yourself for 30 seconds so you know what to expect."
+   ],
+   "hook": [
+    "One spoon, one winner",
+    "Put 10 paper clips on a desk. Give one volunteer a spoon and another a clothes peg. They have 10 seconds to pick up as many as they can.",
+    "Now swap the clips for pasta tubes and run it again with the same tools.",
+    "Ask: \"Which one is the better beak?\" Someone will say that it depends on the food. That is today's big idea."
+   ],
+   "steps": [
+    "Meet your beak (3 min): Each player takes ONE beak: a peg, a spoon, a fork or a pair of lollipop sticks. Hold it in one hand. Put the other hand behind your back. Food only counts when your beak drops it in your own cup. Do not tip the tray.",
+    "Survival rounds (12 min): Scatter 20 of each food on the tray. Feed for 30 seconds, then count what is in your cup. The bird with the FEWEST pieces dies. The bird with the MOST has a chick. The player who died comes back as the chick, with the winner's beak. Record the beaks. Put the food back and play 3 rounds in total. If there is a tie, toss a coin.",
+    "Drought! (10 min): Start again with one of each beak. Your teacher tells you the only food left on your island. Predict which beak will win. Then play 2 rounds with that food only. Record the beaks after each round."
+   ],
+   "explain": "The birds do not all have the same beak. There is not enough food for everyone. Birds whose beaks suit the food eat more and live. Their chicks get the same kind of beak, so it becomes more common. The food decides which beak survives. Useful features become more common over time.",
+   "expect": "With mixed food, spoons and pegs usually do well, but groups will differ. On the drought islands, pegs tend to win on paper clips and forks can hook elastic bands. Spoons are strong on pasta. Lollipop sticks are the hardest beak to use and often die out first.",
+   "tips": [
+    "Let each pair of groups with the same drought food compare results before sharing.",
+    "Keep the bags made up. The kit is ready for next year."
+   ],
+   "safety": [
+    "Nobody eats the “food”. It has been on desks and in hands.",
+    "Keep beaks over the tray and away from faces.",
+    "Do not flick the elastic bands. Use latex-free bands if anyone has a latex allergy.",
+    "Pick up dropped pasta and clips straight away so nobody slips."
+   ],
+   "pack": "Sort the foods into their bags, count the beaks back in and check the floor for clips.",
+   "extension": "Invent a new food that would let the lollipop sticks win. Test it.",
+   "home": "Pick up pasta, buttons and elastic bands with a peg, a spoon and a fork. Which beak suits which food?"
+  },
+  {
+   "n": 28,
+   "folder": "m28",
+   "title": "Touch Map",
+   "icon": "🖐️",
+   "strand": "Biology",
+   "colour": "#4a7a1c",
+   "prep": 5,
+   "level": "Very easy",
+   "big": "Which part of your hand and arm has the best sense of touch?",
+   "blurb": "Use a bent paper clip to find how close two touches can get before your skin feels only one.",
+   "learn": [
+    "Measure how sensitive skin is with a two-point test.",
+    "Compare four places on the hand and arm.",
+    "Explain why some skin feels more detail."
+   ],
+   "equipment": [
+    [
+     "Large paper clips",
+     "30",
+     "One each, plus spares"
+    ],
+    [
+     "30 cm rulers with millimetres",
+     "12",
+     "One per pair"
+    ],
+    [
+     "Pencils",
+     "24",
+     ""
+    ],
+    [
+     "Coloured pencils",
+     "12",
+     "For the bar chart"
+    ],
+    [
+     "Bin or tub",
+     "1",
+     "For used clips"
+    ]
+   ],
+   "before": [
+    "Bend one paper clip into a U shape so that the two ends point the same way and sit level.",
+    "Check the ends. Do not use clips with sharp or rough tips."
+   ],
+   "hook": [
+    "One or two?",
+    "Ask everyone to close their eyes and hold out an arm. Each student rests one or two pencil tops on a partner's upper arm, close together.",
+    "The partner says \"one\" or \"two\". Many will be wrong.",
+    "Ask: \"Would you make the same mistake with your fingertip? Why do we read braille with our fingers and not our elbows?\""
+   ],
+   "steps": [
+    "Test (17 min): Bend your clip into a U. Use the ruler to set the gap between the ends to 40 mm. Your partner closes their eyes. Give 5 light touches: some with one end, some with both ends together. If they get 4 or 5 right, make the gap smaller: 30, 20, 10, 5, then 2 mm. Stop when they get fewer than 4. Test the fingertip, palm, back of hand and inside forearm. Then swap.",
+    "Draw your touch map (8 min): Write down the smallest gap that worked for each place. Draw a bar chart of the smallest gaps. Compare with another pair. Is the order the same?"
+   ],
+   "explain": "Tiny sensors in your skin react to touch. Fingertips have a lot of touch receptors close together, so they pick up fine detail. On your arm they are further apart, so two touches can feel like one. Nerves carry the signals. Your brain gives extra space to your hands and lips. Fingertips feel the most detail. Their touch receptors are packed close together.",
+   "expect": "Fingertips nearly always win, and the forearm is usually worst. Scores vary a lot from person to person, so compare the order and not just the numbers.",
+   "tips": [
+    "Set the 5 mm and 2 mm gaps with a ruler, not by eye.",
+    "Make a class chart: how many people had the fingertip in first place?"
+   ],
+   "safety": [
+    "Touch lightly. The skin should dip only a little.",
+    "Test hands and arms only, and never near the face or eyes.",
+    "Use your own clip for your partner's test, and do not share it. Avoid cuts and sore skin.",
+    "Nobody has to be tested. You can be the tester or the recorder instead."
+   ],
+   "pack": "Put the used clips in the tub and count the rulers.",
+   "extension": "Does practice help? Test the forearm again five times.",
+   "home": "Do the test on a family member's fingertip, palm and forearm. Touch lightly. Which place is the most sensitive?"
+  },
+  {
+   "n": 29,
+   "folder": "m29",
+   "title": "Tired Muscles",
+   "icon": "💪",
+   "strand": "Biology",
+   "colour": "#4a7a1c",
+   "prep": 2,
+   "level": "Very easy",
+   "big": "How quickly do your hand muscles tire, and does a longer rest bring them back?",
+   "blurb": "Squeeze a clothes peg for two minutes, watch your score fall, then test how rest helps.",
+   "learn": [
+    "Measure how a muscle tires over time.",
+    "Test how the length of a rest affects recovery.",
+    "Explain why hard-working muscles get tired."
+   ],
+   "equipment": [
+    [
+     "Wooden or plastic clothes pegs",
+     "12",
+     "One per pair, all the same type"
+    ],
+    [
+     "Stopwatches",
+     "12",
+     "One per pair, or use the classroom clock"
+    ],
+    [
+     "Pencils",
+     "24",
+     ""
+    ],
+    [
+     "Coloured pencils",
+     "12",
+     "For the second line on the graph"
+    ]
+   ],
+   "before": [
+    "Check that the pegs all have about the same strength. Stiff pegs tire people much faster.",
+    "Try 30 seconds yourself so you can show a full squeeze."
+   ],
+   "hook": [
+    "Hold it!",
+    "Ask everyone to stretch both arms out to the side, palms up. Start the clock. Anyone can stop at any time.",
+    "After about 60 seconds ask how it feels. Then let them shake out their arms.",
+    "Ask: \"Your arms weigh the same as when you started. So why do they feel heavier?\""
+   ],
+   "steps": [
+    "Tire it out (10 min): Hold the peg between your thumb and first finger. One squeeze means fully open, then fully closed. Squeeze as fast as you can for 2 minutes. Your partner writes down your count every 20 seconds. Rest for 1 minute. Then do one more 20 second block. Swap with your partner.",
+    "Change the rest (10 min): Use the SAME hand again. Do the same 2 minutes of squeezing. This time rest for 3 minutes before the last 20 second block. Your partner can do their 2 minutes while you rest.",
+    "Draw the graph (5 min): Plot your squeezes for blocks 1 to 6. Use a second colour for the second test. Compare the last block after each rest with block 1."
+   ],
+   "explain": "Muscles get energy from glucose through respiration. Fast squeezing uses up oxygen quicker than your blood can bring it. Waste products build up and each squeeze gets weaker and slower. Blood brings fresh oxygen and carries waste away, so the muscle recovers. Muscles tire when they work hard without a break. A longer rest helps them recover more.",
+   "expect": "Counts fall over the six blocks, often quickly at first and then more slowly. After 1 minute of rest most students recover part of the way. After 3 minutes they usually get closer to their first score.",
+   "tips": [
+    "Put the biggest percentage drop on the board, so that the winner is the person who tired the most.",
+    "Use the results to talk about pacing in long races."
+   ],
+   "safety": [
+    "Stop if anything hurts. Tired is fine, but pain is not.",
+    "If you have a hand, wrist or arm injury, be the timer and recorder.",
+    "Keep pegs on the desk or in your hand, and never on skin, ears or lips.",
+    "It is not a race against other people. Everyone's muscles are different."
+   ],
+   "pack": "Count the pegs and stopwatches back in.",
+   "extension": "Is your other hand slower to tire? Plan a fair test and try it.",
+   "home": "Squeeze a peg for six blocks of 20 seconds, rest for 3 minutes, then do one more. How much did your score recover?"
+  },
+  {
+   "n": 30,
+   "folder": "m30",
+   "title": "Leaf Breathers",
+   "icon": "🍃",
+   "strand": "Biology",
+   "colour": "#4a7a1c",
+   "prep": 20,
+   "level": "Needs microscopes",
+   "big": "Which side of a leaf has more breathing holes?",
+   "blurb": "Paint a leaf with nail varnish, peel off the print and count the tiny pores under a microscope.",
+   "learn": [
+    "Make a clear print of a leaf's surface.",
+    "Use a microscope to find and count stomata.",
+    "Explain what stomata do for a plant."
+   ],
+   "equipment": [
+    [
+     "Light microscopes",
+     "6",
+     "One per group, with a ×40 objective if possible"
+    ],
+    [
+     "Microscope slides",
+     "14",
+     "2 per group plus your two prepared prints"
+    ],
+    [
+     "Clear nail varnish",
+     "3 bottles",
+     "Shared between groups"
+    ],
+    [
+     "Clear sticky tape",
+     "3 rolls",
+     ""
+    ],
+    [
+     "Fresh smooth leaves",
+     "8",
+     "Spider plant, camellia or griselinia all work"
+    ],
+    [
+     "Scissors",
+     "6",
+     ""
+    ],
+    [
+     "Paper towels",
+     "1 roll",
+     ""
+    ],
+    [
+     "Permanent markers",
+     "6",
+     "To label the slides"
+    ]
+   ],
+   "before": [
+    "Pick leaves that morning and keep the stems in water. Choose smooth leaves, because hairy or very waxy ones do not print well.",
+    "About 20 minutes before class, paint and peel one print from the top and one from the underside. These are your ready-made slides.",
+    "Open the windows. Remove every flame and turn off gas taps.",
+    "Check that all six microscopes work and set them to low power."
+   ],
+   "hook": [
+    "The leaf with no mouth",
+    "Hold up a leaf and ask: \"This leaf takes in gas all day. Where are its holes?\" Let students look closely and guess.",
+    "Point out that a leaf has to let carbon dioxide in, but every open hole also lets water out.",
+    "Ask: \"If you were a leaf in the hot sun, where would you put your holes: on top or underneath?\" Take a vote."
+   ],
+   "steps": [
+    "Paint (4 min): Paint a thin patch of varnish, about 1 cm by 1 cm, on the top of the leaf. Turn it over. Paint another patch on the underside, on the other half of the leaf. Prop the leaf up so that both patches can dry. Put the lid back on.",
+    "Practise while it dries (8 min): Label your slides “top” and “underside”. Look at one of your teacher's ready-made slides. Start on low power, then go up. Find one stoma: a pore between two bean-shaped cells. Draw it.",
+    "Peel and count (13 min): Press clear tape on the dry varnish. Peel it off gently and stick it on the right slide. Find your print on low power, then use high power. Count the stomata in 3 different views on each slide. Use the same power each time. Work out the average for each side."
+   ],
+   "explain": "Tiny pores in the leaf. One pore is called a stoma. Carbon dioxide goes in through the stomata. The plant uses it to make food. Oxygen and water vapour go out the same way. Two guard cells open and close each pore to save water. Many leaves have more pores underneath, where it is cooler and less water is lost.",
+   "expect": "Most broad leaves have many more stomata on the underside, and some have none at all on top. Counts depend on the plant and the magnification, so only compare results taken at the same power.",
+   "tips": [
+    "Paint the leaves before the hook if your varnish is slow to dry.",
+    "Leave the best slide set up so that every group can have a look."
+   ],
+   "safety": [
+    "Nail varnish is flammable. Keep it away from flames and hot things.",
+    "Work with the windows open. Put the lid back on straight away. Sit further back if fumes affect your breathing.",
+    "Glass slides can break. Tell your teacher and do not pick up pieces.",
+    "Never point a microscope mirror at the Sun. Wash your hands after handling leaves."
+   ],
+   "pack": "Return the slides and microscopes, bin the leaves and tape, and check that every varnish lid is tight.",
+   "extension": "Work out how many stomata are in 1 mm² of leaf.",
+   "home": "Coat the top of one leaf and the underside of another with petroleum jelly. Which one dries out first?"
+  },
+  {
+   "n": 31,
+   "folder": "m31",
+   "title": "Flying Seeds",
+   "icon": "🌱",
+   "strand": "Biology",
+   "colour": "#4a7a1c",
+   "prep": 10,
+   "level": "Easy",
+   "big": "What shape helps a seed travel furthest from its parent plant?",
+   "blurb": "Build paper spinners, parachutes and gliders, drop them in front of a fan and see which seed goes furthest.",
+   "learn": [
+    "Copy two ways that real seeds fly.",
+    "Test the designs fairly and improve one of them.",
+    "Explain why plants spread their seeds."
+   ],
+   "equipment": [
+    [
+     "Desk fans",
+     "2",
+     "One for every three groups, with a safety grille"
+    ],
+    [
+     "A4 paper",
+     "18 sheets",
+     "3 per group"
+    ],
+    [
+     "Tissue paper",
+     "12 sheets",
+     "2 per group"
+    ],
+    [
+     "Cotton wool balls",
+     "24",
+     "4 per group"
+    ],
+    [
+     "Small paper clips",
+     "30",
+     "One “seed” per design, plus spares"
+    ],
+    [
+     "Thread or thin string",
+     "1 reel",
+     ""
+    ],
+    [
+     "Masking tape",
+     "2 rolls",
+     ""
+    ],
+    [
+     "Scissors",
+     "6",
+     ""
+    ],
+    [
+     "Tape measures or metre sticks",
+     "4",
+     "Two at each fan"
+    ]
+   ],
+   "before": [
+    "Set up two test lanes, each about 4 m long, with a fan at one end. Tape the cables down.",
+    "Mark a drop spot 50 cm in front of each fan and a height of 1.5 m on the wall beside it.",
+    "Drop a paper spinner at each lane to check the wind is strong enough."
+   ],
+   "hook": [
+    "Two bits of paper",
+    "Hold up a flat square of paper and the same size of square crumpled into a ball. Drop both together.",
+    "Ask why the flat one took longer. They weigh the same, but the flat one catches more air.",
+    "Ask: \"A tree cannot walk. How does it get its seeds away from its own shade?\""
+   ],
+   "steps": [
+    "Build two seeds (8 min): Every seed must carry ONE paper clip. That is the baby plant. Build a spinner like a sycamore seed: cut a paper strip, make two wings and clip the bottom. Build a second kind: a dandelion parachute or a glider. Use tissue, cotton wool or thread.",
+    "Test (8 min): Go to your lane. Hold the seed at the drop spot, 1.5 m high. Let go without throwing. Measure the distance along the floor from the drop spot to where it lands. Do 3 drops of each seed and work out the averages.",
+    "Improve (9 min): Choose your better seed. Change ONE thing, such as wing length or size. Test it 3 times. Did it go further?"
+   ],
+   "explain": "Wings and fluff catch the air, so the seed falls slowly. A slow fall gives the wind more time to push the seed away. A lighter seed falls more slowly, but it carries less food. Landing far away gives the new plant its own light, water and space. Seeds that fall slowly travel furthest. Wings and fluff catch the air.",
+   "expect": "Light designs with a large area usually go furthest, so tissue parachutes often beat paper spinners. Results vary from drop to drop, because the wind from a fan is uneven.",
+   "tips": [
+    "Bring in real sycamore or dandelion seeds in autumn or spring.",
+    "Hang the winning seeds from the ceiling."
+   ],
+   "safety": [
+    "Only the teacher moves or switches the fan. Never put anything through the grille.",
+    "Tie back long hair, scarves and lanyards near the fan.",
+    "Stand on the floor to drop. Nobody climbs on desks or chairs.",
+    "Keep the test lane clear of bags and cables."
+   ],
+   "pack": "Save the best seed for display, count the scissors and recycle the paper. The teacher unplugs the fans.",
+   "extension": "Design a seed that travels on an animal's coat. Test it on a woolly jumper.",
+   "home": "Make a paper spinner and a tissue parachute. Drop them from the same height. Which one stays up longer?"
+  },
+  {
+   "n": 32,
+   "folder": "m32",
+   "title": "Spinning Tops",
+   "icon": "🌀",
+   "strand": "Forces",
+   "colour": "#b3541e",
+   "prep": 10,
+   "level": "Easy",
+   "big": "How do you build a top that spins for the longest time?",
+   "blurb": "Build a top from card and a pencil, move its weight in and out, and time the longest spin.",
+   "learn": [
+    "Build a balanced top from simple materials.",
+    "Test how the position of the mass changes the spin time.",
+    "Explain what keeps a top spinning and what stops it."
+   ],
+   "equipment": [
+    [
+     "Stiff card",
+     "6 sheets of A4",
+     "Cereal boxes work well"
+    ],
+    [
+     "Short pencils",
+     "12",
+     "About 10 cm long with a slightly blunt point. 2 per group"
+    ],
+    [
+     "Compasses",
+     "6",
+     "Or a 12 cm lid to draw round"
+    ],
+    [
+     "Scissors",
+     "6",
+     ""
+    ],
+    [
+     "Small washers or 1c coins",
+     "30",
+     "4 per group, plus spares. All the same size"
+    ],
+    [
+     "Blu-Tack",
+     "1 pack",
+     "Holds the pencil and washers in place"
+    ],
+    [
+     "Trays or smooth books",
+     "6",
+     "A smooth, flat surface to spin on"
+    ],
+    [
+     "Rulers",
+     "6",
+     ""
+    ],
+    [
+     "Stopwatches",
+     "6",
+     "Or use the classroom clock"
+    ]
+   ],
+   "before": [
+    "Make one top yourself, so that students can see the finished size.",
+    "Blunt the pencil points a little on scrap paper.",
+    "Find a smooth, level surface for each group."
+   ],
+   "hook": [
+    "The coin that won't fall over",
+    "Ask everyone to balance a coin on its edge on the desk. Most of them fall within seconds.",
+    "Now flick the coin so that it spins on its edge. It stays up on its own.",
+    "Ask: \"It's the same coin. Why does it stay up when it spins? And what finally makes it stop?\""
+   ],
+   "steps": [
+    "Build your top (7 minutes): draw a 12 cm circle on card and cut it out. Mark the exact centre.",
+    "Push a pencil through the centre so that about 3 cm sticks out below. Hold it firm with Blu-Tack.",
+    "Practise spinning. If it wobbles, straighten the pencil.",
+    "Test A: no washers. Give the same firm twist each time. Time 3 spins.",
+    "Test B: fix 4 washers evenly around the pencil, as close to the centre as you can. Time 3 spins.",
+    "Test C: move the same 4 washers out to the edge, evenly spaced. Time 3 spins.",
+    "Work out the average for each test.",
+    "Build a champion (8 minutes): change ONE thing: the height of the disc on the pencil, or the size of the disc.",
+    "Test it, then enter your best top in the class final. Every group spins on \"Go\"."
+   ],
+   "explain": "The edge travels further on each turn. Mass there is harder to start and harder to stop. Friction at the tip and air resistance slowly take away its energy. A fast spin resists being tipped. As the top slows, it starts to wobble, then falls. If one side is heavier, the top wobbles and loses energy faster.",
+   "expect": "Times vary a lot with the twist, the tip and the surface. Tops with washers at the edge usually spin longest, and often for clearly longer than with the washers in the centre. A disc set low on the pencil is more stable than a high one.",
+   "tips": [
+    "If the top falls over at once, lower the disc so that only 2 or 3 cm of pencil sticks out below. Check the hole is in the centre.",
+    "If the disc slips on the pencil, press a ring of Blu-Tack above and below the card.",
+    "For extra support: give out ready-cut discs with the centre marked and 4 dots at the edge to show where the washers go."
+   ],
+   "safety": [
+    "Push the pencil through the card on to Blu-Tack, not into your hand.",
+    "Spin tops low down on the desk, not near faces.",
+    "Pick up fallen washers so that nobody slips.",
+    "Pass compasses and scissors handle first. Count them back in."
+   ],
+   "pack": "Take the washers and Blu-Tack off the discs. Count the washers, scissors and compasses.",
+   "extension": "Do 2 washers at the edge beat 4 washers near the centre? Predict first, then test.",
+   "home": "Cut out a 12 cm circle of card. Push a short pencil through the centre. Tape 4 coins near the centre. Spin it 3 times and time each spin. Move the coins to the edge. Spin it 3 more times. Which spun for longer? Write 3 sentences to explain why. Use the word friction."
+  },
+  {
+   "n": 33,
+   "folder": "m33",
+   "title": "Slinky Waves",
+   "icon": "〰️",
+   "strand": "Waves",
+   "colour": "#8a2f63",
+   "prep": 5,
+   "level": "Needs slinkies",
+   "big": "What changes the speed of a wave on a slinky?",
+   "blurb": "Send pulses down a stretched slinky, time them and find what really makes a wave faster.",
+   "learn": [
+    "Make two types of wave on a slinky.",
+    "Measure the speed of a wave using distance and time.",
+    "Find out whether size or stretch changes the speed."
+   ],
+   "equipment": [
+    [
+     "Metal slinkies, full size",
+     "6",
+     "One per group. Plastic ones tangle and are slower"
+    ],
+    [
+     "Metre sticks or tape measures",
+     "6",
+     ""
+    ],
+    [
+     "Masking tape",
+     "2 rolls",
+     "To mark 2, 3 and 4 m on the floor"
+    ],
+    [
+     "Stopwatches",
+     "6",
+     "These times are short, so a clock is not accurate enough"
+    ],
+    [
+     "Coloured wool or ribbon",
+     "6 short pieces",
+     "Tie one to a coil near the middle"
+    ],
+    [
+     "Calculators",
+     "6",
+     "Optional"
+    ]
+   ],
+   "before": [
+    "Find a smooth floor. You need a lane about 5 m long for each group, so a hall or corridor is ideal.",
+    "Mark lines at 0, 2, 3 and 4 m in each lane with tape.",
+    "Tie a piece of wool to one coil near the middle of each slinky."
+   ],
+   "hook": [
+    "The wave that carries nothing",
+    "Line up 8 to 10 students, shoulder to shoulder. Do a Mexican wave along the line, then send it back.",
+    "Ask: \"What moved from one end to the other? Did any person move along the line?\"",
+    "Ask: \"If you all put your hands up higher, would the wave get there any faster?\" Take a vote."
+   ],
+   "steps": [
+    "Practise (5 minutes): two people sit on the floor and stretch the slinky to 3 m. Hold the ends still.",
+    "Transverse wave: flick one end quickly to the side and back. Watch the wool.",
+    "Longitudinal wave: push one end forward and pull it back. Watch the wool again.",
+    "Time the pulses (13 minutes): stretch to 3 m. Send one SMALL sideways pulse. Time it for 2 trips there and back.",
+    "Now send a BIG pulse. Time 2 trips there and back.",
+    "Repeat with a small pulse at 2 m, and then at 4 m. Time each one 3 times and use the average.",
+    "Distance = 4 × the length. Speed = distance ÷ time.",
+    "Make it stand still (7 minutes): stretch to 3 m. Shake one end from side to side at a steady rate until you see one big loop.",
+    "Shake faster until you get 2 loops, then 3. These are standing waves."
+   ],
+   "explain": "Sideways flicks make transverse waves. Pushes and pulls make longitudinal waves. A big pulse carries more energy, but it moves at the same speed as a small one. A tighter slinky pulls harder on each coil, so the pulse moves faster. Each coil moves and then returns to its place. The energy moves on.",
+   "expect": "The speeds in the answer key are worked out for a typical metal slinky (about 0.22 kg, spring constant about 0.9 N/m). Yours may differ, but the pattern should be the same. One trip along the slinky takes about 0.5 s at any length, so 2 trips there and back take about 2 s each time.",
+   "tips": [
+    "If the pulse dies out before 2 trips, use a smoother floor and a sharper flick. Or time 1 trip there and back and use 2 × the length.",
+    "If the slinky tangles, close it up fully, turn the knotted coils back over each other one at a time, and start again.",
+    "For extra support: give each group one comparison (small and big, or 2 m and 4 m) and share the results on the board."
+   ],
+   "safety": [
+    "Never let go of a stretched slinky. It snaps back fast.",
+    "Keep long hair, jewellery and faces away from the coils.",
+    "Do not stretch it past 4 m. Walk around the lanes, not over them.",
+    "To finish, walk the two ends together. Do not let one end go."
+   ],
+   "pack": "Walk the ends together, then close each slinky and put it in its box. Peel the tape off the floor.",
+   "extension": "Send a pulse from each end at the same moment. What happens when they meet?",
+   "home": "Tie one end to a door handle. Hold the other end so that the rope hangs in a gentle curve. Shake your end from side to side until you see one steady loop. Count your shakes in 10 seconds. Shake faster until you see 2 loops. Count again. What changed when you shook faster? Write 3 sentences. Use the words frequency and energy."
+  },
+  {
+   "n": 34,
+   "folder": "m34",
+   "title": "Sail Racers",
+   "icon": "⛵",
+   "strand": "Forces",
+   "colour": "#b3541e",
+   "prep": 15,
+   "level": "Easy",
+   "big": "What size of sail makes a wind-powered car go fastest?",
+   "blurb": "Build a card car with a paper sail, race it in front of a fan and find the best sail.",
+   "learn": [
+    "Build a car that rolls freely and uses only wind.",
+    "Test three sizes of sail and calculate the speed.",
+    "Explain the forces that speed the car up and slow it down."
+   ],
+   "equipment": [
+    [
+     "Stiff card",
+     "6 sheets of A4",
+     "For the car bodies, 10 × 15 cm each, and the wheels"
+    ],
+    [
+     "Plastic bottle tops",
+     "30",
+     "4 per group, plus spares, with a hole in the centre. Card circles also work"
+    ],
+    [
+     "Wooden skewers",
+     "18",
+     "3 per group: 2 axles and 1 mast. Points cut off"
+    ],
+    [
+     "Paper straws",
+     "12",
+     "Cut into 8 cm pieces to hold the axles"
+    ],
+    [
+     "A4 and A3 paper",
+     "18 sheets",
+     "For the sails"
+    ],
+    [
+     "Desk fans with safety guards",
+     "3",
+     "One between two groups"
+    ],
+    [
+     "Metre sticks",
+     "6",
+     "To mark the track"
+    ],
+    [
+     "Stopwatches",
+     "6",
+     ""
+    ],
+    [
+     "Masking tape and Blu-Tack",
+     "2 of each",
+     ""
+    ],
+    [
+     "Scissors",
+     "6",
+     ""
+    ]
+   ],
+   "before": [
+    "Cut the points off the skewers and make a hole in each bottle top. Do this yourself, before class.",
+    "Tape down the fan leads. Plug the fans in near a wall and set them on the floor or on a long table.",
+    "Mark a start line 30 cm from each fan and a finish line 1 m further on.",
+    "Build one car to use as a model. If you are short of time, use toy cars and only make the sails."
+   ],
+   "hook": [
+    "Same paper, different push",
+    "Take two sheets of A4 paper. Crumple one into a ball and leave the other flat.",
+    "Hold up each one in front of the fan. The flat sheet pulls hard at your hand, but you can hardly feel the ball.",
+    "Ask: \"It's the same paper with the same mass. Why does the wind push one so much more?\""
+   ],
+   "steps": [
+    "Build the car (9 minutes): tape two 8 cm straws under a 10 × 15 cm card, one near each end.",
+    "Slide a skewer through each straw. Push a wheel on to each end. Check that it rolls freely.",
+    "Fix the third skewer upright in the middle with Blu-Tack and tape. This is the mast.",
+    "Test the sails (10 minutes): cut three square sails: 10 × 10 cm, 15 × 15 cm and 20 × 20 cm.",
+    "Tape the small sail to the mast. Hold the car on the start line, facing away from the fan.",
+    "Let go without pushing. Time it over 1 m. Do this 3 times, then change the sail.",
+    "Speed = 100 cm ÷ average time.",
+    "Improve and race (6 minutes): change ONE thing: the shape, the height or the curve of your best sail.",
+    "Test it, then race the other group at your fan."
+   ],
+   "explain": "Air is made of particles. Millions of them hit the sail each second and push it along. A larger sail catches more air, so the push is bigger. When the push beats friction, the car speeds up. When they are equal, its speed stays steady. A tall sail is pushed high up, so the car can tip. Good designs keep the sail low and wide.",
+   "expect": "A bigger sail is usually faster, but the gain gets smaller and the biggest sail may tip the car. Friction in the axles makes the most difference between groups. Speeds depend on the fan, so only compare cars that used the same one.",
+   "tips": [
+    "If the car will not move, check that the skewers turn freely in the straws and that the wheels do not rub the card. Start closer to the fan.",
+    "If it turns to one side, the axles are not parallel. Line both straws up with the short edge of the card.",
+    "For extra support: give out a ready-made car body with the wheels on. Students add the mast and test two sails."
+   ],
+   "safety": [
+    "Keep fingers, hair, scarves and loose paper away from the fan.",
+    "Only the teacher moves the fan or plugs it in.",
+    "Pick up skewers and wheels so that nobody slips.",
+    "Use only fans with a full guard, and check the lead for damage.",
+    "Tape down the lead so that nobody trips on it."
+   ],
+   "pack": "Unplug the fans first. Save the wheels, skewers and straws for next time. Recycle the paper and card.",
+   "extension": "Put the fan ON the car, blowing at its own sail. Would it move? Explain.",
+   "home": "Tape a small paper sail (5 × 5 cm) to the toy car. Fan it 10 times with the card. Measure how far it goes. Change to a bigger sail (10 × 10 cm). Fan it 10 times in the same way. Repeat each test and write down both distances. Which sail took the car further? Write 3 sentences to explain why. Use the word force."
+  },
+  {
+   "n": 35,
+   "folder": "m35",
+   "title": "Shadow Play",
+   "icon": "🔦",
+   "strand": "Light",
+   "colour": "#856000",
+   "prep": 10,
+   "level": "Easy",
+   "big": "What makes a shadow grow, and can you predict its size?",
+   "blurb": "Move a paper puppet between a torch and a screen, measure its shadow, then put on a shadow show.",
+   "learn": [
+    "Show that light travels in straight lines.",
+    "Measure how the size of a shadow depends on distance.",
+    "Use a pattern to predict a shadow's size before testing it."
+   ],
+   "equipment": [
+    [
+     "Small torches",
+     "6",
+     "One bright bulb or LED works best. Not phones"
+    ],
+    [
+     "White A3 paper",
+     "6 sheets",
+     "The screens"
+    ],
+    [
+     "Stiff card",
+     "3 sheets of A4",
+     "For the puppets"
+    ],
+    [
+     "Skewers or straws",
+     "24",
+     "Puppet handles. Cut the points off the skewers"
+    ],
+    [
+     "Metre sticks",
+     "6",
+     ""
+    ],
+    [
+     "30 cm rulers",
+     "6",
+     ""
+    ],
+    [
+     "Blu-Tack",
+     "1 pack",
+     "Holds the torch, puppet and screen upright"
+    ],
+    [
+     "Books or boxes",
+     "18",
+     "To support the torch and screen"
+    ],
+    [
+     "Scissors",
+     "6",
+     ""
+    ],
+    [
+     "Kitchen foil",
+     "1 roll",
+     "To cover wide torches, leaving a 1 cm hole"
+    ],
+    [
+     "Masking tape",
+     "1 roll",
+     ""
+    ]
+   ],
+   "before": [
+    "Check the torch batteries.",
+    "If a torch has a wide head, cover it with foil and make a 1 cm hole in the middle. The shadows will be sharper.",
+    "Work out how to dim the room but leave enough light to walk safely."
+   ],
+   "hook": [
+    "The giant hand",
+    "Dim the room. Shine a torch at the wall and hold your hand close to the wall. The shadow is hand-sized.",
+    "Move your hand slowly back towards the torch. The shadow grows until it fills the wall.",
+    "Ask: \"My hand did not get any bigger. So what changed?\""
+   ],
+   "steps": [
+    "Set up (5 minutes): cut out a card puppet exactly 5 cm tall. Tape it to a skewer.",
+    "Stand the screen up 100 cm from the torch. Line up the torch, puppet and screen at the same height.",
+    "Measure the shadow (12 minutes): put the puppet 80 cm from the torch. Measure the height of its shadow.",
+    "Move it to 60 cm, then 40 cm. Measure the shadow each time. Keep the torch and screen still.",
+    "Look at your numbers. PREDICT the shadow at 20 cm, then test it.",
+    "Plot shadow height against distance from the torch.",
+    "Shadow show (8 minutes): plan a 30-second story with two characters. One must grow into a giant and one must shrink.",
+    "Perform it for another group."
+   ],
+   "explain": "Light can't bend round the puppet, so the space behind it is dark. The beam spreads out. Near the torch, the puppet blocks a bigger share of it. Shadow height = puppet height × (torch to screen ÷ torch to puppet). A wide torch sends light from many points, so the edge of the shadow is soft.",
+   "expect": "The sizes in the answer key are calculated for a 5 cm puppet with the screen 100 cm from the torch, so real results should be close. Measure from the bulb, not from the front of the torch. The edges are fuzzy, so an error of about 1 cm is normal.",
+   "tips": [
+    "If the edges are very fuzzy, cover the torch with foil and leave a 1 cm hole, or use a torch with one small LED.",
+    "If the shadow falls off the screen, line up the torch, puppet and screen at the same height. Turn the A3 sheet upright.",
+    "For extra support: mark the four distances on the desk with tape. Give out a graph with the axes already numbered."
+   ],
+   "safety": [
+    "Never shine a torch into anyone's eyes.",
+    "Clear bags off the floor before the lights go down.",
+    "Keep one light on, or a blind open, so that everyone can see to move.",
+    "Never look directly at the Sun, including when you talk about eclipses."
+   ],
+   "pack": "Lights on first. Switch off the torches, collect the metre sticks and recycle the card.",
+   "extension": "Use the pattern to work out where to put the puppet for a shadow exactly 10 cm tall. Then test it.",
+   "home": "Put the torch on a table, 1 m from a wall. Dim the room. Hold the toy 80 cm from the torch and measure its shadow. Then do the same at 40 cm. Do not look straight into the light. When was the shadow bigger? Write 3 sentences to explain why. Use the words light and straight."
+  },
+  {
+   "n": 36,
+   "folder": "m36",
+   "title": "Perfect Balance",
+   "icon": "⚖️",
+   "strand": "Forces",
+   "colour": "#b3541e",
+   "prep": 10,
+   "level": "Easy",
+   "big": "How can a small weight balance a big one?",
+   "blurb": "Crack the rule for balance with a ruler and washers, then use it to build a hanging mobile.",
+   "learn": [
+    "Find the rule that makes a ruler balance.",
+    "Calculate moments using force and distance.",
+    "Use the rule to design and build a mobile."
+   ],
+   "equipment": [
+    [
+     "30 cm rulers with a centre hole, or plain ones",
+     "6",
+     "Hang plain rulers from a loop of thread at 15 cm"
+    ],
+    [
+     "Small washers",
+     "42",
+     "All the same size. 7 per group"
+    ],
+    [
+     "Paper clips",
+     "36",
+     "6 per group, for hooks"
+    ],
+    [
+     "Strong thread",
+     "15 m",
+     "About 2.5 m per group"
+    ],
+    [
+     "Straws or skewers",
+     "18",
+     "3 per group, for the mobile. Points cut off"
+    ],
+    [
+     "Coloured card",
+     "6 sheets of A4",
+     "For the hanging shapes"
+    ],
+    [
+     "Scissors",
+     "6",
+     ""
+    ],
+    [
+     "Hole punches",
+     "2",
+     "Shared"
+    ],
+    [
+     "Masking tape",
+     "2 rolls",
+     "To hang rulers from the desk edge"
+    ],
+    [
+     "Blu-Tack",
+     "1 pack",
+     "For fine adjustments"
+    ],
+    [
+     "Sweeping brush",
+     "1",
+     "For the hook"
+    ]
+   ],
+   "before": [
+    "Tie a loop of thread to each ruler at the 15 cm mark and check that it hangs level.",
+    "Bend the paper clips into S-shaped hooks, or ask the first students in to help.",
+    "Choose somewhere to hang the finished mobiles, such as a string across a noticeboard."
+   ],
+   "hook": [
+    "The magic brush",
+    "Hold a sweeping brush flat across two fingers, one near each end. Slide your fingers slowly together. They always meet at the balance point.",
+    "Point to the balance point. It is much closer to the head of the brush.",
+    "Ask: \"If I sawed it in two right here, which piece would be heavier, or would they weigh the same?\" Take a vote, but do not give the answer yet."
+   ],
+   "steps": [
+    "Find the rule (10 minutes): hang the ruler level from the desk edge by the loop at 15 cm. Use Blu-Tack to level it.",
+    "Hang 1 washer 12 cm to the LEFT of the middle. Find where 2 washers balance it on the right.",
+    "Repeat for the other rows in the table on the worksheet. Predict each one before you test it.",
+    "Moment = number of washers × distance from the middle. Compare left with right.",
+    "Build your mobile (15 minutes): cut out at least 4 card shapes of different sizes. Punch a hole in each and add thread.",
+    "Start at the BOTTOM. Hang 2 shapes from one straw and slide the thread along until it hangs level.",
+    "Tie that straw to one end of the next straw. Hang another shape on the other end. Balance it again.",
+    "Fix the threads with tape. Hang it up and check that every straw is level."
+   ],
+   "explain": "The further a weight is from the pivot, the bigger its turning effect. Balanced means equal moments: force × distance is the same on the left and the right. The head is heavy but close to the pivot. The handle is light but long. Their moments are equal, but their weights are not. Each straw is a small lever. Slide the thread towards the heavier shape until it hangs level.",
+   "expect": "The distances in the answer key are calculated from the rule, so real results should be within about half a centimetre. Use the same type of paper clip on both sides, so that the hooks also balance.",
+   "tips": [
+    "If the ruler will not hang level when empty, slide the loop slightly, or stick a little Blu-Tack on the light side.",
+    "If the numbers don't match the rule, check that they measured from the middle of the ruler and not from its end.",
+    "For extra support: give out a ruler with the distances from the middle already marked. Build a mobile with one straw and two shapes."
+   ],
+   "safety": [
+    "Keep feet and faces away from hanging washers.",
+    "Do not stand on chairs or desks to hang mobiles.",
+    "Pick up dropped washers so that nobody slips.",
+    "Hang finished mobiles well away from lights, heaters and fire alarms."
+   ],
+   "pack": "Label the mobiles and hang them up. Count the washers and paper clips. Recycle the card scraps.",
+   "extension": "Balance 1 washer on the left with washers at TWO places on the right. What is the rule now?",
+   "home": "Balance the ruler across the pencil. The pencil is the pivot, at about 15 cm. Put 1 coin 12 cm from the middle. Find where a stack of 2 coins balances it on the other side. Do it again with a stack of 3 coins. What pattern did you find? Write 3 sentences. Use the words moment and pivot."
+  },
+  {
+   "n": 37,
+   "folder": "m37",
+   "title": "Dissolving Dash",
+   "icon": "🧊",
+   "strand": "Chemistry",
+   "colour": "#0f6e74",
+   "prep": 10,
+   "level": "Easy",
+   "big": "What makes a sugar cube dissolve fastest?",
+   "blurb": "Test temperature and cube size, then use what you learned to win the class dash.",
+   "learn": [
+    "Test how temperature and size affect dissolving.",
+    "Change one thing and keep the rest the same.",
+    "Explain dissolving using particles."
+   ],
+   "equipment": [
+    [
+     "Sugar cubes",
+     "60",
+     "8 per group, 2 for the hook, plus spares"
+    ],
+    [
+     "Clear plastic cups",
+     "48",
+     "8 per group, 2 for the hook, or rinse and reuse"
+    ],
+    [
+     "Teaspoons",
+     "18",
+     "3 per group"
+    ],
+    [
+     "Measuring cylinders or jugs (100 ml)",
+     "6",
+     ""
+    ],
+    [
+     "Thermometers",
+     "6",
+     ""
+    ],
+    [
+     "Stopwatches",
+     "6",
+     "Or use the classroom clock"
+    ],
+    [
+     "Jugs of cold, warm and hot tap water",
+     "6",
+     "About 6 litres in total. Hot tap water, 50 °C at most"
+    ],
+    [
+     "Paper and spoon for crushing",
+     "6",
+     ""
+    ],
+    [
+     "Paper towels",
+     "1 roll",
+     ""
+    ]
+   ],
+   "before": [
+    "Check the hot tap. If it is above 50 °C, cool the water with cold before class.",
+    "Fill the jugs: cold (about 10 to 15 °C), warm (about 30 °C) and hot (45 to 50 °C).",
+    "Practise the lazy cup in the hook, so you know how much of the cube is left after 40 minutes."
+   ],
+   "hook": [
+    "The lazy cup",
+    "Drop one sugar cube into 100 ml of cold water in a clear cup. Do not stir. Leave it at the front where nobody will bump it.",
+    "Drop another cube into the same amount of cold water and stir it. Let the class watch it shrink.",
+    "Ask: \"Where is the sugar going? Will the lazy cup catch up by the end of class?\" Look at it again at the end."
+   ],
+   "steps": [
+    "Test 1: Temperature (8 min): Measure 100 ml of cold, warm and hot water into three cups. Record the temperatures. Drop one whole cube in each at the same time. Stir them all gently, about one stir each second. Record the time when you can see no more sugar. Stop at 5 minutes.",
+    "Test 2: Size (8 min): Measure 100 ml of warm water into three more cups. Get three cubes ready: one whole, one broken into 4 pieces and one crushed to powder on paper. Add them together, stir them the same way and time each one.",
+    "The Dash (9 min): Use your results to plan the fastest way to dissolve ONE cube in 100 ml of water. Write your plan. The water must be from the class jugs and nothing can spill. Race the other groups. Your teacher says go."
+   ],
+   "explain": "Water particles pull sugar particles off the cube and spread them out. Its particles move faster, so they hit the sugar harder and more often. More of the sugar touches the water at the same time. It moves sugary water away and brings fresh water to the cube. Hot water, small pieces and stirring all make sugar dissolve faster. The sugar is still there, but its particles are too small to see.",
+   "expect": "Hot water is clearly faster than cold, and powder is clearly faster than a whole cube. Exact times depend on the brand of cube and the stirring. The winning dash is usually crushed sugar in the hottest water with quick stirring.",
+   "tips": [
+    "Put the dash times on the board as a leaderboard.",
+    "Keep the lazy cup for the next class to look at."
+   ],
+   "safety": [
+    "The hot water must be 50 °C or less. The teacher fills and carries the hot jug. Do not use a kettle.",
+    "Do not eat the sugar or drink the water.",
+    "Wipe up spills straight away. Sugar water is slippery and sticky.",
+    "Tell your teacher if a glass thermometer breaks. Do not touch it."
+   ],
+   "pack": "Pour the sugar water down the sink with plenty of water, wash the cups and spoons, and wipe the desks.",
+   "extension": "Prove that the sugar is still there without tasting it.",
+   "home": "Stir a teaspoon of sugar into cold water and into warm tap water. Which is faster?"
+  },
+  {
+   "n": 38,
+   "folder": "m38",
+   "title": "Goo Race",
+   "icon": "🍯",
+   "strand": "Chemistry",
+   "colour": "#0f6e74",
+   "prep": 15,
+   "level": "Easy",
+   "big": "Which liquid is the thickest, and can you make it run faster?",
+   "blurb": "Race five kitchen liquids down a slope, then warm the slowest one and race it again.",
+   "learn": [
+    "Compare how easily different liquids flow.",
+    "Work out speed from distance and time.",
+    "Find out how temperature changes a thick liquid."
+   ],
+   "equipment": [
+    [
+     "Smooth plastic trays or laminated A4 sheets on boards",
+     "6",
+     "The race track"
+    ],
+    [
+     "Golden syrup",
+     "1 bottle",
+     "3 teaspoons per group"
+    ],
+    [
+     "Washing-up liquid",
+     "1 bottle",
+     "1 teaspoon per group"
+    ],
+    [
+     "Sunflower oil",
+     "1 bottle",
+     "1 teaspoon per group"
+    ],
+    [
+     "Ketchup",
+     "1 bottle",
+     "1 teaspoon per group"
+    ],
+    [
+     "Clear bottles with lids",
+     "2",
+     "For the hook: one of water, one of syrup"
+    ],
+    [
+     "Small cups",
+     "42",
+     "7 per group"
+    ],
+    [
+     "Teaspoons",
+     "36",
+     "6 per group"
+    ],
+    [
+     "Bowls of warm tap water",
+     "6",
+     "40 to 50 °C"
+    ],
+    [
+     "30 cm rulers and stopwatches",
+     "6 of each",
+     ""
+    ],
+    [
+     "Books or blocks",
+     "18",
+     "To prop up the trays"
+    ],
+    [
+     "Masking tape and markers",
+     "2 of each",
+     "For the start and finish lines"
+    ],
+    [
+     "Paper towels",
+     "2 rolls",
+     "This one is messy"
+    ]
+   ],
+   "before": [
+    "Put one teaspoon of each liquid in small labelled cups for each group, plus two extra cups of syrup.",
+    "Mark a start line and a finish line 20 cm apart on each tray.",
+    "Try one tray. Prop the top end up 15 cm and check that the syrup creeps down.",
+    "Cover the desks with newspaper if you can."
+   ],
+   "hook": [
+    "The upside-down bottle",
+    "Hold a closed clear bottle of water and a closed bottle of golden syrup side by side. Turn both upside down together.",
+    "Watch the air bubble rise in each one. It shoots up in the water and crawls in the syrup.",
+    "Ask: \"Both are liquids. So what is the syrup doing differently? How could I speed it up without shaking it?\""
+   ],
+   "steps": [
+    "The Goo Race (12 min): Prop up the top end of the tray to a height of 15 cm. Do not change it again. Pour one teaspoon of water at the start line. Time it to the finish, 20 cm away. Wipe the tray. Do the same with the oil, washing-up liquid, ketchup and syrup. If one is still going at 60 seconds, stop and measure how far it got.",
+    "Warm the syrup (8 min): Stand one cup of syrup in warm water for 4 minutes. Keep the other cup at room temperature. Race the two side by side for 60 seconds. Measure how far each one went.",
+    "Work it out (5 min): Work out each speed: distance ÷ time. Rank the liquids from thinnest (1) to thickest (5)."
+   ],
+   "explain": "This is how much a liquid resists flowing. Thick liquids have a high viscosity. In syrup the particles cling together, so they slide past each other slowly. Warm particles move more, so they slide past each other more easily. It sits still until you push or shake it. Then it suddenly gets runny. Syrup is the thickest liquid we tested. Warming it makes it flow much faster.",
+   "expect": "Water and oil finish in a few seconds. Washing-up liquid is slower. Golden syrup is usually the slowest and may move only a few centimetres in a minute. Ketchup is hard to predict: it may stick and then slide as a lump. Warm syrup goes several times further than cool syrup.",
+   "tips": [
+    "Do the syrup race side by side, as it is the best moment of the class.",
+    "Ask students to guess the ranking before they pour."
+   ],
+   "safety": [
+    "Do not taste anything. These cups have been on lab desks.",
+    "Oil and washing-up liquid are very slippery. Wipe up spills at once.",
+    "Warm water should be 50 °C or less. The teacher pours it.",
+    "Keep washing-up liquid out of your eyes. Rinse with plenty of water if it gets in."
+   ],
+   "pack": "Wipe the trays with paper towels and put these in the bin. Do not pour oil or syrup down the sink. Wash the trays, wipe the desks and check the floor.",
+   "extension": "Does chilling do the opposite? Plan a test with cold syrup.",
+   "home": "Race water, washing-up liquid and ketchup down a tilted tray. Which is the most viscous?"
+  },
+  {
+   "n": 39,
+   "folder": "m39",
+   "title": "Glue Lab",
+   "icon": "🧴",
+   "strand": "Chemistry",
+   "colour": "#0f6e74",
+   "prep": 30,
+   "level": "Easy, with a day-before step",
+   "big": "Can you make a glue from food that is as strong as shop glue?",
+   "blurb": "Turn milk and flour into glue, then load test joints with water until they peel apart.",
+   "learn": [
+    "Make a glue from milk or flour.",
+    "Test the strength of three glues fairly.",
+    "Explain how a glue holds two surfaces together."
+   ],
+   "equipment": [
+    [
+     "Milk",
+     "600 ml",
+     "100 ml per group. Skimmed works best"
+    ],
+    [
+     "White vinegar",
+     "120 ml",
+     "20 ml per group"
+    ],
+    [
+     "Bread soda (sodium bicarbonate)",
+     "1 tub",
+     "½ teaspoon per group"
+    ],
+    [
+     "Plain flour",
+     "200 g",
+     "2 tablespoons per group"
+    ],
+    [
+     "PVA glue",
+     "1 small bottle",
+     "For the comparison joints"
+    ],
+    [
+     "Thin card",
+     "6 sheets",
+     "Strips 2 cm by 12 cm: 36 for your joints and 24 for the class"
+    ],
+    [
+     "Plastic cups with string handles",
+     "6",
+     "The load carrier"
+    ],
+    [
+     "Cups for mixing",
+     "18",
+     "3 per group"
+    ],
+    [
+     "Paper towels or cloths",
+     "2 rolls",
+     "To strain the curds"
+    ],
+    [
+     "Teaspoons and tablespoons",
+     "6 of each",
+     ""
+    ],
+    [
+     "Measuring cylinders (100 ml)",
+     "6",
+     ""
+    ],
+    [
+     "Clothes pegs and paper clips",
+     "24 of each",
+     ""
+    ],
+    [
+     "Trays",
+     "6",
+     "To catch the water"
+    ],
+    [
+     "Eye protection",
+     "24",
+     "For the vinegar and bread soda"
+    ]
+   ],
+   "before": [
+    "The day before: make a small batch of each glue. Glue 6 joints with flour glue, 6 with milk glue and 6 with PVA. Spread each glue on the last 3 cm of two card strips, press them together and leave the other ends free. Label them and dry overnight under a book.",
+    "Cut the extra strips for today. Make a hole in the free end of each strip for a paper clip.",
+    "Just before class: warm the milk to about 50 °C. It should be warm, not hot.",
+    "Check for milk allergy, wheat allergy and coeliac disease. If anyone has one, the class can skip that glue and make the other."
+   ],
+   "hook": [
+    "Milk that sticks",
+    "Pour a little vinegar into a glass of warm milk and stir slowly. White lumps appear in front of the class.",
+    "Lift out a lump and squeeze it. Say: \"People made glue from this long before you could buy it in a shop.\"",
+    "Pass round one of your dry milk glue joints. Ask: \"How much weight do you think this will hold?\""
+   ],
+   "steps": [
+    "Make your glue (11 min): Pair A, milk glue: stir 20 ml of vinegar into 100 ml of warm milk. Strain the lumps through a paper towel and squeeze them dry. Mix the lumps with ½ teaspoon of bread soda and 1 teaspoon of water until smooth. It will fizz. Pair B, flour glue: mix 2 tablespoons of flour with 2 tablespoons of water. Add a little more water until it is smooth.",
+    "Glue your own (3 min): Spread your glue on the last 3 cm of two card strips. Leave the other ends free. Press them together and hold with a peg. Write your names on it. Leave it to dry until next class.",
+    "Test the dry joints (11 min): Take the 3 dry joints your teacher made: milk, flour and PVA. Open the free ends into a T shape. Clip one free end to the edge of the desk. Hang the cup from the other end, just above the tray. Add water 20 ml at a time. Wait 5 seconds each time. 20 ml of water weighs 20 g. Record the load when the joint peels apart. Did the glue fail, or did the card tear?"
+   ],
+   "explain": "Vinegar is an acid. It makes a milk protein called casein clump into lumps. Bread soda cancels out the acid, and the casein turns into a sticky glue. Flour has starch and protein. With water they make a sticky paste. Wet glue soaks into tiny gaps in the card. When it dries, it grips both sides. You can make a real glue from milk or flour. Glue soaks into tiny gaps and grips when it dries.",
+   "expect": "PVA is usually the strongest and the most reliable. Milk glue often comes close. Flour glue holds, but results vary more. With a good glue, the top layer of the card may tear before the glue gives way. That means the glue was stronger than the card.",
+   "tips": [
+    "Open the next class with a five-minute test of the students' own joints.",
+    "Let groups name their glue and design a label."
+   ],
+   "safety": [
+    "Milk allergy: keep away from the milk glue. Coeliac disease or wheat allergy: keep away from the flour. Test the PVA joints at a separate table.",
+    "Do not taste anything. Wash your hands afterwards.",
+    "Wear eye protection with vinegar and bread soda. Rinse eyes with plenty of water if splashed.",
+    "Hang the load low over a tray and keep your feet clear. Wipe up water at once."
+   ],
+   "pack": "Put the curds, flour glue and wet towels in the bin and not in the sink. Pour the vinegar liquid away with plenty of water. Wash the cups, spoons and hands.",
+   "extension": "Which works best: card, wood or plastic? Plan a test with one glue.",
+   "home": "Glue two card strips with flour and water. Leave them overnight, then pull them apart. Compare with a shop glue."
+  },
+  {
+   "n": 40,
+   "folder": "m40",
+   "title": "Penguin Huddle",
+   "icon": "🐧",
+   "strand": "Biology",
+   "colour": "#4a7a1c",
+   "prep": 15,
+   "level": "Easy, with warm water",
+   "big": "How much warmer does a penguin stay in a huddle than on its own?",
+   "blurb": "Use test tubes of warm water as penguins and compare one alone with one in the middle of a huddle.",
+   "learn": [
+    "Model a huddle with tubes of warm water.",
+    "Measure cooling and draw a graph.",
+    "Explain how a smaller exposed surface saves heat."
+   ],
+   "equipment": [
+    [
+     "Test tubes",
+     "48",
+     "8 per group, all the same size"
+    ],
+    [
+     "Test tube racks or beakers",
+     "12",
+     "One to hold the huddle, one for the lone tube"
+    ],
+    [
+     "Strong elastic bands",
+     "12",
+     "2 per group"
+    ],
+    [
+     "Thermometers",
+     "18",
+     "3 per group. With 2, leave out the edge penguin"
+    ],
+    [
+     "Warm water",
+     "2 litres",
+     "Kettle and cold water, mixed to 60 °C"
+    ],
+    [
+     "Jugs",
+     "3",
+     "For the teacher to pour from"
+    ],
+    [
+     "Cotton wool",
+     "1 pack",
+     "To plug the tubes"
+    ],
+    [
+     "Dice or small cubes",
+     "48",
+     "8 per group"
+    ],
+    [
+     "Stopwatches",
+     "6",
+     ""
+    ],
+    [
+     "Paper towels",
+     "1 roll",
+     ""
+    ]
+   ],
+   "before": [
+    "Practise one huddle: hold 7 empty tubes together, with one in the middle and six around it. Put an elastic band near the top and another near the bottom.",
+    "Boil the kettle just before class. Mix with cold water in the jugs to reach 60 °C when you pour.",
+    "Check that the thermometers all read about the same at room temperature."
+   ],
+   "hook": [
+    "Count the cold sides",
+    "Hold up one cube. Ask how many of its sides touch the air: 6. So how many cold sides do 8 separate cubes have? 48.",
+    "Push the 8 cubes together into one big cube. Ask the class to count the outside faces now.",
+    "There are only 24. Say: \"Same penguins, half the cold sides. Let's see if it works with heat.\""
+   ],
+   "steps": [
+    "Build the huddle (5 min): Hold 7 empty tubes together, one in the middle and six around it. Fix them with two elastic bands. Stand the huddle in a beaker or rack. Stand the last tube on its own, well away from it. Your teacher fills every tube to the same level. Plug the tubes with cotton wool.",
+    "Watch them cool (14 min): Put thermometers in the lone tube, the middle tube and one edge tube. Record all three temperatures at the start and then every 2 minutes, for 12 minutes. While you wait, make other shapes with your 8 cubes. Which shape has the fewest outside faces?",
+    "Draw the graph (6 min): Plot three lines on one graph. Use a key. Work out the drop for each penguin: start minus finish."
+   ],
+   "explain": "Heat always moves from a warm place to a colder one. A lone penguin has cold air on every side, so it loses heat fast. Neighbours are warm too, so little heat is lost where they touch. The edge is colder than the middle, so penguins keep moving through the huddle. Huddling cuts down the surface that touches cold air. The middle stays warmest.",
+   "expect": "The lone tube cools fastest, the middle tube cools slowest and the edge tube is in between. The gap grows over the 12 minutes. The size of the gap depends on the tubes and the room.",
+   "tips": [
+    "Fill one group at a time. Each group starts its clock when its own tubes are full.",
+    "Put the lone tube on the same desk but at least 20 cm from the huddle.",
+    "If you did Mission 10, Keep It Hot, ask what a penguin's feathers do."
+   ],
+   "safety": [
+    "Only the teacher pours the water. Water at 60 °C can scald within seconds.",
+    "Keep the tubes in a rack or beaker, in the middle of the desk. Never carry full tubes around.",
+    "If someone is splashed, cool the skin under cool running water for 20 minutes and get help.",
+    "If a tube or thermometer breaks, tell your teacher. Do not touch the glass."
+   ],
+   "pack": "The teacher empties the tubes when they are cool. Dry the tubes, count the thermometers and collect the cubes.",
+   "extension": "Would a bigger huddle work better? Use cubes to compare 8, 27 and 64 penguins.",
+   "home": "Use 8 sugar cubes as penguins. Count the outside faces when they are apart, in a line and in a block. Which shape is best?"
+  },
+  {
+   "n": 41,
+   "folder": "m41",
+   "title": "Paper Bones",
+   "icon": "🦴",
+   "strand": "Biology",
+   "colour": "#4a7a1c",
+   "prep": 10,
+   "level": "Very easy",
+   "big": "Is a hollow bone stronger than a solid one made from the same material?",
+   "blurb": "Roll the same sheet of paper into a solid bone and a hollow bone, then load them until they bend.",
+   "learn": [
+    "Compare a hollow and a solid bone with the same mass.",
+    "Load each one in equal steps until it fails.",
+    "Explain why shape matters as much as material."
+   ],
+   "equipment": [
+    [
+     "A4 paper (80 g)",
+     "42 sheets",
+     "5 per group plus spares"
+    ],
+    [
+     "Masking tape",
+     "3 rolls",
+     "Two groups share a roll"
+    ],
+    [
+     "Thick markers or glue sticks",
+     "6",
+     "About 2.5 cm wide, to roll the hollow bones on"
+    ],
+    [
+     "Empty 2 litre milk cartons with handles",
+     "6",
+     "Rinsed, to hold the load"
+    ],
+    [
+     "String",
+     "6 m",
+     "1 m per group"
+    ],
+    [
+     "Measuring jugs or cylinders (100 ml)",
+     "6",
+     ""
+    ],
+    [
+     "Bottles of water",
+     "6",
+     "2 litres per group"
+    ],
+    [
+     "Basins or trays",
+     "6",
+     "To catch the carton and spills"
+    ],
+    [
+     "Rulers",
+     "6",
+     ""
+    ],
+    [
+     "Paper towels",
+     "1 roll",
+     ""
+    ]
+   ],
+   "before": [
+    "Collect six 2 litre milk cartons and rinse them well.",
+    "Make one hollow bone and one solid bone so you can show the class.",
+    "Set pairs of desks 20 cm apart with a basin on the floor between them."
+   ],
+   "hook": [
+    "Which bone would you pick?",
+    "Hold up a sheet of A4. Let it flop over. Ask: \"Could this hold up a carton of water?\"",
+    "Roll one sheet around a marker to make a tube. Roll another as tightly as you can to make a thin rod. Tape both.",
+    "Ask: \"Same paper, same weight. One is solid and one is full of air. Which would you want in your leg?\" Take a vote."
+   ],
+   "steps": [
+    "Make the bones (6 min): Hollow bone: roll one A4 sheet around a thick marker, starting from a long side. Tape it in three places and slide the marker out. Solid bone: roll another sheet from a long side, as tightly as you can. Tape it in the same three places. Measure how wide each bone is.",
+    "Load them (10 min): Lay a bone across a 20 cm gap between two desks. Tie the carton to the middle with string, just above the basin. Add water 100 ml at a time. Each 100 ml weighs 100 g. Wait 5 seconds each time. Write down the load when the bone bends or folds. Test the other bone.",
+    "Build a better bone (9 min): Use ONE new sheet and up to 30 cm of tape. Change the width, the shape or what is inside. Load it in the same way. Did you beat your first two bones?"
+   ],
+   "explain": "When a bone bends, one side is squashed and the other side is stretched. The middle does very little. The outside does nearly all the work. A tube puts all its material near the outside, so it is stiffer for the same weight. Your leg bones are tubes too. The space inside is filled with marrow. A hollow bone is stronger than a solid one of the same weight, because its material is near the outside.",
+   "expect": "The hollow bone usually holds clearly more than the solid one. The hollow bone fails suddenly when its wall folds in under the string. The solid one sags slowly.",
+   "tips": [
+    "Keep a class record for the strongest single-sheet bone.",
+    "Bring in a photo of a bone cut across, to show the space in the middle."
+   ],
+   "safety": [
+    "Keep feet and hands out from under the load. It will drop.",
+    "Hang the carton just above the basin, so that it only falls a few centimetres.",
+    "Wipe up spilled water straight away.",
+    "Use scissors with care, and keep the gap between desks clear of bags."
+   ],
+   "pack": "Pour the water away, dry the floor and recycle the paper. Keep the cartons and string for next time.",
+   "extension": "Does the shape matter? Compare a round, a square and a triangular tube made from one sheet each.",
+   "home": "Roll one sheet into a tube and one into a tight rod. Lay each across a gap and hang a light bag from it. Which holds more?"
   }
  ],
  "programme": [
@@ -1134,35 +4151,35 @@
    "file": "programme-guide.pdf",
    "icon": "📘",
    "title": "Programme guide for teachers",
-   "note": "How to run the whole set",
+   "note": "How to run a mission programme, written for Missions 1 to 11",
    "teacher": 1
   },
   {
    "file": "equipment-lists.pdf",
    "icon": "🧰",
    "title": "Equipment lists",
-   "note": "Shopping list and a kit list for each mission box",
+   "note": "Shopping list and kit lists for Missions 1 to 11",
    "teacher": 1
   },
   {
    "file": "printing-checklist.pdf",
    "icon": "🖨️",
    "title": "Printing checklist",
-   "note": "What to print, and how many",
+   "note": "What to print, and how many, for Missions 1 to 11",
    "teacher": 1
   },
   {
    "file": "physics-passport.pdf",
    "icon": "🛂",
    "title": "Physics passport",
-   "note": "Stamp page for all 11 missions",
+   "note": "Stamp page for Missions 1 to 11",
    "teacher": 0
   },
   {
    "file": "certificates.pdf",
    "icon": "🏅",
    "title": "Certificates",
-   "note": "For 6 missions, and gold for 11",
+   "note": "For any 6 of Missions 1 to 11, and gold for all 11",
    "teacher": 0
   },
   {
@@ -1190,7 +4207,7 @@
    "file": "ty-missions-all.zip",
    "icon": "📦",
    "title": "Everything in one download",
-   "note": "All 11 missions with answer keys (zip, 15 MB)",
+   "note": "Missions 1 to 11 with answer keys (zip, 15 MB)",
    "teacher": 1
   }
  ]

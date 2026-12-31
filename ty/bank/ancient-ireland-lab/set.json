@@ -1,0 +1,1501 @@
+{
+ "id": "ancient-ireland-lab",
+ "title": "Ancient Ireland Lab",
+ "kind": "module",
+ "icon": "🏺",
+ "blurb": "Eight weeks at the Drumcarra dig. Crews uncover layers, sort bones, date finds, test bog water, catch the Newgrange sunrise and drag megaliths, all to work out which of six ancient finds is a fake.",
+ "big_idea": "Objects can't talk, but science lets us ask them questions.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Teacher guide",
+   "note": "How to run the module, week by week, with sources",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Shopping list and a list for each lesson",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print and how many",
+   "teacher": true
+  },
+  {
+   "file": "safety-notes.pdf",
+   "title": "Safety and wellbeing notes",
+   "note": "All eight lessons in one place",
+   "teacher": true
+  },
+  {
+   "file": "dig-diary.pdf",
+   "title": "Dig diary",
+   "note": "One per student, kept for all eight lessons",
+   "teacher": false
+  },
+  {
+   "file": "role-cards.pdf",
+   "title": "Crew role cards",
+   "note": "One set per crew",
+   "teacher": false
+  },
+  {
+   "file": "leaderboard.pdf",
+   "title": "Leaderboard (A3)",
+   "note": "Class poster for points and ranks",
+   "teacher": false
+  },
+  {
+   "file": "timeline-poster.pdf",
+   "title": "Ireland timeline (A3)",
+   "note": "For the classroom wall",
+   "teacher": false
+  },
+  {
+   "file": "support-pack.pdf",
+   "title": "Support pack",
+   "note": "One extra-help page per lesson",
+   "teacher": false
+  },
+  {
+   "file": "keywords.pdf",
+   "title": "Key words list",
+   "note": "Every key word in the module",
+   "teacher": false
+  },
+  {
+   "file": "career-cards.pdf",
+   "title": "Career cards",
+   "note": "Eight jobs that use these skills",
+   "teacher": false
+  },
+  {
+   "file": "invitation.pdf",
+   "title": "Museum night invitation",
+   "note": "For guests in lesson 8",
+   "teacher": false
+  },
+  {
+   "file": "quiz.pdf",
+   "title": "End-of-module quiz",
+   "note": "16 questions. Hidden from students online, because it gives away the fake",
+   "teacher": true
+  },
+  {
+   "file": "quiz-answers.pdf",
+   "title": "Quiz answers",
+   "note": "Answers and marking",
+   "teacher": true
+  },
+  {
+   "file": "rubric.pdf",
+   "title": "Museum stand rubric",
+   "note": "For lesson 8",
+   "teacher": false
+  },
+  {
+   "file": "portfolio-reflection.pdf",
+   "title": "Portfolio reflection",
+   "note": "For the TY portfolio",
+   "teacher": false
+  },
+  {
+   "file": "certificate.pdf",
+   "title": "Certificate",
+   "note": "One per student",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "title": "The Mini Dig",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 40,
+   "laptops": false,
+   "big": "How can a pile of soil tell you what happened first?",
+   "blurb": "Crews dig a box of buried layers one spoon at a time, record every find and work out the order of events. Then they meet six objects from Drumcarra, and learn that one of them is a fake.",
+   "learn": [
+    "Dig in layers and record where each find came from.",
+    "Use the order of layers to work out what is older.",
+    "Explain why digging without a plan destroys evidence."
+   ],
+   "hook": [
+    "The bin that tells the time",
+    "Hold up a clear bin or box that you filled in order: yesterday's newspaper, a lunch bag, a worksheet, a tissue box, today's post on top.",
+    "Ask: \"Which of these went in first? How do you know?\"",
+    "Say: \"You have just done archaeology. Older things are usually lower down. Usually.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The bin that tells the time. Students put five pieces of clean rubbish in order."
+    ],
+    [
+     "5–13",
+     "Welcome to Drumcarra",
+     "Form six crews. Share out roles, read the letter and look at the site plan."
+    ],
+    [
+     "13–37",
+     "The mini dig",
+     "Crews dig the box one layer at a time, record each find and draw the side view."
+    ],
+    [
+     "37–45",
+     "What happened here?",
+     "Crews put the events in order and explain the coin at the bottom."
+    ],
+    [
+     "45–53",
+     "The six finds",
+     "Hand out find file 1. Each crew adopts one find for the museum and scores all six for suspicion."
+    ],
+    [
+     "53–57",
+     "If you find something real",
+     "What the law says, and why."
+    ],
+    [
+     "57–60",
+     "Exit ticket",
+     "Exit ticket and find points. Stack the boxes."
+    ]
+   ],
+   "equipment": [
+    [
+     "Clear plastic boxes, about 5 litres",
+     "6",
+     "Shoebox size, at least 12 cm deep"
+    ],
+    [
+     "Play sand",
+     "20 kg",
+     "For layer 3, and to mix into layers 1 and 2"
+    ],
+    [
+     "Tea leaves, used and dried",
+     "From about 60 tea bags",
+     "Mixed into sand for the dark layer 2"
+    ],
+    [
+     "Small gravel or fish-tank stones",
+     "1.5 kg",
+     "Mixed into sand for the topsoil, layer 1"
+    ],
+    [
+     "Plastic spoons and small paintbrushes",
+     "12 of each",
+     "Spoons for lifting, brushes for cleaning"
+    ],
+    [
+     "Things to bury",
+     "6 sets",
+     "For each box: 3 bits of terracotta flowerpot with sanded edges, 1 burnt twig, 2 buttons, 1 bottle cap, 1 coin"
+    ],
+    [
+     "String and tape, or a marker",
+     "1 roll",
+     "To divide each box into 6 squares"
+    ],
+    [
+     "Rulers and paper plates",
+     "6 and 18",
+     "One plate for each layer's finds"
+    ],
+    [
+     "Newspaper and a dustpan",
+     "1 pile, 1",
+     "To cover the desks"
+    ]
+   ],
+   "before": [
+    "Build each box from the bottom. Layer 3: 3 cm of plain sand, with the pot pieces and the burnt twig. Layer 2: 3 cm of sand mixed with tea leaves, with the two buttons. Layer 1: 3 cm of sand mixed with gravel, with the bottle cap.",
+    "Add the pit. Push a cardboard tube down through all the layers to the bottom, near one side of the box so that it shows. Spoon out the soil inside, drop in the coin, fill the tube with layer 1 mix and pull it out.",
+    "Damp each layer lightly so that it holds its shape. Mark the top edge into 6 squares, A1 to B3.",
+    "Print find file 1, the dig diary and the role cards. Keep the crews the same for all eight lessons.",
+    "Fill a clear bin or box with five pieces of clean rubbish, in order."
+   ],
+   "safety": [
+    "Sand the edges of the pot pieces. No glass, nails or sharp metal in the boxes.",
+    "Use play sand and keep it damp so that there is no dust. Don't use garden soil or compost.",
+    "No blowing on the sand. Wipe up spills, because sand on a hard floor is slippery.",
+    "Wash hands after the dig."
+   ],
+   "explain": "Soil and rubbish build up over time, so a lower layer is usually older than the one on top. Archaeologists call this the law of superposition. But people also dig holes. A pit is always newer than every layer it cuts through, even if it goes deeper than all of them. That is why archaeologists record the exact place of each find before they lift it. Once it is dug, that evidence is gone for ever.",
+   "expect": "Order of events: yellow sand with the broken pot and burnt twig, then the dark layer with buttons, then the topsoil with the bottle cap, then the pit and its coin. The coin is one of the deepest finds and also the newest. The clue is that the soil around it is the gravelly topsoil mix. Crews that dig straight down miss this. That is useful too: let them explain what they can no longer prove. The Axe is the most suspected find in week 1 because it was in the ploughsoil. Don't correct them yet. A plough can lift old things to the top.",
+   "tips": [
+    "Walk around with a stop sign for anyone digging a hole. Say: \"Layer 1 must be on a plate before you touch layer 2.\"",
+    "No time to build six boxes? Make three and let two crews share, one from each side.",
+    "Keep the boxes for another class. Only the pits need to be rebuilt.",
+    "Do not tell anyone which find is the fake. The answer is in the sealed lab report for lesson 8."
+   ],
+   "extension": "Real archaeologists give every layer, pit and wall its own number. Draw a chart for your box with the newest at the top, joined by lines to whatever it sits on or cuts.",
+   "home": "Put the layers, pits and wall in a drawing in order, then map the layers in a real bin or drawer.",
+   "keywords": [
+    [
+     "Archaeology",
+     "Finding out about people in the past from the things they left behind."
+    ],
+    [
+     "Artefact",
+     "An object made or used by people."
+    ],
+    [
+     "Layer",
+     "A band of soil that built up at one time."
+    ],
+    [
+     "Context",
+     "Exactly where a find was, and what was around it."
+    ],
+    [
+     "Excavate",
+     "To dig carefully and record what you find."
+    ]
+   ],
+   "folder": "L01",
+   "extras": [
+    {
+     "file": "find-file.pdf",
+     "title": "Find file 1: the letter from Drumcarra",
+     "note": "One per crew. Give out near the end",
+     "teacher": false
+    },
+    {
+     "file": "dig-box-recipe.pdf",
+     "title": "Dig box recipe",
+     "note": "How to build the six boxes",
+     "teacher": true
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Bone Detectives",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "What can a heap of old bones tell you about how people lived?",
+   "blurb": "Crews scratch clay with different tools to learn who left which mark. Then they sort a bag of 24 bones, count the animals and work out what the farmers of Drumcarra were really after.",
+   "learn": [
+    "Tell cut marks, saw marks and tooth marks apart.",
+    "Identify animals from their bones and work out the smallest number there could have been.",
+    "Use the ages of cattle to work out how a farm was run."
+   ],
+   "hook": [
+    "The dinner bin of AD 800",
+    "Say: \"This is a bin from a farm 1,200 years ago. There's no writing in it, no photos and no phone. Only bones.\"",
+    "Show the slide of the bones. Ask: \"What could you find out about this family?\"",
+    "Collect ideas on the board: food, money, pets, tools, weather. Come back to the list at the end."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The dinner bin of AD 800. Collect ideas about what bones can show."
+    ],
+    [
+     "5–9",
+     "Briefing",
+     "Change roles. Show the four tools and the bone guide."
+    ],
+    [
+     "9–22",
+     "Who made that mark?",
+     "Crews scratch clay with four tools, draw each mark and match them to the mystery bones."
+    ],
+    [
+     "22–39",
+     "The bone bag",
+     "Crews sort 24 bone cards and work out the smallest number of each animal."
+    ],
+    [
+     "39–47",
+     "Milk or meat?",
+     "Crews use the ages of the cattle jaws to decide what the farm was for."
+    ],
+    [
+     "47–55",
+     "Find file 2",
+     "Look at the six finds under the lens. Update the suspicion scores."
+    ],
+    [
+     "55–60",
+     "Exit ticket",
+     "Exit ticket, find points and tidy."
+    ]
+   ],
+   "equipment": [
+    [
+     "Modelling clay",
+     "600 g",
+     "About 100 g a crew, rolled into a flat slab"
+    ],
+    [
+     "Butter knives",
+     "6",
+     "Stands in for a sharp blade"
+    ],
+    [
+     "Plastic forks, snapped to leave two middle prongs",
+     "6",
+     "The mouse's teeth. File off sharp ends"
+    ],
+    [
+     "Wide hair combs or strips of corrugated card",
+     "6",
+     "The saw. Drag it sideways to make a flat, stepped groove"
+    ],
+    [
+     "Pencils with blunt points",
+     "6",
+     "The dog's teeth"
+    ],
+    [
+     "Bone bag cards",
+     "6 sets",
+     "Print and cut up. One bag per crew"
+    ],
+    [
+     "Bone guide and mystery marks",
+     "6",
+     "One per crew"
+    ],
+    [
+     "Hand lenses",
+     "6",
+     "Optional"
+    ]
+   ],
+   "before": [
+    "Print and cut up the bone bags. Put each set of 24 in an envelope.",
+    "Snap and file the forks.",
+    "Roll the clay into slabs about 1 cm thick.",
+    "Print find file 2."
+   ],
+   "safety": [
+    "Use butter knives only, on the clay and never on anything else.",
+    "The bones are printed cards, so nobody has to handle real ones. Mention at the start that the lesson is about farm animals and food.",
+    "Some students don't eat meat, or don't eat beef or pork. Keep to the facts and avoid jokes about diets."
+   ],
+   "explain": "Bones keep a record. A knife leaves a thin V-shaped cut, a saw leaves a flat groove, and a mouse leaves pairs of parallel grooves. To count animals, archaeologists use the part that turns up most. One cow has one left lower jaw, so five left jaws mean at least five cows. This is called the minimum number of individuals. Age matters too. Farms that want milk often kill many calves young and keep the cows until they are old. Farms that want meat keep most cattle until they are fully grown.",
+   "expect": "Marks: 1 is a mouse or rat, 2 is a saw, 3 is a knife, 4 is a dog. Bone bag: cattle, 5 left jaws and 4 right, so at least 5. Pigs, 2 left and 1 right, so at least 2. Sheep, 2 left and 3 right, so at least 3. One dog. The antler counts as 0 deer, because stags drop their antlers every year and someone may simply have picked it up. Ages: 3 of the 5 left cow jaws are calves and 2 are old, with no young adults. That fits a dairy farm. The chart on the slide is real data from Dún Ailinne, Co. Kildare: 9 calves, 1 young adult and 7 old animals. Dún Ailinne was an Iron Age ceremonial site, so it's older than our farm.",
+   "tips": [
+    "Have crews sort the cards into animals first, then parts, then left and right.",
+    "The usual mistake is adding left and right jaws to get nine cows. Ask: \"How many left jaws do you have?\"",
+    "If a crew says two deer or one deer, ask: \"Does a stag need to die to leave an antler?\""
+   ],
+   "extension": "A person's height is roughly 3.7 times the length of their thigh bone. An archaeologist measures a thigh bone 45 cm long. About how tall was the person? (45 × 3.7 = about 167 cm.) Why is it only a rough answer?",
+   "home": "Work out the smallest number of animals from a bone list, then plan what your own bin will tell people in 1,000 years.",
+   "keywords": [
+    [
+     "Cut mark",
+     "A thin V-shaped line left by a blade."
+    ],
+    [
+     "Gnawing",
+     "Marks left by an animal's teeth."
+    ],
+    [
+     "Minimum number",
+     "The smallest number of animals that could have left the bones."
+    ],
+    [
+     "Dairying",
+     "Keeping animals for their milk."
+    ],
+    [
+     "Zooarchaeologist",
+     "A scientist who studies animal bones from the past."
+    ]
+   ],
+   "folder": "L02",
+   "extras": [
+    {
+     "file": "bone-bag.pdf",
+     "title": "The bone bag",
+     "note": "One set of 24 cards per crew. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "bone-guide.pdf",
+     "title": "Bone guide",
+     "note": "One per crew",
+     "teacher": false
+    },
+    {
+     "file": "mystery-marks.pdf",
+     "title": "Mystery marks",
+     "note": "One per crew",
+     "teacher": false
+    },
+    {
+     "file": "find-file.pdf",
+     "title": "Find file 2: under the lens",
+     "note": "One per crew. Give out near the end",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "How Old Is It?",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "How do you find the birthday of something with no date on it?",
+   "blurb": "Crews slide tree-ring strips along a master record until the patterns lock, and date an ancient road to a single year. Then they read a carbon-14 graph to find the ages of the Drumcarra finds.",
+   "learn": [
+    "Match tree-ring patterns to find the exact year a tree was cut.",
+    "Read a graph to turn the carbon-14 left into an age.",
+    "Choose the right dating method for each object."
+   ],
+   "hook": [
+    "The tree that remembers",
+    "Show the ring strip on the slide, or a real slice of a branch.",
+    "Ask: \"One ring grows each year. Wide ring, good year. Narrow ring, hard year. Which was this tree's worst year?\"",
+    "Say: \"Every oak in the area had the same bad year. That is how we can read a date from a plank.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The tree that remembers. Find its worst year."
+    ],
+    [
+     "5–10",
+     "How it works",
+     "Explain overlapping patterns with the slide."
+    ],
+    [
+     "10–30",
+     "Date the bog road",
+     "Crews cut out five strips, slide them along the master record and date the timbers."
+    ],
+    [
+     "30–35",
+     "Fold the clock",
+     "Model carbon-14 by folding a strip of paper in half, again and again."
+    ],
+    [
+     "35–47",
+     "Read the graph",
+     "Crews find the ages of four finds."
+    ],
+    [
+     "47–55",
+     "Find file 3",
+     "Place the finds on the timeline and update the suspicion scores."
+    ],
+    [
+     "55–60",
+     "Exit ticket",
+     "Exit ticket and find points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Master ring record and timber strips",
+     "6 sets",
+     "Print at 100%. One set per crew"
+    ],
+    [
+     "Scissors",
+     "12",
+     ""
+    ],
+    [
+     "Rulers",
+     "12",
+     "For reading the graph"
+    ],
+    [
+     "Carbon-14 graph",
+     "12",
+     "One between two. It is also on the worksheet"
+    ],
+    [
+     "Strips of paper, about 30 cm long",
+     "24",
+     "For folding the clock"
+    ],
+    [
+     "Calculators",
+     "6",
+     "Only for the stretch task"
+    ],
+    [
+     "A slice of a branch",
+     "1",
+     "Optional, for the hook"
+    ]
+   ],
+   "before": [
+    "Print the ring strips at 100%, not 'fit to page'. If the size changes, the strips and the master must change together.",
+    "Check that the wide and narrow rings are clear on your printer. Dark black and white works well.",
+    "Print find file 3."
+   ],
+   "safety": [
+    "Take care with scissors. Nothing else in this lesson is hazardous.",
+    "Some faiths and families hold other views about the age of the Earth. Teach the method and the evidence with respect."
+   ],
+   "explain": "An oak grows one ring a year, and the weather makes that ring wide or narrow. Trees in the same region share the same pattern, like a barcode. Scientists in Belfast joined overlapping timbers into an oak record more than 7,000 years long. Match your plank to the record and you can read its years. If the bark is still on, the last ring gives the year the tree was cut. Carbon dating works on anything that was once alive. Living things take in a little carbon-14. After death it slowly breaks down, and half is gone every 5,730 years. The amount left tells you the age.",
+   "expect": "Timber P runs from 228 to 195 BC, Q from 205 to 172 BC, R from 188 to 160 BC and S from 180 to 151 BC. Only S has bark, so only S gives the cutting year, 151 BC. The other three lost their outer rings when they were trimmed, so they can only say 'after this year'. Timber T fits nowhere. It is a modern fence post. Carbon-14: the Pot (51% left) is about 5,600 years old, the Butter (75%) about 2,400, the Comb (86%) about 1,250 and the Cloth (88%) about 1,050. Accept answers within 200 years. The Axe is stone, so it has no carbon-14 clock. The lab could not date the Figure because glue had spoiled the sample.",
+   "tips": [
+    "Tell crews to look for three narrow rings in a row, or one very wide ring beside a very narrow one.",
+    "If a crew is stuck, tell them that P starts near the left end of the master.",
+    "Let crews struggle with T for a while. \"It doesn't fit\" is a real result.",
+    "Real labs turn a carbon-14 result into calendar years using a correction curve based on tree rings. The two methods check each other."
+   ],
+   "extension": "Work out an exact age without the graph. How many half-lives have passed if 25% is left? (Two, so 11,460 years.) What about 12.5%? (Three, so 17,190 years.)",
+   "home": "Match a short ring pattern by eye, then read four ages from the carbon-14 graph.",
+   "keywords": [
+    [
+     "Tree ring",
+     "The wood a tree adds in one year."
+    ],
+    [
+     "Dendrochronology",
+     "Dating wood by matching its ring pattern."
+    ],
+    [
+     "Carbon-14",
+     "A type of carbon that slowly breaks down after a living thing dies."
+    ],
+    [
+     "Half-life",
+     "The time it takes for half of it to be gone. For carbon-14 it's 5,730 years."
+    ],
+    [
+     "Organic",
+     "Made from something that was once alive."
+    ]
+   ],
+   "folder": "L03",
+   "extras": [
+    {
+     "file": "ring-strips.pdf",
+     "title": "Tree-ring record and timbers",
+     "note": "One per crew. Print at 100%",
+     "teacher": false
+    },
+    {
+     "file": "find-file.pdf",
+     "title": "Find file 3: results from the dating lab",
+     "note": "One per crew. Give out near the end",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Secrets of the Bog",
+   "topic": "Chemistry",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 25,
+   "laptops": false,
+   "big": "How can skin last for 2,000 years when the bones inside it disappear?",
+   "blurb": "Crews test what bog water does to shell, wool and apple, handle a bone that bends, and use real evidence to find out who three of Ireland's bog bodies were.",
+   "learn": [
+    "Explain how acid and a lack of oxygen preserve some things and destroy others.",
+    "Run a fair test to compare four liquids.",
+    "Use evidence to describe a person from the past with respect."
+   ],
+   "hook": [
+    "A call to the Gardaí",
+    "Say: \"August 2011. A man is working a peat machine in Co. Laois. He sees legs in the peat and stops the machine. Experts are called. Who do you ring first?\"",
+    "Take answers. Then say: \"The State Pathologist went to look. He had been there for about 4,000 years.\"",
+    "Pause. Remind the class that he was a real person and that we talk about him with respect."
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "A call to the Gardaí. Set the tone: these were real people."
+    ],
+    [
+     "6–10",
+     "Briefing",
+     "Show the four liquids. Cut the apple and start the oxygen test."
+    ],
+    [
+     "10–27",
+     "The bog lab",
+     "Crews test shell and wool in four liquids and handle the bendy bone."
+    ],
+    [
+     "27–42",
+     "Case files",
+     "Crews study three real bog bodies and sort facts from guesses."
+    ],
+    [
+     "42–48",
+     "What did the bog do?",
+     "Check the apple and the shells. Agree on the explanation."
+    ],
+    [
+     "48–55",
+     "Find file 4",
+     "Test the stories of the finds from the bog. Update the suspicion scores."
+    ],
+    [
+     "55–60",
+     "Exit ticket",
+     "Exit ticket, find points and clean up."
+    ]
+   ],
+   "equipment": [
+    [
+     "White vinegar",
+     "1 litre",
+     "Stands in for bog acid. It is stronger than a real bog, so it works faster"
+    ],
+    [
+     "Strong black tea, cooled",
+     "1 litre",
+     "6 bags. Stands in for the brown tannins"
+    ],
+    [
+     "Clear plastic cups",
+     "36",
+     "Per crew: four for the shells, two for the apple"
+    ],
+    [
+     "Clean, dry eggshell",
+     "About 6 shells",
+     "Washed, then baked at 100 °C for 15 minutes. Stands in for bone mineral"
+    ],
+    [
+     "White wool yarn",
+     "2 m",
+     "5 cm pieces. Wool is animal hair"
+    ],
+    [
+     "Apples",
+     "2",
+     "9 thin slices from each, cut just before use"
+    ],
+    [
+     "pH paper",
+     "1 book",
+     "Four strips per crew"
+    ],
+    [
+     "Chicken leg bones",
+     "4",
+     "Two soaked in vinegar, two plain"
+    ],
+    [
+     "Tweezers, paper towels",
+     "6, 1 roll",
+     ""
+    ],
+    [
+     "Safety glasses and disposable gloves",
+     "24 of each",
+     "Use nitrile gloves, not latex"
+    ]
+   ],
+   "before": [
+    "Five to seven days before: boil and scrub four chicken leg bones. Put two in a jar of vinegar and change the vinegar on day 3. The lid must be loose, because gas is given off. Keep two dry.",
+    "Bake the clean eggshells and break them into pieces the size of a thumbnail.",
+    "Make the tea and let it cool.",
+    "On the day, rinse the bendy bones well and put them on a tray.",
+    "Read the case files. Decide if any student needs a quiet word before class."
+   ],
+   "safety": [
+    "This lesson is about people who died, and some died violently. Tell the class in advance. Leave out the violence unless students ask, and keep it factual. Let anyone step out or work on the lab part only.",
+    "Be aware of recent bereavements.",
+    "Eggs and wool can cause allergies. Check first, and use chalk instead of eggshell if you need to.",
+    "Wear glasses and gloves with the vinegar and the bones. Bin the bones and shells afterwards. Wash hands. No tasting.",
+    "Do not seal the jar of vinegar and bone. Gas could build up."
+   ],
+   "explain": "A raised bog is cold, acidic and has almost no oxygen. The microbes that rot things need better conditions than that, so skin, hair, wool, leather and even butter can survive. Sphagnum moss also releases chemicals that tan skin, a bit like making leather. But acid dissolves the mineral in bone, which is calcium phosphate. What is left is soft and bendy, or gone. So a bog often keeps the outside of a person and loses the skeleton. In a dry, chalky soil it is the other way round.",
+   "expect": "Vinegar, pH about 3: lots of bubbles on the shell. Vinegar and tea together: bubbles, and brown wool. Tea alone, pH about 5: few or no bubbles, but the wool goes brown. Water: no change. The wool stays strong in all four. The apple slice in air goes brown in about 20 minutes, and the ones under water or under vinegar stay much paler. Browning isn't rotting, but it shows a reaction that needs oxygen. The bendy bone bends because the acid has removed its mineral and left the protein. Eggshell is calcium carbonate and bone is mostly calcium phosphate, so the shell is a model that reacts faster. Case files: Old Croghan Man is the very tall one with cared-for nails, Clonycavan Man is the one with imported hair gel, and Cashel Man is the oldest.",
+   "tips": [
+    "Use the same size of shell and the same amount of liquid in every cup. Ask crews to tell you why.",
+    "Put the bendy bone and the plain bone on one tray. Ask students to describe them before you explain.",
+    "Crews love the hair gel. Use it to ask: \"What does it tell us about trade?\"",
+    "The museum's display is thoughtful and is free to visit. If your class goes, use the respect rules on the slide."
+   ],
+   "extension": "Some bogs are fed by lime-rich groundwater and are not acidic. They are called fens. Predict what would happen to a body, a bone comb and a leather shoe in a fen. (Bone does much better there. Leather can still survive if there's no oxygen.)",
+   "home": "Test an apple slice for the oxygen effect, then solve a bog puzzle.",
+   "keywords": [
+    [
+     "Raised bog",
+     "A dome of wet peat, fed only by rain. It is acidic."
+    ],
+    [
+     "Sphagnum",
+     "The moss that builds bogs and makes them acidic."
+    ],
+    [
+     "pH",
+     "A scale for how acidic something is. Below 7 is acidic."
+    ],
+    [
+     "Tannin",
+     "A brown chemical that turns skin into leather."
+    ],
+    [
+     "Preserve",
+     "To stop something from rotting."
+    ]
+   ],
+   "folder": "L04",
+   "extras": [
+    {
+     "file": "case-files.pdf",
+     "title": "Case files: three people from the bog",
+     "note": "One set per crew",
+     "teacher": false
+    },
+    {
+     "file": "find-file.pdf",
+     "title": "Find file 4: did it really come from the bog?",
+     "note": "One per crew. Give out near the end",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Newgrange's Light",
+   "topic": "Earth and space",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "How do you build a room that the sun can enter on only a few mornings a year?",
+   "blurb": "Crews build a card model of a passage tomb with a roof box, then hunt for the exact spot where a torch 'sun' can light the back wall. A sunrise graph shows why it has to be midwinter.",
+   "learn": [
+    "Build and test a model of Newgrange's passage and roof box.",
+    "Explain why the sunrise moves along the horizon through the year.",
+    "Plot and read a graph of sunrise direction."
+   ],
+   "hook": [
+    "Seventeen minutes",
+    "Turn off the lights and close the blinds. Say: \"You're in a stone room. It's 21 December, just before nine in the morning. It has been dark in here for a year.\"",
+    "Shine a thin torch beam slowly across the floor. Say nothing for ten seconds.",
+    "Say: \"That lasts for about 17 minutes. The people who planned it had no metal, no writing and no wheel. How did they do it?\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Seventeen minutes. A dark room and one beam of light."
+    ],
+    [
+     "5–21",
+     "Build the tomb",
+     "Crews cut, fold and tape the card model. Check the floor slopes up."
+    ],
+    [
+     "21–36",
+     "Catch the sun",
+     "Crews move the torch up, down and sideways, and record when light hits the target."
+    ],
+    [
+     "36–46",
+     "Why midwinter?",
+     "Crews plot the direction of sunrise for each month."
+    ],
+    [
+     "46–54",
+     "Find file 5",
+     "Look closely at the spiral on the Figure. Update the suspicion scores."
+    ],
+    [
+     "54–60",
+     "Exit ticket",
+     "Exit ticket, find points and tidy."
+    ]
+   ],
+   "equipment": [
+    [
+     "Tomb template, on card",
+     "6 sets of 3 pages",
+     "160 gsm card or heavier. Print at 100%"
+    ],
+    [
+     "Scissors and clear tape",
+     "12, 6 rolls",
+     ""
+    ],
+    [
+     "Small torches",
+     "6",
+     "LED torches. Not phones"
+    ],
+    [
+     "Tinfoil",
+     "1 roll",
+     "To cover each torch, with one pencil-sized hole in the middle"
+    ],
+    [
+     "Rulers, 30 cm",
+     "12",
+     "One stands upright to measure the height of the torch"
+    ],
+    [
+     "Books or boxes",
+     "A few per crew",
+     "To hold the torch steady at each height"
+    ],
+    [
+     "Black paper",
+     "6 sheets",
+     "Optional. Cover the roof if light leaks through the card"
+    ]
+   ],
+   "before": [
+    "Print the template on card at 100%, not 'fit to page'. The door and the roof box have to be the right size.",
+    "Build one model yourself. It takes about 10 minutes and shows you where crews get stuck.",
+    "Cover each torch with foil and make a hole about 5 mm wide in the middle.",
+    "Check that the blinds work. The room needs to be dim, not black."
+   ],
+   "safety": [
+    "Never look at the sun, or shine a torch in anyone's eyes.",
+    "Keep the floor clear before you dim the lights. Check with any student who finds the dark difficult, or who is affected by flickering light.",
+    "Cut the door and roof box with scissors, folding the card first. If you use craft knives, only the teacher should cut."
+   ],
+   "explain": "The Earth is tilted, so the place on the horizon where the sun rises moves through the year. In Ireland it swings from the north-east in June to the south-east in December. Around 21 December it stops and turns back, and that is what 'solstice' means. Newgrange points south-east, at the midwinter sunrise. The floor rises about 2 metres along the passage, so light through the door hits the floor and stops. The roof box is a gap above the door. It is level with the chamber floor, so a low sun can shine straight to the back.",
+   "expect": "With the door open and the roof box covered, light never hits the target, because the sloping floor blocks it. With the roof box open, the target lights up when the torch is about 2 to 5 cm high and no more than about 5 cm to either side. Allow 1 or 2 cm either way, because torches and tape vary. Graph: the line falls from about 124° in January to 46° in June, then climbs back to about 131° in December. Only December reaches the yellow band. The figures are for a flat horizon. At the real site a hill blocks the first few minutes, so the sun is a little higher and further south when the beam gets in, at about 134°.",
+   "tips": [
+    "Tape on the back wall, with the target facing in, before the roof goes on.",
+    "If no light gets in, check that the roof box is clear of tape and that the torch is level.",
+    "The torch is close to the model, so its light spreads out. The real sun is so far away that its rays are almost parallel. Ask students to spot this difference.",
+    "Don't go into how people died or were buried unless it is asked. Human remains were found there. Say so simply."
+   ],
+   "extension": "The Earth's tilt has changed a little in 5,200 years. Today the beam enters about four minutes after sunrise. When the tomb was new, the beam reached the back wall at sunrise. What does that tell you about the builders?",
+   "home": "Track a patch of sunlight in your own home and read a sunrise graph.",
+   "keywords": [
+    [
+     "Solstice",
+     "The day when the sun reaches its most northern or southern point. It gives the longest or shortest day."
+    ],
+    [
+     "Passage tomb",
+     "A mound with a stone passage leading to a chamber."
+    ],
+    [
+     "Roof box",
+     "The gap above Newgrange's door that lets in the midwinter sun."
+    ],
+    [
+     "Horizon",
+     "The line where the land meets the sky."
+    ],
+    [
+     "Tilt",
+     "The lean of the Earth's axis, about 23.4°."
+    ]
+   ],
+   "folder": "L05",
+   "extras": [
+    {
+     "file": "tomb-template.pdf",
+     "title": "Passage tomb template",
+     "note": "One set of 3 pages per crew, on card, at 100%",
+     "teacher": false
+    },
+    {
+     "file": "find-file.pdf",
+     "title": "Find file 5: the spiral",
+     "note": "One per crew. Give out near the end",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Moving Megaliths",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 15,
+   "laptops": false,
+   "big": "How did people move giant stones with no wheels, engines or metal?",
+   "blurb": "Crews drag a brick four ways, measure the pull and work out how many people it takes to shift a three-tonne stone. Then they plan the cheapest route to the tomb, before the river floods.",
+   "learn": [
+    "Measure how a sledge, grease and rollers change the pull you need.",
+    "Scale a model result up to a real stone.",
+    "Plan a route by weighing up costs."
+   ],
+   "hook": [
+    "Beat the box",
+    "Put a heavy box of books on the floor. Ask one student to pull it slowly across the room with a rope.",
+    "Slip six round pencils or dowels under it. Ask the same student to pull again with one finger.",
+    "Ask: \"What changed? The box still weighs the same.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Beat the box. One pull with no help and one with rollers."
+    ],
+    [
+     "5–9",
+     "Briefing",
+     "Show how to read the newton meter while it is moving."
+    ],
+    [
+     "9–27",
+     "Four ways to move a stone",
+     "Crews measure the pull for each method, three times each."
+    ],
+    [
+     "27–34",
+     "Scale it up",
+     "Crews work out how many people a three-tonne stone needs."
+    ],
+    [
+     "34–46",
+     "Plan the route",
+     "Crews find the cheapest way to the tomb. Then the river floods."
+    ],
+    [
+     "46–55",
+     "Find file 6",
+     "Use the lever rule to test Mr Tully's new story."
+    ],
+    [
+     "55–60",
+     "Exit ticket",
+     "Exit ticket, find points and tidy."
+    ]
+   ],
+   "equipment": [
+    [
+     "Bricks or wrapped 2 kg weights",
+     "6",
+     "The stone. Cover the brick in paper and tape"
+    ],
+    [
+     "Newton meters, 0 to 20 N",
+     "6",
+     "Or a luggage scale. 1 kg reads as about 10 N"
+    ],
+    [
+     "String",
+     "3 m",
+     "A loop around each stone or sledge"
+    ],
+    [
+     "Corrugated card, 30 × 15 cm",
+     "6",
+     "The sledge. Bend up the front edge"
+    ],
+    [
+     "Round pencils or dowels",
+     "48",
+     "8 per crew. Hexagonal pencils don't roll"
+    ],
+    [
+     "Large plastic trays, or bin bags taped to the desk",
+     "6",
+     "For the greased track"
+    ],
+    [
+     "Washing-up liquid and water",
+     "1 bottle",
+     "Two teaspoons in half a cup of water. Stands in for animal fat"
+    ],
+    [
+     "Route map",
+     "6",
+     "One per crew, colour if you can"
+    ],
+    [
+     "Paper towels",
+     "2 rolls",
+     ""
+    ],
+    [
+     "Calculators",
+     "12",
+     ""
+    ]
+   ],
+   "before": [
+    "Wrap the bricks so that nothing scratches the desks.",
+    "Try all four methods yourself. If the greased sledge sticks, add a little more soap.",
+    "Weigh one stone with the newton meter and write its weight on the board.",
+    "Tape down the edges of the trays or bin bags.",
+    "Print find file 6 and the route maps."
+   ],
+   "safety": [
+    "Bricks: carry with two hands, keep them away from the edge of the desk and keep toes clear.",
+    "Mop up soapy water straight away. Work on desks, not on the floor.",
+    "In the hook, pull slowly. No one stands in front of the box. Pick up every roller afterwards.",
+    "Don't pull past the top of the newton meter's scale."
+   ],
+   "explain": "Friction is the force that holds back two surfaces that rub. A sledge gives a smooth surface, grease puts a slippery layer in between, and rollers swap sliding for rolling. Each one cuts the pull you need. The weight of the stone stays the same. To scale up, divide the pull by the weight to get a fraction. That fraction is about the same for a brick and for a megalith on the same kind of track. Multiply it by the weight of the real stone and you have the real pull.",
+   "expect": "Results vary with the surface, but the order is usually: dragged (about 0.4 to 0.6 of the weight), sledge (0.3 to 0.5), greased sledge (0.1 to 0.3) and rollers (under 0.1). Corrugated card can grip some desks, so the sledge may be no better than dragging. If so, say so. For a three-tonne stone (30,000 N), with each person pulling 250 N, a fraction of 0.5 needs 60 people, 0.25 needs 30 and 0.05 needs 6. In a 2016 test in London, ten people pulled a stone of about a tonne on a sledge over wooden rails at walking speed. That works out at about 30 people for three tonnes. Rollers win on a flat desk, but on soft or bumpy ground they jam and drift. Many archaeologists now think that sledges on timber tracks were more likely. Route: 19 days along the river, or 42 days once it floods.",
+   "tips": [
+    "Read the meter while the stone is moving steadily. The first jerk is always higher.",
+    "For rollers, one student feeds pencils in at the front as they come out at the back.",
+    "If the route game runs over, do the flood version together on the board."
+   ],
+   "extension": "The capstone of Brownshill Dolmen in Co. Carlow is thought to weigh over 100 tonnes. Use your best method to work out how many people that would take. What problems would you have with that many people? (100 tonnes is 1,000,000 N. At 0.25 that's 1,000 people.)",
+   "home": "Test two ways of moving a heavy book, then help a friend plan a move.",
+   "keywords": [
+    [
+     "Megalith",
+     "A very large stone used in an ancient monument."
+    ],
+    [
+     "Friction",
+     "The force that slows down two surfaces that rub together."
+    ],
+    [
+     "Newton (N)",
+     "The unit of force. A 1 kg bag of sugar weighs about 10 N."
+    ],
+    [
+     "Lever",
+     "A bar that turns on a point and makes a push stronger."
+    ],
+    [
+     "Scale up",
+     "To use a small model to work out a bigger one."
+    ]
+   ],
+   "folder": "L06",
+   "extras": [
+    {
+     "file": "route-map.pdf",
+     "title": "Megalith route map",
+     "note": "One per crew, colour if you can",
+     "teacher": false
+    },
+    {
+     "file": "find-file.pdf",
+     "title": "Find file 6: the story changes",
+     "note": "One per crew. Give out near the end",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "The King's Colours",
+   "topic": "Chemistry",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 30,
+   "laptops": false,
+   "big": "How did people make a rainbow from berries, bark and rusty water?",
+   "blurb": "Crews turn two dye pots into ten colours by adding everyday chemicals, then write with the same kind of ink as the Book of Kells. The colours decide their rank, and a paint test puts one find in deep trouble.",
+   "learn": [
+    "Show how acids, alkalis and metals change the colour of a natural dye.",
+    "Make iron gall ink and explain what makes it black.",
+    "Use a chemical test to tell a berry dye from a modern paint."
+   ],
+   "hook": [
+    "What are you allowed to wear?",
+    "Say: \"Stand up. An old Irish story says a slave could wear only one colour. Sit down if you have more than one colour on you.\"",
+    "Go on: two for soldiers, three for heroes, six for scholars, seven for kings and queens. See who is left.",
+    "Ask: \"With no shops and no paint, how would a king get seven colours?\" Keep it light. School uniform makes a good joke."
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "What are you allowed to wear? The seven colours of a king."
+    ],
+    [
+     "6–11",
+     "Briefing",
+     "Safety, dye pots and the four colour changers."
+    ],
+    [
+     "11–31",
+     "Two pots, ten colours",
+     "Crews dye wool in blackberry and in tea, then dip it in alum, vinegar, bread soda and iron water."
+    ],
+    [
+     "31–40",
+     "Ink like the Book of Kells",
+     "Crews mix tea and iron water to make black ink, and sign their colour chart."
+    ],
+    [
+     "40–46",
+     "The paint test",
+     "Crews test two purple cards with vinegar and bread soda. One is a berry dye and one is not."
+    ],
+    [
+     "46–53",
+     "Find file 7",
+     "The cloth and the Figure go to the lab. Update the suspicion scores."
+    ],
+    [
+     "53–60",
+     "Exit ticket and clean up",
+     "Exit ticket, rank, find points and wash up."
+    ]
+   ],
+   "equipment": [
+    [
+     "White wool felt or undyed wool cloth",
+     "60 strips, 2 × 6 cm",
+     "10 per crew. Check the label says wool. Cotton takes much less colour"
+    ],
+    [
+     "Frozen blackberries",
+     "500 g",
+     "Simmered in 1 litre of water for 20 minutes and strained"
+    ],
+    [
+     "Black tea bags",
+     "20",
+     "Steeped in 1 litre of hot water for 20 minutes. 200 ml of it is kept for the ink"
+    ],
+    [
+     "Alum (potassium alum)",
+     "10 g in 400 ml of water",
+     "From a pharmacy or craft shop"
+    ],
+    [
+     "White vinegar",
+     "400 ml",
+     ""
+    ],
+    [
+     "Bread soda",
+     "20 g in 400 ml of water",
+     ""
+    ],
+    [
+     "Iron(II) sulfate",
+     "4 g in 400 ml of water",
+     "Make it fresh. See the safety notes"
+    ],
+    [
+     "Beakers or jars, 250 ml",
+     "12 for dye, 24 small cups for the changers",
+     "Not used for food again"
+    ],
+    [
+     "Tweezers, paper towels, trays",
+     "12, 2 rolls, 6",
+     ""
+    ],
+    [
+     "Paintbrushes, or feathers cut as quills",
+     "12",
+     "For the ink"
+    ],
+    [
+     "Purple test cards A and B",
+     "6 of each",
+     "See 'Before class'"
+    ],
+    [
+     "Droppers",
+     "12",
+     "For the paint test"
+    ],
+    [
+     "Gloves, aprons and safety glasses",
+     "24 of each",
+     ""
+    ]
+   ],
+   "before": [
+    "Make both dyes, on the day or the day before. Keep them in the fridge, labelled 'Not food'.",
+    "Wet the wool strips and squeeze them out. Wet wool takes dye more evenly.",
+    "Make the four colour changers and label them. Give each crew about 50 ml of each.",
+    "Make test cards. Card A: thick white paper painted with blackberry dye. Card B: the same paper painted with purple poster paint. Let them dry. Label them only A and B.",
+    "Warm the dyes to about 50 °C just before class. Pour 100 ml of each for each crew.",
+    "Try the two test cards yourself. If card B changes colour, use a different brand of paint."
+   ],
+   "safety": [
+    "Wear glasses, gloves and aprons. All the dyes stain.",
+    "Iron(II) sulfate is harmful if swallowed and can irritate skin and eyes. This solution is weak (about 1%). Weigh out the solid yourself. Wash off splashes with plenty of water.",
+    "The dyes are warm, not hot: 50 °C at most. The teacher pours.",
+    "Berries, tea and bread soda are food, but nothing in this lab gets tasted. Mark every pot.",
+    "Check for wool and berry allergies. Rinse everything down the sink with plenty of water."
+   ],
+   "explain": "Blackberries get their colour from molecules called anthocyanins. They change shape when the pH changes, so acid makes them pinker and bread soda makes them bluer or greener. Metals change colours too. Alum and iron hold on to the dye and to the wool, and shift the shade. A helper like this is called a mordant. Tea is full of tannins. When tannins meet iron they make a very dark compound, and that is the black in iron gall ink. Monks used it to write the Book of Kells around 1,200 years ago. A modern paint is made of tiny solid grains that don't react, so vinegar and bread soda do nothing to it.",
+   "expect": "Blackberry: plain is pink-purple, alum gives purple, vinegar gives a brighter pink-red, bread soda gives grey-blue or green, and iron gives a dark slate. Tea: plain is tan, alum is yellower, vinegar is paler, bread soda is a deeper brown and iron is grey to black. The shades depend on the berries and the wool. Most crews count six or more clearly different colours, which is 'scholar' rank or above. The ink goes on grey-brown and gets darker as it dries, because air reacts with the iron. Card A changes with vinegar and bread soda. Card B stays the same, so it isn't a berry dye. The colours in the old Irish text come from the Annals of the Four Masters, written in the 1630s about a legendary king. It's a good story, not proof of a real law.",
+   "tips": [
+    "Put the iron strips in last and keep the iron tweezers separate. A drop of iron turns everything dark.",
+    "Rinse strips for five seconds in water before judging the colour.",
+    "Blackberry colours fade in the light. That is a good reason to ask why kings paid for better dyes such as madder, woad and lichen.",
+    "The Fashion Lab module tests which fabrics take dye best. This lesson keeps the fabric the same and changes the chemistry instead."
+   ],
+   "extension": "Two dips? Try alum first and then bread soda, or tea first and then blackberry. Can you make a true green or a true blue?",
+   "home": "Turn blackberry, blueberry or red cabbage juice into a colour changer, or solve the dye puzzle on paper.",
+   "keywords": [
+    [
+     "Dye",
+     "A colour that soaks into cloth and holds on."
+    ],
+    [
+     "Mordant",
+     "A chemical, often a metal salt, that helps a dye to hold and can change its shade."
+    ],
+    [
+     "Pigment",
+     "A coloured powder that sits on a surface, as in paint."
+    ],
+    [
+     "Tannin",
+     "A brown plant chemical found in tea, oak and bark."
+    ],
+    [
+     "Iron gall ink",
+     "A black ink made from tannins and iron."
+    ]
+   ],
+   "folder": "L07",
+   "extras": [
+    {
+     "file": "find-file.pdf",
+     "title": "Find file 7: two purples",
+     "note": "One per crew. Give out near the end",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Museum Night",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": false,
+   "big": "Which find is the fake, and can you prove it to a room full of visitors?",
+   "blurb": "Every crew opens a museum stand for its find, with a label, a live demonstration and answers to hard questions. Then the class votes, and the sealed lab report is opened.",
+   "learn": [
+    "Write a short museum label that a visitor can understand.",
+    "Explain a scientific method to other people using a demonstration.",
+    "Use several pieces of evidence to back up a conclusion."
+   ],
+   "hook": [
+    "Doors open in fifteen minutes",
+    "Before class, stick a 'Museum opening tonight' sign on the door and put the sealed envelope where everyone can see it.",
+    "Say: \"The visitors are on their way. You have fifteen minutes to open a museum. And one of these six finds is a fake.\"",
+    "Start the timer."
+   ],
+   "plan": [
+    [
+     "0–4",
+     "Hook",
+     "Doors open in fifteen minutes. Show the envelope and explain the night."
+    ],
+    [
+     "4–19",
+     "Open your stand",
+     "Crews write a label, set up a demonstration and share out jobs."
+    ],
+    [
+     "19–37",
+     "Museum walk",
+     "Half of each crew hosts and half visits, then they swap. Nine minutes each way."
+    ],
+    [
+     "37–46",
+     "The case against the fake",
+     "Each crew names its suspect with its best evidence. Everyone votes in secret."
+    ],
+    [
+     "46–52",
+     "The sealed report",
+     "Open the envelope and read out the lab results."
+    ],
+    [
+     "52–57",
+     "Awards",
+     "Add up the points and give out ranks and certificates."
+    ],
+    [
+     "57–60",
+     "Looking back",
+     "Exit ticket."
+    ]
+   ],
+   "equipment": [
+    [
+     "Museum stand pack",
+     "1 pack",
+     "One find card and one label for each crew. A3 looks best"
+    ],
+    [
+     "Work saved from lessons 1 to 7",
+     "What you have",
+     "Dig drawings, ring strips, tomb models, colour charts, dig diaries"
+    ],
+    [
+     "Kit for demonstrations",
+     "A small box of each",
+     "Clay and tools, ring strips, tomb and torch, stone and rollers, dyed strips"
+    ],
+    [
+     "Modelling clay",
+     "600 g",
+     "Optional. For a model of the find"
+    ],
+    [
+     "Markers, scissors, tape",
+     "6 sets",
+     ""
+    ],
+    [
+     "Ballot papers and a box",
+     "24, 1",
+     ""
+    ],
+    [
+     "Visitor passports",
+     "24, plus spares",
+     "One for each student or guest"
+    ],
+    [
+     "Sealed lab report in an envelope",
+     "1",
+     "Teacher only until minute 46"
+    ],
+    [
+     "Certificates",
+     "24",
+     "Fill in the names after the points are added up"
+    ]
+   ],
+   "before": [
+    "Print the sealed report, put it in an envelope and write 'Do not open' on it.",
+    "Set out six desks as stands, with space to walk around them.",
+    "Collect the kit for the demonstrations in one box.",
+    "Optional: invite another class, parents, the principal or someone from a local history group. Use the invitation in the shared files.",
+    "Add up the find points from lessons 1 to 7 on the leaderboard."
+   ],
+   "safety": [
+    "Keep the walkways clear. Tape down any cables.",
+    "Demonstrations should be dry: no vinegar, dyes or soapy water with visitors around.",
+    "Nobody has to present. Setting up, timekeeping, running the demonstration and counting votes are all real jobs.",
+    "If you invite guests, follow the school's visitor rules, and ask before anyone takes photos."
+   ],
+   "explain": "No single clue solved this case. Records, marks, chemistry and people's stories were all checked against each other. When different kinds of evidence agree, a conclusion is strong. The final test is carbon-14. Atomic bomb tests in the 1950s and early 1960s almost doubled the carbon-14 in the air. Any animal that lived after 1955 has some of that extra carbon in its bones. An ancient bone cannot.",
+   "expect": "Most crews name the Figure and can list three or more reasons. Some will still argue for the Axe or the Comb. Let them, as long as they use evidence. The sealed report says that the Figure's bone has more carbon-14 than anything that lived before 1955, so the animal died in modern times. The other five finds are genuine. The Axe was turned up by a plough, and its stone comes from Co. Antrim. Mr Tully carved the Figure from a butcher's bone, so that Drumcarra would have something famous to show. The crew with the Figure has a real story to tell too: 'The fake that nearly fooled us' is a very good exhibit.",
+   "tips": [
+    "Give the hosts one rule: ask the visitor a question before you tell them anything.",
+    "No guests? Give half the class roles as visitors: a bored child, a journalist, an expert, a tourist.",
+    "Open the envelope slowly. Read out the five genuine finds first.",
+    "If you run out of time, do the awards at the start of the next class."
+   ],
+   "extension": "Write the museum's press release about the fake in 80 words. Be fair to Mr Tully.",
+   "home": "Make a museum label for something in your own home, and give your final verdict.",
+   "keywords": [
+    [
+     "Exhibit",
+     "An object on show in a museum, with its story."
+    ],
+    [
+     "Museum label",
+     "A short text that tells visitors what they are looking at."
+    ],
+    [
+     "Curator",
+     "The person who looks after a collection and decides how to show it."
+    ],
+    [
+     "Forgery",
+     "A fake made to fool people."
+    ],
+    [
+     "Conclusion",
+     "What you decide after looking at all the evidence."
+    ]
+   ],
+   "folder": "L08",
+   "extras": [
+    {
+     "file": "stand-pack.pdf",
+     "title": "Museum stand pack",
+     "note": "Six find cards and the label sheet. One card and one label per crew",
+     "teacher": false
+    },
+    {
+     "file": "visitor-passport.pdf",
+     "title": "Visitor passports",
+     "note": "Two on a page",
+     "teacher": false
+    },
+    {
+     "file": "ballot-papers.pdf",
+     "title": "Ballot papers",
+     "note": "Eight on a page",
+     "teacher": false
+    },
+    {
+     "file": "sealed-report.pdf",
+     "title": "The sealed lab report",
+     "note": "Teacher only. Seal in an envelope",
+     "teacher": true
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  }
+ ]
+}

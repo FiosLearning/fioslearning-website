@@ -1,0 +1,1411 @@
+{
+ "id": "masters-of-time",
+ "title": "Masters of Time",
+ "kind": "module",
+ "icon": "⏳",
+ "blurb": "Eight weeks as rival guilds of clockmakers. Teams build sundials, water clocks and storm-proof sea clocks, crack a cave log and design a calendar for Mars, then race to build the clock that everyone can trust.",
+ "big_idea": "Every clock needs a steady beat, a way to count it and someone to check it.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Teacher guide",
+   "note": "How to run the module, week by week, with sources",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Shopping list and a list for each lesson",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print and how many",
+   "teacher": true
+  },
+  {
+   "file": "safety-notes.pdf",
+   "title": "Safety and wellbeing notes",
+   "note": "All eight lessons in one place",
+   "teacher": true
+  },
+  {
+   "file": "logbook.pdf",
+   "title": "Timekeeper's logbook",
+   "note": "One per student, kept for all eight lessons",
+   "teacher": false
+  },
+  {
+   "file": "role-cards.pdf",
+   "title": "Guild role cards",
+   "note": "One set per guild",
+   "teacher": false
+  },
+  {
+   "file": "seven-cogs-poster.pdf",
+   "title": "Seven cogs poster (A3)",
+   "note": "For the classroom wall",
+   "teacher": false
+  },
+  {
+   "file": "leaderboard.pdf",
+   "title": "Guild leaderboard (A3)",
+   "note": "Class poster for points and ranks",
+   "teacher": false
+  },
+  {
+   "file": "timeline-poster.pdf",
+   "title": "History of time poster (A3)",
+   "note": "From shadows to atoms",
+   "teacher": false
+  },
+  {
+   "file": "support-pack.pdf",
+   "title": "Support pack",
+   "note": "One extra-help page per lesson",
+   "teacher": false
+  },
+  {
+   "file": "keywords.pdf",
+   "title": "Key words list",
+   "note": "Every key word in the module",
+   "teacher": false
+  },
+  {
+   "file": "career-cards.pdf",
+   "title": "Career cards",
+   "note": "Eight jobs that use these skills",
+   "teacher": false
+  },
+  {
+   "file": "time-before-phones.pdf",
+   "title": "Time before phones project",
+   "note": "Optional extra: interview someone older about how they kept time",
+   "teacher": false
+  },
+  {
+   "file": "quiz.pdf",
+   "title": "End-of-module quiz",
+   "note": "16 questions",
+   "teacher": false
+  },
+  {
+   "file": "quiz-answers.pdf",
+   "title": "Quiz answers",
+   "note": "Answers and marking",
+   "teacher": true
+  },
+  {
+   "file": "rubric.pdf",
+   "title": "Clock-Off rubric",
+   "note": "For the Lesson 8 clocks and talks",
+   "teacher": false
+  },
+  {
+   "file": "portfolio-reflection.pdf",
+   "title": "Portfolio reflection",
+   "note": "For the TY portfolio",
+   "teacher": false
+  },
+  {
+   "file": "certificate.pdf",
+   "title": "Certificate",
+   "note": "One per student",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Time Without Clocks",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "If every clock vanished, could you still tell when a minute was up?",
+   "blurb": "Every clock in the room is covered. Guilds test the clocks in their heads, find out what makes time drag or fly, and train a champion timekeeper.",
+   "learn": [
+    "Test how well people judge time, and work out a percentage error.",
+    "Show how being busy or bored can change your sense of time.",
+    "Explain the difference between accurate and precise."
+   ],
+   "hook": [
+    "The longest minute",
+    "Cover the clock before class. Ask students to put watches away.",
+    "Everyone stands with eyes closed. Say \"Go\" and start a stopwatch that only you can see.",
+    "Each student sits down silently when they think one minute is up. Write down when the first and last person sit."
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "The longest minute. Tell the class when the first and last person sat down."
+    ],
+    [
+     "6–13",
+     "Set up your guild",
+     "Teams of four pick a guild name, share out roles and learn how to find a percentage error."
+    ],
+    [
+     "13–31",
+     "Bored or busy?",
+     "In pairs, students judge 30 seconds while doing nothing and while doing a puzzle."
+    ],
+    [
+     "31–39",
+     "Dot plot",
+     "Each student adds two dots to the class dot plot. Learn accurate and precise."
+    ],
+    [
+     "39–51",
+     "Train a champion",
+     "Guilds invent a way to keep a steady beat, choose a champion and hold the 45-second final."
+    ],
+    [
+     "51–56",
+     "First cog",
+     "Guilds write the first cog in the logbook."
+    ],
+    [
+     "56–60",
+     "Exit ticket",
+     "Exit ticket and guild points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Stopwatches",
+     "12, or 6 shared",
+     "Lab timers are fine. No phones"
+    ],
+    [
+     "Paper or a cloth to cover the clock",
+     "1",
+     "Cover the corner of the board screen too, if it shows the time"
+    ],
+    [
+     "Busy cards",
+     "12, one per pair",
+     "Print one set per guild and cut them up"
+    ],
+    [
+     "Dot plot (A3)",
+     "1",
+     "Or draw the scale on the board"
+    ],
+    [
+     "Pens or sticky dots in two colours",
+     "6 sets",
+     "One colour for bored, one for busy"
+    ],
+    [
+     "Calculators",
+     "12",
+     ""
+    ]
+   ],
+   "before": [
+    "Cover every clock in the room, and check that you can't hear one ticking.",
+    "Print and cut the busy cards. Put up the A3 dot plot.",
+    "Check that the stopwatches work and that each pair can use one.",
+    "Give out the logbooks. Students keep them for all eight lessons."
+   ],
+   "safety": [
+    "Some students may feel dizzy with their eyes closed. They can sit, or look at the floor instead.",
+    "Nobody has to share a result. Results can go on the dot plot without names.",
+    "A student who finds silence or waiting hard can be the official timer for the hook."
+   ],
+   "explain": "Your brain has no single clock for minutes. It makes an estimate, and attention changes that estimate. When you wait for something, you notice every second and time seems to drag. When a task takes all of your attention, you notice time less and it seems to fly. Counting a steady beat helps because you're no longer judging. You're counting something that repeats, and that is what every clock does.",
+   "expect": "In the hook, people usually sit down across a wide spread, often from under 40 seconds to over 80. In the main test, many students stop late in the busy test, because they stopped noticing the time. Real times of 35 to 45 seconds are common. The bored test is often nearer to 30 or a little under. With a small class the pattern can be weak or go the other way. If so, say that small samples are noisy, and look at how spread out the dots are. After training with a steady beat, most champions get within 10% in the 45-second final.",
+   "tips": [
+    "Don't call out times during the test. Partners write them down and share them afterwards.",
+    "Swap the order for half the pairs (busy first), so that practice doesn't spoil the test. Ask students why you did that.",
+    "Keep the final dramatic: six champions, eyes closed, total silence."
+   ],
+   "extension": "Invent a new unit of time based on something your body does. Define it so that another guild could use it, then measure the same event in both units. What goes wrong?",
+   "home": "Test two people at home, then work out their percentage errors.",
+   "keywords": [
+    [
+     "Percentage error",
+     "How far out you are, compared with the true value."
+    ],
+    [
+     "Accurate",
+     "Close to the true value."
+    ],
+    [
+     "Precise",
+     "Results that are close to each other, right or wrong."
+    ],
+    [
+     "Estimate",
+     "A sensible judgement made without measuring."
+    ],
+    [
+     "Variable",
+     "Something that can change in a test."
+    ]
+   ],
+   "folder": "L01",
+   "extras": [
+    {
+     "file": "busy-cards.pdf",
+     "title": "Busy cards",
+     "note": "Two cards per guild. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "dot-plot.pdf",
+     "title": "Class dot plot (A3)",
+     "note": "For the wall or board",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Shadow Time",
+   "topic": "Earth and space",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "How can a stick and some sunlight tell the time, and why does a sundial disagree with your watch?",
+   "blurb": "Guilds build a real sundial for Ireland and test it with a torch for a sun, so it works on a rainy day too. Then they work out why it seems to be wrong.",
+   "learn": [
+    "Explain why shadows move during the day.",
+    "Build a sundial with the correct angle for Ireland.",
+    "Correct a sundial reading to get clock time."
+   ],
+   "hook": [
+    "The shadow that moved",
+    "Darken the room. Stand a pencil on the desk and shine a torch on it.",
+    "Ask a student to move the shadow to a mark on the desk without touching the pencil.",
+    "Ask: \"The sun can't be pushed. So what really moves?\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The shadow that moved. The sun seems to cross the sky because the Earth spins."
+    ],
+    [
+     "5–12",
+     "How a sundial works",
+     "15 degrees an hour, and why the angle must be 53 degrees."
+    ],
+    [
+     "12–28",
+     "Build it",
+     "Students cut out and glue the dial and the pointer."
+    ],
+    [
+     "28–40",
+     "Torch test",
+     "Guilds move a torch around the sun map and read the dial."
+    ],
+    [
+     "40–52",
+     "Why is it wrong?",
+     "Guilds correct sundial time for place, season and summer time. If the sun is out, take the dials outside."
+    ],
+    [
+     "52–57",
+     "Second cog",
+     "Write the cog, then check the predictions."
+    ],
+    [
+     "57–60",
+     "Exit ticket",
+     "Exit ticket and guild points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Sundial template on thin card",
+     "24, one each",
+     "Print at 100%. Not 'fit to page'"
+    ],
+    [
+     "Sun map (A3)",
+     "6",
+     "Print at 100%"
+    ],
+    [
+     "Scissors and glue sticks",
+     "12 of each",
+     ""
+    ],
+    [
+     "Torches with one small bulb or LED",
+     "6",
+     "A torch with a ring of LEDs makes fuzzy shadows"
+    ],
+    [
+     "30 cm rulers",
+     "6",
+     "To set the height of the torch"
+    ],
+    [
+     "Sticky tape",
+     "6 rolls",
+     "To hold the pointer upright"
+    ],
+    [
+     "Compass",
+     "1 or 2",
+     "Only if you go outside"
+    ]
+   ],
+   "before": [
+    "Print one template and check the 5 cm scale bar with a ruler.",
+    "Make one sundial yourself. It takes about ten minutes.",
+    "Try the torch test in the room you'll use. You need it fairly dark.",
+    "Check the weather. If it's sunny, find a flat spot and work out which way north is."
+   ],
+   "safety": [
+    "Never look straight at the sun. Look only at the shadow.",
+    "Don't shine torches into anyone's eyes.",
+    "Take care with scissors, and keep the floor clear while the room is dark."
+   ],
+   "explain": "The Earth turns 360 degrees in 24 hours, which is 15 degrees an hour. That makes the sun seem to cross the sky, and shadows sweep around the other way. The sloping edge of the pointer must be parallel to the Earth's axis, so in Ireland it slopes at about 53 degrees and points at the North Star. A sundial shows the sun's own time. Your watch shows a time that a whole country has agreed on. To change one into the other, you correct for how far west you are, for the time of year and for summer time.",
+   "expect": "With the torch on each spot at the right height, the shadow should fall on the matching hour line, usually within 10 to 15 minutes. If a dial is always early or late, the pointer is probably leaning or the dial has turned. The corrections: Dublin is 25 minutes behind Greenwich and Galway is 36 minutes behind. The season adds up to 14 minutes in February and takes away up to 16 in early November. The two examples on the worksheet come to 11:39 am and 1:36 pm. Outside, a carefully made dial is usually within 15 minutes after the corrections.",
+   "tips": [
+    "The pointer must stand straight up. Check it against the corner of a sheet of paper.",
+    "If time is short, build one dial per pair.",
+    "The dial is drawn for 53.3 degrees north. It works across Ireland, because the difference from Cork to Derry changes the reading by only a few minutes.",
+    "Keep the dials. They can be used on a sunny day at home or in Lesson 8 for show."
+   ],
+   "extension": "What would a sundial at the North Pole look like? What about one in Sydney? (At the Pole the pointer stands straight up and the lines are evenly spaced, 15 degrees apart. In Sydney the pointer aims at the south, and the hours run anticlockwise.)",
+   "home": "Track a shadow for a few hours and use it to find north.",
+   "keywords": [
+    [
+     "Axis",
+     "The imaginary line that the Earth spins around."
+    ],
+    [
+     "Gnomon",
+     "The pointer on a sundial. Say 'no-mon'."
+    ],
+    [
+     "Latitude",
+     "How far north or south you are, in degrees."
+    ],
+    [
+     "Longitude",
+     "How far east or west you are, in degrees."
+    ],
+    [
+     "Solar time",
+     "Time told by the position of the sun."
+    ]
+   ],
+   "folder": "L02",
+   "extras": [
+    {
+     "file": "sundial.pdf",
+     "title": "Sundial template",
+     "note": "One per student, on thin card. Print at 100%",
+     "teacher": false
+    },
+    {
+     "file": "sun-map.pdf",
+     "title": "Sun map (A3)",
+     "note": "One per guild. Print at 100% on A3",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Drip, Drip, Time",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "Can you tell the time in the dark with a leaking bottle?",
+   "blurb": "Guilds turn a leaky bottle into a clock, find out why it slows down, and use it to time a mystery bell. It ends in a courtroom where the water decides how long you can talk.",
+   "learn": [
+    "Build a water clock and mark its scale by testing it.",
+    "Explain why water runs out more slowly as the level drops.",
+    "Use a clock you have made to measure an unknown time."
+   ],
+   "hook": [
+    "Beat the bottle",
+    "Hold up a bottle of coloured water with a hole in the base, with your finger over the hole.",
+    "Say: \"It takes 30 seconds to drop to this line. How long will the next drop, the same size, take?\" Take votes.",
+    "Let it run. The second drop takes longer. Ask why."
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "Beat the bottle. Two equal drops take different times."
+    ],
+    [
+     "6–11",
+     "The water thief",
+     "A quick look at water clocks in Egypt and Greece."
+    ],
+    [
+     "11–29",
+     "Build and mark",
+     "Guilds mark the water level every 30 seconds, then repeat to check."
+    ],
+    [
+     "29–38",
+     "Graph it",
+     "Plot height against time and explain the curve."
+    ],
+    [
+     "38–45",
+     "The mystery bell",
+     "Guilds use only their water clock to time a secret interval."
+    ],
+    [
+     "45–55",
+     "Court is in session",
+     "Two or three short speeches, timed by water."
+    ],
+    [
+     "55–60",
+     "Clear up and exit ticket",
+     "Mop up, third cog, exit ticket and guild points."
+    ]
+   ],
+   "equipment": [
+    [
+     "500 ml plastic bottles, top cut off, 2 mm hole in the base",
+     "7",
+     "One each and one for the hook. Straight sides are best"
+    ],
+    [
+     "Basins or ice cream tubs",
+     "6",
+     "To catch the water"
+    ],
+    [
+     "Clamp stands, or two stacks of books",
+     "6",
+     "To hold the bottle above the basin"
+    ],
+    [
+     "Jugs of water",
+     "6",
+     "About 1 litre each"
+    ],
+    [
+     "Masking tape and fine permanent markers",
+     "6 of each",
+     "For the scale"
+    ],
+    [
+     "Stopwatches",
+     "6",
+     "Put them away before the mystery bell"
+    ],
+    [
+     "Rulers",
+     "6",
+     ""
+    ],
+    [
+     "Food colouring",
+     "A few drops",
+     "Makes the level easier to see"
+    ],
+    [
+     "Towels or paper towels, and a mop",
+     "Plenty",
+     ""
+    ],
+    [
+     "Bell or buzzer",
+     "1",
+     "For the mystery bell"
+    ]
+   ],
+   "before": [
+    "Cut the tops off the bottles and cover the cut edge with tape.",
+    "Make a 2 mm hole in the centre of each base with a hand drill or a warm nail. Do this yourself, away from students.",
+    "Time one bottle. It should take about 3 to 5 minutes to drain from 14 cm. If it's slower, widen the hole a little.",
+    "Put a strip of masking tape up the side of each bottle."
+   ],
+   "safety": [
+    "Wipe up spills straight away. Wet floors are the main risk here.",
+    "Keep water away from sockets and electrical equipment.",
+    "The teacher makes the holes and cuts the bottles. Cover sharp edges with tape.",
+    "Nobody drinks the water."
+   ],
+   "explain": "Water is pushed out of the hole by the weight of the water above it. When the bottle is full, the pressure at the hole is high and the water comes out fast. As the level drops, the pressure drops and the flow slows down. So equal times give smaller and smaller drops in height. There are two old fixes. Give the pot sloping sides, or keep the top pot full and catch the steady drip in a second one.",
+   "expect": "From 14 cm in a straight bottle with a 2 mm hole, typical heights are about 14.0 cm at 0 s, 10.7 cm at 30 s, 7.9 cm at 60 s, 5.5 cm at 90 s, 3.5 cm at 120 s, 2.0 cm at 150 s. Your numbers will differ with the hole and the bottle, but the shape is the same: a curve that is steep at first and then flattens. Repeats usually agree to within a few millimetres. In the mystery bell, most guilds get within 10 seconds if the bell rings in the first two minutes. Later on, the marks are so close together that errors grow.",
+   "tips": [
+    "Choose a mystery time between 70 and 110 seconds that isn't a multiple of 30. Keep it secret.",
+    "Start the bottle at the top line every time. This is the commonest source of error.",
+    "If the flow breaks into drips early, the hole is too small or has a rough edge.",
+    "Keep the court light-hearted. Nobody should be accused of anything real."
+   ],
+   "extension": "Build the 'catch it' version. Keep the top bottle full to the brim with a slow pour, and let it drip into a straight-sided container. Are the marks more even now?",
+   "home": "Study the water clock data, draw the graph and time a mystery bell.",
+   "keywords": [
+    [
+     "Water clock",
+     "A clock that uses a steady flow of water."
+    ],
+    [
+     "Pressure",
+     "The push of a liquid or gas on each bit of a surface."
+    ],
+    [
+     "Calibrate",
+     "To mark or adjust a scale by testing it against something you trust."
+    ],
+    [
+     "Scale",
+     "The marks that you read on an instrument."
+    ],
+    [
+     "Interval",
+     "The time between two events."
+    ]
+   ],
+   "folder": "L03",
+   "extras": [
+    {
+     "file": "court-cards.pdf",
+     "title": "Court cards",
+     "note": "One card per guild. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "The Clock That Went to Sea",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "How could a clock stop a ship from getting lost?",
+   "blurb": "A pendulum keeps lovely time until the ship starts to rock. Guilds put two clocks through a storm in a shoebox, then use the time to find five lost ships.",
+   "learn": [
+    "Test two clocks in calm and rough conditions.",
+    "Explain why a spring or elastic clock copes better than a pendulum.",
+    "Use the time to work out how far west a ship has sailed."
+   ],
+   "hook": [
+    "Rocks ahead",
+    "Read this aloud: \"You left Jamaica ten weeks ago. There's fog. The captain thinks you're 100 kilometres from land.\" Pause. \"Then you hear waves breaking.\"",
+    "Say: \"In 1707, four navy ships hit the rocks off the Isles of Scilly on a dark night. More than a thousand men died.\"",
+    "Ask: \"What did they need to know, and how could a clock have told them?\""
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "Rocks ahead. Sailors could find how far north they were, but not how far west."
+    ],
+    [
+     "6–12",
+     "Meet the two clocks",
+     "The pendulum and the twist clock. What brings each one back to the middle?"
+    ],
+    [
+     "12–35",
+     "Storm in a shoebox",
+     "Guilds time 10 beats of each clock in calm and in a storm."
+    ],
+    [
+     "35–40",
+     "What went wrong?",
+     "Compare results. The carpenter who solved it."
+    ],
+    [
+     "40–54",
+     "Find the ships",
+     "15 degrees an hour. Guilds plot five ships on the chart."
+    ],
+    [
+     "54–60",
+     "Fourth cog and exit ticket",
+     "Logbook, exit ticket and guild points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Shoeboxes without lids",
+     "6",
+     "At least 28 cm long. They stand upright, open side to the front"
+    ],
+    [
+     "Strong elastic bands, long enough to stretch along the box",
+     "6, plus spares",
+     "Or two knotted together"
+    ],
+    [
+     "Paper clips",
+     "12",
+     "To hold the ends of the elastic outside the box"
+    ],
+    [
+     "Lolly sticks",
+     "6",
+     ""
+    ],
+    [
+     "Blu Tack",
+     "1 pack",
+     "A pea-sized ball on each end of the stick, and a bigger ball for the pendulum"
+    ],
+    [
+     "Thread or thin string",
+     "About 3 m",
+     "20 cm for each pendulum"
+    ],
+    [
+     "Stopwatches",
+     "6",
+     ""
+    ],
+    [
+     "Sea charts and ship cards",
+     "6 sets",
+     "Print them on paper"
+    ],
+    [
+     "Rulers and calculators",
+     "6 and 12",
+     ""
+    ]
+   ],
+   "before": [
+    "Make one of each clock and try them. The twist clock is the one to practise.",
+    "Snip a small notch in the front edge of each short end of the box. The elastic slots in, and a paper clip on the outside holds it.",
+    "If the twist clock stops before 10 beats, count 5 beats for both clocks and double the time.",
+    "Print the charts and ship cards."
+   ],
+   "safety": [
+    "Elastic bands can snap. Wear eye protection, stretch them slowly and keep faces back.",
+    "Rock the box gently on the desk. Nobody shakes it or stands on anything.",
+    "The story includes deaths at sea. We keep it brief, but check that it suits your class, especially in a coastal area."
+   ],
+   "explain": "Every clock needs a beat, and something must keep pulling it back to the middle. For a pendulum, that something is gravity. When a ship tilts and heaves, the pendulum is pushed off its beat. For the twist clock, it's the elastic. The elastic goes with the box, so tilting hardly matters. John Harrison used the same idea in his sea watch, with a spinning balance wheel and a coiled spring. The Earth turns 15 degrees an hour, so if you know the time at home and the time where you are, the difference tells you how far west you've sailed.",
+   "expect": "A 20 cm pendulum takes about 9 seconds for 10 swings on a steady desk. In the storm it hits the sides, swings in circles or can't be counted. Its results vary a lot. The twist clock's beat depends on your elastic, often somewhere between 0.5 and 3 seconds, so there is no single right answer. What matters is that its calm and storm times are close, usually within about 10%. The ships: A is 20 degrees west, B 53, C 77, D 10 and E 60. B is close to St John's, C to Jamaica, D to Bantry Bay and E to Barbados.",
+   "tips": [
+    "Start the twist clock with one full turn. Smaller turns die away too soon.",
+    "Count 'one' when the stick comes back to where it started, not at the start.",
+    "Use the same student to rock the box each time, in a steady pattern: left, right, left, right.",
+    "Link to maps at sea today: ships use satellites, and satellites work because they carry very good clocks."
+   ],
+   "extension": "An error of 1 minute in a clock is a quarter of a degree of longitude. Around the equator, 360 degrees is 40,000 km. How far out would the ship be? (40,000 ÷ 360 ÷ 4 = about 28 km.)",
+   "home": "Find three ships from their clocks and explain Harrison's idea.",
+   "keywords": [
+    [
+     "Pendulum",
+     "A weight that swings from a fixed point."
+    ],
+    [
+     "Period",
+     "The time for one full swing or turn, there and back."
+    ],
+    [
+     "Longitude",
+     "How far east or west you are, in degrees."
+    ],
+    [
+     "Restoring force",
+     "The pull or push that brings something back to the middle."
+    ],
+    [
+     "Chronometer",
+     "A very accurate clock made for finding your way at sea."
+    ]
+   ],
+   "folder": "L04",
+   "extras": [
+    {
+     "file": "sea-chart.pdf",
+     "title": "Sea chart",
+     "note": "One per guild",
+     "teacher": false
+    },
+    {
+     "file": "ship-cards.pdf",
+     "title": "Ship cards",
+     "note": "One set per guild. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "clock-builder.pdf",
+     "title": "How to build the two clocks",
+     "note": "One per guild",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "The Clock Inside You",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "If you lived in a cave with no sun and no clock, what time would your body think it was?",
+   "blurb": "A scientist walks out of a cave a month behind the calendar. Guilds crack a caver's sleep log, tell the time with flowers and open a jet-lag clinic.",
+   "learn": [
+    "Read a sleep log to find how long a person's body clock runs.",
+    "Explain why living things need daylight to reset their clocks.",
+    "Use evidence to plan a journey across time zones."
+   ],
+   "hook": [
+    "Count to 120",
+    "Say: \"Close your eyes and count silently to 120, one number a second. Raise your hand at 120.\" Time it, and stop at two and a half minutes.",
+    "Tell them: \"In 1962, Michel Siffre did this test in a dark cave. It took him about five minutes.\"",
+    "Ask: \"What was happening to his sense of time?\""
+   ],
+   "plan": [
+    [
+     "0–7",
+     "Hook",
+     "Count to 120, then the story of Michel Siffre in the cave."
+    ],
+    [
+     "7–19",
+     "The caver's log",
+     "Guilds read an invented caver's sleep log and work out her drift."
+    ],
+    [
+     "19–28",
+     "Is your pulse a clock?",
+     "Count 40 beats at rest and after marching. Compare the times."
+    ],
+    [
+     "28–37",
+     "The flower clock",
+     "Guilds tell the time from which flowers are open."
+    ],
+    [
+     "37–51",
+     "Jet-lag clinic",
+     "Each guild plans a trip for one traveller and presents it in 30 seconds."
+    ],
+    [
+     "51–60",
+     "Fifth cog and exit ticket",
+     "Logbook, exit ticket and guild points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Caver's log",
+     "6",
+     "One per guild"
+    ],
+    [
+     "Flower clock cards",
+     "6 sets",
+     "Print and cut"
+    ],
+    [
+     "Traveller cards",
+     "6, one per guild",
+     "Print and cut"
+    ],
+    [
+     "Stopwatches",
+     "6",
+     "For the pulse test"
+    ],
+    [
+     "Calculators and rulers",
+     "6 of each",
+     ""
+    ]
+   ],
+   "before": [
+    "Print the caver's log and cut the flower and traveller cards.",
+    "Read the Siffre story in the slide notes.",
+    "Check quietly whether anyone should skip the marching. They can be the timer."
+   ],
+   "safety": [
+    "Marching on the spot is gentle and optional. Students with a heart, breathing or other health condition can time or use the sample data.",
+    "A pulse is personal. Only one volunteer in each guild takes part, and nobody has to share their number.",
+    "Talk about sleep can be sensitive. Use the invented caver and travellers, not students' own habits.",
+    "The jet-lag advice is general science, not medical advice."
+   ],
+   "explain": "Nearly every living thing has a body clock that runs at close to 24 hours. In people, the average is about 24 hours and 11 minutes, and it differs a little from person to person. Light in the morning nudges the clock back into step every day. Without daylight it drifts, usually a little later each day. That is also why flying west is usually easier. Flying west makes your day longer, and most body clocks already like a longer day. A pulse is different. It speeds up and slows down with what you do, so it makes a poor clock.",
+   "expect": "The caver wakes at 8:00 on day 1 and 2:30 pm on day 14. That is 6.5 hours in 13 days, or half an hour a day, so her body clock runs at about 24.5 hours. After 48 days she would wake at 8:00 again, but she would have lived only 47 of her own days. The pulse test often gives 30 to 40 seconds for 40 beats at rest and noticeably less after marching. Flower clock answers: A 9 to 10 am, B 10 to 11 am, C 1 to 2 pm, D 2 to 4 pm, E 4 to 5 pm, F 5 to 6 am. Clinic answers are on the answer key.",
+   "tips": [
+    "Siffre lost track in two ways. His body clock ran slightly long, and he also mistook long sleeps for naps. The log here shows only the first effect.",
+    "If time is short, do the flower clock as a class.",
+    "This lesson leaves out screens and sleep advice on purpose. The Sleep Science unit covers those."
+   ],
+   "extension": "Sydney is 11 hours ahead of Dublin in January. Would you shift your clock 11 hours earlier or 13 hours later? Work out both. (11 ÷ 1 = 11 days, or 13 ÷ 1.5 = about 9 days. Going the 'long way' may be quicker.)",
+   "home": "Crack a second sleep log and plan one journey.",
+   "keywords": [
+    [
+     "Body clock",
+     "The inner timing system that controls when you feel awake or sleepy."
+    ],
+    [
+     "Circadian rhythm",
+     "A pattern in the body that repeats about every 24 hours."
+    ],
+    [
+     "Drift",
+     "A small error that keeps adding up."
+    ],
+    [
+     "Jet lag",
+     "Feeling out of step after flying across time zones."
+    ],
+    [
+     "Pulse",
+     "The beat of blood that you can feel each time the heart pumps."
+    ]
+   ],
+   "folder": "L05",
+   "extras": [
+    {
+     "file": "cavers-log.pdf",
+     "title": "The caver's log",
+     "note": "One per guild",
+     "teacher": false
+    },
+    {
+     "file": "flower-cards.pdf",
+     "title": "Flower clock cards",
+     "note": "One set per guild. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "traveller-cards.pdf",
+     "title": "Traveller cards",
+     "note": "One card per guild. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "When Dublin Had Its Own Time",
+   "topic": "Earth and space",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "Until 1916, Irish clocks were 25 minutes behind London. Who decides what time it is?",
+   "blurb": "Each guild becomes an Irish town with its own noon. Trains get missed, telegrams arrive before they were sent, and the class builds a wheel that tells the time all over the world.",
+   "learn": [
+    "Explain why noon comes at different moments in different places.",
+    "Work out and compare local times using longitude.",
+    "Make a reasoned case for or against changing the clocks."
+   ],
+   "hook": [
+    "The noon wave",
+    "Give each guild a town card. Say: \"One second is one minute. When it's noon in your town, stand up and shout NOON!\"",
+    "Shout \"Noon in Greenwich!\" and count the seconds aloud.",
+    "Belfast stands at 24 and Dublin at 25. Tralee is last, at 39."
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "The noon wave rolls across Ireland, from east to west."
+    ],
+    [
+     "6–14",
+     "Whose noon?",
+     "4 minutes for every degree. Guilds work out their town's time."
+    ],
+    [
+     "14–27",
+     "Muddle at the station",
+     "Guilds solve four puzzles from the days of local time."
+    ],
+    [
+     "27–33",
+     "1916",
+     "The day Irish clocks went back by 35 minutes."
+    ],
+    [
+     "33–46",
+     "Build a world time wheel",
+     "Students make the wheel and solve the call puzzle."
+    ],
+    [
+     "46–55",
+     "Four corners",
+     "Should Ireland stop changing its clocks? Move, explain, change your mind."
+    ],
+    [
+     "55–60",
+     "Sixth cog and exit ticket",
+     "Logbook, exit ticket and guild points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Town cards",
+     "6, one per guild",
+     "Print and cut"
+    ],
+    [
+     "Station puzzle cards",
+     "6 sets",
+     "Print and cut"
+    ],
+    [
+     "World time wheel on thin card",
+     "24",
+     "Two pages for each wheel"
+    ],
+    [
+     "Split pins (paper fasteners)",
+     "24",
+     ""
+    ],
+    [
+     "Scissors",
+     "12",
+     ""
+    ],
+    [
+     "Corner signs",
+     "4",
+     "Print one set"
+    ]
+   ],
+   "before": [
+    "Print the wheels on card and make one yourself.",
+    "Put up the four corner signs.",
+    "Make a small hole in the centre of each wheel with a compass point pushed into Blu Tack. Do this yourself if you can."
+   ],
+   "safety": [
+    "Take care with scissors, split pins and compass points.",
+    "Keep the floor clear for the four corners.",
+    "The 1916 change came months after the Easter Rising. Views on Irish and British rule still differ, so keep the focus on time and be fair to every side."
+   ],
+   "explain": "Noon by the sun is the moment when the sun is highest. The Earth turns 15 degrees an hour, so noon moves west by 1 degree every 4 minutes. That didn't matter when people walked or rode. Trains and telegrams made it matter. From 1880, the law gave Ireland one time, Dublin Mean Time, set by the sun at Dunsink Observatory. It was 25 minutes and 21 seconds behind Greenwich. On 1 October 1916, Ireland changed to the same time as Britain. Today, the world is split into time zones that mostly differ by whole hours.",
+   "expect": "Minutes behind Greenwich: Belfast 24, Dublin 25, Athlone 32, Cork 34, Galway 36, Tralee 39. Puzzle answers: 1. It's 11:49 in Galway. 2. No. He's 6 minutes late. 3. 11:45, so it seems to arrive before it was sent. 4. 5 minutes. For the call, 1:00 pm to 2:00 pm in Dublin suits New York (8 to 9 am) and Dubai (5 to 6 pm). In the four corners, expect a good split.",
+   "tips": [
+    "In the noon wave, count at a steady pace of one number a second. Practise once.",
+    "Many students subtract when they should add. Ask: 'Is that town ahead of Dublin or behind it?'",
+    "The time zone wheel shows winter times. In summer, Dublin moves one place on the wheel.",
+    "Clock changes in the EU are still being discussed. Check the news before class."
+   ],
+   "extension": "India is 5½ hours ahead of Dublin in winter, and Nepal is 5¾. Why might a country choose a half hour or a quarter hour? Mark India on your wheel.",
+   "home": "Work out your own area's sun time and solve two puzzles.",
+   "keywords": [
+    [
+     "Local time",
+     "Time set by the sun at one place."
+    ],
+    [
+     "Standard time",
+     "One time that a whole region agrees to use."
+    ],
+    [
+     "Time zone",
+     "An area where all the clocks show the same time."
+    ],
+    [
+     "Greenwich Mean Time (GMT)",
+     "Time set by the sun at 0 degrees longitude, in London."
+    ],
+    [
+     "Meridian",
+     "A line from the North Pole to the South Pole."
+    ]
+   ],
+   "folder": "L06",
+   "extras": [
+    {
+     "file": "town-cards.pdf",
+     "title": "Town cards",
+     "note": "One card per guild. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "station-cards.pdf",
+     "title": "Station puzzle cards",
+     "note": "One set per guild. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "time-wheel.pdf",
+     "title": "World time wheel",
+     "note": "One per student, on thin card. Two pages",
+     "teacher": false
+    },
+    {
+     "file": "corner-signs.pdf",
+     "title": "Four corner signs",
+     "note": "One set for the room",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "The Eleven Missing Days",
+   "topic": "Earth and space",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "In 1752, Ireland went to bed on 2 September and woke up on 14 September. Why?",
+   "blurb": "Eleven days vanish from history. Guilds check whether people really rioted, find the tiny error behind it, and design a calendar for the first people on Mars.",
+   "learn": [
+    "Explain why a calendar needs leap years.",
+    "Show how a tiny error grows over hundreds of years.",
+    "Design a calendar that fits real data from Mars."
+   ],
+   "hook": [
+    "Find my birthday",
+    "Hand out the September 1752 calendar, face down.",
+    "Say: \"I was born on 10 September 1752. When is my party? You have ten seconds.\"",
+    "Let the confusion build. Ask: \"Is it a printing mistake?\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Find my birthday. Eleven days are missing."
+    ],
+    [
+     "5–14",
+     "Did they riot?",
+     "Guilds weigh up three sources about the 'calendar riots'."
+    ],
+    [
+     "14–28",
+     "The year that doesn't fit",
+     "Guilds test three leap year rules and find the error."
+    ],
+    [
+     "28–46",
+     "A calendar for Mars",
+     "Guilds design a calendar for a year of 668.6 Mars days."
+    ],
+    [
+     "46–55",
+     "Swap and check",
+     "Another guild tests the calendar with the checklist."
+    ],
+    [
+     "55–60",
+     "Seventh cog and exit ticket",
+     "Logbook, exit ticket and guild points."
+    ]
+   ],
+   "equipment": [
+    [
+     "September 1752 calendar",
+     "6, or one on the screen",
+     "Page 1 of the source cards"
+    ],
+    [
+     "Source cards",
+     "6 sets",
+     "Print and cut"
+    ],
+    [
+     "Mars calendar sheet (A3)",
+     "6",
+     "A4 also works"
+    ],
+    [
+     "Calculators",
+     "12",
+     ""
+    ],
+    [
+     "Coloured pencils or markers",
+     "6 sets",
+     ""
+    ]
+   ],
+   "before": [
+    "Print the source cards and Mars sheets.",
+    "Keep the screen off until the hook is over. The title slide gives away the missing days.",
+    "Write these on the board: Earth's year = 365.2422 days. Mars's year = 668.6 Mars days."
+   ],
+   "safety": [
+    "No practical hazards.",
+    "Calendars are linked with faith and culture. Lunar and other calendars, such as the Islamic, Jewish, Hindu and Chinese ones, solve the same problem in different ways. None of them is 'wrong'."
+   ],
+   "explain": "The Earth takes about 365.2422 days to go around the sun. A calendar of 365 days is too short, so the seasons slide by a day every four years. Adding a leap day every four years gives an average of 365.25, which is slightly too long. That tiny error, about 11 minutes a year, adds up to a day every 128 years. By 1752 the old calendar was 11 days out, so Britain and Ireland dropped 11 days and changed to a better rule. Century years are leap years only if they divide by 400.",
+   "expect": "Rule A (365 days) slips by 24 days in 100 years. Rule B (a leap year every 4 years) slips by about 0.8 of a day in 100 years and 3 days in 400. Rule C, today's rule, slips by about a tenth of a day in 400 years. From the year 325 to 1752 is 1,427 years, and 1,427 × 0.0078 = 11.1 days. On Mars, 668.6 × 5 = 3,343, so three years of 669 and two years of 668 fit exactly. Any rule with an average of 668.6 gets full marks. There's no good evidence of riots. The story seems to come from a joke in a painting by William Hogarth.",
+   "tips": [
+    "Give the calculators to the students who like them, and let others lead the Mars design. Both jobs count.",
+    "A Mars day, called a sol, is about 40 minutes longer than ours. Some guilds may want to change the length of the hour. Let them.",
+    "Mars has two small moons that go round very quickly, so they are no use for months."
+   ],
+   "extension": "The moon's cycle is 29.53 days. How many days is 12 moons? How far short of a year is that? How does an Islamic calendar date move through the seasons? (354.4 days. About 11 days short, so it moves about 11 days earlier each year.)",
+   "home": "Test which years are leap years and find the drift.",
+   "keywords": [
+    [
+     "Leap year",
+     "A year with an extra day, to keep the calendar in step with the seasons."
+    ],
+    [
+     "Orbit",
+     "The path of one object around another in space."
+    ],
+    [
+     "Julian calendar",
+     "The old calendar, with a leap year every four years."
+    ],
+    [
+     "Gregorian calendar",
+     "The calendar that we use now. It skips three leap years in every 400 years."
+    ],
+    [
+     "Sol",
+     "One day on Mars, about 24 hours and 40 minutes."
+    ]
+   ],
+   "folder": "L07",
+   "extras": [
+    {
+     "file": "source-cards.pdf",
+     "title": "September 1752 and the source cards",
+     "note": "One set per guild",
+     "teacher": false
+    },
+    {
+     "file": "mars-calendar.pdf",
+     "title": "Mars calendar sheet",
+     "note": "One per guild. A3 is best",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "The Great Clock-Off",
+   "topic": "Technology",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "Every clock has stopped. Can your guild build one that you'd trust?",
+   "blurb": "The final. Guilds design and build their own clock from simple parts, then face two challenges. The smallest error wins, and everyone leaves with a rank.",
+   "learn": [
+    "Use what you know about beats, scales and errors to design a clock.",
+    "Test, improve and calibrate a design against the clock.",
+    "Judge a clock by its percentage error and explain how to improve it."
+   ],
+   "hook": [
+    "The day the clocks stopped",
+    "Cover the clock and say: \"This is a drill. A solar storm has knocked out every clock, phone and satellite. The hospital, the airport and the school bell all need the time.\"",
+    "Put a kit on each bench.",
+    "\"You have twenty minutes to build a clock. Then we find out who can be trusted.\""
+   ],
+   "plan": [
+    [
+     "0–4",
+     "Hook",
+     "The day the clocks stopped. This is only a drill."
+    ],
+    [
+     "4–10",
+     "Plan it",
+     "Guilds choose a design using the seven cogs."
+    ],
+    [
+     "10–30",
+     "Build and calibrate",
+     "Build, test against the stopwatch and improve."
+    ],
+    [
+     "30–42",
+     "The Clock-Off",
+     "Stopwatches away. Challenge 1: signal at 3 minutes. Challenge 2: time the mystery interval."
+    ],
+    [
+     "42–50",
+     "Explain it",
+     "Each guild has one minute: how it works, its biggest error and one fix."
+    ],
+    [
+     "50–60",
+     "Awards and exit ticket",
+     "Final points, ranks, certificates and the last exit ticket."
+    ]
+   ],
+   "equipment": [
+    [
+     "500 ml bottles with a 2 mm hole, and basins",
+     "6 of each",
+     "From Lesson 3"
+    ],
+    [
+     "Whole 500 ml bottles or paper cups",
+     "12",
+     "For sand clocks and catching drips"
+    ],
+    [
+     "Dry fine sand or table salt",
+     "About 3 kg",
+     "Must be dry. For sand clocks"
+    ],
+    [
+     "Paper, card and sticky tape",
+     "Plenty",
+     "Funnels and scales"
+    ],
+    [
+     "String, washers and Blu Tack",
+     "5 m, 12 washers, 1 pack",
+     "For pendulums"
+    ],
+    [
+     "Elastic bands and lolly sticks",
+     "12 and 12",
+     "For twist clocks"
+    ],
+    [
+     "Marbles and cardboard tubes",
+     "6 and 18",
+     "For marble runs"
+    ],
+    [
+     "Metre sticks, rulers and markers",
+     "3, 6 and 6",
+     ""
+    ],
+    [
+     "Stopwatches",
+     "6",
+     "Collect them before the Clock-Off"
+    ],
+    [
+     "Bell",
+     "1",
+     ""
+    ],
+    [
+     "Towels",
+     "Plenty",
+     ""
+    ]
+   ],
+   "before": [
+    "Put a kit on each of the six benches.",
+    "Dry the sand or salt on a tray. Damp sand sticks.",
+    "Copy the scoreboard onto the board.",
+    "Fill in the certificates and add up the points so far.",
+    "Choose the mystery interval, between 80 and 150 seconds, and don't tell anyone."
+   ],
+   "safety": [
+    "Mop up water and sweep up sand and marbles straight away. All three are slip hazards.",
+    "Wear eye protection when you use elastic bands or sand.",
+    "The teacher makes any holes in bottles.",
+    "No flames. Candle clocks are a good idea to talk about, but not to build here.",
+    "Say clearly that the solar storm is a pretend drill."
+   ],
+   "explain": "Every clock has three parts: something steady (the beat or flow), something that counts it, and something that shows the answer. Water, sand, pendulums and twist clocks all differ in how steady they are and what upsets them. Testing against a better clock lets you mark a scale and take away any steady error. Random errors remain, and you make those smaller with practice, repeats and averages.",
+   "expect": "Water and sand clocks usually do best at the 3-minute signal, often within 5 to 15 seconds after calibration. Sand flows at a nearly steady rate whatever its depth, unlike water, so its scale is almost even. A pendulum is very steady, but someone has to count about 200 swings, and they miss some. Twist clocks need rewinding. For the mystery interval, clocks with a good scale beat one-shot timers.",
+   "tips": [
+    "Steer each guild to a design by minute 10. A simple clock that has been tested three times beats a clever one that hasn't been tested.",
+    "Suggest building for 3 minutes and marking a scale every 30 seconds, so that the clock works for both challenges.",
+    "If a clock fails, the guild can still earn the points for explaining why.",
+    "A pendulum of 25 cm takes almost exactly 1 second for each full swing."
+   ],
+   "extension": "Combine two clocks: one for long times and one for short ones. How would you use one to check the other?",
+   "home": "Build a clock from things at home and test it.",
+   "keywords": [
+    [
+     "Design brief",
+     "A short list of what something must do."
+    ],
+    [
+     "Calibrate",
+     "To mark or adjust a scale by testing it against something you trust."
+    ],
+    [
+     "Steady error",
+     "A mistake that is the same every time, so you can correct it."
+    ],
+    [
+     "Random error",
+     "A mistake that changes each time."
+    ],
+    [
+     "Atomic clock",
+     "A clock that counts the very fast, steady beat of waves tuned to atoms."
+    ]
+   ],
+   "folder": "L08",
+   "extras": [
+    {
+     "file": "idea-cards.pdf",
+     "title": "Clock idea cards",
+     "note": "One set per guild. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "scoreboard.pdf",
+     "title": "Clock-Off scoreboard (A3)",
+     "note": "For the wall or board",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  }
+ ]
+}
