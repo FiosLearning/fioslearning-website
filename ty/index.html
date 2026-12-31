@@ -306,7 +306,7 @@ function home(at){
    '<section class="sec wrap" id="tools"><h2 style="font-size:1.3rem;margin-bottom:12px">Plan and print</h2><div class="tools">'+
    tool("planner/","🗓️","Plan your year")+PK.map(function(p){return tool("#packs-"+p.id,p.icon,esc(p.title.replace(/^TY Science /,"")))}).join("")+
    tool("../find/?s=ty&t=ppt","📊","PowerPoints")+tool("../find/?s=ty&t=ws","✏️","Worksheets")+tool("../find/?s=ty&t=act","🧪","Activities")+tool("../find/?s=ty&t=plan","📝","Lesson plans","fios-tonly")+
-   (MI?tool("#missions-home","🏠","Missed a class?")+tool("#missions-pack","🏅","Mission passport")+tool("#missions-pack","🧰","Mission equipment","fios-tonly"):"")+
+   (MI?tool("#missions-home","🏠","Missed a class?")+tool("#missions-easy","⚡","Quick classes")+tool("#missions-pack","🏅","Passport and certificates")+tool("#missions-pack","🧰","Mission equipment","fios-tonly"):"")+
    '<button type="button" id="opt-any"><span aria-hidden="true">🎲</span>Surprise me</button></div></section>'+
    '<div class="wrap" style="padding-top:20px">'+fold("how","How it works",'<p class="lead">Every module lesson comes with these resources, so a teacher can pick it up and teach it.</p><div class="how">'+
    card("📊","PowerPoint","Editable slides with speaker notes: starter, key ideas, activity steps and an exit ticket.")+

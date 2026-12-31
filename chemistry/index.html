@@ -530,6 +530,7 @@ function home(){
   });
   h+='<a class="qt" href="#quiz-formulae"><span class="e">🎯</span><span><b>Formulae quiz</b><small>Random, from the whole course</small></span></a><a class="qt" href="#quiz-defs"><span class="e">🧠</span><span><b>Definitions quiz</b><small>Random, from the whole course</small></span></a>';
   h+='</div>';
+  h+='<div class="kwd" data-s="c"></div>';
   h+='<div class="sec-t"><h2>How to use this site</h2></div><div class="steps"><div class="stp"><i>1</i><b>Pick a chapter</b><span>Find your topic below, or use the search box.</span></div><div class="stp"><i>2</i><b>Learn and practise</b><span>Read the notes, then try the worksheets and exam questions.</span></div><div class="stp"><i>3</i><b>Take the quiz</b><span>8 quick questions. You see if you are right straight away, and why.</span></div><div class="stp"><i>4</i><b>Tick it off</b><span>Mark the chapter as finished and watch your progress grow.</span></div></div>';
   h+='<div class="prog"><b>Your progress: '+nd+' of 26 chapters finished</b><div class="bar"><i style="width:'+Math.round(100*nd/26)+'%"></i></div><div class="hint">Saved on this device only.'+(last?' <a href="#ch'+pad(last)+'" style="color:var(--accent);font-weight:700">Carry on with Chapter '+last+'</a>':'')+'</div></div>';
   BANDS.forEach(function(b){
@@ -4142,6 +4143,7 @@ var PRACN={"1": 3, "3": 3, "4": 11, "8": 23, "9": 24, "10": 26, "12": 20, "13": 
   };
 })();
 </script>
+<script src="../lib/keyword.js" defer></script>
 <script src="../site.js" defer></script>
 <script src="../chapterzip.js" defer></script>
 </body>
