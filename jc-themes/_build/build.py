@@ -521,7 +521,7 @@ def build_index(units, master):
     b = '<section class="hero"><div class="wrap"><div><span class="eyebrow">Junior Cycle Science · for teachers</span><h1>Teach by <em>theme</em>, not by chapter.</h1>'
     b += "<p>A complete three-year Junior Cycle Science programme built as twelve themed units. Every one of the %d lessons has a ready-to-teach lesson card with success criteria, a timed lesson flow, a hands-on active task, preparation and equipment lists, safety notes and support and stretch ideas, plus editable teaching slides.</p>" % nl
     b += '<div class="facts"><div><b>12</b><span>themed units</span></div><div><b>%d</b><span>lesson cards</span></div><div><b>3</b><span>years, 1st to 3rd</span></div><div><b>46</b><span>learning outcomes mapped</span></div></div>' % nl
-    b += '<div class="btns"><a class="btn p" href="#units">Choose a unit →</a><a class="btn g" href="planner/">Plan your year</a><a class="btn g" href="%s" target="_blank" rel="noopener">Getting started guide (PDF)</a><a class="btn g" href="students/">Student revision pages</a></div></div>%s</div></section>' % (rel(GETTING_STARTED, 0), hero)
+    b += '<div class="btns"><a class="btn p" href="#units">Choose a unit →</a><a class="btn g" href="planner/">Plan my year</a><a class="btn g" href="%s" target="_blank" rel="noopener">Getting started guide (PDF)</a><a class="btn g" href="students/">Student revision pages</a></div></div>%s</div></section>' % (rel(GETTING_STARTED, 0), hero)
 
     b += '<section class="sec wrap" id="units"><h2>The twelve units</h2><p class="lead">Four units a year. Nature of Science runs through every unit, and the contextual strands are woven together around the big ideas of Energy and Sustainability. Open a unit for its week-by-week plan, lesson cards, practicals and slides.</p>'
     blurbs = {"1st Year": ("Foundations", "Core scientific language, practical routines, measurement, observation and simple models. High scaffolding; students learn to work safely and scientifically."),
@@ -560,7 +560,7 @@ def build_index(units, master):
 
     b += '<section class="sec wrap" id="planning"><h2>Planning across the programme</h2><p class="lead">Whole-programme pages for departments and planning meetings.</p><div class="g4">'
     for ic, t, p, href in [("🔎", "Find a lesson", "Search all lessons by topic, key word, outcome, strand or activity, with every printable file one click away.", "finder/"),
-                           ("🗓️", "Plan your year", "Give your year group, weeks, classes a week and class length, and get a dated week-by-week plan with every lesson linked.", "planner/"),
+                           ("🗓️", "Plan my year", "Give your year group, weeks, classes a week and class length, and get a dated week-by-week plan with every lesson linked.", "planner/"),
                            ("🚦", "Getting started guide", "One printable page for departments moving from chapters to themes: what changes, what stays the same, and six steps to switch.", rel(GETTING_STARTED, 0)),
                            ("🎒", "Student revision pages", "A page per unit for students: an “I can” checklist, key words, revision notes and a quiz, with no teacher material.", "students/"),
                            ("🎓", "Classroom-Based Assessments", "Guidance, three-week timelines and planning templates for the EEI and the SSI.", "cba/"),
