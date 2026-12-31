@@ -4117,6 +4117,389 @@
    ]
   },
   {
+   "id": "cryptid-files",
+   "title": "Cryptid Files: Monster or Myth?",
+   "kind": "module",
+   "icon": "🦶",
+   "blurb": "Six weeks as rival monster investigators. Teams cast footprints, do the sums on Loch Ness, fake a photo and match mystery DNA, then decide the truth about the Beast of Lough Dorcha.",
+   "shared": [
+    {
+     "file": "teacher-guide.pdf",
+     "title": "Teacher guide",
+     "note": "How to run the module, week by week, with sources",
+     "teacher": true
+    },
+    {
+     "file": "equipment-lists.pdf",
+     "title": "Equipment lists",
+     "note": "Shopping list and a list for each lesson",
+     "teacher": true
+    },
+    {
+     "file": "printing-checklist.pdf",
+     "title": "Printing checklist",
+     "note": "What to print and how many",
+     "teacher": true
+    },
+    {
+     "file": "safety-notes.pdf",
+     "title": "Safety and wellbeing notes",
+     "note": "All six lessons on one sheet",
+     "teacher": true
+    },
+    {
+     "file": "agency-notebook.pdf",
+     "title": "Agency notebook",
+     "note": "One per student, kept for all six lessons",
+     "teacher": false
+    },
+    {
+     "file": "role-cards.pdf",
+     "title": "Agency role cards",
+     "note": "One set per agency",
+     "teacher": false
+    },
+    {
+     "file": "id-badges.pdf",
+     "title": "Agent ID badges",
+     "note": "One per student. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "evidence-ladder-poster.pdf",
+     "title": "Evidence ladder poster (A3)",
+     "note": "For the classroom wall",
+     "teacher": false
+    },
+    {
+     "file": "leaderboard.pdf",
+     "title": "Leaderboard (A3)",
+     "note": "Class poster for points and ranks",
+     "teacher": false
+    },
+    {
+     "file": "irish-monster-map.pdf",
+     "title": "Irish monster map (A3)",
+     "note": "Five Irish legends and sightings",
+     "teacher": false
+    },
+    {
+     "file": "support-pack.pdf",
+     "title": "Support pack",
+     "note": "One extra-help page per lesson",
+     "teacher": false
+    },
+    {
+     "file": "keywords.pdf",
+     "title": "Key words list",
+     "note": "Every key word in the module",
+     "teacher": false
+    },
+    {
+     "file": "career-cards.pdf",
+     "title": "Career cards",
+     "note": "Eight jobs that use these skills",
+     "teacher": false
+    },
+    {
+     "file": "folklore-project.pdf",
+     "title": "Folklore and media project",
+     "note": "Optional extra: collect a local legend and write it up",
+     "teacher": false
+    },
+    {
+     "file": "quiz.pdf",
+     "title": "End-of-module quiz",
+     "note": "16 questions",
+     "teacher": false
+    },
+    {
+     "file": "quiz-answers.pdf",
+     "title": "Quiz answers",
+     "note": "Answers and marking",
+     "teacher": true
+    },
+    {
+     "file": "rubric.pdf",
+     "title": "Verdict rubric",
+     "note": "For the Lesson 6 presentations",
+     "teacher": false
+    },
+    {
+     "file": "portfolio-reflection.pdf",
+     "title": "Portfolio reflection",
+     "note": "For the TY portfolio",
+     "teacher": false
+    },
+    {
+     "file": "certificate.pdf",
+     "title": "Certificate",
+     "note": "One per student",
+     "teacher": false
+    }
+   ],
+   "lessons": [
+    {
+     "n": 1,
+     "folder": "L01",
+     "title": "Open the Files",
+     "topic": "Science skills",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 15,
+     "laptops": false,
+     "big": "Thousands of people say they have seen monsters. How do you decide what to believe?",
+     "blurb": "Teams set up rival investigation agencies, test their own memories as eyewitnesses, and rank eight strange creatures by evidence. Then a call comes in from Lough Dorcha.",
+     "extras": [
+      {
+       "file": "case-files.pdf",
+       "title": "The eight case files",
+       "note": "One set per agency. Cut up",
+       "teacher": false
+      },
+      {
+       "file": "witness-slips.pdf",
+       "title": "Witness slips A and B",
+       "note": "12 of each. Cut up and keep in two piles",
+       "teacher": true
+      },
+      {
+       "file": "evidence-ladder.pdf",
+       "title": "Evidence ladder",
+       "note": "One per agency, used in every lesson",
+       "teacher": false
+      },
+      {
+       "file": "dorcha-file.pdf",
+       "title": "Lough Dorcha file 1: The Dorcha Herald",
+       "note": "One per agency. Goes in the case folder",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "For the classroom wall",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "folder": "L02",
+     "title": "Bigfoot",
+     "topic": "Biology",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 20,
+     "laptops": false,
+     "big": "A 36 cm footprint is found in the mud. How tall was its owner, and was it ever a real foot?",
+     "blurb": "Agencies make a real track and a fake one, cast the better clue in plaster, and work out a giant's height from its foot. Then they face a line-up of suspicious tracks.",
+     "extras": [
+      {
+       "file": "mystery-track.pdf",
+       "title": "Mystery track (A3)",
+       "note": "Print at 100% on A3 and tape to the floor",
+       "teacher": false
+      },
+      {
+       "file": "fake-foot.pdf",
+       "title": "Fake foot template",
+       "note": "Print at 100%. For making the cardboard stamps",
+       "teacher": true
+      },
+      {
+       "file": "track-line-up.pdf",
+       "title": "Track line-up",
+       "note": "One per agency",
+       "teacher": false
+      },
+      {
+       "file": "dorcha-file.pdf",
+       "title": "Lough Dorcha file 2: the slipway tracks",
+       "note": "One per agency. Goes in the case folder",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "For the classroom wall",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "folder": "L03",
+     "title": "Loch Ness",
+     "topic": "Environment",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 10,
+     "laptops": false,
+     "big": "Forget the blurry photos. Is there enough food in Loch Ness for a family of monsters?",
+     "blurb": "Agencies follow the food from sunlight to monster, do the sums that sink most lake monsters, and then design one that could actually survive. Irish lake legends are on the case too.",
+     "extras": [
+      {
+       "file": "lake-legends.pdf",
+       "title": "Irish lake legend cards",
+       "note": "One set per agency. Cut up",
+       "teacher": false
+      },
+      {
+       "file": "monster-design.pdf",
+       "title": "Monster design sheet",
+       "note": "One per agency. A3 is best",
+       "teacher": false
+      },
+      {
+       "file": "dorcha-file.pdf",
+       "title": "Lough Dorcha file 3: the lake survey",
+       "note": "One per agency. Goes in the case folder",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "For the classroom wall",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "folder": "L04",
+     "title": "Fake It",
+     "topic": "Science skills",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 20,
+     "laptops": false,
+     "big": "One toy and one camera fooled the world for 60 years. Could you do it, and could you catch it?",
+     "blurb": "Agencies build a tabletop monster scene that looks real from one exact spot, with no phones and no laptops. Then they hunt for the giveaways in each other's work and in the famous Lough Dorcha photo.",
+     "extras": [
+      {
+       "file": "photo-line-up.pdf",
+       "title": "Photo line-up",
+       "note": "One per agency",
+       "teacher": false
+      },
+      {
+       "file": "backdrops.pdf",
+       "title": "Lake backdrops",
+       "note": "One set per agency. Colour or black and white",
+       "teacher": false
+      },
+      {
+       "file": "fake-detector.pdf",
+       "title": "Fake detector checklist",
+       "note": "Two per agency",
+       "teacher": false
+      },
+      {
+       "file": "dorcha-file.pdf",
+       "title": "Lough Dorcha file 4: Fergal's photo",
+       "note": "One per agency. Goes in the case folder",
+       "teacher": false
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "For the classroom wall",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "folder": "L05",
+     "title": "DNA Doesn't Lie",
+     "topic": "Biology",
+     "minutes": 60,
+     "room": "lab",
+     "prep": 25,
+     "laptops": false,
+     "big": "A tuft of 'monster fur' has arrived at the lab. What is it really, and has a myth ever turned out to be true?",
+     "blurb": "Agencies put mystery hair under the microscope, match DNA barcodes from Lough Dorcha, and find out which 'monsters' from Lesson 1 were real animals all along.",
+     "extras": [
+      {
+       "file": "hair-guide.pdf",
+       "title": "Hair guide",
+       "note": "One per agency",
+       "teacher": false
+      },
+      {
+       "file": "dna-library.pdf",
+       "title": "DNA library and sample strips",
+       "note": "One per agency. Cut out the strips",
+       "teacher": false
+      },
+      {
+       "file": "museum-cards.pdf",
+       "title": "Myth or museum cards",
+       "note": "One set per agency. Cut up. Hidden from students online, because it gives away the surprise",
+       "teacher": true
+      },
+      {
+       "file": "dorcha-file.pdf",
+       "title": "Lough Dorcha file 5: the lab report",
+       "note": "One per agency, at minute 51. Hidden from students online",
+       "teacher": true
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "For the classroom wall",
+       "teacher": false
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "folder": "L06",
+     "title": "The Verdict",
+     "topic": "Science skills",
+     "minutes": 60,
+     "room": "classroom",
+     "prep": 15,
+     "laptops": false,
+     "big": "What is the Beast of Lough Dorcha? Six agencies, six suspects, and the whole class decides.",
+     "blurb": "Each agency makes the best honest case for one suspect and faces questions. The class votes in secret, and then the sealed envelope is opened.",
+     "extras": [
+      {
+       "file": "suspect-briefs.pdf",
+       "title": "Suspect briefs",
+       "note": "One set for the class. Cut up",
+       "teacher": false
+      },
+      {
+       "file": "dorcha-file.pdf",
+       "title": "Lough Dorcha file 6: the final file",
+       "note": "One per agency. Goes in the case folder",
+       "teacher": false
+      },
+      {
+       "file": "ballot-papers.pdf",
+       "title": "Ballot papers",
+       "note": "24 votes. Cut up",
+       "teacher": false
+      },
+      {
+       "file": "sealed-verdict.pdf",
+       "title": "Sealed verdict",
+       "note": "Teacher only. Seal in an envelope",
+       "teacher": true
+      },
+      {
+       "file": "poster.pdf",
+       "title": "A3 poster",
+       "note": "For the classroom wall",
+       "teacher": false
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "ai-and-science",
    "title": "AI and Science",
    "kind": "unit",

@@ -360,3 +360,29 @@ ballot box => -
 binoculars => Binoculars=6
 outline map* => -
 newspaper => Newspaper=1
+the dorcha herald => -
+evidence ladder => -
+envelopes or folders => Envelopes=6
+shallow trays* => Trays=6
+damp play sand => Play sand=@
+paper or plastic cups, old bowls* => Mixing bowls=6; Paper cups=12; Lolly sticks=12
+corrugated cardboard and glue => Large cardboard sheets=6; PVA glue=100
+rulers and skewers => Rulers=12; Wooden skewers=6
+newspaper and bin bags => Newspaper=1; Bin bags=1
+water with green food* => Food colouring=1; Measuring jugs=1
+jug, 100 ml beaker* => Measuring jugs=1; Beakers, 250=1; Measuring cylinders, 10 or=1; Plastic syringes, 10=1
+modelling clay or blu tack => Modelling clay=600
+printed backdrops => -
+card viewers => Thin A4=6
+books and tape => Masking tape=1
+torch or desk lamp => Torches=6
+twigs, moss* => Twigs=1; Cotton wool=1; Cling film=1; Cocktail sticks=1
+school camera => School camera=1
+glass slides and clear tape => Slides=30; Clear sticky=1
+human hair => -
+wool => Wool=1
+fine scissors and tweezers => Scissors=6; Tweezers=6
+suspect briefs => -
+ballot papers => -
+sealed verdict => -
+microscopes => Microscopes=@
