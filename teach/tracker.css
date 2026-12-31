@@ -1,0 +1,36 @@
+/* Topic tracker, classroom tool tiles and What's new. Used by the teacher page and the tracker page, on top of hub.css. */
+button.tile{font:inherit;text-align:left;cursor:pointer}
+.tk-card{display:flex;flex-direction:column;gap:6px;padding:16px;text-decoration:none;color:var(--ink);border-left:5px solid var(--c)}
+.tk-card b{font-family:Sora,sans-serif;font-size:18px;overflow-wrap:anywhere}
+.tk-card span{font-size:15px;color:var(--muted)}
+.tk-card:hover{box-shadow:0 6px 18px rgba(0,0,0,.08)}
+.tk-bar{display:block;height:10px;border-radius:6px;background:#e4e9df;overflow:hidden}
+.tk-bar i{display:block;height:100%;background:var(--c,var(--navy))}
+.tk-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tk-btn{display:inline-flex;align-items:center;min-height:46px;padding:0 16px;border-radius:12px;border:1px solid var(--navy);background:#fff;color:var(--navy);font:inherit;font-weight:700;text-decoration:none;cursor:pointer}
+.tk-btn.pri{background:var(--navy);color:#fff}.tk-btn.del{background:#9b1c31;border-color:#9b1c31;color:#fff}
+.tk-sum{display:flex;flex-direction:column;gap:8px;padding:16px;margin-top:16px;border-left:5px solid var(--c)}
+.tk-sum b{font-family:Sora,sans-serif;font-size:20px}
+.tk-msg{margin:8px 0;color:#9b1c31;font-weight:700}.tk-msg:empty{margin:6px 0}
+.tk-list{padding:4px 16px}
+.tk-g{font-size:17px;padding:18px 0 8px;color:var(--c)}
+.tk-row{display:flex;align-items:center;gap:10px;border-top:1px solid var(--line)}
+.tk-row:first-child,.tk-g+.tk-row{border-top:0}
+.tk-row label{flex:1;min-width:0;display:flex;align-items:center;gap:12px;min-height:52px;padding:8px 0;cursor:pointer}
+.tk-row input{width:24px;height:24px;flex:none;accent-color:var(--c)}
+.tk-row small{display:block;font-size:14px;color:var(--muted)}
+.tk-row.on label>span{color:var(--muted)}
+.tk-row a{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 8px;font-weight:700}
+.tk-form{display:flex;flex-direction:column;gap:8px;padding:18px;margin-top:16px;max-width:560px}
+.tk-form label{font-weight:700}.tk-form p{margin:0}
+.tk-form input,.tk-form select{font:inherit;min-height:48px;padding:0 12px;border:1px solid #8b9788;border-radius:12px;background:#fff;color:var(--ink);width:100%}
+.news{padding:2px 16px}
+.news a{display:grid;grid-template-columns:1fr auto;gap:0 14px;padding:12px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.news a:first-child{border-top:0}.news a:hover b{text-decoration:underline}
+.news span{grid-column:1;font-size:15px;color:var(--muted)}
+.news time{grid-column:2;grid-row:1;font-size:14px;color:var(--muted);white-space:nowrap}
+.news em{font:700 13px 'Source Sans 3',sans-serif;background:var(--spark);color:var(--night);padding:2px 8px;border-radius:999px;margin-left:4px}
+.news button{font:inherit;font-weight:700;color:var(--navy);background:none;border:0;border-top:1px solid var(--line);width:100%;min-height:48px;cursor:pointer}
+/* the tracker's back button goes straight to the teacher page, so it is not the subject switcher (a.back) */
+.top a.bk{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 12px;border-radius:10px;border:1px solid rgba(255,255,255,.28);color:#fff;text-decoration:none;font-weight:700;white-space:nowrap}
+@media(max-width:420px){.top a.bk~.pill{display:none}}
