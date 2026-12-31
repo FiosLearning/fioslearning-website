@@ -423,6 +423,7 @@ function home(scrollTo){
   var nk=sum(function(c){return c.kw.length}),np=sum(function(c){return c.f.indexOf("prac")>=0?1:0}),nq=sum(function(c){return c.q.length});
   $("#facts").innerHTML='<div><b>'+D.chapters.length+'</b><span>chapters</span></div><div><b>'+nk.toLocaleString()+'</b><span>key words</span></div><div><b>'+np+'</b><span>practical investigations</span></div><div><b>'+nq.toLocaleString()+'</b><span>quiz questions</span></div>';
   var h='<div class="quick"><a class="qt" href="#chapters"><span class="e">📚</span><span><b>Pick a chapter</b><small>Notes, worksheets and more</small></span></a><a class="qt" href="#quiz"><span class="e">🎯</span><span><b>Self-marking quizzes</b><small>Ten questions, instant feedback</small></span></a><a class="qt" href="#cards"><span class="e">🃏</span><span><b>Keyword flashcards</b><small>Flip, test, repeat</small></span></a></div>';
+  h+='<div class="kwd" data-s="j"></div>';
   h+='<section class="sec" aria-labelledby="h-in"><div class="sec-h"><div><div class="kick">What’s inside</div><h2 id="h-in">Everything you need for each chapter</h2><p>Every chapter follows the same three steps: learn it, practise it, then test yourself.</p></div></div><div class="inside">'+
     feat("📘","Revision notes","The whole chapter in plain English, with exam focus tips.","#chapters")+
     feat("🔤","Key words","Exam-ready definitions with a simple English memory hook.","#cards")+
@@ -810,6 +811,7 @@ function fromQ(){try{var v=(new URLSearchParams(location.search).get("q")||"").t
 fetch("data.json").then(function(r){return r.json()}).then(function(d){D=d;d.chapters.forEach(function(c){CH[c.n]=c});JCG.init(D,{app:app,hero:hero,esc:esc,shuf:shuf,store:store,toast:toast,setNav:setNav});fromQ()||route()}).catch(function(){app.innerHTML="<p>Sorry, the resources could not load. Please refresh.</p>"});
 })();
 </script>
+<script src="../lib/keyword.js" defer></script>
 <script src="../site.js" defer></script>
 <script src="../chapterzip.js" defer></script>
 </body>

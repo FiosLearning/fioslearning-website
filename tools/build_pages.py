@@ -343,7 +343,7 @@ def ag_2027():
 lc("physics"); lc("chemistry"); lc("ag"); ag_2027(); lc("biology"); jc(); ty(); missions()
 bank()
 
-top = ["", "find/", "this-day/", "jc/", "physics/", "physics/planner/", "chemistry/", "chemistry/planner/", "ag/", "ag/2027/", "ag/planner/", "biology/", "biology/planner/", "ty/", "aac/", "holidays/", "parents/"]
+top = ["", "find/", "this-day/", "jc/", "physics/", "physics/planner/", "chemistry/", "chemistry/planner/", "ag/", "ag/2027/", "ag/planner/", "biology/", "biology/planner/", "ty/", "aac/", "holidays/", "parents/", "about/"]
 # JC Science by Theme is hand-built, not generated here, so list its home page and every sub-page on disk
 _JTD = os.path.join(ROOT, "jc-themes")
 if os.path.exists(os.path.join(_JTD, "index.html")):
@@ -385,7 +385,7 @@ footer_links("jc", "Chapter overview pages")
 footer_links("ty", "Module and mission overview pages")
 print("footer links added")
 
-# ---------------- homepage totals and the TY counts on the homepage card, so nobody has to edit them by hand ----------------
+# ---------------- homepage totals, so nobody has to edit them by hand ----------------
 def totals():
     J = lambda *p: json.load(open(os.path.join(ROOT, *p)))
     def count(*dirs):
@@ -395,7 +395,6 @@ def totals():
     bank = J("ty", "bank", "index.json")["sets"]
     mods = len(J("ty", "modules.json")["modules"]) + sum(1 for s in bank if s["kind"] == "module")
     oneoff = sum(len(s["lessons"]) for s in bank if s["kind"] == "one-off")
-    miss = len(J("ty", "missions", "missions.json")["missions"])
     S, SJ = J("search.json"), J("search-j.json"); rows = S["r"] + SJ["r"]
     chs = sum(len(v) for v in S["ch"].values()) + len(SJ["ch"])
     hol = 16 * len(J("holidays", "sets", "index.json"))  # each holiday science set has 16 resources
@@ -410,8 +409,6 @@ def totals():
             if n != 1: sys.exit("%s: expected one match for %s, found %d" % (page, pat, n))
         open(f, "w").write(s)
     put("index.html", (r"const JT=\{files:\d+,lessons:\d+\}", "const JT={files:%d,lessons:%d}" % (jt, lessons)),
-        (r"const TY=\{files:\d+\}", "const TY={files:%d}" % ty), (r'<div class="stats" id="stats">.*?</div></div>', stats),
-        (r"</span> (\d+ )?[Mm]odules</a>", "</span> %d modules</a>" % mods), (r"</span> \d+ missions</a>", "</span> %d missions</a>" % miss),
-        (r"</span> (\d+ )?[Oo]ne-off lessons</a>", "</span> %d one-off lessons</a>" % oneoff))
+        (r"const TY=\{files:\d+\}", "const TY={files:%d}" % ty), (r'<div class="stats" id="stats">.*?</div></div>', stats))
     print("totals: %d chapters, %d resources, %d key words, %d TY modules, %d one-off lessons" % (chs, res, kw, mods, oneoff))
 totals()
