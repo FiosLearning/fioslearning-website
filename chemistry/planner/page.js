@@ -135,7 +135,7 @@ function chapterWeeks(c) { // weeks a chapter runs over, its experiments include
 function weekText(a) { var y = o.year === "b" ? (a[0].year === 5 ? "5th year, " : "6th year, ") : ""; return y + (a[0] === a[1] ? "week " + a[0].n : a[0].year !== a[1].year ? "week " + a[0].n + " into 6th year" : "weeks " + a[0].n + " to " + a[1].n); }
 function blocks() {
   $("blocks").innerHTML = plan.chapters.map(function (c, i) {
-    var w = chapterWeeks(c), t = o.time[c.n] || 0, mins = c.chunks.reduce(function (a, x) { return a + x.min; }, 0), l = c.labs.length, b = function (act, label, off) { return '<button type="button" data-act="' + act + '" data-n="' + c.n + '" aria-label="' + label + ", chapter " + c.n + '"' + (off ? " disabled" : "") + ">" + label + "</button>"; };
+    var w = chapterWeeks(c), t = o.time[c.n] || 0, mins = c.chunks.reduce(function (a, x) { return a + x.min; }, 0), l = c.labs.filter(function (e) { return !e.again; }).length, b = function (act, label, off) { return '<button type="button" data-act="' + act + '" data-n="' + c.n + '" aria-label="' + label + ", chapter " + c.n + '"' + (off ? " disabled" : "") + ">" + label + "</button>"; };
     return '<li><b><a href="../#ch' + pad(c.n) + '">' + c.n + ". " + esc(name(c.info)) + "</a></b><small>" + (w ? weekText(w).replace(/^./, function (x) { return x.toUpperCase(); }) : "Doesn't fit") + (mins ? " · about " + plural(Math.max(1, Math.round(mins / o.minutes)), "class") : "") + (l ? " · " + plural(l, "experiment") : "") + "</small><small>" + esc(c.info.unit.replace(/^Course unit /, "")) + "</small>" +
       '<details class="tw"' + (open === c.n ? " open" : "") + '><summary aria-label="Change chapter ' + c.n + '">Change</summary><div>' + b("up", "Earlier", i === 0) + b("down", "Later", i === plan.chapters.length - 1) + b("less", "Less time", t <= -2) + b("more", "More time", t >= 5) + "</div></details></li>";
   }).join("");
@@ -149,7 +149,7 @@ function homework(it) { // [text, link]
   return it.first ? ["Learn the flashcards", "../#fc-" + p] : list[(it.i - 1) % list.length];
 }
 function cell(it, s) { // what one part of a class looks like: title, link, small print, tags, homework
-  if (it.k === "lab") return { t: it.e.title, h: "../#lab-" + it.e.n, s: "Experiment for chapter " + it.e.c + (it.part === 1 ? ". Class 1 of 2: get ready and practise" : it.part === 2 ? ". Class 2 of 2: do it and write it up" : ""), tags: [["lab", "Lab"]] };
+  if (it.k === "lab") return { t: it.e.label, h: "../#lab-" + it.e.n, s: "Experiment for chapter " + it.e.c + (it.part === 1 ? ". Class 1 of 2: get ready and practise" : it.part === 2 ? ". Class 2 of 2: do it and write it up" : ""), tags: [["lab", "Lab"]] };
   if (it.k === "aac") return { t: it.a.t + (it.part ? ", " + it.part : ""), h: "../#aac-stages", s: "Chemistry in Practice Investigation", tags: [["aac", "AAC"]].concat(it.a.lab ? [["lab", "Lab"]] : []) };
   if (it.k === "rev") return { rev: it.tasks.map(function (x) { return x.file ? { t: x.t, h: courseFile(x.file) } : { t: x.t + (it.more ? ", continued" : ""), h: "../#ch" + pad(x.from), s: "Chapters " + x.from + " to " + x.to }; }), tags: [["", "Revision"]] };
   var n = it.c.n, t = it.topics.length ? it.topics.join("; ") + (it.again ? ", continued" : "") : it.more ? it.more + ", continued" : "";
@@ -180,7 +180,7 @@ function weekly() {
 /* ---------- the lab list ---------- */
 function labRows() { // each experiment once, in the week it happens
   var rows = [];
-  plan.slots.forEach(function (s) { s.items.forEach(function (it) { if (it.k === "lab" && it.part !== 2) rows.push({ w: s.week, s: s, e: it.e }); }); });
+  plan.slots.forEach(function (s) { s.items.forEach(function (it) { if (it.k === "lab" && it.part !== 2 && !it.e.again) rows.push({ w: s.week, s: s, e: it.e }); }); });
   return rows;
 }
 function labs() {

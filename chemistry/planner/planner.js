@@ -6,9 +6,13 @@
 var CAL = typeof module !== "undefined" && module.exports ? require("../../ty/planner/planner.js") : root.TYPlanner;
 
 // suggested hours for each chapter, experiments and test included: 160 hours, plus 20 for the investigation
-var HOURS = { 1: 3, 2: 3.5, 3: 4.5, 4: 5, 5: 8, 6: 5, 7: 4.5, 8: 5, 9: 8, 10: 8, 11: 3.5, 12: 12, 13: 3.5, 14: 5.5, 15: 8, 16: 3.5, 17: 9, 18: 6.5, 19: 7, 20: 6, 21: 8, 22: 8, 23: 7.5, 24: 5, 25: 9.5, 26: 3 };
+var HOURS = { 1: 3, 2: 3.5, 3: 4.5, 4: 5, 5: 8, 6: 5, 7: 4.5, 8: 5, 9: 8, 10: 8, 11: 3.5, 12: 12, 13: 3.5, 14: 5.5, 15: 8, 16: 3, 17: 9, 18: 6.5, 19: 7, 20: 6, 21: 8, 22: 8, 23: 7.5, 24: 5, 25: 10, 26: 3 };
 // minutes for each experiment, from getting started to clearing up
-var LAB = { 1: 40, 2: 60, 3: 40, 4: 60, 5: 40, 6: 40, 7: 40, 8: 60, 9: 60, 10: 60, 11: 60, 12: 60, 13: 80, 14: 60, 15: 60, 16: 40, 17: 40, 18: 60, 19: 40, 20: 60, 21: 60, 22: 40, 23: 40, 24: 40, 25: 60, 26: 60, 27: 80, 28: 60, 29: 80, 30: 80 };
+var LAB = { 1: 40, 2: 60, 3: 40, 4: 60, 5: 40, 6: 40, 7: 40, 8: 60, 9: 60, 10: 60, 11: 60, 12: 60, 13: 80, 14: 60, 15: 60, 16: 40, 17: 40, 18: 60, 19: 40, 20: 60, 21: 60, 22: 40, 23: 40, 24: 40, 25: 60, 26: 60, 27: 80, 28: 60, 29: 120, 30: 80 };
+// an experiment too long for one class, done as two: title and minutes
+var SPLIT = { 29: [["Making benzoic acid", 80], ["Purifying benzoic acid and finding its melting point", 40]] };
+// the four research-based investigations (marked RI) in the specification, each beside the chapter it fits best
+var RI = { 20: "Research investigation: an area of the course, through health, sustainability or technology", 22: "Research investigation: electrochemistry in sustainable technology", 23: "Research investigation: one major impact of hydrocarbons on society", 24: "Research investigation: organic compounds in pharmaceuticals" };
 // Chemistry in Practice Investigation: stages and hours, from the top of the ranges in the NCCA guidelines
 var AAC = [["Respond to the brief", 120], ["Background research", 180], ["Design and plan the experiment", 180], ["Lab session", 120, 1], ["Lab session", 120, 1], ["Lab session", 120, 1], ["Analyse the data and draw conclusions", 120], ["Write the report", 240]];
 var GROUPS = [["The atom and the Periodic Table", 1, 4], ["Bonding and trends", 5, 7], ["Moles, gases and equations", 8, 10], ["Acids, redox and titrations", 11, 16], ["Rates, equilibrium and pH", 17, 19], ["Environment and energy", 20, 22], ["Organic chemistry and yields", 23, 26]];
@@ -86,7 +90,12 @@ function investigation(o, years) { // pieces of the investigation, each with the
 
 function chapterNeeds(o, course) {
   return o.chapters.map(function (n) {
-    var labs = course.exps.filter(function (e) { return e.c === n; }), m = labs.reduce(function (a, e) { return a + LAB[e.n]; }, 0);
+    var labs = [], m = 0;
+    course.exps.forEach(function (e) {
+      if (e.c !== n) return;
+      m += LAB[e.n];
+      (SPLIT[e.n] || [[e.title, LAB[e.n]]]).forEach(function (x, i) { var c = {}; Object.keys(e).forEach(function (k) { c[k] = e[k]; }); c.label = x[0]; c.min = x[1]; c.again = i > 0; labs.push(c); });
+    });
     return { n: n, labs: labs, theory: (HOURS[n] * 60 - m) * (1 + .2 * (o.time[n] || 0)), minutes: 0 };
   });
 }
@@ -120,7 +129,8 @@ function run(P, pace) { // one pass through the year at a given pace
     release();
     // experiments that fit this class
     for (var i = 0; i < queue.length && left >= SHORT; i++) {
-      var q = queue[i], need = LAB[q.e.n];
+      var q = queue[i], need = q.e.min;
+      if (q.e.again && queue.slice(0, i).some(function (x) { return x.e.n === q.e.n; })) continue; // the first part has to come first
       if (left >= need * .8) { var m = left - need < SHORT ? left : need; s.items.push({ k: "lab", e: q.e, min: m }); left -= m; queue.splice(i--, 1); }
       else if (left === s.min && !s.dbl && (!hasDbl || now - q.since > 2 || ci >= chs.length)) { s.items.push({ k: "lab", e: q.e, min: left, part: 1 }); half = q; queue.splice(i, 1); left = 0; }
     }
@@ -150,7 +160,7 @@ function build(o, course) {
   for (; pace >= .5; pace -= .01) { r = run(P, pace); if (r.done) break; }
   if (!r.done) { pace = .5; r = run(P, pace); }
   P.pace = pace; P.done = r.done; P.chapters = r.chapters; P.left = r.left;
-  r.chapters.forEach(function (c) { c.info = course.chapters[c.n - 1]; if (c.chunks.length) share(c.info.secs, c.chunks, true); });
+  r.chapters.forEach(function (c) { c.info = course.chapters[c.n - 1]; if (c.chunks.length) share(c.info.secs.concat(RI[c.n] || []), c.chunks, true); });
   // revision classes, then spare ones
   var covered = o.year === "5" ? o.chapters : range(1, 26);
   var tasks = GROUPS.filter(function (g) { return covered.some(function (n) { return n >= g[1] && n <= g[2]; }); }).map(function (g) {
@@ -165,7 +175,7 @@ function build(o, course) {
   P.spare = 0;
   P.slots.forEach(function (s) { if (s.use === "teach" && !s.items.length) { s.use = "catch"; s.extra = true; P.spare++; } });
   P.minutes = P.slots.reduce(function (a, s) { return a + (s.use === "off" ? 0 : s.min); }, 0);
-  P.labs = P.slots.reduce(function (a, s) { return a + s.items.filter(function (i) { return i.k === "lab" && i.part !== 2; }).length; }, 0);
+  P.labs = P.slots.reduce(function (a, s) { return a + s.items.filter(function (i) { return i.k === "lab" && i.part !== 2 && !i.e.again; }).length; }, 0);
   return P;
 }
 
