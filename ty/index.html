@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#173a24">
 <title>FIOS Learning · TY Science</title>
-<meta name="description" content="Free Transition Year Science: ten-week modules of one-hour lessons and 11 one-off 50-minute physics missions, with PowerPoints, lesson plans, worksheets and activities.">
+<meta name="description" content="Free Transition Year Science: full modules, short units, one-off lessons and physics missions, each with a PowerPoint, a worksheet and a teacher plan.">
 <link rel="canonical" href="https://fioslearning.github.io/fioslearning-website/ty/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="FIOS Learning">
 <meta property="og:locale" content="en_IE">
 <meta property="og:title" content="FIOS Learning · TY Science">
-<meta property="og:description" content="Free Transition Year Science: ten-week modules of one-hour lessons and 11 one-off 50-minute physics missions, with PowerPoints, lesson plans, worksheets and activities.">
+<meta property="og:description" content="Free Transition Year Science: full modules, short units, one-off lessons and physics missions, each with a PowerPoint, a worksheet and a teacher plan.">
 <meta property="og:url" content="https://fioslearning.github.io/fioslearning-website/ty/">
 <meta property="og:image" content="https://fioslearning.github.io/fioslearning-website/brand/fios-share.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -55,7 +55,7 @@ a{color:inherit}
 .eyebrow{display:inline-block;font-weight:700;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
 .hero h1{font-size:clamp(28px,4.4vw,42px);font-weight:800}
 .hero h1 em{font-style:normal;color:var(--gold)}
-.hero p{font-size:1.08rem;color:rgba(255,255,255,.86);max-width:70ch;margin:8px 0 0}
+.hero p{font-size:1.08rem;color:rgba(255,255,255,.86);max-width:64ch;margin:8px 0 0}
 .find{position:relative;margin-top:18px;max-width:640px}
 .find input{width:100%;height:52px;border:0;border-radius:14px;padding:0 16px 0 46px;font:inherit;background:#fff;color:#14263f}
 .find input::placeholder{color:#5c6a5f}
@@ -226,7 +226,7 @@ footer>.chx{box-sizing:border-box;max-width:1120px;margin-left:auto;margin-right
 
 <footer><div class="wrap">
   <div><h4>FIOS Learning</h4><p>Fios is the Irish word for knowledge. Free science resources for Irish schools, with no sign-up and no ads.</p><p><a href="../">← All subjects</a></p></div>
-  <div><h4>TY Science</h4><p>Ten-week mini modules, each with ten one-hour lessons. Every lesson has a PowerPoint, a lesson plan, a worksheet and an activity.</p><p>The 11 missions are single 50-minute classes, each with a PowerPoint, a worksheet, a teacher guide and an at-home version.</p></div>
+  <div><h4>TY Science</h4><p>Modules run for eight to twelve lessons, short units for two to four, and one-off lessons and missions fill a single class.</p></div>
   <div id="teachers"><h4>For teachers</h4><p>Everything here is free to download, edit and use in class. PowerPoints are .pptx files that open in PowerPoint, Google Slides or Keynote. Check practicals against your school's safety procedures.</p></div>
 </div><!--chapter-pages--><details class="chx"><summary>Module and mission overview pages</summary><p><a href="brain/">Brain Games and Psychology</a> <a href="csi/">CSI: Forensic Science</a> <a href="sport/">Sports Science: The Human Machine</a> <a href="impossible/">Science of the Impossible</a> <a href="space/">Space: The Final Frontier</a> <a href="how-stuff-works/">How Stuff Works</a> <a href="escape-room/">Science Escape Room</a> <a href="consumer-science/">Consumer Science: Are We Being Fooled?</a> <a href="extreme-weather/">Extreme Weather and Natural Disasters</a> <a href="science-challenges/">Science Challenges</a> <a href="missions/">TY Physics Missions</a> <a href="bank/climate-action-lab/">Climate Action Lab</a> <a href="bank/medical-detectives/">Medical Detectives</a> <a href="bank/engineering-challenge/">Build It: Engineering Challenge</a> <a href="bank/kitchen-chemistry/">Kitchen Chemistry</a> <a href="bank/wild-ireland/">Wild Ireland</a> <a href="bank/young-researcher/">Young Science Researcher</a> <a href="bank/science-of-music/">Science of Music: The Junk Gig</a> <a href="bank/grow-it-sell-it/">Grow It, Sell It</a> <a href="bank/fashion-lab/">Fashion Lab</a> <a href="bank/ocean-ireland/">Ocean Ireland</a> <a href="bank/ai-and-science/">AI and Science</a> <a href="bank/lc-tasters/">Leaving Cert Science Tasters</a> <a href="bank/funfair-forces/">Forces of the Funfair</a> <a href="bank/code-breakers/">Code Breakers</a> <a href="bank/electric-art/">Electric Art</a> <a href="bank/rocket-week/">Rocket Week</a> <a href="bank/sleep-science/">Sleep Science</a> <a href="bank/science-on-stage/">Science on Stage</a> <a href="bank/science-careers/">Careers in Science</a> <a href="bank/one-off-lessons/">One-off Lessons</a> <a href="bank/grab-and-go/">Grab-and-Go Lessons</a> <a href="bank/bad-science/">Bad Science Busters</a> <a href="bank/debates/">Big Science Debates</a> <a href="bank/more-one-off-lessons/">More One-off Lessons</a></p></details><style>.chx{margin:14px 0 0;font-size:.92rem}.chx summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;align-items:center}.chx p{display:flex;flex-wrap:wrap;gap:4px 14px;margin:6px 0 0}.chx a{color:inherit}</style><!--/chapter-pages--></footer>
 
@@ -298,7 +298,7 @@ function home(at){
   var st=history.state,back=st&&st.k&&KINDS[at]===st.k;
   S=back?{k:st.k,f:st.f,q:st.q,n:st.n}:{k:KINDS[at]||"mod",f:at==="bank-quick"?"prep":"",q:"",n:first()};
   var kb=function(k,c,i,t,n){return n?'<button type="button" data-k="'+k+'" style="--kc:'+c+'"><span class="e" aria-hidden="true">'+i+'</span><span><b>'+t+'</b><small>'+n+'</small></span></button>':''};
-  app.innerHTML='<section class="hero"><div class="wrap"><h1>TY Science. <em>Real science.</em></h1><p>Free lessons with the PowerPoint, worksheet and teacher plan ready to go.</p>'+
+  app.innerHTML='<section class="hero"><div class="wrap"><h1>Everything you need for <em>TY Science</em></h1><p>Pick a full module, a short unit or a single class. Every lesson comes with a PowerPoint, a worksheet and a teacher plan, all free to download.</p>'+
    '<div class="find"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5c6a5f" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input id="q" type="search" placeholder="Search TY, e.g. rockets" aria-label="Search TY lessons, modules and missions" autocomplete="off"></div></div></section>'+
    '<section class="wrap" id="browse" style="padding-top:18px" aria-label="Browse TY Science"><div class="kinds" role="group" aria-label="Type of resource">'+
    kb("mod","#6a3fa0","🚀","Modules",MODS.length+kind("module").length+" to choose from")+kb("one","#a3480f","🎬","One-off lessons",count("one-off")&&count("one-off")+" single classes")+
