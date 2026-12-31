@@ -63,7 +63,7 @@ function itemText(it) { // which part of a lesson, when it runs over two classes
 }
 function fitNote() {
   if (o.minutes < 45) return "Most lessons are planned for 60 minutes, so each one runs over two of your classes. The plan says where to stop. If a practical can't be left half done, use the first class for the starter, the prediction and the set-up.";
-  if (o.minutes < 55) return "Most lessons are planned for 60 minutes. In a " + o.minutes + "-minute class, leave the last worksheet questions and the portfolio page for homework. The Physics Missions are planned for 50 minutes.";
+  if (o.minutes < 55) return "Most lessons are planned for 60 minutes. In a " + o.minutes + "-minute class, leave the last worksheet questions and the portfolio page for homework. The TY missions are planned for 50 minutes.";
   if (o.minutes >= 110) return "Each class has two lessons, back to back.";
   if (o.minutes >= 75) return "Lessons are planned for 60 minutes. Use the " + (o.minutes - 60) + " minutes left over for the extension task and the portfolio page.";
   return "";

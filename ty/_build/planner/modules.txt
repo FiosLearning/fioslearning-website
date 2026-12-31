@@ -1,4 +1,4 @@
-# Kit for the ten original modules (whole module, except CSI) and the 11 missions, from their equipment lists.
+# Kit for the ten original modules (whole module, except CSI) and the 41 missions, from their equipment lists.
 # set.lesson: Item=amount for 24 students; ...
 brain: Modelling clay=1500; Cocktail sticks=1; Stopwatches=12; Rulers=24; Metre sticks=6; Calculators=12; Film canisters=6; Cotton wool=1; Food essences=1; Lemon juice=50; White vinegar=50; Paper clips=24; Basins=3; Thermometers=1; Bags of ice=1; Kitchen paper=2; Coloured pens=6; A4 paper=100; Squared=24; Speakers=1; Coffee=3
 consumer-science: Paper towels, three=1; Measuring cylinders, 100=6; Measuring cylinders, 10=6; Washing-up liquids, 3=1; Boiling tubes=18; Droppers=18; Ground black=1; Vegetable oil=100; UV-sens=100; Sun creams=1; Acetate=6; Sunglasses=6; UV torches=6; White sugar=1000; Teaspoon measures=6; Zip-lock bags, small=20; Balances=3; Bottled still=1; Distilled=1; Universal indicator paper=1; Soap solution=250; Evaporating=4; Conductivity=6; Sports drink=1; Packs of pasta=6; Safety glasses=24; Highlighters=6; Calculators=12; Stopwatches=6
@@ -30,3 +30,33 @@ missions.8: Torches=6; Small mirrors=18; Toilet or=6; Greaseproof=1; Black card=
 missions.9: Clear plastic cups=12; String=12; Paper clips=12; Rulers=6; Matching=24; Measuring jugs=3; Metal spoons=6; Elastic bands=12; Small cardboard=6; Towels=1
 missions.10: Clear plastic cups=24; Thermometers=6; Thin A4=6; Woolly socks=1; Kitchen foil=1; Bubble wrap=1; Newspaper=1; Cotton wool=1; Elastic bands=30; Trays=6; Stopwatches=6; Measuring jugs=1; Kettle=1
 missions.11: Marbles=12; Ping-pong=6; Foam pipe=6; Masking tape=3; Metre sticks=6; Stopwatches=6; Clear plastic cups=6; Markers=6; Scissors=6
+missions.12: Large iron nails=6; Insulated copper=15; AA batteries=12; Battery holders=6; Paper clips=200; Stopwatches=6; Small cups=6; Masking tape=1
+missions.13: Newton meters=6; 500 g=6; String=6; Trays=6; Sandpaper=12; Towels=1; Small cups=6; Masking tape=1
+missions.14: Bin bags=1; String=60; Metal washers=24; Clear sticky=6; Scissors=6; Rulers=6; Metre sticks=2; Stopwatches=6; Balances=1
+missions.15: Tennis balls=6; Ping-pong=6; Balls of diff=7; Metre sticks=6; Masking tape=1; Towels=1; Thin A4=6; Calculators=6
+missions.16: Dominoes=240; Metre sticks=6; Stopwatches=12; Calculators=6; Masking tape=1
+missions.17: Cotton reels=12; Elastic bands=40; Pencils=12; Metal washers=12; Lolly sticks=12; Clear sticky=6; Metre sticks=6; Safety glasses=24
+missions.18: Pulleys=6; Clamp stands=6; 500 g=6; Newton meters=6; String=12; Metre sticks=6; Smooth broom=6; Smooth rope=24
+missions.19: Plastic syringes, 10=18; Clear plastic tubing=3; 500 g=6; Thin A4=6; Clamp stands=6; Trays=6; Food colouring=1; Rulers=6; J-cloths, one=1
+missions.20: Fizzy drink=12; Trays=6; Rulers=6; Measuring jugs=6; Markers=6; Waterproof tape=1; Kitchen paper=1
+missions.21: Masking tape=2; Metre sticks=6; Stopwatches=6; Markers=6; Squared=12; Rulers=6
+missions.22: Thin A4=12; Coloured pens=6; String=30; Scissors=6; Glue sticks=6; Pencils=6; Blu-Tack=1; Torches=1; Matching drinking=1
+missions.23: Baking trays=6; Plastic bottle caps=6; Small wood blocks=6; White plates=6; Ice cubes=48; Measuring cylinders, 10=6; Small cups=12; Table salt=50; Stopwatches=6; Kitchen paper=2
+missions.24: Paper cups=24; Thermometers=6; White vinegar=1000; Bicarbonate=50; Hydrogen peroxide, 3=250; Fast-action=42; Steel wool=6; Epsom=0.15; Safety glasses=24; Trays=6; Teaspoon measures=6; Kitchen paper=1; Kitchen foil=1; Air-activated=1
+missions.25: Lemons=12; Large potatoes=3; Apples=3; Galvanised=30; Coins=30; Crocodile=30; Multimeter=6; LEDs, 5 mm, red=6; Small knives=1; Trays=6; Kitchen paper=1
+missions.26: Coins=60; Small cups=36; White vinegar=500; Lemon juice=250; Cola=1; Table salt=100; Washing-up liquid=1; Teaspoon measures=6; Tweezers=6; Kitchen paper=2; Stopwatches=6; Safety glasses=24; Small magnets=1
+missions.27: Clothes pegs=24; Plastic spoons=24; Plastic forks=24; Lolly sticks=48; Paper cups=24; Trays=6; Dry pasta=1; Paper clips=120; Elastic bands=120; Stopwatches=6
+missions.28: Paper clips=30; Rulers=12; Pencils=24; Coloured pens=6
+missions.29: Clothes pegs=12; Stopwatches=12; Pencils=24; Coloured pens=6
+missions.30: Microscopes=6; Slides=14; Clear nail varnish=3; Clear sticky=3; Scissors=6; Kitchen paper=1; Markers=6
+missions.31: Desk fans=2; A4 paper=18; Tissue paper=1; Cotton wool=1; Paper clips=30; String=10; Masking tape=2; Scissors=6; Long tape=4
+missions.32: Thin A4=6; Pencils=12; Compasses=6; Scissors=6; Metal washers=30; Blu-Tack=1; Trays=6; Rulers=6; Stopwatches=6
+missions.33: Slinky spring=6; Metre sticks=6; Masking tape=2; Stopwatches=6; Wool=1; Calculators=6
+missions.34: Thin A4=6; Plastic bottle caps=30; Wooden skewers=18; Paper straws, ord=12; A4 paper=18; Desk fans=3; Metre sticks=6; Stopwatches=6; Masking tape=2; Blu-Tack=2; Scissors=6
+missions.35: Torches=6; A3 paper=6; Thin A4=3; Wooden skewers=24; Metre sticks=6; Rulers=6; Blu-Tack=1; Scissors=6; Kitchen foil=1; Masking tape=1
+missions.36: Rulers=6; Metal washers=42; Paper clips=36; String=15; Paper straws, ord=18; Thin A4=6; Scissors=6; Hole punch=2; Masking tape=2; Blu-Tack=1; Sweeping=1
+missions.37: Sugar cubes=1; Clear plastic cups=48; Teaspoon measures=18; Measuring cylinders, 100=6; Thermometers=6; Stopwatches=6; Measuring jugs=6; Kitchen paper=1
+missions.38: Trays=6; Golden syrup=1; Washing-up liquid=1; Vegetable oil=30; Ketchup=1; Plastic bottles, 500=2; Small cups=42; Teaspoon measures=36; Basins=6; Rulers=6; Stopwatches=6; Masking tape=2; Markers=2; Kitchen paper=2
+missions.39: Skimmed milk=600; White vinegar=120; Bicarbonate=20; Plain flour=200; PVA glue=50; Thin A4=6; Clear plastic cups=24; String=6; Kitchen paper=2; Teaspoon measures=6; Measuring cylinders, 100=6; Clothes pegs=24; Paper clips=24; Trays=6; Safety glasses=24
+missions.40: Test tubes=48; Test tube racks=12; Elastic bands=12; Thermometers=18; Kettle=1; Measuring jugs=3; Cotton wool=1; Dice=48; Stopwatches=6; Kitchen paper=1
+missions.41: A4 paper=42; Masking tape=3; Markers=6; Milk cartons, 2=6; String=6; Measuring jugs=6; Basins=6; Rulers=6; Kitchen paper=1

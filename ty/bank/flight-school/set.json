@@ -1,0 +1,1383 @@
+{
+ "id": "flight-school",
+ "title": "Flight School",
+ "kind": "module",
+ "icon": "✈️",
+ "blurb": "Crews weigh the lift from a wing, build gliders and kites, become a drone and take over a control tower. Then they fly their final glider in three contests on Wings Day.",
+ "big_idea": "Anything that flies has to push air, balance its weight and keep control.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Module guide",
+   "note": "How to run the eight weeks, points, assessment and sources",
+   "teacher": true
+  },
+  {
+   "file": "range-rules.pdf",
+   "title": "Range rules",
+   "note": "How to fly gliders and kites safely",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Shopping list, then every lesson",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print for a class of 24",
+   "teacher": true
+  },
+  {
+   "file": "rubric.pdf",
+   "title": "Rubric",
+   "note": "Five criteria, 20 marks",
+   "teacher": true
+  },
+  {
+   "file": "quiz-answers.pdf",
+   "title": "Quiz answers",
+   "note": "With a tiebreaker",
+   "teacher": true
+  },
+  {
+   "file": "pilots-logbook.pdf",
+   "title": "Pilot's Logbook",
+   "note": "Student booklet: one page a week, for the TY portfolio",
+   "teacher": false
+  },
+  {
+   "file": "role-cards.pdf",
+   "title": "Role cards",
+   "note": "One set per crew, swapped every week",
+   "teacher": false
+  },
+  {
+   "file": "support-sheets.pdf",
+   "title": "Support sheets",
+   "note": "One page a lesson for students who want more structure",
+   "teacher": false
+  },
+  {
+   "file": "quiz.pdf",
+   "title": "End-of-module quiz",
+   "note": "15 questions",
+   "teacher": false
+  },
+  {
+   "file": "leaderboard.pdf",
+   "title": "Leaderboard",
+   "note": "A3 wall chart for air miles",
+   "teacher": false
+  },
+  {
+   "file": "certificate.pdf",
+   "title": "Certificate",
+   "note": "One for every student",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "folder": "L01",
+   "title": "Wing Lab",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 25,
+   "laptops": false,
+   "big": "How does a wing hold up a plane?",
+   "blurb": "Crews put a wing on a kitchen scales, switch on a fan and watch it get lighter. Then they find the angle where the lift gives up.",
+   "learn": [
+    "Measure the lift from a wing.",
+    "Find out how the angle of a wing changes its lift.",
+    "Explain lift without the famous wrong answer."
+   ],
+   "hook": [
+    "The vanishing weight",
+    "Put the wing rig on the scales and press tare, so it reads zero. Ask what will happen when you turn on the fan.",
+    "Take three guesses. Then switch on. The reading goes below zero.",
+    "Say: \"The rig is still sitting there. So where did the weight go?\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The vanishing weight. Guess, then switch on the fan."
+    ],
+    [
+     "5–11",
+     "Join the flight crew",
+     "Form crews of four. Name the airline, take role cards and hand out the Pilot's Logbooks. Explain the mission: seven weeks of training, then Wings Day."
+    ],
+    [
+     "11–39",
+     "Wing Lab and Paper Wings",
+     "Two halves, 14 minutes each. Half the crews measure lift on the three rigs while the other half do three paper tests. Then swap."
+    ],
+    [
+     "39–49",
+     "What's going on?",
+     "Crews plot lift against angle. Explain lift, stalling and the wrong answer that many books give."
+    ],
+    [
+     "49–55",
+     "Share and logbook",
+     "Compare best angles. Page 1 and Flight Rule 1."
+    ],
+    [
+     "55–60",
+     "Exit ticket and pack down",
+     "Three quick questions. Fans off and unplugged."
+    ]
+   ],
+   "equipment": [
+    [
+     "Digital scales that read to 0.1 g or 1 g",
+     "3",
+     "Kitchen or lab scales"
+    ],
+    [
+     "Desk fans with a guard",
+     "3",
+     "Same speed for every test"
+    ],
+    [
+     "Stiff card, 20 cm by 10 cm",
+     "3, plus spares",
+     "One wing for each rig"
+    ],
+    [
+     "Wooden skewers, points cut off",
+     "6, plus spares",
+     "Two for each rig"
+    ],
+    [
+     "Modelling clay",
+     "About 200 g for each rig",
+     "A heavy base so that nothing blows over"
+    ],
+    [
+     "Thread and tape",
+     "1 of each",
+     "A 4 cm thread taped to the top of each wing"
+    ],
+    [
+     "Heavy books",
+     "3",
+     "A windbreak in front of the scales"
+    ],
+    [
+     "Wing rig cards (wing-rig-card.pdf)",
+     "6",
+     "One per crew, with a protractor to hold beside the wing"
+    ],
+    [
+     "A4 paper",
+     "24 sheets",
+     "For the paper tests"
+    ],
+    [
+     "Goggles",
+     "12",
+     "For the crews at the rigs"
+    ],
+    [
+     "Pilot's Logbooks and role cards (shared folder)",
+     "24 and 6 sets",
+     "Kept all module"
+    ]
+   ],
+   "before": [
+    "Build the three rigs from the rig card and test one. The wing sits at the same height as the middle of the fan, and the book stops wind from hitting the scales.",
+    "Check the readings at 0 and 20 degrees. If the lift is under 2 g, move the fan closer or use a bigger wing.",
+    "Run extension leads along the wall, away from where people walk.",
+    "Print a Pilot's Logbook for each student."
+   ],
+   "safety": [
+    "Fans: guards on, and keep fingers, hair, ties and loose paper away.",
+    "Wear goggles at the rigs. Skewers are at eye level when you bend down.",
+    "No water near the fans or leads. Tape down any lead that crosses the floor.",
+    "Only the teacher plugs in and moves the fans."
+   ],
+   "explain": "A tilted wing turns the air downwards. The wing pushes the air down, so the air pushes the wing up. This is Newton's third law. At the same time the air speeds up over the top, where the pressure drops, and that is another way of describing the same lift. More tilt gives more lift until the air can no longer follow the top of the wing. Then it breaks away, the lift stops growing and drag shoots up. That is a stall.",
+   "expect": "At 0 degrees the lift is close to zero. It climbs steadily to about 20 degrees, then levels off or drops somewhere between 20 and 40 degrees. A 20 cm by 10 cm wing usually gives a few grams of lift, but it depends on your fan, so trust the shape of the graph more than the numbers. The thread lies flat at small angles and flutters wildly once the wing stalls. A real airliner wing stalls at a smaller angle, roughly 15 degrees.",
+   "tips": [
+    "Tare the scales with the fan off, every time you change the angle.",
+    "Fan air is bumpy, so the reading jumps. Agree to write down the middle of the jumping numbers after 5 seconds.",
+    "Only three rigs? Keep each crew to five angles and one reading each. The crews can pool their results."
+   ],
+   "extension": "Curve the card gently, so the top bulges upwards. Does it beat the flat wing at 10 degrees?",
+   "home": "Plot a set of lift results and find the stall.",
+   "keywords": [
+    [
+     "Lift",
+     "The upward push of air on a wing."
+    ],
+    [
+     "Drag",
+     "The push of air that slows a moving object down."
+    ],
+    [
+     "Angle of attack",
+     "How far a wing is tilted into the oncoming air."
+    ],
+    [
+     "Stall",
+     "When the air breaks away from the top of a wing and lift is lost."
+    ],
+    [
+     "Airflow",
+     "The way that air moves past an object."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "wing-rig-card.pdf",
+     "title": "Wing rig card",
+     "note": "One per crew, with an angle card",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 crew poster",
+     "note": "Optional, one per crew",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "folder": "L02",
+   "title": "Glider Works",
+   "topic": "Technology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": false,
+   "big": "What makes a plane balance in the air?",
+   "blurb": "A skewer, some card and a blob of Blu Tack. Pairs build a real glider, crash it a few times and find the balance point that makes it fly.",
+   "learn": [
+    "Build a glider with a wing, a tail and a nose weight.",
+    "Find the centre of mass and move it.",
+    "Use test flights to improve a design."
+   ],
+   "hook": [
+    "Three odd parts",
+    "Hold up a bottle, a cone of paper and a picture of bicycle handlebars. Say: \"In 1910 a woman in County Antrim built her own plane. Which of these did she use?\"",
+    "Vote. Then reveal: all three.",
+    "Lilian Bland ran the petrol through a whiskey bottle and her aunt's ear trumpet, because the tank had not arrived. She steered with handlebars. It flew about 400 metres."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Three odd parts. Vote, then tell Lilian Bland's story."
+    ],
+    [
+     "5–10",
+     "Show the balance",
+     "Balance a ruler on a finger. Add Blu Tack to one end and find the new balance point. Show a finished glider."
+    ],
+    [
+     "10–30",
+     "Build",
+     "Pairs build the glider from the build card. A crew has two gliders."
+    ],
+    [
+     "30–47",
+     "Test and trim",
+     "Test flights in the launch zone. Change only the nose weight. Record every flight."
+    ],
+    [
+     "47–53",
+     "What's going on?",
+     "Explain centre of mass and why the nose needs weight."
+    ],
+    [
+     "53–57",
+     "Pilot's Logbook",
+     "Page 2 and Flight Rule 2."
+    ],
+    [
+     "57–60",
+     "Exit ticket and tidy",
+     "Three quick questions. Store gliders flat, with names on."
+    ]
+   ],
+   "equipment": [
+    [
+     "Wooden skewers, 30 cm, points cut off",
+     "12, plus 6 spares",
+     "One per pair"
+    ],
+    [
+     "Light card, A4, about 160 to 220 g/m²",
+     "12 sheets, plus spares",
+     "Heavier card, like a cereal box, makes a glider that drops fast"
+    ],
+    [
+     "Glider templates (glider-build-card.pdf, page 2)",
+     "12",
+     "Trace them or glue them to the card"
+    ],
+    [
+     "Blu Tack",
+     "About 60 g",
+     "About 3 g for each nose, plus spare"
+    ],
+    [
+     "Masking tape or clear tape",
+     "6 rolls",
+     "Masking tape peels off when you want to change something"
+    ],
+    [
+     "Scissors and rulers",
+     "12 of each",
+     ""
+    ],
+    [
+     "Measuring tape, 10 m or longer",
+     "1 or 2",
+     "Along the side of the launch zone"
+    ],
+    [
+     "Goggles",
+     "24",
+     "Everybody in the launch area"
+    ],
+    [
+     "Bottle and paper cone",
+     "1 of each",
+     "For the hook"
+    ]
+   ],
+   "before": [
+    "Cut the points off the skewers with strong scissors or pliers. Wear goggles and hold the end you cut.",
+    "Build and fly one glider yourself. It takes about 15 minutes, and you will spot the tricky steps.",
+    "Mark a launch line and a landing zone at least 12 m long. A hall, gym or long corridor is best.",
+    "Print the build cards and templates at 100%."
+   ],
+   "safety": [
+    "Cut the points off every skewer first. Cover the nose with a ball of Blu Tack.",
+    "Goggles on in the launch area.",
+    "One direction only. Throw only after \"Range clear\". Nobody goes past the line until the range officer calls \"Collect\".",
+    "Never throw at a person, and never throw hard. Push it level, like a dart.",
+    "Collect gliders together, when everyone has flown."
+   ],
+   "explain": "Every glider has a balance point called the centre of mass. The lift from the wing also acts at a point. If the centre of mass is too far back, the nose pitches up and the glider stalls. If it is too far forward, the glider dives. When the balance point is about a third of the way back from the front edge of the wing, the small tail can keep the glider steady.",
+   "expect": "Most gliders stall on the first throw: they swoop up, stop and drop. Adding nose weight fixes it. About 3 g of Blu Tack usually puts the balance point one third of the way back. A well-trimmed glider launched level from shoulder height should go somewhere between 4 and 9 metres. These are our estimates, so fly your own first and use its distance as the target.",
+   "tips": [
+    "Watch for a wing that is not square to the skewer. It is the most common reason for a glider that turns.",
+    "Teach the launch: hold it just behind the wing, point it very slightly down and push it gently. Do not throw it like a ball.",
+    "The bend in the middle of the wing matters. Each tip should be about 2 cm higher than the middle."
+   ],
+   "extension": "Can you make a glider with the tail at the front? Where does the weight need to go?",
+   "home": "Balance a ruler with coins and use it to predict how a glider will fly.",
+   "keywords": [
+    [
+     "Glider",
+     "An aircraft with no engine."
+    ],
+    [
+     "Centre of mass",
+     "The balance point of an object."
+    ],
+    [
+     "Trim",
+     "Small changes that make an aircraft fly steadily."
+    ],
+    [
+     "Tailplane",
+     "The small wing at the back that keeps a plane steady."
+    ],
+    [
+     "Dihedral",
+     "Wings that tilt up in a shallow V, which stops a plane from rolling over."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "glider-build-card.pdf",
+     "title": "Glider build card and template",
+     "note": "One per pair. Print at 100%",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 crew poster",
+     "note": "Optional, one per crew",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "folder": "L03",
+   "title": "Take Control",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "How does a pilot steer something that can move in every direction?",
+   "blurb": "First students become planes. Then crews bend tiny flaps on their gliders to loop, turn and hit targets on command.",
+   "learn": [
+    "Name the three ways a plane can turn.",
+    "Match each control surface to what it does.",
+    "Set a glider to follow a flight plan."
+   ],
+   "hook": [
+    "Captain Says",
+    "Everybody stands up with arms out like wings, with space around them.",
+    "Call: nose up, nose down, roll left, roll right, yaw left, yaw right. Only move if you hear \"Captain says\".",
+    "Speed up until most of the class is out. Say: \"Pilots do this with their hands and feet, at 800 kilometres an hour.\""
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "Captain Says. The whole class becomes planes."
+    ],
+    [
+     "6–12",
+     "Meet the controls",
+     "Elevator, ailerons and rudder. Match each one to a movement."
+    ],
+    [
+     "12–22",
+     "Cut the flaps",
+     "Pairs cut small flaps in the glider from last week. Fly it with all flaps flat first."
+    ],
+    [
+     "22–44",
+     "Control Lab",
+     "Bend one flap at a time and record what happens. Then crews try the four flight plans."
+    ],
+    [
+     "44–52",
+     "What's going on?",
+     "Explain why each flap works. It is Week 1 again: push the air one way and the plane goes the other way."
+    ],
+    [
+     "52–57",
+     "Share and logbook",
+     "One crew shows its best trick. Page 3 and Flight Rule 3."
+    ],
+    [
+     "57–60",
+     "Exit ticket and tidy",
+     "Three quick questions. Flatten the flaps before storing."
+    ]
+   ],
+   "equipment": [
+    [
+     "Gliders from Week 2",
+     "12",
+     "Plus two spares that you built"
+    ],
+    [
+     "Flight plan cards (flight-plans.pdf)",
+     "6 sets of 4",
+     "Cut out"
+    ],
+    [
+     "Scissors, rulers and masking tape",
+     "6 of each",
+     ""
+    ],
+    [
+     "Hoops or loops of rope",
+     "3",
+     "For the landing targets"
+    ],
+    [
+     "String, about 5 m",
+     "1",
+     "Held at 2 m high by two poles or stands, never by students"
+    ],
+    [
+     "Measuring tape",
+     "1",
+     ""
+    ],
+    [
+     "Goggles",
+     "24",
+     ""
+    ]
+   ],
+   "before": [
+    "Check last week's gliders and mend any loose wings.",
+    "Set up the launch zone with the same rules as Week 2.",
+    "Put a hoop about 5 m out, one to the left and one to the right.",
+    "Print and cut out the flight plan cards."
+   ],
+   "safety": [
+    "Same range rules: one direction, goggles on, nobody past the line until \"Collect\".",
+    "Hang the string between stands. Nobody stands under it or beside it.",
+    "Captain Says: spread out, so that arms do not hit anybody. Students who prefer can use a hand as the plane."
+   ],
+   "explain": "Every flap works like the wing in Week 1. If it pushes the air one way, the air pushes back the other way. Bend the back of the tail up and air pushes the tail down, so the nose goes up. That is the elevator, and it controls pitch. Bend one side of the wing up and the other side down and the plane rolls. Those are the ailerons. Bend the fin left and the nose swings left. That is the rudder, and it controls yaw.",
+   "expect": "Both elevators up makes the glider climb and then stall. Both down makes it dive. A small aileron bend makes a clear turn, because a rolling plane slides towards its low wing. The rudder gives a gentler turn. Bends of 2 to 5 mm are plenty. Most crews manage the turns, and fewer manage to go over the string and still land close.",
+   "tips": [
+    "Say it often: small bends. Most crashes come from flaps bent too far.",
+    "Left and right are always the pilot's left and right, from behind the plane.",
+    "If a crew's glider is broken, give them a spare rather than losing ten minutes to repairs."
+   ],
+   "extension": "Can you make your glider fly a complete circle? Which flaps did you need?",
+   "home": "Match the controls to the movements and design a flight plan.",
+   "keywords": [
+    [
+     "Pitch",
+     "Nose up or nose down."
+    ],
+    [
+     "Roll",
+     "One wing goes up and the other goes down."
+    ],
+    [
+     "Yaw",
+     "The nose swings left or right."
+    ],
+    [
+     "Elevator",
+     "The flaps on the tail that control pitch."
+    ],
+    [
+     "Aileron",
+     "The flaps on the wings that control roll."
+    ],
+    [
+     "Rudder",
+     "The flap on the fin that controls yaw."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "flight-plans.pdf",
+     "title": "Flight plan cards",
+     "note": "One set of 4 per crew",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 crew poster",
+     "note": "Optional, one per crew",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "folder": "L04",
+   "title": "Kite Day",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": false,
+   "big": "How can something heavier than air hang in the sky?",
+   "blurb": "Pairs make a kite from a bin bag and two skewers, fly it, and use a protractor to measure how high it got.",
+   "learn": [
+    "Build a kite that flies steadily.",
+    "Name the four forces on a kite.",
+    "Work out height from an angle."
+   ],
+   "hook": [
+    "Bridge the gap",
+    "Say: \"It is 1848. You have to build a bridge over the gorge at Niagara. No boat can cross here, and nobody can throw a rope that far. How do you get the first line across?\"",
+    "Take ideas from three crews.",
+    "Reveal: they held a kite contest. A teenager called Homan Walsh, whose family had come from Ireland, got his kite across. The string pulled over a cord, the cord pulled a rope, and the rope pulled a wire cable."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Bridge the gap. Ideas first, then Homan Walsh's kite."
+    ],
+    [
+     "5–27",
+     "Build",
+     "Pairs cut the sail from a folded bin bag, tape on the skewers, and add a bridle and two tails."
+    ],
+    [
+     "27–30",
+     "Safety brief",
+     "Where to fly, where not to fly, and the wind check."
+    ],
+    [
+     "30–48",
+     "Fly and measure",
+     "Fly outside. One student flies while the other measures the angle with a card clinometer. Swap."
+    ],
+    [
+     "48–54",
+     "What's going on?",
+     "Name the four forces. Use the height chart."
+    ],
+    [
+     "54–58",
+     "Pilot's Logbook",
+     "Page 4 and Flight Rule 4."
+    ],
+    [
+     "58–60",
+     "Exit ticket and tidy",
+     "Three quick questions. Wind the string onto its card."
+    ]
+   ],
+   "equipment": [
+    [
+     "Large bin bags, thin plastic",
+     "6, plus spares",
+     "One bag makes two kites or more"
+    ],
+    [
+     "Wooden skewers, 30 cm, points cut off",
+     "24, plus spares",
+     "Trimmed to 27 cm. Two per kite"
+    ],
+    [
+     "Kite template (kite-template.pdf)",
+     "12",
+     "Print at 100%. Check the 10 cm line"
+    ],
+    [
+     "Thin string or strong thread",
+     "12 lengths of 10 m, plus 12 of 1.2 m",
+     "Wind each long one onto a strip of card"
+    ],
+    [
+     "Clear tape and permanent markers",
+     "6 of each",
+     ""
+    ],
+    [
+     "Scissors",
+     "12",
+     ""
+    ],
+    [
+     "Clinometer sheets (clinometer.pdf)",
+     "12",
+     "Glue to card. Add 20 cm of thread and a blob of Blu Tack"
+    ],
+    [
+     "Goggles",
+     "Optional",
+     "For launching close to others"
+    ]
+   ],
+   "before": [
+    "Look at the wind forecast. You want leaves and small twigs moving: about 3 to 7 metres a second.",
+    "Walk the flying area. Look up for wires, trees and lights, and down for holes.",
+    "If your school is within 5 km of an airport or airfield, fly inside. The law says that you need permission.",
+    "Cut the 10 m strings and wind them onto card.",
+    "Build one kite and fly it."
+   ],
+   "safety": [
+    "Never fly near overhead wires, roads or railways. If a kite touches a wire, let go, stay back and ring ESB Networks on 1800 372 999.",
+    "No flying if there is any chance of thunder.",
+    "Not within 5 km of an airport or airfield without permission. The legal limit is 60 m high, and our 10 m strings keep us far below that.",
+    "Look where you are running. Fly with the string away from faces and necks.",
+    "Put plastic bag scraps in the bin straight away."
+   ],
+   "explain": "Wind hits the tilted sail and is turned downwards, just like the air at the wing in Week 1. That gives lift. The wind also pushes the kite back, which is drag. Weight pulls it down. The string pulls it down and towards you, and this is called tension. When the kite hangs still, the four forces balance. The tails add drag at the bottom, which keeps the kite pointing the right way up.",
+   "expect": "In a steady breeze most of these kites fly at an angle between 30 and 60 degrees. On a 10 m string that is a height of about 5 to 9 metres. Kites that spin need longer tails. Kites that will not climb usually have a loop that is off centre or a tail that is too heavy. We have not flown this exact template, so test one first.",
+   "tips": [
+    "No wind? Tow the kites in the hall or yard at a fast walk. They are light enough to rise.",
+    "Too windy or wet? Do the build today and fly at the start of next week.",
+    "If the field is narrow, fly in two waves of six kites, at least 8 m apart.",
+    "Fold the bag first, so that both sides of the kite come out the same."
+   ],
+   "extension": "How long a string would you need to fly at 60 m, the legal limit, if the angle is 45 degrees?",
+   "home": "Work out the height of three kites and check whether they are legal.",
+   "keywords": [
+    [
+     "Tension",
+     "The pull along a stretched string."
+    ],
+    [
+     "Bridle",
+     "The strings that join a kite to its flying line."
+    ],
+    [
+     "Drag",
+     "The push of air that slows or drags an object along."
+    ],
+    [
+     "Clinometer",
+     "A tool that measures the angle of something above you."
+    ],
+    [
+     "Balanced forces",
+     "Forces that cancel out, so nothing speeds up or slows down."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "kite-build-card.pdf",
+     "title": "Kite build card",
+     "note": "One per pair",
+     "teacher": false
+    },
+    {
+     "file": "kite-template.pdf",
+     "title": "Kite template",
+     "note": "One per pair. Print at 100%",
+     "teacher": false
+    },
+    {
+     "file": "clinometer.pdf",
+     "title": "Clinometer and height chart",
+     "note": "One per pair",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 crew poster",
+     "note": "Optional, one per crew",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "folder": "L05",
+   "title": "Drone Zone",
+   "topic": "Technology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "How does a drone move with no wings, no tail and no rudder?",
+   "blurb": "Four students and four strings become a drone. Then crews plan a delivery run through no-fly zones before the battery dies.",
+   "learn": [
+    "Explain how four propellers steer a drone.",
+    "Plan a route with limits on power and airspace.",
+    "Use Irish drone rules to make decisions."
+   ],
+   "hook": [
+    "Spin me round",
+    "Ask a student to sit on a swivel chair, feet off the floor and holding on with one hand. Ask them to swing their free arm and shoulders quickly to the left.",
+    "The chair turns the other way. Ask: \"Why?\"",
+    "Say: \"A drone has four motors, all spinning. So why doesn't the whole drone spin around?\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Spin me round. The swivel chair goes the other way."
+    ],
+    [
+     "5–11",
+     "How a drone flies",
+     "Explain pairs of propellers that spin in opposite directions, and how tilting moves it."
+    ],
+    [
+     "11–28",
+     "Be the drone",
+     "Each student in a crew is one propeller, holding one string of the tray. Deliver the ball to three targets without dropping it."
+    ],
+    [
+     "28–36",
+     "Fly or no fly?",
+     "Six flight requests. Crews hold up FLY or NO FLY."
+    ],
+    [
+     "36–52",
+     "Delivery run",
+     "Crews plan the cheapest route on the map: four deliveries, 40 units of battery, no-fly zones and a headwind."
+    ],
+    [
+     "52–57",
+     "Pilot's Logbook",
+     "Share routes. Page 5 and Flight Rule 5."
+    ],
+    [
+     "57–60",
+     "Exit ticket and tidy",
+     "Three quick questions."
+    ]
+   ],
+   "equipment": [
+    [
+     "Shallow lids or trays, about 20 to 30 cm wide",
+     "6",
+     "A shoebox lid is ideal"
+    ],
+    [
+     "String",
+     "24 lengths of 1 m",
+     "Four per tray, taped to the corners"
+    ],
+    [
+     "Table tennis balls",
+     "6, plus spares",
+     "The parcel"
+    ],
+    [
+     "Paper cups or tape crosses for targets",
+     "18",
+     "Three per crew"
+    ],
+    [
+     "Delivery maps (delivery-map.pdf)",
+     "12",
+     "One per pair, plus spares"
+    ],
+    [
+     "FLY and NO FLY signs (fly-or-no-fly.pdf)",
+     "6 of each",
+     "Pages 2 and 3 of the file. The requests are on page 1"
+    ],
+    [
+     "Swivel chair",
+     "1",
+     "Check that it does not tip"
+    ],
+    [
+     "Coloured pencils and rubbers",
+     "6 sets",
+     ""
+    ]
+   ],
+   "before": [
+    "Tape one string to each corner of the six trays.",
+    "Mark three targets for each crew, 2 to 3 metres apart. Use tables of different heights if you can.",
+    "Test the swivel chair yourself. It must turn freely and not tip.",
+    "Print the maps and signs."
+   ],
+   "safety": [
+    "Swivel chair: the student stays seated, holds on and turns gently. Stand beside them.",
+    "Be the drone: walk, do not run. Clear bags off the floor.",
+    "This lesson uses no real drones. If the school owns one, only a trained and registered adult may fly it."
+   ],
+   "explain": "When a motor spins a propeller one way, the propeller pushes the drone the other way. So a drone spins two propellers clockwise and two anticlockwise, and the pushes cancel out. To climb, all four speed up. To move forward, the back two speed up, so the drone tilts and some of the lift pulls it forward. To turn on the spot, one pair speeds up and the other slows down. A computer on board makes hundreds of small changes every second.",
+   "expect": "Tray: crews drop the ball a lot in the first three minutes, then learn to make small moves and to talk. Map: the cheapest full route uses 37 units. There are two ways to do it: Farm, Clinic, School, Harbour, Base, or the exact reverse. Every other order costs at least 41, so the battery dies on the way home. Requests: A and D are FLY. B, C, E and F are NO FLY.",
+   "tips": [
+    "Give each string holder a name: front left, front right, back left, back right. Only the Captain gives orders.",
+    "The tray tilts and the ball rolls that way. A real drone does the same thing: it tilts first, then moves.",
+    "On the map, let crews find any route that works first, and then beat it."
+   ],
+   "extension": "The clinic calls: its blood samples must be delivered first. What is the cheapest route now, and is 40 units enough?",
+   "home": "Plan a delivery and sort drone flights into fly and no fly.",
+   "keywords": [
+    [
+     "Drone",
+     "An aircraft with no pilot on board."
+    ],
+    [
+     "Propeller",
+     "Spinning blades that push air."
+    ],
+    [
+     "Torque",
+     "A turning push."
+    ],
+    [
+     "Headwind",
+     "Wind that blows straight at you and slows you down."
+    ],
+    [
+     "No-fly zone",
+     "Airspace where you may not fly without permission."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "delivery-map.pdf",
+     "title": "Delivery map",
+     "note": "One per pair",
+     "teacher": false
+    },
+    {
+     "file": "fly-or-no-fly.pdf",
+     "title": "Fly or no fly",
+     "note": "Page 1 for you. Pages 2 and 3 are the signs",
+     "teacher": true
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 crew poster",
+     "note": "Optional, one per crew",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "folder": "L06",
+   "title": "Rush Hour",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "How do you land eight planes on one runway?",
+   "blurb": "Crews pick the best line for a new runway using wind data. Then they take over the control tower, where one pilot is running out of fuel.",
+   "learn": [
+    "Use wind data to choose the direction of a runway.",
+    "Work out runway numbers.",
+    "Plan landings that keep everybody safe."
+   ],
+   "hook": [
+    "The secret number",
+    "Write 28 on the board. Say: \"This is painted in huge numbers on the ground at Dublin Airport. There aren't 28 runways. What does it mean?\"",
+    "Take guesses. Give one clue: a compass.",
+    "Reveal: it points to 280 degrees, just north of west. That is where the wind usually comes from."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The secret number. What does 28 mean?"
+    ],
+    [
+     "5–10",
+     "Into the wind",
+     "Explain why planes take off and land into the wind, and how runways are numbered."
+    ],
+    [
+     "10–24",
+     "Build an airport",
+     "Crews use a year of wind data to choose one of four runways for Baile na Spéire, and work out its numbers."
+    ],
+    [
+     "24–47",
+     "Control tower",
+     "Round 1: land eight planes on one runway. Round 2: an emergency. Crews have 12 minutes, then 6, with the results in between."
+    ],
+    [
+     "47–52",
+     "What's going on?",
+     "Explain why controllers leave gaps, and why first come, first served fails."
+    ],
+    [
+     "52–57",
+     "Pilot's Logbook",
+     "Page 6 and Flight Rule 6."
+    ],
+    [
+     "57–60",
+     "Exit ticket and tidy",
+     "Three quick questions. Collect the plane cards."
+    ]
+   ],
+   "equipment": [
+    [
+     "Plane cards (plane-cards.pdf)",
+     "6 sets of 8",
+     "Cut out"
+    ],
+    [
+     "Tower board (tower-board.pdf)",
+     "6",
+     "A timeline from 0 to 30 minutes. A3 is best"
+    ],
+    [
+     "Rulers and coloured pencils",
+     "6 sets",
+     ""
+    ],
+    [
+     "Compass",
+     "1",
+     "Optional, for the hook"
+    ],
+    [
+     "Stopwatch",
+     "1",
+     ""
+    ]
+   ],
+   "before": [
+    "Print and cut out the plane cards. Card lasts longer.",
+    "Print the tower boards on A3 if you can.",
+    "Try Round 1 yourself. It takes about 10 minutes."
+   ],
+   "safety": [
+    "No practical risks. Keep bags out of the way while crews move around.",
+    "The airport, data and planes are invented."
+   ],
+   "explain": "A wing cares about the speed of the air passing over it, not the speed of the ground. Taking off into a headwind gives the wing free airspeed, so the plane needs less runway. That is why runways line up with the usual wind. In Ireland it usually blows from between south and west. Controllers leave gaps between planes because each one leaves swirling air behind it. A heavy plane leaves the strongest swirl, so a smaller plane behind it has to wait longer.",
+   "expect": "Runway: East to West covers 40% of the wind, which is the most of any line. South-west to north-east is close behind at 34%, but it points planes over the town. Good answers weigh up both. East to West is 09 at one end and 27 at the other. Tower: first come, first served fails, because Mercy 1 runs out of time. The best total delay is 31 minutes in both rounds, and there are many ways to do it. Anything up to 40 is very good.",
+   "tips": [
+    "Do the first two planes together on the board: Cara 21 lands at 0, and Swift 7 at 3, because Cara 21 is heavy.",
+    "The best trick is to let the heavy planes land one after another, or land last. Do not give it away.",
+    "In Round 2, read the emergency out like a real radio call."
+   ],
+   "extension": "A second runway opens, so two planes can land at the same time. What is the lowest total delay you can find for Round 1?",
+   "home": "Work out runway numbers and land four planes.",
+   "keywords": [
+    [
+     "Headwind",
+     "Wind blowing towards the front of a plane."
+    ],
+    [
+     "Runway number",
+     "The compass direction of a runway, with the last zero dropped."
+    ],
+    [
+     "Air traffic controller",
+     "A person who keeps aircraft safely apart."
+    ],
+    [
+     "Wake turbulence",
+     "Swirling air left behind a plane."
+    ],
+    [
+     "Prevailing wind",
+     "The most common wind direction in a place."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "plane-cards.pdf",
+     "title": "Plane cards",
+     "note": "One set of 8 per crew",
+     "teacher": false
+    },
+    {
+     "file": "tower-board.pdf",
+     "title": "Tower board",
+     "note": "One per crew, A3 if you can",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 crew poster",
+     "note": "Optional, one per crew",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "folder": "L07",
+   "title": "Copy the Birds",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "Which wing shape flies best?",
+   "blurb": "An albatross, a buzzard and a swift have very different wings for good reasons. Crews copy all three, run a fair test and design their final glider.",
+   "learn": [
+    "Link the shape of a bird's wing to how it lives.",
+    "Run a fair test with repeats.",
+    "Use results to choose a design."
+   ],
+   "hook": [
+    "Ten months in the air",
+    "Say: \"This bird can stay in the air for ten months. It eats and drinks up there. Which bird is it?\"",
+    "Give three choices: albatross, buzzard or swift.",
+    "Reveal: the common swift. It nests in Irish roofs and walls in summer. Say: \"Three birds, three wings. Today you borrow their designs.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Ten months in the air. Vote for the bird."
+    ],
+    [
+     "5–11",
+     "Three wings",
+     "Match the wings to the birds and the jobs. All three paper wings have the same area, so the test is fair."
+    ],
+    [
+     "11–20",
+     "Make the wings",
+     "Each crew cuts the three wings and tapes the first one to a glider."
+    ],
+    [
+     "20–42",
+     "Test flights",
+     "Three flights for each wing. Record the distances and work out the averages."
+    ],
+    [
+     "42–51",
+     "Final design",
+     "Crews choose a wing for Wings Day, trim it and name their glider."
+    ],
+    [
+     "51–57",
+     "Share and logbook",
+     "Class averages on the board. Page 7 and Flight Rule 7."
+    ],
+    [
+     "57–60",
+     "Exit ticket and tidy",
+     "Three quick questions. Label and store the gliders."
+    ]
+   ],
+   "equipment": [
+    [
+     "Gliders from Week 2, with the wings taken off",
+     "12",
+     "Two per crew. Keep the nose, tail and fin"
+    ],
+    [
+     "Light card, A4",
+     "24 sheets",
+     "The same card for all three wings"
+    ],
+    [
+     "Wing templates (wing-templates.pdf)",
+     "6 sets",
+     "Print at 100%. Check the 10 cm line"
+    ],
+    [
+     "Scissors, rulers and masking tape",
+     "6 of each",
+     ""
+    ],
+    [
+     "Blu Tack",
+     "1 pack",
+     "Each wing needs its own trim"
+    ],
+    [
+     "Measuring tape",
+     "2",
+     "10 m or longer"
+    ],
+    [
+     "Goggles",
+     "24",
+     ""
+    ]
+   ],
+   "before": [
+    "Set up the launch zone with the same rules as Week 2.",
+    "Print the wing templates and check the scale line with a ruler.",
+    "Take the wings off the old gliders, or ask the crews to do it as they arrive."
+   ],
+   "safety": [
+    "Same range rules: one direction, goggles on, nobody past the line until \"Collect\".",
+    "Check that every skewer still has a Blu Tack nose."
+   ],
+   "explain": "Long thin wings lose less energy at the tips, where air leaks from below the wing to above it and makes a swirl. That is why an albatross can glide so far. Short broad wings give plenty of lift at low speed and are easy to turn, which suits a buzzard circling over a field. Swept-back wings like a swift's suit speed and quick turns. No wing is best at everything. The best wing depends on the job.",
+   "expect": "The long thin wing often glides furthest, but only if it stays stiff and is trimmed well. If it bends or twists, the broad wing wins. The swept wing is usually the hardest to trim. Results vary a lot between flights, so the averages matter. Accept any final choice that is backed up by the crew's own numbers.",
+   "tips": [
+    "Launch all six crews side by side, one volley at a time, then collect together. It is much faster than taking turns.",
+    "Running late? Skip wing C.",
+    "Trim each wing before the flights that count. An untrimmed wing is not a fair test.",
+    "The balance point changes with each wing. For the swept wing, put the balance point a little further back.",
+    "Make the long wing stiffer by folding 5 mm along its front edge."
+   ],
+   "extension": "Bend up 1 cm at each tip of the long wing to make winglets. Do they help?",
+   "home": "Match birds to wings and work out averages from test flights.",
+   "keywords": [
+    [
+     "Wingspan",
+     "The distance from one wing tip to the other."
+    ],
+    [
+     "Adaptation",
+     "A feature that helps a living thing to survive."
+    ],
+    [
+     "Fair test",
+     "A test where you change only one thing."
+    ],
+    [
+     "Average",
+     "Add up the results and divide by how many there are."
+    ],
+    [
+     "Biomimicry",
+     "Copying ideas from nature to solve problems."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "wing-templates.pdf",
+     "title": "Wing templates",
+     "note": "One set per crew. Print at 100%",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 crew poster",
+     "note": "Optional, one per crew",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "folder": "L08",
+   "title": "Wings Day",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": false,
+   "big": "Which crew has earned its wings?",
+   "blurb": "Three flying contests, one crew briefing and a panel of judges. At the end, every student gets a pilot's certificate.",
+   "learn": [
+    "Fly a glider that you designed and tested.",
+    "Solve problems under pressure.",
+    "Explain the science behind a design in 60 seconds."
+   ],
+   "hook": [
+    "Now boarding",
+    "Set up the hall like an airport, with a runway on the floor, a judges' table and the leaderboard.",
+    "Make a boarding call: \"Good morning, and welcome to Wings Day. Would all crews please proceed to pre-flight checks.\"",
+    "Every crew fills in the pre-flight checklist. If it is not ticked, it does not fly."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Now boarding. Hand out the pre-flight checklists."
+    ],
+    [
+     "5–13",
+     "Last checks",
+     "Crews trim their glider, make two test flights and rehearse the briefing."
+    ],
+    [
+     "13–37",
+     "Three contests",
+     "The Long Glide, the Runway Landing and the Cargo Run. Eight minutes each."
+    ],
+    [
+     "37–48",
+     "Crew briefings",
+     "Six briefings of 60 seconds each, with a short changeover."
+    ],
+    [
+     "48–54",
+     "The results",
+     "Judges add up the scores. Give out the certificates."
+    ],
+    [
+     "54–60",
+     "Looking back",
+     "Page 8 of the Pilot's Logbook and the exit questions. Tidy up."
+    ]
+   ],
+   "equipment": [
+    [
+     "Final gliders",
+     "6, plus spares",
+     "From Week 7"
+    ],
+    [
+     "Repair kit: tape, Blu Tack, card, skewers, scissors",
+     "1 box",
+     ""
+    ],
+    [
+     "Masking tape for the runway",
+     "1 roll",
+     "1 m wide and 4 m long, starting 3 m from the launch line"
+    ],
+    [
+     "Small paper clips",
+     "36",
+     "The cargo. About 0.4 g each"
+    ],
+    [
+     "Measuring tape",
+     "2",
+     ""
+    ],
+    [
+     "Pre-flight checklists (preflight-checklist.pdf)",
+     "6",
+     "One per crew"
+    ],
+    [
+     "Judge's sheets (judge-sheet.pdf)",
+     "1 per judge",
+     ""
+    ],
+    [
+     "Certificates (shared folder)",
+     "24",
+     "Print on card"
+    ],
+    [
+     "Goggles",
+     "24",
+     ""
+    ],
+    [
+     "Stopwatch",
+     "1",
+     ""
+    ]
+   ],
+   "before": [
+    "Book the hall or gym. You need about 15 m by 5 m, with no draughts.",
+    "Mark the launch line and the runway. Split the runway into four 1 m zones worth 2, 4, 6 and 3 points, from near to far.",
+    "Invite judges: the principal, another teacher or a first-year class.",
+    "Print the certificates and fill in the names."
+   ],
+   "safety": [
+    "Same range rules: one direction, goggles on, nobody past the line until \"Collect\".",
+    "The audience sits behind the launch line, never beside the runway.",
+    "Check every glider for a covered nose before it flies.",
+    "Tape down loose edges and keep the walkways clear."
+   ],
+   "explain": "Today uses every Flight Rule. The wing is tilted a little to push air down. The balance point is a third of the way back. Small bends keep the glider straight. In the Cargo Run, extra weight means that the wing needs more lift, so the glider has to fly faster. If the cargo is not at the balance point, the glider will dive or stall.",
+   "expect": "Good gliders reach 5 to 9 metres in the Long Glide. The Runway Landing is harder than it looks, because a glider that flies far often overshoots. In the Cargo Run, most gliders can carry two to four paper clips if they are fixed at the balance point. More than that and the glider drops fast.",
+   "tips": [
+    "Fly crews in the same order in every contest, so that they are ready.",
+    "Call every flight like a sports commentator. It keeps the audience with you.",
+    "If a glider breaks, let the crew use a spare. They can still win the briefing."
+   ],
+   "extension": "Write a 60-word news report about the winning crew.",
+   "home": "Write your own crew briefing and look back over the module.",
+   "keywords": [
+    [
+     "Payload",
+     "The load that an aircraft carries."
+    ],
+    [
+     "Pre-flight check",
+     "A list of things to check before take-off."
+    ],
+    [
+     "Briefing",
+     "A short, clear talk that gives people the facts."
+    ],
+    [
+     "Evidence",
+     "Facts and results that back up what you say."
+    ],
+    [
+     "Range",
+     "How far an aircraft can fly."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "preflight-checklist.pdf",
+     "title": "Pre-flight checklist",
+     "note": "One per crew",
+     "teacher": false
+    },
+    {
+     "file": "judge-sheet.pdf",
+     "title": "Judge's sheet",
+     "note": "One per judge",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 crew poster",
+     "note": "Optional, one per crew",
+     "teacher": false
+    }
+   ]
+  }
+ ]
+}

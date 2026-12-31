@@ -281,7 +281,7 @@ def missions():
         cls = lambda u: ' class="fios-tonly"' if u in teacher or u.endswith(("slides.pptx", "teacher-guide.pdf", "answer-key.pdf")) else ""
         fcls = lambda u: ' class="fmt fios-tonly"' if cls(u) else ' class="fmt"'
         return "".join('<a%s href="%s">%s</a><span%s>%s</span>' % (cls(u), E(u), E(t), fcls(u), E(fmeta(folder + "/" + u))) for t, u in rows if os.path.exists(os.path.join(ROOT, folder, u)))
-    body = '<p class="lead">%d one-off physics missions for Transition Year. Each one fills a 50-minute class, uses basic equipment and stands alone, so students can join in any week.</p>' % len(M)
+    body = '<p class="lead">%d one-off missions for Transition Year. Each one fills a 50-minute class, covers physics, chemistry or biology with basic equipment, and stands alone, so students can join in any week.</p>' % len(M)
     body += actions([("Open the missions", up + "ty/#missions")])
     h = '<ol class="lessons">'
     for x in M:
@@ -290,10 +290,10 @@ def missions():
             [("Slides", p + "slides.pptx"), ("Worksheet", p + "worksheet.pdf"), ("Teacher guide", p + "teacher-guide.pdf"), ("Answer key", p + "answer-key.pdf"), ("At-home version", p + "missed-it.pdf"), ("A3 poster", p + "poster.pdf")]))
     body += section("Missions (%d)" % len(M), h + "</ol>", "missions")
     if D.get("programme"):
-        body += section("Whole programme", '<div class="lf">%s</div>' % links([(f["title"], "programme/" + f["file"]) for f in D["programme"]]), "programme")
-    desc = "Free Transition Year physics missions: %d one-off 50-minute classes with PowerPoint slides, worksheets, teacher guides and at-home versions, plus a passport and certificates." % len(M)
-    URLS.append(page(folder, "TY Physics Missions | FIOS Learning", desc, "TY Physics Missions", "Transition Year Science",
-                     [("Home", ""), ("TY Science", "ty/"), ("TY Physics Missions", folder + "/")], body, "#6a3fa0", up))
+        body += section("Passport, certificates and class packs for Missions 1 to 11", '<div class="lf">%s</div>' % links([(f["title"], "programme/" + f["file"]) for f in D["programme"]]), "programme")
+    desc = "Free Transition Year science missions: %d one-off 50-minute classes with PowerPoint slides, worksheets, teacher guides and at-home versions, plus a passport and certificates." % len(M)
+    URLS.append(page(folder, "TY Science Missions | FIOS Learning", desc, "TY Science Missions", "Transition Year Science",
+                     [("Home", ""), ("TY Science", "ty/"), ("TY Science Missions", folder + "/")], body, "#6a3fa0", up))
 
 # ---------------- TY resource bank: one page per set ----------------
 def bank():
@@ -324,7 +324,7 @@ def bank():
 lc("physics"); lc("chemistry"); lc("ag"); lc("biology"); jc(); ty(); missions()
 bank()
 
-top = ["", "find/", "this-day/", "jc/", "physics/", "chemistry/", "ag/", "biology/", "ty/", "aac/", "holidays/", "parents/"]
+top = ["", "find/", "this-day/", "jc/", "physics/", "chemistry/", "ag/", "biology/", "biology/planner/", "ty/", "aac/", "holidays/", "parents/"]
 # JC Science by Theme is hand-built, not generated here, so list its home page and every sub-page on disk
 _JTD = os.path.join(ROOT, "jc-themes")
 if os.path.exists(os.path.join(_JTD, "index.html")):
@@ -379,7 +379,8 @@ def totals():
     miss = len(J("ty", "missions", "missions.json")["missions"])
     S, SJ = J("search.json"), J("search-j.json"); rows = S["r"] + SJ["r"]
     chs = sum(len(v) for v in S["ch"].values()) + len(SJ["ch"])
-    res = sum(1 for r in rows if r[1] == 2) + jt + ty
+    hol = 16 * len(J("holidays", "sets", "index.json"))  # each holiday science set has 16 resources
+    res = sum(1 for r in rows if r[1] == 2) + jt + ty + hol
     kw = sum(1 for r in rows if r[1] == 3)
     stats = ('<div class="stats" id="stats"><div><b>%d</b>chapters</div><div><b>{:,}</b>resources</div><div><b>{:,}</b>key words</div>'
              '<div><b>%d</b>lesson cards</div><div><b>%d</b>courses</div></div>' % (chs, lessons, len(S["ch"]) + 2)).format(res, kw)

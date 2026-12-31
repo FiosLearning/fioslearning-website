@@ -28,6 +28,7 @@ def main():
     rows = [["b", 0, c["title"], "", c["n"]] for c in M["chapters"]]
     rows += [["b", 1, s, "", c["n"]] for c in M["chapters"] for s in c["secs"]]
     rows.append(["b", 1, "AAC: Biology in Practice Investigation", "Additional Assessment Component, 40%: rules, stages, log, checklist and report template", 0, "", "biology/#aac", "AAC"])
+    rows.append(["b", 1, "Biology year planner for teachers", "Plan your year: 5th or 6th year, your weeks, classes and class length, week by week", 0, "", "biology/planner/", "Planner"])
     for f in M["files"]:
         n = 0 if f["g"] == "course" else int(f["g"][2:])
         rows.append(["b", 2, f["t"], f["s"] if f["s"] != f["t"] else "", n, "", "biology/" + f["p"], {"pptx": "📊 PowerPoint", "docx": "📝 Word"}.get(f["p"].rsplit(".", 1)[1], "📄 PDF")])

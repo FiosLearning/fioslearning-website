@@ -1,0 +1,1494 @@
+{
+ "id": "toy-factory",
+ "title": "Toy Factory",
+ "kind": "module",
+ "icon": "🧸",
+ "blurb": "Six rival toy companies, one empty shelf. Teams take toys apart, build ones that wobble and jump, run an assembly line, torture their toys in a safety lab and sell them at a toy fair.",
+ "big_idea": "A good product works, is safe and tells the truth, and you can prove all three.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Teacher guide",
+   "note": "How to run the module, week by week, with sources",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Shopping list and a list for each lesson",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print and how many",
+   "teacher": true
+  },
+  {
+   "file": "safety-notes.pdf",
+   "title": "Safety notes",
+   "note": "The main rules and all eight lessons",
+   "teacher": true
+  },
+  {
+   "file": "company-logbook.pdf",
+   "title": "Company logbook",
+   "note": "One per student, kept for all eight lessons",
+   "teacher": false
+  },
+  {
+   "file": "role-cards.pdf",
+   "title": "Company role cards",
+   "note": "One set per company",
+   "teacher": false
+  },
+  {
+   "file": "toy-timeline-poster.pdf",
+   "title": "Toy timeline (A3)",
+   "note": "For the classroom wall",
+   "teacher": false
+  },
+  {
+   "file": "leaderboard.pdf",
+   "title": "Leaderboard (A3)",
+   "note": "Class poster for points and ranks",
+   "teacher": false
+  },
+  {
+   "file": "support-pack.pdf",
+   "title": "Support pack",
+   "note": "One extra-help page per lesson",
+   "teacher": false
+  },
+  {
+   "file": "keywords.pdf",
+   "title": "Key words list",
+   "note": "Every key word in the module",
+   "teacher": false
+  },
+  {
+   "file": "career-cards.pdf",
+   "title": "Career cards",
+   "note": "Eight jobs that use these skills",
+   "teacher": false
+  },
+  {
+   "file": "toy-swap-project.pdf",
+   "title": "Toy swap project",
+   "note": "Optional extra: run a safe toy swap in your school",
+   "teacher": false
+  },
+  {
+   "file": "quiz.pdf",
+   "title": "End-of-module quiz",
+   "note": "16 questions",
+   "teacher": false
+  },
+  {
+   "file": "quiz-answers.pdf",
+   "title": "Quiz answers",
+   "note": "Answers and marking",
+   "teacher": true
+  },
+  {
+   "file": "rubric.pdf",
+   "title": "Toy fair rubric",
+   "note": "For the Lesson 8 stalls",
+   "teacher": false
+  },
+  {
+   "file": "portfolio-reflection.pdf",
+   "title": "Portfolio reflection",
+   "note": "For the TY portfolio",
+   "teacher": false
+  },
+  {
+   "file": "certificate.pdf",
+   "title": "Certificate",
+   "note": "One per student",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Toy Autopsy",
+   "topic": "Technology",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 15,
+   "laptops": false,
+   "big": "What is hiding inside a toy that makes it move, jump or sing?",
+   "blurb": "Teams set up rival toy companies, take a wind-up toy to pieces, lay out every part like a crime scene and match six mystery toys to the machines inside them.",
+   "learn": [
+    "Take a product apart in order and record how the parts fit together.",
+    "Name the part of a toy that stores energy and the parts that pass it on.",
+    "Match what a toy does to the mechanism inside it."
+   ],
+   "hook": [
+    "The thing in the box",
+    "Before class, seal a wound-up toy in a shoebox, held still with a strip of card that you can pull out through a slot.",
+    "Put the box on a desk, pull the strip and say nothing. Let it buzz, rattle and bump.",
+    "Ask: \"What's in there, and what is making it go? You can't open it.\" Take four guesses.",
+    "Say: \"Today we open it.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The buzzing box. Students guess what is inside and what drives it."
+    ],
+    [
+     "5–11",
+     "Set up your company",
+     "Read the letter from Muldoon's Toys. Teams pick a company name and share out the roles."
+    ],
+    [
+     "11–18",
+     "Warm-up: the click pen",
+     "Pairs take a pen apart, line up the parts and put it back together."
+    ],
+    [
+     "18–40",
+     "Toy autopsy",
+     "Teams take a toy apart on the autopsy mat, name the parts and draw an exploded diagram."
+    ],
+    [
+     "40–51",
+     "Toy X-rays",
+     "Teams match six toys to the mechanisms inside them."
+    ],
+    [
+     "51–57",
+     "Report",
+     "Each company names the cleverest part of its toy in one sentence. Pack the parts away."
+    ],
+    [
+     "57–60",
+     "Exit ticket",
+     "Exit ticket, toy points and logbook."
+    ]
+   ],
+   "equipment": [
+    [
+     "Small wind-up or pull-back toys",
+     "6, plus 2 spare",
+     "Cheap ones held together with screws or clips. No batteries"
+    ],
+    [
+     "Wind-up toy in a sealed shoebox",
+     "1",
+     "For the hook"
+    ],
+    [
+     "Click pens that unscrew",
+     "12",
+     "Collect old ones"
+    ],
+    [
+     "Small screwdrivers",
+     "6",
+     "Cross-head, to fit the toys"
+    ],
+    [
+     "Trays",
+     "6",
+     "To stop parts rolling away"
+    ],
+    [
+     "Eye protection",
+     "24",
+     "Worn for the pen and the autopsy"
+    ],
+    [
+     "Sticky tape",
+     "6 rolls",
+     "To hold small parts on the mat"
+    ],
+    [
+     "A3 paper",
+     "6 sheets",
+     "For the exploded diagram"
+    ]
+   ],
+   "before": [
+    "Open one of the toys yourself first. Check that the screws come out and find the motor box that must stay shut.",
+    "Load the shoebox: wind the toy, hold it still with a strip of card and tape the lid.",
+    "Print and cut the X-ray cards. Keep the mechanism sheet whole.",
+    "Print the letter from Muldoon's Toys and put it in an envelope for each company.",
+    "Give out the company logbooks. Students keep them for all eight lessons."
+   ],
+   "safety": [
+    "Eye protection on for all of the taking apart. Springs can fly out.",
+    "Many wind-up toys have a small sealed plastic box with a tightly coiled metal strip inside. Never open that box. The strip can whip out and cut.",
+    "No toys with batteries, plugs or magnets. Button batteries and small magnets are very dangerous if swallowed.",
+    "Screwdrivers push down onto the tray, never towards a hand.",
+    "Count the parts at the end. Broken pieces can be sharp, so an adult puts them in the bin."
+   ],
+   "explain": "Every moving toy needs energy from somewhere. When you wind or pull back a toy, your muscles bend a strip of metal inside it. The strip stores elastic energy. When you let go, it unwinds and turns gears, and the gears turn the wheels. A small gear driven by a big gear spins faster, so a slow spring can make a fast toy. Taking something apart to learn how it works is called reverse engineering.",
+   "expect": "Most pull-back cars come apart into a body, a base, two axles, wheels and one sealed motor box. Walking wind-up toys usually have a motor box with a small crank on each side that moves the legs. Expect 6 to 15 parts. Some toys won't go back together, and that's fine. X-ray answers: 1 A, 2 B, 3 C, 4 D, 5 E, 6 F. Gear question: a 40-tooth gear driving an 8-tooth gear turns it 5 times for each full turn.",
+   "tips": [
+    "Tell teams to lay the parts out in the order they came off. It makes the diagram easy and gives the toy a chance of working again.",
+    "If a toy is glued shut, swap it for a spare. Don't lever it open.",
+    "Keep card 6, the clown that won't lie down, in the air. Next week is all about it.",
+    "No toys to spare? Use one toy as a demonstration and give every pair two different click pens."
+   ],
+   "extension": "A wind-up toy has a 40-tooth gear driving an 8-tooth gear. On the same rod as the 8-tooth gear is a second 40-tooth gear, driving another 8-tooth gear. How many times does the last gear turn for each turn of the first? (Answer: 5 × 5 = 25.)",
+   "home": "Take a click pen apart, draw an exploded diagram and match the six toys.",
+   "keywords": [
+    [
+     "Mechanism",
+     "Parts that work together to make something move."
+    ],
+    [
+     "Gear",
+     "A wheel with teeth that turns another wheel."
+    ],
+    [
+     "Elastic energy",
+     "Energy stored in something bent, stretched or squashed."
+    ],
+    [
+     "Exploded diagram",
+     "A drawing with the parts pulled apart, in order."
+    ],
+    [
+     "Reverse engineering",
+     "Taking something apart to learn how it works."
+    ]
+   ],
+   "folder": "L01",
+   "extras": [
+    {
+     "file": "shop-letter.pdf",
+     "title": "Letter from Muldoon's Toys",
+     "note": "One per company",
+     "teacher": false
+    },
+    {
+     "file": "toy-xray-cards.pdf",
+     "title": "Toy X-ray cards",
+     "note": "One set per company. Cut up the first page only",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "The Toy That Won't Lie Down",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 15,
+   "laptops": false,
+   "big": "How can you build a toy that always gets back up?",
+   "blurb": "Teams build a wobbly toy with a round base and a secret weight, find out how tall it can grow before it falls, then give it a personality and try to knock it out.",
+   "learn": [
+    "Explain what the centre of mass is and find out how it affects balance.",
+    "Test how the weight in the base changes how tall a toy can be.",
+    "Use the results to design a toy that always stands up again."
+   ],
+   "hook": [
+    "Knock it out",
+    "Stand an empty plastic bottle and a finished wobbler side by side. Don't explain either.",
+    "Invite a student to knock both over with one finger.",
+    "The bottle stays down. The wobbler gets up. Let three more students try to beat it.",
+    "Ask: \"What is it hiding?\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Students try to knock out the wobbler."
+    ],
+    [
+     "5–12",
+     "The secret",
+     "Show the clay in the base. Explain the centre of mass and set up the test."
+    ],
+    [
+     "12–33",
+     "How tall can it go?",
+     "Teams test 15 g, 30 g and 45 g of clay and find the highest place for the head."
+    ],
+    [
+     "33–38",
+     "Plot it",
+     "Teams plot the class results and find the pattern."
+    ],
+    [
+     "38–52",
+     "Give it a personality",
+     "Teams build a character for their wobbler and put it through the knock-out test."
+    ],
+    [
+     "52–57",
+     "Message from the shop",
+     "Read the message, write in the logbook and pack up."
+    ],
+    [
+     "57–60",
+     "Exit ticket",
+     "Exit ticket and toy points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Clear plastic craft balls that open in two, 8 cm",
+     "6 balls, giving 12 halves",
+     "From a craft shop. Two halves for each team. Old tennis balls cut in half by an adult also work"
+    ],
+    [
+     "Modelling clay",
+     "About 600 g",
+     "Up to 45 g for the test and 45 g for the character, for each team"
+    ],
+    [
+     "Paper straws, 20 cm",
+     "12",
+     ""
+    ],
+    [
+     "Balances",
+     "6 (or 3 to share)",
+     "To 1 g"
+    ],
+    [
+     "Rulers, 30 cm",
+     "6",
+     ""
+    ],
+    [
+     "Coloured paper, scissors, glue sticks, markers",
+     "6 sets",
+     "For the characters"
+    ],
+    [
+     "Sticky tape",
+     "6 rolls",
+     ""
+    ],
+    [
+     "Wobbler body template",
+     "12",
+     "Print on thin card, at 100%"
+    ],
+    [
+     "Empty plastic bottle",
+     "1",
+     "For the hook"
+    ]
+   ],
+   "before": [
+    "Build one wobbler with 45 g of clay and a paper cone body, for the hook.",
+    "Weigh out one 90 g lump of clay for each team.",
+    "Try the test yourself with your own balls and clay. The numbers depend on the size and weight of the plastic.",
+    "Print the body template on thin card at 100%."
+   ],
+   "safety": [
+    "If you use tennis balls, an adult cuts them before class. Students never cut round objects.",
+    "Cracked plastic is sharp. Check the halves and throw away any that are split.",
+    "Keep wobblers on the desk or the floor, and pick up dropped clay so that nobody slips.",
+    "These are test models for our class, not toys for small children."
+   ],
+   "explain": "The centre of mass is the balance point of the whole toy. A heavy lump in the base keeps it low, below the centre of the round part. When you push the toy over, the round base rolls and the centre of mass goes up. Gravity pulls it back down to its lowest point, and that turns the toy upright. If you put too much weight up high, the centre of mass rises above the centre of the round part. Then the toy has no reason to get up.",
+   "expect": "More clay lets the head go higher. For an 8 cm half ball, a 10 g head and a light straw, a calculation gives a limit of about 6 cm above the rim with 15 g of clay, 10 to 11 cm with 30 g and 14 to 15 cm with 45 g. Real results can be a few centimetres off, because balls, straws and head shapes differ. The pattern is what matters: each extra 15 g buys about 4 cm. At the limit, the toy stops anywhere you leave it. Students enjoy finding that point.",
+   "tips": [
+    "Press the clay flat into the very bottom of the ball. A tall lump raises the centre of mass.",
+    "Push the straw right down into the clay, and pinch the clay around it. If it leans, the results will wander.",
+    "'Gets back up' means that the head is at the top again within five seconds. Agree this before the test.",
+    "If one team finishes early, they can try 60 g."
+   ],
+   "extension": "Make a wobbler that rests at a slant instead of standing straight. Where does the clay have to go? (Answer: to one side. The centre of mass still ends up as low as possible.)",
+   "home": "Make a mini wobbler from paper or read the test results, then explain how it works.",
+   "keywords": [
+    [
+     "Centre of mass",
+     "The balance point of the whole object."
+    ],
+    [
+     "Stable",
+     "Goes back to where it was after a push."
+    ],
+    [
+     "Unstable",
+     "Falls over after a small push."
+    ],
+    [
+     "Variable",
+     "Something you can change or measure in a test."
+    ],
+    [
+     "Gravity",
+     "The pull of the Earth on everything."
+    ]
+   ],
+   "folder": "L02",
+   "extras": [
+    {
+     "file": "wobbler-body.pdf",
+     "title": "Wobbler body template",
+     "note": "Two bodies on a page. Thin card, at 100%",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Jump Scare",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "How do you make a flat piece of card leap into the air?",
+   "blurb": "Teams build a jumping toy from card and a rubber band, test what makes it leap higher and work out how much energy it carries.",
+   "learn": [
+    "Build a toy that stores elastic energy and lets it go.",
+    "Test how the number of rubber bands changes the height of the jump.",
+    "Work out the energy of a jump from its mass and height."
+   ],
+   "hook": [
+    "The jumpy book",
+    "Before class, set a jumper flat on the desk and put a heavy book on top of it.",
+    "Ask a student to stand at arm's length and pick up the book for you.",
+    "Up it jumps. Do it once more, slowly, so that everybody can see the card snap shut.",
+    "Ask: \"Where did that energy come from? There's no battery.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The jumpy book."
+    ],
+    [
+     "5–20",
+     "Build a jumper",
+     "Teams follow the four build steps and make two jumpers."
+    ],
+    [
+     "20–38",
+     "How high?",
+     "Teams test one, two and three rubber bands, three jumps each."
+    ],
+    [
+     "38–47",
+     "Energy sums",
+     "Weigh the jumper and work out the energy of its best jump."
+    ],
+    [
+     "47–54",
+     "Turn it into a toy",
+     "Teams give the jumper a theme: a frog, a goalkeeper, a piece of toast."
+    ],
+    [
+     "54–57",
+     "Message from the shop",
+     "Read the message, write in the logbook and pack up."
+    ],
+    [
+     "57–60",
+     "Exit ticket",
+     "Exit ticket and toy points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Stiff corrugated card",
+     "About 6 A4 sheets",
+     "From a cardboard box. Two 7 cm squares for each jumper"
+    ],
+    [
+     "Rubber bands, about 8 to 9 cm long when laid flat",
+     "40",
+     "All the same type. Check for latex allergies"
+    ],
+    [
+     "Sticky tape",
+     "6 rolls",
+     ""
+    ],
+    [
+     "Scissors",
+     "12",
+     "Strong enough for cardboard"
+    ],
+    [
+     "Metre sticks",
+     "6",
+     "Taped upright to a table leg or box"
+    ],
+    [
+     "Balances",
+     "2 or 3",
+     "To 0.1 g if you can"
+    ],
+    [
+     "Calculators",
+     "6",
+     ""
+    ],
+    [
+     "Eye protection",
+     "24",
+     "Worn for all of the testing"
+    ],
+    [
+     "Jumper template and method card",
+     "6",
+     ""
+    ]
+   ],
+   "before": [
+    "Make and test two jumpers with your own card and bands. The height depends a lot on the band. If it barely moves, use a thicker band or stiffer card.",
+    "Cut the card into strips 7 cm wide, with the lines inside the card running along the strip. This saves ten minutes in class.",
+    "Set one jumper under a heavy book for the hook."
+   ],
+   "safety": [
+    "Eye protection on whenever a jumper is loaded.",
+    "Load it flat on the table. Keep your face back, never above it, and never aim it at anyone.",
+    "Three bands at most. Check each band for cracks and throw out worn ones.",
+    "Check for latex allergies. Use latex-free bands for the whole class if you need to.",
+    "Collect every rubber band at the end and count them."
+   ],
+   "explain": "Stretching a rubber band stores elastic energy in it. Holding the card flat keeps the band stretched. When you let go, the band pulls the two halves together, their edges push down on the table, and the table pushes the toy up. The elastic energy becomes kinetic energy, the energy of movement. As the toy rises, that becomes gravitational potential energy. Some energy is always lost as sound, heat and bending the card.",
+   "expect": "Heights vary a lot with the band and the card. Around 20 to 100 cm is common, and your own test before class is the best guide. More bands usually mean a higher jump, but two bands rarely double it. Each extra band adds mass, the card bends more, and some energy is lost. With three bands, some cards buckle and the jump gets worse. That's a good result to talk about. Energy example: a 10 g jumper that reaches 0.6 m has 0.010 × 9.8 × 0.6 = 0.059 J, or about 0.06 J.",
+   "tips": [
+    "The tape goes on one side only, and that side faces up when you load it. If the toy won't snap shut, the tape is probably on the wrong side.",
+    "Leave a gap of about 2 mm between the squares, so that the hinge folds freely.",
+    "To read the height, one student crouches with their eyes level with the top of the jump. Do a practice jump first, so that they know where to look.",
+    "Use the middle one of three readings. It ignores one wild jump."
+   ],
+   "extension": "Tape a paper clip to each half of the jumper. Predict what will happen to the height, then test it. Does the energy at the top change as much as the height does?",
+   "home": "Use the practice data to find the pattern and work out the energy of a jump.",
+   "keywords": [
+    [
+     "Elastic energy",
+     "Energy stored in something stretched, squashed or bent."
+    ],
+    [
+     "Kinetic energy",
+     "The energy of something moving."
+    ],
+    [
+     "Potential energy",
+     "Energy that something has because it is high up."
+    ],
+    [
+     "Joule (J)",
+     "The unit of energy. Lifting an apple 1 m takes about 1 J."
+    ],
+    [
+     "Median",
+     "The middle value when you put the results in order."
+    ]
+   ],
+   "folder": "L03",
+   "extras": [
+    {
+     "file": "jumper-method.pdf",
+     "title": "Jumper method card and template",
+     "note": "One per company. Keep it for Lessons 4 and 5",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Who Is It For?",
+   "topic": "Technology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "How do you design a toy for somebody who isn't you?",
+   "blurb": "Teams invent the worst toy in the world, turn its faults into rules, meet a small and very honest customer, and build the first model of the toy they will sell.",
+   "learn": [
+    "Turn a customer's needs into a short design brief.",
+    "Come up with several ideas and choose one fairly.",
+    "Build a first model, test it on somebody and improve it."
+   ],
+   "hook": [
+    "The worst toy in the world",
+    "Give every team 90 seconds to design the worst possible toy for a toddler. The worse, the better.",
+    "Each team shares one horrible feature: glass, 4,000 pieces, it screams at night.",
+    "Write them on the board. Then flip each one into a rule: \"No sharp edges.\"",
+    "Say: \"You've just written a safety standard.\""
+   ],
+   "plan": [
+    [
+     "0–7",
+     "Hook",
+     "Design the worst toy in the world, then flip its faults into rules."
+    ],
+    [
+     "7–13",
+     "Meet your customer",
+     "Each company draws a customer card and writes a design brief."
+    ],
+    [
+     "13–24",
+     "Four ideas, one winner",
+     "Four sketches in four minutes, then score them and choose."
+    ],
+    [
+     "24–45",
+     "Build the first model",
+     "Teams collect materials from the shop, keep a bill and build."
+    ],
+    [
+     "45–53",
+     "Swap and play",
+     "Another team plays with the model. The makers watch and stay silent."
+    ],
+    [
+     "53–57",
+     "Change one thing",
+     "Make one change. Read the message from the shop."
+    ],
+    [
+     "57–60",
+     "Exit ticket",
+     "Exit ticket, toy points and logbook."
+    ]
+   ],
+   "equipment": [
+    [
+     "Craft ball halves, clay, paper straws",
+     "From Lesson 2",
+     "For teams that choose a wobbler"
+    ],
+    [
+     "Stiff card and rubber bands",
+     "From Lesson 3",
+     "For teams that choose a jumper"
+    ],
+    [
+     "Coloured paper, thin card, felt or fabric scraps",
+     "1 box",
+     "The class 'shop'"
+    ],
+    [
+     "Pompoms and googly eyes",
+     "1 small bag of each",
+     "A trap for Lesson 6. Don't explain it yet"
+    ],
+    [
+     "Scissors, tape, glue sticks, markers",
+     "6 sets",
+     ""
+    ],
+    [
+     "Rulers",
+     "6",
+     ""
+    ],
+    [
+     "Customer cards",
+     "1 set",
+     "One card per company"
+    ],
+    [
+     "Price list",
+     "6",
+     "To work out the cost of materials"
+    ]
+   ],
+   "before": [
+    "Set out the materials as a shop, with the price list beside it.",
+    "Print and cut the customer cards. Put them in a hat.",
+    "Check that you still have enough ball halves, clay and rubber bands. Teams may reuse last week's.",
+    "Leave the pompoms and googly eyes where everybody can see them."
+   ],
+   "safety": [
+    "Usual care with scissors. Pass them handle first.",
+    "Eye protection on for testing jumpers.",
+    "No batteries, magnets or glass, and no string longer than 20 cm.",
+    "The customers are all aged four or over. We aren't designing for children under three, because the safety rules for them are much stricter."
+   ],
+   "explain": "Designers don't start with an idea. They start with a person. They write a brief, which is a short list of what the product must do. They think of many ideas quickly, because the first one is rarely the best. Then they build a rough model, called a prototype, and watch somebody use it. What people do tells you more than what they say. Every trip round the loop makes the product better.",
+   "expect": "Most teams choose a wobbler or a jumper, and a few combine them or add a game, such as knocking down wobblers with a soft ball. The best briefs name the customer's need, such as 'easy for small hands to grip' or 'quiet'. In the play test, look for testers who hold the toy in an unexpected way. Material bills usually come to between 20c and €1. Many teams buy pompoms and googly eyes. Say nothing: these small parts will fail the tube test in Lesson 6, and that lesson sticks.",
+   "tips": [
+    "Hold teams to one minute per sketch. Stick figures are perfect.",
+    "In the swap, makers may not speak or help. It's hard, and it's where the learning is.",
+    "The model must be something that four people can make again next week in about ten minutes. Ask: 'Could you make four of these?'",
+    "Teams with no idea can start from: 'It's a wobbler, but it's a...'"
+   ],
+   "extension": "Choose a different customer card. What are the two smallest changes that would make your toy right for that child too?",
+   "home": "Pick a customer, write a brief, sketch four ideas and score them.",
+   "keywords": [
+    [
+     "Brief",
+     "A short list of what a design must do."
+    ],
+    [
+     "Customer",
+     "The person who will use or buy the product."
+    ],
+    [
+     "Prototype",
+     "A first model, made to test an idea."
+    ],
+    [
+     "Play test",
+     "Watching people use a toy to see what works."
+    ],
+    [
+     "Criteria",
+     "The things you use to judge an idea fairly."
+    ]
+   ],
+   "folder": "L04",
+   "extras": [
+    {
+     "file": "customer-cards.pdf",
+     "title": "Customer cards",
+     "note": "One set for the class. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "price-list.pdf",
+     "title": "Price list",
+     "note": "One per company",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "The Assembly Line",
+   "topic": "Technology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": false,
+   "big": "Is it faster to make a whole toy each, or to share out the jobs?",
+   "blurb": "Half of the companies build solo while the other half run an assembly line, and then they swap. Teams hunt for the bottleneck and use what they learn to make a batch of their own toy.",
+   "learn": [
+    "Compare making whole toys alone with working on an assembly line.",
+    "Find the bottleneck in a process and fix it.",
+    "Use a quality check so that every toy in a batch is good enough."
+   ],
+   "hook": [
+    "The human machine",
+    "Call up five students. Each one makes a sound and a movement that starts when the person before them finishes. That's an assembly line.",
+    "Run it. Then ask student 3 to do their part very slowly.",
+    "Watch the pile-up. Ask: \"Who should we speed up?\" (Only student 3.)",
+    "Say: \"That's called a bottleneck. Today you'll have one, and you'll have to find it.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The human machine. One slow student holds up the whole line."
+    ],
+    [
+     "5–15",
+     "Round 1",
+     "Companies 1 to 3 work solo. Companies 4 to 6 run a line. Two minutes to plan, then eight minutes of making."
+    ],
+    [
+     "15–25",
+     "Round 2",
+     "Count, swap over and plan for two minutes. Then eight minutes of making."
+    ],
+    [
+     "25–32",
+     "What happened?",
+     "Count the good toys, compare the two ways and find the bottleneck."
+    ],
+    [
+     "32–37",
+     "Plan our own line",
+     "Teams list the steps for their own toy and share them out."
+    ],
+    [
+     "37–54",
+     "Batch day",
+     "Teams make at least three matching copies of their own toy."
+    ],
+    [
+     "54–57",
+     "Quality check",
+     "Test every toy against the first model. Read the message."
+    ],
+    [
+     "57–60",
+     "Exit ticket",
+     "Exit ticket and toy points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Stiff card strips, 14 × 7 cm",
+     "100",
+     "Cut before class. One strip makes one race jumper"
+    ],
+    [
+     "Rubber bands, about 8 to 9 cm long when laid flat",
+     "100, plus those for the teams' own toys",
+     "Take them off after the race and use them again"
+    ],
+    [
+     "Sticky tape",
+     "6 rolls, or 12 if you can",
+     "One roll per team often becomes the bottleneck"
+    ],
+    [
+     "Scissors",
+     "24",
+     ""
+    ],
+    [
+     "Markers",
+     "6 sets",
+     ""
+    ],
+    [
+     "Eye protection",
+     "24",
+     "For testing jumpers"
+    ],
+    [
+     "Materials for each team's own toy",
+     "Enough for 3 copies",
+     "From the bill in Lesson 4"
+    ],
+    [
+     "Stopwatch or wall clock",
+     "1",
+     ""
+    ],
+    [
+     "Station cards",
+     "6 sets",
+     ""
+    ]
+   ],
+   "before": [
+    "Cut 100 card strips, 14 × 7 cm. A paper trimmer won't cut thick card safely, so use a craft knife and metal ruler yourself, or cut with strong scissors.",
+    "Give each team one tray with 16 strips and 16 bands. Refill it if they run out.",
+    "Put out the materials for each team's own toy, from its bill.",
+    "Write the order of play on the board: companies 1 to 3 solo first, companies 4 to 6 line first."
+   ],
+   "safety": [
+    "A race makes people careless with scissors. Anyone who runs, grabs or throws loses a toy from the count.",
+    "Eye protection on for everybody during the race, because toys are being loaded and tested.",
+    "Test jumpers flat on the table with faces back.",
+    "Collect and count the rubber bands. Check for latex allergies."
+   ],
+   "explain": "On an assembly line, each person does one small job again and again. They get quick at it, and nobody wastes time swapping tools. But the line can only go as fast as its slowest job. That slow job is the bottleneck. Speeding up any other job just makes a bigger pile. You fix a bottleneck by splitting the job, adding a person or making the job easier. A quality check at the end makes sure that fast doesn't mean sloppy.",
+   "expect": "Solo teams usually finish between 4 and 8 toys in eight minutes, and lines often make a few more, but not always. Lines tend to start slowly and speed up. A new line can lose to four quick solo workers, and that's worth talking about. Half of the class swaps the order because everybody improves with practice. If all teams worked solo first, the line would get an unfair boost. The usual bottleneck is cutting or taping. The example on the slide: with a 60-second first job, one toy comes off the line each minute, however fast the others are.",
+   "tips": [
+    "Count only good toys: hinge folds, two notches, a face, and it jumps when tested. Be strict.",
+    "Take the bands off the race toys as soon as they have been counted. You need them again.",
+    "During the batch, ask: 'Which job has a pile in front of it?' Teams spot their own bottleneck.",
+    "If a team's own toy is too slow to copy, let it make the design simpler. Real factories do this all the time."
+   ],
+   "extension": "A line has jobs of 60, 20, 40 and 30 seconds. A second person joins the first job. How often does a toy come off the line now? (Answer: the first job now takes 30 seconds for each toy, so the 40-second job is the bottleneck. One toy every 40 seconds.)",
+   "home": "Run a one-person factory: make six paper boats one at a time, then six in batches.",
+   "keywords": [
+    [
+     "Assembly line",
+     "Each person does one job and passes the product on."
+    ],
+    [
+     "Bottleneck",
+     "The slowest step, which holds up all the others."
+    ],
+    [
+     "Batch",
+     "A group of products made together."
+    ],
+    [
+     "Quality control",
+     "Checking that every product is good enough."
+    ],
+    [
+     "Productivity",
+     "How much is made for the time and people used."
+    ]
+   ],
+   "folder": "L05",
+   "extras": [
+    {
+     "file": "station-cards.pdf",
+     "title": "Station cards",
+     "note": "One set per company. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Torture the Toy",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "Your toy works. But could it hurt somebody?",
+   "blurb": "Teams become a toy safety lab. They build the small parts tube that real testers use, judge six recalls and put their own toys through five nasty tests.",
+   "learn": [
+    "Build and use a small parts tube to find choking risks.",
+    "Carry out fair safety tests and record what happens.",
+    "Improve a toy because of the evidence."
+   ],
+   "hook": [
+    "The Gobbler",
+    "Hold up an old soft toy with an eye that you loosened before class. Introduce it as the Gobbler.",
+    "Give the eye a gentle tug. It comes off in your hand.",
+    "Drop it into a finished small parts tube. It vanishes inside.",
+    "Say: \"That tube is about the size of a small child's throat. The Gobbler has been recalled.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The Gobbler loses an eye, and the eye disappears into the tube."
+    ],
+    [
+     "5–14",
+     "Build the tube",
+     "Teams cut out and build a small parts tube from the template."
+    ],
+    [
+     "14–24",
+     "Recall desk",
+     "Teams judge six toys: sell it, add a warning or recall it."
+    ],
+    [
+     "24–43",
+     "The five tests",
+     "Teams swap toys with another company and test them."
+    ],
+    [
+     "43–54",
+     "Fix and test again",
+     "Teams get their report back, fix the worst fault and test again."
+    ],
+    [
+     "54–57",
+     "Message from the shop",
+     "Read the message, count the rubber bands and pack up."
+    ],
+    [
+     "57–60",
+     "Exit ticket",
+     "Exit ticket and toy points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Small parts tube template",
+     "6, on thin card",
+     "Print at 100%. Check it with a ruler"
+    ],
+    [
+     "Newton metres, 0 to 10 N or 0 to 20 N",
+     "6",
+     "Or hang a 1 kg bag of sugar, which pulls with about 10 N"
+    ],
+    [
+     "String and bulldog clips",
+     "6 of each",
+     "To attach the newton metre to a part"
+    ],
+    [
+     "Metre sticks",
+     "6",
+     ""
+    ],
+    [
+     "Old tights",
+     "1 pair, cut into 6 pieces",
+     "For the snag test. Clean"
+    ],
+    [
+     "Eye protection",
+     "24",
+     ""
+    ],
+    [
+     "Scissors and sticky tape",
+     "6 of each",
+     ""
+    ],
+    [
+     "Old soft toy with one loose eye",
+     "1",
+     "For the hook"
+    ],
+    [
+     "Test objects: €2 coin, bottle cap, pompom, table tennis ball, grape",
+     "1 of each",
+     "To try out the tube. The grape isn't for eating"
+    ],
+    [
+     "The toys from Lesson 5",
+     "3 for each team",
+     ""
+    ]
+   ],
+   "before": [
+    "Build one small parts tube. Check that it's 31.7 mm across the inside.",
+    "Loosen one eye on the soft toy until a gentle tug pulls it off.",
+    "Print the template at 100%, not 'fit to page'. The check line on it must measure exactly 50 mm.",
+    "Cut the tights into pieces. Set out the test objects."
+   ],
+   "safety": [
+    "Eye protection on for the pull and drop tests. Parts can fly off.",
+    "Pull steadily, away from faces. Stop at 10 N.",
+    "Pick up every loose part straight away. Nobody puts any part in their mouth.",
+    "Broken plastic and card can be sharp. An adult clears it up.",
+    "Choking may be a hard subject for a student who has seen it happen. Give a quiet warning beforehand, and keep the talk about the toys."
+   ],
+   "explain": "Small children explore with their mouths. A toy part that fits inside the small parts tube could block a child's throat, so it isn't allowed in toys for children under three. Labs also pull, drop and twist toys, because a toy that is safe on the shelf can become dangerous when it breaks. In the EU, a toy maker must check that a toy is safe before it is sold. The CE mark is the maker's promise that this has been done.",
+   "expect": "Tube test: the €2 coin, the bottle cap, the pompom and the grape all fit inside. The table tennis ball (40 mm) does not. Most teams fail on googly eyes, pompoms and loose rubber bands. In the pull test, sticky tape often gives way below 10 N. Wobblers can lose their clay in the drop test. Good fixes include drawing the eyes on, taping right round a joint and covering the clay with a card disc. Recall desk: see the answer key.",
+   "tips": [
+    "The tube test only applies to toys for children under three, but it's a good target for everybody. A toy for over-threes can have small parts if it carries the warning.",
+    "Teams test another company's toy, not their own. It's fairer, and much more fun.",
+    "Our tests are gentler versions of the real ones. The lab pull can be up to 90 N. Passing in class doesn't mean that a toy is legally safe.",
+    "Celebrate a good failure. The team that finds the most faults has done the best job."
+   ],
+   "extension": "A toilet roll tube is about 4 cm wide. Some parents use one as a home test. Is it stricter or less strict than the real tube? (Answer: stricter. Bigger things fit inside it, so it catches more parts.)",
+   "home": "Be a safety inspector at home: check five objects and design a warning label.",
+   "keywords": [
+    [
+     "Hazard",
+     "Something that could cause harm."
+    ],
+    [
+     "Small part",
+     "A piece that fits inside the test tube. A choking risk."
+    ],
+    [
+     "Recall",
+     "When a company asks for a product back because it isn't safe."
+    ],
+    [
+     "Standard",
+     "An agreed set of rules and tests."
+    ],
+    [
+     "CE mark",
+     "The maker's promise that a product meets EU rules."
+    ]
+   ],
+   "folder": "L06",
+   "extras": [
+    {
+     "file": "small-parts-tube.pdf",
+     "title": "Small parts tube template",
+     "note": "One per company. Thin card, at 100%",
+     "teacher": false
+    },
+    {
+     "file": "recall-cards.pdf",
+     "title": "Recall desk cards",
+     "note": "One set per company. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "lab-report.pdf",
+     "title": "Lab report",
+     "note": "One per company. They need it again in Lesson 8",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Box It, Price It",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "A toy costs €20 in a shop. Where does the money go?",
+   "blurb": "Teams work out who gets what from a €19.99 toy, find the true cost of their own, and design a box and a 20-second advert that sell it without a single lie.",
+   "learn": [
+    "Work out the cost of making a toy, including people's time.",
+    "Spot tricks that toy adverts shouldn't use on children.",
+    "Design a box that is honest, clear and no bigger than it needs to be."
+   ],
+   "hook": [
+    "The great big box",
+    "Show a large box, wrapped or decorated. Build it up. Let a student open it slowly.",
+    "Inside are scrunched paper, more paper and one tiny toy.",
+    "Ask: \"How do you feel? How much of what you paid for was air?\"",
+    "Say: \"Today your box has to sell the toy and tell the truth.\""
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "A very big box with a very small toy in it."
+    ],
+    [
+     "6–16",
+     "Who gets the €19.99?",
+     "Teams match the price strips and find out where the money goes."
+    ],
+    [
+     "16–25",
+     "What does ours cost?",
+     "Teams work out the materials, the time and a fair price."
+    ],
+    [
+     "25–33",
+     "Ad tricks",
+     "Teams fix five misleading lines from toy adverts."
+    ],
+    [
+     "33–54",
+     "Box and advert",
+     "Half of each team makes the box. The other half writes a 20-second advert."
+    ],
+    [
+     "54–57",
+     "Message from the shop",
+     "Read the message and get ready for the toy fair."
+    ],
+    [
+     "57–60",
+     "Exit ticket",
+     "Exit ticket and toy points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Large box, scrunched paper and one tiny toy",
+     "1",
+     "For the hook"
+    ],
+    [
+     "Thin A3 card",
+     "12 sheets",
+     "For the boxes, or print the box template on it"
+    ],
+    [
+     "Scissors, glue sticks, tape, markers",
+     "6 sets",
+     ""
+    ],
+    [
+     "Rulers",
+     "6",
+     ""
+    ],
+    [
+     "Calculators",
+     "6",
+     ""
+    ],
+    [
+     "Price strips",
+     "6 sets",
+     "Cut up and shuffled"
+    ],
+    [
+     "Ad rules card",
+     "6",
+     ""
+    ],
+    [
+     "The teams' toys and their bills",
+     "From Lessons 4 to 6",
+     ""
+    ]
+   ],
+   "before": [
+    "Pack the big box for the hook.",
+    "Print, cut and shuffle the price strips. Keep each set in an envelope.",
+    "If you use the box template, print it on A3 at 100%.",
+    "Ask teams to have their bill from Lesson 4 ready."
+   ],
+   "safety": [
+    "Usual care with scissors.",
+    "Keep plastic bags out of the packaging. They can suffocate a small child.",
+    "Students' boxes say 'CLASSROOM MODEL'. Nobody draws a CE mark, because the toys haven't been through the real checks."
+   ],
+   "explain": "The price of a toy has to pay for much more than plastic and card. It covers the workers, the design, the safety tests, the shipping, the shop's rent and wages, and VAT, a tax that goes to the State. Making things by hand is slow, so time is often the biggest cost. Once a factory makes thousands of toys, the time and cost for each one drop. Advertising has rules too. In Ireland, an advert aimed at children shouldn't make a toy look bigger or better than it is.",
+   "expect": "The price strips add up to €19.99. VAT at 23% is already inside the price: 19.99 × 23 ÷ 123 = €3.74. The other figures are invented for class, but they show the pattern: the shop's share is the biggest, and the factory workers' share is the smallest. Most groups guess that materials cost the most. For the teams' own toys, ten minutes of work at €15 an hour is €2.50, which is usually more than the materials. With 80c of materials, the sum is (0.80 + 2.50) × 2 × 1.23 = €8.12.",
+   "tips": [
+    "Let teams argue about the strips before you give any answers.",
+    "Doubling the cost is a simple class rule to cover design, tests, shipping, the shop and profit. Real companies work it out item by item.",
+    "Split the last stage clearly: two on the box, two on the advert. They meet for the last three minutes.",
+    "Skip the box template for teams that want to invent their own shape."
+   ],
+   "extension": "Your box is 9 × 9 × 13 cm. Your toy takes up about 400 cm³. What percentage of the box is air? (Answer: the box holds 1,053 cm³. 653 ÷ 1,053 = 62% air.)",
+   "home": "Work out the price of a toy, fix three advert lines and design the front of a box.",
+   "keywords": [
+    [
+     "Labour cost",
+     "What it costs to pay people for their time."
+    ],
+    [
+     "Profit",
+     "What is left after all the costs have been paid."
+    ],
+    [
+     "VAT",
+     "A tax that is included in the price of most things we buy."
+    ],
+    [
+     "Misleading",
+     "Giving the wrong idea, even if some of the words are true."
+    ],
+    [
+     "Net",
+     "A flat shape that folds up into a box."
+    ]
+   ],
+   "folder": "L07",
+   "extras": [
+    {
+     "file": "price-strips.pdf",
+     "title": "Price strips",
+     "note": "One set per company. Cut up and shuffled",
+     "teacher": false
+    },
+    {
+     "file": "ad-rules.pdf",
+     "title": "Honest adverts and boxes",
+     "note": "One per company",
+     "teacher": false
+    },
+    {
+     "file": "box-template.pdf",
+     "title": "Box template (A3)",
+     "note": "Optional. Thin card, at 100%",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall. Put it up after the lesson, because it shows the answers",
+     "teacher": true
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "The Toy Fair",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "Six companies, one empty shelf. Whose toy gets the order?",
+   "blurb": "Every company sets up a stall, sells its toy with proof, and shops at the others with toy tokens. Then a sealed letter from Muldoon's Toys tells the class how the winner is chosen.",
+   "learn": [
+    "Explain how a toy works to somebody who has never seen it.",
+    "Back up a claim with a test result.",
+    "Judge other people's work fairly, using evidence."
+   ],
+   "hook": [
+    "Doors open in five minutes",
+    "Have a sign on the door: TOY FAIR TODAY. BUYERS ONLY.",
+    "Put a sealed envelope from Muldoon's Toys where everybody can see it. Say that it stays shut until the end.",
+    "Start a five-minute countdown. Teams set up their stalls.",
+    "Hand out the tokens and buyer cards. Say: \"You're sellers for one round and buyers for the other.\""
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Set up",
+     "Teams build their stalls. Hand out tokens and buyer cards."
+    ],
+    [
+     "6–9",
+     "The rules",
+     "How to score, how to spend tokens and how to be a fair buyer."
+    ],
+    [
+     "9–21",
+     "Round 1",
+     "Half of each company sells while the other half visits every stall."
+    ],
+    [
+     "21–33",
+     "Round 2",
+     "Swap over."
+    ],
+    [
+     "33–40",
+     "Count up",
+     "Work out the average score for each company. Count the tokens."
+    ],
+    [
+     "40–47",
+     "What we changed",
+     "Each company takes one minute: what failed, and what did you do about it?"
+    ],
+    [
+     "47–53",
+     "The sealed letter",
+     "Open the letter and give the order."
+    ],
+    [
+     "53–60",
+     "Awards and reflection",
+     "Exit ticket, final points, ranks and certificates. Pack up."
+    ]
+   ],
+   "equipment": [
+    [
+     "The teams' toys, boxes and lab reports",
+     "From Lessons 5 to 7",
+     "At least two working toys for each stall"
+    ],
+    [
+     "Desks",
+     "6",
+     "One for each stall"
+    ],
+    [
+     "Buyer cards",
+     "60 cards (10 pages)",
+     "Six to a page. Each pair fills in one card at each of five stalls"
+    ],
+    [
+     "Toy tokens",
+     "72 (3 each)",
+     "Print and cut"
+    ],
+    [
+     "Envelopes or cups",
+     "6",
+     "To collect tokens"
+    ],
+    [
+     "Sealed letter",
+     "1",
+     "In an envelope marked 'Muldoon's Toys'"
+    ],
+    [
+     "Eye protection",
+     "24",
+     "At every stall that has a jumper"
+    ],
+    [
+     "Calculators",
+     "6",
+     ""
+    ],
+    [
+     "Certificates",
+     "24",
+     ""
+    ]
+   ],
+   "before": [
+    "Seal the letter in an envelope. Don't open it, and don't hint at what it says.",
+    "Print and cut the tokens and buyer cards.",
+    "Put the desks around the edge of the room, with space to walk.",
+    "Ask teams to bring their lab reports. They'll need them.",
+    "Optional: invite another class or a teacher to be extra buyers."
+   ],
+   "safety": [
+    "Eye protection at every stall that demonstrates a jumper. One person loads it, and buyers stand back.",
+    "Tokens only. No real money, and the toys aren't sold or given to small children, because they haven't been through the real checks.",
+    "If younger pupils visit, keep them at the wobbler stalls and make sure that an adult is with them.",
+    "Give nervous speakers a job that they choose, such as demonstrating, timing or counting."
+   ],
+   "explain": "A good sales pitch and a good science report have the same parts: what it is, how it works and how we know. Buyers trust a number from a test more than a big word. Admitting that something failed, and showing how you fixed it, makes people trust you more. That's why real companies keep their test results, and why shops ask to see them.",
+   "expect": "Each pair visits five stalls in about two minutes each, and fills in one card for each stall. Scores usually land between 15 and 22 out of 25. The sealed letter gives the order to the highest average on the buyer cards, but only if the company can show a report from Lesson 6 with a fault that it found and fixed. Tokens decide a tie. Teams that put everything into the pitch and lost their report are often caught out. That's the point of the module.",
+   "tips": [
+    "Ring a bell every two minutes, so that buyers move on.",
+    "Pairs can't score their own company.",
+    "Show the class how to ask a kind, hard question: 'What happened in the drop test?'",
+    "If the winner by score can't show a fixed fault, go to the next company. Read the letter exactly as it's written.",
+    "Keep the certificates until the very end."
+   ],
+   "extension": "Work out how many of your toys you'd have to sell to earn €1,000 of profit, if you keep €1.50 from each one. (Answer: 1,000 ÷ 1.50 = 667 toys.)",
+   "home": "Write a sales pitch with proof for any toy at home, and score it as a buyer.",
+   "keywords": [
+    [
+     "Pitch",
+     "A short talk that tries to sell an idea."
+    ],
+    [
+     "Evidence",
+     "Results that show whether a claim is true."
+    ],
+    [
+     "Demonstration",
+     "Showing how something works."
+    ],
+    [
+     "Average",
+     "The total divided by how many there are."
+    ],
+    [
+     "Feedback",
+     "Comments that help you to do better."
+    ]
+   ],
+   "folder": "L08",
+   "extras": [
+    {
+     "file": "buyer-cards.pdf",
+     "title": "Buyer cards",
+     "note": "60 cards, six to a page. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "toy-tokens.pdf",
+     "title": "Toy tokens",
+     "note": "72 tokens, 24 to a page. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "sealed-letter.pdf",
+     "title": "The sealed letter",
+     "note": "Teacher only. Seal in an envelope",
+     "teacher": true
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  }
+ ]
+}

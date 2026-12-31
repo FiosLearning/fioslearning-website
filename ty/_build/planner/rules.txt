@@ -140,7 +140,7 @@ lolly sticks or* => Lolly sticks=18
 coins or 10 g* => Coins=240
 coins or metal* => Metal washers=90
 metal nuts* => Metal nuts, M6=18
-2 cent coins* => Coins=600
+2 cent coins, or* => Coins=600
 foam pipe lagging* => Foam pipe=@F
 clear plastic tubing* => Clear plastic tubing=6
 2-litre clear* => Fizzy drink=2; Blu-Tack=1
@@ -386,3 +386,610 @@ suspect briefs => -
 ballot papers => -
 sealed verdict => -
 microscopes => Microscopes=@
+# The 14 modules and four one-off sets added on 31 December 2026
+clear plastic boxes, about 5 litres => Large clear storage boxes (tanks)=6
+tea leaves, used and dried => Black tea bags=60
+small gravel or fish* => Gravel (small bag)=1
+plastic spoons and small paint* => Plastic spoons=12; Paintbrushes=12
+things to bury => -
+string and tape, or a marker => String=12; Markers=6
+rulers and paper plates => Rulers=6; Paper plates=18
+newspaper and a dustpan => Newspaper=1
+butter knives => Butter knives=6
+plastic forks, snapped* => Plastic forks=6
+pencils with blunt* => Pencils=6
+strips of paper, about 30* => A4 paper=6
+a slice of a branch => -
+strong black tea* => Black tea bags=6
+clean, dry eggshell => Limestone=6
+white wool yarn => Wool=1
+ph paper => Universal indicator paper=1
+chicken leg bones => -
+tweezers, paper towels => Tweezers=6; Kitchen paper=1
+safety glasses and disposable* => Safety glasses=24; Disposable gloves=48
+small torches => Torches=6
+tinfoil => Kitchen foil=1
+rulers, 30 cm => Rulers=@
+books or boxes => -
+black paper => Black card=@
+bricks or wrapped* => Bricks=6
+large plastic trays* => Trays=6
+washing-up liquid and water => Washing-up=1
+black tea bags => Black tea bags=@
+iron(ii) sulfate => Iron(II)=4
+beakers or jars, 250 ml => Beakers, 250=12; Small cups=24
+tweezers, paper towels, trays => Tweezers=12; Kitchen paper=2; Trays=6
+purple test* => -
+museum stand* => -
+work saved* => -
+kit for demo* => -
+markers, scissors, tape => Markers=6; Scissors=6; Clear sticky=6
+ballot papers and* => -
+visitor pass* => -
+sealed lab* => -
+number cards 2* => -
+pencils for tap* => Pencils=6
+comb disc* => -
+protractors or rulers => Protractors=6
+pens that click => Pencils=6
+100 ml plastic measuring* => Measuring cylinders, 100=6
+glass marbles* => Marbles=90
+tiny foam* => Corks=6
+red elastic bands => Elastic bands=6
+dry sand in* => Play sand=0.5
+empty crisp tubes* => Empty crisp tubes=6
+paper cups and string => Paper cups=6; String=3
+pipe cleaners, straws and tape => Pipe cleaners=12; Paper straws, ord=12; Clear sticky=1
+paper towels and trays => Kitchen paper=1; Trays=6
+measuring tapes, 10 m* => Long tape measures=@
+blank a3 paper => A3 paper=12
+small coins or counters => Coins=12
+small opaque pots* => Film canisters=24
+vanilla essence, lemon* => Food essences=1; Coffee, ground=2
+peppermint essence => Peppermint essence=1
+pot labels => Sticky labels (sheet)=1
+clear jar of dried* => Jam jar=1; Dry rice, lentils=300
+yellow and blue counters* => Counters=300
+opaque cups => Paper cups=6
+trail boards* => -
+small objects to be* => -
+plain, fragrance-free* => Fragrance-free=1
+small dishes or bun* => Bun cases=12
+one fancy jar* => -
+lolly sticks => Lolly sticks=@
+ingredient decoder => -
+clean, empty cosmetic* => -
+petri dishes, 9 cm => Petri dishes=30
+cotton wool pads => Cotton wool=1
+white tissue paper => Tissue paper=1
+petroleum jelly, glycerine* => Petroleum jelly=10; Glycerine=10; Vegetable oil=10; Fragrance-free=1
+fans or hairdryers* => Hairdryers=2
+nitrile gloves => Disposable gloves=@G
+grape and raisin => Grapes=1; Raisins=1
+beeswax pellets => Beeswax pellets=60
+sunflower oil => Vegetable oil=@
+glass beakers, 100 ml => Beakers, 250=18
+shallow foil cases => Bun cases=18
+bamboo skewers* => Wooden skewers=6
+beaker tongs* => Oven gloves=6
+lolly sticks, baking paper* => Lolly sticks=18; Baking paper=1; Kitchen paper=1; Clear sticky=1
+caster sugar, gran* => White sugar=300; Table salt=150
+oats, ground => Porridge oats=150
+used coffee grounds* => Coffee, ground=15
+fine play sand => Play sand=0.2
+old cds or squares* => Old CDs=18
+clear cups or beakers => Clear plastic cups=36
+kitchen paper or filter* => Coffee filters=36; Small funnels=6
+bowl and sieve* => Mixing bowls=6; Sieves=6
+lemon essential oil => Essential oils=1
+lavender essential oil => Essential oils=1
+cedarwood essential oil => Essential oils=1
+vanilla extract => Peppermint essence=1
+strips of thick card* => Thin A4=5
+coffee filter, clean* => -
+fake skin* => Coffee filters=6
+surgical spirit* => Surgical spirit=100
+egg boxes or small* => Egg boxes=6
+cotton buds or droppers => Cotton buds=36
+moonpuddle* => -
+sealed envelope => -
+coloured pens and pencils => Coloured pens=6
+lab books => -
+test samples* => -
+thread and tape => Thread, wool=2; Clear sticky=1
+heavy books => -
+light card, a4* => Thin A4=@
+blu tack => Blu-Tack=1
+masking tape or clear tape => Masking tape=6
+measuring tape* => Long tape measures=2
+bottle and paper cone => Plastic bottles, 500=1
+gliders from* => -
+scissors, rulers and masking tape => Scissors=6; Rulers=6; Masking tape=6
+string, about 5 m => String=5
+large bin bags* => Bin bags (roll)=1
+thin string or strong thread => String=135
+clear tape and permanent* => Clear sticky=6; Markers=6
+shallow lids or trays* => Trays=6
+paper cups or tape* => Paper cups=18
+swivel chair => -
+coloured pencils and rubbers => Coloured pens=6
+final gliders => -
+masking tape for* => Masking tape=1
+measuring tapes* => Long tape measures=@
+compost, play sand* => Peat-free=1.5; Play sand=2.5; Gravel (small bag)=1
+glue sticks* => Glue sticks=6
+500 ml plastic bottles with the bottom* => Plastic bottles, 500=6
+aquarium airline* => Clear plastic tubing=10
+aquarium t-* => Aquarium T=12
+plastic cups or 250* => Beakers, 250=18
+boxes or books* => -
+coins, counters or paper* => Counters=180
+heavy school bags => -
+2-litre plastic bottles, cut* => Fizzy drink=6
+gauze, netting* => Old tights=1
+kitchen sponges, cut* => Kitchen sponge=6
+kitchen sponges => Kitchen sponge=3
+small gravel, rinsed => Gravel (small bag)=1
+compost or soil, damp => Peat-free=1.5
+plastic cups with small* => Clear plastic cups=6
+bucket for* => Buckets=1
+a2 card or* => A2 card=6
+clean cardboard* => -
+glue sticks and sticky tape => Glue sticks=6; Clear sticky=6
+string and straws => String=6; Paper straws, ord=30
+best layouts* => -
+city models => -
+pencils and scrap paper => Pencils=24; A4 paper=12
+ordinary dice => Dice=12
+snail derby* => -
+blank track => -
+coloured pencils => Coloured pens=@
+a3 or a4 card* => Thin A4=12; A4 paper=24
+markers, scissors, glue sticks => Markers=6; Scissors=6; Glue sticks=6
+dice and counters => Dice=12; Counters=144
+large envelopes* => Envelopes=6
+prototypes* => -
+player pass* => -
+lost game* => -
+dice, counters and a bell* => Dice=12; Counters=144
+cups of tap* => Clear plastic cups=6
+wooden cocktail* => Cocktail sticks=1
+clear plastic pockets => Acetate=12
+light microscopes* => Microscopes=6
+microscope slides => Slides=@
+clear plastic rulers* => Rulers=12
+hairs => -
+old newspaper* => Newspaper=1
+scissors, tape, markers => Scissors=6; Clear sticky=6; Markers=6
+coloured paper => Coloured paper pack=1
+sharp pencil => -
+pond water* => -
+damp moss* => Twigs=1
+cotton wool => Cotton wool=1
+tub of disinf* => -
+play sand, dry => Play sand=0.5
+crushed seashells => Seashells=1
+granulated sugar => White sugar=30
+iron filings => Iron filings=1
+small bags or lids* => Zip-lock bags, small=30
+vinegar and droppers => White vinegar=100; Droppers=6
+magnets wrapped* => Small magnets=6
+sew-on or* => Hook-and-loop=2
+burdock* => -
+leaves with* => -
+lettuce or ivy* => -
+droppers and cups* => Droppers=4; Clear plastic cups=4; Ground black pepper=1
+two old paper* => -
+paper cups, string and 100* => Paper cups=2; String=2; 100 g=6
+clear plastic, such* => Acetate=2
+coloured cellophane* => Coloured cellophane=1
+subjects: salt* => Table salt=5; White sugar=5; Tissue paper=1; Wool=1
+slides => Slides=24
+hand lenses, torches* => Magnifying=6; Torches=6; Black card=6
+white, yellow and light* => Coloured pens=6; Black card=12
+sticky dots => Sticky labels (sheet)=1
+things from lessons* => -
+a3 card* => Thin A4=12
+small mirror in* => Small mirrors=1
+sliced bread => Sliced white=1
+greaseproof paper => Greaseproof=1
+bone boxes* => -
+field sketch => -
+large sheet of* => A3 paper=12
+oil-based* => Modelling clay=600
+250 ml measuring* => Measuring cylinders, 100=6
+sugar cubes or* => Sugar cubes=1
+speed finder => -
+paper footprints* => -
+combs => Combs=6
+kitchen tongs => Kitchen tongs=6
+serrated* => Butter knives=6
+leafy twigs* => Fresh leafy=30
+cabbage leaves => Cabbage=1
+wet kitchen* => Kitchen sponge=6
+thick felt* => Dark felt=6
+plain grey* => A4 paper=18
+lamps or torches => Torches=6
+tape => Clear sticky=6
+everything the* => -
+markers, scissors, glue, tape => Markers=6; Scissors=6; Glue sticks=6; Clear sticky=6
+museum pass* => -
+name builder => -
+paper or a cloth* => -
+dot plot* => -
+pens or sticky* => Markers=6
+sun map* => -
+scissors and glue sticks => Scissors=12; Glue sticks=12
+500 ml plastic bottles, top* => Plastic bottles, 500=7
+clamp stands, or* => Clamp stands=6
+jugs of water => Measuring jugs=6
+masking tape and fine* => Masking tape=6; Markers=6
+towels or paper* => Towels=1; Kitchen paper=1
+bell or buzzer => Small bells=1
+strong elastic bands, long* => Elastic bands=6
+thread or thin string => String=3
+rulers and calculators => Rulers=6; Calculators=@2
+calculators and rulers => Rulers=6; Calculators=6
+split pins (paper* => Split pins=24
+500 ml bottles with a 2* => Plastic bottles, 500=6; Basins=6
+whole 500 ml* => Paper cups=12
+dry fine sand* => Play sand=3
+paper, card and* => A4 paper=24; Thin A4=12; Clear sticky=3
+string, washers and blu* => String=5; Washers=12; Blu-Tack=1
+elastic bands and lolly* => Elastic bands=12; Lolly sticks=12
+marbles and cardboard* => Marbles=6; Toilet or=18
+bell => Small bells=1
+bell or whistle => Small bells=1
+towels => Towels=1
+small bags of coins* => Coins=120
+things to drop* => Towels=1; Play sand=1; Trays=1
+cardboard tubes, 20* => Toilet or=12
+elastic bands and sticky* => Elastic bands=24; Clear sticky=3
+drawing pins or* => Pins or=1
+hole punch* => Hole punch=1
+coloured sweet* => Coloured cellophane=1
+big piece of* => Large cardboard=1
+desk lamp with* => Bright LED=1
+clamp stands, or a metre* => Clamp stands=6
+flat buttons* => Coins=6
+thin thread => Thread, wool=10
+small paper cups, cut* => Paper cups=6
+shallow bowls* => Beakers, 250=18
+card boats* => Thin A4=1; Cocktail sticks=1; Trays=1
+clear 2 litre* => Fizzy drink=12
+thin plastic food* => Freezer=12
+thread and scissors => Thread, wool=10; Scissors=12
+masking tape or chalk => Masking tape=1
+large sheets of paper => A3 paper=12
+metal washers or nuts on* => Washers=12; String=4
+clean recycling* => -
+masking tape and glue* => Masking tape=6; Glue sticks=6
+scissors, markers and string => Scissors=6; Markers=6; String=6
+card for plaques* => Thin A4=3
+a box covered* => -
+nominee* => -
+plastic cups, small => Clear plastic cups=12
+large plastic tub* => Basins=2
+foil trays or* => Baking trays=6
+cornflour in* => Cornflour=1200; Freezer=6
+clean crisp bags* => Coloured cellophane=1
+damp sponges* => Kitchen sponge=6; Basins=1
+rubber or fabric* => Disposable gloves=12
+cardboard tubes => Toilet or=@
+celery sticks => Celery=1
+paper, keys* => -
+screen or large* => -
+demo flip* => -
+stapler or* => Staplers=2
+20 cm card doors => -
+scissors, glue sticks, clear tape => Scissors=6; Glue sticks=6; Clear sticky=6
+green, brown* => Coloured paper pack=1
+coloured pencils or markers => Coloured pens=6
+white tissue paper, cut* => Tissue paper=1
+instant mash* => Instant mash=1
+cotton wool, pulled* => Cotton wool=1
+large trays or sheets* => Trays=6
+large glass jars* => Matching drinking=6
+ice in sealed* => Ice cubes=48; Freezer=6; Baking trays=6
+matches => Matches=1
+plastic bottle with 10* => Plastic bottles, 500=1; Basins=1
+white paper cups => Paper cups=6
+red and green cello* => Coloured cellophane=1
+card with a* => Thin A4=2
+light grid => -
+petroleum jelly => Petroleum jelly=400
+teaspoons and lolly* => Teaspoon measures=12; Lolly sticks=24
+small bowls or paper* => Paper cups=24
+disposable gloves, latex* => Disposable gloves=48
+card strips, 3* => Thin A4=2
+clean tins* => Clean tins=6
+pva glue, tape* => PVA glue=200; Clear sticky=3; Lolly sticks=6
+paper towels, newspaper* => Kitchen paper=2; Newspaper=1; Bin bags=1
+small empty boxes* => Small cardboard=24
+bubble wrap => Bubble wrap=1
+strong tape on* => Masking tape=1
+everything made* => -
+tissue snow* => -
+rice in sealed* => -
+white sheet* => White cotton=1
+stiff card (cereal* => Thin A4=12
+paper fasteners => Split pins=72
+hole punch, or a pencil* => Hole punch=6
+paper rings* => -
+small strong boxes* => Cardboard boxes=6
+thin card and colouring* => Thin A4=6; Coloured pens=6
+blu tack, sticky tape* => Blu-Tack=1; Clear sticky=6; Glue sticks=6
+10 ml plastic syringes* => Plastic syringes, 10=13
+soft clear tubing* => Clear plastic tubing=3.5
+empty 1-litre* => Milk or juice=6
+corrugated card strips* => Corrugated card sheets=3
+sealed bags of sand* => 500 g=6
+strong tape, elastic* => Strong parcel=3; Elastic bands=12; Scissors=6; Rulers=6
+paper cups, string and 2* => Paper cups=6; String=3; Coins=120
+arms from* => -
+wooden clothes pegs* => Clothes pegs=12
+wooden lolly* => Lolly sticks=24
+bendy straws => Paper straws, ord=6
+elastic bands and thin* => Elastic bands=30; Kitchen sponge=1
+smooth plastic strips* => Acetate=1
+paper cups, string, paper* => Paper cups=6; String=3; Paper clips=6
+vacuum-packed* => Coffee, ground=1
+3 v buzzers => Buzzers=6
+2 × aa* => Battery holders=6; AA batteries=12
+wires with croc* => Crocodile=18
+washing-up sponge* => Kitchen sponge=3
+glue sticks, tape, scissors => Glue sticks=6; Clear sticky=6; Scissors=6
+cardboard tubes or* => Clear plastic cups=6
+"treasure"* => -
+large paper or* => A3 paper=6
+box for the* => -
+finished robot* => -
+press sensors* => AA batteries=6
+objects, each* => Corks=3
+repair kit: tape* => Clear sticky=1; String=2; Wooden skewers=4
+plastic trays, about* => Trays=6
+bin bags, cut* => Bin bags=1
+straws or thin* => Paper straws, ord=48
+dry leaves* => -
+small stones* => Modelling clay=200
+spray bottle of* => Spray bottles=2
+small plastic bottles, therm* => Plastic bottles, 500=2; Thermometers=2; Woolly socks=1
+large mixing* => Mixing bowls=6
+small, heavy* => Matching drinking=6
+cling film => Cling film for=1
+ice cubes in small* => Ice cubes=30; Zip-lock bags, small=6
+hot water, about* => Kettle=1
+led testers => LEDs, 5 mm, red=1; Battery holders=1; AA batteries=2; Crocodile=3
+small plastic lids* => Spotting tiles=6
+eye protection and tea* => Safety glasses=24; Oven gloves=6
+steel sewing* => Needles and thread (set)=1
+plastic bowls of* => Basins=6
+thin paper, leaves* => Corks=2
+real compass => Direction compass=1
+compass => Direction compass=1
+string or thread => String=@
+steel scissors => Scissors=1
+paper figure* => -
+500 ml plastic bottles with a 3* => Plastic bottles, 500=2
+clean cloths or* => J-cloths, one=1
+a floor mat* => -
+10 ml measuring* => Measuring cylinders, 10=6
+thermometers, 0* => Thermometers=6
+mounted needles* => Mounted needles=6
+plain potato* => Plain crisps=1
+plain rice cakes => Plain crisps=1
+dry toast or* => Plain crisps=1
+paper straws, 20 cm* => Paper straws, ord=@
+large trays, basins* => Basins=6
+empty 500 ml* => Plastic bottles, 500=1
+bearing map* => -
+island maps* => -
+small elastic bands => Elastic bands=6
+piles of* => -
+small wind-up* => Small wind-up=8
+wind-up toy* => -
+click pens* => Click pens=12
+small screwdrivers => Small screwdriver=6
+clear plastic craft* => Clear plastic craft=6
+coloured paper, scissors* => Coloured paper pack=1; Scissors=6; Glue sticks=6; Markers=6
+empty plastic bottle => Plastic bottles, 500=1
+rubber bands, about* => Elastic bands=@
+craft ball halves* => -
+stiff card and rubber* => -
+pompoms and* => Pom-poms=30; Googly=1
+scissors, tape, glue* => Scissors=6; Clear sticky=6; Glue sticks=6; Markers=6
+price list => -
+price strips => -
+stiff card strips* => Thin A4=20
+string and bulldog* => String=6; Bulldog=6
+old tights => Old tights=1
+scissors and sticky tape => Scissors=6; Clear sticky=6
+sticky tape and scissors => Scissors=6; Clear sticky=6
+tape and scissors => Scissors=6; Clear sticky=6
+old soft toy* => Old soft=1
+test objects* => Ping-pong=1; Pom-poms=1; Grapes=1
+the toys from* => -
+large box, scr* => Cardboard boxes=1
+scissors, glue sticks, tape* => Scissors=6; Glue sticks=6; Clear sticky=6; Markers=6
+the teams* => -
+desks => -
+envelopes or cups => Envelopes=6
+dna strips => -
+glue sticks or tape => Glue sticks=6
+stretchy sheets* => Stretchy=2
+marbles => Marbles=@
+rulers or metre sticks => Metre sticks=2
+small disc magnets => Small magnets=24
+sticky tape and blu* => Clear sticky=2; Blu-Tack=1
+chaos targets => -
+tablespoons => Teaspoon measures=6
+newspaper and paper* => Newspaper=1; Kitchen paper=1
+slice of bread* => -
+jars or conical* => Jam jar=4
+disposable gloves (nitrile* => Disposable gloves=12
+paper or plastic cups, large => Paper cups=6
+cotton string => String=3
+damp cloths* => J-cloths, one=1
+balloons, or* => Round balloons=6
+tissue paper => Tissue paper=1
+wool hat* => Woolly socks=1
+rulers and sticky* => Rulers=2; Clear sticky=1
+clear plastic sheet* => Acetate=1
+paper towels and a* => Kitchen paper=1; Trays=2
+smooth string* => Nylon=30
+long balloons => Long balloons=@
+balloon pumps => Balloon pump=6
+balloon pump => Balloon pump=2
+paper cups or sleigh* => Paper cups=6
+small boxes, such* => Small cardboard=6
+old newspaper => Newspaper=1
+rulers and metre sticks => Rulers=6; Metre sticks=6
+black washable* => Black water=1
+cups with 1 cm* => Clear plastic cups=12
+green straws* => Pipe cleaners=24
+eggs => Eggs=@
+zip bags => Freezer=8
+thin boards or* => -
+tea towels or* => Oven gloves=6
+books or reams* => -
+a4 paper, tape* => A4 paper=30; Clear sticky=6; Scissors=6
+clean half* => -
+kitchen roll, bin* => Kitchen paper=2; Bin bags=1; Liquid soap=1
+old cds or dvds => Old CDs=8
+push-up* => Push-up=8
+round balloons* => Round balloons=@
+sticky putty* => Blu-Tack=2
+bread soda (bicarb* => Bicarbonate=600
+tall clear* => Matching drinking=18
+lab spat* => Teaspoon measures=6
+silicone* => Paper cake=24
+paper bags or* => Paper bags=24
+beeswax pellets, or* => Beeswax pellets=40
+100 ml beakers => Beakers, 250=6
+250 ml or 400* => Beakers, 250=12
+wooden stirrers => Lolly sticks=12
+kitchen foil squares* => Kitchen foil=1
+brown paper* => Coloured paper pack=1
+droppers and therm* => Droppers=6; Thermometers=6
+tongs or heat* => Tongs=6
+silver mirror* => Silver mirror=10
+clear plastic (acet* => Acetate=3
+baking paper or tr* => Greaseproof=1
+beads, seq* => Beads and=1
+black or coloured card* => Black card=12
+lamps or a* => Lamps=1
+dominoes or* => Dominoes=60
+string => String=@
+card or old* => Thin A4=12
+toy cars => Toy cars=6
+small bells => Small bells=2
+books => -
+pizza boxes* => Cardboard boxes=6
+black paper, a4 => Black card=8
+milk chocolate => Milk chocolate=1
+lamps, only* => Lamps with=6
+paper strips, about 5* => Lining paper roll=1
+markers in two* => Markers=12
+coloured paper strips* => Coloured paper pack=1
+glycerine => Glycerine=150
+guar gum => Guar gum=1
+baking powder => Baking powder=@
+large bottles or* => Fizzy drink=3
+deep tubs* => Milk or juice=6
+string or wool => String=@
+old towels and* => Towels=1; Kitchen paper=2
+rulers and stopwatches => Rulers=6; Stopwatches=6
+steel paper clips* => Paper clips=60
+clear cellophane* => Coloured cellophane=1
+protractors => Protractors=6
+small cups => Small cups=6
+takeaway tubs* => Takeaway=8
+plasticine or* => Modelling clay=1000
+paper towels or cloths => Kitchen paper=1
+fine paint* => Paintbrushes=24
+bottle caps* => Plastic bottle caps=12
+white tissues* => Kitchen paper=1
+coloured pencils, green* => Coloured pens=6
+soap and water* => Wet wipes=1
+filter paper or coffee* => Coffee filters=10
+plastic cups or beakers => Clear plastic cups=12
+wooden splints or* => Wooden splints=12
+coloured pencils, red => Coloured pens=6
+potato, healthy => Large potatoes=1
+music with* => -
+marker or coloured* => Coloured pens=6
+deep trays* => Trays=6
+plasticine => Modelling clay=1500
+counters or buttons => Counters=36
+cloths => J-cloths, one=1
+sugar => White sugar=@
+effervescent* => Effervescent=6
+raisins => Raisins=1
+dry seeds* => Cress seeds=1
+teaspoons => Teaspoon measures=6
+dried beans or* => Dry rice, lentils=300
+permanent marker => Markers=1
+clear space => -
+paper tubes => Toilet or=12
+masking tape, chalk* => Masking tape=1
+coloured bibs* => -
+ping-pong balls or* => Ping-pong=6
+card strips, 8* => Thin A4=1
+clocks or* => Stopwatches=6
+bins or* => -
+a lucky* => -
+study 1* => Sliced white=1
+study 2* => Plain biscuits=2
+study 3* => Dry spaghetti=1
+study 4* => Clear plastic cups=1; Trays=1; Measuring jugs=1
+study 5* => Ripe bananas=1; Trays=1
+master ring* => -
+carbon-14* => -
+small paper clips => Paper clips=36
+day cards (same* => -
+cotton pads => Cotton wool=1
+2 cent coins => Coins=@
+2 cent coins or metal* => Coins=300
+washing-up liquid => Washing-up=1
+washable poster paint* => Poster paint=1
+counters or dried beans => Counters=@
+dry pasta shells => Dry pasta=1
+wide hair combs* => Combs=6
+corrugated card, 30* => Corrugated=2
+poster paper and markers => A3 paper=6; Markers=6
+folders or large* => -
+water baths* => Kettle=1; Basins=6
+warm water at 40* => Kettle=1; Basins=6
+digital scales* => Balances=3
+stiff card, 20* => Thin A4=2
+kitchen scales that* => Balances=6
+coloured paper and card => Coloured paper pack=1
+slides and cover* => Slides=24
+kitchen roll tubes, or* => Toilet or=12
+large poster paper => A3 paper=12
+markers, scissors, card => Markers=6; Scissors=6; Thin A4=6
+sundial template* => Thin A4=24
+world time* => Thin A4=24
+black paper or card => Black card=12
+warm water, about 50* => Kettle=1
+warm water, about 45* => Kettle=1
+warm water, about 40* => Kettle=1
+card, cut into* => Thin A4=5
+printed mask* => Paper plates=6
+cotton wool, wool* => Cotton wool=1; Wool=1
+strong corrugated card, 30* => Corrugated card sheets=6
+corrugated card, 9* => Corrugated card sheets=1
+water, and 10* => Plastic syringes, 10=6
+stiff card => Thin A4=6
+stiff card, a3 => Thin A4=2
+small zip bags with* => Zip-lock bags, small=12; Kettle=1
+waterproof tape or* => Waterproof tape=1
+stiff corrugated card => Corrugated card sheets=6
+coloured paper, thin* => Coloured paper pack=1; Woolly socks=1
+thin a3 card => Thin A4=24
+card => Thin A4=1
+scales => Balances=2
+water spray* => Spray bottles=6
+waterproof tape => Waterproof tape=1
+water-based black* => Black water=1
+tomb template* => Thin A4=18

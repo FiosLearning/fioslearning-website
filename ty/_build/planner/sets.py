@@ -37,6 +37,21 @@ SETS = {
     "consumer-science": ("debate2 business2 food1", [4, 5, 9], [11, 12, 1]),
     "extreme-weather": ("climate3 space1", [10, 11, 1, 2], []),
     "science-challenges": ("build3 show1", [], []),
+    # the 14 modules added on 31 December 2026
+    "ancient-ireland-lab": ("crime2 research2 nature1", [], []),
+    "animal-minds": ("nature3 mind2", [], []),
+    "beauty-lab": ("medicine2 business2 debate1", [], []),
+    "flight-school": ("build3 space1 sport1", [], []),
+    "future-city": ("climate3 build2 debate1", [], []),
+    "game-makers": ("mind2 business2 tech1", [], []),
+    "hidden-worlds": ("nature2 art2 research1", [4, 5, 9], [12, 1]),
+    "jurassic-lab": ("nature3 research2", [], []),
+    "masters-of-time": ("build2 space2", [], []),
+    "mavericks-of-science": ("research2 debate2 careers1", [11], []),
+    "movie-magic": ("show3 art2 build1", [], []),
+    "robot-workshop": ("tech3 build3", [], []),
+    "survival-island": ("nature2 medicine2 build2", [], []),
+    "toy-factory": ("build3 business3", [10, 11], []),
 }
 # single lessons that aren't in a themed set
 SINGLES = {
@@ -44,7 +59,14 @@ SINGLES = {
     "more-one-off-lessons": ["crime3", "crime3 show1", "sport3 mind2", "show3", "space3 build2", "art2 show2", "show2 build1", "mind3 crime1"],
     "grab-and-go": ["tech3", "nature2 space1 crime1", "build2", "nature2 climate2", "show1", "nature2 medicine1", "research1", "research2", "crime3 tech1", "show2",
                     "nature2 art1", "research1", "nature2", "nature2 medicine2", "business3 careers1", "research1", "show1 research1", "tech1 show1", "show3", "show3"],
-    "missions": ["build2 space1", "sport3 mind1", "build1 research2", "space3 build1", "build3", "show2", "tech3", "tech1 build1", "music3", "climate2 research1", "build2 show1"],
+    "big-ideas-and-seasonal-lessons": ["nature2 debate2", "space3", "climate2 research1", "business2 research1", "show3 crime1", "space1 build2", "medicine2 show1", "build3"],
+    "make-and-test-lessons": ["build3 sport1", "business3 show1", "business2 medicine1", "art3 build1", "build3 show1", "climate2 food2", "art1 show2", "space3 build2", "show3 art1"],
+    "mystery-lessons": ["crime3 build1", "build2 debate1", "medicine2 debate2", "crime3 art3", "nature2 climate1", "medicine2 mind2", "space3 debate1", "nature3", "nature2 debate1"],
+    "people-and-chance-lessons": ["research2 debate1", "research2 mind1", "mind3", "sport1 medicine1 mind2", "mind3 show1", "tech1 mind2", "sport3 research1", "mind3 sport1", "research2 show2"],
+    "missions": ["build2 space1", "sport3 mind1", "build1 research2", "space3 build1", "build3", "show2", "tech3", "tech1 build1", "music3", "climate2 research1", "build2 show1",
+                 "tech2 build2", "sport2 research1", "space2 build1", "sport3", "show2 research1", "build3", "build3 sport1", "build2 tech1", "build1 climate1", "sport1 research1", "art2 show1",
+                 "food1 research1", "show2 research1", "tech2 food1", "show2 research1", "nature3", "medicine2 mind2", "sport3 medicine1", "nature3 climate1", "nature3 build1",
+                 "build2 show1", "music1 research1", "climate2 build2", "art2 show2", "art2 build1", "food1 research1", "food2 research1", "build1 business1", "nature3", "medicine2 build2"],
 }
 # good first classes, for getting a group talking
 STARTERS = ["more-one-off-lessons.7", "one-off-lessons.3", "grab-and-go.1", "one-off-lessons.9", "grab-and-go.3", "grab-and-go.7"]
@@ -52,7 +74,7 @@ STARTERS = ["more-one-off-lessons.7", "one-off-lessons.3", "grab-and-go.1", "one
 LABS = {
     "consumer-science": [3, 6, 7], "csi": [3, 4, 5, 6, 8], "escape-room": [2, 3, 4, 5, 7], "extreme-weather": [3, 4, 7, 8],
     "how-stuff-works": [3, 4, 5], "impossible": [2, 4, 7], "science-challenges": [5, 8], "space": [4, 5], "sport": [3, 5],
-    "missions": [6, 7, 9, 10],
+    "missions": [6, 7, 9, 10, 18, 19, 20, 24, 25, 26, 30, 38, 39, 40],
 }
 # modules whose lessons stand alone, so a short block can use just the first few
 PARTS = ["kitchen-chemistry", "wild-ireland", "missions", "brain", "sport", "impossible", "space", "how-stuff-works", "escape-room",
