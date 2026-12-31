@@ -1,0 +1,449 @@
+#ch 1
+e Bunsen burner|1
+e +Heatproof mat|1
+e Nichrome wire in a holder|1
+e Clock glass|~7
+e +Blue cobalt glass|~/3
+c Hydrochloric acid, concentrated {hcl@11.6}|~5 cm3
+c Lithium chloride {licl}|~1 g
+c Sodium chloride {salt}|~1 g
+c Potassium chloride {salt}|~1 g
+c Barium chloride {bacl2@s}|~1 g
+c Strontium chloride {srcl2}|~1 g
+c Copper(II) chloride {cucl2@s}|~1 g
+c Unknown salt (one of the above)|~1 g
+G
+V
+p Put each salt on its own labelled clock glass. Label the unknown X.
+x Give out concentrated acid in very small amounts, in a fume cupboard. Barium chloride is toxic if swallowed, so wash hands afterwards.
+d Collect the barium salt waste separately.
+#ch 2
+e Test tubes|~10
+e Test tube rack|1
+e Dropper|~8
+e +Delivery tube and stopper|~1
+e +Beaker for warm water|~1
+c Sodium chloride solution, 0.1 M {nacl@0.1}|~5 cm3
+c Sodium sulfate solution, 0.1 M {na2so4@0.1}|~5 cm3
+c Sodium sulfite solution, 0.1 M {na2so3@0.1}|~5 cm3
+c Sodium carbonate solution, 0.1 M {na2co3@0.1}|~10 cm3
+c Sodium hydrogencarbonate solution, 0.1 M {nahco3@0.1}|~10 cm3
+c Sodium nitrate solution, 0.1 M {nano3@0.1}|~5 cm3
+c Disodium hydrogenphosphate solution, 0.1 M {na2hpo4@0.1}|~5 cm3
+c Silver nitrate solution, 0.05 M {agno3@0.05}|~3 cm3
+c Barium chloride solution, 0.1 M {bacl2@0.1}|~5 cm3
+c Magnesium sulfate solution, 0.1 M {mgso4@0.1}|~10 cm3
+c Iron(II) sulfate solution, 0.2 M, made fresh {feso4@0.2}|~5 cm3
+c Ammonium molybdate reagent {molyb}|~5 cm3
+c Hydrochloric acid, 1 M {hcl@1}|~15 cm3
+c Nitric acid, 1 M {hno3@1}|~5 cm3
+c Sulfuric acid, concentrated (teacher only) {h2so4@18}|~2 cm3
+c Ammonia solution, 1 M {nh3@1}|~5 cm3
+c Limewater {limewater}|~10 cm3
+G
+V
+p Make the iron(II) sulfate solution on the day. It goes off in air.
+d Collect silver and barium waste separately. Do not store silver nitrate mixed with ammonia. Wash it away after class.
+#ch 3
+e Burette|3
+e Burette stand and clamp|3
+e Beaker, 100 cm3|~3
+e Plastic rod|1
+e Dry cloth|1
+e +Small funnel|~3
+c Deionised water {water}|~50 cm3
+c Ethanol {ethanol}|~50 cm3
+c Cyclohexane {cyclohexane}|~50 cm3
+G
+p If burettes are short, share three labelled burettes between groups.
+d Collect cyclohexane in a labelled waste bottle. Never pour it down the sink.
+#ch 4
+e Conical flask, 100 or 250 cm3|~1
+e Large beaker (holds the flask)|1
+e Hot plate|1
+e Electronic balance (0.01 g)|~/3
+e Thermometer|1
+e Graduated cylinder, 250 cm3|~1
+e Barometer or pressure sensor|~=1
+e +Pin|1
+m Aluminium foil square|~2
+m Rubber band|1
+c Propanone {propanone}|5 cm3
+G
+#ch 5
+e Conical flask with stopper|1
+e Small test tube|1
+e Electronic balance (0.01 g)|~/3
+m Thread|~30 cm
+c Copper(II) sulfate solution, 0.1 M {cuso4@0.1}|~5 cm3
+c Sodium hydroxide solution, 0.4 M {naoh@0.4}|~20 cm3
+G
+p Check that the small tube hangs upright in the flask with the stopper in.
+#ch 6
+e Pipette, 10 cm3|1
+e Pipette filler|1
+e Volumetric flask, 100 cm3|4
+e White tile|1
+e +Beaker, 100 cm3|~2
+e Colorimeter|~=1
+c Potassium manganate(VII) solution, 0.10 M {kmno4@0.1}|~20 cm3
+c Deionised water {water}|~450 cm3
+G
+#ch 7
+e Electronic balance (0.01 g)|~/3
+e Weighing boat|1
+e Beaker, 250 cm3|~1
+e Stirring rod|1
+e Wash bottle of deionised water|1
+e Funnel|1
+e Volumetric flask with stopper, 250 cm3|1
+e Dropper|1
+c Sodium carbonate, pure anhydrous {na2co3@s}|2.65 g
+c Deionised water {water}|~350 cm3
+G
+p Dry the sodium carbonate in an oven and cool it in a desiccator first.
+#ch 8
+e Burette with stand|1
+e Pipette, 25 cm3|1
+e Pipette filler|1
+e Conical flask, 250 cm3|~3
+e White tile|1
+e Wash bottle of deionised water|1
+e Funnel|1
+e +Beaker, 100 cm3|~2
+c Sodium carbonate solution, standard 0.10 M {na2co3@0.1}|~125 cm3
+c Hydrochloric acid, about 0.2 M {hcl@0.2}|~150 cm3
+c Methyl orange indicator {mo}|~1 cm3
+G
+#ch 9
+e Balance|~/3
+e Volumetric flask, 1 L|1
+e +Beaker, 250 cm3|~2
+e Burette with stand|1
+e Pipette, 25 cm3|1
+e Pipette filler|1
+e Conical flask, 250 cm3|~3
+e +White tile|1
+e +Funnel|1
+e +Wash bottle of deionised water|1
+c Sodium hydroxide pellets {naoh@s}|4 g
+c Hydrochloric acid, standard 0.10 M {hcl@0.1}|~150 cm3
+c Phenolphthalein indicator {pp}|~1 cm3
+c Deionised water {water}|~1.2 L
+G
+V
+p One 1 L flask makes enough sodium hydroxide for about 7 groups, so it can be made once for the class.
+#ch 10
+e Burette with stand|1
+e Pipette, 25 cm3|1
+e Pipette filler|1
+e Conical flask, 250 cm3|~3
+e White tile|1
+e +Funnel|1
+e +Wash bottle of deionised water|1
+e +Beaker, 100 cm3|~2
+c Hydrochloric acid, standard 0.10 M {hcl@0.1}|~150 cm3
+c Ammonia solution, about 0.1 M {nh3@0.1}|~125 cm3
+c Methyl orange indicator {mo}|~1 cm3
+G
+#ch 11
+e Pipette, 25 cm3|1
+e Pipette filler|1
+e Volumetric flask, 250 cm3|1
+e Burette with stand|1
+e Conical flask, 250 cm3|~3
+e +White tile|1
+e +Funnel|1
+e +Wash bottle of deionised water|1
+e +Beaker, 100 cm3|~2
+c Vinegar (white is easiest to see) {vinegar}|~30 cm3
+c Sodium hydroxide solution, standard 0.10 M {naoh@0.1}|~125 cm3
+c Phenolphthalein indicator {pp}|~1 cm3
+c Deionised water {water}|~300 cm3
+G
+#ch 12
+e Burette with stand|1
+e Pipette, 25 cm3|1
+e Pipette filler|1
+e Conical flask, 250 cm3|~3
+e White tile|1
+e +Graduated cylinder, 10 cm3|~1
+e +Funnel|1
+e +Wash bottle of deionised water|1
+e +Beaker, 100 cm3|~2
+c Ammonium iron(II) sulfate solution, standard 0.10 M, in dilute sulfuric acid {fas@0.1}|~125 cm3
+c Sulfuric acid, 1 M {h2so4@1}|~50 cm3
+c Potassium manganate(VII) solution, about 0.02 M {kmno4@0.02}|~150 cm3
+G
+p Dissolve the ammonium iron(II) sulfate in about 1 M sulfuric acid, not plain water, or it will oxidise.
+#ch 13
+e Balance (0.01 g)|~/3
+e Mortar and pestle|1
+e Volumetric flask, 250 cm3|1
+e Burette with stand|1
+e Pipette, 25 cm3|1
+e Pipette filler|1
+e Conical flask, 250 cm3|~3
+e +Beaker, 250 cm3|~1
+e +Funnel|1
+e +White tile|1
+e +Wash bottle of deionised water|1
+c Iron tablets {irontab}|5
+c Sulfuric acid, 1 M {h2so4@1}|~150 cm3
+c Potassium manganate(VII) solution, standard 0.010 M {kmno4@0.01}|~100 cm3
+G
+x Iron tablets are poisonous in overdose. Count them out and count back any spares.
+#ch 14
+e Burette with stand|1
+e Pipette, 25 cm3|1
+e Pipette filler|1
+e Conical flask, 250 cm3|~3
+e White tile|1
+e +Funnel|1
+e +Dropper|1
+e +Wash bottle of deionised water|1
+c Iodine in potassium iodide solution, standard 0.050 M {i2@0.05}|~125 cm3
+c Sodium thiosulfate solution, about 0.1 M {thio@0.1}|~150 cm3
+c Starch solution, 1%, fresh {starch%1}|~5 cm3
+G
+#ch 15
+e Conical flask with delivery tube|1
+e Small weighing bottle|1
+e Gas syringe, 100 cm3|1
+e +Retort stand and clamp|~2
+e Stopwatch|1
+e +Graduated cylinder, 50 cm3|~1
+e +Balance (0.01 g)|~/3
+c Hydrogen peroxide, 20 volume {h2o2}|5 cm3
+c Manganese(IV) oxide {mno2}|0.5 g
+G
+p Try one run first. If the peroxide is fresh, 5 cm3 of 20 volume gives about 100 cm3 of oxygen, which fills a 100 cm3 syringe.
+#ch 16
+e Balance (0.01 g)|1
+e Conical flask, 250 cm3|~2
+e Stopwatch|1
+e +Graduated cylinder, 50 cm3|~1
+m Cotton wool|~2 piece
+c Marble chips, large {marble}|10 g
+c Marble chips, small {marble}|10 g
+c Hydrochloric acid, 1 M {hcl@1}|100 cm3
+G
+p Rinse and dry the chips to remove dust. One balance is needed for each group.
+#ch 17
+e Conical flask, 250 cm3|~1
+e Graduated cylinder, 100 cm3|~1
+e Graduated cylinder, 10 cm3|~1
+e Stopwatch|1
+m White paper with a black cross|1
+c Sodium thiosulfate solution, 0.1 M {thio@0.1}|300 cm3
+c Hydrochloric acid, 3 M {hcl@3}|50 cm3
+c Deionised water {water}|200 cm3
+G
+x The mixture gives off sulfur dioxide, which can trigger asthma. Pour finished flasks into a sink or bucket in the fume cupboard straight away.
+#ch 18
+e Conical flask, 250 cm3|~1
+e Graduated cylinder, 100 cm3|~1
+e Graduated cylinder, 10 cm3|~1
+e Thermometer|1
+e Hot plate|1
+e Stopwatch|1
+m White paper with a black cross|1
+c Sodium thiosulfate solution, 0.05 M {thio@0.05}|500 cm3
+c Hydrochloric acid, 3 M {hcl@3}|25 cm3
+G
+x The mixture gives off sulfur dioxide, which can trigger asthma. Pour finished flasks into a sink or bucket in the fume cupboard straight away.
+#ch 19
+e Test tubes|6
+e +Test tube rack|1
+e Beaker, 250 cm3 (hot water)|1
+e Beaker, 250 cm3 (iced water)|1
+e +Dropper|~3
+m +Ice|~100 g
+c Iron(III) chloride solution, 0.1 M {fecl3@0.1}|~5 cm3
+c Potassium thiocyanate solution, 0.1 M {kscn@0.1}|~5 cm3
+c Sodium chloride, solid {salt}|~2 g
+G
+x Use solid sodium chloride, not concentrated hydrochloric acid. Thiocyanates can give off a very toxic gas with strong acids.
+#ch 20
+e pH sensor and data logger|1
+e Magnetic stirrer and bar|1
+e Burette with stand|1
+e Pipette, 25 cm3|1
+e +Pipette filler|1
+e Beaker, 100 or 150 cm3|~1
+e +Wash bottle of deionised water|1
+e +Funnel|1
+c Buffer solutions, pH 4 and pH 7 {buffer}|~20 cm3 each
+c Hydrochloric acid, 0.10 M {hcl@0.1}|25 cm3
+c Sodium hydroxide solution, 0.10 M {naoh@0.1}|~60 cm3
+G
+#ch 21
+e Metal calorimeter|1
+e +Clamp stand or tripod|~1
+e Thermometer|1
+e Draught shield|1
+e +Heatproof mat|1
+e Balance (0.01 g)|~/3
+e Graduated cylinder, 100 or 250 cm3|~1
+c Spirit burner of methanol, with cap {methanol}|1
+c Spirit burner of ethanol, with cap {ethanol}|1
+c Spirit burner of propan-1-ol, with cap {propanol}|1
+c Spirit burner of butan-1-ol, with cap {butanol}|1
+G
+p Fill the burners before class, away from flames, no more than half full. Groups can share one labelled set.
+x Methanol is toxic. Many schools leave it out or demonstrate it.
+#ch 22
+e Polystyrene cup|2
+e Lid|1
+e Thermometer (0.1 or 0.2 °C)|1
+e Graduated cylinder, 50 cm3|~2
+e +Beaker to hold the cup steady|~1
+c Hydrochloric acid, 1.0 M {hcl@1}|50 cm3 for one run
+c Sodium hydroxide solution, 1.0 M {naoh@1}|50 cm3 for one run
+G
+#ch 23
+e Strip of zinc|1
+e Strip of copper|1
+e Strip of iron|1
+e Strip of magnesium|1
+e Beaker, 100 cm3|~4
+e Voltmeter|1
+e Leads with clips|~2
+m Emery paper|~1 piece
+m Filter paper strip (salt bridge)|~6
+c Zinc sulfate solution, 1 M {znso4@1}|~50 cm3
+c Copper(II) sulfate solution, 1 M {cuso4@1}|~50 cm3
+c Iron(II) sulfate solution, 1 M, made fresh {feso4@1}|~50 cm3
+c Magnesium sulfate solution, 1 M {mgso4@1}|~50 cm3
+c Potassium chloride solution, 1 M {kcl@1}|~20 cm3
+G
+d Keep and reuse the solutions. Do not pour copper or zinc solutions down the sink.
+#ch 24
+e Test tubes|~12
+e +Test tube rack|1
+m Emery paper|~1 piece
+c Zinc pieces {zn}|4
+c Magnesium pieces, 2 cm {mg}|4
+c Copper pieces {cu}|4
+c Copper(II) sulfate solution, 0.1 M {cuso4@0.1}|~15 cm3
+c Zinc sulfate solution, 0.1 M {znso4@0.1}|~15 cm3
+c Magnesium sulfate solution, 0.1 M {mgso4@0.1}|~15 cm3
+c Silver nitrate solution, 0.05 M {agno3@0.05}|~15 cm3
+G
+p Silver nitrate is dear. Use spotting tiles and a few drops to cut the amount.
+d Collect the silver and copper waste. Do not pour it down the sink.
+#ch 25
+e Electrolysis cell with graphite electrodes|1
+e DC power supply, 6 to 12 V|1
+e +Leads with clips|~2
+e +Small test tubes to collect gas|~2
+m Splints|~3
+m Blue litmus paper|~2 piece
+c Sulfuric acid, 0.5 M {h2so4@0.5}|~50 cm3
+c Copper(II) chloride solution, 0.5 M {cucl2@0.5}|~50 cm3
+c Potassium iodide solution, 0.5 M {ki@0.5}|~50 cm3
+c Phenolphthalein indicator {pp}|~1 cm3
+G
+x Chlorine is toxic and can trigger asthma. Switch off as soon as the litmus test is done.
+#ch 26
+e Boiling tube|1
+e +Stopper with delivery tube|1
+e Trough|1
+e Test tubes with stoppers|~6
+e Bunsen burner|1
+e +Heatproof mat|1
+e +Retort stand and clamp|1
+m Glass wool|~1 piece
+m +Splints|~2
+c Ethanol {ethanol}|~3 cm3
+c Aluminium oxide {al2o3}|~2 g
+c Bromine water, dilute {brwater}|~3 cm3
+c Potassium manganate(VII) solution, 0.01 M, acidified {kmno4@0.01}|~3 cm3
+c Limewater {limewater}|~5 cm3
+G
+V
+x Handle glass wool with gloves. Give out the ethanol before any burner is lit and take the bottle away.
+#ch 27
+e Round-bottomed flask, 50 or 100 cm3|~1
+e Condenser with tubing|1
+e Heating mantle or hot plate|1
+e +Still head, receiver and thermometer|1 set
+e +Retort stand and clamp|~2
+e Separating funnel|1
+e +Conical flask, 100 cm3|~2
+e +Balance (0.01 g)|~/3
+m Anti-bumping granules|~5
+c Ethanol {ethanol}|~15 cm3
+c Ethanoic acid, glacial {ethanoic@17.4}|~15 cm3
+c Sulfuric acid, concentrated {h2so4@18}|~2 cm3
+c Sodium carbonate solution, 1 M {na2co3@1}|~20 cm3
+c +Anhydrous calcium chloride or magnesium sulfate {drying}|~2 g
+G
+V
+x The teacher should measure out the concentrated sulfuric acid. Use a fume cupboard for the glacial ethanoic acid.
+#ch 28
+e Test tubes, very clean|~10
+e +Test tube rack|1
+e Water bath at about 60 °C|~/2
+e +Dropper|~6
+e +Delivery tube and stopper|~1
+m +Splints|~2
+c Ethanal {ethanal}|~2 cm3
+c Propanone {propanone}|~2 cm3
+c Potassium manganate(VII) solution, 0.01 M, acidified {kmno4@0.01}|~5 cm3
+c Fehling's solution A {fehA}|~3 cm3
+c Fehling's solution B {fehB}|~3 cm3
+c Silver nitrate solution, 0.1 M {agno3@0.1}|~5 cm3
+c Sodium hydroxide solution, 0.4 M {naoh@0.4}|~5 cm3
+c Ammonia solution, 2 M {nh3@2}|~5 cm3
+c Ethanoic acid, 1 M {ethanoic@1}|~15 cm3
+c Magnesium ribbon, 2 cm {mg}|1
+c Sodium carbonate, solid {na2co3@s}|~1 g
+c Phenolphthalein indicator {pp}|~1 cm3
+c Limewater {limewater}|~5 cm3
+G
+V
+p Keep ethanal in the fridge until class. It boils at about 20 °C. Give it out from the fume cupboard.
+x Do not make Tollens' reagent before class, and never store it. It can form an explosive.
+#ch 29
+e Conical flask, 250 cm3|~2
+e Hot plate|1
+e Funnel|1
+e Buchner flask and funnel|1
+e +Vacuum pump or tap pump|~/2
+e Clock glass|~2
+e Balance (0.01 g)|~/3
+e Melting point block or tube|~/2
+e Thermometer (to 150 °C or more)|1
+e +Ice bath|1
+m Filter paper, fluted|~2
+m +Filter paper for the Buchner funnel|~2
+m +Melting point tubes|~2
+m Ice|~200 g
+c Phenylmethanol {bnoh}|~2 cm3
+c Sodium carbonate, anhydrous {na2co3@s}|~1 g
+c Potassium manganate(VII) solution, saturated {kmno4@0.4}|~50 cm3
+c Hydrochloric acid, concentrated {hcl@11.6}|~10 cm3
+c Sodium sulfite, solid {na2so3@s}|~5 g
+c Deionised water {water}|~200 cm3
+G
+V
+p Benzoic acid melts at about 122 °C, so check that the thermometers go high enough.
+#ch 30
+e Round-bottomed flask, 100 cm3|~1
+e Condenser with tubing|1
+e Hot plate or heating mantle|1
+e +Still head and receiver|1 set
+e +Retort stand and clamp|~2
+e Buchner funnel and flask|1
+e +Beaker, 250 cm3|~1
+m Filter paper|~2
+m +Anti-bumping granules|~5
+m +Ice|~50 g
+c Vegetable oil or lard|~5 g
+c Sodium hydroxide pellets {naoh@s}|~2 g
+c Ethanol {ethanol}|~25 cm3
+c Brine (saturated salt solution) {brine}|~50 cm3
+c Deionised water {water}|~100 cm3
+G
+V

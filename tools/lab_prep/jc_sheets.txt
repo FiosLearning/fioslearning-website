@@ -1,0 +1,37 @@
+3|Observing plant cells under the microscope|Iodine solution stains skin and clothes: handle with care and wipe up spills.|Carry the microscope with two hands and never use the coarse focus with the high-power lens.|Glass slides and coverslips can break: tell your teacher if one cracks.
+4|Food tests|Wear safety goggles for all tests.|Benedict's and biuret solutions are irritants: avoid contact with skin and eyes.|Hot water bath: use tongs or a holder for test tubes and take care with hot water.|Never taste any food used in the laboratory.
+5|Effect of exercise on pulse rate|Students with asthma, a heart condition or any medical reason must not do the exercise. They can be timer or recorder.|Exercise on a clear, non-slip floor with enough space.|Stop at once if you feel dizzy or unwell.
+6|Comparing inhaled and exhaled air|Limewater is an irritant: wear goggles and wash splashes off skin.|Do not suck the limewater: the tubes must be set up so that breathing in draws air through tube A and breathing out goes through tube B.|Use a clean mouthpiece for each student. Stop if you feel dizzy.
+7|Effect of temperature on yeast respiration|Water baths at 40 °C and 70 °C can scald: use tongs and take care.|Wash hands after handling yeast.|Wear safety goggles.
+8|Effect of light intensity on photosynthesis|Keep electrical equipment away from water.|LED or cool lamps reduce heating of the water.|Wash hands after handling pond plants.
+9|How a baby grows before birth: a graph activity|Pregnancy can be a personal topic. Be kind and respectful in class.
+10|Extracting DNA from fruit|Ethanol is highly flammable: keep away from flames and wipe up spills.|Wear safety goggles.|Never taste any fruit or liquid from the laboratory.
+11|Modelling natural selection|No special hazards. Keep the dots off the floor to avoid a slip hazard.|Clean up all paper dots at the end.
+12|Vitamin C content of fruit juices|Wear goggles. DCPIP can stain.|Do not taste any juices used in the experiment.
+13|Conditions for mould growth on bread|Wash hands after handling the bread and bags.|Dispose of the sealed bags as your teacher instructs.
+14|Habitat study with a quadrat and transect|Wear suitable footwear and clothing. Stay in your group and in the area marked by your teacher.|Do not touch unknown plants, fungi or animals. Wash hands after the study.|Report any animal stings or injuries to your teacher.|Take only measurements, not specimens. Leave the habitat as you found it.
+15|Comparing biodiversity in two habitats|Stay in the marked area, wear suitable clothing and wash hands afterwards.|Do not touch animals or unknown plants.|Leave the habitat as you found it.
+16|Testing the properties of materials|Glass can break and have sharp edges: handle with care.|Wear goggles when bending or scratching materials.
+17|Heating copper carbonate|Wear safety goggles. Copper carbonate is harmful if swallowed and an irritant.|Heat gently and then strongly. Take the delivery tube out of the limewater before stopping heating to avoid suck-back.|Tie back long hair: keep the Bunsen on a safe flame when not in use.
+18|Effect of temperature on solubility|Hot water can scald: use tongs and a heatproof mat.|Wear safety goggles.|Do not taste any chemicals.
+19|Paper chromatography of inks|Use water-soluble pens only.|Wash hands after the experiment.
+20|Testing substances with indicators and pH|Wear safety goggles: acids and alkalis can irritate eyes and skin.|Never taste or smell chemicals directly.|If a chemical gets on skin or in eyes, rinse with plenty of water and tell your teacher.
+21|Conservation of mass in a chemical reaction|Wear safety goggles.|Use only dilute acid or vinegar.|Do not shake the closed flask hard in case the balloon comes off.
+22|Effect of temperature on the rate of a reaction|Hot water can scald: use water no hotter than 60 °C.|Wear goggles. Do not drink the solutions.|Wipe up spills at once.
+23|Neutralisation of an acid with a base|Wear goggles. Dilute acids and alkalis can irritate skin and eyes.|Rinse any spills with plenty of water.
+24|Exothermic and endothermic changes|Wear safety goggles.|Dilute acid is an irritant: wash splashes with water.|Magnesium reacts with acid to form hydrogen: keep flames away.
+25|Building models of atoms|No special hazards. Pick up any beads that fall on the floor.
+26|Flame tests|Wear safety goggles; tie hair back.|Use a blue flame. Keep flammable materials away.|Hydrochloric acid is an irritant: dilute only.|Do not look at a sodium flame for long periods (very bright).
+27|Reactivity of metals with acid|Wear safety goggles.|Hydrogen is flammable: test only small amounts with a lit splint held at the mouth of the test tube.|Dilute acid is an irritant: wash off splashes.
+28|Investigating the conditions for rusting|Calcium chloride is an irritant: wear goggles and avoid skin contact.|Handle nails with care: points are sharp.
+29|Measuring length, volume and mass accurately|Handle glassware carefully.|Place the balance on a flat surface and do not overload it.
+30|Measuring the density of solids and liquids|Place the balance on a flat surface.|Wipe up spills.
+31|Measuring speed|Keep the runway clear of bags and chairs.|Do not run in the laboratory: stop the car at the end with a block.
+32|Stretching a spring (Hooke's law)|Wear safety goggles in case the spring snaps.|Secure the retort stand with a clamp.|Keep feet clear of falling masses.
+33|Gravitational potential energy and bouncing|Keep the area clear to avoid trips.|Stand back from the dropping zone.
+34|Series and parallel circuits|Do not exceed the voltage given by your teacher.|Switch off before changing the circuit.|Bulbs may become warm: do not touch them.
+35|Verifying Ohm's law|Do not exceed 6 V.|Switch off between readings: the resistor can heat.|Keep water away from the circuit.
+36|Modelling a chain reaction|Use dominoes on the table, not the floor.|If using mousetraps, a teacher must demonstrate. Do not use real mousetraps in class.
+37|Scale model of the solar system|No special hazards. Take care when walking with the paper in a corridor.
+38|Modelling the phases of the moon|Do not look directly at a bright lamp.|Keep wires away from walkways and water.
+39|Modelling the greenhouse effect|Do not seal the bottle tightly while making carbon dioxide (gas pressure). Use only the amount given.|Lamps can become hot: do not touch them.|Wear safety goggles.

@@ -2469,6 +2469,7 @@ function labRun(arg){
     function save(){LS.set(key,st)}
     var h='<div class="crumb"><a href="#study">Study</a><span>/</span><a href="#labs">Experiment lab</a><span>/</span><span>Experiment '+n+'</span></div>';
     h+='<div class="ban" style="--c:'+col(e.c)+'"><span class="em">'+(e.kind==='SPA'?'⭐':'🧪')+'</span><div><h2>'+esc(e.title)+'</h2><p>'+(e.kind==='SPA'?'Linked to a practical outcome':'Practical activity')+' · '+elvl(e)+' · Chapter '+e.c+': '+esc(chName(e.c))+'</p></div></div>'+(e.status?'<div class="note">'+esc(e.status.replace(/^Status\s*/,''))+'</div>':'');
+    h+='<p class="fios-tonly">For teachers: <a href="../prep/#bi-'+n+'">lab prep list</a> (equipment, chemicals and safety notes for your number of groups)</p>';
     h+='<div class="labcols"><section class="labbox"><h3>Aim</h3><p>'+esc(e.aim)+'</p><h3>Apparatus</h3><p>'+esc(e.app)+'</p></section><section class="labbox"><h3>Method</h3><ol>'+e.method.map(function(m){return '<li>'+esc(m)+'</li>'}).join('')+'</ol></section></div>';
     if((e.bg&&e.bg.length)||(e.vars&&e.vars.length)||(e.risk&&e.risk.length))h+='<div class="labcols">'+(e.bg&&e.bg.length?'<section class="labbox"><h3>Background theory</h3>'+wlines(e.bg)+'</section>':'')+'<section class="labbox">'+(e.vars&&e.vars.length?'<h3>Variables</h3>'+wlines(e.vars):'')+(e.risk&&e.risk.length?'<h3>Risk assessment and safety</h3>'+wlines(e.risk):'')+'</section></div>';
     h+='<section class="labbox" id="bench"></section>';

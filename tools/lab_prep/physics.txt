@@ -1,0 +1,244 @@
+#ph 1
+e Runway|1
+e Trolley|1
+e Card of known length (fits the trolley)|1
+e Light gate|2
+e Timer or data logger for the light gates|1
+e Metre stick|1
+e Blocks to raise the runway|~2
+x Put a soft stop at the end of the runway so the trolley cannot fall on feet.
+#ph 2
+e Runway|1
+e Trolley with card|1
+e Light gate|2
+e Timer with interval mode|1
+e Metre stick|1
+e +Blocks to raise the runway|~2
+x Put a soft stop at the end of the runway so the trolley cannot fall on feet.
+#ph 3
+e Drawing board|1
+e Pulley on clamp|2
+e Hanger with slotted masses (to 0.5 kg)|3
+e +Small metal ring|1
+e Ruler|1
+e Protractor|1
+e Set square|1
+e +Drawing pins or tape|~4
+m String|~1.5 m
+m Paper (A3 or A4)|~2 sheet
+x Keep feet clear of the hanging masses.
+#ph 4
+e Runway|1
+e Trolley|1
+e Pulley (bench end)|1
+e Hanger|1
+e Slotted mass, 10 g|~6
+e Light gate|2
+e Timer or data logger for the light gates|1
+e +Card for the trolley|1
+e +Blocks to raise the runway|~2
+e Balance|~/3
+m String|~1.5 m
+x Put a box or foam under the hanger to catch it, and keep feet clear.
+#ph 5
+e Balance|~/3
+e Ruler or vernier callipers|1
+e Measuring cylinder, 100 cm3|~1
+e Block of the same material (different sizes)|~4
+e Irregular stone (must fit the cylinder)|1
+e +Calculator|1
+m Liquid to test, such as cooking oil|~50 cm3
+m String or thread|~30 cm
+#ph 6
+e Runway|1
+e Trolley with card|2
+e Velcro pads, or pin and wax|~1 set
+e +Spring buffer for the second collision type|~1
+e Light gate|2
+e Timer or data logger for the light gates|1
+e +Extra masses for the trolleys|~3
+e +Blocks to raise the runway|~2
+e Balance|~/3
+e Metre stick|1
+#ph 7
+e Spring|1
+e Retort stand|1
+e Boss and clamp|1
+e Hanger|1
+e Slotted mass, 0.10 kg|~5
+e Metre stick or ruler|1
+e +Pointer (tape or card)|1
+e +G-clamp to hold the stand to the bench|~1
+G
+p Check that the largest load does not stretch the springs past their elastic limit.
+x Keep feet clear of the masses.
+#ph 8
+e Card of known length|1
+e Light gate|1
+e Timer or data logger|1
+e Metre stick|1
+e Retort stand and clamp|1
+e +Balance (0.01 g)|~/3
+e +Tray or soft mat to land on|~1
+#ph 9
+e Electromagnet release and trapdoor switch (or 2 light gates)|1 set
+e Electronic timer|1
+e Steel ball|1
+e Metre stick|~2
+e Retort stand with clamp|~1
+e +Power supply for the electromagnet|~1
+e +Leads|~6
+x The longest drop is 1.5 m. Check that the stand is stable.
+#ph 10
+e Retort stand and clamp|1
+e Split cork|1
+e Small dense bob|1
+e Metre stick|1
+e Stopwatch|1
+e Protractor|1
+m String|~1.2 m
+#ph 11
+e Thermistor|1
+e Multimeter (ohms)|1
+e Thermometer (liquid in glass)|1
+e Beaker, 250 cm3|~1
+e Stirrer|1
+e Retort stand and clamp|1
+e +Hot plate (or a kettle for the class)|~1
+e +Leads with crocodile clips|~2
+m Ice|~100 g
+G
+p Freeze ice the day before.
+#ph 12
+e Lagged calorimeter with lid|1
+e Heater (12 V)|1
+e Joulemeter (or ammeter, voltmeter and stopwatch)|1 set
+e Power supply|1
+e Thermometer (0.1 or 0.2 °C)|1
+e Stirrer|1
+e Balance|~/3
+e +Leads|~6
+#ph 13
+e Lagged calorimeter and stirrer|1
+e Thermometer (0.1 or 0.2 °C)|1
+e Balance|~/3
+e +Kettle for warm water|~=1
+m Crushed ice at 0 °C|~50 g
+m Blotting paper or paper towel|~3 sheet
+p Freeze ice the day before. Let it start to melt before class so that it is at 0 °C.
+#ph 14
+e Rectangular glass block|1
+e Ray box with single slit (or 4 pins)|1
+e +Power supply for the ray box|~1
+e Protractor|1
+e Ruler|1
+e Pencil|1
+m White paper|~2 sheet
+x Ray box lamps get hot. Chipped glass blocks should not be used.
+#ph 15
+e Converging lens (f about 10 to 20 cm)|1
+e Lens holder|1
+e Lamp with cross-wire object|1
+e +Power supply for the lamp|~1
+e Screen|1
+e Optical bench or metre stick|1
+p Write each lens's focal length on a hidden label for checking.
+x Never look at the Sun through a lens. The lamp gets hot.
+#ph 16
+e Sonometer|1
+e Tuning forks of known frequency|~1 set
+e +Rubber striking block|~1
+e Metre stick|1
+e Slotted masses and hanger|~1 set
+e Balance (0.01 g)|~/3
+m Short length of identical wire|1
+m Paper riders|~5
+G
+#ph 17
+e Laser pointer, class 2 or lower|1
+e Diffraction grating (lines per mm marked)|1
+e +Holder or stand for laser and grating|~2
+e Screen|1
+e Metre stick|~2
+p Check the class printed on each laser. Do not use one with no label.
+#ph 18
+e Variable low-voltage supply (0 to 6 V)|1
+e Resistor, 100 Ω (about 0.5 W or more)|1
+e Ammeter or multimeter (mA range)|1
+e Voltmeter or multimeter|1
+e Switch|1
+e Leads|~7
+p At 6 V a 100 Ω resistor carries about 60 mA, so set out meters with a mA range.
+#ph 19
+e Silicon diode, such as 1N4001|~1
+e Resistor, 100 Ω|1
+e Variable low-voltage supply or potential divider|1
+e Ammeter (mA, and µA for reverse bias)|1
+e Voltmeter|1
+e Leads|~7
+#ph 20
+e Filament lamp, 12 V, in a holder|1
+e Variable low-voltage supply (0 to 12 V)|1
+e Ammeter|1
+e Voltmeter|1
+e Leads|~6
+x The lamp gets very hot at 12 V. Let it cool before touching it.
+#ph 21
+e Coil of insulated copper wire|1
+e Thermistor|1
+e Multimeter (ohms)|1
+e Thermometer|1
+e Stirrer|1
+e Beaker, 250 cm3|~1
+e Hot plate (or a kettle for the class)|~1
+e +Leads with crocodile clips|~2
+G
+#ph 22
+e Resistor, 100 Ω|1
+e Resistor, 200 Ω|1
+e Resistor, 300 Ω|1
+e Multimeter (ohms)|1
+e Leads|~8
+p 220 Ω and 330 Ω are common stock values and work just as well.
+#ph 23
+e Magnets on an iron yoke|1
+e Rigid wire frame|1
+e Top-pan balance (0.01 g)|1
+e Variable DC supply (0 to 3 A)|1
+e Ammeter (0 to 5 A)|1
+e +Retort stand and clamp for the wire|~1
+e Leads|~4
+p One balance is needed for each group. If you have only a few, run it as a station or demonstration.
+#ph 24
+e Bar magnet|2
+e Coils of 250, 500 and 1000 turns|1 set
+e Sensitive voltmeter or galvanometer|1
+e Retort stand|1
+e Leads|~2
+#ph 25
+e Tall clear cylinder (at least 30 cm deep)|1
+e Pressure sensor with thin probe (or manometer)|1
+e Data logger or meter|1
+e Metre stick|1
+e Thermometer|1
+m Second liquid, such as salt water (optional)|~1 L
+p Water for the cylinder is not counted here. Fill the cylinders before class so the water reaches room temperature.
+#ph 26 data
+e Data table (on the sheet)|1
+e Calculator|s1
+m Graph paper|s1 sheet
+#ph 27
+e Spring|1
+e Slotted mass, 0.200 kg|1
+e +Small extra masses for finding k|~4
+e Retort stand and clamp|1
+e +G-clamp to hold the stand to the bench|~1
+e Metre stick|1
+e Motion sensor with data logger|1
+e Balance|~/3
+G
+x Put a cage or upturned basket over the motion sensor in case the mass falls.
+#ph 28 data
+e Data table (on the sheet)|1
+e Calculator|s1
+m Graph paper|s1 sheet
