@@ -10,6 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../brand/hub.css">
+<link rel="stylesheet" href="tracker.css">
 </head>
 <body>
 <header class="top"><div class="in">
@@ -22,6 +23,9 @@
 
 <h2 class="sh">My classes <small>saved on this device</small></h2>
 <div class="list" id="pins"></div>
+
+<h2 class="sh">Topic tracker <small>tick off chapters as you teach them</small></h2>
+<div id="track"></div>
 
 <h2 class="sh">Pick your course</h2>
 <div class="grid">
@@ -43,10 +47,15 @@
 <div class="grid2 w4">
   <div class="card tile"><b>Share with class</b><span>Open any chapter, then Teacher tools: a QR code and link that open in the student view</span></div>
   <div class="card tile"><b>Projector mode</b><span>Teacher tools on any page: bigger text, no menus. Press Esc to leave</span></div>
+  <button type="button" class="card tile" data-tool="timer"><b>⏱️ Countdown timer</b><span>Big digits for the board. Also in Teacher tools and Projector mode</span></button>
+  <button type="button" class="card tile" data-tool="picker"><b>🎲 Random name picker</b><span>Paste your class list and pick someone to answer</span></button>
   <a class="card tile" href="../this-day/"><b>This Day in Science</b><span>A ready-made starter for every school day</span></a>
   <a class="card tile" href="../find/"><b>Resource Finder</b><span>Every printable, filtered by course, type and chapter</span></a>
-  <a class="card tile" href="../holidays/" style="grid-column:1/-1"><b>Holiday science</b><span>Quizzes, games and printable activities for every class for Halloween, Christmas, Easter and summer</span></a>
+  <a class="card tile" href="../holidays/" style="grid-column:span 2"><b>Holiday science</b><span>Quizzes, games and printable activities for every class for Halloween, Christmas, Easter and summer</span></a>
 </div>
+
+<section id="news" hidden><h2 class="sh">What’s new <small id="newsn"></small></h2>
+<div class="card news" id="newsl"></div></section>
 
 <div class="note"><b>No XP, levels or games anywhere on the teacher side, including inside each course.</b><span>Students see their own version, without marking schemes, answer keys or lesson plans.</span><button type="button" id="sw">Switch to the student page</button></div>
 </main>
@@ -67,6 +76,8 @@ draw();
 document.getElementById("sw").onclick=function(){try{localStorage.setItem("fios-mode",JSON.stringify("student"))}catch(e){}location.href="../learn/"};
 })();
 </script>
+<script src="classes.js"></script>
+<script src="extras.js"></script>
 <script src="../site.js" defer></script>
 </body>
 </html>
