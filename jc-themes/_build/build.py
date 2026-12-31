@@ -286,6 +286,7 @@ def page(path, title, desc, body, on="", depth=1, student=False):
         home = root + "students/"
     bodyattr = ' data-unit="%s"' % student if student and student is not True else ""
     url = BASE_URL + path.replace("index.html", "")
+    zipjs = '<script src="%schapterzip.js" defer></script>\n' % up if "data-zip" in body else ""
     doc = f"""<!DOCTYPE html>
 <html lang="en-IE">
 <head>
@@ -335,7 +336,7 @@ window.addEventListener("hashchange",hash);hash();
 }})();
 </script>
 <script src="{up}site.js" defer></script>
-</body>
+{zipjs}</body>
 </html>
 """
     full = os.path.join(OUT, path)
@@ -602,7 +603,7 @@ def build_unit(units, i, master_links, slides, info=None):
         b += '<p class="note" style="margin-top:14px">%s</p>' % para(u["assess"])
     b += "</div><aside class=\"side\">"
     # side: slides
-    b += '<div class="card"><h3>Unit resources</h3><div class="files">'
+    b += '<div class="card"><h3>Unit resources</h3><button class="btn p" type="button" data-zip style="width:100%;border:0;font-family:inherit;cursor:pointer;margin-bottom:10px">⬇️ Download whole unit</button><div class="files">'
     if slides:
         _, ns, sz = slides
         b += '<a class="file" href="../slides/unit-%02d-slides.pptx" download><span class="fi" aria-hidden="true">📊</span><span><b>Unit %d slides</b><span>PowerPoint · %d slides · %d KB</span></span></a>' % (n, n, ns, round(sz / 1024))

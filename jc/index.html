@@ -494,7 +494,7 @@ function chapter(n){
   if(c.q.length)J.push('<a class="do" href="#quiz-'+pad(n)+'">🎯 Quiz</a>','<a href="#cards-'+pad(n)+'">🃏 Flashcards</a>');
   J.push('<a href="#games">🎮 Games</a>');
   h+='<nav class="jump" aria-label="Jump to a resource in this chapter">'+J.join("")+'</nav>';
-  h+='<div class="act"><button class="btn o'+(dn?' on':'')+'" id="dn" type="button">'+(dn?'✓ Chapter finished':'☐ Mark chapter as done')+'</button></div>';
+  h+='<div class="act"><button class="btn o'+(dn?' on':'')+'" id="dn" type="button">'+(dn?'✓ Chapter finished':'☐ Mark chapter as done')+'</button><button type="button" class="btn o" data-zip>⬇️ Download whole chapter</button></div>';
   h+='<p class="bytheme" id="bytheme" hidden></p>';setTimeout(function(){byTheme(n)},0);
   if(c.lo.length){h+='<div class="sec-t"><h2>By the end of this chapter I can…</h2></div><div class="outc"><ul class="cl">'+c.lo.map(function(x){return "<li>"+esc(x)+"</li>"}).join("")+"</ul></div>"}
   var i=0;
@@ -672,6 +672,18 @@ function jpgPdf(jpg,cnt,a,b,title){
   return new Blob(parts,{type:"application/pdf"});
 }
 var PG=null;
+/* "Download whole chapter" (chapterzip.js): every printable for the open chapter, each made into a PDF, in the same steps as the page */
+window.FIOSZIP=function(){
+  var m=/^#ch(\d+)$/.exec(location.hash),c=m&&CH[+m[1]];if(!c)return null;
+  var out=[],i=0;
+  [["Learn it","learn"],["Practise it","practise"],["Test yourself","test"]].forEach(function(s){
+    var L=STEP[s[1]].filter(function(k){return c.f.indexOf(k)>=0});if(!L.length)return;i++;
+    L.forEach(function(k){var id=pad(c.n)+"-"+k,nm=D.kinds[k];out.push({path:i+" "+s[0]+"/"+nm+".pdf",get:function(){
+      return (PG?Promise.resolve(PG):fetch("pages.json").then(function(r){return r.json()})).then(function(j){PG=j;return fetch("q/"+id+".jpg")}).then(function(r){if(!r.ok)throw 0;return r.arrayBuffer()})
+        .then(function(b){return jpgPdf(new Uint8Array(b),PG[id],1,PG[id],c.n+". "+c.t+" · "+nm).arrayBuffer()}).then(function(b){return new Uint8Array(b)})}})});
+  });
+  return {name:"FIOS JC Science Ch "+pad(c.n)+" "+c.t,files:out};
+};
 function viewer(id,lv){
   var kinds=D.kinds||{},m=/^(\d+)-([a-z]+)$/.exec(id),n=m?+m[1]:0,k=m?m[2]:"",c=CH[n],L=lv?LV[lv]:null,P=LVP[pad(n)];
   if(L&&(k!=="ws"||!P)){L=null;lv=""}
@@ -799,5 +811,6 @@ fetch("data.json").then(function(r){return r.json()}).then(function(d){D=d;d.cha
 })();
 </script>
 <script src="../site.js" defer></script>
+<script src="../chapterzip.js" defer></script>
 </body>
 </html>

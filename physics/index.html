@@ -547,7 +547,7 @@ function chapter(n){
   fs.forEach(function(f){(subs[f.s]=subs[f.s]||[]).push(f)});
   var h='<div class="crumb"><a href="#">All chapters</a><span>/</span><span>Chapter '+n+'</span></div>';
   h+='<div class="ban" style="--c:'+k+'"><span class="em">'+EMO[n]+'</span><div><h2>Chapter '+n+': '+esc(ttl(c))+'</h2><p>Textbook pages '+esc(c.pages)+'</p><div class="chips">'+c.secs.map(function(s){return '<span>'+esc(s)+'</span>'}).join('')+'</div></div></div>';
-  h+='<div class="act" style="--c:'+k+'"><a class="btn q" href="#quiz-'+id+'">🎯 Take the quiz'+(best[id]!=null?' (best '+best[id]+'/8)':'')+'</a><button type="button" class="btn o'+(done[n]?' on':'')+'" id="dn">'+(done[n]?'✓ Chapter finished':'☐ Mark chapter as finished')+'</button></div>';
+  h+='<div class="act" style="--c:'+k+'"><a class="btn q" href="#quiz-'+id+'">🎯 Take the quiz'+(best[id]!=null?' (best '+best[id]+'/8)':'')+'</a><button type="button" class="btn o'+(done[n]?' on':'')+'" id="dn">'+(done[n]?'✓ Chapter finished':'☐ Mark chapter as finished')+'</button><button type="button" class="btn o" data-zip>⬇️ Download whole chapter</button></div>';
   STAGES.forEach(function(st,i){
     var items=[];st[2].forEach(function(s){(subs[s]||[]).forEach(function(f){items.push(f)})});
     if(!items.length)return;
@@ -3961,5 +3961,6 @@ if(D)route();
 })();
 </script>
 <script src="../site.js" defer></script>
+<script src="../chapterzip.js" defer></script>
 </body>
 </html>

@@ -156,9 +156,12 @@ var TONLY=/\b(marking schemes?|model answers?|answer keys?|answer sheets?|lesson
 var TONLY_ANY=/\b(marking schemes?|model answers?|answer keys?)\b/i; /* also checked against a link's description, e.g. "Answer, then check the marking scheme" */
 var TONLY_HREF=/(answer[-_ ]?key|marking[-_ ]?scheme|lesson[-_ ]?plan|teacher[-_ ]?guide|scheme[-_ ]of[-_ ]work)/i;
 /* Junior Science by Theme: the teacher's retrieval quiz has the answers on its last page, so students get the copy
-   without answers (retrieval-quiz-student.pdf, one in every unit folder) */
+   without answers (retrieval-quiz-student.pdf, one in every unit folder). Biology's activity and practical sheets have a
+   teacher page at the end, so students get the copy without it (made by tools/biology_student_sheets.py) */
 function quizCopy(a){
-  var h=a.getAttribute("href")||"";if(!/(^|\/)retrieval-quiz\.pdf([?#]|$)/.test(h))return;
+  var h=a.getAttribute("href")||"",b=/(^|\/)(Activity|Practical)-\d+\.pdf(?=[?#]|$)/.exec(h);
+  if(b&&/(^|\/)biology\//.test(a.pathname)){a.setAttribute("href",h.replace(b[0],b[0].replace(".pdf","-student.pdf")));return}
+  if(!/(^|\/)retrieval-quiz\.pdf([?#]|$)/.test(h))return;
   a.setAttribute("href",h.replace("retrieval-quiz.pdf","retrieval-quiz-student.pdf"));
   var w=document.createTreeWalker(a,NodeFilter.SHOW_TEXT,null),n;
   while((n=w.nextNode()))n.nodeValue=n.nodeValue.replace(/, answers on the last page.*$/," to print · PDF");
