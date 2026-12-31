@@ -1,0 +1,1585 @@
+{
+ "id": "beauty-lab",
+ "title": "Beauty Lab: Prove It!",
+ "kind": "module",
+ "icon": "🧴",
+ "blurb": "Eight weeks in a product lab. Studios make balms, scrubs and scents, test them on fake skin, crack the code on the label and find out if a €48 cream is worth it.",
+ "big_idea": "A claim is only as good as the evidence behind it.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Teacher guide",
+   "note": "How to run the module, week by week, with sources",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Shopping list and a list for each lesson",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print and how many",
+   "teacher": true
+  },
+  {
+   "file": "safety-notes.pdf",
+   "title": "Safety and allergy notes",
+   "note": "Allergy plan and all eight lessons",
+   "teacher": true
+  },
+  {
+   "file": "allergy-letter.pdf",
+   "title": "Allergy note for home",
+   "note": "Send it home a week before Lesson 1",
+   "teacher": true
+  },
+  {
+   "file": "lab-book.pdf",
+   "title": "Lab book",
+   "note": "One per student, kept for all eight lessons",
+   "teacher": false
+  },
+  {
+   "file": "role-cards.pdf",
+   "title": "Studio role cards",
+   "note": "One set per studio",
+   "teacher": false
+  },
+  {
+   "file": "six-tests-poster.pdf",
+   "title": "Six tests poster (A3)",
+   "note": "For the classroom wall",
+   "teacher": false
+  },
+  {
+   "file": "leaderboard.pdf",
+   "title": "Leaderboard (A3)",
+   "note": "Class poster for points and ranks",
+   "teacher": false
+  },
+  {
+   "file": "support-pack.pdf",
+   "title": "Support pack",
+   "note": "One extra-help page per lesson",
+   "teacher": false
+  },
+  {
+   "file": "keywords.pdf",
+   "title": "Key words list",
+   "note": "Every key word in the module",
+   "teacher": false
+  },
+  {
+   "file": "career-cards.pdf",
+   "title": "Career cards",
+   "note": "Eight jobs that use these skills",
+   "teacher": false
+  },
+  {
+   "file": "quiz.pdf",
+   "title": "End-of-module quiz",
+   "note": "16 questions",
+   "teacher": false
+  },
+  {
+   "file": "quiz-answers.pdf",
+   "title": "Quiz answers",
+   "note": "Answers and marking",
+   "teacher": true
+  },
+  {
+   "file": "rubric.pdf",
+   "title": "Launch rubric",
+   "note": "For the Lesson 8 pitches",
+   "teacher": false
+  },
+  {
+   "file": "portfolio-reflection.pdf",
+   "title": "Portfolio reflection",
+   "note": "For the TY portfolio",
+   "teacher": false
+  },
+  {
+   "file": "certificate.pdf",
+   "title": "Certificate",
+   "note": "One per student",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "title": "The €48 Question",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "Is a €48 cream really better than a €3 one?",
+   "blurb": "Studios rate two creams, one fancy and one plain. Then they find out what was really in the jars. After that they sort 12 beauty claims and open the Moonpuddle file, which runs through all eight lessons.",
+   "learn": [
+    "Show how price and packaging can change what people think of a product.",
+    "Sort claims into ones you can test and ones you can't.",
+    "Explain why a fair test hides the label."
+   ],
+   "hook": [
+    "Which one would you pick?",
+    "Put one fancy jar and one plain tub at the front. Say: \"One costs €48 for 50 ml. The other costs €3 for 250 ml. Hands up: which would you like to be given?\"",
+    "Say: \"Good. Now prove that it's better.\"",
+    "Hand each studio dish A (fancy card) and dish B (plain card). Don't say anything about what is in them."
+   ],
+   "plan": [
+    [
+     "0–4",
+     "Hook",
+     "Which one would you pick? Vote with hands."
+    ],
+    [
+     "4–9",
+     "Set up your studio",
+     "Teams of four pick a name and take a role card each. Go through the Beauty Lab rules."
+    ],
+    [
+     "9–23",
+     "The cream test",
+     "Each student scores creams A and B alone. Studios work out averages and add them to the class table."
+    ],
+    [
+     "23–31",
+     "The reveal",
+     "Tell the class what was in the jars. Talk about why the scores differed, or why they didn't."
+    ],
+    [
+     "31–47",
+     "Claim sort",
+     "Studios sort 12 claim cards into Test it, Opinion and Too vague. Then they turn one vague claim into a fair test."
+    ],
+    [
+     "47–55",
+     "Open the Moonpuddle file",
+     "Hand out the advert. Studios circle the claims and guess which ones will hold up."
+    ],
+    [
+     "55–60",
+     "Exit ticket",
+     "Exit ticket, proof points and lab book."
+    ]
+   ],
+   "equipment": [
+    [
+     "Plain, fragrance-free moisturising cream",
+     "1 tub, about 250 ml",
+     "The same cream goes in both dishes"
+    ],
+    [
+     "Small dishes or bun cases",
+     "12",
+     "6 labelled A and 6 labelled B"
+    ],
+    [
+     "One fancy jar and one plain tub",
+     "1 of each",
+     "Empty and clean. For the front of the room"
+    ],
+    [
+     "Jar cards",
+     "6 sets",
+     "From jar-cards.pdf"
+    ],
+    [
+     "Lolly sticks",
+     "12",
+     "One per dish"
+    ],
+    [
+     "Black card or dark paper",
+     "6 pieces, A5",
+     "To spread the cream on"
+    ],
+    [
+     "Claim cards",
+     "6 sets of 12",
+     "Print and cut"
+    ],
+    [
+     "Calculators",
+     "6",
+     "For averages"
+    ],
+    [
+     "Envelopes or folders",
+     "6",
+     "To hold each studio's Moonpuddle file"
+    ]
+   ],
+   "before": [
+    "Put a teaspoon of the same cream into all 12 dishes. Don't let students see you do it.",
+    "Stand each dish on its jar card: A is the fancy card, B is the plain card.",
+    "Print and cut the claim cards.",
+    "Give out worksheet page 1 for the test and page 2 after the reveal, because page 2 gives away the answer. If you print the poster, put it up after class for the same reason. Give out the lab books. Students keep them for all eight lessons.",
+    "Ask about allergies, asthma, eczema and strong reactions to smells. You need this for the whole module."
+   ],
+   "safety": [
+    "Nothing goes on skin in this module. Students spread the cream on card with a lolly stick.",
+    "Keep a list of students with allergies, asthma or eczema for all eight lessons.",
+    "Talk about products, never about anybody's skin, face or body. If a comment comes up, bring it back to the jar.",
+    "The hook hides something from students for 20 minutes. Tell them the truth straight after the test."
+   ],
+   "explain": "People don't judge a product with their senses alone. A high price and a heavy jar make us expect something better, and we often feel what we expect. That is why scientists use blind tests, where nobody knows which sample is which. A claim is only useful if you can test it. 'Loses less water after one hour' can be tested. 'Feels like moonlight' can't.",
+   "expect": "A and B are the same cream. In many classes the fancy one scores a little higher, and most students say that they'd pay more for it. Some classes show no difference, or the other way round, because 24 people is a small group. If that happens, say so: it is a real result. In a 2007 trial, 80 women used one of three set-ups for six weeks: a costly anti-wrinkle cream in its luxury jar, an ordinary moisturiser in the same luxury jar, or the costly cream in a plain jar. The results were about the same for all three. Claim sort answers are in the answer key.",
+   "tips": [
+    "Keep a straight face. If someone says 'they're the same', write it down as a prediction and move on.",
+    "Score alone and in silence. One loud opinion will spoil the data.",
+    "Keep the advert for later lessons. Each week tests one line of it."
+   ],
+   "extension": "Design a double-blind version of the cream test, where even the person handing out the dishes doesn't know which is which. Who keeps the secret, and how?",
+   "home": "Judge two products from their packaging alone, then sort eight claims.",
+   "keywords": [
+    [
+     "Claim",
+     "Something a seller says that a product does."
+    ],
+    [
+     "Blind test",
+     "A test where people don't know which sample they have."
+    ],
+    [
+     "Bias",
+     "Something that pushes a result in one direction."
+    ],
+    [
+     "Control",
+     "The sample you compare everything else with."
+    ],
+    [
+     "Expectation",
+     "What you think will happen before you try it."
+    ]
+   ],
+   "folder": "L01",
+   "extras": [
+    {
+     "file": "jar-cards.pdf",
+     "title": "Jar cards A and B",
+     "note": "One of each per studio. Hidden from students online, because they give away the test",
+     "teacher": true
+    },
+    {
+     "file": "claim-cards.pdf",
+     "title": "Claim cards",
+     "note": "One set of 12 per studio. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "moonpuddle-advert.pdf",
+     "title": "The Moonpuddle advert",
+     "note": "One per studio. Goes in the Moonpuddle folder",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Crack the Label",
+   "topic": "Chemistry",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "What can the tiny writing on the back tell you that the front won't?",
+   "blurb": "Students learn the secret rules of an ingredients list, find the 1% line and catch products that boast about an ingredient they barely contain. Then they pick safe products for six fussy customers.",
+   "learn": [
+    "Read an ingredients list in order, from most to least.",
+    "Match common ingredients to the jobs they do.",
+    "Use a label to choose a product for somebody with an allergy."
+   ],
+   "hook": [
+    "Guess the product",
+    "Read this list slowly, one word at a time: \"Aqua. Glycerin. Petrolatum. Cetearyl Alcohol. Phenoxyethanol.\"",
+    "After each word, ask students to put up a hand if they'd put it on their hands.",
+    "Say: \"That's an ordinary hand cream. The first word is water.\"",
+    "Ask: \"Does a long name mean that something is dangerous?\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Guess the product from its ingredients."
+    ],
+    [
+     "5–13",
+     "The label code",
+     "Explain the order rule, the 1% rule and the job of each ingredient."
+    ],
+    [
+     "13–25",
+     "Match the jobs",
+     "Studios match eight ingredients to their jobs using the ingredient decoder."
+    ],
+    [
+     "25–37",
+     "Find the 1% line",
+     "Studios draw the line on two labels and expose a star ingredient. They work out the price per 100 ml."
+    ],
+    [
+     "37–50",
+     "Six fussy customers",
+     "Studios choose products for six customers. Every answer needs a reason from the label."
+    ],
+    [
+     "50–56",
+     "Moonpuddle: claim 2",
+     "Is it really 'packed with Irish sea kelp'?"
+    ],
+    [
+     "56–60",
+     "Exit ticket",
+     "Exit ticket, proof points and lab book."
+    ]
+   ],
+   "equipment": [
+    [
+     "Product cards",
+     "6 sets of 8",
+     "Print and cut. Keep them for Lesson 7"
+    ],
+    [
+     "Ingredient decoder",
+     "12",
+     "One per pair"
+    ],
+    [
+     "Customer cards",
+     "6 sets of 6",
+     "Print and cut"
+    ],
+    [
+     "Highlighters",
+     "12",
+     "To mark the 1% line"
+    ],
+    [
+     "Calculators",
+     "6",
+     "For the price per 100 ml"
+    ],
+    [
+     "Clean, empty cosmetic packs",
+     "A box of them",
+     "Optional. Labels only, lids taped shut"
+    ]
+   ],
+   "before": [
+    "Print and cut the product cards and customer cards. Store a set in each studio's folder, because Lesson 7 uses the product cards again.",
+    "Print the ingredient decoder. It is needed again in Lessons 7 and 8.",
+    "If you use real packs, tape the lids shut. Students read them and don't open them."
+   ],
+   "safety": [
+    "Keep real products closed. Nobody should open, smell or try them.",
+    "Students may talk about their own allergies if they want to. Don't ask anybody to share.",
+    "The products and customers are invented. Say that this lesson is not medical advice, and that a person with a rash should ask a pharmacist or doctor."
+   ],
+   "explain": "In the EU, ingredients are listed in order of weight, from most to least. Ingredients that make up less than 1% can go in any order at the end. That gives you a trick. The preservative phenoxyethanol is allowed only up to 1%. So anything listed after it makes up 1% or less of the product. Long names aren't a warning sign: 'aqua' is water and 'tocopherol' is vitamin E. The same names are used all over the EU, so someone with an allergy can check a label in any country.",
+   "expect": "Moonpuddle Miracle Cream: kelp comes after phenoxyethanol, so there is 1% or less. Seaspray Body Wash: the aloe is also after the line. Prices per 100 ml: Moonpuddle €96, Tub 7 €1.20. Sharp students will see that the first seven ingredients of Moonpuddle and Tub 7 are the same, in the same order. Praise them, but don't say how close the creams are until Lesson 8.",
+   "tips": [
+    "Read a few names aloud together. It takes the fear out of them.",
+    "A small amount doesn't always mean useless. Some ingredients, such as preservatives, work at tiny doses. The problem is a word like 'packed'.",
+    "'Natural' on the front tells you nothing about the order on the back."
+   ],
+   "extension": "A label says: Aqua, Glycerin, Phenoxyethanol, Rosa Damascena Flower Water, Parfum. The front says 'Pure rose'. Write a complaint to the company in three sentences.",
+   "home": "Decode one real label at home and choose a product for two customers.",
+   "keywords": [
+    [
+     "Ingredient",
+     "One of the substances that a product is made from."
+    ],
+    [
+     "Preservative",
+     "A substance that stops germs growing in a product."
+    ],
+    [
+     "Humectant",
+     "An ingredient that attracts and holds water, such as glycerine."
+    ],
+    [
+     "Occlusive",
+     "An ingredient that forms a barrier and slows water loss."
+    ],
+    [
+     "Emulsifier",
+     "An ingredient that helps oil and water stay mixed."
+    ]
+   ],
+   "folder": "L02",
+   "extras": [
+    {
+     "file": "product-cards.pdf",
+     "title": "Product cards",
+     "note": "One set of 8 per studio. Cut up. Used again in Lesson 7",
+     "teacher": false
+    },
+    {
+     "file": "ingredient-decoder.pdf",
+     "title": "Ingredient decoder",
+     "note": "One per pair. Used again in Lessons 7 and 8",
+     "teacher": false
+    },
+    {
+     "file": "customer-cards.pdf",
+     "title": "Customer cards",
+     "note": "One set of 6 per studio. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "The Great Escape",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 25,
+   "laptops": false,
+   "big": "Skin loses water all day long. What slows it down?",
+   "blurb": "Studios build fake skin from tissue paper and wet cotton wool, coat it with five different treatments and use a balance to catch the water escaping. Then they check a claim that sounds too good to be true.",
+   "learn": [
+    "Explain how the outer layer of skin keeps water in.",
+    "Measure water loss with a balance.",
+    "Compare a barrier (occlusive) with a water-holder (humectant)."
+   ],
+   "hook": [
+    "The two raisins",
+    "Hold up a grape and a raisin. Ask: \"What is the only big difference?\" (Water.)",
+    "Say: \"Your body is more than half water, and it is always trying to leave. Why don't you dry up like a raisin?\"",
+    "Take three ideas. Say: \"Today you'll build some skin and try to keep the water in.\""
+   ],
+   "plan": [
+    [
+     "0–4",
+     "Hook",
+     "The grape and the raisin."
+    ],
+    [
+     "4–10",
+     "How skin works",
+     "Explain the skin barrier. Go through the method and safety."
+    ],
+    [
+     "10–22",
+     "Build and coat",
+     "Studios set up five dishes: bare, glycerine, cream, oil and petroleum jelly. Weigh each one."
+    ],
+    [
+     "22–42",
+     "The great escape",
+     "Dishes sit in moving air for 20 minutes. Meanwhile, students predict, label the skin diagram and practise the sums."
+    ],
+    [
+     "42–50",
+     "Weigh again",
+     "Reweigh the dishes, work out the water lost and pool the class results."
+    ],
+    [
+     "50–56",
+     "Moonpuddle: claim 3",
+     "Does anything 'lock in 100%'?"
+    ],
+    [
+     "56–60",
+     "Clean up and exit ticket",
+     "Bin the tissue, wipe the benches, exit ticket."
+    ]
+   ],
+   "equipment": [
+    [
+     "Petri dishes, 9 cm",
+     "30",
+     "Bases only. 5 per studio"
+    ],
+    [
+     "Cotton wool pads",
+     "30",
+     "Large round pads, one per dish"
+    ],
+    [
+     "White tissue paper",
+     "30 circles, 13 cm wide",
+     "The thin kind used to wrap gifts"
+    ],
+    [
+     "Rubber bands",
+     "30",
+     "To hold the tissue on"
+    ],
+    [
+     "Balances, 0.01 g",
+     "6",
+     "Share if you have fewer. 0.1 g is too rough"
+    ],
+    [
+     "Petroleum jelly, glycerine, sunflower oil, fragrance-free cream",
+     "About 10 g of each",
+     "1 g per dish"
+    ],
+    [
+     "Fans or hairdryers on cool",
+     "2",
+     "For moving air. Keep them away from water"
+    ],
+    [
+     "Measuring cylinders, 10 ml",
+     "6",
+     ""
+    ],
+    [
+     "Nitrile gloves",
+     "24 pairs",
+     "Not latex"
+    ],
+    [
+     "Lolly sticks",
+     "24",
+     "To spread the coatings"
+    ],
+    [
+     "Grape and raisin",
+     "1 of each",
+     "For the hook. Not for eating"
+    ]
+   ],
+   "before": [
+    "Cut 30 circles of tissue paper, 13 cm across.",
+    "Put 5 g of each coating in small cups, two cups of each, so that studios can share.",
+    "Set up a table for the dishes, with a fan blowing across it. Tape down the cable.",
+    "Try one bare dish yourself. If it loses less than 0.2 g in 20 minutes, use warm water or a stronger fan."
+   ],
+   "safety": [
+    "Test on tissue, not on skin. Wear nitrile gloves, not latex.",
+    "Wipe up oil and glycerine straight away. Both make floors very slippery.",
+    "Keep the fan, its plug and its cable away from water. Only the teacher moves it.",
+    "No tasting, including the grape and the raisin.",
+    "Check that no student is allergic to an ingredient in the cream."
+   ],
+   "explain": "The outer layer of your skin is like a brick wall. The bricks are flat, dead cells and the mortar is a mix of fats. It slows water down, but some always escapes. An occlusive such as petroleum jelly adds another waterproof layer on top. A humectant such as glycerine pulls water towards itself and holds it, but it doesn't seal anything. Most creams use both: water and glycerine, with oils that stay behind as a barrier when the water dries off.",
+   "expect": "Petroleum jelly should lose by far the least, often close to zero. Oil is usually next. Glycerine is often close to the bare dish, because it holds water but doesn't form a wall. The cream can surprise people: it contains water, and that water evaporates from the dish too, so it may look poor over 20 minutes. Real numbers depend on the room, the fan and how evenly the tissue is coated. A thin patch or a hole spoils a dish. If your results fail, use the sample data on the worksheet.",
+   "tips": [
+    "Coat right to the edges. Most bad results come from gaps.",
+    "The tissue must not touch the wet pad. Press the pad flat.",
+    "Write the dish name on the base before you weigh it, not after.",
+    "Put all the bare dishes in different places on the fan table. That shows whether the position matters."
+   ],
+   "extension": "Mix glycerine and petroleum jelly half and half and test it. Is it better than either one on its own? Why do creams use both?",
+   "home": "Slow down the drying of wet paper using things from the kitchen drawer.",
+   "keywords": [
+    [
+     "Evaporate",
+     "To change from a liquid to a gas and drift away."
+    ],
+    [
+     "Barrier",
+     "Something that blocks or slows what passes through."
+    ],
+    [
+     "Occlusive",
+     "An ingredient that forms a barrier and slows water loss."
+    ],
+    [
+     "Humectant",
+     "An ingredient that attracts and holds water."
+    ],
+    [
+     "Control",
+     "The dish with no coating, to compare the others with."
+    ]
+   ],
+   "folder": "L03",
+   "extras": [
+    {
+     "file": "method-card.pdf",
+     "title": "Fake skin method card",
+     "note": "One per studio",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Balm Lab",
+   "topic": "Chemistry",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "How do you make a balm that stays solid in a hot pocket but still spreads on a freezing beach?",
+   "blurb": "Every studio melts beeswax and oil into three different balms. A skewer, a weight and a warm bath show which recipe suits a sea swimmer, a hillwalker and a baker.",
+   "learn": [
+    "Explain how the amount of wax changes a balm.",
+    "Follow a recipe by mass, safely, with hot materials.",
+    "Match test results to what a customer needs."
+   ],
+   "hook": [
+    "Three complaints",
+    "Read the three complaints from the notes on slide 2 in your best grumpy voice.",
+    "Ask: \"One recipe, three unhappy customers. Can one balm please everybody?\"",
+    "Vote with hands. Don't give an answer."
+   ],
+   "plan": [
+    [
+     "0–4",
+     "Hook",
+     "Three complaints about one balm."
+    ],
+    [
+     "4–10",
+     "Briefing",
+     "Meet the three customers. Work out the wax percentages. Go through the hot-work rules."
+    ],
+    [
+     "10–25",
+     "Melt and pour",
+     "Studios weigh, melt and pour three recipes into foil cases."
+    ],
+    [
+     "25–36",
+     "Set",
+     "Cases sit in iced water. Students predict, answer the melting questions and set up the tests."
+    ],
+    [
+     "36–48",
+     "Test",
+     "Skewer test, warm bath test and spread test on all three balms."
+    ],
+    [
+     "48–54",
+     "Choose and defend",
+     "Each studio matches a recipe to each customer. Quick look at Moonpuddle claim 4."
+    ],
+    [
+     "54–60",
+     "Clean up and exit ticket",
+     "Wipe out the wax while it is warm. Exit ticket."
+    ]
+   ],
+   "equipment": [
+    [
+     "Beeswax pellets",
+     "60 g",
+     "7.8 g per studio, plus spare"
+    ],
+    [
+     "Sunflower oil",
+     "200 ml",
+     "About 28 g per studio"
+    ],
+    [
+     "Balances, 0.1 g",
+     "6",
+     ""
+    ],
+    [
+     "Glass beakers, 100 ml",
+     "18",
+     "3 per studio"
+    ],
+    [
+     "Water baths at 80 °C",
+     "6 wide pans on hotplates, or a lab water bath",
+     "Never heat the wax directly"
+    ],
+    [
+     "Shallow foil cases",
+     "18, plus spares",
+     "Small tart or bun size"
+    ],
+    [
+     "Trays of iced water",
+     "6",
+     ""
+    ],
+    [
+     "Bamboo skewers, blunt end down",
+     "6",
+     "Cut the points off"
+    ],
+    [
+     "100 g masses",
+     "6",
+     "To press on the skewer"
+    ],
+    [
+     "Thermometers",
+     "6",
+     ""
+    ],
+    [
+     "Beaker tongs or heatproof gloves",
+     "6 pairs",
+     ""
+    ],
+    [
+     "Eye protection",
+     "24",
+     ""
+    ],
+    [
+     "Nitrile gloves",
+     "24 pairs",
+     "Not latex"
+    ],
+    [
+     "Lolly sticks, baking paper, kitchen paper, sticky tape",
+     "18, 1 roll, 1 roll, 1 roll",
+     "For stirring, the spread test and cleaning"
+    ],
+    [
+     "Warm water at 40 °C",
+     "1 basin per two studios",
+     "The 'hot pocket'"
+    ]
+   ],
+   "before": [
+    "Heat the water baths to 80 °C before class. Beeswax melts at about 62 to 65 °C.",
+    "Freeze plenty of ice.",
+    "Cut the points off the skewers and mark them every 5 mm.",
+    "Label the foil cases S (soft), M (middle) and H (hard).",
+    "Check your records for bee product and sunflower allergies."
+   ],
+   "safety": [
+    "Hot wax sticks and burns. Eye protection on, hair tied back, sleeves up. Only one person per studio moves beakers, using tongs.",
+    "Always melt in the water bath, never over a flame or straight on a hotplate. Hot oil and wax can catch fire.",
+    "Burns: cool under running water for 20 minutes and get first aid.",
+    "Beeswax can cause reactions in some people who are allergic to bee products. Those students shouldn't handle it. For a class with an allergy, use soy wax for everyone. The numbers will be different, so test it first.",
+    "The balms are test samples. Nobody puts them on skin or takes them home."
+   ],
+   "explain": "Beeswax is solid at room temperature because its long molecules pack closely together. Sunflower oil molecules are bent, so they can't pack well and the oil stays liquid. Melt the two together and cool them, and the wax sets into a network of tiny crystals that traps the oil. More wax makes a stronger network, so the balm is harder and melts at a higher temperature. Less wax gives a soft balm that spreads easily.",
+   "expect": "The skewer goes deepest into S (10% wax), some way into M (20%) and barely marks H (35%). At 40 °C, S goes very soft or runny, M softens at the edges and H keeps its shape. H drags and crumbles when spread. The depth numbers depend on how well the balms have set, so compare them within a studio. Best matches: sea swimmer S, baker M, hillwalker H. Moonpuddle says that its balm 'never melts'. A hard balm can survive a warm pocket, but every one of these balms melted in the 80 °C bath.",
+   "tips": [
+    "Have the water at 80 °C as class begins. It is the one thing that can sink this lesson.",
+    "Keep the balm layer under 1 cm deep so that it sets in time.",
+    "If the balms are still soft in the middle at minute 36, start with the spread test.",
+    "Never pour wax down the sink. Wipe beakers with kitchen paper while they're still warm."
+   ],
+   "extension": "Plot wax percentage against skewer depth. Use your graph to design a recipe for a customer who needs a depth halfway between S and M. How many grams of wax in 12 g?",
+   "home": "Compare how four fats at home behave when they are cold and when they are warm.",
+   "keywords": [
+    [
+     "Balm",
+     "A mix of oils and wax with no water in it."
+    ],
+    [
+     "Melting point",
+     "The temperature at which a solid turns to liquid."
+    ],
+    [
+     "Ratio",
+     "How much of one thing there is compared with another."
+    ],
+    [
+     "Percentage",
+     "How many parts there are in every hundred."
+    ],
+    [
+     "Prototype",
+     "A first version, made to be tested."
+    ]
+   ],
+   "folder": "L04",
+   "extras": [
+    {
+     "file": "method-card.pdf",
+     "title": "Balm method card",
+     "note": "One per studio. Keep it away from the water",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Scrub Down",
+   "topic": "Environment",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "What makes a good scrub, and where does it go when you rinse it off?",
+   "blurb": "Studios put six gritty ingredients through a muck test, a scratch test and a drain test. Then they design a scrub for a mechanic's hands that cleans well, doesn't scratch and leaves nothing behind for the sea.",
+   "learn": [
+    "Compare materials with a fair test.",
+    "Explain why some scrubs dissolve and others end up in the sea.",
+    "Balance several results to choose the best design."
+   ],
+   "hook": [
+    "Down the drain",
+    "Stir a spoon of sand into one jar of water and a spoon of sugar into another. Hold both up.",
+    "Say: \"Both of these can go in a scrub. You use it, you rinse it off, and it goes down the drain. Where is it next week?\"",
+    "Take ideas. Tell them that some scrubs used to contain tiny plastic beads."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Down the drain: sand and sugar in water."
+    ],
+    [
+     "5–10",
+     "Briefing",
+     "Meet the customer, Jo the mechanic. Explain the three tests and what makes them fair."
+    ],
+    [
+     "10–34",
+     "Three tests",
+     "Studios test six grits: muck, scratch and drain. Three grits per pair, then share."
+    ],
+    [
+     "34–46",
+     "Design a scrub",
+     "Studios score the grits, then mix one scrub and test it against the muck."
+    ],
+    [
+     "46–54",
+     "Science and Moonpuddle claim 5",
+     "Dissolving, plastic microbeads and the law. Does natural always mean gentle?"
+    ],
+    [
+     "54–60",
+     "Clean up and exit ticket",
+     "Sieve before you pour. Exit ticket."
+    ]
+   ],
+   "equipment": [
+    [
+     "Caster sugar, granulated sugar, fine salt",
+     "150 g of each",
+     "For tests only"
+    ],
+    [
+     "Oats, ground",
+     "150 g",
+     "Blitz in a blender, or crush them"
+    ],
+    [
+     "Used coffee grounds, dried",
+     "150 g",
+     "Free from a café. Dry them the day before"
+    ],
+    [
+     "Fine play sand",
+     "150 g",
+     "Stands in for crushed shell or stone"
+    ],
+    [
+     "Sunflower oil",
+     "250 ml",
+     ""
+    ],
+    [
+     "Cocoa powder",
+     "1 small tub",
+     "Mix with oil to make the 'muck'"
+    ],
+    [
+     "Old CDs or squares of clear, stiff plastic",
+     "18",
+     "One side of each is marked into two halves"
+    ],
+    [
+     "White tiles or plates",
+     "6 to 12",
+     ""
+    ],
+    [
+     "Cotton pads",
+     "72",
+     "2 per grit for each studio"
+    ],
+    [
+     "Clear cups or beakers",
+     "36",
+     "For the drain test"
+    ],
+    [
+     "Kitchen paper or filter papers, and funnels",
+     "36 sheets, 6 funnels",
+     ""
+    ],
+    [
+     "Teaspoons and measuring spoons",
+     "12",
+     ""
+    ],
+    [
+     "Hand lenses",
+     "12",
+     ""
+    ],
+    [
+     "Nitrile gloves",
+     "24 pairs",
+     "Not latex"
+    ],
+    [
+     "Bowl and sieve for waste",
+     "1 per bench",
+     "Grit never goes down the sink"
+    ]
+   ],
+   "before": [
+    "Dry the used coffee grounds on a tray overnight.",
+    "Mix 4 tablespoons of cocoa with 3 of oil to make a thick muck.",
+    "Put two tablespoons of each grit in labelled cups, one set per studio.",
+    "Try the scratch test on your own CDs or plastic. If sugar and sand look the same, use a softer or clearer plastic.",
+    "Check your records for wheat, gluten and other allergies. Oats can contain traces of gluten."
+   ],
+   "safety": [
+    "Test on tiles and plastic, never on skin.",
+    "No tasting. The sugar and cocoa have been in a lab.",
+    "Wipe up oil and grit at once. Together they make a very slippery floor.",
+    "Keep dry sand and coffee dust away from eyes. Don't blow on them.",
+    "Oats can contain gluten. Students with coeliac disease or a wheat or oat allergy shouldn't handle them. Leave oats out if you need to."
+   ],
+   "explain": "A scrub rubs dirt and loose, dead skin cells away. Hard grains with sharp corners scrub well, but they can also scratch. Sugar and salt have an advantage: they dissolve, so they get smoother as you use them and leave no bits behind. Sand, coffee and oats don't dissolve. Oats and coffee break down in nature over time. Plastic doesn't, which is why Ireland banned plastic microbeads in wash-off products in the Microbeads (Prohibition) Act 2019.",
+   "expect": "Muck: the coarse grits (granulated sugar, sand, coffee) usually clean fastest. Scratch: sand is the worst by a long way. Oats and coffee leave few or no marks. Salt and sugar can leave faint ones, and grains with sharp corners do more damage. Drain: both sugars and the salt dissolve. Oats, coffee and sand are left on the paper. There is no perfect grit. Most studios choose granulated sugar, or a mix of sugar and oats, for Jo. Accept any choice that uses the results.",
+   "tips": [
+    "Same number of rubs, same spoon, same pressure. Ask studios how they'll keep the pressure the same.",
+    "Hold the CDs at an angle to a window or lamp to see the scratches.",
+    "A CD is not skin. It only shows which grits are scratchier than others. Let students point this out.",
+    "Don't use loose plastic beads or glitter, even to show the problem. They're hard to collect."
+   ],
+   "extension": "Does the size of the grain or the type of material matter more? Use caster and granulated sugar to plan a test that answers this.",
+   "home": "Run a drain test on four dry things from the kitchen and design a label for a sea-safe scrub.",
+   "keywords": [
+    [
+     "Abrasive",
+     "A material that wears a surface away when you rub it."
+    ],
+    [
+     "Soluble",
+     "Able to dissolve in a liquid."
+    ],
+    [
+     "Insoluble",
+     "Not able to dissolve in a liquid."
+    ],
+    [
+     "Microbead",
+     "A tiny piece of solid plastic added to a product."
+    ],
+    [
+     "Biodegradable",
+     "Able to be broken down by living things."
+    ]
+   ],
+   "folder": "L05",
+   "extras": [
+    {
+     "file": "test-cards.pdf",
+     "title": "Three test cards",
+     "note": "One set per studio",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "The Vanishing Scent",
+   "topic": "Chemistry",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 30,
+   "laptops": false,
+   "big": "Why does a perfume smell different at breakfast and at bedtime?",
+   "blurb": "Yesterday's scent strips hold a mystery: some have lost their smell and some haven't. Students race four scents against the clock, then build a perfume the way professionals start one, with a fan of paper strips.",
+   "learn": [
+    "Explain that you smell a substance when its molecules reach your nose.",
+    "Show that some molecules evaporate faster than others.",
+    "Use top, middle and base notes to design a scent."
+   ],
+   "hook": [
+    "The ghost strips",
+    "Give each studio a bag of four strips that you made yesterday, labelled 1 to 4 only.",
+    "Say: \"Yesterday, all four of these had a strong smell. Which ones are ghosts now?\"",
+    "Students waft, vote and write down which strips still smell. Don't say what the scents are."
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "The ghost strips. Which ones have lost their smell?"
+    ],
+    [
+     "6–12",
+     "Notes and noses",
+     "How smell works. Go through the sniffing rules and who is sitting out."
+    ],
+    [
+     "12–16",
+     "Race starts",
+     "Open the fresh strips. Smell and score all four (minute 0)."
+    ],
+    [
+     "16–24",
+     "Notes explained",
+     "Top, middle and base notes. Students label the diagram."
+    ],
+    [
+     "24–28",
+     "Second sniff",
+     "Score the strips again, at about 10 minutes."
+    ],
+    [
+     "28–38",
+     "Perfumer's fan",
+     "Studios build a scent for a customer by holding strips together in a fan."
+    ],
+    [
+     "38–42",
+     "Third sniff",
+     "Score the strips one last time, at about 25 minutes. Draw the graph."
+    ],
+    [
+     "42–50",
+     "Scent show",
+     "Studios present their fan and formula. The class matches scents to customers."
+    ],
+    [
+     "50–56",
+     "Moonpuddle: claim 6",
+     "One spray, all day?"
+    ],
+    [
+     "56–60",
+     "Exit ticket",
+     "Seal and bin the strips. Open the windows. Exit ticket."
+    ]
+   ],
+   "equipment": [
+    [
+     "Lemon essential oil",
+     "10 ml bottle",
+     "Teacher use only"
+    ],
+    [
+     "Lavender essential oil",
+     "10 ml bottle",
+     "Teacher use only"
+    ],
+    [
+     "Cedarwood essential oil",
+     "10 ml bottle",
+     "Teacher use only"
+    ],
+    [
+     "Vanilla extract",
+     "1 small bottle",
+     "From the baking aisle"
+    ],
+    [
+     "Strips of thick card or blotting paper, 1 × 12 cm",
+     "120",
+     "24 for yesterday's set, 96 fresh"
+    ],
+    [
+     "Small zip bags",
+     "30",
+     "4 per studio for fresh strips, 1 for the ghosts"
+    ],
+    [
+     "Paper clips",
+     "24",
+     "To hold a fan together"
+    ],
+    [
+     "Customer cards",
+     "6",
+     "From scent-cards.pdf"
+    ],
+    [
+     "Coffee filter, clean sleeve or fresh air",
+     "-",
+     "For resting noses"
+    ],
+    [
+     "Nitrile gloves",
+     "2 pairs",
+     "For the teacher when dipping strips"
+    ]
+   ],
+   "before": [
+    "The day before: put one drop of each scent on the end of 6 strips. Number them 1 lemon, 2 lavender, 3 vanilla, 4 cedarwood. Leave them in the open air overnight in an empty room, then bag them in sets of four.",
+    "Less than an hour before class: put one drop on 24 strips of each scent. Leave them for one minute to soak in, then seal them in bags. Each studio gets four bags with four strips in each.",
+    "Wear gloves, open a window and keep the bottles away from students.",
+    "Speak privately to students with asthma, migraine, epilepsy, eczema or a fragrance allergy. Check your school's policy on scents.",
+    "Pick a room with windows that open, and warn the next class."
+   ],
+   "safety": [
+    "Smell from the strip only. Waft it from 10 cm away. Never touch the scented end or put it on skin.",
+    "Students with asthma, migraine, epilepsy or a fragrance allergy can sit near an open window as race timer or data analyst, or work in another room with the at-home sheet. Nobody has to explain why.",
+    "Stop and get fresh air if anybody coughs, feels dizzy or gets a headache.",
+    "Only the teacher handles the oils. Undiluted essential oils can irritate skin and eyes, and are harmful if swallowed. Most catch fire easily.",
+    "Seal all the strips in a bag at the end and take the bin out."
+   ],
+   "explain": "You smell something when its molecules drift off, float through the air and land on the sensors high up in your nose. Small, light molecules escape quickly. Lemon smell is mostly limonene, a small molecule, so it bursts out and is soon gone. The main molecules in cedarwood are bigger and heavier. They hold on to the paper and leave slowly. Perfumers use this. Top notes give the first impression, middle notes are the heart of the scent, and base notes last for hours.",
+   "expect": "Ghost strips: 1 (lemon) is usually gone or very faint. 2 (lavender) is weak. 3 (vanilla) and 4 (cedarwood) can usually still be smelled. In the race, lemon drops fastest. Lavender falls more slowly, and cedarwood hardly changes. Vanilla is based on vanillin, which escapes slowly, so it can start faint and stay that way. Scores vary a lot from nose to nose, and noses get used to a smell, so use studio averages. Moonpuddle's scent is mostly lemon. It fails an all-day test.",
+   "tips": [
+    "Noses tire quickly. Three sniffs, then rest in fresh air.",
+    "Keep unused strips sealed. An open bag ruins the race and fills the room.",
+    "If you can't get cedarwood oil, use sandalwood or patchouli. Try them first.",
+    "Some people can't smell certain substances at all. That's normal, and it makes a good talking point."
+   ],
+   "extension": "Studios score smells from 0 to 5. Why is a nose a poor measuring instrument? Suggest a way to track how fast a scent evaporates using a balance.",
+   "home": "Track how a smell fades, using an orange or lemon peel, and plan a perfume on paper.",
+   "keywords": [
+    [
+     "Molecule",
+     "A tiny group of atoms joined together."
+    ],
+    [
+     "Volatile",
+     "Evaporates easily."
+    ],
+    [
+     "Top note",
+     "The scent you smell first. It fades fast."
+    ],
+    [
+     "Middle note",
+     "The main part of the scent, once the top note fades."
+    ],
+    [
+     "Base note",
+     "The scent that lasts longest."
+    ]
+   ],
+   "folder": "L06",
+   "extras": [
+    {
+     "file": "scent-cards.pdf",
+     "title": "Scent customer cards",
+     "note": "One set for the class. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "strip-prep-guide.pdf",
+     "title": "Strip preparation guide",
+     "note": "Teacher only. Which scent goes on which strip",
+     "teacher": true
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Rash Decisions",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 30,
+   "laptops": false,
+   "big": "Six patients have rashes. Can you find the cause before they buy the wrong cream?",
+   "blurb": "Each studio gets a patient, a square of fake skin and six mystery drops. A red patch means a reaction. Then students hunt through product labels to keep their patient safe.",
+   "learn": [
+    "Explain how an allergy differs from irritation.",
+    "Carry out a model patch test with a control.",
+    "Use test results and labels to give safe advice."
+   ],
+   "hook": [
+    "The natural mistake",
+    "Say: \"Evan is a beekeeper. He had sore hands, so he used a salve that was completely natural. The next day he had a rash. How could that happen?\"",
+    "Take three ideas.",
+    "Say: \"Poison ivy is natural too. Today you find out what went wrong for six people.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The natural mistake."
+    ],
+    [
+     "5–14",
+     "Allergy or irritation?",
+     "Explain the difference and how a real patch test works."
+    ],
+    [
+     "14–20",
+     "Meet your patient",
+     "Each studio reads its patient file and predicts the cause."
+    ],
+    [
+     "20–32",
+     "The patch test",
+     "Studios add six drops to the fake skin and read the result."
+    ],
+    [
+     "32–44",
+     "Label hunt",
+     "Studios check eight products and write advice for their patient."
+    ],
+    [
+     "44–51",
+     "Case conference",
+     "Each studio presents its patient in one minute."
+    ],
+    [
+     "51–56",
+     "Moonpuddle: claim 7",
+     "Is it really hypoallergenic?"
+    ],
+    [
+     "56–60",
+     "Clean up and exit ticket",
+     "Bin the skin, wipe the benches. Exit ticket."
+    ]
+   ],
+   "equipment": [
+    [
+     "Fake skin squares, 15 × 10 cm",
+     "6, plus spares",
+     "Kitchen paper or filter paper dyed with turmeric"
+    ],
+    [
+     "Turmeric",
+     "2 teaspoons",
+     "For the dye"
+    ],
+    [
+     "Surgical spirit or methylated spirits",
+     "100 ml",
+     "For the dye. Teacher only"
+    ],
+    [
+     "Washing soda (soda crystals)",
+     "2 g in 250 ml of water",
+     "The 'reaction' liquid. It turns turmeric red"
+    ],
+    [
+     "Water",
+     "250 ml",
+     "The 'no reaction' liquid"
+    ],
+    [
+     "Egg boxes or small cups, numbered 1 to 6",
+     "6 sets of 6",
+     "One set per patient. See the recipe sheet"
+    ],
+    [
+     "Cotton buds or droppers",
+     "36",
+     "A fresh one for each patch"
+    ],
+    [
+     "Patient files",
+     "6",
+     "One per studio"
+    ],
+    [
+     "Product cards",
+     "6 sets",
+     "From Lesson 2"
+    ],
+    [
+     "Ingredient decoder",
+     "12",
+     "From Lesson 2"
+    ],
+    [
+     "Eye protection",
+     "24",
+     ""
+    ],
+    [
+     "Nitrile gloves",
+     "24 pairs",
+     "Turmeric stains skin and clothes"
+    ]
+   ],
+   "before": [
+    "The day before: stir 2 teaspoons of turmeric into 100 ml of surgical spirit. Let it settle, brush the yellow liquid onto kitchen paper and leave it to dry. Open the windows and keep flames away.",
+    "Dissolve 2 g of washing soda in 250 ml of water. Test a drop on the dyed paper. It should turn red-brown at once. Plain water should not.",
+    "Fill the cups using fill-guide.pdf. Each patient has a different set, so fill and label one patient at a time.",
+    "Find the product cards from Lesson 2.",
+    "Speak in private to any student with a known allergy or a skin condition. They may find this lesson useful, or they may not want attention."
+   ],
+   "safety": [
+    "This is a model. Never test anything on real skin. Real patch tests are done in a clinic.",
+    "Washing soda irritates eyes. Wear eye protection. If any gets in an eye, rinse it with water for at least 10 minutes and get first aid.",
+    "Only the teacher uses the spirit. It catches fire easily. The paper must be fully dry before class.",
+    "Turmeric stains. Wear gloves and cover the benches.",
+    "Use invented patients only. Don't ask students about their own skin. A student who is worried about a rash should talk to a pharmacist or GP.",
+    "A serious allergic reaction, with swelling of the face or trouble breathing, is an emergency. Call 112 or 999."
+   ],
+   "explain": "Your immune system defends you against germs. In a contact allergy, it treats a harmless substance as an enemy. The first contact may do nothing, but the body remembers. After that, even a small amount can cause an itchy rash a day or two later. Irritation is different. It's direct damage, from soap, water or something harsh, and it can happen to anybody. In a real patch test, a nurse tapes small amounts of many substances to a person's back. The patches come off after two days and the skin is checked again at about four days.",
+   "expect": "Aoife reacts to patch 1 (fragrance), Breda to 2 (lanolin), Cormac to 3 (MI), Dara to 4 (nickel) and Evan to 5 (propolis). Faye has no reactions, which is the interesting case: it points to irritation from washing her hands so often. Patch 6 is the control and should stay yellow for everybody. If patch 6 turns red, a dropper was mixed up. Moonpuddle lists limonene and linalool, two known fragrance allergens, so 'hypoallergenic' is hard to defend.",
+   "tips": [
+    "Turmeric turning red with an alkali is the chemistry behind the trick. Tell students at the end.",
+    "Give Faye's file to a studio that can handle a result that looks like a failure.",
+    "No washing soda? Soapy water works, but the colour is weaker. Test it first.",
+    "Keep saying 'may' and 'ask'. Students are not diagnosing anybody."
+   ],
+   "extension": "In a real study of over 3,000 adults in five European countries, 224 out of 3,119 reacted to at least one fragrance substance. What percentage is that? About how many would you expect in a crowd of 80,000 at Croke Park? (7.2%, about 5,700)",
+   "home": "Solve a new patient's case from patch test results and three labels.",
+   "keywords": [
+    [
+     "Allergy",
+     "When the immune system reacts to a harmless substance."
+    ],
+    [
+     "Allergen",
+     "A substance that can cause an allergy."
+    ],
+    [
+     "Irritation",
+     "Direct damage to skin. It can happen to anyone."
+    ],
+    [
+     "Patch test",
+     "A clinic test that finds the cause of a contact allergy."
+    ],
+    [
+     "Hypoallergenic",
+     "Designed to be less likely to cause an allergy. It never means 'no risk'."
+    ]
+   ],
+   "folder": "L07",
+   "extras": [
+    {
+     "file": "patient-files.pdf",
+     "title": "Patient files",
+     "note": "One set for the class. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "fill-guide.pdf",
+     "title": "Cup filling guide",
+     "note": "Teacher only. What goes in each cup",
+     "teacher": true
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "The Honest Launch",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "Can you make people want your product using nothing but the truth?",
+   "blurb": "Studios launch a balm, a scrub or a scent with a real label and one claim they can prove. Rival studios act as inspectors. Then the class opens the sealed envelope on Moonpuddle.",
+   "learn": [
+    "Write a claim that is backed up by evidence.",
+    "Judge a claim using six tests.",
+    "Present a product honestly and well."
+   ],
+   "hook": [
+    "Beat this advert",
+    "Read the Moonpuddle advert aloud in your best TV voice.",
+    "Say: \"It sounds great. By now you know what's wrong with it.\"",
+    "Say: \"Today you launch something better. There's one rule: if you can't prove it, you can't say it.\""
+   ],
+   "plan": [
+    [
+     "0–4",
+     "Hook",
+     "The Moonpuddle advert, read aloud."
+    ],
+    [
+     "4–9",
+     "The six tests",
+     "Go through the inspector's six tests with one example."
+    ],
+    [
+     "9–26",
+     "Build the launch",
+     "Studios pick a product, write the label and claim, and share out the pitch."
+    ],
+    [
+     "26–46",
+     "Six launches",
+     "Each studio has 90 seconds, then inspectors score and ask one question."
+    ],
+    [
+     "46–53",
+     "The sealed envelope",
+     "Studios give their verdict on Moonpuddle. Then open the envelope."
+    ],
+    [
+     "53–57",
+     "Honest Product Award",
+     "Secret ballot, final points and certificates."
+    ],
+    [
+     "57–60",
+     "Exit ticket",
+     "Exit ticket and portfolio reflection."
+    ]
+   ],
+   "equipment": [
+    [
+     "Label template",
+     "6, plus spares",
+     "One per studio. A3 is best"
+    ],
+    [
+     "Inspector cards",
+     "6 sets",
+     "One card per studio for each launch"
+    ],
+    [
+     "Moonpuddle adverts",
+     "6",
+     "From the studio folders"
+    ],
+    [
+     "Ballot papers",
+     "24",
+     "Cut up"
+    ],
+    [
+     "Sealed envelope",
+     "1",
+     "Print sealed-verdict.pdf and seal it"
+    ],
+    [
+     "Coloured pens and pencils",
+     "6 sets",
+     ""
+    ],
+    [
+     "Lab books",
+     "24",
+     "The evidence is in here"
+    ],
+    [
+     "Certificates",
+     "24",
+     ""
+    ],
+    [
+     "Test samples or photos of them",
+     "Any that you kept",
+     "For show only. Nobody opens or uses them"
+    ]
+   ],
+   "before": [
+    "Print the sealed verdict and put it in an envelope marked MOONPUDDLE.",
+    "Write the running order on the board.",
+    "Print the label template at A3 if you can.",
+    "Add up each studio's proof points so far."
+   ],
+   "safety": [
+    "The products are for display only. Nobody uses them, swaps them, sells them or takes them home.",
+    "It is against the law to sell home-made cosmetics without a safety report and the other checks. Say so.",
+    "Pitches talk about the product, never about how anybody looks. No 'before and after' and no 'fix your skin'.",
+    "Offer other jobs to students who don't want to speak, such as label designer, timekeeper or inspector."
+   ],
+   "explain": "In the EU, a cosmetic claim has to pass six tests. It must be legal, true, backed up by evidence, honest, fair to other products and clear to an ordinary shopper. The company has to be able to show its evidence. Before anything can be sold, an expert has to sign a safety report, and the product has to be registered. That's true for a huge company and for somebody working at a kitchen table.",
+   "expect": "Strong studios choose a small, solid claim, such as 'Stays solid at 40 °C' or 'Leaves nothing on the filter paper'. Weak ones drift back to 'natural' and 'luxury'. On Moonpuddle, six of the seven claims fail or are misleading, and the seventh, 'luxury', is only an opinion. The envelope adds the twist: Miracle Cream and Tub 7 are the same base cream from the same factory, so it probably does help dry hands, just as Tub 7 does. There was an honest claim all along.",
+   "tips": [
+    "Give the build stage a loud five-minute warning. Labels eat time.",
+    "Ask every studio for a weakness. It wins marks on the rubric.",
+    "If you have fewer than six studios, let the class discuss the best and worst real adverts they've seen."
+   ],
+   "extension": "Rewrite the whole Moonpuddle advert so that every line passes all six tests. Is it still a good advert?",
+   "home": "Rewrite the Moonpuddle advert so that every line is true.",
+   "keywords": [
+    [
+     "Evidence",
+     "Information that helps to show whether a claim is true."
+    ],
+    [
+     "Mislead",
+     "To give somebody the wrong idea, even without lying."
+    ],
+    [
+     "Regulator",
+     "An organisation that checks that rules are followed."
+    ],
+    [
+     "Safety report",
+     "An expert's check that a product is safe to use."
+    ],
+    [
+     "Batch number",
+     "A code that shows when and where a product was made."
+    ]
+   ],
+   "folder": "L08",
+   "extras": [
+    {
+     "file": "label-template.pdf",
+     "title": "Label template",
+     "note": "One per studio. A3 is best",
+     "teacher": false
+    },
+    {
+     "file": "inspector-cards.pdf",
+     "title": "Inspector cards",
+     "note": "Each page has 6 cards. Every studio needs 5",
+     "teacher": false
+    },
+    {
+     "file": "ballot-papers.pdf",
+     "title": "Ballot papers",
+     "note": "24 votes. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "sealed-verdict.pdf",
+     "title": "Sealed verdict",
+     "note": "Teacher only. Seal in an envelope",
+     "teacher": true
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  }
+ ]
+}

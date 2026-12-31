@@ -1,0 +1,1363 @@
+{
+ "id": "animal-minds",
+ "title": "Animal Minds",
+ "kind": "module",
+ "icon": "🐙",
+ "blurb": "Eight weeks inside the minds of crows, bees, dogs and octopuses. Students play a horse that can count, dance like bees, train each other with a click and think like an ant colony, with no live animals needed.",
+ "big_idea": "Animals can be brilliant, but only a fair test can show it.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Teacher guide",
+   "note": "How to run the module, week by week, with sources",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Shopping list and a list for each lesson",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print and how many",
+   "teacher": true
+  },
+  {
+   "file": "safety-notes.pdf",
+   "title": "Safety and wellbeing notes",
+   "note": "All eight lessons on one sheet",
+   "teacher": true
+  },
+  {
+   "file": "lab-notebook.pdf",
+   "title": "Lab notebook",
+   "note": "One per student, kept for all eight lessons",
+   "teacher": false
+  },
+  {
+   "file": "role-cards.pdf",
+   "title": "Crew role cards",
+   "note": "One set per crew",
+   "teacher": false
+  },
+  {
+   "file": "four-checks-poster.pdf",
+   "title": "Four checks poster (A3)",
+   "note": "For the classroom wall",
+   "teacher": false
+  },
+  {
+   "file": "leaderboard.pdf",
+   "title": "Leaderboard (A3)",
+   "note": "Class poster for points and ranks",
+   "teacher": false
+  },
+  {
+   "file": "support-pack.pdf",
+   "title": "Support pack",
+   "note": "One extra-help page per lesson",
+   "teacher": false
+  },
+  {
+   "file": "keywords.pdf",
+   "title": "Key words list",
+   "note": "Every key word in the module",
+   "teacher": false
+  },
+  {
+   "file": "career-cards.pdf",
+   "title": "Career cards",
+   "note": "Eight jobs that use these skills",
+   "teacher": false
+  },
+  {
+   "file": "animal-watch-project.pdf",
+   "title": "Animal watch project",
+   "note": "Optional extra: watch a pet, a bird or an insect like a scientist",
+   "teacher": false
+  },
+  {
+   "file": "quiz.pdf",
+   "title": "End-of-module quiz",
+   "note": "16 questions",
+   "teacher": false
+  },
+  {
+   "file": "quiz-answers.pdf",
+   "title": "Quiz answers",
+   "note": "Answers and marking",
+   "teacher": true
+  },
+  {
+   "file": "rubric.pdf",
+   "title": "Pitch rubric",
+   "note": "For the Lesson 8 pitches",
+   "teacher": false
+  },
+  {
+   "file": "portfolio-reflection.pdf",
+   "title": "Portfolio reflection",
+   "note": "For the TY portfolio",
+   "teacher": false
+  },
+  {
+   "file": "certificate.pdf",
+   "title": "Certificate",
+   "note": "One per student",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "title": "The Horse That Could Count",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "In 1904 a horse could add, spell and tell the time. Or could he?",
+   "blurb": "Crews play a famous horse and his questioner, first with help and then blind. The scores show how Clever Hans really did it, and give the class four checks for every clever animal story.",
+   "learn": [
+    "Explain how a person can give an animal the answer without knowing it.",
+    "Run a test two ways, with only one thing changed.",
+    "Use four checks to judge a story about a clever animal."
+   ],
+   "hook": [
+    "The amazing human horse",
+    "Before class, secretly brief one student. They will tap a pen slowly. When you lift your chin a little, they stop.",
+    "Tell the class that this student can read numbers from other people's minds. Turn the student away while the class agrees on a number from 2 to 9 and shows it to you.",
+    "The student faces you and taps. Lift your chin very slightly on the right tap. Do it twice, with different numbers.",
+    "Ask: \"How is it done?\" Take ideas, but don't give it away yet."
+   ],
+   "plan": [
+    [
+     "0–7",
+     "Hook",
+     "The amazing human horse gets two numbers right. Students write down how they think it works."
+    ],
+    [
+     "7–13",
+     "Meet Hans",
+     "Tell the story of Clever Hans. Students vote: a genius, a trick or something else?"
+    ],
+    [
+     "13–32",
+     "The horse test",
+     "Crews run 8 trials where the questioner knows the number and 8 where nobody in sight knows it."
+    ],
+    [
+     "32–40",
+     "Class results",
+     "Add up both scores on the board. Compare them with guessing, then reveal what was found in 1907."
+    ],
+    [
+     "40–49",
+     "The four checks",
+     "Learn the four checks and use them on three animal stories."
+    ],
+    [
+     "49–57",
+     "Meet your animal",
+     "Each crew gets one animal to follow for the whole module, and reads its mind file."
+    ],
+    [
+     "57–60",
+     "Exit ticket",
+     "Exit ticket and crew points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Number cards 2 to 9",
+     "6 sets of 8",
+     "Print and cut"
+    ],
+    [
+     "Pencils for tapping",
+     "6",
+     ""
+    ],
+    [
+     "Folders or large boards, for hiding the card",
+     "6",
+     "A copybook works too"
+    ],
+    [
+     "Mind files",
+     "1 set of 6 animals",
+     "One animal per crew"
+    ],
+    [
+     "Envelopes or folders",
+     "6",
+     "Each crew keeps its papers for all eight lessons"
+    ]
+   ],
+   "before": [
+    "Brief your secret 'horse' and practise the chin lift. Two minutes is enough.",
+    "Print and cut the number cards.",
+    "Decide on six crews of four. They stay together for all eight lessons.",
+    "Print the mind files and give out the lab notebooks."
+   ],
+   "safety": [
+    "Don't make a volunteer look foolish. The student in the hook is in on the trick from the start.",
+    "Some students find eye contact hard. They can be the Recorder or the Sceptic, or the horse can watch the questioner's shoulders instead.",
+    "Move chairs back so that nobody trips."
+   ],
+   "explain": "Wilhelm von Osten believed that he had taught his horse, Hans, to count and spell. He was honest, and a group of experts found no trick. Then the psychologist Oskar Pfungst changed one thing at a time. When the questioner knew the number, Hans was right 98% of the time. When the questioner didn't know it, he was right only 8% of the time. Hans was watching people. They tensed up as he tapped and relaxed at the right number, without knowing it. That tiny signal is a cue. A blind test, where the person in sight doesn't know the answer, removes it.",
+   "expect": "With 8 numbers to choose from, pure guessing gets about 1 in 8 right. In the 'knows' round many crews do better than that, and some do much better, because questioners hold their breath, blink or relax. In the blind round most crews drop back to about 1 out of 8. Eight trials is a small number, so single crews can be odd. The class total is a better guide. If there's no difference, say so: your questioners had good poker faces, or the horses missed the cue. The hook shows that cues do work.",
+   "tips": [
+    "Tell the horses quietly: 'Your job is to watch the questioner like a hawk.'",
+    "Slow tapping works best, about one tap a second.",
+    "Give the most serious student in each crew the job of Sceptic. They stop anyone from nodding on purpose."
+   ],
+   "extension": "Could the horse be hearing a cue instead of seeing one? Design and run a round that would find out, changing only one thing.",
+   "home": "Read about Clever Hans, then use the four checks on three stories.",
+   "keywords": [
+    [
+     "Cue",
+     "A signal that tells an animal or a person what to do."
+    ],
+    [
+     "Blind test",
+     "A test where the people involved don't know the right answer."
+    ],
+    [
+     "Control",
+     "A version of the test used for comparison."
+    ],
+    [
+     "Chance",
+     "What you would score by pure guessing."
+    ],
+    [
+     "Behaviour",
+     "Anything an animal does that we can see and record."
+    ]
+   ],
+   "folder": "L01",
+   "extras": [
+    {
+     "file": "number-cards.pdf",
+     "title": "Number cards 2 to 9",
+     "note": "One set per crew. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "mind-files.pdf",
+     "title": "Animal mind files",
+     "note": "Six animals. One per crew, kept for all eight lessons",
+     "teacher": false
+    },
+    {
+     "file": "four-checks.pdf",
+     "title": "The four checks",
+     "note": "One per crew, used in every lesson",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Dance Like a Bee",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "A bee finds flowers 3 km away. How does she tell her sisters where to go, in the dark, without a word?",
+   "blurb": "Students learn three monkey alarm calls, then dance directions to secret flower patches just as honeybees do. Then the sun moves, and the whole code changes.",
+   "learn": [
+    "Describe how a honeybee's dance shows direction and distance.",
+    "Send and decode a message using angles and time.",
+    "Compare animal signals with human language."
+   ],
+   "hook": [
+    "Monkey alarm",
+    "Teach three calls that vervet monkeys use. Loud barks mean leopard: reach up as if you're climbing. A double cough means eagle: look up and crouch. A chutter, like 'chkchkchk', means snake: stand tall and look down.",
+    "Play it fast, in a random order. Anyone who mixes them up is 'eaten' and becomes a judge.",
+    "Ask: \"Are those words? How could you prove that the monkeys aren't just copying each other?\""
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "Monkey alarm: three calls, three different escapes."
+    ],
+    [
+     "6–12",
+     "Is it a language?",
+     "Look at the real playback results. Scientists hid a loudspeaker, so there was no predator to see."
+    ],
+    [
+     "12–20",
+     "Learn the dance",
+     "Explain the code: angle from 'up' shows direction from the sun, and time shows distance. Try one together."
+    ],
+    [
+     "20–38",
+     "Dance-off",
+     "Two students dance a secret card while the other two decode it. Swap roles after every card."
+    ],
+    [
+     "38–48",
+     "The sun moves",
+     "It's evening. The same flowers need a different dance. Crews work out the new angles and test two."
+    ],
+    [
+     "48–57",
+     "Word or signal?",
+     "Compare the dance, the monkey calls and human language."
+    ],
+    [
+     "57–60",
+     "Exit ticket",
+     "Exit ticket and crew points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Comb disc (A3)",
+     "6",
+     "Goes on the floor. Tape every edge down"
+    ],
+    [
+     "Flower maps",
+     "12",
+     "One per pair"
+    ],
+    [
+     "Dance cards",
+     "6 sets of 10",
+     "Print and cut"
+    ],
+    [
+     "Masking tape",
+     "1 roll",
+     "To tape down the discs"
+    ],
+    [
+     "Protractors or rulers",
+     "6",
+     "Optional, for checking angles"
+    ]
+   ],
+   "before": [
+    "Clear a space of about 2 × 2 m for each crew, or use a hall or the yard.",
+    "Print the discs on A3. Tape them down flat.",
+    "Practise the dance yourself. The class will join in if you go first."
+   ],
+   "safety": [
+    "Clear bags and chairs away before anyone dances. One dancer per disc at a time.",
+    "Tape down every edge of the disc so that nobody slips.",
+    "Nobody has to dance. A dancer can move a toy or a rubber across the disc instead.",
+    "No live bees are used. If someone has a bee allergy, let them know that before class."
+   ],
+   "explain": "Honeybees dance on the comb inside a dark hive. The dancer waggles in a straight line, circles back and repeats it. The angle between her line and 'straight up' is the same as the angle between the sun and the flowers. The longer she waggles, the further away they are: about one second for each kilometre. The other bees follow her by touch. Because the sun moves across the sky, the angle for the same flowers changes through the day. Vervet monkeys use a different system, with separate calls for leopards, eagles and snakes. Human language does more: we can combine words in endless new ways and talk about yesterday or make things up.",
+   "expect": "Most crews decode the first cards within one patch. Distance goes wrong more often than angle, because people count seconds at different speeds. Dancers who repeat the dance three times get better results, and so do real bees' followers. In the evening round, the sun has moved 90° clockwise on the map, so take 90° from every angle: 30° becomes 300°, 90° becomes 0°, 120° becomes 30°, 180° becomes 90°, 210° becomes 120°, 240° becomes 150°, 300° becomes 210° and 330° becomes 240°.",
+   "tips": [
+    "Count out loud together, 'one elephant, two elephant', to set the speed before you start.",
+    "The map has south at the top on purpose, because the midday sun is in the south in Ireland. Point this out.",
+    "If space is tight, dance with two fingers on an A4 disc."
+   ],
+   "extension": "Your crew has found a brilliant patch at 45° and 2.5 km. Dance it. Then invent a move that tells the others how good the food is. (Real bees repeat the dance more times for better food.)",
+   "home": "Decode four bee dances and look at the real monkey results.",
+   "keywords": [
+    [
+     "Signal",
+     "Something an animal does that carries a message to another animal."
+    ],
+    [
+     "Waggle dance",
+     "The dance that honeybees use to share the direction and distance of food."
+    ],
+    [
+     "Alarm call",
+     "A sound that warns others about danger."
+    ],
+    [
+     "Playback experiment",
+     "Playing a recorded sound to see how animals react."
+    ],
+    [
+     "Decode",
+     "To work out what a message means."
+    ]
+   ],
+   "folder": "L02",
+   "extras": [
+    {
+     "file": "flower-map.pdf",
+     "title": "Flower map",
+     "note": "One per pair",
+     "teacher": false
+    },
+    {
+     "file": "comb-disc.pdf",
+     "title": "Comb disc (A3)",
+     "note": "One per crew. Tape it to the floor",
+     "teacher": false
+    },
+    {
+     "file": "dance-cards.pdf",
+     "title": "Dance cards",
+     "note": "One set per crew. Cut up. The watchers must not see them",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Train a Human",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "Could you teach someone a trick using nothing but a click?",
+   "blurb": "The class trains the teacher, then crews train each other without a word. Their times show why good trainers reward small steps, and how a cat taught itself to open a box in 1898.",
+   "learn": [
+    "Explain how rewards change behaviour.",
+    "Compare two ways of training by measuring time.",
+    "Read a learning curve and say what it shows."
+   ],
+   "hook": [
+    "Train your teacher",
+    "Go outside the door. The class picks one simple action, such as picking up the red marker.",
+    "Come back in and wander. The class claps once every time you get closer to the action. No other clues are allowed.",
+    "When you get it, take a bow. Ask: \"What did I learn, and how did you teach me without a single word?\""
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "The class trains the teacher with claps."
+    ],
+    [
+     "6–11",
+     "Reward it",
+     "Explain rewards, clickers and shaping."
+    ],
+    [
+     "11–20",
+     "Round 1: all or nothing",
+     "The trainer clicks only when the whole action is done. Time limit: 90 seconds a card."
+    ],
+    [
+     "20–30",
+     "Round 2: small steps",
+     "The trainer clicks for every step closer. Same time limit, new cards."
+    ],
+    [
+     "30–39",
+     "Round 3: the learning curve",
+     "One trainee repeats the same action five times, starting from the chair. Crews time and plot it."
+    ],
+    [
+     "39–49",
+     "The cat in the box",
+     "Read Thorndike's graph and compare it with the crew's own."
+    ],
+    [
+     "49–57",
+     "Clever or trained?",
+     "Sort real examples, and agree what fair training looks like."
+    ],
+    [
+     "57–60",
+     "Exit ticket",
+     "Exit ticket and crew points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Pens that click",
+     "6",
+     "A tongue click or a clap also works"
+    ],
+    [
+     "Action cards",
+     "6 sets of 12",
+     "Print and cut"
+    ],
+    [
+     "Stopwatches or a wall clock",
+     "6",
+     "Any timer that isn't a phone"
+    ],
+    [
+     "Everyday objects named on the cards",
+     "1 of each per crew",
+     "A red pen, a ruler, a book and a cup"
+    ]
+   ],
+   "before": [
+    "Print and cut the action cards. Take out any that don't suit your room.",
+    "Put a red pen, a ruler, a book and a cup on each crew's table.",
+    "Set up a clear space beside each table."
+   ],
+   "safety": [
+    "Use only the actions on the cards. Nobody trains anyone to do something embarrassing.",
+    "Trainers never touch the trainee. Any trainee can say 'stop' at any time, with no reason needed.",
+    "No food rewards, and no 'punishments', even as a joke.",
+    "Take out cards that don't suit a student's mobility. Every action can be done sitting down if the objects are close by."
+   ],
+   "explain": "Animals repeat things that work out well for them. A reward soon after an action makes that action more likely next time. This is called the law of effect. A click is useful because it's fast and exact: it tells the learner 'yes, that!' at the right moment. Complicated actions almost never happen by accident, so trainers use shaping. They reward small steps, each one closer to the goal. In 1898 Edward Thorndike put hungry cats in a box that they could open by pulling a loop. They got faster over many tries, but gradually, not all at once. He said this was trial and error and not a sudden idea.",
+   "expect": "In Round 1 many trainees run out of time, especially with the harder cards, because they get no information until they finish. In Round 2 most succeed, often in under a minute. The learning curve usually drops sharply after the first try and then stays flat, because humans remember the answer. The cat took 160 seconds on its first try and 7 seconds on its last, with lots of ups and downs. A few trainees guess an action by luck in Round 1. Use the class totals to compare.",
+   "tips": [
+    "Timing is everything. A click that comes a second late rewards the wrong thing.",
+    "If a trainee freezes, tell them to keep moving. A trainer can't click someone who does nothing.",
+    "Give reluctant students the timer or the clicker first. They nearly always want a turn at being trained."
+   ],
+   "extension": "Train a trainee to do two actions in a row. Trainers often teach the last step first. Try it both ways. Which is faster?",
+   "home": "Plot the cat's learning curve and spot training in everyday life.",
+   "keywords": [
+    [
+     "Reward",
+     "Something good that makes a behaviour more likely to happen again."
+    ],
+    [
+     "Shaping",
+     "Rewarding small steps that get closer and closer to the goal."
+    ],
+    [
+     "Trial and error",
+     "Trying different things until one works."
+    ],
+    [
+     "Learning curve",
+     "A graph that shows how performance changes with practice."
+    ],
+    [
+     "Law of effect",
+     "Actions with good results are repeated more often."
+    ]
+   ],
+   "folder": "L03",
+   "extras": [
+    {
+     "file": "action-cards.pdf",
+     "title": "Action cards",
+     "note": "One set per crew. Cut up. The trainee must not see them",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Crow School",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "A treat floats out of reach in a tube of water. How does a crow get it, and could you do it in fewer moves?",
+   "blurb": "Crews raise a floating treat with marbles, just like the crows in a famous test. They predict the crows' exam results, then build a hook to lift a bucket from a tall tube.",
+   "learn": [
+    "Explain why objects that sink raise the water level.",
+    "Use a measurement to predict how many drops are needed.",
+    "Use real results to decide what crows do and don't understand."
+   ],
+   "hook": [
+    "The thirsty crow",
+    "Half fill a tall clear jar with water and float a small foam 'treat' on it.",
+    "Say: \"Get the treat out. You can't tip the jar, touch the water or put your hand in.\" Leave a bowl of pebbles beside it and say nothing about them.",
+    "Let two students try. If nobody uses the pebbles, tell them that Aesop's fable about this is more than 2,000 years old, and that scientists have tried it with real crows."
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "The thirsty crow: get the treat without touching the water."
+    ],
+    [
+     "6–20",
+     "How many marbles?",
+     "Crews measure the rise for three marbles, predict the number needed to reach the line, and test it."
+    ],
+    [
+     "20–30",
+     "Fewest drops",
+     "Crews choose from marbles, nuts, pebbles and foam to reach the line in as few drops as they can."
+    ],
+    [
+     "30–40",
+     "The crow exam",
+     "Crews predict how real crows did in five tests, then see the results."
+    ],
+    [
+     "40–54",
+     "Betty's bucket",
+     "Crews design and build a tool that lifts a little bucket out of a tall tube."
+    ],
+    [
+     "54–60",
+     "Tidy up and exit ticket",
+     "Dry the benches, then exit ticket and crew points."
+    ]
+   ],
+   "equipment": [
+    [
+     "100 ml plastic measuring cylinders",
+     "6",
+     "Plastic, not glass. Marbles can break glass"
+    ],
+    [
+     "Glass marbles, about 16 mm",
+     "90",
+     "15 per crew"
+    ],
+    [
+     "Metal nuts, small pebbles and small foam or cork pieces",
+     "6 small trays",
+     "8 of each per crew. Check that they fit in the cylinder"
+    ],
+    [
+     "Tiny foam or cork 'treats'",
+     "6",
+     "Must float and be able to move freely in the cylinder"
+    ],
+    [
+     "Red elastic bands",
+     "6",
+     "The reach line"
+    ],
+    [
+     "Dry sand in a spare cylinder or tall glass",
+     "1",
+     "For the teacher's demonstration"
+    ],
+    [
+     "Empty crisp tubes or other tall tubes",
+     "6",
+     "About 20 to 25 cm tall"
+    ],
+    [
+     "Paper cups and string",
+     "6",
+     "Cut the cups short to make small buckets with a string handle"
+    ],
+    [
+     "Pipe cleaners, straws and tape",
+     "12, 12 and 1 roll",
+     "Two pipe cleaners and two straws per crew"
+    ],
+    [
+     "Paper towels and trays",
+     "1 roll, 6 trays",
+     "Work over a tray"
+    ]
+   ],
+   "before": [
+    "Try one cylinder yourself: fill it to 60 ml, add the treat, and put the elastic band at 80 ml.",
+    "Check that the marbles, nuts and pebbles fit in and come out again easily.",
+    "Make six buckets: cut paper cups down to 4 cm and add a string handle. Check that they drop into the tubes.",
+    "Fill the sand cylinder for the demonstration."
+   ],
+   "safety": [
+    "Use plastic cylinders. Tilt the cylinder and let the marble roll down. Never drop marbles into glass.",
+    "Wipe up spills and pick up loose marbles straight away. Both are slip hazards.",
+    "Keep hands out of the cylinders. Tip objects out over a tray.",
+    "Pipe cleaners have sharp wire ends. Fold the tips over, and wear eye protection when bending them.",
+    "The 'treat' is foam or cork. Nobody eats anything in the lab."
+   ],
+   "explain": "An object that sinks pushes aside its own volume of water, so the level rises by that much. A light object that floats pushes aside less, so it helps less. Marbles on dry sand just sit on top, and the treat doesn't move. New Caledonian crows learned quickly to pick water over sand, and heavy objects over light ones. But when two tubes were secretly joined under the table, they did no better than guessing. Scientists think that crows learn fast from what they can see working, but may not understand the hidden cause. That is still clever. On the visible tests, they did about as well as children aged five to seven.",
+   "expect": "A 16 mm marble has a volume of about 2.1 ml. Three marbles raise the level by 6 to 7 ml, so the crews should predict 9 or 10 marbles to go from 60 to 80 ml. In 'fewest drops', the largest pebbles usually win. Foam pieces hardly change the level. Crow exam results: water 76%, sinking objects 88%, solid objects 89%, high water 87%, and the hidden U-tube 49%, which is just guessing. For the bucket, a hook on the end of a joined straw nearly always works. Twisting the two pipe cleaners together makes a stiffer hook.",
+   "tips": [
+    "Read the level at eye height, at the bottom of the curve.",
+    "Don't show the results slide until every crew has written its five predictions.",
+    "If you're short of time, run Betty's bucket as a teacher challenge with one tube at the front."
+   ],
+   "extension": "Wide tube or narrow tube? You have six marbles and two tubes with the water at the same height. Which one should the crow choose, and why? (The narrow one: the same volume makes the water rise more. In the real test the crows didn't work this out.)",
+   "home": "Do the crow test with a glass, coins and a bottle top.",
+   "keywords": [
+    [
+     "Volume",
+     "The amount of space that something takes up."
+    ],
+    [
+     "Displacement",
+     "Pushing water out of the way by putting an object in it."
+    ],
+    [
+     "Tool",
+     "An object used to reach a goal, such as getting food."
+    ],
+    [
+     "Prediction",
+     "What you think will happen, and why."
+    ],
+    [
+     "Cause",
+     "The thing that makes something else happen."
+    ]
+   ],
+   "folder": "L04",
+   "extras": [
+    {
+     "file": "crow-school-guide.pdf",
+     "title": "Crow School lab guide",
+     "note": "One per crew. The three jobs, step by step",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Ants on Stilts",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "An ant walks far from home across a bare desert. How does it know when to stop on the way back?",
+   "blurb": "Students become desert ants and count steps with normal, giant and tiny strides. Then they are tricked by a ring of cups, in the same way that a famous wasp was tricked by pine cones.",
+   "learn": [
+    "Explain how an animal can find its way by counting steps or using landmarks.",
+    "Use step length to predict a distance.",
+    "Measure errors and decide which clue was being used."
+   ],
+   "hook": [
+    "Glue stilts on an ant",
+    "Say: \"Scientists once glued tiny stilts to ants' legs. Here's why.\"",
+    "A desert ant walks from its nest to food, 10 m away. While it's at the food, it gets longer legs. Then it walks home.",
+    "Vote by moving: stand at the front if you think it stops short of the nest, in the middle if it stops at the nest, or at the back if it walks past."
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "Ants on stilts: vote with your feet."
+    ],
+    [
+     "6–10",
+     "Briefing",
+     "Set out the 6 m lines and explain the three ways of walking."
+    ],
+    [
+     "10–26",
+     "Be the ant",
+     "Crews count normal steps over 6 m, then take the same number of giant steps and tiny steps. Predict before each test."
+    ],
+    [
+     "26–32",
+     "What the ants did",
+     "Compare the class with the real ants."
+    ],
+    [
+     "32–50",
+     "The wasp test",
+     "In pairs, students remember the place of a hidden 'nest' among four cups. Sometimes the cups move."
+    ],
+    [
+     "50–57",
+     "Which clue?",
+     "Reveal what the real wasp did, then add up the class results. Were people using the cups, the edge of the page or something else?"
+    ],
+    [
+     "57–60",
+     "Exit ticket",
+     "Exit ticket and crew points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Measuring tapes, 10 m if possible",
+     "6",
+     "Metre sticks also work"
+    ],
+    [
+     "Masking tape",
+     "1 roll",
+     "A start line, and a mark at 6 m"
+    ],
+    [
+     "Blank A3 paper",
+     "12 sheets",
+     "One per pair. No lines or grid"
+    ],
+    [
+     "Paper cups",
+     "48",
+     "Four per pair"
+    ],
+    [
+     "Small coins or counters",
+     "12",
+     "The 'nest'"
+    ],
+    [
+     "Rulers",
+     "12",
+     "30 cm"
+    ],
+    [
+     "Wasp test guides",
+     "12",
+     "One per pair"
+    ]
+   ],
+   "before": [
+    "Find a clear run of at least 11 m: a hall, a corridor or the yard. Mark a start line and a line at 6 m for each crew.",
+    "Put the A3 paper, four cups, a coin and a ruler out for each pair.",
+    "Print the wasp test guides.",
+    "Keep the worksheets back until after the vote. They give the results for the ants and the wasp."
+   ],
+   "safety": [
+    "Clear the walking lanes. One walker per lane, and keep your eyes open and looking ahead.",
+    "No running or leaping. A giant step is a long walking stride.",
+    "A student who uses a wheelchair can count wheel pushes, or run the measuring. The maths is the same.",
+    "No live insects are used. In the real study some ants had their legs shortened. Mention this honestly if students ask about the stumps. It would be a fair thing to debate."
+   ],
+   "explain": "A desert ant has few landmarks, so it keeps track of its direction from the sky and its distance by something like counting steps. When scientists made the ants' legs longer at the food, the ants took the same number of steps home, but each step was longer, so they walked about 15 m instead of 10 m. Ants with shortened legs stopped after about 6 m. Other insects use landmarks. In the 1930s Niko Tinbergen put a ring of pine cones around a wasp's nest while she was inside. After she flew off, he moved the ring. She came back to the middle of the ring and not to her nest.",
+   "expect": "Most students take 8 or 9 normal steps to cover 6 m, about 0.7 m each. The same number of giant steps gives about 8 to 10 m. Heel-to-toe steps give about 2 to 2.5 m. The pattern matches the ants: longer legs overshoot and shorter legs stop short. In the wasp test, most errors with unmoved cups are under 3 cm. When the ring moves 10 cm, many students point near the middle of the moved cups, but some notice the trick by using the edge of the page. Both results are useful, because people use several clues at once. Real wasps can too.",
+   "tips": [
+    "Tell walkers to look at the far wall, not at the tape.",
+    "Don't tell the story of the real wasp until the pairs have finished. It gives the game away.",
+    "In the wasp test, the 'wasp' must turn right around. Peeping ruins it.",
+    "If you have no space, do the step test with a finger walking on a 30 cm ruler."
+   ],
+   "extension": "Plan a wasp test that shows whether people use the cups or the edge of the page more. What would you move, and what would you keep the same?",
+   "home": "Test your own steps at home and work out a mystery distance.",
+   "keywords": [
+    [
+     "Navigation",
+     "Finding the way from one place to another."
+    ],
+    [
+     "Landmark",
+     "Something that stays in place and helps you find your way."
+    ],
+    [
+     "Stride",
+     "The distance covered in one step."
+    ],
+    [
+     "Overshoot",
+     "To go past the place you were aiming for."
+    ],
+    [
+     "Mean",
+     "The average: add up the values and divide by how many there are."
+    ]
+   ],
+   "folder": "L05",
+   "extras": [
+    {
+     "file": "wasp-test-guide.pdf",
+     "title": "Wasp test guide",
+     "note": "One per pair",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "The Dog in the Mirror",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 25,
+   "laptops": false,
+   "big": "Most dogs ignore a mirror. Does that mean they don't know themselves, or is it the wrong test?",
+   "blurb": "Crews make a signature smell, then try to tell it from a changed copy and a stranger's. It's a mirror test for noses. Then they design a fair test for their own animal.",
+   "learn": [
+    "Describe the mirror test and what it can and can't show.",
+    "Run a smell test and compare the results with guessing.",
+    "Design a test that suits an animal's senses."
+   ],
+   "hook": [
+    "Would you pass?",
+    "Ask everyone to close their eyes. Say: \"Imagine that somebody has put a dot of paint on your forehead. How would you find out?\"",
+    "Someone will say 'a mirror'. Say: \"In 1970 a scientist tried exactly that with chimpanzees. They looked in the mirror and touched the dot. Dogs don't.\"",
+    "Ask for hands up: \"So dogs don't know that they exist. True, false, or a bad question?\""
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "The dot on your forehead, and a vote about dogs."
+    ],
+    [
+     "6–13",
+     "The mirror test",
+     "See which animals have passed. Spot what's odd about the list."
+    ],
+    [
+     "13–20",
+     "Make a signature",
+     "Each crew mixes its own secret smell and learns it."
+    ],
+    [
+     "20–34",
+     "The smell mirror",
+     "A partner crew changes one pot and swaps in a stranger. Everyone sniffs alone and decides."
+    ],
+    [
+     "34–40",
+     "Were we as good as dogs?",
+     "Score the class against guessing, then see what 36 dogs did."
+    ],
+    [
+     "40–54",
+     "Design a fair test",
+     "Crews read the senses cards and design a self-recognition test for their own animal."
+    ],
+    [
+     "54–60",
+     "Share and exit ticket",
+     "Two crews share a design. Exit ticket and crew points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Small opaque pots with lids",
+     "24",
+     "Four per crew. Small paper cups with foil on top also work"
+    ],
+    [
+     "Cotton wool balls",
+     "24, plus spare",
+     "One in each pot"
+    ],
+    [
+     "Vanilla essence, lemon essence and cold strong coffee",
+     "1 small bottle or cup of each per two crews",
+     "From a supermarket"
+    ],
+    [
+     "Peppermint essence",
+     "1 small bottle",
+     "The 'change'"
+    ],
+    [
+     "Droppers or straws",
+     "18",
+     "One for each liquid, so that the smells don't mix"
+    ],
+    [
+     "Pot labels",
+     "6 sets",
+     "Print and cut"
+    ],
+    [
+     "Senses cards",
+     "1 set of 6",
+     "One card per crew"
+    ]
+   ],
+   "before": [
+    "Check for allergies, asthma and scent sensitivities. Leave out any scent that could be a problem.",
+    "Open a window. Put each liquid in a labelled cup with its own dropper.",
+    "Put a cotton wool ball in every pot.",
+    "Print and cut the pot labels and senses cards."
+   ],
+   "safety": [
+    "Ask about asthma, allergies and migraine before you start. Anyone affected can be the Recorder, sitting near an open window.",
+    "Smell by wafting your hand over the pot. Don't put your nose in it.",
+    "Nothing is tasted. Essences can irritate eyes and skin, so wash your hands afterwards.",
+    "Keep essences away from flames. Many contain alcohol.",
+    "Keep the talk about the animals. Don't let anyone comment on a person's smell."
+   ],
+   "explain": "In the mirror test, an animal gets a mark that it can only see in a mirror. If it touches the mark on its own body, it may know that the reflection is itself. Chimpanzees passed in 1970. Since then a few other species have too, including magpies, and scientists argue about a small fish called the cleaner wrasse. But the test only suits animals that care about how things look. A dog's strongest sense is smell. In 2017 Alexandra Horowitz gave 36 dogs a 'smell mirror': their own scent, and their own scent with something added. They sniffed the changed one for longer. That doesn't prove that dogs think about themselves as we do, but it shows why the test has to fit the animal.",
+   "expect": "By pure guessing, a student gets an average of 1 pot out of 3 right. Most students find the pot with peppermint easily, which often gives them that one and a fair chance at the others. The hard part is telling 'ours' from 'a stranger'. Crews with bold, simple recipes, such as five drops of vanilla and one of coffee, do better than crews with an even mix. A class average near 2 out of 3 is good. Fair-test designs should use the animal's own best sense, change one thing and include something to compare with.",
+   "tips": [
+    "Fresh air resets the nose better than coffee beans do. Leave ten seconds between pots.",
+    "Tell crews to keep their recipe simple and secret.",
+    "If the room gets too smelly, stop after one round. One round is enough."
+   ],
+   "extension": "In the dog study, scientists also gave the dogs the added smell by itself. Why? (To check that the dogs weren't just interested in a new smell.)",
+   "home": "Study the mirror test results and design a fair test for a bat or a dog.",
+   "keywords": [
+    [
+     "Self-recognition",
+     "Knowing that an image, smell or sound is you."
+    ],
+    [
+     "Mark test",
+     "Putting a mark on an animal and seeing whether it uses a mirror to find it."
+    ],
+    [
+     "Sense",
+     "A way of taking in information, such as smell, sight or touch."
+    ],
+    [
+     "Bias",
+     "Something that pushes a result in one direction."
+    ],
+    [
+     "Umwelt",
+     "An animal's own world, made up of what it can sense. Say it 'oom-velt'."
+    ]
+   ],
+   "folder": "L06",
+   "extras": [
+    {
+     "file": "senses-cards.pdf",
+     "title": "Senses cards",
+     "note": "One set for the class. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "pot-labels.pdf",
+     "title": "Pot labels and secret key",
+     "note": "One page per crew",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Hive Mind",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": false,
+   "big": "No ant knows the way, and nobody is in charge. So how does a colony find the shortest path?",
+   "blurb": "Crews become ant colonies and let a cup of counters choose the route. The class also takes on a jar of beans, to see if a crowd can be smarter than its cleverest member.",
+   "learn": [
+    "Explain how simple rules can lead a group to a good answer.",
+    "Collect data over several rounds and describe the trend.",
+    "Say when a crowd is likely to be right, and when it isn't."
+   ],
+   "hook": [
+    "The bean jar",
+    "Hold up a jar of dried beans that you have counted. Everyone writes a guess alone, without a word, and folds it.",
+    "Collect the guesses. Ask a student to put them in order while the lesson goes on.",
+    "Say: \"Somebody in this room will be closest. But I'm betting that the class as a whole will beat nearly all of you.\""
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "The bean jar: silent guesses, folded and collected."
+    ],
+    [
+     "6–12",
+     "Meet the colony",
+     "No ant is in charge. Explain scent trails and the rules of the game."
+    ],
+    [
+     "12–34",
+     "The ant game",
+     "Eight rounds. Each ant draws three counters, follows the majority and tops up the trail."
+    ],
+    [
+     "34–42",
+     "What did the colony decide?",
+     "Work out the percentages and compare all six colonies."
+    ],
+    [
+     "42–50",
+     "Bees and routers",
+     "How a bee swarm picks a home, and how engineers borrowed the idea."
+    ],
+    [
+     "50–57",
+     "Open the jar",
+     "Find the middle guess. How many people did the crowd beat?"
+    ],
+    [
+     "57–60",
+     "Exit ticket",
+     "Exit ticket and crew points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Clear jar of dried beans or pasta, counted",
+     "1",
+     "About 200 to 400. Write the number down and hide it"
+    ],
+    [
+     "Slips of paper",
+     "24",
+     "For the guesses"
+    ],
+    [
+     "Yellow and blue counters or beads",
+     "36 yellow and 14 blue per crew",
+     "The same size, so that nobody can feel the colour. Printed counters are included"
+    ],
+    [
+     "Opaque cups",
+     "6",
+     "The scent cup"
+    ],
+    [
+     "Trail boards (A3)",
+     "6",
+     "One per crew"
+    ],
+    [
+     "Small objects to be the ants",
+     "24",
+     "Four per crew, such as rubbers or bottle tops"
+    ]
+   ],
+   "before": [
+    "Count the beans into the jar. Write the number down and hide it.",
+    "Print the trail boards. If you use the printed counters, copy them on coloured paper and cut them out.",
+    "Put 2 yellow and 2 blue counters in each cup, and the rest in two piles.",
+    "Play two rounds yourself so that you're sure of the rules."
+   ],
+   "safety": [
+    "Nobody eats the beans. Some raw dried beans, such as kidney beans, are poisonous. Pasta is a good swap.",
+    "Pick up dropped counters straight away. They're a slip hazard.",
+    "Clear up every small object at the end."
+   ],
+   "explain": "Ants leave a scent trail as they walk. More scent means that more ants follow it. Ants on a short path get back sooner, so the short path collects scent faster. More ants then choose it, and it gets stronger still. This is called positive feedback. No ant compares the two paths, but the colony ends up choosing. Honeybees do something similar. When a swarm needs a new home, scouts dance for the sites that they find, and once about 15 bees gather at one site, the swarm gets ready to go. A crowd of people can also be clever if everyone guesses alone. Too-high and too-low guesses cancel out, so the middle guess is often close.",
+   "expect": "We ran this game 20,000 times on a computer. After eight rounds, about 4 out of 5 colonies had more yellow counters than blue, and the average cup was about two-thirds yellow. So in a class of six colonies, expect four or five to choose the short path. One or two may get stuck on the long path because of early luck. That happens to real ants too, and it's worth celebrating. For the jar, the middle guess usually beats most individuals, but not always. If the whole class guesses too low, the crowd will be too low as well.",
+   "tips": [
+    "All the ants at the nest draw before anyone adds counters. This matters.",
+    "Keep the cup above eye level when drawing.",
+    "If a colony finishes early, let it play four more rounds and watch the percentage."
+   ],
+   "extension": "Real scent fades. Add a rule: after each round, take out one counter without looking. Does the colony change its mind more easily? When would that be useful?",
+   "home": "Play a small ant colony by yourself, or run a crowd guess at home.",
+   "keywords": [
+    [
+     "Colony",
+     "A large group of animals of one kind that live and work together."
+    ],
+    [
+     "Scent trail",
+     "A line of smell that ants leave for others to follow. The chemical is called a pheromone."
+    ],
+    [
+     "Positive feedback",
+     "When something grows because it has already grown."
+    ],
+    [
+     "Swarm intelligence",
+     "When a group solves a problem that no single member could."
+    ],
+    [
+     "Median",
+     "The middle value when the numbers are in order."
+    ]
+   ],
+   "folder": "L07",
+   "extras": [
+    {
+     "file": "trail-board.pdf",
+     "title": "Ant trail board (A3)",
+     "note": "One per crew",
+     "teacher": false
+    },
+    {
+     "file": "scent-counters.pdf",
+     "title": "Scent counters",
+     "note": "Only if you have no counters or beads. 4 pages on yellow paper and 2 on blue",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "The Animal Summit",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "One grant. Six animals that can't ask for it. Can your evidence win?",
+   "blurb": "Each crew speaks up for the animal it has followed all module. They pitch for one (pretend) grant of €10,000, face a tough question, and vote for the best evidence in the room.",
+   "learn": [
+    "Build an argument from evidence.",
+    "Be honest about what scientists don't know yet.",
+    "Judge a pitch by its evidence and not by how cute the animal is."
+   ],
+   "hook": [
+    "The letter",
+    "Before class, put a copy of the letter from the Animal Minds Fund in an envelope on each crew's desk.",
+    "Let one student read it aloud: one grant of €10,000, six animals, two minutes each. The money has to improve one animal's life or our understanding of its mind.",
+    "Ask: \"Would you give it to the cleverest animal, the one in most need, or the one with the best plan?\""
+   ],
+   "plan": [
+    [
+     "0–4",
+     "Hook",
+     "The letter from the Animal Minds Fund."
+    ],
+    [
+     "4–20",
+     "Build the pitch",
+     "Crews choose a plan, pick their evidence and rehearse once."
+    ],
+    [
+     "20–44",
+     "The Summit",
+     "Six pitches of two minutes, each with one tough question."
+    ],
+    [
+     "44–49",
+     "Secret ballot",
+     "Everybody scores the evidence and votes. You can't vote for your own animal."
+    ],
+    [
+     "49–55",
+     "The result",
+     "Announce the winner. Did evidence win, or did cuteness?"
+    ],
+    [
+     "55–60",
+     "Awards and exit ticket",
+     "Final points, ranks, certificates and exit ticket."
+    ]
+   ],
+   "equipment": [
+    [
+     "Pitch planners",
+     "6",
+     "One per crew. A3 is best"
+    ],
+    [
+     "Tough question cards",
+     "1 set of 6",
+     "For the teacher"
+    ],
+    [
+     "Ballot papers",
+     "24",
+     "Print and cut"
+    ],
+    [
+     "Ballot box",
+     "1",
+     "Any box or bag"
+    ],
+    [
+     "Poster paper and markers",
+     "6 sheets, 6 sets",
+     "Optional"
+    ],
+    [
+     "Timer",
+     "1",
+     "Visible to the class"
+    ]
+   ],
+   "before": [
+    "Print the letter, the pitch planners and the ballot papers.",
+    "Check that every crew has its mind file and its lab notebooks.",
+    "Fill in the certificates and leave the rank blank."
+   ],
+   "safety": [
+    "Farming, zoos and research can be sensitive topics. Some students' families farm or work with animals. Judge ideas and not people.",
+    "The grant is made up. Say so at the start.",
+    "Nobody has to speak to the class. Holding the poster, keeping time or answering the question all count as real jobs."
+   ],
+   "explain": "Scientists can't read an animal's mind. They look at what it does and rule out simpler explanations. The more tests that point the same way, done by different teams, the stronger the case. Clever and important are not the same thing. Many people think that what matters most for how we treat animals is whether they can suffer, and not whether they can solve puzzles. EU law treats animals as sentient, which means able to feel. EU rules on animals in research cover every vertebrate, and also octopuses, squid and their relatives.",
+   "expect": "Strong pitches use two or three studies from the mind file, name a weak point before anyone else does, and ask for something realistic. The pig crew should mention that a second team didn't get the same mirror result. The chimpanzee crew should mention that trained people matched the memory score. The dog crew should be careful with 'guilty looks'. Votes often drift towards dogs, so ask students to look at the evidence score as well as their heart.",
+   "tips": [
+    "Stop every pitch at exactly two minutes. It keeps things fair and lively.",
+    "Read the tough question to the crew as soon as they finish. Give them ten seconds to think.",
+    "If you're short of time, let the audience write scores while the next crew sets up."
+   ],
+   "extension": "Write a real email to somebody who could act on your crew's idea, such as a local councillor, a zoo education officer or the principal. Show it to your teacher before anyone sends it.",
+   "home": "Write a one-page pitch for one animal, using the four checks.",
+   "keywords": [
+    [
+     "Sentient",
+     "Able to feel things, such as pain, fear or pleasure."
+    ],
+    [
+     "Animal welfare",
+     "How well an animal is living: its health, its comfort and its feelings."
+    ],
+    [
+     "Evidence",
+     "Information that helps to show whether a claim is true."
+    ],
+    [
+     "Uncertainty",
+     "What we don't know for sure yet."
+    ],
+    [
+     "Enrichment",
+     "Things that keep an animal's body and mind busy."
+    ]
+   ],
+   "folder": "L08",
+   "extras": [
+    {
+     "file": "letter.pdf",
+     "title": "Letter from the Animal Minds Fund",
+     "note": "One per crew",
+     "teacher": false
+    },
+    {
+     "file": "pitch-planner.pdf",
+     "title": "Pitch planner",
+     "note": "One per crew. A3 is best",
+     "teacher": false
+    },
+    {
+     "file": "tough-questions.pdf",
+     "title": "Tough question cards",
+     "note": "For the teacher. One question for each animal",
+     "teacher": true
+    },
+    {
+     "file": "ballot-papers.pdf",
+     "title": "Ballot papers",
+     "note": "24 votes. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1438 @@
+{
+ "id": "jurassic-lab",
+ "title": "Jurassic Lab",
+ "kind": "module",
+ "icon": "🦕",
+ "blurb": "Eight lessons, one mystery dinosaur. Crews rebuild it, weigh it, clock its speed, work out its dinner and its colour, then open a class museum and give it a name.",
+ "big_idea": "Everything we know about dinosaurs comes from clues, careful measuring and changing our minds.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Teacher guide",
+   "note": "How to run the module, lesson by lesson, with sources",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Shopping list and a list for each lesson",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print and how many",
+   "teacher": true
+  },
+  {
+   "file": "safety-notes.pdf",
+   "title": "Safety and wellbeing notes",
+   "note": "All eight lessons together",
+   "teacher": true
+  },
+  {
+   "file": "field-journal.pdf",
+   "title": "Field journal",
+   "note": "One per student, kept for all eight lessons",
+   "teacher": false
+  },
+  {
+   "file": "role-cards.pdf",
+   "title": "Crew role cards",
+   "note": "One set per crew",
+   "teacher": false
+  },
+  {
+   "file": "leaderboard.pdf",
+   "title": "Leaderboard (A3)",
+   "note": "Class poster for points and ranks",
+   "teacher": false
+  },
+  {
+   "file": "time-ribbon.pdf",
+   "title": "Dinosaur time line (A3)",
+   "note": "What lived when, from Valentia Island to today",
+   "teacher": false
+  },
+  {
+   "file": "support-pack.pdf",
+   "title": "Support pack",
+   "note": "One extra-help page per lesson",
+   "teacher": false
+  },
+  {
+   "file": "keywords.pdf",
+   "title": "Key words list",
+   "note": "Every key word in the module",
+   "teacher": false
+  },
+  {
+   "file": "career-cards.pdf",
+   "title": "Career cards",
+   "note": "Eight jobs that use these skills",
+   "teacher": false
+  },
+  {
+   "file": "fossil-trip.pdf",
+   "title": "Irish fossil trip sheet",
+   "note": "Optional extra: where to see real fossils, and a sheet to fill in",
+   "teacher": false
+  },
+  {
+   "file": "quiz.pdf",
+   "title": "End-of-module quiz",
+   "note": "18 questions",
+   "teacher": false
+  },
+  {
+   "file": "quiz-answers.pdf",
+   "title": "Quiz answers",
+   "note": "Answers and marking",
+   "teacher": true
+  },
+  {
+   "file": "rubric.pdf",
+   "title": "Museum rubric",
+   "note": "For the Lesson 8 galleries",
+   "teacher": false
+  },
+  {
+   "file": "portfolio-reflection.pdf",
+   "title": "Portfolio reflection",
+   "note": "For the TY portfolio",
+   "teacher": false
+  },
+  {
+   "file": "certificate.pdf",
+   "title": "Certificate",
+   "note": "One per student",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "title": "How to Become a Fossil",
+   "topic": "Earth and space",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "Only two dinosaur bones have ever been found in Ireland. Why so few?",
+   "blurb": "Crews press their own fossils, then send 24 animals on a dice journey through 100 million years. Most vanish. Then a delivery arrives from Quarry 9: a new dinosaur with no name.",
+   "learn": [
+    "Describe the main steps that turn a living thing into a fossil.",
+    "Use a dice model to show why fossils are rare.",
+    "Explain why so few dinosaurs have been found in Ireland."
+   ],
+   "hook": [
+    "Every dinosaur in Ireland",
+    "Say: \"I'm going to show you every dinosaur bone ever found in Ireland.\" Hold up two fingers.",
+    "Say: \"That's it. Two bones. Both came from one beach in Co. Antrim, and both are about 200 million years old.\"",
+    "Ask: \"Dinosaurs were around for well over 150 million years. Where did all the rest go?\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Two bones, and the question. Students write their first idea on the worksheet."
+    ],
+    [
+     "5–16",
+     "Press a fossil",
+     "Crews bury pasta shells between slices of bread and press them under books."
+    ],
+    [
+     "16–20",
+     "The four steps",
+     "Go through the fossil diagram and the rules of the game."
+    ],
+    [
+     "20–38",
+     "The fossil game",
+     "Each crew sends 24 animals through five dice rounds in its own habitat."
+    ],
+    [
+     "38–46",
+     "Pool the results",
+     "Put the class results on the board. Which habitat wins? Why?"
+    ],
+    [
+     "46–54",
+     "Dig up your fossil",
+     "Crews open the bread, find the moulds and compare the model with real rock."
+    ],
+    [
+     "54–58",
+     "Quarry 9",
+     "Meet Specimen X, the class's own dinosaur."
+    ],
+    [
+     "58–60",
+     "Exit ticket",
+     "Exit ticket, dig points and field journal."
+    ]
+   ],
+   "equipment": [
+    [
+     "Sliced bread",
+     "18 slices, 3 a crew",
+     "White and brown mixed shows the layers best. Stale is fine"
+    ],
+    [
+     "Dry pasta shells",
+     "6 small handfuls",
+     "Or small seashells"
+    ],
+    [
+     "Greaseproof paper",
+     "12 sheets",
+     "One under and one over each stack"
+    ],
+    [
+     "Heavy books",
+     "About 24",
+     "Four a crew"
+    ],
+    [
+     "Dice",
+     "36",
+     "Six a crew. Fewer will work, but it is slower"
+    ],
+    [
+     "Counters",
+     "144, 24 a crew",
+     "Dried beans, buttons or paper squares"
+    ],
+    [
+     "Habitat cards",
+     "1 set of 6",
+     "One card for each crew"
+    ]
+   ],
+   "before": [
+    "Print and cut the habitat cards.",
+    "Count out 24 counters and 6 dice for each crew.",
+    "Check for wheat or gluten allergies. Use modelling clay in place of bread if you need to.",
+    "Give out the field journals. Students keep them for all eight lessons."
+   ],
+   "safety": [
+    "No tasting. The bread and pasta are lab materials today.",
+    "Bread contains gluten. If anyone has coeliac disease or a wheat allergy, use modelling clay for the whole class.",
+    "Pick up dropped dice and beans straight away so that nobody slips.",
+    "Lift books with two hands."
+   ],
+   "explain": "Most dead animals are eaten, scattered or rotted away. To become a fossil, an animal usually has to be buried fast, often by mud or sand in water. Over a very long time, minerals from the water fill the tiny gaps in the bone, and the mud turns to rock. The rock then has to survive being squeezed, melted or worn away. Finally, somebody has to spot the fossil before the weather destroys it. Ireland's problem is its rock. Most of it is too old or too young for dinosaurs. Only about 1% dates from their time, and much of that formed under the sea.",
+   "expect": "On average, 24 animals give about 1 fossil on the river bank, about 1 in the quiet lake or on the sea floor, about 1 in every two games in the desert, and almost never any in the rainforest or on the mountain. With only 24 animals the luck shows, so a crew can easily get 0 or 3. That is why you pool the class results. The rainforest and mountain crews will finish early. Ask them to start again on the river bank and add a second set of results. The bread keeps a clear dent (a mould) where each shell was. It is a good model for burial and pressure. It is a poor model for time and minerals.",
+   "tips": [
+    "Press the bread hard with flat hands for a full minute before the books go on. The dents are much clearer.",
+    "Let the unlucky crews complain. It makes the point better than you can.",
+    "Specimen X and Quarry 9 are invented. Say so when you introduce them: the methods are real, but the animal isn't."
+   ],
+   "extension": "A scientist wants to find fossils of mountain animals. Where would you tell them to look? (Rivers carry bones down to the lowlands, so look there.)",
+   "home": "Play the fossil game with one die and 12 pieces of pasta.",
+   "keywords": [
+    [
+     "Fossil",
+     "The remains or trace of something that lived long ago, kept in rock."
+    ],
+    [
+     "Sediment",
+     "Bits of mud, sand or shell that settle in layers."
+    ],
+    [
+     "Mineral",
+     "A natural solid found in rock and dissolved in water."
+    ],
+    [
+     "Mould",
+     "The empty shape left in rock by a shell or bone."
+    ],
+    [
+     "Palaeontologist",
+     "A scientist who studies fossils."
+    ]
+   ],
+   "folder": "L01",
+   "extras": [
+    {
+     "file": "habitat-cards.pdf",
+     "title": "Habitat cards",
+     "note": "One card per crew. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Bone Puzzle",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 25,
+   "laptops": false,
+   "big": "How do you put a skeleton together when there's no picture on the box?",
+   "blurb": "Bones arrive from Quarry 9 in three boxes, one at a time. Crews build, change their minds and build again. One bone doesn't belong, and one has fooled real scientists.",
+   "learn": [
+    "Use the shape of a bone to work out where it goes.",
+    "Change an idea when new evidence arrives.",
+    "Explain why famous dinosaurs were once built wrongly."
+   ],
+   "hook": [
+    "The spike",
+    "Show slide 2. Say: \"This turned up beside the skull. It's nearly as long as a ruler. What is it?\"",
+    "Take a show of hands: horn, tooth, claw or spike. Write the votes on the board and leave them there.",
+    "Say: \"Smart people have got this wrong before. You'll get the bones in three boxes, like a real dig.\""
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "The spike vote."
+    ],
+    [
+     "6–10",
+     "Bone basics",
+     "What legs, ribs, hips and backbones look like, in people and in dinosaurs."
+    ],
+    [
+     "10–20",
+     "Box 1",
+     "Crews cut out four pieces, lay them on a sheet and sketch their first idea."
+    ],
+    [
+     "20–31",
+     "Box 2",
+     "Seven more pieces. One of them doesn't belong to this animal."
+    ],
+    [
+     "31–42",
+     "Box 3",
+     "The last pieces and a field sketch. Crews fix the skeleton and stick it down."
+    ],
+    [
+     "42–51",
+     "Famous mistakes",
+     "Match four real mistakes to the evidence that put them right."
+    ],
+    [
+     "51–57",
+     "Defend your dinosaur",
+     "Crews tour the room. Was the spike vote right?"
+    ],
+    [
+     "57–60",
+     "Exit ticket",
+     "Exit ticket and dig points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Bone boxes 1, 2 and 3",
+     "6 sets",
+     "Print one-sided at 100%. Put each box in its own envelope"
+    ],
+    [
+     "Field sketch",
+     "6",
+     "Goes inside Box 3"
+    ],
+    [
+     "Large sheet of paper: A2, or two A3s taped together",
+     "6",
+     "The finished skeleton is about 48 cm long"
+    ],
+    [
+     "Scissors",
+     "12",
+     ""
+    ],
+    [
+     "Glue sticks",
+     "6",
+     "Don't hand them out until Box 3"
+    ],
+    [
+     "Famous mistakes cards",
+     "6 sets of 8",
+     "Print and cut"
+    ]
+   ],
+   "before": [
+    "Print six copies of the bone boxes. Put pages 1, 2 and 3 into separate envelopes marked Box 1, Box 2 and Box 3.",
+    "Put a field sketch into each Box 3 envelope.",
+    "Cut up the famous mistakes cards.",
+    "To save time, cut the bones out in advance. Leave a wide edge. There's no need to follow every bump."
+   ],
+   "safety": [
+    "Pass scissors with the handles first. Cut sitting down.",
+    "Keep bags out of the aisles for the gallery tour."
+   ],
+   "explain": "All animals with backbones share the same basic plan. Thigh bones are thick because they carry weight. Ribs curve around the heart and lungs. Neck and tail bones get smaller towards the end. Scientists use these patterns to rebuild animals that nobody has ever seen. When a bone is found alone, they have to guess, and a guess can be wrong. Bones that are still joined together in the rock are the best evidence.",
+   "expect": "Box 1 has the skull, ribcage, end of the tail and the spike. Many crews will put the spike on the nose, because it was found beside the skull. Box 2 adds the neck, legs and first part of the tail, plus a turtle shell that doesn't belong. Turtles live in rivers, so their shells end up in the same mud. Box 3 has the hips, feet and arms. Its field sketch shows the spike still joined to the hand, so it is a thumb claw. The finished animal stands on two legs with its back level and its tail off the ground.",
+   "tips": [
+    "Don't confirm anything until Box 3 is open. Just ask: \"What makes you think that?\"",
+    "Let crews keep their Box 1 sketch, however strange it is. It's the best evidence of learning in the whole lesson.",
+    "If time is short, cut out the pieces before class and skip the tour."
+   ],
+   "extension": "Pick one of your own bones and imagine that it was found alone in 67 million years. What wrong animal could someone build from it?",
+   "home": "Work out what three mystery bones do, then draw a wrong dinosaur on purpose.",
+   "keywords": [
+    [
+     "Skeleton",
+     "All the bones of an animal."
+    ],
+    [
+     "Vertebra",
+     "One of the bones in a backbone. More than one are vertebrae."
+    ],
+    [
+     "Femur",
+     "The thigh bone."
+    ],
+    [
+     "Joint",
+     "A place where two bones meet."
+    ],
+    [
+     "Reconstruction",
+     "A model or drawing of an animal, built from evidence."
+    ]
+   ],
+   "folder": "L02",
+   "extras": [
+    {
+     "file": "bone-boxes.pdf",
+     "title": "Bone boxes 1, 2 and 3",
+     "note": "One set per crew. Print at 100%, one-sided, and put each box in its own envelope",
+     "teacher": false
+    },
+    {
+     "file": "field-sketch.pdf",
+     "title": "Field sketch for Box 3",
+     "note": "One per crew, inside the Box 3 envelope. Hidden from students online, because it gives away the surprise",
+     "teacher": true
+    },
+    {
+     "file": "famous-mistakes.pdf",
+     "title": "Famous mistakes cards",
+     "note": "One set per crew. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Weigh a Dinosaur",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 15,
+   "laptops": false,
+   "big": "How can you weigh an animal that died 67 million years ago?",
+   "blurb": "Crews build Specimen X in modelling clay, sink it in water and turn the reading into a real weight. Then they find out why nobody will ever meet a giant ant.",
+   "learn": [
+    "Use a scale model and water to find a volume.",
+    "Explain why something twice as long is eight times as heavy.",
+    "Compare several results and say how certain they are."
+   ],
+   "hook": [
+    "Twice as big",
+    "Hold up one sugar cube or centimetre cube. Say: \"This is a dinosaur. A baby. It grows until it's twice as long.\"",
+    "Ask: \"How many cubes do I need now?\" Take guesses. Most people say two or four.",
+    "Build it: 2 long, 2 wide and 2 high. Count them out loud: eight. Say: \"Twice as long, eight times as heavy.\""
+   ],
+   "plan": [
+    [
+     "0–7",
+     "Hook",
+     "Build the bigger cube. Students fill in the cube table."
+    ],
+    [
+     "7–11",
+     "Briefing",
+     "How to use the template, and how to read the water level."
+    ],
+    [
+     "11–31",
+     "Build the model",
+     "Crews make Specimen X in clay, matching the outline and the thickness circles."
+    ],
+    [
+     "31–39",
+     "Sink it",
+     "Squash the model into lumps, drop them in water and read the rise."
+    ],
+    [
+     "39–48",
+     "Do the sum",
+     "Turn ml into kg. Put all six answers on the board."
+    ],
+    [
+     "48–55",
+     "How sure are we?",
+     "Look at the spread, then compare with real dinosaurs."
+    ],
+    [
+     "55–60",
+     "Exit ticket and tidy up",
+     "Dry the clay, wipe the benches, exit ticket."
+    ]
+   ],
+   "equipment": [
+    [
+     "Oil-based modelling clay",
+     "About 600 g, 100 g a crew",
+     "Plasticine type. It must not dissolve in water"
+    ],
+    [
+     "250 ml measuring cylinders",
+     "6",
+     "Wide ones are easiest. Or use a jug marked in ml"
+    ],
+    [
+     "Water",
+     "About 100 ml a crew",
+     "At room temperature"
+    ],
+    [
+     "Rulers",
+     "6",
+     ""
+    ],
+    [
+     "Calculators",
+     "12",
+     ""
+    ],
+    [
+     "Sugar cubes or centimetre cubes",
+     "27",
+     "For the hook"
+    ],
+    [
+     "Paper towels and trays",
+     "6 of each",
+     ""
+    ],
+    [
+     "Body template",
+     "6",
+     "Print at 100%. Check the 10 cm line with a ruler"
+    ]
+   ],
+   "before": [
+    "Print the template at 100%, not 'fit to page'. Measure the 10 cm check line.",
+    "Warm the clay in your hands or near a heater, so that it's easy to roll.",
+    "Try the sinking step once, to check that a lump fits down your measuring cylinder.",
+    "Draw a table for the six crews' results on the board."
+   ],
+   "safety": [
+    "Wipe up water straight away.",
+    "Plastic cylinders are safer than glass. If you use glass ones, slide the clay in gently and keep them away from the edge of the bench.",
+    "Wash hands after using the clay. No tasting.",
+    "We weigh dinosaurs today, not people. Don't compare students' bodies."
+   ],
+   "explain": "Weight depends on volume. If you make an animal twice as long, it is also twice as wide and twice as tall, so its volume goes up 2 × 2 × 2 = 8 times. Our model is 25 times shorter than the real animal, so the real animal has 25 × 25 × 25 = 15,625 times the volume. Animals are mostly water, and 1 litre of water weighs 1 kg, so 1 litre of dinosaur weighs about 1 kg. The strength of a leg depends on how thick it is, and that goes up only 2 × 2 = 4 times. That's why heavy animals need such thick legs.",
+   "expect": "A model that matches the template has a volume of about 43 ml, which gives 43 × 15,625 ÷ 1,000 = about 670 kg. Crews usually land somewhere between 400 and 1,000 kg, depending on how thick they make the body. That spread is the point of the lesson. Published weights vary too. A well-tested method that uses leg bones is typically out by about 25%, and Sophie the Stegosaurus has been put at anything from 1.5 to 6 tonnes. Accept any answer that follows from the crew's own reading.",
+   "tips": [
+    "Models that are too fat are the usual problem. Ask crews to check the thickness circles at three places.",
+    "The model has to go in as lumps. Take a last look at it first. The volume doesn't change when you squash it, and that's a good question to ask.",
+    "Trapped air makes the reading too big. Roll the lumps firmly.",
+    "To save time, build only the body and tail, then add four thin sausages for the legs and arms."
+   ],
+   "extension": "An ant can carry many times its own weight. Would a giant ant, 1,000 times longer, be super strong? (No. It would weigh 1,000 × 1,000 × 1,000 times more, but its legs would be only 1,000 × 1,000 times stronger. It couldn't stand up.)",
+   "home": "Do the cube puzzle with sugar cubes or drawings, then weigh a dinosaur on paper.",
+   "keywords": [
+    [
+     "Volume",
+     "How much space something takes up. We measure it in ml or litres."
+    ],
+    [
+     "Scale model",
+     "A copy that is smaller or bigger than the real thing, with the same shape."
+    ],
+    [
+     "Density",
+     "How heavy something is for its size."
+    ],
+    [
+     "Displacement",
+     "The rise in water when you put something in it."
+    ],
+    [
+     "Estimate",
+     "A sensible answer worked out from the information you have."
+    ]
+   ],
+   "folder": "L03",
+   "extras": [
+    {
+     "file": "body-template.pdf",
+     "title": "Body template",
+     "note": "One per crew. Print at 100%",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Footprint Speed Trap",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": false,
+   "big": "Could you outrun Specimen X?",
+   "blurb": "Students walk and jog through a speed trap, find the link between stride and speed, and then clock four dinosaurs from their tracks. One set looks like a chase. Is it?",
+   "learn": [
+    "Measure a stride and use it to work out a speed.",
+    "Test a method on people before using it on dinosaurs.",
+    "Explain what a trackway can and can't tell us."
+   ],
+   "hook": [
+    "The silent clue",
+    "Before class, tape one paper footprint, 40 cm long, on the floor inside the door.",
+    "Ask: \"What can you tell me about the animal that left this?\" Collect ideas.",
+    "Tape down a second print 1.3 m ahead of it, and then a third. Ask: \"What can you tell me now?\" The answer is that you can start to work out its speed."
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "One footprint, then three."
+    ],
+    [
+     "6–11",
+     "Stride and speed",
+     "What a stride is, and how to measure it."
+    ],
+    [
+     "11–29",
+     "The human speed trap",
+     "Volunteers walk and jog 10 metres. Crews time them, count strides and check the speed finder."
+    ],
+    [
+     "29–46",
+     "Clock four dinosaurs",
+     "Crews measure the track maps and find each speed."
+    ],
+    [
+     "46–54",
+     "Was it a chase?",
+     "Crews judge two sets of tracks at the same river."
+    ],
+    [
+     "54–57",
+     "Could you outrun it?",
+     "Compare the speeds with people and animals today."
+    ],
+    [
+     "57–60",
+     "Exit ticket",
+     "Exit ticket and dig points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Measuring tapes, 10 m or longer",
+     "2",
+     "Or a trundle wheel"
+    ],
+    [
+     "Stopwatches",
+     "6",
+     "School stopwatches, not phones"
+    ],
+    [
+     "Masking tape",
+     "2 rolls",
+     "To mark the start and finish lines"
+    ],
+    [
+     "Rulers marked in mm",
+     "12",
+     ""
+    ],
+    [
+     "Calculators",
+     "12",
+     ""
+    ],
+    [
+     "Track maps",
+     "6 sets",
+     "Print at 100%"
+    ],
+    [
+     "Speed finder",
+     "6",
+     "One a crew"
+    ],
+    [
+     "Paper footprints, 40 cm long",
+     "3",
+     "Trace the shape from the slide onto scrap card"
+    ]
+   ],
+   "before": [
+    "Book a hall, corridor or dry yard. You need a straight 14 m: 10 m to measure and 2 m at each end.",
+    "Mark the start and finish lines with tape.",
+    "Print the track maps at 100%, and check the 1 metre bar: it should be 40 mm long.",
+    "Cut out three paper footprints for the hook and tape down all the edges."
+   ],
+   "safety": [
+    "Walk and jog only. No sprinting. Leave at least 2 m clear at each end, and check that the floor is dry.",
+    "Volunteers only. Nobody has to run or be measured. Crews without a volunteer can use the sample results on the speed finder.",
+    "Students who can't or don't wish to run can time, measure or call the start. Wheelchair users can take the timing lead, or the class can talk about why the method works only for legs.",
+    "Shoelaces tied, bags out of the lane, one runner at a time."
+   ],
+   "explain": "When you speed up, your strides get longer. An animal with long legs takes longer strides at the same speed, so scientists divide the stride by the height of the hip. If the answer is under 2, the animal was walking. Over about 2.9, it was running. In 1976 the zoologist R. McNeill Alexander used living animals, from small mammals to horses, to turn this into a speed. For dinosaurs, a rough rule says that the hip was about 4 times as high as the footprint is long.",
+   "expect": "People walk at about 5 km/h and jog at 8 to 12 km/h. The speed finder should land within a few km/h of the stopwatch, and it's usually closer for walking. Track maps: A (Specimen X, quarry floor) has a 40 cm foot, a 2.6 m stride and a hip at 1.6 m. Stride ÷ hip is 1.6, so it was walking at about 8 km/h. B (Specimen X, river bank) has a 40 cm foot, a 4.8 m stride and a hip at 1.6 m. Stride ÷ hip is 3.0, so it was running at about 22 km/h. C (Long-necked plant-eater) has a 75 cm foot, a 3.0 m stride and a hip at 3.0 m. Stride ÷ hip is 1.0, so it was walking at about 5 km/h. D (Small two-legged dinosaur) has a 20 cm foot, a 2.5 m stride and a hip at 0.8 m. Stride ÷ hip is 3.1, so it was running at about 17 km/h. The chase: we can't tell. The tracks could have been made hours apart. If both sets were made at the same time, the smaller animal was slower.",
+   "tips": [
+    "A stride is left heel to left heel. Many students measure a step, left to right, and get half the answer. Check this early.",
+    "Outdoors in Ireland? Have a corridor as a back-up. Tape works badly on wet ground.",
+    "The human test isn't just a warm-up. It's how we find out whether the method can be trusted."
+   ],
+   "extension": "Use the full formula: speed in m/s = 0.25 × √9.81 × stride¹·⁶⁷ × hip⁻¹·¹⁷, with both lengths in metres. Check it against the speed finder for track A.",
+   "home": "Measure your own stride, or use our sample, then clock a dinosaur on paper.",
+   "keywords": [
+    [
+     "Stride",
+     "The distance from one footprint to the next print of the same foot."
+    ],
+    [
+     "Trackway",
+     "A line of footprints left by one animal."
+    ],
+    [
+     "Speed",
+     "How far something travels in a certain time."
+    ],
+    [
+     "Hip height",
+     "How high the top of the leg is above the ground."
+    ],
+    [
+     "Trace fossil",
+     "A sign that an animal left behind, such as a footprint, burrow or dropping."
+    ]
+   ],
+   "folder": "L04",
+   "extras": [
+    {
+     "file": "track-maps.pdf",
+     "title": "Track maps",
+     "note": "One set per crew. Print at 100%",
+     "teacher": false
+    },
+    {
+     "file": "speed-finder.pdf",
+     "title": "Speed finder",
+     "note": "One per crew",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Teeth and Dinner",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "What did Specimen X eat, and how can its teeth tell us?",
+   "blurb": "Crews test five everyday tools on four pretend foods to find out what each kind of tooth does best. Then they match real jaws to real dinners and open Specimen X's mouth.",
+   "learn": [
+    "Link the shape of a tooth to the job that it does.",
+    "Run a fair test and score the results.",
+    "Use more than one kind of evidence to work out an animal's diet."
+   ],
+   "hook": [
+    "The wrong tool",
+    "Hold up a comb and a slippery wet sponge 'fish'. Ask a volunteer to pick up the fish using only the comb.",
+    "Now hand them a leafy twig and the same comb. It strips the leaves in one pull.",
+    "Say: \"The comb didn't get better. The dinner changed. Teeth are tools, so what do they tell us?\""
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "The comb, the fish and the twig."
+    ],
+    [
+     "6–10",
+     "Five kinds of teeth",
+     "Look at the tooth shapes and the test rules."
+    ],
+    [
+     "10–32",
+     "The tooth test",
+     "Crews try five tools on four foods and score each one from 0 to 3."
+    ],
+    [
+     "32–37",
+     "Tool to tooth",
+     "Match each tool to the tooth that it copies."
+    ],
+    [
+     "37–48",
+     "Jaw line-up",
+     "Crews read six jaw cards and write a menu for each animal."
+    ],
+    [
+     "48–56",
+     "Open wide, Specimen X",
+     "Use the teeth, the snout and one more clue to find its dinner."
+    ],
+    [
+     "56–60",
+     "Exit ticket and tidy up",
+     "Bin the plants, wipe the benches, exit ticket."
+    ]
+   ],
+   "equipment": [
+    [
+     "Combs",
+     "6",
+     "Wide-toothed combs work best"
+    ],
+    [
+     "Kitchen tongs",
+     "6",
+     "Wrap the tips in rough tape or sandpaper"
+    ],
+    [
+     "Serrated plastic knives",
+     "6",
+     "Picnic knives"
+    ],
+    [
+     "Scissors",
+     "6",
+     ""
+    ],
+    [
+     "Flat stones or tiles",
+     "12, 2 a crew",
+     "Rough on one side. A pestle and mortar also works"
+    ],
+    [
+     "Leafy twigs, such as rosemary",
+     "30 sprigs, 5 a crew",
+     "Not yew, laurel, ivy or anything you can't identify"
+    ],
+    [
+     "Cabbage leaves",
+     "6 large",
+     "The 'tough plant'"
+    ],
+    [
+     "Wet kitchen sponges cut into fish shapes",
+     "6",
+     "Add a drop of washing-up liquid to make them slippery"
+    ],
+    [
+     "Thick felt or folded sponge cloth",
+     "6 pieces",
+     "The 'meat'"
+    ],
+    [
+     "Trays and timers",
+     "6 of each",
+     "School stopwatches"
+    ],
+    [
+     "Jaw cards",
+     "6 sets",
+     "Print and cut"
+    ]
+   ],
+   "before": [
+    "Cut the sponges into fish shapes and wet them with a drop of washing-up liquid.",
+    "Share the tools and foods into six trays.",
+    "Print and cut the jaw cards. Keep page 2, the skull, for minute 48.",
+    "Keep the last slide hidden until minute 48."
+   ],
+   "safety": [
+    "No tasting, even though some of the foods are real.",
+    "Use only plants that you're sure of. Rosemary is ideal. Yew and laurel are poisonous.",
+    "Plastic knives and scissors stay on the bench. Cut away from your hand.",
+    "Wipe up soapy water. Wash hands at the end."
+   ],
+   "explain": "Teeth are tools, and their shape shows the job that they do. A curved tooth with a saw edge slices meat, like a steak knife. A smooth cone stabs and grips a slippery fish, but doesn't cut it. Leaf-shaped teeth crop soft plants. Pencil-shaped teeth rake leaves from branches. Hundreds of teeth packed together make a rough surface that grinds tough plants. Scientists don't rely on teeth alone. They also look for scratches on the teeth, food in the stomach and fossil droppings.",
+   "expect": "The comb scores best on the twig. The rough tongs score best on the slippery fish. The serrated knife scores best on the felt 'meat'. Scissors do well on cabbage and felt. The stones mash the cabbage and do badly on nearly everything else. Scores will vary, but the pattern is usually clear. Specimen X has cone-shaped teeth with no saw edge, a long narrow snout and fish scales in its stomach area, so it ate mostly fish. The large thumb claw may have helped to hook them. Baryonyx is the closest real match.",
+   "tips": [
+    "Agree what 0, 1, 2 and 3 mean before you start. The scale is on the worksheet.",
+    "30 seconds a test is plenty. Call the changes out loud so that every crew finishes.",
+    "If someone says that it could have eaten other things as well, they're right. Baryonyx had bones of a young Iguanodon inside it too."
+   ],
+   "extension": "Look at your own teeth with your tongue. Which are the cutters, the stabbers and the grinders? What does that say about what humans eat?",
+   "home": "Test three kitchen tools on three foods, then read a jaw.",
+   "keywords": [
+    [
+     "Carnivore",
+     "An animal that eats other animals."
+    ],
+    [
+     "Herbivore",
+     "An animal that eats plants."
+    ],
+    [
+     "Serrated",
+     "Having a saw-like edge."
+    ],
+    [
+     "Adaptation",
+     "A feature that helps an animal to live where and how it does."
+    ],
+    [
+     "Coprolite",
+     "A fossil dropping."
+    ]
+   ],
+   "folder": "L05",
+   "extras": [
+    {
+     "file": "jaw-cards.pdf",
+     "title": "Jaw cards",
+     "note": "One set per crew. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "What Colour Was It?",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "Nobody has ever seen a living T. rex. So how can we know the colour of any dinosaur?",
+   "blurb": "For a few dinosaurs, scientists really do know. Crews read microscopic colour clues to paint Specimen X, then test a trick that makes animals disappear in plain sight.",
+   "learn": [
+    "Explain how tiny shapes in fossils can show colour.",
+    "Measure shapes and use a rule to sort them.",
+    "Test how a dark back and pale belly help an animal to hide."
+   ],
+   "hook": [
+    "Ten-second T. rex",
+    "Say: \"You have ten seconds. Pick the colour that T. rex was.\" Students hold up a colouring pencil.",
+    "Look around the room. Say: \"Mostly green and brown. Why? Because that's how films and toys paint it.\"",
+    "Say: \"For T. rex, nobody knows. But for some dinosaurs, we do. And the evidence is far too small to see.\""
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "Ten-second T. rex."
+    ],
+    [
+     "6–12",
+     "The colour code",
+     "What melanosomes are, and the rule for reading them."
+    ],
+    [
+     "12–28",
+     "The colour lab",
+     "Crews measure five samples from Specimen X and work out each colour."
+    ],
+    [
+     "28–36",
+     "Paint it",
+     "Colour Specimen X using the evidence, and label each part."
+    ],
+    [
+     "36–52",
+     "The vanishing trick",
+     "Build two paper animals and test them under a light."
+    ],
+    [
+     "52–57",
+     "How sure are we?",
+     "Sort what we know from what we've guessed."
+    ],
+    [
+     "57–60",
+     "Exit ticket",
+     "Exit ticket and dig points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Sample sheets",
+     "6",
+     "Print at 100%. Black and white is fine"
+    ],
+    [
+     "Rulers marked in mm",
+     "12",
+     ""
+    ],
+    [
+     "Calculators",
+     "12",
+     ""
+    ],
+    [
+     "Colouring pencils, including red-brown and black",
+     "6 sets",
+     ""
+    ],
+    [
+     "Colouring sheet",
+     "24",
+     "One each"
+    ],
+    [
+     "Kitchen roll tubes, or rolled card",
+     "12, 2 a crew",
+     ""
+    ],
+    [
+     "Plain grey or brown paper",
+     "About 18 A4 sheets",
+     "Three a crew: two to cover the tubes and one for the backdrop"
+    ],
+    [
+     "Soft pencils and white chalk",
+     "6 of each",
+     "For the dark back and the pale belly"
+    ],
+    [
+     "Lamps or torches",
+     "6",
+     "Shine from straight above. LED lamps stay cool"
+    ],
+    [
+     "Tape",
+     "6 rolls",
+     ""
+    ]
+   ],
+   "before": [
+    "Print the sample sheets at 100%. Check the scale bar: it should be 20 mm long.",
+    "Make one pair of paper animals yourself, so that you know how dark to shade.",
+    "Find a spot where the main light comes from above. A dim room with one lamp works best."
+   ],
+   "safety": [
+    "Don't look straight into the lamp or torch. LED lamps are best. Old bulbs get hot.",
+    "Keep cables away from walkways.",
+    "Not everyone sees colour the same way. Label pencils with their colour names, and pair up for the colouring."
+   ],
+   "explain": "The colour of hair and feathers comes partly from tiny grains called melanosomes. Long, sausage-shaped ones make black and grey. Short, round ones make red-brown. In a few very well-kept fossils the grains are still there, and scientists can see their shape with a powerful microscope. In 2010, a team that included a scientist from University College Dublin showed that a small feathered dinosaur, Sinosauropteryx, had an orange-brown and white striped tail. Many animals also have a dark back and a pale belly. Sunlight brightens the back and leaves the belly in shadow, so the two cancel out and the animal looks flat. This is called countershading.",
+   "expect": "Long samples have a length of about 20 mm and a width of about 6 mm, so length ÷ width is about 3.3. Round ones are about 10.5 mm by 8 mm, which gives about 1.3. So the crest was black or grey, the back and dark tail bands were red-brown, and the belly and light tail bands were white or very pale. In the vanishing trick, the plain tube shows a clear bright top and dark underside. The shaded one, with its dark side up, looks flatter and is harder to see from 3 m away. Turn it upside down and it stands out more than ever.",
+   "tips": [
+    "Seeing no melanosomes might mean white, or might mean that they rotted away. Praise anyone who spots this.",
+    "For the trick, shade gradually from dark at the top to nothing halfway down. A hard line spoils it.",
+    "Real scientists use far more samples and more tests than we do here. Our rule is a simple version."
+   ],
+   "extension": "Some feathers, such as a magpie's, look shiny blue and green without any blue or green pigment. Find out how. (Thin layers in the feather bend and reflect the light. A dinosaur called Microraptor probably had shiny black feathers.)",
+   "home": "Read three samples, then hunt for pale bellies in photos, books or your garden.",
+   "keywords": [
+    [
+     "Melanosome",
+     "A tiny grain in hair, skin or feathers that holds colour."
+    ],
+    [
+     "Pigment",
+     "A substance that gives something its colour."
+    ],
+    [
+     "Microscope",
+     "An instrument that makes tiny things look bigger."
+    ],
+    [
+     "Camouflage",
+     "Colours or patterns that help an animal to hide."
+    ],
+    [
+     "Countershading",
+     "A dark back and a pale belly, which make an animal look flat."
+    ]
+   ],
+   "folder": "L06",
+   "extras": [
+    {
+     "file": "sample-sheet.pdf",
+     "title": "Samples from Specimen X",
+     "note": "One per crew. Print at 100%",
+     "teacher": false
+    },
+    {
+     "file": "colouring-sheet.pdf",
+     "title": "Paint Specimen X",
+     "note": "One per student",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Who Survived?",
+   "topic": "Environment",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "A rock from space ended the age of the dinosaurs. So why are there still crocodiles, turtles and robins?",
+   "blurb": "This isn't about what killed the dinosaurs. It's about who made it. Crews guide eight animals through ten terrible years, pool the results and then design the perfect survivor.",
+   "learn": [
+    "Explain how losing sunlight can break a food chain.",
+    "Use a model to find out what the survivors had in common.",
+    "Explain why birds are living dinosaurs."
+   ],
+   "hook": [
+    "The empty shop",
+    "Hold up a lunchbox. Say: \"Every shop closes today. They open again in two years. This is all you have.\"",
+    "Ask: \"Who in nature would be fine? Who's in trouble first?\" Take quick answers.",
+    "Say: \"66 million years ago, this happened to the whole planet. About three in every four species died out. We want to know about the other one.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The empty shop."
+    ],
+    [
+     "5–11",
+     "Meet the eight",
+     "Crews read the animal cards and predict who will survive."
+    ],
+    [
+     "11–31",
+     "Ten terrible years",
+     "Five rounds. Crews take away counters and roll for luck."
+    ],
+    [
+     "31–38",
+     "Pool the results",
+     "Six crews, six planets. Who survived on most of them?"
+    ],
+    [
+     "38–52",
+     "Design a survivor",
+     "Crews spend 10 points on body, food and home, then test it in the same five rounds."
+    ],
+    [
+     "52–57",
+     "Specimen X",
+     "Read the rock layers from Quarry 9. How does its story end?"
+    ],
+    [
+     "57–60",
+     "Exit ticket",
+     "Exit ticket and dig points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Animal cards",
+     "6 sets of 8",
+     "Print and cut"
+    ],
+    [
+     "Counters",
+     "150, 25 a crew",
+     "Buttons, beans or paper squares"
+    ],
+    [
+     "Dice",
+     "6 or more",
+     ""
+    ],
+    [
+     "Event cards",
+     "1 set for the teacher",
+     "Or use the slides"
+    ],
+    [
+     "Survivor design sheet",
+     "6",
+     ""
+    ],
+    [
+     "Colouring pencils",
+     "6 sets",
+     ""
+    ]
+   ],
+   "before": [
+    "Print and cut the animal cards.",
+    "Count out 25 counters for each crew. That is 24, plus 1 spare.",
+    "Draw a table of the eight animals and six crews on the board."
+   ],
+   "safety": [
+    "Extinction can bring up worries about climate change. Leave time for questions, and point out that people today can see problems coming and act.",
+    "The hook is about shops closing. Be careful if any student has money or food worries. You could use 'every fridge in the world stops' instead."
+   ],
+   "explain": "An asteroid about 10 km wide hit Mexico about 66 million years ago. Dust and soot blocked the Sun, perhaps for years. Without light, plants stopped growing. Plant-eaters starved, and then so did the animals that ate them. Big animals need the most food, so they were hit hardest. Animals did better if they were small, sheltered in burrows or water, or ate things that don't need fresh plants, such as seeds, insects and rotting leaves. One group of dinosaurs made it through: small birds with beaks. Every bird alive today comes from them.",
+   "expect": "With average luck, T. rex dies out in round 3, Triceratops in round 2 and Specimen X in round 3. The toothed tree bird lasts until round 5 or just before. The crocodile, turtle, ground bird and burrowing mammal usually survive. The chance of survival is about 96% for the turtle and the mammal, and about 80% for the crocodile and the ground bird. A roll of 1 can change that, so one or two crews will lose a likely survivor. That's worth discussing: real extinctions also involve luck. In the real world, about 75% of species died out.",
+   "tips": [
+    "Read each event slowly and give crews time to argue about which cards it hits.",
+    "Remind crews to roll for luck once for every living animal in every round.",
+    "A few students may know The Great Dinosaur Whodunnit. That lesson asks what did it. This one asks who lived, and why."
+   ],
+   "extension": "Choose an animal that lives in Ireland today. Would it have survived? Work through all five rounds and explain your answer.",
+   "home": "Take four Irish animals through the disaster.",
+   "keywords": [
+    [
+     "Mass extinction",
+     "When a large share of the world's species dies out in a short time."
+    ],
+    [
+     "Food chain",
+     "A list that shows what eats what, starting with a plant."
+    ],
+    [
+     "Species",
+     "One kind of living thing."
+    ],
+    [
+     "Generalist",
+     "An animal that can eat many different foods."
+    ],
+    [
+     "Ancestor",
+     "A relative from long ago."
+    ]
+   ],
+   "folder": "L07",
+   "extras": [
+    {
+     "file": "animal-cards.pdf",
+     "title": "Animal cards",
+     "note": "One set per crew. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "event-cards.pdf",
+     "title": "Event cards",
+     "note": "For the teacher to read out",
+     "teacher": true
+    },
+    {
+     "file": "survivor-design.pdf",
+     "title": "Survivor design sheet",
+     "note": "One per crew",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Class Museum",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": false,
+   "big": "How do you turn eight weeks of evidence into something that a visitor will remember?",
+   "blurb": "Each crew builds one gallery about Specimen X, with something to see, something to do and an honest 'how sure are we?' dial. Then the doors open and the class gives its dinosaur a name.",
+   "learn": [
+    "Choose the best evidence and explain it to other people.",
+    "Say how certain a claim is, and why.",
+    "Work as a crew to finish something on time."
+   ],
+   "hook": [
+    "The boring museum",
+    "Read this out in a flat voice: \"Specimen X. Theropod. Maastrichtian. Mudstone. Do not touch.\"",
+    "Ask: \"Would you stop to look? What would make you stop?\" Collect three ideas on the board.",
+    "Say: \"You have 25 minutes. Then the doors open.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook and briefing",
+     "The boring label. Hand out the gallery jobs."
+    ],
+    [
+     "5–11",
+     "Name the dinosaur",
+     "Each crew builds one name and writes what it means."
+    ],
+    [
+     "11–36",
+     "Build the galleries",
+     "Crews make their display, label, activity and certainty dial."
+    ],
+    [
+     "36–51",
+     "Doors open",
+     "Half of each crew hosts while the other half visits. Swap at minute 43."
+    ],
+    [
+     "51–56",
+     "The vote",
+     "Vote for the best name and the best gallery."
+    ],
+    [
+     "56–60",
+     "Awards",
+     "Final points, ranks and certificates."
+    ]
+   ],
+   "equipment": [
+    [
+     "Large poster paper",
+     "6 to 12 sheets",
+     "Two a crew if you can"
+    ],
+    [
+     "Everything the crews have made",
+     "",
+     "Skeletons, paintings, track maps, bread fossils and so on"
+    ],
+    [
+     "Markers, scissors, glue, tape",
+     "6 sets",
+     ""
+    ],
+    [
+     "Gallery cards",
+     "1 set of 6",
+     "One for each crew"
+    ],
+    [
+     "Label and dial sheet",
+     "6",
+     ""
+    ],
+    [
+     "Museum passport",
+     "24",
+     "One for each visitor"
+    ],
+    [
+     "Name builder",
+     "6",
+     ""
+    ],
+    [
+     "Certificates",
+     "24",
+     ""
+    ]
+   ],
+   "before": [
+    "Get out the work that you've kept from Lessons 1 to 7.",
+    "Print the gallery cards, label sheets, name builders and passports.",
+    "Move the tables to the walls, and number the galleries 1 to 6.",
+    "Invite someone: another class, the principal or the caretaker. Visitors make it real."
+   ],
+   "safety": [
+    "Keep clear paths between the galleries, wide enough for everyone.",
+    "Tape down loose paper on the floor.",
+    "Give quieter students a choice of jobs: host, demonstrator, designer or visitor guide. Nobody has to speak to a crowd."
+   ],
+   "explain": "A good museum label makes one point, in plain words, and helps people to look at the object. Good science also says how sure it is. We have strong evidence that Specimen X walked on two legs, because the bones show it. We have some evidence for its colour. We have none at all for its call. When scientists name a new animal, they often use Greek and Latin words that describe it, or honour a place or a person. The name is official once it has been published with a description.",
+   "expect": "The six galleries are: the bones, the weigh-in, on the move, dinner time, true colours and the last day. Look for a claim, the evidence behind it and a dial that fits. Good dial settings: two legs (very sure), fish-eater (quite sure), weight (roughly), colour (quite sure for the sampled parts), speed (roughly), how the species ended (not sure). Any name is fine if the crew can explain it.",
+   "tips": [
+    "Call the time at 15, 10 and 5 minutes to go. Crews always think that they have longer.",
+    "If you have a double class, use the extra time to build and invite First Years.",
+    "Leave the museum up for open day, or move it to the school library."
+   ],
+   "extension": "Record what a visitor would ask that you can't answer. Write the question on a card and add it to a wall called 'We don't know yet'.",
+   "home": "Make a one-page exhibit about Specimen X.",
+   "keywords": [
+    [
+     "Exhibit",
+     "Something put on show for people to look at and learn from."
+    ],
+    [
+     "Curator",
+     "The person who chooses and looks after what is in a museum."
+    ],
+    [
+     "Evidence",
+     "Information that helps to show whether a claim is true."
+    ],
+    [
+     "Certainty",
+     "How sure we are."
+    ],
+    [
+     "Genus",
+     "The first part of a scientific name. Tyrannosaurus is one."
+    ]
+   ],
+   "folder": "L08",
+   "extras": [
+    {
+     "file": "gallery-cards.pdf",
+     "title": "Gallery cards",
+     "note": "One card per crew. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "name-builder.pdf",
+     "title": "Dinosaur name builder",
+     "note": "One per crew",
+     "teacher": false
+    },
+    {
+     "file": "label-sheet.pdf",
+     "title": "Label and certainty dial",
+     "note": "One per crew",
+     "teacher": false
+    },
+    {
+     "file": "museum-passport.pdf",
+     "title": "Museum passport",
+     "note": "24 passports, two on a page",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  }
+ ]
+}

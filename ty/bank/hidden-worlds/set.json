@@ -1,0 +1,1607 @@
+{
+ "id": "hidden-worlds",
+ "title": "Hidden Worlds",
+ "kind": "module",
+ "icon": "🔬",
+ "blurb": "The Museum of Small Things has fine glass cases and nothing in them. Over eight lessons, teams build a microscope from a drop of water, hunt pond monsters, catch a thief with a pinch of sand and open the museum themselves.",
+ "big_idea": "The world is full of things that are too small to see, and with a lens, some light and careful measuring you can explore them.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Teacher guide",
+   "note": "How to run the module, week by week, with sources",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Shopping list and a list for each lesson",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print and how many",
+   "teacher": true
+  },
+  {
+   "file": "safety-notes.pdf",
+   "title": "Safety and wellbeing notes",
+   "note": "All eight lessons in one place",
+   "teacher": true
+  },
+  {
+   "file": "mystery-answers.pdf",
+   "title": "Mystery slide answers",
+   "note": "All seven pictures, answers and letters",
+   "teacher": true
+  },
+  {
+   "file": "field-notebook.pdf",
+   "title": "Field notebook",
+   "note": "One per student, kept for all eight lessons",
+   "teacher": false
+  },
+  {
+   "file": "role-cards.pdf",
+   "title": "Team role cards",
+   "note": "One set per team",
+   "teacher": false
+  },
+  {
+   "file": "leaderboard.pdf",
+   "title": "Leaderboard (A3)",
+   "note": "Class poster for points and ranks",
+   "teacher": false
+  },
+  {
+   "file": "small-heroes.pdf",
+   "title": "Heroes of the small",
+   "note": "Four true stories with questions",
+   "teacher": false
+  },
+  {
+   "file": "moss-safari.pdf",
+   "title": "Bonus: moss safari",
+   "note": "An extra lesson or club activity: find a tardigrade",
+   "teacher": false
+  },
+  {
+   "file": "support-pack.pdf",
+   "title": "Support pack",
+   "note": "One extra-help page per lesson",
+   "teacher": false
+  },
+  {
+   "file": "keywords.pdf",
+   "title": "Key words list",
+   "note": "Every key word in the module",
+   "teacher": false
+  },
+  {
+   "file": "career-cards.pdf",
+   "title": "Career cards",
+   "note": "Eight jobs that use these skills",
+   "teacher": false
+  },
+  {
+   "file": "quiz.pdf",
+   "title": "End-of-module quiz",
+   "note": "16 questions",
+   "teacher": false
+  },
+  {
+   "file": "quiz-answers.pdf",
+   "title": "Quiz and heroes answers",
+   "note": "Answers and marking",
+   "teacher": true
+  },
+  {
+   "file": "rubric.pdf",
+   "title": "Exhibit and teamwork rubric",
+   "note": "For Opening Night, or the whole module",
+   "teacher": false
+  },
+  {
+   "file": "portfolio-reflection.pdf",
+   "title": "Portfolio reflection",
+   "note": "For the TY portfolio",
+   "teacher": false
+  },
+  {
+   "file": "certificate.pdf",
+   "title": "Certificate",
+   "note": "One per student",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "title": "One Drop",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "Can a single drop of water show you something that your eyes can't see?",
+   "blurb": "Teams build a microscope from a piece of card and a drop of water, then use it to hunt for six secret words that are too small to read.",
+   "learn": [
+    "Build a working lens from a drop of water.",
+    "Measure how many times a lens magnifies.",
+    "Explain how a curved drop makes things look bigger."
+   ],
+   "hook": [
+    "The cloth seller's secret",
+    "Hold up a glass of water. Ask: \"Is there anything in here?\"",
+    "Say: \"In the 1670s a cloth seller called Antonie van Leeuwenhoek put a drop of water behind a tiny bead of glass. He saw animals swimming in it. Nobody on Earth had ever seen them before.\"",
+    "Say: \"Today you build your own. You won't need the glass. You only need the drop.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The cloth seller's secret."
+    ],
+    [
+     "5–12",
+     "The empty museum",
+     "Read out Iris Glass's letter on the slide. Form six teams of four and choose a team name. Hand out the field notebooks."
+    ],
+    [
+     "12–22",
+     "Build",
+     "Everyone builds a drop scope from card, tape and water. One between two."
+    ],
+    [
+     "22–34",
+     "The six secret words",
+     "Teams use their scopes to find and read six words hidden on the target sheet."
+    ],
+    [
+     "34–45",
+     "Measure it",
+     "Pairs measure the magnification of a pinhead drop, a single drop and a hand lens on the grid."
+    ],
+    [
+     "45–51",
+     "How it works",
+     "Go through the diagram. Ask who got the biggest number, and why."
+    ],
+    [
+     "51–57",
+     "Mystery slide and label",
+     "Teams vote on the mystery slide and write their first museum label."
+    ],
+    [
+     "57–60",
+     "Exit ticket",
+     "Exit ticket and discovery points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Drop scope templates (drop-scope.pdf)",
+     "12 scopes",
+     "Print on thin card. Six on a page"
+    ],
+    [
+     "Clear sticky tape",
+     "6 rolls",
+     "The very clear kind works best"
+    ],
+    [
+     "Droppers or pipettes",
+     "12",
+     "A straw also works"
+    ],
+    [
+     "Cups of tap water",
+     "6",
+     ""
+    ],
+    [
+     "Wooden cocktail sticks or pins",
+     "12",
+     "For making a pinhead drop"
+    ],
+    [
+     "Scissors",
+     "12",
+     ""
+    ],
+    [
+     "Hand lenses",
+     "6 to 12",
+     "To compare"
+    ],
+    [
+     "Target sheets (target-sheet.pdf)",
+     "12",
+     "Print at 100% on a good laser printer"
+    ],
+    [
+     "Paper towels",
+     "1 roll",
+     ""
+    ],
+    [
+     "Clear plastic pockets",
+     "12",
+     "Optional. Keep the target sheet dry"
+    ]
+   ],
+   "before": [
+    "Print the target sheet at 100%, not 'fit to page'. Check with a hand lens that you can read the tiny words.",
+    "Print the drop scope templates on card. Cut one out and test it.",
+    "Print a field notebook for each student. They keep it for all eight lessons."
+   ],
+   "safety": [
+    "Never look at the Sun or a bright lamp through any lens, even a drop of water.",
+    "Mop up spills so that nobody slips.",
+    "Take care with scissors, pins and cocktail sticks. Count the pins back in.",
+    "Don't drink the water used in class."
+   ],
+   "explain": "Light bends when it passes from water into air through a curved surface. This is called refraction. A drop of water is curved like the front of a magnifying glass, so it bends light from a tiny object and spreads it over more of your eye. The more curved the drop, the more it bends the light and the more it magnifies. A small drop is more curved than a wide one, because surface tension pulls it into a rounder shape. A lens like this has to be held very close to the object.",
+   "expect": "Most students measure about 2 to 5 times with a single drop held at arm's length, and more when they bring one eye right up to it. A pinhead drop magnifies more, but it shows a smaller area and is harder to focus. A hand lens is usually 2 to 5 times. The six words are SMALL, THINGS, RUN, THE, WHOLE and WORLD. In order, they make a sentence.",
+   "tips": [
+    "Put the tape on top of the card, smooth side up, so that the drop sits on the smooth side.",
+    "If a drop spreads out flat, dry the tape and try again. Greasy or soapy tape gives a flat drop.",
+    "To focus, start with the scope touching the page and lift it very slowly.",
+    "Tell students to rest their elbows on the desk. A shaking hand is the main problem.",
+    "If your printer can't manage the tiny words, let teams use the hand lens as a backup."
+   ],
+   "extension": "What happens if you hang the drop underneath the tape? Try a drop of cooking oil. Does it magnify more or less than water? (Oil bends light a little more than water, but it spreads out flatter, so it usually magnifies less.)",
+   "home": "Make a water lens over a page of small print and compare three sizes of drop.",
+   "keywords": [
+    [
+     "Lens",
+     "A clear, curved shape that bends light."
+    ],
+    [
+     "Refraction",
+     "The bending of light as it passes from one material into another."
+    ],
+    [
+     "Magnification",
+     "How many times bigger something looks."
+    ],
+    [
+     "Surface tension",
+     "The pull that makes water behave as if it has a stretchy skin."
+    ],
+    [
+     "Focus",
+     "The distance at which the picture is sharp."
+    ]
+   ],
+   "folder": "L01",
+   "extras": [
+    {
+     "file": "drop-scope.pdf",
+     "title": "Drop scope templates",
+     "note": "Print on thin card. Six on a page",
+     "teacher": false
+    },
+    {
+     "file": "target-sheet.pdf",
+     "title": "Target sheet",
+     "note": "Tiny words and the 1 mm grid. Print at 100%",
+     "teacher": false
+    },
+    {
+     "file": "mystery-slide.pdf",
+     "title": "Mystery slide",
+     "note": "Optional print of the last slide. One per team",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Licence to Zoom",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 15,
+   "laptops": false,
+   "big": "How do you measure something as thin as a hair?",
+   "blurb": "Students take a driving test on the microscope. Once they have a licence, they use it to measure the width of a single hair.",
+   "learn": [
+    "Set up and focus a microscope safely.",
+    "Work out how wide the circle of view is.",
+    "Use the circle of view to measure a hair in micrometres."
+   ],
+   "hook": [
+    "Thicker or thinner?",
+    "Hold up one hair and one sheet of paper. Ask: \"Which is thicker?\" Everyone votes with their hands.",
+    "Don't give the answer. Say: \"You can't settle this by looking. By the end of class, you'll have a number.\"",
+    "Say: \"But nobody touches a microscope until they've passed the test.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Thicker or thinner? Vote on hair against paper."
+    ],
+    [
+     "5–12",
+     "Theory test",
+     "Go through the parts of the microscope on the slide. Pairs label the diagram on the worksheet."
+    ],
+    [
+     "12–27",
+     "Driving test",
+     "Pairs do the five manoeuvres with the letter e slide. The examiner in each pair ticks the test card, then they swap. Hand out licences."
+    ],
+    [
+     "27–35",
+     "How wide is the view?",
+     "Pairs measure the circle of view with a clear ruler on low power, then work out the other two."
+    ],
+    [
+     "35–49",
+     "Measure a hair",
+     "Pairs tape a hair to a slide and measure it. Teams without enough microscopes use the hair cards."
+    ],
+    [
+     "49–56",
+     "Mystery slide and label",
+     "Add up the class results, settle the vote and look at the mystery slide."
+    ],
+    [
+     "56–60",
+     "Pack up and exit ticket",
+     "Low power, light off, slide out. Exit ticket and points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Light microscopes with 4×, 10× and 40× lenses",
+     "6 to 12",
+     "One per pair is best. One per team works too"
+    ],
+    [
+     "Microscope slides",
+     "24",
+     ""
+    ],
+    [
+     "Clear plastic rulers, marked in mm",
+     "12",
+     "The marks must be on clear plastic"
+    ],
+    [
+     "Newspaper or small print with the letter e",
+     "12 small pieces",
+     ""
+    ],
+    [
+     "Clear sticky tape",
+     "6 rolls",
+     "Holds the hair flat. No cover slips needed"
+    ],
+    [
+     "Hairs",
+     "12",
+     "Fallen or brushed hairs, or use thread, wool or doll's hair"
+    ],
+    [
+     "Driving test cards and licences (test-card.pdf)",
+     "24",
+     "Two on a page"
+    ],
+    [
+     "Hair cards (hair-cards.pdf)",
+     "6 sets",
+     "A backup, and a check"
+    ],
+    [
+     "Calculators",
+     "12",
+     ""
+    ]
+   ],
+   "before": [
+    "Check every microscope: lamp, lenses and focus. Clean the lenses with lens tissue.",
+    "Cut out a small letter e for each pair and tape each one to a slide, the right way up.",
+    "Set every microscope to its lowest power.",
+    "Check what your lenses are. If they aren't 4×, 10× and 40×, use your own numbers in the table."
+   ],
+   "safety": [
+    "Never point a mirror microscope at the Sun. Use a lamp or a bright window away from the Sun.",
+    "Focus by moving the lens and slide apart, not together, so that the slide doesn't crack.",
+    "Sweep up broken glass with a brush and pan. Never use your fingers.",
+    "Carry a microscope with two hands: one on the arm and one under the base.",
+    "Everyone uses a hair of their own choice, or thread instead. Don't pull anyone's hair. Some students cover their hair or have hair loss, so offer thread to everybody. Bin the hairs and wipe the desks at the end."
+   ],
+   "explain": "A microscope uses two lenses. The one near the object makes a bigger picture, and the eyepiece makes that picture bigger again. Multiply the two numbers to get the total magnification. The circle you see is called the field of view. When you magnify 10 times more, you see a circle 10 times narrower. That makes the circle a ruler. If you know that it's 450 micrometres wide and 6 hairs would fit across it, each hair is 450 ÷ 6 = 75 micrometres wide.",
+   "expect": "On 40 times (4× lens and 10× eyepiece) the circle is about 4.5 mm wide. That gives about 1.8 mm at 100 times and 0.45 mm, or 450 micrometres, at 400 times. School microscopes vary, so accept a sensible measurement. Human head hair is mostly between 50 and 100 micrometres wide. Ordinary printer paper is about 100 micrometres thick, so most hairs are a little thinner than paper. The letter e looks upside down and back to front, and it moves the opposite way to the slide.",
+   "tips": [
+    "Most students lose the picture when they change lens. Tell them to put the object in the very middle first.",
+    "On 400 times, use only the fine focus knob.",
+    "If you have only six microscopes, let half the class do the hair cards while the other half does the driving test, then swap at 32 minutes.",
+    "Keep the licences for Lessons 4, 5 and 7. No licence, no microscope."
+   ],
+   "extension": "Are all the hairs on your head the same width? Measure a hair near the root and near the tip. Then compare curly and straight hairs. (Hairs are often thinner at the tip. Curly hair is often oval, so its width depends on which way it lies.)",
+   "home": "Measure things that are too thin for a ruler by stacking them.",
+   "keywords": [
+    [
+     "Objective lens",
+     "The lens beside the object. You turn it to choose the power."
+    ],
+    [
+     "Eyepiece",
+     "The lens that you look through."
+    ],
+    [
+     "Field of view",
+     "The circle that you can see through the microscope."
+    ],
+    [
+     "Micrometre (µm)",
+     "One thousandth of a millimetre."
+    ],
+    [
+     "Estimate",
+     "A sensible measurement when you can't be exact."
+    ]
+   ],
+   "folder": "L02",
+   "extras": [
+    {
+     "file": "test-card.pdf",
+     "title": "Driving test cards and licences",
+     "note": "Two on a page. One card per student",
+     "teacher": false
+    },
+    {
+     "file": "hair-cards.pdf",
+     "title": "Hair cards",
+     "note": "One per team. A backup when microscopes are short",
+     "teacher": false
+    },
+    {
+     "file": "mystery-slide.pdf",
+     "title": "Mystery slide",
+     "note": "Optional print of the last slide. One per team",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Shrink Ray",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "If a virus were the size of a pencil dot, how big would you be?",
+   "blurb": "Teams put twelve tiny things in order, then make everything 10,000 times bigger and build it from paper and string. The virus is a dot. The tardigrade won't fit in the room.",
+   "learn": [
+    "Put tiny objects in order of size.",
+    "Use a scale to turn micrometres into centimetres.",
+    "Say what you can see with your eyes, a light microscope and an electron microscope."
+   ],
+   "hook": [
+    "Line up",
+    "Give each team a set of size cards. Say: \"You have three minutes. Smallest on the left, biggest on the right. Go.\"",
+    "Walk around and look worried. Don't correct anything.",
+    "Say: \"Every team has at least one in the wrong place. Let's find out which.\""
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "Teams put the 12 size cards in order, by guessing."
+    ],
+    [
+     "6–13",
+     "Set the shrink ray",
+     "Explain micrometres and the scale. Give the real sizes. Teams fix their order and count their mistakes."
+    ],
+    [
+     "13–33",
+     "Build it 10,000 times bigger",
+     "Each team works out and builds two objects, one small and one large."
+    ],
+    [
+     "33–43",
+     "The walk of giants",
+     "Lay the models out in a line, in the corridor or hall. Each team has 40 seconds to introduce its two."
+    ],
+    [
+     "43–51",
+     "What can we see?",
+     "Compare eyes, light microscopes and electron microscopes. Students finish the sums."
+    ],
+    [
+     "51–57",
+     "Mystery slide and label",
+     "Vote on the mystery slide and write a museum label."
+    ],
+    [
+     "57–60",
+     "Exit ticket",
+     "Exit ticket and points. Keep the small models for Week 8."
+    ]
+   ],
+   "equipment": [
+    [
+     "Size cards (size-cards.pdf)",
+     "6 sets of 12",
+     "Cut up"
+    ],
+    [
+     "Build cards (build-cards.pdf)",
+     "1 set",
+     "Two cards per team"
+    ],
+    [
+     "Old newspaper or wallpaper",
+     "1 pile",
+     "For the medium models"
+    ],
+    [
+     "String or wool",
+     "About 45 m",
+     "For outlines of the big ones"
+    ],
+    [
+     "Metre sticks or measuring tapes",
+     "6",
+     ""
+    ],
+    [
+     "Scissors, tape, markers",
+     "6 of each",
+     ""
+    ],
+    [
+     "Coloured paper",
+     "12 sheets",
+     ""
+    ],
+    [
+     "Sharp pencil",
+     "1",
+     "For the virus"
+    ]
+   ],
+   "before": [
+    "Print and cut the size cards. Shuffle each set.",
+    "Book the corridor or hall for ten minutes, or push the desks back. The biggest model is 5 m long.",
+    "Cut the string: 13 m for the tardigrade, 12 m for the salt grain, 10 m for the dust mite and 6 m for the paramecium."
+   ],
+   "safety": [
+    "Keep the corridor clear for other people. Lay string flat and pick it all up at the end.",
+    "Nobody stands on chairs or desks.",
+    "If a student is worried about germs, remind them that most bacteria are harmless and many are helpful."
+   ],
+   "explain": "A micrometre is one thousandth of a millimetre. At 10,000 times bigger, one micrometre becomes one centimetre, so the sums are easy: a red blood cell of 7.5 micrometres becomes a disc of 7.5 cm. Your eye can just about pick out something 100 micrometres wide. A good light microscope can separate details about 0.2 micrometres apart, because light waves themselves are about that size. Viruses are smaller than that, so scientists use electron microscopes, which use beams of electrons in place of light.",
+   "expect": "Correct order: flu virus, gut bacterium (E. coli), yeast cell, red blood cell, birch pollen grain, cheek cell, width of a human hair, thickness of a sheet of paper, paramecium, grain of table salt, dust mite, tardigrade. The usual mistakes are putting the virus after the bacterium, and putting pollen or cells above the width of a hair. At this scale the virus is 1 mm, the bacterium is 2 cm, the hair is 75 cm wide and the tardigrade is 5 m. A student who is 1.7 m tall would be 17 km tall. Sizes are typical. Real ones vary.",
+   "tips": [
+    "Give each team one small object and one large one, as on the build cards.",
+    "Large outlines work best in string on the floor. They don't have to be perfect, but the length must be right.",
+    "Put the virus dot on a white page with an arrow. Otherwise it gets lost, which is a good joke and a good point.",
+    "Save the small models for the museum in Lesson 8."
+   ],
+   "extension": "How long would it take you to walk past an ant at this scale? The ant is 5 mm long, and you walk 1.4 metres a second. (5 mm × 10,000 = 50 m. 50 ÷ 1.4 is about 36 seconds.)",
+   "home": "Make a scale line of tiny things along a hallway or a long sheet of paper.",
+   "keywords": [
+    [
+     "Micrometre (µm)",
+     "One thousandth of a millimetre."
+    ],
+    [
+     "Scale",
+     "How many times bigger or smaller a model is."
+    ],
+    [
+     "Virus",
+     "A tiny particle that can only copy itself inside living cells."
+    ],
+    [
+     "Bacterium",
+     "A living thing made of one small cell with no nucleus. The plural is bacteria."
+    ],
+    [
+     "Electron microscope",
+     "A microscope that uses a beam of electrons to see much smaller things than light can."
+    ]
+   ],
+   "folder": "L03",
+   "extras": [
+    {
+     "file": "size-cards.pdf",
+     "title": "Size cards",
+     "note": "One set of 12 per team. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "build-cards.pdf",
+     "title": "Build cards",
+     "note": "One set. Two cards for each team",
+     "teacher": false
+    },
+    {
+     "file": "mystery-slide.pdf",
+     "title": "Mystery slide",
+     "note": "Optional print of the last slide. One per team",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Pond Monsters",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "What is living in a drop of pond water, and how fast can it swim?",
+   "blurb": "Teams go on safari in a drop of pond water, name the creatures they find and then set a speed trap for the fastest swimmer.",
+   "learn": [
+    "Make a slide of living pond water.",
+    "Use a key to identify tiny creatures.",
+    "Measure the speed of something you can only see through a microscope."
+   ],
+   "hook": [
+    "Who lives here?",
+    "Put a jar of pond water on the front desk. Ask: \"How many living things are in this jar?\" Write the guesses on the board.",
+    "Show the water flea picture. Say: \"This is real. It's about two millimetres long. You can see straight through it.\"",
+    "Say: \"Some of the things in this jar have never been seen by anybody. You're about to go looking.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Who lives here? Guess the number of living things in the jar."
+    ],
+    [
+     "5–10",
+     "Licence check",
+     "Go through safety and the four steps for making a slide."
+    ],
+    [
+     "10–32",
+     "Safari",
+     "Pairs make slides, search on low power and name what they find with the monster key."
+    ],
+    [
+     "32–44",
+     "Speed trap",
+     "Teams time a swimmer as it crosses the circle and work out its speed. If nothing is moving, use the speed trap sheet."
+    ],
+    [
+     "44–50",
+     "Who eats whom?",
+     "Share the best finds. Build a quick food chain on the board."
+    ],
+    [
+     "50–55",
+     "Mystery slide and label",
+     "Vote on the mystery slide and write a museum label."
+    ],
+    [
+     "55–60",
+     "Clean up and exit ticket",
+     "Slides into the tub, pond water back in the jar, hands washed. Exit ticket."
+    ]
+   ],
+   "equipment": [
+    [
+     "Pond water, with some weed and mud",
+     "1 or 2 jars",
+     "From a garden pond, ditch or water butt. See 'Before class'"
+    ],
+    [
+     "Damp moss, squeezed into a little rainwater",
+     "1 cup",
+     "Optional, for tardigrades"
+    ],
+    [
+     "Light microscopes",
+     "6 to 12",
+     ""
+    ],
+    [
+     "Slides and cover slips",
+     "24 of each",
+     "Slides with a dip are even better"
+    ],
+    [
+     "Droppers",
+     "12",
+     ""
+    ],
+    [
+     "White trays or tubs",
+     "6",
+     "For spotting the bigger animals first"
+    ],
+    [
+     "Cotton wool",
+     "A few strands",
+     "Slows the swimmers down"
+    ],
+    [
+     "Monster keys (monster-key.pdf)",
+     "12",
+     "In colour if you can"
+    ],
+    [
+     "Pond view and speed trap (pond-view.pdf)",
+     "12",
+     "The backup, and a check"
+    ],
+    [
+     "Stopwatch or a clock with a second hand",
+     "6",
+     "No phones needed"
+    ],
+    [
+     "Disposable gloves and paper towels",
+     "1 box, 1 roll",
+     ""
+    ],
+    [
+     "Tub of disinfectant",
+     "1",
+     "For used slides and droppers"
+    ]
+   ],
+   "before": [
+    "An adult collects the pond water on the day, or the day before. Take water, a little mud and some weed from the edge. Leave the lid loose and keep it cool and out of the Sun.",
+    "No pond? Two weeks before, put a handful of dry grass or hay and some garden soil in a jar of rainwater. Leave it on a windowsill with the lid loose. By class it should be full of tiny swimmers.",
+    "For tardigrades, soak a clump of moss from a wall or roof in rainwater overnight. Squeeze it out and keep the brown water.",
+    "Check one drop of each under the microscope before class, so you know what's there."
+   ],
+   "safety": [
+    "Pond water can carry germs, including one that causes Weil's disease (leptospirosis). Cover all cuts with a waterproof plaster and wear gloves.",
+    "Keep hands away from mouths and eyes. No food or drink in the lab. Wash hands with soap at the end.",
+    "Cover slips break easily and are very sharp. Sweep up, don't pick up.",
+    "If anybody gets a flu-like illness in the weeks after handling pond water, they should tell their doctor about it.",
+    "Put used slides and droppers in disinfectant. Pour the pond water and its creatures back where they came from, or onto a flower bed.",
+    "If you keep a hay jar, don't seal it or breathe over it. Pour it down the sink with lots of water afterwards."
+   ],
+   "explain": "A pond is a whole food web in miniature. Green algae and diatoms use sunlight to make food. Tiny single-celled creatures such as paramecium sweep up bacteria. Rotifers and water fleas eat the algae and bacteria, and larger animals such as cyclops eat them. Some of these creatures are one single cell. Others, such as the water flea, are animals with a heart, a gut and an eye. Paramecium swims by beating thousands of tiny hairs called cilia, like oars on a boat.",
+   "expect": "Most pond samples have green algae, diatoms and some fast single-celled swimmers. Water fleas, cyclops and worms are big enough to see in the tray. Tardigrades turn up in some moss samples but not all, so treat one as a prize. Swimmers often cross a 1.8 mm circle in 2 to 10 seconds, which is 0.2 to 0.9 mm per second. On the speed trap sheet: A 0.45, B 0.9 and C 0.05 mm per second. On the pond view sheet there are 4 paramecium, 3 rotifers, 2 water fleas, 1 cyclops, 5 diatoms and 1 tardigrade.",
+   "tips": [
+    "Take the drop from beside the weed or mud. Clear water from the middle is nearly empty.",
+    "Search on 40 times first, then zoom in to 100. At 400, most swimmers are gone before you can focus.",
+    "A few strands of cotton wool under the cover slip work like a fence and slow everything down.",
+    "Air bubbles are perfect circles with thick black edges. Somebody will always report one as an alien."
+   ],
+   "extension": "Design a creature that lives in a drop of water. It has to swim, feed and avoid being eaten. Water feels as thick as syrup at that size. How does it push itself along? (Look for cilia, tails, oars or jets, with a reason.)",
+   "home": "Hunt for tiny life at home, and work out who wins a swimming race.",
+   "keywords": [
+    [
+     "Microorganism",
+     "A living thing that is too small to see without a microscope."
+    ],
+    [
+     "Single-celled",
+     "Made of just one cell."
+    ],
+    [
+     "Cilia",
+     "Tiny hairs that beat to move a cell or sweep in food."
+    ],
+    [
+     "Algae",
+     "Simple living things that make their own food from light."
+    ],
+    [
+     "Key",
+     "A guide that helps you name something by looking at its features."
+    ]
+   ],
+   "folder": "L04",
+   "extras": [
+    {
+     "file": "monster-key.pdf",
+     "title": "Monster key",
+     "note": "One per pair. Best in colour",
+     "teacher": false
+    },
+    {
+     "file": "pond-view.pdf",
+     "title": "Pond view and speed trap",
+     "note": "One per pair. The backup when nothing is moving",
+     "teacher": false
+    },
+    {
+     "file": "mystery-slide.pdf",
+     "title": "Mystery slide",
+     "note": "Optional print of the last slide. One per team",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Grains of Truth",
+   "topic": "Earth and space",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 25,
+   "laptops": false,
+   "big": "Can a few grains of sand tell you where somebody has been?",
+   "blurb": "Somebody has stolen the museum's best microscope. Teams examine the grit from the thief's suitcase, learn to tell crystals apart by shape, and work out which suspect is lying.",
+   "learn": [
+    "Tell crystals apart by looking at their shape.",
+    "Test an unknown sample and compare it with known ones.",
+    "Use evidence to rule people in or out."
+   ],
+   "hook": [
+    "The empty case",
+    "Put an empty box on the desk with a card that says: \"Brass microscope, 1850s. Priceless.\"",
+    "Read Iris's note from the slide.",
+    "Hold up the bag of grit. Say: \"This came from the wheels of the thief's suitcase. It's all we've got. It's enough.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The empty case. Read Iris's note and the suspect cards."
+    ],
+    [
+     "5–17",
+     "Learn the grains",
+     "Teams look at the four known samples under a hand lens or microscope and draw one grain of each."
+    ],
+    [
+     "17–27",
+     "Two quick tests",
+     "Teams try the vinegar test and the magnet test on the known samples."
+    ],
+    [
+     "27–40",
+     "The evidence",
+     "Teams get the suitcase grit. They look, test and record."
+    ],
+    [
+     "40–48",
+     "Name the thief",
+     "Teams cross out suspects, write their case and hold up a name together. Then reveal."
+    ],
+    [
+     "48–55",
+     "Science, mystery slide and label",
+     "Why crystals have flat faces. Mystery slide and museum label."
+    ],
+    [
+     "55–60",
+     "Clean up and exit ticket",
+     "Sand in the bucket, wipe the benches, wash hands. Exit ticket."
+    ]
+   ],
+   "equipment": [
+    [
+     "Play sand, dry",
+     "About 500 g",
+     "The base of the evidence"
+    ],
+    [
+     "Crushed seashells",
+     "6 teaspoons",
+     "Or clean, baked eggshell. See the recipe sheet"
+    ],
+    [
+     "Table salt",
+     "6 teaspoons",
+     "Ordinary fine salt"
+    ],
+    [
+     "Granulated sugar",
+     "6 teaspoons",
+     "Not caster sugar"
+    ],
+    [
+     "Iron filings",
+     "6 half teaspoons",
+     "Keep them in a sealed bag"
+    ],
+    [
+     "Small bags or lids for samples",
+     "30",
+     "Five for each team"
+    ],
+    [
+     "Hand lenses",
+     "12",
+     "The minimum. Microscopes on 40 times are better"
+    ],
+    [
+     "Black paper",
+     "6 half sheets",
+     "White grains show up best on black"
+    ],
+    [
+     "Vinegar and droppers",
+     "6 small cups, 6 droppers",
+     ""
+    ],
+    [
+     "Magnets wrapped in cling film",
+     "6",
+     "Cling film makes them easy to clean"
+    ],
+    [
+     "Suspect cards (suspect-cards.pdf) and grain guide (grain-guide.pdf)",
+     "6 of each",
+     ""
+    ],
+    [
+     "Eye protection",
+     "24",
+     ""
+    ]
+   ],
+   "before": [
+    "Make the samples from sample-recipes.pdf. It takes about 20 minutes, and they keep for years.",
+    "Label the known samples: Shell Strand, Salt Store, Sugar Dock and Scrapyard. Label the evidence bag E.",
+    "Wash and dry the seashells. Put them in a strong bag inside a cloth and crush them with a rolling pin. Wear eye protection.",
+    "Wrap each magnet in cling film."
+   ],
+   "safety": [
+    "No tasting. This is evidence, and lab samples are never safe to eat.",
+    "Wear eye protection. Grit, vinegar and iron filings all hurt eyes.",
+    "Keep the iron filings in a sealed bag, or in the sand mix. Never blow on them.",
+    "Keep magnets away from phones, bank cards and medical devices such as pacemakers and insulin pumps.",
+    "If you use eggshell, tell students who have an egg allergy, and give their team seashell instead. Wash hands at the end.",
+    "Sweep up spilled sand at once. It's slippery."
+   ],
+   "explain": "A crystal is a solid whose particles are stacked in a pattern that repeats. The pattern decides the shape. In salt the particles stack in a cube, so salt grains have flat faces and square corners. Sugar stacks in a slanted pattern, so its grains look like sloping blocks. Sand is mostly quartz. It's a crystal too, but waves and wind have knocked its corners off. Broken shell is curved or flat, and it fizzes in vinegar because it's made of calcium carbonate, which reacts with acid to give carbon dioxide gas.",
+   "expect": "The suitcase grit (bag E) holds sand, crushed shell and salt. It fizzes with vinegar, nothing sticks to the magnet and there are clear little cubes. That means Shell Strand and the Salt Store, so the thief is Robin Hale. The usual mistake is to take salt for sugar and blame Casey Quill. Look for square corners. Fine table salt grains are about 0.3 mm, and granulated sugar grains are larger, at about 0.5 mm. Some brands of table salt have rounded corners from handling.",
+   "tips": [
+    "Spread the grains out thinly. One pinch is plenty. A heap shows nothing.",
+    "Look for the salt before you add vinegar. The water in vinegar dissolves both salt and sugar.",
+    "Light from the side makes flat faces flash. A torch helps.",
+    "Remind teams that evidence can rule people out. That's often easier than proving who did it."
+   ],
+   "extension": "Could Robin's lawyer argue that the grit proves nothing? Write the lawyer's best sentence and your reply. (Look for: the sand could come from another beach, somebody could have borrowed the suitcase, or it could be old grit. More samples and a known time would make the case stronger.)",
+   "home": "Look closely at white powders and grains in your kitchen, without tasting, and solve a shoe mystery.",
+   "keywords": [
+    [
+     "Crystal",
+     "A solid with particles in a repeating pattern, often with flat faces."
+    ],
+    [
+     "Mineral",
+     "A natural solid that rocks are made of, such as quartz."
+    ],
+    [
+     "Quartz",
+     "The hard, glassy mineral that makes up most sand."
+    ],
+    [
+     "Evidence",
+     "Facts that help to show what happened."
+    ],
+    [
+     "Forensic",
+     "Using science to help solve a crime."
+    ]
+   ],
+   "folder": "L05",
+   "extras": [
+    {
+     "file": "suspect-cards.pdf",
+     "title": "Suspect cards",
+     "note": "One sheet per team",
+     "teacher": false
+    },
+    {
+     "file": "grain-guide.pdf",
+     "title": "Grain guide",
+     "note": "One per team",
+     "teacher": false
+    },
+    {
+     "file": "sample-recipes.pdf",
+     "title": "Sample recipes",
+     "note": "How to make the grit. Contains the answer",
+     "teacher": true
+    },
+    {
+     "file": "mystery-slide.pdf",
+     "title": "Mystery slide",
+     "note": "Optional print of the last slide. One per team",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Copycats",
+   "topic": "Technology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": false,
+   "big": "What can a weed, a leaf and a lizard teach an inventor?",
+   "blurb": "Teams test three of nature's tiny tricks: hooks that grab, leaves that never get wet and thousands of small touches that add up to a super grip. Then they invent something with one of them.",
+   "learn": [
+    "Test how tiny structures give a material special powers.",
+    "Explain how a small-scale trick works.",
+    "Design a product that copies nature."
+   ],
+   "hook": [
+    "The impossible pull",
+    "Before class, weave two old paperback books together, page by page.",
+    "Ask two students to hold a spine each and pull steadily. No jerking. They can't separate them.",
+    "Ask: \"There's no glue. So what's holding them together?\" Leave the question open until later."
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "The impossible pull. Two books that won't come apart."
+    ],
+    [
+     "6–10",
+     "Set up",
+     "Explain the three stations and split the teams: two teams start at each."
+    ],
+    [
+     "10–31",
+     "Three tricks",
+     "Seven minutes at each station: the Grabber, the Leaf and the Gecko."
+    ],
+    [
+     "31–38",
+     "How the tricks work",
+     "Go through the results and the science. Link the gecko foot to the two books."
+    ],
+    [
+     "38–51",
+     "Invent it",
+     "Teams pick one trick, invent a product and give a 30-second pitch."
+    ],
+    [
+     "51–57",
+     "Mystery slide and label",
+     "Vote on the mystery slide and write a museum label."
+    ],
+    [
+     "57–60",
+     "Exit ticket",
+     "Exit ticket and points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Sew-on or stick-on hook-and-loop tape",
+     "2 m",
+     "Cut 4 strips of 10 cm and spares. Two sets of station A"
+    ],
+    [
+     "Burdock burrs",
+     "A few",
+     "Optional. Often found in autumn and winter hedgerows"
+    ],
+    [
+     "Hand lenses",
+     "12",
+     ""
+    ],
+    [
+     "Leaves with a waxy bloom",
+     "6",
+     "Cabbage, kale, broccoli or nasturtium"
+    ],
+    [
+     "Lettuce or ivy leaves",
+     "6",
+     "To compare"
+    ],
+    [
+     "Droppers and cups of water, a pinch of pepper",
+     "4 of each",
+     "The pepper is the dirt"
+    ],
+    [
+     "Notebooks or thin paperbacks, two the same size",
+     "4",
+     "For station C"
+    ],
+    [
+     "Two old paperbacks, woven together",
+     "1 pair",
+     "For the hook"
+    ],
+    [
+     "Paper cups, string and 100 g masses or coins",
+     "2 sets",
+     "For station A"
+    ],
+    [
+     "Station cards (station-cards.pdf)",
+     "2 sets",
+     ""
+    ],
+    [
+     "Paper towels and trays",
+     "4 of each",
+     ""
+    ]
+   ],
+   "before": [
+    "Weave the two books together: overlap the pages one or two at a time. It takes about ten minutes.",
+    "Set out two copies of each station, so that each team has its own space.",
+    "Station A: stick or staple the loop strip to a ruler, and tape a string with a cup to the hook strip. See the station card.",
+    "Keep the leaves in a sealed bag in the fridge. Don't rub them: the wax comes off."
+   ],
+   "safety": [
+    "Pull the books steadily, with space behind each person. No jerking.",
+    "Load the cup low down, over a tray or a folded towel, with feet out of the way.",
+    "Wash hands after handling leaves. Burdock hairs can irritate skin and eyes, so only the teacher should handle the burrs.",
+    "Mop up water at once.",
+    "No tasting the leaves."
+   ],
+   "explain": "Some materials get their powers from tiny shapes and not from what they're made of. Hook tape has hundreds of bendy hooks that catch in loops. Each one is weak, but together they're strong. Cabbage and lotus leaves are covered in tiny bumps of wax. Water sits on top of the bumps with air underneath, so it stays in round beads that roll off and carry the dirt away. A gecko's foot has about half a million fine hairs, each split into hundreds of tips. They get so close to a wall that very weak pulls between particles add up. The two books hold for a different reason, friction, but the idea is the same: many small forces add up.",
+   "expect": "Hook tape: sliding (pulling along the tape) is much stronger than peeling. With a 2 cm overlap, many tapes hold far more than your cup of masses in a slide, but peel apart with a few hundred grams. If the slide test doesn't fail, record 'more than' the last mass. Leaves: water forms beads on cabbage and rolls off with the pepper. Where the bloom is rubbed off, the water spreads and sticks. Lettuce gets wet straight away. Notebooks: the more pages overlap, the harder they are to pull apart. With 5 pages it's easy. With 40 or more it's very hard.",
+   "tips": [
+    "Rub only half of each cabbage leaf, so that students can compare the two sides.",
+    "For the leaf station, tilt the leaf over a tray and add one drop at a time.",
+    "Put a visible timer on the board and rotate on time.",
+    "Silly inventions are fine if the trick is real. A cat-proof sofa gets the same marks as a surgical tape."
+   ],
+   "extension": "Gecko tape would let you climb a wall. How would you let go again? Find out how the gecko does it by testing your hook tape. (It peels. Pulling along is strong, but lifting one edge at an angle breaks a few contacts at a time.)",
+   "home": "Find three examples of tiny structures at home and invent a product.",
+   "keywords": [
+    [
+     "Biomimicry",
+     "Copying ideas from nature to solve a problem."
+    ],
+    [
+     "Structure",
+     "How something is built, and the shape of its parts."
+    ],
+    [
+     "Hydrophobic",
+     "Pushes water away. The word means 'water-fearing'."
+    ],
+    [
+     "Friction",
+     "A force that resists sliding."
+    ],
+    [
+     "Prototype",
+     "A first model, made to test an idea."
+    ]
+   ],
+   "folder": "L06",
+   "extras": [
+    {
+     "file": "station-cards.pdf",
+     "title": "Station cards",
+     "note": "Two sets, one card on each table",
+     "teacher": false
+    },
+    {
+     "file": "mystery-slide.pdf",
+     "title": "Mystery slide",
+     "note": "Optional print of the last slide. One per team",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Lights, Slide, Action",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "How do you make a grain of salt look like a star?",
+   "blurb": "Teams become photographers of the very small. They use a paper disc to turn the background black, light their subject like a film star and 'print' the shot by hand.",
+   "learn": [
+    "Change the lighting to make a tiny object stand out.",
+    "Explain why a dark background makes clear things visible.",
+    "Draw a scale bar that shows the real size."
+   ],
+   "hook": [
+    "The invisible star",
+    "Hold up a clear plastic pocket in front of a bright window. It's hard to see.",
+    "Hold it in front of something dark, with a torch shining from the side. Every scratch lights up.",
+    "Say: \"I didn't change the plastic. I only changed the light. That's what photographers do.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The invisible star."
+    ],
+    [
+     "5–12",
+     "Meet the snowflake man",
+     "Show the Bentley slide. Look at the four rules of a good shot: subject, light, frame and scale."
+    ],
+    [
+     "12–22",
+     "Light test",
+     "Pairs look at salt in bright field, then slide the paper disc under the stage to get dark field, then add a colour."
+    ],
+    [
+     "22–42",
+     "The shoot",
+     "Each pair picks a subject and a light, finds the best view and 'prints' it by hand in a photo frame."
+    ],
+    [
+     "42–47",
+     "Scale bar",
+     "Add a scale bar and a title."
+    ],
+    [
+     "47–56",
+     "Gallery and mystery slide",
+     "Hang the photos and vote for one with a sticky dot. Mystery slide. The museum label goes on the photo."
+    ],
+    [
+     "56–60",
+     "Pack up and exit ticket",
+     "Low power, light off. Exit ticket and points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Light microscopes",
+     "6 to 12",
+     "With a light or hole under the stage"
+    ],
+    [
+     "Lighting discs (lighting-discs.pdf)",
+     "6 sheets",
+     "Print on black card, or colour them in black"
+    ],
+    [
+     "Clear plastic, such as acetate or a food tray lid",
+     "12 pieces, 5 × 5 cm",
+     "Holds the disc"
+    ],
+    [
+     "Coloured cellophane or sweet wrappers",
+     "A few colours",
+     "Clear, bright colours work best"
+    ],
+    [
+     "Subjects: salt, sugar, thread, feather, tissue paper, dry petals, wool",
+     "A pinch or piece of each",
+     "Dry and clear, or very thin"
+    ],
+    [
+     "Slides",
+     "24",
+     ""
+    ],
+    [
+     "Hand lenses, torches and black paper",
+     "6 of each",
+     "The backup when there's no microscope"
+    ],
+    [
+     "Photo frames (photo-frames.pdf)",
+     "24",
+     "Two on a page. Print on card if you can"
+    ],
+    [
+     "White, yellow and light blue pencils, black paper",
+     "6 sets, 12 sheets",
+     "For dark field shots on black paper"
+    ],
+    [
+     "Colouring pencils and black markers",
+     "6 sets",
+     ""
+    ],
+    [
+     "Sticky dots",
+     "24",
+     "For voting"
+    ]
+   ],
+   "before": [
+    "Test your own microscope. Focus on salt at 40 times. Slide discs of different sizes under the stage until the background goes black and the salt glows. Note the best size and use that one in class.",
+    "Cut out the discs and tape each one to the middle of a piece of clear plastic.",
+    "Put each subject on a labelled slide, dry, with no cover slip."
+   ],
+   "safety": [
+    "Never use sunlight as the light source. It can damage your eyes.",
+    "Lamps can get hot. Let them cool before you touch the area under the stage.",
+    "Handle slides by the edges. Sweep up any broken glass.",
+    "Use craft feathers from a shop, not wild ones. Check for allergies to feathers or wool.",
+    "Keep torches steady. Don't flash them, and don't shine them at anyone's face."
+   ],
+   "explain": "In ordinary microscope lighting, called bright field, light shines straight up through the slide into the lens. Clear things hardly block it, so they fade into the white background. If you put a black disc under the middle of the stage, the straight light is blocked. Only light from the edges gets through, at a slant, and it misses the lens. Now the background is black. When the slanted light hits a grain of salt, it bends and bounces, and some of it goes into the lens. The grain glows against the dark. This is called dark field. Put a coloured filter around the disc and the subject glows in that colour.",
+   "expect": "Dark field works well at 40 and 100 times, but not at 400. A disc about 14 to 20 mm wide suits most school microscopes. If the background is grey, use a bigger disc or move it to the centre. If everything is black, use a smaller one. Salt, sugar and tissue fibres look best. In the photo frame the circle is 9 cm wide. At 40 times it stands for about 4.5 mm, so 1 cm on the page is 0.5 mm. At 100 times it stands for about 1.8 mm, so 1 cm is 0.2 mm.",
+   "tips": [
+    "Open the iris under the stage fully, if there is one. Dark field needs lots of light.",
+    "If your microscope has a condenser, put the disc in its filter holder. If it has a mirror or a lamp in the base, rest the plastic over the light.",
+    "No luck with the discs? Put the subject on black paper, shine a torch from the side and use a hand lens. The physics is the same.",
+    "For dark field shots, draw on black paper with light pencils and stick it into the frame. It looks stunning on the wall."
+   ],
+   "extension": "Use two colours at once. Put a small disc of blue cellophane in the middle and a ring of yellow around it. What colour is the background, and what colour is the subject? (The background takes the colour of the middle disc. The subject takes the colour of the ring. This is called Rheinberg lighting.)",
+   "home": "Light a clear object three ways and draw the best shot.",
+   "keywords": [
+    [
+     "Bright field",
+     "Ordinary lighting, with a bright background."
+    ],
+    [
+     "Dark field",
+     "Lighting from the side, so that the subject glows on a black background."
+    ],
+    [
+     "Scatter",
+     "When light bounces off in many directions."
+    ],
+    [
+     "Scale bar",
+     "A line on a picture that shows a real length."
+    ],
+    [
+     "Contrast",
+     "How much something stands out from its background."
+    ]
+   ],
+   "folder": "L07",
+   "extras": [
+    {
+     "file": "lighting-discs.pdf",
+     "title": "Lighting discs",
+     "note": "Print at 100% on black or white card",
+     "teacher": false
+    },
+    {
+     "file": "photo-frames.pdf",
+     "title": "Photo frames",
+     "note": "Two on a page. One frame per student",
+     "teacher": false
+    },
+    {
+     "file": "mystery-slide.pdf",
+     "title": "Mystery slide",
+     "note": "Optional print of the last slide. One per team",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Opening Night",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": false,
+   "big": "Can you make somebody fall in love with something they can't see?",
+   "blurb": "Six teams, six exhibits and one locked-away star attraction. The museum opens its doors, the visitors vote and seven letters reveal the smallest stars of all.",
+   "learn": [
+    "Explain a scientific idea to somebody who is new to it.",
+    "Build a display that makes people stop and look.",
+    "Give and use helpful feedback."
+   ],
+   "hook": [
+    "The covered exhibit",
+    "Put a small mirror in a box, or under a cloth, with the sign \"The star of the museum. Do not lift.\"",
+    "Say: \"Iris sent this. She says that more tiny things live on this than on anything else in the building.\"",
+    "Say: \"You have seven letters. Before we close tonight, you'll know what's under here.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The covered exhibit. Give out exhibit cards and curator jobs."
+    ],
+    [
+     "5–23",
+     "Build",
+     "Teams set up their exhibit with their best label, one object, one drawing or model and one thing to do."
+    ],
+    [
+     "23–26",
+     "Final check",
+     "Hands off. Each team practises its 30-second talk once."
+    ],
+    [
+     "26–46",
+     "Doors open",
+     "Two rounds of ten minutes. Half of each team hosts while the other half visits with a museum passport. Then swap."
+    ],
+    [
+     "46–51",
+     "The seven letters",
+     "Teams unscramble the letters. Lift the cover."
+    ],
+    [
+     "51–57",
+     "Awards",
+     "Read out the visitors' votes. Give out ranks and certificates."
+    ],
+    [
+     "57–60",
+     "Exit ticket and pack up",
+     "Exit ticket. Take photos for the school, if your policy allows, using a school camera."
+    ]
+   ],
+   "equipment": [
+    [
+     "Exhibit cards (exhibit-cards.pdf)",
+     "1 set",
+     "One topic for each team"
+    ],
+    [
+     "Things from Lessons 1 to 7",
+     "A box for each topic",
+     "Drop scopes, small models, grains, photos, hook tape"
+    ],
+    [
+     "Microscopes",
+     "2 or 3",
+     "For the exhibits that need one"
+    ],
+    [
+     "Hand lenses",
+     "6",
+     ""
+    ],
+    [
+     "A3 card or sugar paper",
+     "6 sheets",
+     "Fold it to make a display that stands up"
+    ],
+    [
+     "Markers, scissors, tape",
+     "6 sets",
+     ""
+    ],
+    [
+     "Museum passports (museum-passport.pdf)",
+     "24",
+     "One each, plus some for guests"
+    ],
+    [
+     "Voting slips (in the passport)",
+     "24",
+     ""
+    ],
+    [
+     "Small mirror in a box, or under a cloth",
+     "1",
+     "The star exhibit"
+    ],
+    [
+     "Star label (star-exhibit.pdf)",
+     "1",
+     "In a sealed envelope"
+    ],
+    [
+     "Certificates (shared folder)",
+     "24",
+     ""
+    ]
+   ],
+   "before": [
+    "Put each team's topic in a box with the things that they made.",
+    "Hide the mirror and the star label. Don't let anybody look.",
+    "Set out six tables around the walls, with room to walk between them.",
+    "Invite guests if you can: another class, the principal, parents or first years.",
+    "Add up the discovery points so far."
+   ],
+   "safety": [
+    "Keep bags, cables and boxes out of the walkways.",
+    "No food near the exhibits, and no tasting of samples.",
+    "Wipe the edges of the mirror, or tape them if they're sharp.",
+    "Some students find talking to visitors very hard. Let them choose a job behind the scenes, or talk in a pair.",
+    "Keep pond water out of the display unless it's sealed in a jar. Wash hands at the end."
+   ],
+   "explain": "A good exhibit starts with something surprising, shows one clear idea and gives the visitor something to do. The star of the museum is the microbe. You have about 38 trillion bacteria in and on your body, roughly as many as your own cells. Most of them live in your gut. They help you to digest food, make some vitamins and crowd out harmful germs. All together they weigh only about 200 grams.",
+   "expect": "The seven letters, in order of the lessons, are C, E, I, O, M, B and R. Rearranged, they make MICROBE. Under the cover is a mirror, because the visitors themselves are covered in microbes. Good exhibits have few words, big print and something to touch or look through. Weak ones have a wall of text. Tell teams that a visitor gives you about ten seconds.",
+   "tips": [
+    "Play some music and dim one light. It makes the opening feel like an event.",
+    "Stand at a ribbon and let the youngest student cut it.",
+    "If you have no guests, the half of each team that's visiting is the audience. It still works.",
+    "If teams can't solve the letters, give them the M, then the E at the end."
+   ],
+   "extension": "Write a 60-second audio guide for your exhibit, for a visitor who can't see it. (Look for: size compared with something familiar, texture, movement and one surprising fact.)",
+   "home": "Make a one-page museum exhibit about something tiny in your home.",
+   "keywords": [
+    [
+     "Microbe",
+     "A living thing that is too small to see, such as a bacterium."
+    ],
+    [
+     "Exhibit",
+     "An object or display that is shown in a museum."
+    ],
+    [
+     "Curator",
+     "The person who chooses and looks after what a museum shows."
+    ],
+    [
+     "Audience",
+     "The people you're talking to, writing for or showing something to."
+    ],
+    [
+     "Microbiome",
+     "All the microbes that live in one place, such as your gut."
+    ]
+   ],
+   "folder": "L08",
+   "extras": [
+    {
+     "file": "exhibit-cards.pdf",
+     "title": "Exhibit cards",
+     "note": "One set. One card for each team",
+     "teacher": false
+    },
+    {
+     "file": "museum-passport.pdf",
+     "title": "Museum passport",
+     "note": "One per student, plus some for guests",
+     "teacher": false
+    },
+    {
+     "file": "star-exhibit.pdf",
+     "title": "Star exhibit label",
+     "note": "Seal it in an envelope. Hidden from students online",
+     "teacher": true
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  }
+ ]
+}

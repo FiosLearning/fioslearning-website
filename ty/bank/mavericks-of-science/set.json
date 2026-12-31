@@ -1,0 +1,1414 @@
+{
+ "id": "mavericks-of-science",
+ "title": "Mavericks of Science",
+ "kind": "module",
+ "icon": "🧠",
+ "blurb": "Each week students meet a scientist who broke the rules and copy the experiment that proved them right. Then teams build a monument and fight for one empty plinth.",
+ "big_idea": "Question everything, then get the evidence. Being laughed at does not make you right.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Module guide",
+   "note": "How to run the eight weeks, points, assessment and sources",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Shopping list, then every lesson",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print for a class of 24",
+   "teacher": true
+  },
+  {
+   "file": "rubric.pdf",
+   "title": "Rubric",
+   "note": "Five criteria, 20 marks",
+   "teacher": true
+  },
+  {
+   "file": "quiz-answers.pdf",
+   "title": "Quiz answers",
+   "note": "With a tiebreaker",
+   "teacher": true
+  },
+  {
+   "file": "maverick-files.pdf",
+   "title": "Maverick Files",
+   "note": "Student booklet: one page a week, for the TY portfolio",
+   "teacher": false
+  },
+  {
+   "file": "role-cards.pdf",
+   "title": "Role cards",
+   "note": "One set per team, swapped every week",
+   "teacher": false
+  },
+  {
+   "file": "support-sheets.pdf",
+   "title": "Support sheets",
+   "note": "One page a lesson for students who want more structure",
+   "teacher": false
+  },
+  {
+   "file": "quiz.pdf",
+   "title": "End-of-module quiz",
+   "note": "15 questions",
+   "teacher": false
+  },
+  {
+   "file": "leaderboard.pdf",
+   "title": "Leaderboard",
+   "note": "A3 wall chart for maverick points",
+   "teacher": false
+  },
+  {
+   "file": "certificate.pdf",
+   "title": "Certificate",
+   "note": "One for every student",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "folder": "L01",
+   "title": "The Man Who Blew Up a Beach",
+   "topic": "Earth and space",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "How do you study earthquakes in a country that hardly has any?",
+   "blurb": "In 1849 a Dublin engineer set off gunpowder under Killiney beach to make his own earthquake. Teams build a shake detector from water and torchlight, then find out how far a tiny quake can travel.",
+   "learn": [
+    "Build a detector that shows vibrations too small to feel.",
+    "Test how distance and the ground change a vibration.",
+    "Work out the speed of a wave."
+   ],
+   "hook": [
+    "Boom on the beach",
+    "Say: \"It is 1849, on Killiney beach in Dublin. A man buries gunpowder in the sand, walks away and sets it off. On purpose.\"",
+    "Vote with hands. Is he looking for gold, testing a weapon or making an earthquake?",
+    "Reveal: an earthquake. Robert Mallet wanted to study them, and Ireland would not give him one. So he made his own."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Boom on the beach. Vote, then reveal."
+    ],
+    [
+     "5–12",
+     "Meet the mavericks",
+     "Form teams of four and hand out the Maverick Files. Each week students meet somebody who broke the rules, copy their science and collect one Maverick Rule. In Week 8 one maverick wins a statue."
+    ],
+    [
+     "12–22",
+     "Build the detector",
+     "Teams set up the water tray and torch, and find the spot of light on the wall or ceiling. Tap the desk to test it."
+    ],
+    [
+     "22–40",
+     "Shake tests",
+     "Test 1: drop the coin bag at four distances. Test 2: drop it on four kinds of ground."
+    ],
+    [
+     "40–49",
+     "Mallet's maths",
+     "Explain waves in the ground (slides). Teams work out the speed of Mallet's wave."
+    ],
+    [
+     "49–56",
+     "Maverick Files",
+     "Compare results. Students fill in page 1 and write down Maverick Rule 1."
+    ],
+    [
+     "56–60",
+     "Exit ticket and tidy",
+     "Three quick questions. Empty the trays and dry the desks."
+    ]
+   ],
+   "equipment": [
+    [
+     "Torches with a narrow beam",
+     "6",
+     "Battery torches. Not lasers and not phones"
+    ],
+    [
+     "Shallow trays or wide bowls",
+     "6",
+     "Dark ones work best, or line them with black paper under cling film"
+    ],
+    [
+     "Water",
+     "About 1 cm deep in each tray",
+     ""
+    ],
+    [
+     "Small bags of coins, about 200 g",
+     "6",
+     "Use a zip bag inside a sock"
+    ],
+    [
+     "30 cm rulers and a metre stick",
+     "6 of each",
+     "A tape measure also works"
+    ],
+    [
+     "Things to drop onto: folded towel, thick book, tray of sand",
+     "1 set per team, or share",
+     "Sand in a tray about 3 cm deep"
+    ],
+    [
+     "White paper",
+     "6 sheets",
+     "To catch the spot of light if the ceiling is high"
+    ],
+    [
+     "Blu Tack and paper towels",
+     "1 pack, 1 roll",
+     "Fix the torch so that it cannot roll"
+    ],
+    [
+     "Detector build card (detector-card.pdf)",
+     "6",
+     "One per team"
+    ],
+    [
+     "Maverick Files (shared folder)",
+     "24",
+     "One each, kept all module"
+    ]
+   ],
+   "before": [
+    "Try the detector yourself. It takes five minutes, and you will know where the spot lands in your room.",
+    "Push desks into six long tables, each about 1.5 m long.",
+    "Close the blinds. The room should be dim but not dark.",
+    "Make the coin bags and weigh them so that they match."
+   ],
+   "safety": [
+    "Do not shine a torch into anyone's eyes. Use ordinary torches, never lasers.",
+    "Wipe up spills straight away. Keep water away from sockets and plugs.",
+    "Drop the bag from 10 cm only. Keep fingers clear.",
+    "Mallet used gunpowder and a trough of mercury. Both are dangerous. We use a bag of coins and water instead. Never try to copy his explosions."
+   ],
+   "explain": "When the bag lands, it sends vibrations out through the desk. They make tiny ripples in the water. The water works like a mirror, so a very small tilt moves the spot of light a long way. Vibrations spread out and lose energy as they travel, so the shake gets weaker with distance. Soft or loose material soaks up energy. Mallet timed waves over half a mile of sand at Killiney and got about 250 metres a second. He found that they travelled faster in solid granite. Today we know that waves in solid rock can travel at several thousand metres a second.",
+   "expect": "The spot jumps a lot for drops at 20 cm and only shivers at 110 cm. A gap between two desks cuts the shake a great deal. On bare desk and on a hard book the shake is strong. On the towel and the sand it is weak, because the soft material soaks up the energy. Scores from 0 to 3 are rough, so teams will not match exactly. Sums: 805 ÷ 3.2 = about 250 m/s. The rock wave takes 120 ÷ 6 = 20 seconds.",
+   "tips": [
+    "If a team cannot find the spot, hold white paper above the tray on the far side from the torch and move it about.",
+    "Let the water settle for ten seconds between drops. Nobody should lean on the desk.",
+    "Every team will want to stamp on the floor. Let them, once, at the end."
+   ],
+   "extension": "Mallet's wave took about 3.2 seconds to cross 805 m. How long would the same wave take to go from Killiney to Bray, about 6 km?",
+   "home": "Use three distance readings to find the centre of an earthquake on a map.",
+   "keywords": [
+    [
+     "Vibration",
+     "A fast shaking movement."
+    ],
+    [
+     "Seismic wave",
+     "A wave that travels through the ground, for example from an earthquake."
+    ],
+    [
+     "Seismology",
+     "The study of earthquakes. Mallet helped to invent the word."
+    ],
+    [
+     "Epicentre",
+     "The point on the surface right above where an earthquake starts."
+    ],
+    [
+     "Energy",
+     "What a wave carries. It gets weaker as it spreads out."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "detector-card.pdf",
+     "title": "Detector build card",
+     "note": "One per team",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 team poster",
+     "note": "Optional, one per team",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "folder": "L02",
+   "title": "Pretending to Be Mad",
+   "topic": "Physics",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": false,
+   "big": "Does light come out of your eyes or go into them?",
+   "blurb": "A thousand years ago, the story goes, Ibn al-Haytham faked madness to stay alive. He changed the science of light with a dark room and a tiny hole. Teams repeat his lamp test and build a viewer that turns the world upside down.",
+   "learn": [
+    "Show that light travels in straight lines.",
+    "Build a pinhole viewer and explain the upside-down image.",
+    "Test how the size of the hole changes the image."
+   ],
+   "hook": [
+    "The impossible promise",
+    "Say: \"Egypt, a thousand years ago. You told the ruler that you could control the River Nile. Now you have seen the river, and you cannot. He has had people killed for less. What do you do?\"",
+    "Take three or four plans.",
+    "Reveal: the story goes that Ibn al-Haytham pretended to be mad and was locked in his house until the ruler died, about ten years later. He kept on doing science."
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "The impossible promise. What would you do?"
+    ],
+    [
+     "6–10",
+     "The big argument",
+     "Vote: does light come out of your eyes or go into them? Many famous thinkers in ancient Greece said out."
+    ],
+    [
+     "10–20",
+     "The lamp test",
+     "Whole class. Three torches, one small hole and a dark room. Predict which spot goes out when one torch is covered."
+    ],
+    [
+     "20–33",
+     "Build a pinhole viewer",
+     "Each pair builds a viewer from a cardboard tube and greaseproof paper."
+    ],
+    [
+     "33–46",
+     "Test the hole",
+     "Compare a pinhole, a 2 mm hole and a 6 mm hole. Record how bright and how sharp the image is."
+    ],
+    [
+     "46–56",
+     "What's going on? and Maverick Files",
+     "Draw the rays on the board. Fill in page 2 and write down Maverick Rule 2."
+    ],
+    [
+     "56–60",
+     "Exit ticket and tidy",
+     "Three quick questions. Collect the pins and count them."
+    ]
+   ],
+   "equipment": [
+    [
+     "Cardboard tubes, 20 to 30 cm long",
+     "12",
+     "Kitchen roll tubes. Tape two short ones together if you need to"
+    ],
+    [
+     "Greaseproof paper",
+     "1 roll",
+     "The screen"
+    ],
+    [
+     "Black paper or card",
+     "12 A4 sheets",
+     "For the front caps and the light hood"
+    ],
+    [
+     "Elastic bands and sticky tape",
+     "24 bands, 3 rolls",
+     ""
+    ],
+    [
+     "Drawing pins or large pins",
+     "6",
+     "Count them out and count them back in"
+    ],
+    [
+     "Wooden skewers, for the 2 mm hole",
+     "6",
+     "Points cut off after use"
+    ],
+    [
+     "Hole punch, for the 6 mm hole",
+     "1 or 2",
+     ""
+    ],
+    [
+     "Torches",
+     "3",
+     "From Week 1"
+    ],
+    [
+     "Coloured sweet wrappers or cellophane: red, green, blue",
+     "1 piece each",
+     "To colour the three torches"
+    ],
+    [
+     "Big piece of card with a hole about 5 mm wide",
+     "1",
+     "For the lamp test"
+    ],
+    [
+     "Desk lamp with an LED bulb and a paper arrow taped to the shade",
+     "1 or 2",
+     "Something bright to look at on a dull day"
+    ],
+    [
+     "Viewer build card (viewer-card.pdf)",
+     "12",
+     "One per pair"
+    ]
+   ],
+   "before": [
+    "Black out the room as well as you can. Check that you can still walk around safely.",
+    "Set up the lamp test: three torches in a row, about 10 cm apart. Put the card with the hole 50 cm in front, then a white wall or screen 50 cm behind it.",
+    "Fix the torches so that all three shine at the hole.",
+    "Make one viewer yourself so that students can see what they are aiming for."
+   ],
+   "safety": [
+    "Never point a viewer at the Sun or look at the Sun. It can damage your eyes for life.",
+    "Pins and skewers: push away from your body, into the desk mat. Count them back in.",
+    "Clear bags off the floor before you turn off the lights.",
+    "Use an LED lamp, which stays cool. Do not tape paper to a hot bulb.",
+    "The story includes a threat of death and a man pretending to be mentally ill. Treat both with respect."
+   ],
+   "explain": "Light travels in straight lines. Light from the top of the window goes down through the hole and hits the bottom of the screen. Light from the bottom goes up and hits the top. So the image is upside down, and it is also swapped left to right. A tiny hole lets in one narrow beam from each point, which gives a sharp but dim image. A big hole lets in more light, but the beams overlap, so the image is bright and blurred. Your eye works in a similar way: light goes in through the pupil and makes an upside-down image at the back.",
+   "expect": "Lamp test: the spots appear in the opposite order to the torches. Cover the left torch and the right spot goes out. Viewers: the pinhole gives a dim, sharp, upside-down image. The 2 mm hole is brighter and a little blurred. The 6 mm hole is bright, and often no clear image can be seen. The view works best when you look from a dark room towards a bright window or lamp.",
+   "tips": [
+    "Most \"broken\" viewers only need more dark. Wrap black paper around the eye end to make a hood.",
+    "Give eyes two minutes to get used to the dark before the lamp test.",
+    "Be honest about the story. It was written down about 200 years after he died, so nobody can be sure of it. His book is real."
+   ],
+   "extension": "A window is 1 m tall and 4 m away. Your tube is 20 cm long. Image height = window height × tube length ÷ distance. How tall is the image?",
+   "home": "Draw the rays through a pinhole and settle the argument about sight.",
+   "keywords": [
+    [
+     "Pinhole",
+     "A tiny hole that lets in a narrow beam of light."
+    ],
+    [
+     "Image",
+     "A picture made by light."
+    ],
+    [
+     "Ray",
+     "A line that shows the path of light."
+    ],
+    [
+     "Camera obscura",
+     "Latin for \"dark room\". A dark space where a small hole makes an image."
+    ],
+    [
+     "Pupil",
+     "The hole in your eye that lets the light in."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "viewer-card.pdf",
+     "title": "Viewer build card",
+     "note": "One per pair",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 team poster",
+     "note": "Optional, one per team",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "folder": "L03",
+   "title": "The Kitchen Scientist",
+   "topic": "Chemistry",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "Can you do world-class science without a lab, a degree or permission?",
+   "blurb": "Agnes Pockels could not go to university, so she studied water at home and built her own instruments. Teams copy her best idea and weigh the grip of water with a button.",
+   "learn": [
+    "Measure the pull of a water surface.",
+    "Test how soap and oil change it.",
+    "Repeat a test to get a result you can trust."
+   ],
+   "hook": [
+    "The boat with no engine",
+    "Float a small card boat, with a notch cut in the back, on a tray of clean water.",
+    "Dip a cocktail stick in washing-up liquid and touch the water inside the notch. The boat shoots forward.",
+    "Ask: \"What pushed it? One woman worked on the skin of water like this at home for ten years before anyone listened.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The boat with no engine. Take guesses, and do not explain yet."
+    ],
+    [
+     "5–10",
+     "The letter",
+     "Read the story of Agnes Pockels on the slide. Vote: would you have sent the letter?"
+    ],
+    [
+     "10–22",
+     "Build the button balance",
+     "Teams hang a ruler, a button and a paper cup, and get it level."
+    ],
+    [
+     "22–42",
+     "Weigh the grip",
+     "Lower the button onto the water. Add drops to the cup until it snaps free. Three tries each for clean water, oily water and soapy water."
+    ],
+    [
+     "42–50",
+     "What's going on?",
+     "Compare class results. Explain surface tension and go back to the boat."
+    ],
+    [
+     "50–56",
+     "Maverick Files",
+     "Page 3 and Maverick Rule 3."
+    ],
+    [
+     "56–60",
+     "Exit ticket and tidy",
+     "Three quick questions. Pour away the water, wipe benches and wash hands."
+    ]
+   ],
+   "equipment": [
+    [
+     "Clamp stands, or a metre stick across two desks",
+     "6",
+     "To hang the ruler from"
+    ],
+    [
+     "30 cm rulers",
+     "6",
+     "Plastic or wooden"
+    ],
+    [
+     "Flat buttons, about 2 cm across",
+     "6",
+     "All the same type. Coat buttons are good"
+    ],
+    [
+     "Thin thread",
+     "1 reel",
+     ""
+    ],
+    [
+     "Small paper cups, cut down to 2 cm tall",
+     "6",
+     "These catch the drops"
+    ],
+    [
+     "Droppers",
+     "12",
+     "One for the cup and one spare"
+    ],
+    [
+     "Shallow bowls or beakers",
+     "18",
+     "Three per team: clean, oily and soapy"
+    ],
+    [
+     "Washing-up liquid",
+     "1 small bottle",
+     "1 drop in each soapy bowl"
+    ],
+    [
+     "Cooking oil",
+     "A few drops",
+     "1 small drop in each oily bowl"
+    ],
+    [
+     "Blu Tack and sticky tape",
+     "1 pack, 2 rolls",
+     "For balancing and hanging"
+    ],
+    [
+     "Goggles, paper towels",
+     "24, 2 rolls",
+     ""
+    ],
+    [
+     "Card boats, cocktail sticks and a large tray",
+     "1 set",
+     "For the hook"
+    ],
+    [
+     "Balance build card (balance-card.pdf)",
+     "6",
+     "One per team"
+    ]
+   ],
+   "before": [
+    "Wash the buttons and bowls and rinse them very well. A trace of soap spoils the clean result.",
+    "Tape a 20 cm thread to the top of each button so that it hangs flat.",
+    "Cut the boats from thin card, about 5 cm long, with a small notch in the back.",
+    "Build one balance and try it, so that you know roughly how many drops your buttons need."
+   ],
+   "safety": [
+    "Wear goggles. Washing-up liquid stings eyes.",
+    "Wipe up spills straight away. Soapy floors are very slippery.",
+    "Do not taste anything.",
+    "Wash hands at the end."
+   ],
+   "explain": "Water molecules pull on each other. At the surface this makes the water act as if it had a stretchy skin. That is surface tension. The skin clings to the button, so it takes a force to pull the button off. Each drop in the cup adds a little more pull. Soap gets between the water molecules at the surface and weakens the skin, so the button comes away sooner. A thin film of oil usually weakens it too. The boat moved because soap weakened the water behind it, and the stronger water in front pulled it forward.",
+   "expect": "With a 2 cm button, clean water usually needs somewhere between 20 and 50 drops. It depends on the button, the dropper and how level the button hangs. Soapy water should need clearly fewer, often around a third less. Oily water usually falls in between, and its results vary the most. If soapy and clean come out the same, there was probably soap on the button or in the clean bowl.",
+   "tips": [
+    "Test clean water first, then oily, then soapy. Never go back to clean without a very good rinse.",
+    "The button must hang flat. If it tilts, it peels off early.",
+    "Add drops slowly near the end. The snap comes suddenly."
+   ],
+   "extension": "Your dropper makes 20 drops from 1 ml of water, and 1 ml of water has a mass of 1 g. Your button took 30 drops. What mass pulled it free?",
+   "home": "Float a paper clip on water, then sink it without touching it.",
+   "keywords": [
+    [
+     "Surface tension",
+     "The pull that makes the surface of water act like a stretchy skin."
+    ],
+    [
+     "Molecule",
+     "A tiny particle made of atoms joined together."
+    ],
+    [
+     "Average",
+     "Add up the results and divide by how many there are."
+    ],
+    [
+     "Detergent",
+     "A cleaning chemical, such as washing-up liquid, that weakens surface tension."
+    ],
+    [
+     "Contamination",
+     "When something unwanted gets into a sample and spoils the result."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "balance-card.pdf",
+     "title": "Balance build card",
+     "note": "One per team",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 team poster",
+     "note": "Optional, one per team",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "folder": "L04",
+   "title": "The Jellyfish Lady",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "What can you discover just by watching for longer than anyone else?",
+   "blurb": "On Valentia Island in Kerry, Maude Delap raised jellyfish in glass jars and solved a mystery that had fooled the experts. Teams crack the same case, then build a jellyfish that drifts.",
+   "learn": [
+    "Put the stages of a jellyfish's life in order, using evidence.",
+    "Explain why experts mixed up one animal with several.",
+    "Tune a model jellyfish so that it sinks slowly."
+   ],
+   "hook": [
+    "The job offer",
+    "Say: \"It is 1906. You live on an island in Kerry. You taught yourself science, and one of the best sea-life labs in England offers you a job. Your father says: No daughter of mine will leave home, except as a married woman. What do you do?\"",
+    "Pairs talk for one minute, then share.",
+    "Reveal: Maude Delap stayed. She carried on in her home laboratory, and scientists still use her work."
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "The job offer. What would you do?"
+    ],
+    [
+     "6–12",
+     "How many animals?",
+     "Show the six picture cards. Each team votes: are these six different animals, three, or just one?"
+    ],
+    [
+     "12–24",
+     "Read the notebook",
+     "Give out the notebook cards. Teams use the clues to put the pictures in order."
+    ],
+    [
+     "24–44",
+     "Build a jellyfish",
+     "Pairs make a plastic jellyfish and tune it. The slowest one to reach the bottom of the bottle wins."
+    ],
+    [
+     "44–50",
+     "What's going on?",
+     "Explain polyps and medusas, and why patience mattered."
+    ],
+    [
+     "50–56",
+     "Maverick Files",
+     "Page 4 and Maverick Rule 4."
+    ],
+    [
+     "56–60",
+     "Exit ticket and tidy",
+     "Three quick questions. Empty the bottles and collect every scrap of plastic."
+    ]
+   ],
+   "equipment": [
+    [
+     "Stage picture cards (stage-cards.pdf)",
+     "6 sets of 6",
+     "Cut out"
+    ],
+    [
+     "Notebook clue cards (notebook-cards.pdf)",
+     "6 sets of 6",
+     "Cut out"
+    ],
+    [
+     "Clear 2 litre bottles, full of water",
+     "12",
+     "Labels off. One per pair"
+    ],
+    [
+     "Thin plastic food bags or freezer bags",
+     "12, plus spares",
+     "The thinner the better"
+    ],
+    [
+     "Thread and scissors",
+     "1 reel, 12 pairs",
+     ""
+    ],
+    [
+     "Blu Tack",
+     "1 pack",
+     "Tiny bits add weight"
+    ],
+    [
+     "Stopwatches",
+     "6 to 12",
+     "A clock with a second hand also works"
+    ],
+    [
+     "Trays and paper towels",
+     "12, 2 rolls",
+     "Under the bottles"
+    ],
+    [
+     "Jellyfish build card (jellyfish-card.pdf)",
+     "12",
+     "One per pair"
+    ]
+   ],
+   "before": [
+    "Cut out the two sets of cards. Shuffle each set.",
+    "Fill the bottles to about 3 cm from the top.",
+    "Make one jellyfish yourself. Leave it in a bottle on your desk as a teaser."
+   ],
+   "safety": [
+    "Wipe up spills straight away.",
+    "Pass scissors by the handle.",
+    "Never put a plastic bag over your face.",
+    "If you find a real jellyfish on a beach, do not touch it. Even a dead one can sting.",
+    "Collect every scrap of plastic, so that none reaches the sea."
+   ],
+   "explain": "Most of the jellyfish you see on Irish beaches live two very different lives. A tiny larva settles on a rock and grows into a polyp, which looks like a small plant. Later the polyp splits into a stack of discs. Each disc swims off and grows into an adult jellyfish, called a medusa. Scientists had often found polyps and medusas separately and given them different names. Maude Delap kept jellyfish in jars of sea water and watched them change from one stage to the next. That proved which ones belonged together.",
+   "expect": "Most teams first vote for three or more animals. The right answer is one. The order is: larva, polyp, polyp splitting into a stack, tiny star-shaped jellyfish, young jellyfish, adult. Because it is a cycle, a team may start anywhere as long as the order is right. A good model takes 5 to 20 seconds to sink. With no Blu Tack it usually floats, because this plastic is lighter than water and air gets trapped inside.",
+   "tips": [
+    "Do not tell teams the answer to the vote. Let the notebook clues change their minds.",
+    "Pinch off Blu Tack in bits the size of a grain of rice. One grain can make the difference.",
+    "Students may feel strongly about the father's answer. Let them say so, then ask what has changed since 1906."
+   ],
+   "extension": "One polyp splits into 12 tiny jellyfish. A rock holds 200 polyps. How many jellyfish could swim away?",
+   "home": "Put a life cycle in order and watch one living thing for ten minutes.",
+   "keywords": [
+    [
+     "Life cycle",
+     "All the stages in the life of a living thing."
+    ],
+    [
+     "Larva",
+     "The first young stage of many animals. It looks nothing like the adult."
+    ],
+    [
+     "Polyp",
+     "The stage that sits on a rock and looks like a tiny plant."
+    ],
+    [
+     "Medusa",
+     "The swimming stage, which most people call a jellyfish."
+    ],
+    [
+     "Species",
+     "One particular kind of living thing."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "stage-cards.pdf",
+     "title": "Stage picture cards",
+     "note": "One set of 6 per team",
+     "teacher": false
+    },
+    {
+     "file": "notebook-cards.pdf",
+     "title": "Notebook clue cards",
+     "note": "One set of 6 per team",
+     "teacher": false
+    },
+    {
+     "file": "jellyfish-card.pdf",
+     "title": "Jellyfish build card",
+     "note": "One per pair",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 team poster",
+     "note": "Optional, one per team",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "folder": "L05",
+   "title": "The Human Computer",
+   "topic": "Technology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "How can a machine think if all it knows is yes and no?",
+   "blurb": "George Boole, a shoemaker's son with no degree, turned thinking into maths in Cork long before computers. Students become the parts of a computer chip and race to add two numbers.",
+   "learn": [
+    "Use AND, OR and NOT to make decisions.",
+    "Fill in a truth table.",
+    "Build a human circuit that can add."
+   ],
+   "hook": [
+    "Stand up if...",
+    "Read out one rule at a time. Students stand if it is true for them.",
+    "\"You have black socks AND you like cheese.\" \"You have black socks OR you like cheese.\" \"You do NOT like Mondays.\"",
+    "Finish with: \"Stand up if this sentence is false.\" Enjoy the confusion, then say: \"A man in Cork turned rules like these into maths. Every computer runs on it.\""
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "Stand up if. Get faster and faster."
+    ],
+    [
+     "6–11",
+     "The shoemaker's son",
+     "Tell the story of George Boole (slides)."
+    ],
+    [
+     "11–23",
+     "Be a gate",
+     "In fours, students act out AND, OR and NOT with the gate cards and fill in the truth tables."
+    ],
+    [
+     "23–43",
+     "The human computer",
+     "Two teams of 12 each build a circuit that adds. Test all four sums, then race."
+    ],
+    [
+     "43–49",
+     "What's going on?",
+     "Link the human circuit to a real chip. Count how many gates were needed for 1 + 1."
+    ],
+    [
+     "49–56",
+     "Maverick Files",
+     "Page 5 and Maverick Rule 5."
+    ],
+    [
+     "56–60",
+     "Exit ticket and tidy",
+     "Three quick questions. Collect the cards."
+    ]
+   ],
+   "equipment": [
+    [
+     "Gate cards with 1 and 0 slips (gate-cards.pdf)",
+     "6 sets",
+     "Print on card. The race uses these too"
+    ],
+    [
+     "Circuit floor plan (circuit-plan.pdf)",
+     "2, on A3 if you can",
+     "One per team of 12"
+    ],
+    [
+     "Masking tape or chalk",
+     "1 roll",
+     "To mark the places on the floor"
+    ],
+    [
+     "String or wool",
+     "About 20 m",
+     "Optional, to show the wires"
+    ],
+    [
+     "Stopwatch",
+     "1",
+     "For the race"
+    ]
+   ],
+   "before": [
+    "Print and cut out the gate cards.",
+    "Clear a space of about 4 m by 3 m for each team of 12. A corridor or hall works well.",
+    "Mark the places on the floor, using the circuit floor plan.",
+    "Walk through 1 + 1 yourself, so that you know what each person should hold up."
+   ],
+   "safety": [
+    "Clear bags and chairs from the floor space.",
+    "Walk, do not run, when passing slips.",
+    "Keep the hook rules about harmless things such as socks and food. Avoid family, money, health and looks.",
+    "If somebody cannot stand easily, everyone can use raised hands instead."
+   ],
+   "explain": "Boole showed that you can do maths with true and false, written as 1 and 0. AND gives 1 only if both inputs are 1. OR gives 1 if at least one input is 1. NOT swaps 1 and 0. In 1937 an American student, Claude Shannon, showed that electric switches could follow Boole's rules. A chip has billions of tiny switches that work as gates. Our circuit is called a half adder. In binary, 1 + 1 is written 10, which means one 2 and no 1s.",
+   "expect": "AND gives 0, 0, 0, 1. OR gives 0, 1, 1, 1. NOT swaps the input. The adder gives: 0 + 0 = 00, 0 + 1 = 01, 1 + 0 = 01 and 1 + 1 = 10. The first run is slow and has mistakes. By the third run most teams take well under 30 seconds. The most common mistake is that the NOT gate forgets to swap.",
+   "tips": [
+    "Every gate must wait until it has both slips. That is how a real circuit stays in step.",
+    "With fewer than 24 students, drop the messengers first, and then the caller.",
+    "If a sum comes out wrong, ask the team to find the bug. Check one gate at a time."
+   ],
+   "extension": "Use only AND, OR and NOT to write a rule for this alarm: it rings if a door is open and the owner is out, or if there is smoke.",
+   "home": "Complete two truth tables and open a secret door.",
+   "keywords": [
+    [
+     "Logic",
+     "Clear rules for working out what is true."
+    ],
+    [
+     "Input",
+     "What goes into a machine or a circuit."
+    ],
+    [
+     "Output",
+     "What comes out."
+    ],
+    [
+     "Logic gate",
+     "A tiny part of a chip that follows one rule, such as AND."
+    ],
+    [
+     "Binary",
+     "A way to write numbers using only 1 and 0."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "gate-cards.pdf",
+     "title": "Gate cards and slips",
+     "note": "Gate cards, and slips showing 1 and 0",
+     "teacher": false
+    },
+    {
+     "file": "circuit-plan.pdf",
+     "title": "Circuit floor plan",
+     "note": "The human computer and its job list",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 team poster",
+     "note": "Optional, one per team",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "folder": "L06",
+   "title": "The Forbidden Pattern",
+   "topic": "Chemistry",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": false,
+   "big": "What do you do when your results are impossible?",
+   "blurb": "In 1982 Dan Shechtman saw a crystal that every textbook said could not exist, and he was asked to leave his research group. Teams discover why the pattern was forbidden, then build it with paper tiles.",
+   "learn": [
+    "Work out which shapes can tile a floor without gaps.",
+    "Build a pattern that fills space but never repeats.",
+    "Say why Shechtman trusted his data."
+   ],
+   "hook": [
+    "Tile the bathroom",
+    "Give each team the pentagon tiles. Say: \"Cover the desk. No gaps and no overlaps. The first team wins 10 points.\"",
+    "Let them struggle for two or three minutes.",
+    "Say: \"It is impossible. Every chemist knew that. Then somebody looked down a microscope and saw it.\""
+   ],
+   "plan": [
+    [
+     "0–7",
+     "Hook",
+     "Tile the bathroom with pentagons. It cannot be done."
+    ],
+    [
+     "7–15",
+     "Why pentagons fail",
+     "Teams do the angle sums on the worksheet: triangle, square, pentagon and hexagon."
+    ],
+    [
+     "15–22",
+     "The impossible crystal",
+     "Show the ten-dot pattern. Count the dots together. Tell the story of Dan Shechtman."
+    ],
+    [
+     "22–44",
+     "Build the forbidden pattern",
+     "Teams build with the two diamond tiles. Match the dots. One point for every tile that is placed correctly."
+    ],
+    [
+     "44–50",
+     "What's going on?",
+     "Explain patterns that never repeat. Compare each team's tiling."
+    ],
+    [
+     "50–56",
+     "Maverick Files",
+     "Page 6 and Maverick Rule 6."
+    ],
+    [
+     "56–60",
+     "Exit ticket and tidy",
+     "Three quick questions. Count the tiles back into their bags."
+    ]
+   ],
+   "equipment": [
+    [
+     "Pentagon tiles (pentagon-tiles.pdf)",
+     "6 sets",
+     "1 page per set. Cut out"
+    ],
+    [
+     "Diamond tiles (diamond-tiles.pdf)",
+     "6 sets",
+     "2 pages per set, in colour, on card. Cut out"
+    ],
+    [
+     "Small zip bags",
+     "6",
+     "To store the tiles"
+    ],
+    [
+     "Scissors",
+     "12 pairs",
+     "If students do the cutting"
+    ],
+    [
+     "Large sheets of paper",
+     "6",
+     "To build on. Tiles can be glued down at the end"
+    ],
+    [
+     "Glue sticks",
+     "6",
+     "Optional"
+    ],
+    [
+     "Solution sheet (tiling-solution.pdf)",
+     "1",
+     "For you. It shows a finished patch"
+    ]
+   ],
+   "before": [
+    "Print the tiles in colour on card. Cut them out, or give each team ten minutes at the end of Week 5 to cut out a set.",
+    "Put each set in a bag.",
+    "Try the diamond tiles yourself for ten minutes. Start with five wide diamonds around one point."
+   ],
+   "safety": [
+    "Pass scissors by the handle.",
+    "Tidy up paper scraps, so that nobody slips.",
+    "The story includes a man being mocked at work. If it reminds a student of something in school, talk to them quietly afterwards."
+   ],
+   "explain": "To tile a floor, the corners that meet at a point must add up to exactly 360 degrees. Pentagon corners are 108 degrees. Three make 324, which leaves a gap, and four make 432, which overlap. For a long time scientists believed that the atoms in every crystal sat in a pattern that repeats, so a crystal could never show fivefold or tenfold symmetry. In 1982 Dan Shechtman saw ten dots in a ring from a metal made of aluminium and manganese. The atoms were in a neat order that never exactly repeats. It is now called a quasicrystal. The two diamond tiles work in the same way. They were invented by the mathematician Roger Penrose in the 1970s.",
+   "expect": "Angle sums: the triangle, square and hexagon work, and the pentagon does not. Most teams can start with a five-pointed star of wide diamonds and place 15 to 25 tiles. Many get stuck in a corner and must take some tiles back. That is normal: the matching rule stops you from making a repeating pattern, but it does not promise that every choice works.",
+   "tips": [
+    "The matching rule: edges can touch only if two half dots of the same colour make one whole dot.",
+    "A team that is stuck should take off the last three tiles and try again.",
+    "Glue the best patch onto coloured paper. It makes a great wall display."
+   ],
+   "extension": "A regular octagon has corners of 135 degrees. Can octagons tile a floor on their own? What would fill the gaps?",
+   "home": "Find out which shapes can tile a floor and plan what to do with an impossible result.",
+   "keywords": [
+    [
+     "Crystal",
+     "A solid with its atoms in a very neat order, such as salt."
+    ],
+    [
+     "Tiling",
+     "Covering a surface with shapes, with no gaps and no overlaps."
+    ],
+    [
+     "Symmetry",
+     "When a shape looks the same after you turn it or flip it."
+    ],
+    [
+     "Quasicrystal",
+     "A solid with a neat pattern of atoms that never exactly repeats."
+    ],
+    [
+     "Electron microscope",
+     "A microscope that uses electrons to look at very tiny things."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "pentagon-tiles.pdf",
+     "title": "Pentagon tiles",
+     "note": "One page per team",
+     "teacher": false
+    },
+    {
+     "file": "diamond-tiles.pdf",
+     "title": "Diamond tiles",
+     "note": "Two pages per team, in colour",
+     "teacher": false
+    },
+    {
+     "file": "tiling-solution.pdf",
+     "title": "Tiling solution",
+     "note": "One correct patch. Contains answers",
+     "teacher": true
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 team poster",
+     "note": "Optional, one per team",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "folder": "L07",
+   "title": "Genius or Crank?",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "If everybody laughs at you, does that mean you are right?",
+   "blurb": "A washer on a thread can find hidden metal, or so it seems. Students fool themselves, then bet on six real scientists who were called crazy. Only some of them turned out to be right.",
+   "learn": [
+    "Run a blind test.",
+    "Use evidence to tell a genius from a crank.",
+    "Plan a case for one maverick."
+   ],
+   "hook": [
+    "The metal finder",
+    "Hold a washer on a thread over a coin. Say, very seriously: \"This pendulum finds metal. It swings in a circle over metal and in a line over wood.\"",
+    "Every pair tries it. Most of them will see it work. Do not explain.",
+    "Ask: \"Who is convinced? How sure are you, out of 10?\""
+   ],
+   "plan": [
+    [
+     "0–7",
+     "Hook",
+     "The metal finder. It works! Or does it?"
+    ],
+    [
+     "7–18",
+     "The blind test",
+     "Hide the coin under one of two paper cups. Ten goes each pair. Collect the class scores and reveal the trick."
+    ],
+    [
+     "18–36",
+     "Genius or crank?",
+     "Six real cases. Teams bet after the claim, then see the evidence and may change their minds."
+    ],
+    [
+     "36–41",
+     "The four questions",
+     "Build the class checklist for judging a wild idea."
+    ],
+    [
+     "41–51",
+     "Choose your maverick",
+     "Each team draws one of the six mavericks and starts to plan its case and its monument for Week 8."
+    ],
+    [
+     "51–56",
+     "Maverick Files",
+     "Page 7 and Maverick Rule 7."
+    ],
+    [
+     "56–60",
+     "Exit ticket and tidy",
+     "Three quick questions. Collect the washers."
+    ]
+   ],
+   "equipment": [
+    [
+     "Metal washers or nuts on 30 cm of thread",
+     "12",
+     "One per pair"
+    ],
+    [
+     "Coins",
+     "12",
+     "Any size"
+    ],
+    [
+     "Paper cups",
+     "24",
+     "Two per pair. You must not be able to see through them"
+    ],
+    [
+     "Case cards (case-cards.pdf)",
+     "6 sets",
+     "6 claims and 6 evidence cards. Keep the two piles apart"
+    ],
+    [
+     "Nominee sheets (nominee-sheets.pdf)",
+     "1 set",
+     "One page per team"
+    ],
+    [
+     "Scissors",
+     "6 pairs",
+     ""
+    ]
+   ],
+   "before": [
+    "Tie the washers to the threads.",
+    "Cut out the case cards. Clip the claims and the evidence together in separate piles.",
+    "Practise the metal finder with a straight face. Your confidence makes it work.",
+    "Put the names of the six mavericks in a cup: Mallet, Ibn al-Haytham, Pockels, Delap, Boole and Shechtman."
+   ],
+   "safety": [
+    "Hold the washer over the desk only. Do not swing it at people.",
+    "Explain the trick kindly. Everybody's hands do this, and nobody was being silly.",
+    "\"Crank\" is about ideas, not people. Real scientists made these mistakes honestly."
+   ],
+   "explain": "The pendulum really does move, because your hand moves it. When you expect it to swing in a circle, your muscles make tiny movements that you do not notice. This is called the ideomotor effect. In the blind test you do not know where the coin is, so your hand cannot help, and you are only guessing. That is why scientists use blind tests. René Blondlot fooled himself in the same way with N-rays in 1903. Being laughed at does not prove that you are right. Evidence that other people can repeat does.",
+   "expect": "In the hook, most students see the pendulum \"work\". In the blind test, the class average should be close to 5 out of 10. One or two pairs may score 8 or more by luck: with 12 pairs that is quite likely, so test them again. Cases: Wegener, Payne and Margulis were right. Blondlot, Lowell, and Pons and Fleischmann were wrong. Teams often get Blondlot wrong at first, because so many scientists agreed with him.",
+   "tips": [
+    "Never say that you made the pendulum up until all the scores are on the board.",
+    "A pair with a high score will feel special. Ask: \"How could we find out if it is real?\" Then retest.",
+    "Read the claims aloud like news headlines."
+   ],
+   "extension": "A pair scores 8 out of 10. In a class of 12 pairs, the chance that at least one pair does this well by luck is about 1 in 2. Why is that a problem for anyone who reports only the best result?",
+   "home": "Judge two wild claims with the four questions.",
+   "keywords": [
+    [
+     "Blind test",
+     "A test where the person does not know the right answer, so they cannot fool themselves."
+    ],
+    [
+     "Evidence",
+     "Facts and measurements that support or go against an idea."
+    ],
+    [
+     "Replicate",
+     "To repeat a test and get the same result."
+    ],
+    [
+     "Ideomotor effect",
+     "When your muscles move a little without you noticing."
+    ],
+    [
+     "Self-deception",
+     "Fooling yourself without meaning to."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "case-cards.pdf",
+     "title": "Case cards",
+     "note": "6 claims and 6 evidence cards per team",
+     "teacher": false
+    },
+    {
+     "file": "nominee-sheets.pdf",
+     "title": "Nominee sheets",
+     "note": "One page per team, for Week 8",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 team poster",
+     "note": "Optional, one per team",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "folder": "L08",
+   "title": "The Empty Plinth",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": false,
+   "big": "Which maverick deserves a statue?",
+   "blurb": "One plinth, six mavericks. Teams build a monument from recycling, make their case in 90 seconds and face one hard question. Then the class votes.",
+   "learn": [
+    "Build a model that tells a scientist's story.",
+    "Make a case that is based on evidence.",
+    "Judge other cases fairly."
+   ],
+   "hook": [
+    "Name that statue",
+    "Say: \"Think of the statues you have seen. You have one minute. How many are of scientists? How many of those are women?\"",
+    "Take a quick count on the board.",
+    "Say: \"The town of Ballymaverick has one empty plinth. By the end of class, it will not be empty.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Name that statue. Count the scientists."
+    ],
+    [
+     "5–25",
+     "Build the monument",
+     "Teams build from recycling. Every monument needs a clue to the science and a plaque of 20 words or fewer. Half the team works on the speech."
+    ],
+    [
+     "25–46",
+     "Make your case",
+     "Six teams, about three and a half minutes each: 90 seconds to speak, one hard question and a quick change-over."
+    ],
+    [
+     "46–50",
+     "The vote",
+     "Secret ballot. Two votes each, and no votes for your own team."
+    ],
+    [
+     "50–54",
+     "Unveiling and awards",
+     "Put the winner on the plinth. Hand out the certificates."
+    ],
+    [
+     "54–60",
+     "Looking back",
+     "Finish the Maverick Files and the exit ticket. Tidy up."
+    ]
+   ],
+   "equipment": [
+    [
+     "Clean recycling: boxes, tubes, cartons, foil, paper",
+     "A big bagful per team",
+     "Ask students to bring some"
+    ],
+    [
+     "Masking tape and glue sticks",
+     "6 of each",
+     ""
+    ],
+    [
+     "Scissors, markers and string",
+     "6 sets",
+     ""
+    ],
+    [
+     "Card for plaques, A5",
+     "6",
+     ""
+    ],
+    [
+     "A box covered in grey paper",
+     "1",
+     "The plinth"
+    ],
+    [
+     "Judge's sheet, ballots and hard questions (judge-pack.pdf)",
+     "1 set",
+     "Cut out the ballots and the questions"
+    ],
+    [
+     "Nominee sheets (from Week 7)",
+     "6",
+     "Spares in case they are lost"
+    ],
+    [
+     "Stopwatch and bell",
+     "1",
+     ""
+    ],
+    [
+     "Certificates (shared folder)",
+     "24",
+     ""
+    ]
+   ],
+   "before": [
+    "Cover a sturdy box in grey paper. Put a sign on it: \"Reserved for a maverick\".",
+    "Cut out the ballots and the hard questions.",
+    "Invite a guest judge if you can: the principal, a science teacher or a parent.",
+    "Write the running order on the board."
+   ],
+   "safety": [
+    "Pass scissors by the handle. No craft knives.",
+    "Use clean cartons only, and no glass or sharp tins. Avoid nut and milk packaging if anyone has an allergy.",
+    "Let nervous students take a job such as unveiling the monument or answering the hard question with a partner.",
+    "Clap for every team."
+   ],
+   "explain": "All six mavericks broke a rule, but none of them won just by being a rebel. Each one had evidence. Mallet made and timed his own waves. Ibn al-Haytham used a dark room and lamps. Pockels measured with a button. Delap watched and recorded. Boole proved his rules with maths. Shechtman checked his results until others found the same thing. Science needs people who question the rules, and it needs evidence to show which of them are right.",
+   "expect": "Monuments will be rough, and that is fine. Look for a clear clue to the science. Strong teams use evidence, such as a test or a measurement, and not just a sad story. There is no right winner. If the vote is tied, use the judge's score.",
+   "tips": [
+    "Call out the time at 10 minutes and at 5 minutes.",
+    "Two students build, one writes the plaque and one writes the speech. Then they rehearse together once.",
+    "Display the monuments in the school library with their plaques."
+   ],
+   "extension": "Write a plaque for a rule breaker in your own family or town. Use 20 words or fewer.",
+   "home": "Write a nomination for one maverick and design the statue.",
+   "keywords": [
+    [
+     "Plinth",
+     "The block that a statue stands on."
+    ],
+    [
+     "Nominate",
+     "To put somebody forward for a prize."
+    ],
+    [
+     "Case",
+     "The reasons and evidence for an idea."
+    ],
+    [
+     "Legacy",
+     "What somebody leaves behind that still matters."
+    ],
+    [
+     "Maverick",
+     "A person who thinks for themselves and does things their own way."
+    ]
+   ],
+   "extras": [
+    {
+     "file": "judge-pack.pdf",
+     "title": "Judge's pack",
+     "note": "Score sheet, hard questions and ballots",
+     "teacher": true
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 team poster",
+     "note": "Optional, one per team",
+     "teacher": false
+    }
+   ]
+  }
+ ]
+}

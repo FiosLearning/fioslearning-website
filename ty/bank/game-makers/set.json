@@ -1,0 +1,1424 @@
+{
+ "id": "game-makers",
+ "title": "Game Makers",
+ "kind": "module",
+ "icon": "🎲",
+ "blurb": "Rival studios learn the science hiding inside games: chance, risk, strategy and trust. Then they invent a game of their own, let strangers break it, and open a stall on Games Day.",
+ "big_idea": "Great games come from testing: change one thing, watch what happens and try again.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Teacher guide",
+   "note": "How to run the module, week by week, with sources",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Shopping list and a list for each lesson",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print and how many",
+   "teacher": true
+  },
+  {
+   "file": "safety-notes.pdf",
+   "title": "Safety and wellbeing notes",
+   "note": "All eight lessons on one sheet",
+   "teacher": true
+  },
+  {
+   "file": "studio-notebook.pdf",
+   "title": "Studio notebook",
+   "note": "One per student, kept for all eight lessons",
+   "teacher": false
+  },
+  {
+   "file": "lost-game-board.pdf",
+   "title": "Lost Game board",
+   "note": "One per studio, used in every lesson",
+   "teacher": false
+  },
+  {
+   "file": "lost-game-clues.pdf",
+   "title": "Lost Game clue cards",
+   "note": "Seven clues, one for each of Lessons 1 to 7. Cut up",
+   "teacher": false
+  },
+  {
+   "file": "role-cards.pdf",
+   "title": "Studio role cards",
+   "note": "One set per studio",
+   "teacher": false
+  },
+  {
+   "file": "five-dials-poster.pdf",
+   "title": "Five dials poster (A3)",
+   "note": "For the classroom wall",
+   "teacher": false
+  },
+  {
+   "file": "leaderboard.pdf",
+   "title": "Leaderboard (A3)",
+   "note": "Class poster for points and ranks",
+   "teacher": false
+  },
+  {
+   "file": "support-pack.pdf",
+   "title": "Support pack",
+   "note": "One extra-help page per lesson",
+   "teacher": false
+  },
+  {
+   "file": "keywords.pdf",
+   "title": "Key words list",
+   "note": "Every key word in the module",
+   "teacher": false
+  },
+  {
+   "file": "career-cards.pdf",
+   "title": "Career cards",
+   "note": "Eight jobs that use these skills",
+   "teacher": false
+  },
+  {
+   "file": "game-stories.pdf",
+   "title": "Game stories",
+   "note": "Four true or legendary stories with questions. Good for homework or cover",
+   "teacher": false
+  },
+  {
+   "file": "quiz.pdf",
+   "title": "End-of-module quiz",
+   "note": "16 questions",
+   "teacher": false
+  },
+  {
+   "file": "quiz-answers.pdf",
+   "title": "Quiz and story answers",
+   "note": "Answers and marking",
+   "teacher": true
+  },
+  {
+   "file": "rubric.pdf",
+   "title": "Game design rubric",
+   "note": "For the studio's finished game",
+   "teacher": false
+  },
+  {
+   "file": "portfolio-reflection.pdf",
+   "title": "Portfolio reflection",
+   "note": "For the TY portfolio",
+   "teacher": false
+  },
+  {
+   "file": "certificate.pdf",
+   "title": "Certificate",
+   "note": "One per student",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "title": "What Makes a Game Good?",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "Why do you quit some games after a minute and play others for years?",
+   "blurb": "Studios play the world's worst game, work out why noughts and crosses gets boring, then test six remixes to find out what brings a game to life.",
+   "learn": [
+    "Name five things that make a game work.",
+    "Collect results from a game and spot a pattern.",
+    "Change one rule and describe what it does."
+   ],
+   "hook": [
+    "The world's worst game",
+    "Tell the class you've invented a brilliant new game. Everyone finds a partner.",
+    "Rules: Player A says a number. Player B says a number. The bigger number wins. Play!",
+    "Play three rounds. B always wins, and everyone sees it at once.",
+    "Ask: \"What's missing? What would you have to change to make it a real game?\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The world's worst game. List what is missing."
+    ],
+    [
+     "5–10",
+     "Set up the studios",
+     "Form six studios of four. Each picks a name. Introduce the five dials."
+    ],
+    [
+     "10–20",
+     "The boring classic",
+     "Pairs play five fast games of noughts and crosses and tally the results. Rate it on the dials."
+    ],
+    [
+     "20–43",
+     "Remix it",
+     "Each studio tests three remix cards, about seven minutes each, and rates each one."
+    ],
+    [
+     "43–50",
+     "Pitch",
+     "Each studio names its best remix and the rule that made the difference. Quick vote."
+    ],
+    [
+     "50–56",
+     "The Lost Game",
+     "Show the board and clue 1. Studios decide what the goal of the game might be."
+    ],
+    [
+     "56–60",
+     "Exit ticket",
+     "Exit ticket and studio points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Remix cards",
+     "6 sets",
+     "From remix-cards.pdf"
+    ],
+    [
+     "Grid sheets",
+     "12",
+     "From grid-sheets.pdf. One per pair"
+    ],
+    [
+     "Counters in two colours",
+     "12 of each per studio",
+     "Buttons, bottle tops or squares of card"
+    ],
+    [
+     "Coins",
+     "6",
+     "One per studio, for the Coin Toss remix"
+    ],
+    [
+     "Pencils and scrap paper",
+     "24 and 12 sheets",
+     ""
+    ],
+    [
+     "Lost Game board",
+     "6",
+     "From the shared files. Used every week"
+    ]
+   ],
+   "before": [
+    "Print and cut the remix cards.",
+    "Count 12 counters of each colour into a bag or cup for each studio. These bags are used all through the module.",
+    "Print one Lost Game board for each studio and cut up the clue cards."
+   ],
+   "safety": [
+    "Counters are small and get stood on. Keep them on the table and count them back in.",
+    "Some students hate losing in public. Keep games in pairs, and praise good testing as well as winning.",
+    "If a student uses a wheelchair or can't move around easily, bring the cards to their table."
+   ],
+   "explain": "Good games share a few features. You know the goal. Your choices matter. You can't be sure what will happen. Everyone stays in with a chance. The rules are quick to learn. We call these the five dials. Noughts and crosses has a clear goal, but once both players know how to block, nobody can win. If both play well, every game is a draw, so there's no surprise left. Changing one rule can bring back the choices or the surprise. Game designers call the way a game feels to play its game balance and game feel, and they get there by testing.",
+   "expect": "Noughts and crosses: beginners win some games, but most pairs reach a run of draws by game four or five. Played at random, the first player wins about 59% of games, the second about 29%, and 13% are draws. Played well, it's always a draw. Remixes: Vanishing, Big Eats Small and Wild usually score highest. Coin Toss adds surprise but takes away choice. Fifteen is noughts and crosses in disguise. The numbers fit a 3 by 3 magic square (2 7 6 / 9 5 1 / 4 3 8) where every line adds up to 15. Don't tell them until the pitch. With perfect play, Wild and Vanishing can both be won by the first player, but no student is likely to find the full plan in one class.",
+   "tips": [
+    "Play the hook with a straight face. The groans are the lesson.",
+    "Give each studio a different set of three cards, so every remix is tested by at least two studios.",
+    "Give the dials quickly and by show of fingers. It's the reason for a score that matters.",
+    "Keep the same studios for all eight lessons. They will make a real game together from Lesson 6."
+   ],
+   "extension": "Invent a seventh remix. It may change only one rule. Test it with another studio and rate it on the dials.",
+   "home": "Rate three games you know on the five dials, then remix noughts and crosses with someone at home.",
+   "keywords": [
+    [
+     "Goal",
+     "What you have to do to win."
+    ],
+    [
+     "Rule",
+     "Something that every player must follow."
+    ],
+    [
+     "Choice",
+     "A moment when what you decide matters."
+    ],
+    [
+     "Balance",
+     "When every player has a fair chance."
+    ],
+    [
+     "Remix",
+     "A new version made by changing part of the old one."
+    ]
+   ],
+   "folder": "L01",
+   "extras": [
+    {
+     "file": "remix-cards.pdf",
+     "title": "Remix cards",
+     "note": "One set per studio. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "grid-sheets.pdf",
+     "title": "Grid sheets",
+     "note": "One per pair",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Is It Fair?",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "Eleven snails race. Each needs the same number of steps. So why does the same one keep winning?",
+   "blurb": "The Snail Derby looks fair, but it isn't. Studios race, count the ways two dice can fall, then move the finish lines until every snail has a real chance.",
+   "learn": [
+    "List all 36 ways that two dice can land.",
+    "Use the list to explain an unfair race.",
+    "Redesign the race and test it."
+   ],
+   "hook": [
+    "The choosy teacher",
+    "Show the three strange dice: Red, Blue and Green. Say, \"I'm being generous. You choose first.\"",
+    "A volunteer picks a die. You pick from the two that are left. Roll together. Higher number wins. First to five.",
+    "If they pick Red, you take Green. If they pick Green, you take Blue. If they pick Blue, you take Red.",
+    "Beat two or three students. Don't explain yet. Promise the secret by the end of class."
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "The choosy teacher and the strange dice."
+    ],
+    [
+     "6–9",
+     "Meet the snails",
+     "Explain the Snail Derby. Each student backs two snails, and nobody can share."
+    ],
+    [
+     "9–20",
+     "Race it",
+     "Studios run two races and add their winners to the class table."
+    ],
+    [
+     "20–28",
+     "Count the ways",
+     "Fill in the 36-square grid and explain the results."
+    ],
+    [
+     "28–44",
+     "Fix the track",
+     "Draw new finish lines, predict, then run two more races and compare."
+    ],
+    [
+     "44–51",
+     "The strange dice",
+     "Use the grid to find out how the teacher kept winning."
+    ],
+    [
+     "51–57",
+     "The Lost Game",
+     "Clue 2. Decide whether your version uses dice."
+    ],
+    [
+     "57–60",
+     "Exit ticket",
+     "Exit ticket and studio points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Ordinary dice",
+     "12",
+     "2 per studio"
+    ],
+    [
+     "Snail Derby track",
+     "6",
+     "From snail-derby.pdf, page 1. A3 is best"
+    ],
+    [
+     "Blank track",
+     "6",
+     "From snail-derby.pdf, page 2"
+    ],
+    [
+     "Counters",
+     "11 per studio",
+     "The snails. Any small object"
+    ],
+    [
+     "Strange dice cards",
+     "6 sets",
+     "From strange-dice.pdf"
+    ],
+    [
+     "Calculators",
+     "6",
+     "Optional"
+    ],
+    [
+     "Lost Game board",
+     "6",
+     "From Lesson 1"
+    ]
+   ],
+   "before": [
+    "Print the tracks and the strange dice cards.",
+    "Draw a class table on the board with the numbers 2 to 12.",
+    "Practise the hook once. Keep the order in your head: Red beats Blue, Blue beats Green, Green beats Red."
+   ],
+   "safety": [
+    "Roll dice in a tray or a box lid, so that they don't end up on the floor.",
+    "There is no betting. Students back a snail for fun, with nothing to win or lose. If gambling comes up, say that the person who sets the odds is the one who makes money.",
+    "Some students need more time with the grid. The support pack has it half filled in."
+   ],
+   "explain": "Two dice can land in 36 ways. Only one way makes 2, which is 1 and 1. Six ways make 7. So 7 comes up six times as often as 2, and snail 7 races ahead. This is a probability distribution, and it's shaped like a hill. To make the race fair, the common numbers need a longer track. You might guess that the finish line should match the number of ways, but then snails 2 and 12 need only one lucky roll. Adding one extra step to every lane fixes that. Designers often find that a sensible first fix is still wrong, so they test it.",
+   "expect": "We ran 30,000 races of each version on a computer. Original track (5 steps each): snail 7 wins about 32%, 6 and 8 about 19% each, 5 and 9 about 10% each, 4 and 10 about 4% each, and the rest almost never. Finish line = number of ways: snails 2 and 12 win about 24% each and 7 wins about 2%. Finish line = ways + 1: every snail wins between 7% and 11%, which is very close to fair (a perfectly fair race would be 9% each). With only 12 class races the results will be bumpy, so add them all together. Strange dice: Red beats Blue 21 times in 36, Blue beats Green 21 in 36, and Green beats Red 25 in 36. In a first-to-five match the teacher wins about 70% to 89% of the time.",
+   "tips": [
+    "A race takes about 20 rolls, or three minutes. One person rolls, one moves the snails, one counts rolls and one keeps the record.",
+    "You may lose a round of the hook. Say, 'Good, that's chance. Watch what happens over a few games.'",
+    "Let studios try the 'number of ways' track. Seeing it fail teaches more than being told.",
+    "If 7 loses both races in a studio, use the class table to show why more results are better."
+   ],
+   "extension": "Run a new derby with six snails, numbered 0 to 5. Roll two dice and take the smaller from the bigger. Which snail should win? (Out of 36 ways: 0 has 6, 1 has 10, 2 has 8, 3 has 6, 4 has 4 and 5 has 2. So snail 1 is the favourite.)",
+   "home": "Roll two dice 36 times, make a bar chart and compare it with the hill.",
+   "keywords": [
+    [
+     "Probability",
+     "How likely something is."
+    ],
+    [
+     "Outcome",
+     "One of the things that can happen."
+    ],
+    [
+     "Distribution",
+     "How the chances are spread out."
+    ],
+    [
+     "Fair game",
+     "Every player has the same chance of winning."
+    ],
+    [
+     "Sample size",
+     "How many results you collected."
+    ]
+   ],
+   "folder": "L02",
+   "extras": [
+    {
+     "file": "snail-derby.pdf",
+     "title": "Snail Derby tracks",
+     "note": "One per studio. A3 is best",
+     "teacher": false
+    },
+    {
+     "file": "strange-dice.pdf",
+     "title": "Strange dice cards",
+     "note": "Cut up. One page has two sets",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Gives away the answer, so put it up after the lesson",
+     "teacher": true
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Luck or Skill?",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 5,
+   "laptops": false,
+   "big": "Bank your points now, or risk it all for one more roll?",
+   "blurb": "A dice game called Pig puts everyone's nerve to the test. Studios test careful, middle and brave plans to find the best time to stop.",
+   "learn": [
+    "Test three plans and compare the averages.",
+    "Explain when a risk is worth taking.",
+    "Place games on a line from pure luck to pure skill."
+   ],
+   "hook": [
+    "Everybody Pig",
+    "Everyone stands up. You roll one die for the whole class.",
+    "Each roll adds to everyone's score. You may sit down at any time to keep your points.",
+    "If a 1 comes up, everyone still standing scores nothing.",
+    "Play three rounds. Ask: \"Who sat down too early? Who was too greedy? Is there a best time to sit?\""
+   ],
+   "plan": [
+    [
+     "0–7",
+     "Hook",
+     "Everybody Pig, three rounds with the whole class."
+    ],
+    [
+     "7–17",
+     "Play Pig",
+     "Pairs play one or two games of Pig, first to 50. They write down what they think the best plan is."
+    ],
+    [
+     "17–34",
+     "Test the plans",
+     "Pairs play ten turns with each plan: stop at 10, 20 and 30. Work out the averages."
+    ],
+    [
+     "34–42",
+     "Share the data",
+     "Make a class average. Compare it with the computer's answer and find the break-even point."
+    ],
+    [
+     "42–51",
+     "Luck or skill?",
+     "Studios put ten games on a line from luck to skill, using the 'lose on purpose' test."
+    ],
+    [
+     "51–57",
+     "The Lost Game",
+     "Clue 3. Decide how the pieces move."
+    ],
+    [
+     "57–60",
+     "Exit ticket",
+     "Exit ticket and studio points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Ordinary dice",
+     "12",
+     "1 per pair, plus a large one for the hook if you have it"
+    ],
+    [
+     "Pig score sheet",
+     "12",
+     "From pig-score-sheet.pdf. One per pair"
+    ],
+    [
+     "Luck or skill cards",
+     "6 sets",
+     "From luck-or-skill.pdf"
+    ],
+    [
+     "Calculators",
+     "12",
+     ""
+    ],
+    [
+     "Lost Game board",
+     "6",
+     "From Lesson 1"
+    ]
+   ],
+   "before": [
+    "Print the score sheets, and print and cut the luck or skill cards.",
+    "Draw a class table on the board with three columns: Careful, Middle and Brave."
+   ],
+   "safety": [
+    "Nobody plays for money, sweets or forfeits. Points only.",
+    "Talk about gambling honestly if it comes up. In a casino or a slot machine the best plan still loses over time, because the rules favour the owner. If a student is worried about gambling at home, point them to the guidance counsellor.",
+    "Offer a seated version of the hook: hands up and hands down works just as well."
+   ],
+   "explain": "On each roll you have a 1 in 6 chance of losing your turn total, and a 5 in 6 chance of adding 2 to 6 points. When your total is small, you have little to lose, so roll again. As it grows, the risk grows too. The break-even point is 20. Over many rolls, the gain from the five safe numbers is 2 + 3 + 4 + 5 + 6 = 20, and the loss from the 1 is your whole turn total. So below 20 it pays to roll, and above 20 it pays to stop. That's called expected value. Pig mixes luck and skill: the dice are random, but the decision is yours.",
+   "expect": "Average points a turn, worked out exactly: Careful (stop at 10 or more) 6.9, Middle (20 or more) 8.1, Brave (30 or more) 7.6. The careful plan scores nothing on 41% of turns, the middle plan on 62% and the brave plan on 76%. Ten turns is a small sample, so pairs will get very different answers. Even the class average may put Brave ahead of Middle, because the real gap is only half a point. That's a good talking point, not a mistake. In a race to 50 on a computer, Middle beats Careful 65% of the time. Brave beats Middle 55% of the time, because in a short race it helps to be a little bolder. Luck or skill line, from luck to skill: Snakes and Ladders and Bingo; Snap and Ludo; Monopoly; Twenty-five and Scrabble; Pairs; Draughts and Chess.",
+   "tips": [
+    "In the hook, bang the desk when a 1 comes up.",
+    "With a plan, students must obey it. They stop as soon as they reach the number, and not before.",
+    "To speed up the test, one student rolls and the other writes. Swap for each plan.",
+    "Snap tests reaction speed, so expect an argument about whether that's a skill. It is, but not one of choice."
+   ],
+   "extension": "Two-dice Pig: roll two dice each time. Any 1 ends the turn with nothing. Is 20 still the best place to stop? Test it. (With two dice, a turn is lost on 11 out of 36 rolls. The gain per roll is bigger too, and the break-even point is about 18.)",
+   "home": "Play Pig at home, or with the number list on the sheet, and test two plans.",
+   "keywords": [
+    [
+     "Strategy",
+     "A plan for making choices in a game."
+    ],
+    [
+     "Risk",
+     "The chance of losing something."
+    ],
+    [
+     "Expected value",
+     "The average result if you did it many times."
+    ],
+    [
+     "Break-even point",
+     "Where the gain and the loss are equal."
+    ],
+    [
+     "Average (mean)",
+     "The total divided by how many there are."
+    ]
+   ],
+   "folder": "L03",
+   "extras": [
+    {
+     "file": "pig-score-sheet.pdf",
+     "title": "Pig score sheet",
+     "note": "One per pair",
+     "teacher": false
+    },
+    {
+     "file": "luck-or-skill.pdf",
+     "title": "Luck or skill cards",
+     "note": "One set per studio. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Gives away the answer, so put it up after the lesson",
+     "teacher": true
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Can You Always Win?",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 5,
+   "laptops": false,
+   "big": "If there's no luck in a game, is there a secret that never fails?",
+   "blurb": "The teacher can't be beaten at a simple counter game. Pairs work backwards from the end to find the magic numbers, then use the same trick to survive the Poisoned Square.",
+   "learn": [
+    "Solve a game by working backwards from the end.",
+    "Predict who will win before the game starts.",
+    "Change a rule and find the new pattern."
+   ],
+   "hook": [
+    "The unbeatable teacher",
+    "Put 21 counters where everyone can see them. Take turns to take 1, 2 or 3. Whoever takes the last counter wins.",
+    "Say, \"I'll go first, because I'm old.\" Take 1.",
+    "After that, make each round add up to 4. If they take 1, you take 3. If they take 2, you take 2. If they take 3, you take 1.",
+    "Beat two students. Ask: \"Am I lucky, clever or cheating?\""
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "The unbeatable teacher."
+    ],
+    [
+     "6–16",
+     "Play 21",
+     "Pairs play at least five games and look for a pattern near the end."
+    ],
+    [
+     "16–27",
+     "Work backwards",
+     "Fill in the table from 1 counter up. Find the magic numbers. Try to beat the teacher."
+    ],
+    [
+     "27–38",
+     "Change the rule",
+     "Each pair takes a new rule card and finds its magic numbers."
+    ],
+    [
+     "38–47",
+     "The Poisoned Square",
+     "Play on the 5 by 5 grid and hunt for a first move that always wins."
+    ],
+    [
+     "47–51",
+     "Solved games",
+     "Look at what computers have solved, and what they haven't."
+    ],
+    [
+     "51–57",
+     "The Lost Game",
+     "Clue 4. Choose who goes first."
+    ],
+    [
+     "57–60",
+     "Exit ticket",
+     "Exit ticket and studio points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Counters",
+     "252",
+     "21 per pair. Buttons, dried pasta or paper clips"
+    ],
+    [
+     "New rule cards",
+     "6 sets",
+     "From new-rules.pdf"
+    ],
+    [
+     "Poisoned Square grids",
+     "12",
+     "From poisoned-square.pdf. One per pair, four grids on each"
+    ],
+    [
+     "Coloured pencils",
+     "12",
+     ""
+    ],
+    [
+     "Lost Game board",
+     "6",
+     "From Lesson 1"
+    ]
+   ],
+   "before": [
+    "Count 21 counters into 12 cups.",
+    "Print the Poisoned Square grids, and print and cut the new rule cards.",
+    "Play the hook against a friend, so that the 'make 4' trick is automatic."
+   ],
+   "safety": [
+    "Small counters are a choking and slipping hazard. Count them back into the cups.",
+    "If you use food such as dried pasta, nobody eats it.",
+    "Losing to the teacher in front of the class isn't for everyone. Ask for volunteers."
+   ],
+   "explain": "In a game with no luck and nothing hidden, you can work out the best move by starting at the end. If there are 1, 2 or 3 counters left, you take them all and win. If there are 4, you're stuck: whatever you take, your rival takes the rest. So 4 is a magic number to leave your rival on. The same is true for 8, 12, 16 and 20. Starting from 21, take 1 to leave 20, and then make each round add up to 4. This is called backward reasoning, and computers use it to solve games. Checkers, which we call draughts, was solved in 2007. Chess has far too many positions, so nobody knows whether it can always be won.",
+   "expect": "Magic numbers for taking 1, 2 or 3: 4, 8, 12, 16 and 20. From 21, the first player can always win by taking 1. New rules, starting from 21. A, take 1 or 2: magic numbers are multiples of 3. Because 21 is one of them, go second. B, take 1, 2, 3 or 4: multiples of 5. Go first and take 1. C, take 1, 2 or 3, but the last counter loses: 1, 5, 9, 13, 17 and 21. Go second. D, take 1, 3 or 4: 2, 7, 9, 14, 16 and 21. Go second. We checked all of these on a computer. Poisoned Square, 5 by 5: the first player wins by taking the square diagonally next to the poison. That leaves an L shape with two equal arms, and then they copy every move on the other arm.",
+   "tips": [
+    "If a student goes first against you by accident and takes 1, smile and hand over. They've either cracked it or got lucky. Ask them to do it again.",
+    "Pairs who finish early can take the hard card, D.",
+    "Don't show the magic numbers slide until most pairs have found 4 and 8.",
+    "The word nim is worth mentioning. It's the family name for these games."
+   ],
+   "extension": "Make two piles, of 7 and 5 counters. On your turn, take as many as you like from one pile. The last counter wins. Find the trick. (Make the piles equal, then copy your rival on the other pile. So take 2 from the 7.)",
+   "home": "Learn the trick for 21, beat somebody at home, then solve a new rule.",
+   "keywords": [
+    [
+     "Backward reasoning",
+     "Starting at the end and working back to the start."
+    ],
+    [
+     "Magic number",
+     "A number you want to leave your rival on."
+    ],
+    [
+     "Solved game",
+     "A game where the best result is known for certain."
+    ],
+    [
+     "Algorithm",
+     "A set of steps that always works."
+    ],
+    [
+     "Pattern",
+     "Something that repeats in a way you can predict."
+    ]
+   ],
+   "folder": "L04",
+   "extras": [
+    {
+     "file": "new-rules.pdf",
+     "title": "New rule cards",
+     "note": "One set per studio. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "poisoned-square.pdf",
+     "title": "Poisoned Square grids",
+     "note": "One per pair",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "Gives away the answer, so put it up after the lesson",
+     "teacher": true
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Think Like Your Rival",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "If being selfish pays, why does anyone ever share?",
+   "blurb": "Two cards, one choice: share or keep. Students face the same rival again and again, test four famous plans in a class tournament, then hunt a giant elk that needs everyone's trust.",
+   "learn": [
+    "Read a payoff table and predict what players will do.",
+    "Compare plans using results from a tournament.",
+    "Explain how the rules can push people to cooperate."
+   ],
+   "hook": [
+    "One round only",
+    "Give everyone a SHARE card and a KEEP card. Show the points table.",
+    "Each student stands facing someone from another studio. No talking.",
+    "On three, both show one card. Write down your points. That's it: one round, no second chances.",
+    "Ask for a show of hands: \"Who shared? Who kept? How do you feel about your rival now?\""
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "One silent round of Share or Keep."
+    ],
+    [
+     "6–14",
+     "Again and again",
+     "The same pairs play eight rounds. Add up the points. Did anything change?"
+    ],
+    [
+     "14–28",
+     "The tournament",
+     "Everyone gets a secret plan card and plays three rivals, eight rounds each."
+    ],
+    [
+     "28–35",
+     "Who won?",
+     "Average the points for each plan and use the table to explain them."
+    ],
+    [
+     "35–47",
+     "The Great Elk Hunt",
+     "Studios hunt in silence, then with talking. Compare the results."
+    ],
+    [
+     "47–51",
+     "Change the points",
+     "Pairs redesign the table so that sharing is the smart choice."
+    ],
+    [
+     "51–57",
+     "The Lost Game",
+     "Clue 5. Decide what is special about the chief."
+    ],
+    [
+     "57–60",
+     "Exit ticket",
+     "Exit ticket and studio points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Share and Keep cards",
+     "24 pairs",
+     "From share-or-keep.pdf"
+    ],
+    [
+     "Plan cards",
+     "24",
+     "From plan-cards.pdf. Six of each plan"
+    ],
+    [
+     "Elk and Hare cards",
+     "24 pairs",
+     "From elk-hunt.pdf"
+    ],
+    [
+     "Pencils",
+     "24",
+     ""
+    ],
+    [
+     "Lost Game board",
+     "6",
+     "From Lesson 1"
+    ]
+   ],
+   "before": [
+    "Print and cut the cards. Keep each set in an envelope or clip.",
+    "Shuffle the plan cards.",
+    "Draw a class table on the board with four columns: Always Share, Always Keep, Copycat and Grudge."
+   ],
+   "safety": [
+    "Say it clearly before you start: this is a game. Choosing KEEP doesn't make you a bad person, and nobody holds a grudge after class.",
+    "Don't pair students who are in conflict. Stay near the pairs who get heated.",
+    "In the tournament students follow a card, so the choice isn't theirs. That takes the sting out.",
+    "No forfeits and no prizes."
+   ],
+   "explain": "Game theory is the science of choices that depend on what other people choose. In one round of Share or Keep, KEEP always gives you more, whatever your rival does. But if you both think that way, you get 1 each when you could have had 3 each. This puzzle is called the prisoner's dilemma. When you'll meet again, things change. Copycat starts by sharing, then does whatever its rival did last time. It's friendly, it hits back and it forgives. In the elk hunt, nobody is tempted to cheat. The problem is trust, so talking helps a lot.",
+   "expect": "Hook: usually a mix, often about half and half. Eight rounds: many pairs settle into sharing, some fall out. Tournament, scores for eight rounds: Always Share gets 24 against any friendly plan and 0 against Always Keep. Always Keep gets 40 against Always Share, 12 against Copycat or Grudge and 8 against itself. Copycat and Grudge get 24 against friendly plans and 7 against Always Keep. If everyone meets every plan equally, the averages are Copycat and Grudge 19.75, Always Share 18 and Always Keep 18. The class results depend on who met whom, so Always Keep may win on the day. Then ask what happens when the Always Share players are gone: Copycat and Grudge average about 18.3 and Always Keep only about 10.7. Elk hunt: silent hunts often fail because one nervous player goes for the hare. With talking, most studios catch the elk.",
+   "tips": [
+    "Cards go face down on the desk, then both flip on 'three'. That stops anyone from peeking and changing.",
+    "Keep the tournament moving: about four minutes for each rival, including finding the next one.",
+    "The rule for Grudge: share until your rival keeps once, then keep for ever.",
+    "If the numbers are uneven, one student can be the Bank and record the class table."
+   ],
+   "extension": "Suppose a player sometimes makes a mistake and shows the wrong card. What happens when two Copycats meet? Can you invent a better plan? (They get stuck in a loop of revenge. A Copycat that forgives now and then does better.)",
+   "home": "Work through a tournament on paper, then find a real-life Share or Keep.",
+   "keywords": [
+    [
+     "Game theory",
+     "The science of choices that depend on other people's choices."
+    ],
+    [
+     "Payoff",
+     "What you get from each result."
+    ],
+    [
+     "Cooperate",
+     "Work together so that both sides do well."
+    ],
+    [
+     "Dilemma",
+     "A hard choice where every option has a cost."
+    ],
+    [
+     "Trust",
+     "Believing that someone will do what they said."
+    ]
+   ],
+   "folder": "L05",
+   "extras": [
+    {
+     "file": "share-or-keep.pdf",
+     "title": "Share and Keep cards",
+     "note": "One page does four students. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "plan-cards.pdf",
+     "title": "Secret plan cards",
+     "note": "One card per student. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "elk-hunt.pdf",
+     "title": "Elk and Hare cards",
+     "note": "One page does four students. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Build It",
+   "topic": "Technology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "Can you invent a game in one class that a stranger can play next week?",
+   "blurb": "Studios draw a science theme, an engine and a twist, then build an ugly but playable game in under half an hour. It will be tested by other studios in the next lesson.",
+   "learn": [
+    "Turn a design brief into a plan.",
+    "Build a quick prototype and play it.",
+    "Write rules that another team can follow."
+   ],
+   "hook": [
+    "The 60-second game",
+    "Give each studio one sheet of paper. Nothing else.",
+    "\"You have 60 seconds to invent a game with this. It must have a goal and a way to win. Go!\"",
+    "Two studios show theirs. Clap for the worst one too.",
+    "Say: \"You just made a prototype. The real thing works the same way, only with more goes.\""
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The 60-second game."
+    ],
+    [
+     "5–11",
+     "The brief",
+     "Read the brief. Each studio draws one theme, two engines and one twist, and picks the engine it prefers."
+    ],
+    [
+     "11–20",
+     "Plan it",
+     "Fill in the plan: goal, turn, choice, luck and how it ends."
+    ],
+    [
+     "20–35",
+     "Build it ugly",
+     "Make a rough version with paper, pens and counters. No colouring in."
+    ],
+    [
+     "35–44",
+     "Play it",
+     "Play your own game. Change one thing. Play again."
+    ],
+    [
+     "44–52",
+     "Write the rules",
+     "Fill in the rules sheet. Read it aloud to check the order."
+    ],
+    [
+     "52–57",
+     "The Lost Game",
+     "Clue 6. Decide how pieces are captured. Pack the game away in its envelope."
+    ],
+    [
+     "57–60",
+     "Exit ticket",
+     "Exit ticket and studio points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Mash-up cards",
+     "1 set",
+     "From mash-up-cards.pdf. Three piles"
+    ],
+    [
+     "Rules sheet",
+     "6, plus spares",
+     "From rules-sheet.pdf"
+    ],
+    [
+     "Game parts sheets",
+     "6 sets",
+     "From game-parts.pdf: blank cards, grid and path"
+    ],
+    [
+     "A3 or A4 card and paper",
+     "12 sheets of card, 24 of paper",
+     "Backs of old posters are fine"
+    ],
+    [
+     "Markers, scissors, glue sticks",
+     "6 sets",
+     ""
+    ],
+    [
+     "Dice and counters",
+     "2 dice and 24 counters per studio",
+     "From earlier lessons"
+    ],
+    [
+     "Large envelopes or folders",
+     "6",
+     "To keep each game safe until next week"
+    ]
+   ],
+   "before": [
+    "Print and cut the mash-up cards. Put them in three piles: theme, engine and twist.",
+    "Put each studio's kit in a tray: paper, card, markers, scissors, dice and counters.",
+    "Write the studio names on the envelopes."
+   ],
+   "safety": [
+    "Take care with scissors. Pass them handle first and count them back in.",
+    "Themes and jokes must be fair to everyone. No real people from the school in the game.",
+    "Games are for fun and learning. Don't let studios build a gambling or drinking game.",
+    "Keep it short. A game that lasts over ten minutes can't be tested in Lesson 7."
+   ],
+   "explain": "Designers don't wait for a perfect idea. They make a prototype, a quick and cheap version that answers one question: does it work? Then they play, change and play again. This loop is called iteration. An ugly prototype is better than a beautiful one, because nobody minds tearing it up. Every working game needs a goal, a turn that repeats, at least one real choice and a clear ending. A theme makes the rules easier to remember, because they make sense in the story. If white blood cells chase germs, you know what to do.",
+   "expect": "All six studios should have something playable by minute 35. Common problems: too many rules, no real choice (roll and move only), no ending, or an endless talk about the theme. Ask the four rescue questions: How do I win? What do I do on my turn? What do I get to choose? When does it end? Rules sheets are usually missing how to set up, who goes first and what happens when two players tie.",
+   "tips": [
+    "Call out the time at 20, 30 and 35 minutes. The limit is what makes it work.",
+    "If a studio is stuck, let them start from a game they know and change three rules.",
+    "Ban colouring in until the game has been played once.",
+    "A studio may swap one card, once.",
+    "A studio that would rather work on the Lost Game can build its own rules for that board as its game. It must still have a science theme."
+   ],
+   "extension": "Write a second version of your rules for a player who is blind or can't use their hands easily. What would you change?",
+   "home": "Design a one-page game on paper, with a full rules sheet.",
+   "keywords": [
+    [
+     "Prototype",
+     "A quick, rough version made for testing."
+    ],
+    [
+     "Brief",
+     "A short list of what the design must do."
+    ],
+    [
+     "Iteration",
+     "Make, test, change and repeat."
+    ],
+    [
+     "Mechanic",
+     "An action that players repeat, such as rolling or swapping."
+    ],
+    [
+     "Theme",
+     "The story or setting of the game."
+    ]
+   ],
+   "folder": "L06",
+   "extras": [
+    {
+     "file": "mash-up-cards.pdf",
+     "title": "Mash-up cards",
+     "note": "One set for the class. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "rules-sheet.pdf",
+     "title": "Rules sheet",
+     "note": "One per studio, plus spares",
+     "teacher": false
+    },
+    {
+     "file": "game-parts.pdf",
+     "title": "Game parts",
+     "note": "Grid, path and blank cards. One set per studio",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Break It",
+   "topic": "Technology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "Your game makes perfect sense to you. What happens when you're not allowed to explain it?",
+   "blurb": "Studios swap games and play them using only the rules sheet, while the makers watch in silence. They sort the problems, change one thing and test it again.",
+   "learn": [
+    "Run a blind play-test and record what you see.",
+    "Sort problems into clear, fair and fun.",
+    "Use before and after scores to judge a change."
+   ],
+   "hook": [
+    "The paper trap",
+    "Everyone takes a sheet of scrap paper and closes their eyes. No questions allowed.",
+    "Read slowly: \"Fold the paper in half. Tear off a corner. Fold it in half again. Tear off another corner. Fold it once more. Tear off a corner. Open your eyes and unfold it.\"",
+    "Hold the papers up. Nearly all of them are different.",
+    "Ask: \"I gave everyone the same rules. What went wrong?\""
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "The paper trap. Clear rules are hard to write."
+    ],
+    [
+     "6–11",
+     "How to watch",
+     "Explain blind testing. Studios split into two hosts and two testers."
+    ],
+    [
+     "11–23",
+     "Test 1",
+     "Testers move to the next studio and play from the rules sheet only. Hosts watch and write."
+    ],
+    [
+     "23–36",
+     "Fix it",
+     "Testers go home and report. Sort the bugs, pick one and change it."
+    ],
+    [
+     "36–47",
+     "Test 2",
+     "New testers from a different studio play the new version."
+    ],
+    [
+     "47–52",
+     "Did it work?",
+     "Compare the scores before and after. Do the colour check."
+    ],
+    [
+     "52–57",
+     "The Lost Game",
+     "Clue 7. How would you test your version?"
+    ],
+    [
+     "57–60",
+     "Exit ticket",
+     "Exit ticket and studio points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Prototypes from Lesson 6",
+     "6",
+     "In their envelopes"
+    ],
+    [
+     "Play-test forms",
+     "24",
+     "From playtest-form.pdf. Two for each test"
+    ],
+    [
+     "Bug cards",
+     "6 sheets",
+     "From bug-cards.pdf"
+    ],
+    [
+     "Scrap paper",
+     "24 sheets",
+     "For the hook"
+    ],
+    [
+     "Markers, scissors, card",
+     "6 sets",
+     "For the fixes"
+    ],
+    [
+     "Dice and counters",
+     "2 dice and 24 counters per studio",
+     ""
+    ]
+   ],
+   "before": [
+    "Print the play-test forms and bug cards.",
+    "Check that every envelope has a game and a rules sheet.",
+    "Decide the order for moving: studio 1 to 2, 2 to 3, and so on. For test 2, move two places."
+   ],
+   "safety": [
+    "Set the tone: we test the game, not the people who made it. Every comment starts with 'I got stuck when...' or 'I liked it when...'.",
+    "Hosts must not laugh at testers. If someone gets lost, the rules are at fault.",
+    "Have a quiet word with any studio that takes the feedback hard. Every published game has been through this."
+   ],
+   "explain": "You can't judge your own instructions, because you already know what they mean. That's why designers use blind testing: strangers play with only the rules, and the makers stay silent. What people do is better evidence than what they say. Problems come in three kinds. If players stop and ask, it isn't clear. If the same side keeps winning, it isn't fair. If they don't want another go, it isn't fun. Change one thing at a time, just as you would in a fair test. If you change three things and the score goes up, you won't know why.",
+   "expect": "Test 1 is often chaos, and that's a good result. The usual problems are missing set-up steps, no rule for ties, words that only the makers understand, and games that never end. Scores usually rise in test 2, but not always. With only two testers each time, one grumpy score can swing the average, so students should be careful about what they claim. The colour check: about 1 in 12 men and 1 in 200 women are colour blind, so games that depend on red and green need a shape or a letter as well.",
+   "tips": [
+    "Be strict about silence. Give hosts a pencil and tell them to write instead of talking.",
+    "If a game stops dead, the hosts may give one sentence of help. They must write it down, because that sentence belongs in the rules.",
+    "Fixing the rules sheet counts as a change. It's often the best one.",
+    "If a studio's game can't be saved, let it go back to a simpler version. That's a good design decision."
+   ],
+   "extension": "Play your game ten times against yourself, as fast as you can, and record who wins: the first player or the second. Is it balanced? How could you fix it?",
+   "home": "Test a set of instructions on someone at home, and improve them.",
+   "keywords": [
+    [
+     "Play-test",
+     "Watching people play in order to find problems."
+    ],
+    [
+     "Blind test",
+     "A test where the makers can't help."
+    ],
+    [
+     "Bug",
+     "A mistake or a problem in a design."
+    ],
+    [
+     "Feedback",
+     "What testers tell you or show you."
+    ],
+    [
+     "Accessible",
+     "Able to be used by everyone, including people with disabilities."
+    ]
+   ],
+   "folder": "L07",
+   "extras": [
+    {
+     "file": "playtest-form.pdf",
+     "title": "Play-test forms",
+     "note": "Two on a page. Four forms per studio",
+     "teacher": false
+    },
+    {
+     "file": "bug-cards.pdf",
+     "title": "Bug cards",
+     "note": "One sheet per studio. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Games Day",
+   "topic": "Technology",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": false,
+   "big": "Which game will people still be talking about at lunch?",
+   "blurb": "Six studios open six stalls. Everybody hosts, everybody plays, every game gets scored, and the class finally finds out how the Lost Game may have been played.",
+   "learn": [
+    "Teach a game to new players in one minute.",
+    "Judge games fairly, using the same five dials.",
+    "Reflect on what your studio learned by testing."
+   ],
+   "hook": [
+    "The one-minute pitch",
+    "Each studio has a stall sign ready.",
+    "One person from each studio stands up and sells the game in ten seconds: the name, the story and why you'll love it.",
+    "Ring a bell, or tap a glass. \"Games Day is open!\""
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Set up",
+     "Put out the games and the stall signs. Ten-second pitches from each studio."
+    ],
+    [
+     "6–25",
+     "Rounds 1 to 3",
+     "Half of each studio hosts. The other half visits three stalls, six minutes each."
+    ],
+    [
+     "25–28",
+     "Swap",
+     "Hosts become players. Reset the games."
+    ],
+    [
+     "28–47",
+     "Rounds 4 to 6",
+     "Three more rounds. Players score each game in their passport."
+    ],
+    [
+     "47–51",
+     "Votes",
+     "Count the votes and add up the scores."
+    ],
+    [
+     "51–56",
+     "The Lost Game revealed",
+     "Open the envelope and compare it with your version."
+    ],
+    [
+     "56–60",
+     "Awards",
+     "Prizes, final ranks and certificates."
+    ]
+   ],
+   "equipment": [
+    [
+     "Finished games and rules sheets",
+     "6",
+     ""
+    ],
+    [
+     "Stall signs",
+     "6",
+     "From stall-signs.pdf"
+    ],
+    [
+     "Player passports",
+     "24",
+     "From player-passport.pdf"
+    ],
+    [
+     "Voting slips",
+     "24",
+     "From voting-slips.pdf"
+    ],
+    [
+     "Award certificates",
+     "1 set",
+     "From awards.pdf"
+    ],
+    [
+     "Lost Game rules",
+     "6",
+     "From lost-game-rules.pdf. Keep in a sealed envelope"
+    ],
+    [
+     "Dice, counters and a bell or timer",
+     "As needed",
+     ""
+    ]
+   ],
+   "before": [
+    "Arrange six tables in a ring with space to walk between them.",
+    "Print the passports, stall signs, voting slips and awards.",
+    "Seal the Lost Game rules in an envelope and leave it where everyone can see it.",
+    "Optional: invite a First Year class as the players."
+   ],
+   "safety": [
+    "Keep the paths between stalls clear, and put bags under the tables.",
+    "It gets loud. Agree on a stop signal first. Give anyone who finds the noise hard a stall near the door or a scoring job.",
+    "If you invite visitors, follow your school's rules on supervision and numbers.",
+    "No tasting, and no sweets as prizes."
+   ],
+   "explain": "Every studio used the same steps that scientists and engineers use: ask a question, build something, test it, measure it and improve it. Today gives you your biggest sample. Each game gets a score from about twelve players, not two, so the average is better evidence. An average can still hide things. A game that half the class loves and half hates can have the same average as one that everybody finds all right. That's why the votes and the comments matter too.",
+   "expect": "In each round there are two visitors at a stall, so hosts can join in if the game needs three or four players. Over six rounds, each stall gets about 12 scores. Expect close averages. Add up the passport totals and divide by the number of players. The Lost Game: there are no original rules, so students can't be wrong. Many will have chosen ideas close to the modern version, such as a chief who escapes to a corner, or a capture from two sides. It's worth pointing out that experts did what the students did: they used the clues, filled in the gaps and tested for balance.",
+   "tips": [
+    "Keep the rounds tight. Use a bell: five minutes to play, one minute to score and move.",
+    "Movement: in rounds 1, 2 and 3, players go to the next three stalls. In rounds 4, 5 and 6, the other half visits the last two and then the first one, so studio 1 goes to 5, 6 and 2. That way each studio sees all five of the others.",
+    "Give every studio an award. There are eight to choose from.",
+    "Leave a copy of the Lost Game board and rules in the classroom library."
+   ],
+   "extension": "Play the Lost Game four times, swapping sides. Which side wins more? Would you change a rule to balance it?",
+   "home": "Host your own games evening, or learn the Lost Game and write a review.",
+   "keywords": [
+    [
+     "Pitch",
+     "A short talk to sell an idea."
+    ],
+    [
+     "Review",
+     "A fair judgement, with reasons."
+    ],
+    [
+     "Mean",
+     "The total of all the scores, divided by how many there are."
+    ],
+    [
+     "Range",
+     "The gap between the highest and lowest score."
+    ],
+    [
+     "Reconstruction",
+     "A careful rebuild of something from the past, using evidence."
+    ]
+   ],
+   "folder": "L08",
+   "extras": [
+    {
+     "file": "stall-signs.pdf",
+     "title": "Stall signs",
+     "note": "One page per stall",
+     "teacher": false
+    },
+    {
+     "file": "player-passport.pdf",
+     "title": "Player passports",
+     "note": "Two on a page. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "voting-slips.pdf",
+     "title": "Voting slips",
+     "note": "Eight on a page. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "awards.pdf",
+     "title": "Award certificates",
+     "note": "Cut up. Card looks best",
+     "teacher": false
+    },
+    {
+     "file": "lost-game-rules.pdf",
+     "title": "The Lost Game: one way to play",
+     "note": "Seal in an envelope until minute 51. Hidden from students online, because it is the surprise",
+     "teacher": true
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  }
+ ]
+}
