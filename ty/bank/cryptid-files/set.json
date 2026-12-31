@@ -1,0 +1,1162 @@
+{
+ "id": "cryptid-files",
+ "title": "Cryptid Files: Monster or Myth?",
+ "kind": "module",
+ "icon": "🦶",
+ "blurb": "Six weeks as rival monster investigators. Teams cast footprints, do the sums on Loch Ness, fake a photo and match mystery DNA, then decide the truth about the Beast of Lough Dorcha.",
+ "big_idea": "Extraordinary claims need evidence that other people can check.",
+ "shared": [
+  {
+   "file": "teacher-guide.pdf",
+   "title": "Teacher guide",
+   "note": "How to run the module, week by week, with sources",
+   "teacher": true
+  },
+  {
+   "file": "equipment-lists.pdf",
+   "title": "Equipment lists",
+   "note": "Shopping list and a list for each lesson",
+   "teacher": true
+  },
+  {
+   "file": "printing-checklist.pdf",
+   "title": "Printing checklist",
+   "note": "What to print and how many",
+   "teacher": true
+  },
+  {
+   "file": "safety-notes.pdf",
+   "title": "Safety and wellbeing notes",
+   "note": "All six lessons on one sheet",
+   "teacher": true
+  },
+  {
+   "file": "agency-notebook.pdf",
+   "title": "Agency notebook",
+   "note": "One per student, kept for all six lessons",
+   "teacher": false
+  },
+  {
+   "file": "role-cards.pdf",
+   "title": "Agency role cards",
+   "note": "One set per agency",
+   "teacher": false
+  },
+  {
+   "file": "id-badges.pdf",
+   "title": "Agent ID badges",
+   "note": "One per student. Cut up",
+   "teacher": false
+  },
+  {
+   "file": "evidence-ladder-poster.pdf",
+   "title": "Evidence ladder poster (A3)",
+   "note": "For the classroom wall",
+   "teacher": false
+  },
+  {
+   "file": "leaderboard.pdf",
+   "title": "Leaderboard (A3)",
+   "note": "Class poster for points and ranks",
+   "teacher": false
+  },
+  {
+   "file": "irish-monster-map.pdf",
+   "title": "Irish monster map (A3)",
+   "note": "Five Irish legends and sightings",
+   "teacher": false
+  },
+  {
+   "file": "support-pack.pdf",
+   "title": "Support pack",
+   "note": "One extra-help page per lesson",
+   "teacher": false
+  },
+  {
+   "file": "keywords.pdf",
+   "title": "Key words list",
+   "note": "Every key word in the module",
+   "teacher": false
+  },
+  {
+   "file": "career-cards.pdf",
+   "title": "Career cards",
+   "note": "Eight jobs that use these skills",
+   "teacher": false
+  },
+  {
+   "file": "folklore-project.pdf",
+   "title": "Folklore and media project",
+   "note": "Optional extra: collect a local legend and write it up",
+   "teacher": false
+  },
+  {
+   "file": "quiz.pdf",
+   "title": "End-of-module quiz",
+   "note": "16 questions",
+   "teacher": false
+  },
+  {
+   "file": "quiz-answers.pdf",
+   "title": "Quiz answers",
+   "note": "Answers and marking",
+   "teacher": true
+  },
+  {
+   "file": "rubric.pdf",
+   "title": "Verdict rubric",
+   "note": "For the Lesson 6 presentations",
+   "teacher": false
+  },
+  {
+   "file": "portfolio-reflection.pdf",
+   "title": "Portfolio reflection",
+   "note": "For the TY portfolio",
+   "teacher": false
+  },
+  {
+   "file": "certificate.pdf",
+   "title": "Certificate",
+   "note": "One per student",
+   "teacher": false
+  }
+ ],
+ "lessons": [
+  {
+   "n": 1,
+   "title": "Open the Files",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "Thousands of people say they have seen monsters. How do you decide what to believe?",
+   "blurb": "Teams set up rival investigation agencies, test their own memories as eyewitnesses, and rank eight strange creatures by evidence. Then a call comes in from Lough Dorcha.",
+   "learn": [
+    "Show how wording and memory can change what an eyewitness reports.",
+    "Rank evidence from weak to strong using the evidence ladder.",
+    "Judge a claim by its evidence, not by how exciting it is."
+   ],
+   "hook": [
+    "Five seconds on the lake",
+    "Say: \"You are walking home along a lake. Look up.\" Show slide 2 for exactly five seconds, then move on.",
+    "Hand out the witness slips face down. Half the class gets slip A and half gets slip B. Don't say that they are different.",
+    "Students fill them in alone, in one minute, without talking."
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "Show the lake picture for five seconds. Students fill in a witness slip alone."
+    ],
+    [
+     "6–14",
+     "Were you a good witness?",
+     "Reveal the two versions of the slip. Compare the answers for A and B on the board."
+    ],
+    [
+     "14–22",
+     "Set up your agency",
+     "Teams pick a name, share out roles and learn the evidence ladder."
+    ],
+    [
+     "22–42",
+     "The eight files",
+     "Teams read the case files, give each one a score from the ladder and rank them."
+    ],
+    [
+     "42–49",
+     "Defend it",
+     "Each agency names its number one and its number eight, with a reason."
+    ],
+    [
+     "49–57",
+     "A call from Lough Dorcha",
+     "Hand out The Dorcha Herald. Teams spot what changed after the story hit the news."
+    ],
+    [
+     "57–60",
+     "Exit ticket",
+     "Exit ticket, case points and agency notebook."
+    ]
+   ],
+   "equipment": [
+    [
+     "Case files",
+     "6 sets of 8 cards",
+     "Print and cut"
+    ],
+    [
+     "Witness slips",
+     "12 of slip A and 12 of slip B",
+     "Print and cut. Keep them in two piles"
+    ],
+    [
+     "The Dorcha Herald",
+     "6",
+     "One per agency"
+    ],
+    [
+     "Evidence ladder",
+     "6",
+     "One per agency. The A3 poster also works"
+    ],
+    [
+     "Envelopes or folders",
+     "6",
+     "To hold each agency's Lough Dorcha evidence for all six lessons"
+    ]
+   ],
+   "before": [
+    "Print and cut the case files and witness slips.",
+    "Put slip A and slip B in separate piles, so that you can give one to each half of the room.",
+    "Practise slide 2: show it for five seconds, then click on. Slide 3 only asks what they saw.",
+    "Give out the agency notebooks. Students keep them for all six lessons.",
+    "Keep the worksheets back until after the hook. Page 1 gives away the trick with the two slips."
+   ],
+   "safety": [
+    "Some students may believe in these creatures, or have family stories about them. Test the claims and never mock a person.",
+    "The word Sasquatch comes from a First Nations language, and the Yeti belongs to Himalayan tradition. Treat them as living stories, not jokes.",
+    "Watch for trips if teams move furniture to form agencies."
+   ],
+   "explain": "An eyewitness is not a camera. The brain keeps a few details and fills the gaps later, using what we expect and what we are asked. A leading question can change an honest answer. That is why scientists climb the evidence ladder. They trust things that other people can check, such as repeated surveys, specimens and DNA, more than a single story.",
+   "expect": "The picture shows three low dark humps and a small tail, the shape made by otters swimming in a line. Slip A calls it a creature and asks how fast it was moving. Slip B calls it an object. Often the A group gives longer lengths and more animal details, but with about 12 students in each group the result can go either way. If it does, say so: small samples are noisy, and that is also a real finding. For the case files, the Striped Ghost and the Kraken deserve the highest scores because there are body parts to test. Bigfoot, the Yeti and Nessie have photos or tracks, so 3. The Muckross Lake echo is instrument data, but it was recorded once and not repeated, so 3 is fair and 4 is arguable. The Lough Ree priests score 2. The Dobhar-chú scores 1: the carved stone is real, but it shows that people told the story, not that the animal existed.",
+   "tips": [
+    "Do not reveal that the Striped Ghost (the okapi) and the Kraken (the giant squid) are real. The pay-off comes in Lesson 5. If someone guesses, wink and ask for evidence.",
+    "Reward good reasons, not the 'right' order.",
+    "If you want a stronger memory test, ask one extra question at the end of class: how many hills were in the picture?"
+   ],
+   "extension": "Write a slip C with different wording that you think would make people report a smaller object. How would you test it fairly?",
+   "home": "Run the eyewitness test on two people at home, then score four files.",
+   "keywords": [
+    [
+     "Cryptid",
+     "An animal that some people believe in but science has not confirmed."
+    ],
+    [
+     "Evidence",
+     "Information that helps to show whether a claim is true."
+    ],
+    [
+     "Eyewitness",
+     "A person who saw something happen."
+    ],
+    [
+     "Leading question",
+     "A question worded so that it pushes you towards an answer."
+    ],
+    [
+     "Specimen",
+     "A real sample or body that scientists can examine."
+    ]
+   ],
+   "folder": "L01",
+   "extras": [
+    {
+     "file": "case-files.pdf",
+     "title": "The eight case files",
+     "note": "One set per agency. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "witness-slips.pdf",
+     "title": "Witness slips A and B",
+     "note": "12 of each. Cut up and keep in two piles",
+     "teacher": true
+    },
+    {
+     "file": "evidence-ladder.pdf",
+     "title": "Evidence ladder",
+     "note": "One per agency, used in every lesson",
+     "teacher": false
+    },
+    {
+     "file": "dorcha-file.pdf",
+     "title": "Lough Dorcha file 1: The Dorcha Herald",
+     "note": "One per agency. Goes in the case folder",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Bigfoot",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 20,
+   "laptops": false,
+   "big": "A 36 cm footprint is found in the mud. How tall was its owner, and was it ever a real foot?",
+   "blurb": "Agencies make a real track and a fake one, cast the better clue in plaster, and work out a giant's height from its foot. Then they face a line-up of suspicious tracks.",
+   "learn": [
+    "Use the link between foot length and height to make a prediction.",
+    "Compare a real footprint with a stamped one and describe the differences.",
+    "Make a plaster cast and explain why investigators keep one."
+   ],
+   "hook": [
+    "The giant in the corridor",
+    "Before class, tape the A3 mystery track to the floor just inside the door. Say nothing about it.",
+    "Ask: \"How tall was the thing that left this?\" Take guesses in centimetres and write the highest and lowest on the board.",
+    "Stand a metre stick beside the wall and mark 237 cm with tape only at the end of the lesson."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "Students step over the giant track on the way in and guess the height of its owner."
+    ],
+    [
+     "5–10",
+     "Briefing",
+     "Show the tray, the stamp and the plaster steps. Go through safety."
+    ],
+    [
+     "10–24",
+     "Make and cast",
+     "Teams press one shoe print and one stamped print into damp sand, measure the depths and pour plaster into one of them."
+    ],
+    [
+     "24–38",
+     "The foot rule",
+     "While the plaster sets, teams use foot and height data to find the rule and predict the giant's height."
+    ],
+    [
+     "38–47",
+     "Track line-up",
+     "Teams study four trackways and decide who, or what, made each one."
+    ],
+    [
+     "47–54",
+     "Lift the casts",
+     "Lift the casts gently, compare them and clean up."
+    ],
+    [
+     "54–58",
+     "Lough Dorcha: file 2",
+     "Teams examine the tracks found at the slipway."
+    ],
+    [
+     "58–60",
+     "Exit ticket",
+     "Exit ticket and case points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Shallow trays, about 30 × 40 cm",
+     "6",
+     "Deep baking trays or seed trays"
+    ],
+    [
+     "Damp play sand",
+     "About 15 kg",
+     "2.5 kg a tray, 4 cm deep. It should hold together when squeezed"
+    ],
+    [
+     "Plaster of Paris",
+     "4 kg",
+     "About 500 g a team, plus spare"
+    ],
+    [
+     "Paper or plastic cups, old bowls and lolly sticks",
+     "6 bowls, 12 cups, 12 sticks",
+     "For measuring and mixing. Throw away after use"
+    ],
+    [
+     "Corrugated cardboard and glue",
+     "1 large box",
+     "To make 6 fake feet before class"
+    ],
+    [
+     "Rulers and skewers",
+     "12 and 6",
+     "The skewer measures depth"
+    ],
+    [
+     "Calculators",
+     "12",
+     ""
+    ],
+    [
+     "Eye protection",
+     "24",
+     "For anyone near dry or wet plaster"
+    ],
+    [
+     "Dust mask",
+     "1 or 2",
+     "For whoever weighs out the dry powder"
+    ],
+    [
+     "Newspaper and bin bags",
+     "1 pile, 6 bags",
+     "To cover benches and hold waste plaster"
+    ]
+   ],
+   "before": [
+    "Cut out 6 fake feet: glue the printed foot template to three layers of corrugated card and leave it to dry overnight.",
+    "Weigh out 500 g of dry plaster into a sealed bag for each team. Wear a dust mask and work somewhere with good airflow.",
+    "Damp the sand and level it in the trays.",
+    "Print the A3 mystery track at 100% and tape it to the floor. Tape down every edge so that nobody slips."
+   ],
+   "safety": [
+    "Plaster gets hot as it sets and can cause serious burns. Never put a hand, foot or any part of the body into wet plaster. Pour it only into the sand.",
+    "Wear eye protection. The adult who weighs out the powder wears a dust mask. Do not shake the bags.",
+    "Never pour plaster down a sink. Let leftovers set in the bowl, then put them in the bin.",
+    "Foot length and height are personal. Nobody has to be measured. The sheet has data from 12 volunteers, so every team can do the maths without measuring anyone.",
+    "Keep one shoe on the floor and hold the bench when pressing a print. Mop up spilled sand."
+   ],
+   "explain": "In most people, foot length is close to 15% of height. Divide the foot length by 0.15 and you get a rough height. Real feet bend: the heel lands first, the weight rolls forward and the toes push off, so a real track is deeper in some places and no two prints match exactly. A stamp is flat and stiff, so its prints are even and identical. A cast keeps the shape of a track after the rain has washed it away, so other people can check it.",
+   "expect": "The 12 volunteers give a foot-to-height ratio of 0.152. The 36 cm track then gives 36 ÷ 0.152 = 237 cm. Using 0.15 gives 240 cm. Accept 230 to 245 cm. Shoe prints are usually deepest at the heel and the ball, though a slow, careful press can look flat. The fake foot gives an even depth and very sharp edges. Line-up: A is a barefoot person. B is a bear, whose hind foot has landed close behind its front foot. C is a stamp. D is a small track in snow that has melted and grown. Lough Dorcha: the 30 cm tracks are stamped. They are identical, flat and have the same crack in every heel, and the steps are far too short for a two-metre owner.",
+   "tips": [
+    "Pour by minute 24 or the casts won't be ready to lift. Warm water speeds up setting and cold water slows it down.",
+    "Mix until it looks like pouring cream. If it is thin, it will not set in time.",
+    "If the casts are still soft at minute 47, leave them in the sand and lift them at the next class. The lesson works without them.",
+    "A student with a prosthetic or a limb difference may prefer to run the pouring or the data. Offer roles, and don't single anyone out."
+   ],
+   "extension": "A person's step is about 0.4 of their height. How long should the step of a 237 cm giant be? What would you expect to see if someone wore giant wooden feet? (Answer: about 95 cm. A person in false feet takes shorter, careful steps.)",
+   "home": "Find the foot rule using the data sheet, then make a track detective guide.",
+   "keywords": [
+    [
+     "Ratio",
+     "How big one amount is compared with another."
+    ],
+    [
+     "Estimate",
+     "A sensible answer worked out from the information you have."
+    ],
+    [
+     "Trackway",
+     "A line of footprints left by one animal."
+    ],
+    [
+     "Cast",
+     "A solid copy of a print, made by filling it with plaster."
+    ],
+    [
+     "Hoax",
+     "A trick made to fool people."
+    ]
+   ],
+   "folder": "L02",
+   "extras": [
+    {
+     "file": "mystery-track.pdf",
+     "title": "Mystery track (A3)",
+     "note": "Print at 100% on A3 and tape to the floor",
+     "teacher": false
+    },
+    {
+     "file": "fake-foot.pdf",
+     "title": "Fake foot template",
+     "note": "Print at 100%. For making the cardboard stamps",
+     "teacher": true
+    },
+    {
+     "file": "track-line-up.pdf",
+     "title": "Track line-up",
+     "note": "One per agency",
+     "teacher": false
+    },
+    {
+     "file": "dorcha-file.pdf",
+     "title": "Lough Dorcha file 2: the slipway tracks",
+     "note": "One per agency. Goes in the case folder",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Loch Ness",
+   "topic": "Environment",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 10,
+   "laptops": false,
+   "big": "Forget the blurry photos. Is there enough food in Loch Ness for a family of monsters?",
+   "blurb": "Agencies follow the food from sunlight to monster, do the sums that sink most lake monsters, and then design one that could actually survive. Irish lake legends are on the case too.",
+   "learn": [
+    "Explain why there are always fewer big hunters than small animals.",
+    "Use real survey data to work out how much monster a lake could feed.",
+    "Test an idea by asking what else would have to be true."
+   ],
+   "hook": [
+    "The disappearing litre",
+    "Hold up 1 litre of green water: \"This is all the energy caught by the plants and algae in the lake.\"",
+    "Pour 100 ml into a second jug: the tiny animals. Pour 10 ml from that into a measuring cylinder: the fish.",
+    "Draw 1 ml from that with a syringe and drip it into a cup: \"And this is what's left for the monster.\""
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "The disappearing litre, from sunlight to monster."
+    ],
+    [
+     "6–12",
+     "Lake legends",
+     "Each team reads one Irish legend and tells it in 30 seconds."
+    ],
+    [
+     "12–32",
+     "The monster budget",
+     "Teams use real survey figures to work out how much hunter the loch could feed."
+    ],
+    [
+     "32–47",
+     "Design a survivor",
+     "Teams design a creature that fits the budget, then swap for a reality check."
+    ],
+    [
+     "47–56",
+     "Lough Dorcha: file 3",
+     "Teams run the same test on Lough Dorcha and compare the answer with the witnesses."
+    ],
+    [
+     "56–60",
+     "Exit ticket",
+     "Exit ticket and case points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Water with green food colouring",
+     "1 litre",
+     "For the hook"
+    ],
+    [
+     "Jug, 100 ml beaker, 10 ml measuring cylinder and 1 ml syringe",
+     "1 of each",
+     "For the hook"
+    ],
+    [
+     "Calculators",
+     "12",
+     ""
+    ],
+    [
+     "Lake legend cards",
+     "6 sets of 4",
+     "Print and cut"
+    ],
+    [
+     "Monster design sheet",
+     "6",
+     "Print on A3 if you can"
+    ],
+    [
+     "Colouring pencils or markers",
+     "6 sets",
+     ""
+    ]
+   ],
+   "before": [
+    "Mix the green water and practise the pour.",
+    "Print the legend cards, design sheets and file 3.",
+    "Write the loch's figures on the board: area 5,700 hectares, open-water fish 3.1 kg per hectare."
+   ],
+   "safety": [
+    "Wipe up spilled water straight away.",
+    "Food colouring stains clothes. Keep it at the front of the room.",
+    "The legend of the Dobhar-chú includes a death. Our version is not graphic, but check that it suits your class."
+   ],
+   "explain": "Plants and algae catch energy from sunlight. When one living thing eats another, only about 10% of the energy is passed on, because most is used for moving, keeping warm and staying alive. So each step up the food chain can support much less than the step below. Scientists use sonar to estimate the fish in a lake. If you know how much fish there is, you can put a rough limit on how much hunter it can feed. A species also needs a breeding population. One lonely monster could not explain centuries of sightings.",
+   "expect": "Open-water fish: 5,700 × 3.1 = 17,670 kg. Ten per cent is 1,767 kg of hunter in total. Shared between 50 animals, that is about 35 kg each, or roughly the size of a Labrador. Shared between 10, it is about 177 kg each. The survey has large error bars and leaves out eels and visiting salmon, so try tripling the fish: 50 monsters would still weigh only about 106 kg each. Lough Dorcha: 150 × 40 = 6,000 kg of fish, so 600 kg of hunter. That is 12 kg each for 50 animals, which is close to the size of a big otter. A 2,000 kg beast does not fit.",
+   "tips": [
+    "Say clearly that 10% is a rule of thumb. Real food webs vary, and the energy rule is being used here as a rough limit on weight.",
+    "Fifty is also a rule of thumb. Conservation scientists have used it as a minimum to avoid serious inbreeding in the short term, and many now say it is too low.",
+    "If a team finishes early, ask about breathing. An air-breathing monster that comes up every 15 minutes would surface 96 times a day.",
+    "The best designs are usually small, cold-blooded and gill-breathing. In other words, students reinvent the eel."
+   ],
+   "extension": "A herd of 50 air-breathing monsters each comes up every 15 minutes. How many surfacings is that a day? What does the answer say about the number of sightings? (Answer: 96 × 50 = 4,800 a day. Someone would have a clear photo by now.)",
+   "home": "Work out the monster budget for a lake and design a creature that fits.",
+   "keywords": [
+    [
+     "Food chain",
+     "The path that energy takes from plants to animals."
+    ],
+    [
+     "Predator",
+     "An animal that hunts other animals."
+    ],
+    [
+     "Hectare",
+     "An area of 10,000 square metres, a little smaller than a full-size GAA pitch."
+    ],
+    [
+     "Population",
+     "All the animals of one kind that live in a place."
+    ],
+    [
+     "Sonar",
+     "Using sound echoes to find things under water."
+    ]
+   ],
+   "folder": "L03",
+   "extras": [
+    {
+     "file": "lake-legends.pdf",
+     "title": "Irish lake legend cards",
+     "note": "One set per agency. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "monster-design.pdf",
+     "title": "Monster design sheet",
+     "note": "One per agency. A3 is best",
+     "teacher": false
+    },
+    {
+     "file": "dorcha-file.pdf",
+     "title": "Lough Dorcha file 3: the lake survey",
+     "note": "One per agency. Goes in the case folder",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Fake It",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 20,
+   "laptops": false,
+   "big": "One toy and one camera fooled the world for 60 years. Could you do it, and could you catch it?",
+   "blurb": "Agencies build a tabletop monster scene that looks real from one exact spot, with no phones and no laptops. Then they hunt for the giveaways in each other's work and in the famous Lough Dorcha photo.",
+   "learn": [
+    "Use distance and scale to make a small object look huge.",
+    "Check a picture for signs that it has been faked.",
+    "Explain why people share hoaxes and how to stop one spreading."
+   ],
+   "hook": [
+    "The photo that fooled the world",
+    "Show the close-up on slide 2. Say: \"In 1934 a picture like this went around the world. How long is the monster?\" Take guesses.",
+    "Click to slide 3: the same picture, not cropped. Take guesses again.",
+    "Say: \"The real one was a toy submarine with a model head. Today it's your turn.\""
+   ],
+   "plan": [
+    [
+     "0–6",
+     "Hook",
+     "Close-up, then the wider view. The true story of the 1934 photo."
+    ],
+    [
+     "6–16",
+     "Photo line-up",
+     "Teams sort eight 'monster' pictures and decide what each one really shows."
+    ],
+    [
+     "16–34",
+     "Build a hoax",
+     "Teams build a tabletop scene and fix one viewing spot where it looks real."
+    ],
+    [
+     "34–46",
+     "The gallery",
+     "Teams visit two other scenes, look through the viewer and fill in the fake detector."
+    ],
+    [
+     "46–55",
+     "Lough Dorcha: file 4",
+     "Teams examine Fergal's photo and find at least three giveaways."
+    ],
+    [
+     "55–60",
+     "Exit ticket",
+     "Why hoaxes spread, exit ticket and case points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Modelling clay or Blu Tack",
+     "6 lumps of about 100 g",
+     "Dark colours look best"
+    ],
+    [
+     "Shallow trays or baking trays",
+     "6",
+     "A sheet of blue or grey card also works"
+    ],
+    [
+     "Water",
+     "About 500 ml a team",
+     "Optional. 1 cm deep is enough"
+    ],
+    [
+     "Printed backdrops",
+     "6 sets",
+     "A4, stood up behind the tray"
+    ],
+    [
+     "Card viewers",
+     "6",
+     "Card with a 2 cm hole, or a toilet roll tube"
+    ],
+    [
+     "Books and tape",
+     "A stack for each team",
+     "To hold the viewer still"
+    ],
+    [
+     "Torch or desk lamp",
+     "6, or share 3",
+     "For light and shadow"
+    ],
+    [
+     "Twigs, moss, cotton wool, cling film, cocktail sticks",
+     "A mixed box",
+     "For trees, mist and ripples"
+    ],
+    [
+     "School camera",
+     "1, optional",
+     "The teacher can photograph each scene for portfolios. No student phones"
+    ]
+   ],
+   "before": [
+    "Print the photo line-up, backdrops and fake detectors.",
+    "Set out one tray of materials for each team.",
+    "Make one quick scene yourself so that you can show the 'one eye, one spot' trick.",
+    "Decide where teams can stand so that the gallery flows in one direction."
+   ],
+   "safety": [
+    "Wipe up water at once and keep it away from sockets and lamps.",
+    "Lamps get hot. Use LED torches if you can.",
+    "Cocktail sticks are sharp. Snap off the points.",
+    "Fakes in this class are about monsters only. Make a clear rule: nobody makes or shares a fake picture of a real person. It can be cruel, and it can be against the law."
+   ],
+   "explain": "Your brain judges size by comparing things. A small object close to the camera covers the same part of the view as a big object far away, so with nothing to compare it to, a toy can look like a giant. This is forced perspective. Cropping a photo removes the clues to scale. The giveaways are usually in the physics: shadows that point the wrong way, ripples that are too big for the object, missing reflections and copied patches.",
+   "expect": "Line-up: 1 is otters in a line, 2 is a floating log with a branch, 3 is a cormorant, 4 is a seal, 5 is a boat wake, 6 is a swimming deer, 7 is an upturned boat and 8 is a model. Students usually think 8 or 2 looks most real, and almost nobody spots the wake. All eight are recreations drawn for this lesson. In Fergal's photo there are five giveaways: the sun is on the right but the bright edge on the beast is on the left, the beast has no reflection although the boat does, the ripple rings are huge compared with the beast, one bird has been copied, and the beast is only about 1.2 times the length of the 5-metre boat, so it is about 6 m and not 10 m.",
+   "tips": [
+    "The viewer must not move. Tape it to a stack of books, about 30 cm from the model, and close one eye. Two eyes spoil the trick because they judge depth.",
+    "Lower is better. The lens should be almost level with the water.",
+    "If the scene looks like a toy, move the model closer to the viewer and the backdrop further away.",
+    "The Lough Dorcha picture is on slide 10 as well as on the file sheet."
+   ],
+   "extension": "Your model is 8 cm tall and 30 cm from the viewer. The backdrop is 90 cm away. How tall a tree on the backdrop would look the same height? (Answer: 24 cm, because it is three times as far away.)",
+   "home": "Make a forced perspective scene on a table and test it on someone at home.",
+   "keywords": [
+    [
+     "Forced perspective",
+     "Using distance to make something look bigger or smaller than it is."
+    ],
+    [
+     "Scale",
+     "How big something is compared with other things."
+    ],
+    [
+     "Crop",
+     "To cut away the edges of a picture."
+    ],
+    [
+     "Hoax",
+     "A trick made to fool people."
+    ],
+    [
+     "Source",
+     "Where a picture or story first came from."
+    ]
+   ],
+   "folder": "L04",
+   "extras": [
+    {
+     "file": "photo-line-up.pdf",
+     "title": "Photo line-up",
+     "note": "One per agency",
+     "teacher": false
+    },
+    {
+     "file": "backdrops.pdf",
+     "title": "Lake backdrops",
+     "note": "One set per agency. Colour or black and white",
+     "teacher": false
+    },
+    {
+     "file": "fake-detector.pdf",
+     "title": "Fake detector checklist",
+     "note": "Two per agency",
+     "teacher": false
+    },
+    {
+     "file": "dorcha-file.pdf",
+     "title": "Lough Dorcha file 4: Fergal's photo",
+     "note": "One per agency. Goes in the case folder",
+     "teacher": false
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "DNA Doesn't Lie",
+   "topic": "Biology",
+   "minutes": 60,
+   "room": "lab",
+   "prep": 25,
+   "laptops": false,
+   "big": "A tuft of 'monster fur' has arrived at the lab. What is it really, and has a myth ever turned out to be true?",
+   "blurb": "Agencies put mystery hair under the microscope, match DNA barcodes from Lough Dorcha, and find out which 'monsters' from Lesson 1 were real animals all along.",
+   "learn": [
+    "Use a microscope to tell human, animal and artificial hair apart.",
+    "Match a DNA barcode to a library to name a species.",
+    "Explain how some legendary animals were finally proved real."
+   ],
+   "hook": [
+    "Special delivery",
+    "Walk in with a sealed bag marked EVIDENCE. Inside is the fake fur tuft.",
+    "Read the label: \"Found on the slipway fence at Lough Dorcha, 4 August. Handle with care.\"",
+    "Ask: \"Real animal, or somebody's old coat? Hands up.\" Write the votes on the board."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The evidence bag. The class votes: real fur or not?"
+    ],
+    [
+     "5–25",
+     "Under the microscope",
+     "Teams study three known hairs, then the two mystery samples, and decide what they are."
+    ],
+    [
+     "25–40",
+     "Match the DNA",
+     "Teams compare barcodes from five samples with the DNA library."
+    ],
+    [
+     "40–51",
+     "Myth or museum?",
+     "Teams sort six creatures into proven, explained, or still no evidence. The big reveal from Lesson 1."
+    ],
+    [
+     "51–57",
+     "Lough Dorcha: file 5",
+     "Teams add the results to the case and rule suspects in or out."
+    ],
+    [
+     "57–60",
+     "Exit ticket",
+     "Exit ticket and case points."
+    ]
+   ],
+   "equipment": [
+    [
+     "Microscopes",
+     "6, or as many as you have",
+     "Up to ×100 is plenty"
+    ],
+    [
+     "Glass slides and clear tape",
+     "30 slides, 1 roll",
+     "5 slides for each team"
+    ],
+    [
+     "Human hair",
+     "A few strands",
+     "From an adult volunteer's clean hairbrush"
+    ],
+    [
+     "Dog hair",
+     "A small bag",
+     "From a groomer or a pet brush"
+    ],
+    [
+     "Wool",
+     "20 cm",
+     "Undyed yarn or raw wool"
+    ],
+    [
+     "Fake fur",
+     "1 small piece",
+     "From a craft shop or an old costume"
+    ],
+    [
+     "Fine scissors and tweezers",
+     "6 of each",
+     ""
+    ],
+    [
+     "Highlighters",
+     "12",
+     "For matching the barcodes"
+    ],
+    [
+     "Disposable gloves",
+     "1 box, optional",
+     "Helps with allergies"
+    ]
+   ],
+   "before": [
+    "Make the slides: lay one or two hairs flat and seal them under clear tape. Label the known ones H (human), D (dog) and W (wool).",
+    "Make the mystery slides: X is dog hair (the lakeside fence) and Y is fake fur (the slipway tuft). Keep the answers to yourself.",
+    "Check that you can see the core of the dog hair at ×100.",
+    "Print the DNA library and sample strips. Cut the strips for each team.",
+    "No microscopes? Use hand lenses with the hair guide, or put one microscope on a visualiser."
+   ],
+   "safety": [
+    "Some students are allergic to animal hair. Sealed slides are safer than loose hair. Offer the DNA matching job as an alternative.",
+    "Hair samples come from the teacher's supply. Don't collect hair from students.",
+    "Carry microscopes with two hands. Glass slides can break, so report any breakage and don't pick up glass with bare fingers.",
+    "Wash hands at the end.",
+    "DNA here is a paper model. Nobody's own DNA is tested."
+   ],
+   "explain": "A hair has an outer layer of tiny scales and often a core, called the medulla. Human hair has a thin or broken core. Dogs and many other animals have a wide one. Fake fur is plastic, so it has no scales and no core. DNA goes further. Scientists read one short stretch, called a barcode, and compare it with a library of known species. Animals shed DNA into water, so a jug of lake water can tell you what lives there. A result only counts if other labs can repeat it.",
+   "expect": "X matches dog: a wide core. Y matches nothing natural: it is smooth, even and has no core, so it is fake fur. DNA: A is otter, B is European eel, C is dog, D is human and E is brown bear with one letter different (29 out of 30, or 97%). A small difference is normal inside one species. Myth or museum: the okapi, giant squid, coelacanth and saola are proven. The Yeti samples are explained: they were bears and a dog. The Dobhar-chú has no evidence that can be tested, although otters may have inspired the story.",
+   "tips": [
+    "Start on the lowest power, find the hair, then move up.",
+    "Eel DNA tells you that eels are there. It says nothing about how big they are. That is a real limit of the method, and scientists said the same about Loch Ness.",
+    "The barcodes were invented for this lesson. Real ones are hundreds of letters long.",
+    "Remind students who scored the Striped Ghost and the Kraken highly in Lesson 1 that they were right."
+   ],
+   "extension": "Sample B is eel DNA. A newspaper wants to print 'Giant eel found in Lough Dorcha'. Write a reply in two sentences.",
+   "home": "Match three DNA samples and write a museum label for a myth that came true.",
+   "keywords": [
+    [
+     "DNA",
+     "The chemical code inside living cells."
+    ],
+    [
+     "DNA barcode",
+     "A short stretch of DNA used to tell species apart."
+    ],
+    [
+     "Species",
+     "One kind of living thing, whose members can breed together."
+    ],
+    [
+     "Medulla",
+     "The core that runs down the middle of many hairs."
+    ],
+    [
+     "Environmental DNA",
+     "DNA that living things leave behind in water, soil or air."
+    ]
+   ],
+   "folder": "L05",
+   "extras": [
+    {
+     "file": "hair-guide.pdf",
+     "title": "Hair guide",
+     "note": "One per agency",
+     "teacher": false
+    },
+    {
+     "file": "dna-library.pdf",
+     "title": "DNA library and sample strips",
+     "note": "One per agency. Cut out the strips",
+     "teacher": false
+    },
+    {
+     "file": "museum-cards.pdf",
+     "title": "Myth or museum cards",
+     "note": "One set per agency. Cut up. Hidden from students online, because it gives away the surprise",
+     "teacher": true
+    },
+    {
+     "file": "dorcha-file.pdf",
+     "title": "Lough Dorcha file 5: the lab report",
+     "note": "One per agency, at minute 51. Hidden from students online",
+     "teacher": true
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "The Verdict",
+   "topic": "Science skills",
+   "minutes": 60,
+   "room": "classroom",
+   "prep": 15,
+   "laptops": false,
+   "big": "What is the Beast of Lough Dorcha? Six agencies, six suspects, and the whole class decides.",
+   "blurb": "Each agency makes the best honest case for one suspect and faces questions. The class votes in secret, and then the sealed envelope is opened.",
+   "learn": [
+    "Use several kinds of evidence to build an honest case.",
+    "Question a claim politely and answer questions with evidence.",
+    "Accept that a mystery can have more than one answer."
+   ],
+   "hook": [
+    "The press are waiting",
+    "Put the sealed envelope marked VERDICT where everyone can see it.",
+    "Say: \"The county council wants an answer in one hour. The cameras are outside.\"",
+    "Each agency draws a suspect from a hat. They must make the best honest case for it, even if they don't believe it."
+   ],
+   "plan": [
+    [
+     "0–5",
+     "Hook",
+     "The sealed envelope. Agencies draw their suspects."
+    ],
+    [
+     "5–22",
+     "Build the case",
+     "Teams read the final file and plan a two-minute case with evidence and one honest weakness."
+    ],
+    [
+     "22–42",
+     "The hearing",
+     "Six presentations of two minutes, with one question each."
+    ],
+    [
+     "42–47",
+     "The vote",
+     "Everyone votes in secret for the two suspects that explain the most."
+    ],
+    [
+     "47–55",
+     "Open the envelope",
+     "Read out the sealed verdict and match each clue to its cause."
+    ],
+    [
+     "55–60",
+     "Awards",
+     "Exit ticket, final points, ranks and certificates."
+    ]
+   ],
+   "equipment": [
+    [
+     "Suspect briefs",
+     "1 set of 6",
+     "Cut up and put in a hat"
+    ],
+    [
+     "Final case file",
+     "6",
+     "One per agency"
+    ],
+    [
+     "Ballot papers",
+     "24",
+     "Cut up"
+    ],
+    [
+     "Ballot box",
+     "1",
+     "Any box with a slot"
+    ],
+    [
+     "Sealed verdict",
+     "1",
+     "Teacher only. Seal it in an envelope"
+    ],
+    [
+     "Poster paper and markers",
+     "6 sheets, 6 sets",
+     "Optional"
+    ],
+    [
+     "Timer",
+     "1",
+     "Two minutes a team"
+    ]
+   ],
+   "before": [
+    "Print the sealed verdict and put it in an envelope. Don't leave it in the student pile.",
+    "Check that each agency still has files 1 to 5 in its folder. Print spares.",
+    "Arrange the room with a space at the front for the hearing.",
+    "Write the presenting order on the board."
+   ],
+   "safety": [
+    "Nobody has to present alone. Students can speak, hold the evidence, run the timer or answer the question.",
+    "Question the evidence, never the person.",
+    "Fergal is an invented character. Remind students that in real life, accusing someone needs strong proof."
+   ],
+   "explain": "Scientists test several explanations against all the evidence, not only the parts they like. A good explanation covers the most facts with the fewest guesses, and it admits what it cannot explain. Sometimes one mystery has two or three causes mixed together. That is why Lough Dorcha was so confusing. And no evidence for a monster is not final proof that there isn't one. It means that nobody has a good reason to believe in it yet.",
+   "expect": "The best answer combines otters and a hoaxer. Otters explain sightings 1, 2 and 5, the small webbed prints, the whistle and the DNA at East Bay. A hoaxer explains the photo, the big tracks and the plastic fur. Waves and wishful thinking explain sighting 4. Eels live in the lough, but nothing shows a giant one. No seal DNA was found, and the weir blocks the river. Nothing matched an unknown animal. Expect most votes to go to the hoaxer and the otters.",
+   "tips": [
+    "The agency that draws the Dobhar-chú has the hardest job. Praise it for honesty about weak evidence. Give it to a confident team if you prefer not to use a hat.",
+    "Keep strictly to two minutes. A loud timer makes it more fun.",
+    "If you have fewer than six teams, leave out the seal first, then the eel.",
+    "Good question to the class at the end: 'What would it take to change your mind?'"
+   ],
+   "extension": "Write the news report that The Dorcha Herald should print tomorrow, in 100 words. It must be exciting and completely accurate.",
+   "home": "Read the evidence and write your own verdict.",
+   "keywords": [
+    [
+     "Hypothesis",
+     "A possible explanation that can be tested."
+    ],
+    [
+     "Conclusion",
+     "What you decide after looking at all the evidence."
+    ],
+    [
+     "Reliable",
+     "Something you can trust, because it has been checked."
+    ],
+    [
+     "Bias",
+     "Leaning towards one answer before you look at the evidence."
+    ],
+    [
+     "Burden of proof",
+     "The person who makes the claim has to show the evidence."
+    ]
+   ],
+   "folder": "L06",
+   "extras": [
+    {
+     "file": "suspect-briefs.pdf",
+     "title": "Suspect briefs",
+     "note": "One set for the class. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "dorcha-file.pdf",
+     "title": "Lough Dorcha file 6: the final file",
+     "note": "One per agency. Goes in the case folder",
+     "teacher": false
+    },
+    {
+     "file": "ballot-papers.pdf",
+     "title": "Ballot papers",
+     "note": "24 votes. Cut up",
+     "teacher": false
+    },
+    {
+     "file": "sealed-verdict.pdf",
+     "title": "Sealed verdict",
+     "note": "Teacher only. Seal in an envelope",
+     "teacher": true
+    },
+    {
+     "file": "poster.pdf",
+     "title": "A3 poster",
+     "note": "For the classroom wall",
+     "teacher": false
+    }
+   ]
+  }
+ ]
+}
