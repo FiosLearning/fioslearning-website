@@ -29,5 +29,8 @@
 <script src="../vendor/fflate-0.8.4/fflate.min.js"></script>
 <script src="pptx.js"></script>
 <script src="viewer.js"></script>
+<script>/* the seasonal look left by the last page, if one is on (see lib/season.js) */
+(function(){var k="";try{k=sessionStorage.getItem("fios-season-now")||""}catch(e){}if(!k)return;
+var s=document.createElement("script");s.src="../lib/season.js";s.onload=function(){FIOSSeason.show(k)};document.head.appendChild(s)})();</script>
 </body>
 </html>

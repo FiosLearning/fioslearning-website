@@ -38,19 +38,21 @@ The homepage asks "I'm a teacher" or "I'm a student". The choice is saved on the
 - The last page of every Biology activity and practical sheet (`biology/f/Activity-*.pdf`, `Practical-*.pdf`) is a teacher page with the answers. Student view opens the `-student.pdf` copy, which leaves that page out. After changing a sheet, run `python3 tools/biology_student_sheets.py`.
 - `slides/` is the slide viewer. On phones and tablets, `site.js` opens every `.pptx` link on the site there instead of downloading it, because phones often have no app for PowerPoint files. Computers still download the file. New PowerPoints work automatically. `slides/pptx.js` reads the real `.pptx` in the browser and draws it (nothing is sent to another site), and `slides/viewer.js` runs the page: swipe, Previous and Next, tap to reveal, sounds and links. It covers what our PowerPoints use: if you start using something new in a PowerPoint, such as a pie chart, SmartArt or a gradient, check that slide at `slides/?f=path/to/file.pptx`. Its fonts are in `vendor/fonts/` and its unzip code is in `vendor/fflate-0.8.4/`.
 - `chapterzip.js` is the "Download whole chapter" button on every Leaving Cert and Junior Cycle chapter, and "Download whole unit" on the `jc-themes/` unit pages. It makes the zip in the browser from the files linked on the page, so new files are included automatically and there are no zips to rebuild. In the student view it leaves out everything `site.js` hides.
-- Seasonal looks: `site.js` checks the date and, while a look is on, loads `lib/season.js`, which decorates the top bar, footer and logo on every page and gives the homepage a full scene and greeting. Each look starts two weeks before its day, and the dates (Easter included) are worked out for every year, so there is nothing to update.
+- Seasonal looks: `site.js` checks the date and, while a look is on, loads `lib/season.js`, which dresses every page. Each look starts two weeks before its day, and the dates (Easter included) are worked out for every year, so there is nothing to update.
 
   | Look | On |
   | --- | --- |
   | `christmas` | 11 to 26 December |
   | `newyear` | 27 December to 6 January |
-  | `brigid` | 18 January to the St Brigid's Day bank holiday |
   | `patrick` | 3 to 17 March |
   | `easter` | two weeks before Easter Sunday to Easter Monday (from 18 March if it overlaps St Patrick's Day) |
   | `summer` | 1 June to 20 August |
   | `halloween` | 17 to 31 October |
 
-  The dates are in `seasonOn()` in `site.js` and the drawings, colours and greetings are in `S` in `lib/season.js`. To see a look at any time, add `?season=halloween` to an address; `?season=auto` goes back to the date. Visitors can turn the decorations off in the footer (`fios-season` in localStorage). They never print, and nothing moves for visitors who prefer reduced motion
+  - Every page: top bar, browser tab icon, logo, page background, banners, neutral buttons, a scene above the footer, and the footer. Subject and chapter colours stay as they are, because they tell subjects and chapters apart. The homepage also gets a full scene, a greeting and a seasonal welcome intro.
+  - The dates are in `seasonOn()` in `site.js`. The drawings, colours and greetings are in `S` in `lib/season.js`. Page colours are changed through the variables the pages already share (`--bg`, `--paper`, `--cream`, `--soft`, `--line`, `--head`, `--green`, `--navy`), so a new page that uses them is dressed automatically.
+  - To see a look at any time, add `?season=halloween` to an address; `?season=auto` goes back to the date. Visitors can turn the decorations off in the footer (`fios-season` in localStorage). They never print, and nothing moves for visitors who prefer reduced motion. Pages in dark mode keep their dark background.
+  - The slide viewer does not load `site.js`, so it reads the look that the last page left in `fios-season-now` (sessionStorage) and dresses its top bar only.
 - The QR codes use `lib/qrcode.js` (qrcode-generator by Kazuhiko Arase, MIT licence).
 - Hiding is not security: the site is public, so a student can still switch to the teacher view.
 - The exam date for the student countdown is `EXAM` in `learn/index.html`. The paper dates for 3rd and 6th Years are in `PAPERS` beside it. Both are from the SEC's 2027 timetables: update them each year.

@@ -322,7 +322,7 @@ if(handheld()){var hs=document.createElement("style");hs.textContent=".ppd{displ
    so nothing here needs a yearly update. The artwork is in lib/season.js, which is fetched only while a look is on.
    To see a look at any time, add ?season=halloween (or any name below) to an address. It stays on in that tab until
    ?season=auto. Visitors can turn the looks off in the footer, and that is remembered on their device. */
-var SEASONS=["newyear","brigid","patrick","easter","summer","halloween","christmas"],SK="fios-season";
+var SEASONS=["newyear","patrick","easter","summer","halloween","christmas"],SK="fios-season";
 function easterDay(y){ /* Easter Sunday as [month, day] (the standard Gregorian calculation) */
   var a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=b%4,g=Math.floor((8*b+13)/25),h=(19*a+b-d-g+15)%30,
     i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,m=Math.floor((a+11*h+22*l)/451),n=h+l-7*m+114;
@@ -331,29 +331,30 @@ function seasonOn(t){
   var y=t.getFullYear(),now=Date.UTC(y,t.getMonth(),t.getDate())/864e5;
   function day(m,d){return Date.UTC(y,m-1,d)/864e5}
   function within(a,b){return now>=a&&now<=b}
-  var e=easterDay(y),E=day(e[0],e[1]),w=new Date(y,1,1).getDay(),feb=day(2,1),
-    bh=w===5?feb:feb+(8-w)%7; /* St Brigid's bank holiday: the first Monday in February, or 1 February when that is a Friday */
+  var e=easterDay(y),E=day(e[0],e[1]);
   if(within(day(12,11),day(12,26)))return "christmas";
   if(within(day(12,27),day(12,31))||within(day(1,1),day(1,6)))return "newyear";
-  if(within(feb-14,bh))return "brigid";
   if(within(day(3,3),day(3,17)))return "patrick"; /* checked before Easter, which can overlap it */
   if(within(E-14,E+1))return "easter"; /* to Easter Monday */
   if(within(day(6,1),day(8,20)))return "summer";
   if(within(day(10,17),day(10,31)))return "halloween";
   return ""}
+function unmark(){try{sessionStorage.removeItem("fios-season-now")}catch(e){}} /* lib/season.js leaves this mark for the slide viewer */
 function season(){
   var q=/[?&]season=(\w+)/.exec(location.search),p="";
   try{if(q){if(SEASONS.indexOf(q[1])>=0)sessionStorage.setItem(SK,q[1]);else sessionStorage.removeItem(SK)}p=sessionStorage.getItem(SK)||""}catch(e){if(q&&SEASONS.indexOf(q[1])>=0)p=q[1]}
-  var s=p||seasonOn(new Date());if(!s)return;
+  var s=p||seasonOn(new Date()),off=!p&&lget(SK,"")==="off";
+  if(!s||off)unmark();
+  if(!s)return;
   function load(){var c=document.createElement("script");c.src=ROOT+"lib/season.js";c.onload=function(){FIOSSeason.show(s)};document.head.appendChild(c)}
-  var off=!p&&lget(SK,"")==="off",f=document.querySelector(".sitefoot,footer");
+  var f=document.querySelector(".sitefoot,footer");
   if(!off)load();
   if(!f)return;
   var n=document.createElement("p"),b=document.createElement("button");n.style.cssText="margin:6px 0 0;font-size:.95rem";
   b.type="button";b.style.cssText="font:inherit;color:inherit;background:none;border:0;padding:10px 4px;min-height:44px;cursor:pointer;text-decoration:underline";
   function label(){b.textContent=off?"Turn on seasonal decorations":"Turn off seasonal decorations"}
   b.onclick=function(){off=!off;lset(SK,off?"off":null);label();
-    if(!off)window.FIOSSeason?FIOSSeason.show(s):load();else if(window.FIOSSeason)FIOSSeason.hide()};
+    if(!off)window.FIOSSeason?FIOSSeason.show(s):load();else{unmark();if(window.FIOSSeason)FIOSSeason.hide()}};
   label();n.appendChild(b);(f.querySelector(".wrap,.w,.fw")||f).appendChild(n);
 }
 FIOS.seasonOn=seasonOn;
