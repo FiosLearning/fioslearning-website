@@ -3485,9 +3485,11 @@ function slidesPage(n){
       else{h='<h3>'+esc(x.t)+(x.hl?' <span class="hlt">HL</span>':'')+'</h3>';
         if(x.k==='dg'){var d=idGroup(x.d);h+='<div class="dgw"><div>'+dgSvg(d,'all')+'</div>'+dgKey(d)+'</div>'}
         else if(x.k==='kw')h+='<dl>'+x.b.map(function(b){return '<div><dt>'+esc(b[0])+'</dt><dd>'+esc(b[1])+'</dd></div>'}).join('')+'</dl>';
-        else if(x.k==='q')h+='<ol>'+x.b.map(function(b){return '<li>'+esc(b[0])+'<details><summary>Answer</summary>'+esc(b[1])+'</details></li>'}).join('')+'</ol>';
-        else h+='<ul>'+x.b.map(function(b){return '<li>'+(b[1]&&!x.hl?'<span class="hlt">HL</span> ':'')+nb(b[0])+'</li>'}).join('')+'</ul>'+(x.ask?'<p class="ask"><b>Think and discuss:</b> '+esc(x.ask)+'</p>':'')}
-      el.className='sld '+x.k;el.innerHTML=h;document.getElementById('sn').textContent=(i+1)+' / '+S.length;document.getElementById('sp').disabled=!i;document.getElementById('sx').disabled=i===S.length-1}
+        else if(x.k==='mk')h+='<div class="mk">'+x.b.map(function(b){return '<div><p><b>✗ Mistake</b>'+nb(b[0])+'</p><p><b>✓ Correct idea</b>'+nb(b[1])+'</p></div>'}).join('')+'</div>';
+        else if(x.k==='mc')h+='<ol class="mcq">'+x.b.map(function(b){return '<li>'+nb(b[0])+'<ol type="A">'+b[1].map(function(o){return '<li>'+nb(o)+'</li>'}).join('')+'</ol><details><summary>Answer</summary>'+'ABCD'[b[2]]+'. '+nb(b[1][b[2]])+'</details></li>'}).join('')+'</ol>';
+        else if(x.k==='q')h+='<ol>'+x.b.map(function(b){return '<li>'+nb(b[0])+'<details><summary>Answer</summary>'+nb(b[1])+'</details></li>'}).join('')+'</ol>';
+        else h+='<ul>'+x.b.map(function(b){return '<li>'+(b[1]&&!x.hl?'<span class="hlt">HL</span> ':'')+nb(b[0])+'</li>'}).join('')+'</ul>'+(x.ask?'<p class="ask"><b>Think and discuss:</b> '+nb(x.ask)+'</p>':'')}
+      el.className='sld '+(x.k==='mc'||x.k==='mk'?'s-'+x.k:x.k);el.innerHTML=h;document.getElementById('sn').textContent=(i+1)+' / '+S.length;document.getElementById('sp').disabled=!i;document.getElementById('sx').disabled=i===S.length-1}
     function go(d){var j=i+d;if(j>=0&&j<S.length){i=j;draw()}}
     document.getElementById('sp').onclick=function(){go(-1)};document.getElementById('sx').onclick=function(){go(1)};
     document.getElementById('sf').onclick=function(){var w=document.getElementById('sw');if(document.fullscreenElement){document.exitFullscreen();return}var r=null;try{r=w.requestFullscreen()}catch(e){}if(r&&r.then)r.then(null,function(){w.classList.toggle('big')});else w.classList.toggle('big')};
@@ -3564,6 +3566,9 @@ study=function(){_studyI();var g=app.querySelector('.grid');if(!g)return;g.inser
 .sld h3{font-size:1.45em;color:#34123a;margin:0 0 .7em}
 .sld ul,.sld ol{margin:0;padding-left:1.1em;display:grid;gap:.6em}
 .sld .kt{color:#8a2a62}
+.sld .mk{display:grid;gap:.6em}.sld .mk>div{display:grid;gap:1px;border:1px solid #e3cfdc;border-radius:10px;overflow:hidden}.sld .mk p{margin:0;padding:.5em .8em}.sld .mk p:first-child{background:#f6e9f1}.sld .mk p b:first-child{display:block;font-size:.72em;color:#8a2a62}
+.sld .mcq{font-size:.82em}.sld .mcq ol{margin-top:.3em;gap:.2em}
+@media (min-width:820px){.sld .mk>div{grid-template-columns:2fr 3fr}.sld .mcq{grid-template-columns:1fr 1fr;gap:1em 2.4em}}
 .sld dl{margin:0;display:grid;gap:.6em}.sld dt{font-weight:700;color:#8a2a62}.sld dd{margin:0}
 .sld details{font-size:.88em;margin-top:.2em}.sld summary{cursor:pointer;color:#8a2a62;font-weight:700;min-height:32px}
 .sld .dgk{font-size:.72em;padding:0;gap:6px}.sld .dgk li{font-size:1em}.sld .dgk li span{color:#5a5168}
