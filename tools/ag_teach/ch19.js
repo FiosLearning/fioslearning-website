@@ -222,5 +222,5 @@ const G = '173A24';
   s.addText(cr.map(([t, f], i) => ({ text: t, options: { hyperlink: { url: F(f) }, breakLine: i < cr.length - 1 } })), { x: 0.6, y: 2.15, w: 6.9, h: 3.6, fontSize: 16, margin: 0, valign: 'top', paraSpaceAfter: 6, isTextBox: true });
   d.text(s, 'Content', 7.9, 1.65, 4.8, 0.4, { fontSize: 20, bold: true, color: ol });
   d.bullets(s, ['NCCA Leaving Certificate Agricultural Science specification, learning outcome 3.3.1', 'FIOS Learning chapter 19 notes, worksheet, question bank and practical sheet', 'Teagasc reseeding guidance (teagasc.ie), checked December 2026', 'Diagrams and icons: drawn for this deck, with Game Icons (CC BY 3.0) and Font Awesome Free (CC BY 4.0)'], 7.9, 2.15, 4.8, 3.9, { fontSize: 16 });
-  await d.write(process.argv[2] || 'ch19.pptx');
+  await d.write(process.argv[2] || require('path').join(__dirname, '../../ag/teach/ch19-teaching-slides.pptx'));
 })().catch((e) => { console.error(e); process.exit(1); });
