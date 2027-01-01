@@ -13,3 +13,5 @@ One deck per chapter, in `chemistry/teach/`. All text and drawings are original 
 2. `python3 build.py 5` (or `all`)
 3. Render the deck and look at every slide.
 4. `python3 register.py 5` (or `all`) adds it to the chapter page, Resource Finder data, search and overview pages.
+
+`more.py` adds the second round of content to every deck (run after `extra.py`): new slides in `y1` to `y26`, the recap questions, extra "Spot the mistake" rows and slide order. Put a new slide in place with `d.at("Title of the slide before it")`.

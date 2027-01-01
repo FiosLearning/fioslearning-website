@@ -16,7 +16,10 @@ from anim import add_timing
 CHEM = os.path.join(ROOT, 'chemistry'); CACHE = os.environ.get('ART_CACHE', '/tmp/chem_art'); SITE = 'https://fioslearning.github.io/fioslearning-website/chemistry/'
 J = lambda f: json.load(open(os.path.join(CHEM, f), encoding='utf-8'))
 from extra import TITLES as HLT, PARTS as HLP
+from more import HL as HL2, MISTAKES
+for _n, _t in HL2.items(): HLT[_n] = HLT.get(_n, []) + _t
 DEFS, NOTES, QUIZ, EXPS, NUM = J('defs.json'), J('notes.json'), J('quiz.json'), J('exps.json'), J('practice.json')['num']
+EXAM = [x for x in J('practice.json')['docs'] if x['k'] == 'exam']
 TITLES = {c['n']: c['title'] for c in J('manifest.json')['chapters']}
 W, H, M = 13.333, 7.5, 0.6
 INK, CREAM, WHITE, GOLD, GREEN, RED = '14263F', 'F7F5EE', 'FFFFFF', 'FFD166', '1B6B3A', 'B3261E'
@@ -47,6 +50,7 @@ def mix(c, k):  # tint towards white
     return ''.join('%02X' % round(int(c[i:i + 2], 16) * k + 255 * (1 - k)) for i in (0, 2, 4))
 
 def nb(t):  # keep numbers with their units, and simple reaction arrows with their neighbours
+    t = re.sub(r'(\d) %', r'\1%', t)
     return re.sub(r'(\d) (?=(?:g|kg|mg|cm³|L|mol|K|°C|kJ|J|kPa|Pa|M|V|s|min|marks?|nm|m³|m)\b)', '\\1\u00a0', t)
 
 # ---------- art ----------
@@ -103,12 +107,12 @@ def template():
 
 class Deck:
     def __init__(s, n, colors, credits):
-        s.n, s.c, s.p, s.cr = n, STRAND(n), template(), credits; s.used = []; s.colors = colors
+        s.n, s.c, s.p, s.cr = n, STRAND(n), template(), credits; s.used = []; s.colors = colors; s._at = None
         s.p.core_properties.title = f'Chapter {n}: {TITLES[n]}'; s.p.core_properties.author = 'FIOS Learning'; s.p.core_properties.subject = 'Leaving Cert Chemistry teaching slides'
 
     # -- basics --
     def slide(s, title, kick, notes, dark=False, tcol=None, tw=None):
-        sl = s.p.slides.add_slide(next(l for l in s.p.slide_layouts if l.name == 'Title Only')); s.s = sl; sl._main, sl._trig = [], []
+        sl = s.p.slides.add_slide(next(l for l in s.p.slide_layouts if l.name == 'Title Only')); s.s = sl; s.place(); sl._main, sl._trig = [], []
         t = sl.shapes.title
         z = fit(title, tw or W - 2 * M, .75, 36, 26, 1) if not dark else 40
         t.text_frame.text = title; t.text_frame.word_wrap = True; t.text_frame.vertical_anchor = MSO_ANCHOR.MIDDLE
@@ -122,6 +126,16 @@ class Deck:
         sl.notes_slide.notes_text_frame.text = notes.strip()
         if any(title.startswith(t) for t in HLT.get(s.n, [])): s.hl()
         return sl
+
+    def titles(s): return [x.shapes.title.text for x in s.p.slides]
+    def at(s, title=None):
+        """The next slides go straight after the slide with this title, or the last one that starts with it. at() goes back to the end."""
+        if title is None: s._at = None; return
+        T = s.titles(); s._at = (T.index(title) if title in T else max(i for i, t in enumerate(T) if t.startswith(title))) + 1
+    def place(s):
+        if s._at is not None: l = s.p.slides._sldIdLst; e = l[-1]; l.remove(e); l.insert(s._at, e); s._at += 1
+    def move(s, title, after):
+        l = s.p.slides._sldIdLst; T = s.titles(); e = l[next(i for i, t in enumerate(T) if t.startswith(title))]; a = l[max(i for i, t in enumerate(T) if t.startswith(after))]; l.remove(e); a.addnext(e)
 
     def hl(s): s.box('Higher Level', W - M - 1.75, .36, 1.75, .36, '5B3E96', WHITE, 15, 15, b=1, al='c', r=.5, ln=None, pad=.05, name='Higher Level')
 
@@ -226,7 +240,7 @@ class Deck:
         h = 2.8 / len(qs)
         for i, q in enumerate(qs):
             y = 3.05 + i * h; s.box(q, 6.95, y, 5.78, h - .12, WHITE, INK, 22, 16, b=1, pad=.75); s.disc(str(i + 1), 7.05, y + (h - .12 - .5) / 2, .5, s.c, z=18)
-        v = s.box(ans, M, 6.0, W - 2 * M, .9, GREEN, WHITE, 22, 15, b=1, al='c', name='Answer'); s.show(v); s.done()
+        g = s.box('Discuss, then click to check', M, 6.0, W - 2 * M, .9, mix(GREEN, .15), GREEN, 20, 15, b=1, al='c'); v = s.box(ans, M, 6.0, W - 2 * M, .9, GREEN, WHITE, 22, 15, b=1, al='c', name='Answer'); s.on(g, v); s.show(v); s.done()
 
     def outcomes(s, items):
         s.slide('What you will be able to do', 'Learning outcomes', '(2 minutes)\nRead them together. Students pick the one they feel least sure about and come back to it on the exit ticket.')
@@ -276,12 +290,12 @@ class Deck:
         if a:
             s.pic(a, M, 1.75, 5.6, 5.1, cover=bool(a.photo)); h = 5.1 / n
             for i, (hd, t) in enumerate(steps):
-                y = 1.75 + i * h; b = s.box(f'**{hd}.** {t}', 6.5, y, 6.23, h - .12, WHITE, INK, 20, 14, pad=.74); d = s.disc(str(i + 1), 6.6, y + (h - .12 - .5) / 2, .5, s.c, z=18); s.show(b, d)
+                y = 1.75 + i * h; s.wait(6.5, y, 6.23, h - .12, i, 6.6, y + (h - .12 - .5) / 2, .5); b = s.box(f'**{hd}.** {t}', 6.5, y, 6.23, h - .12, WHITE, INK, 20, 14, pad=.74); d = s.disc(str(i + 1), 6.6, y + (h - .12 - .5) / 2, .5, s.c, z=18); s.show(b, d)
         else:
             k = 2 if n in (2, 4) else 3; rows = math.ceil(n / k); w = (W - 2 * M - .3 * (k - 1)) / k; h = 5.0 / rows
             for i, (hd, t) in enumerate(steps):
                 x = M + (i % k) * (w + .3); y = 1.8 + (i // k) * h; hh = h - .22
-                b = s.box('', x, y, w, hh, WHITE, r=.16); d = s.disc(str(i + 1), x + .15, y + .15, .55, s.c, z=20)
+                s.wait(x, y, w, hh, i, x + .15, y + .15, .55, .16); b = s.box('', x, y, w, hh, WHITE, r=.16); d = s.disc(str(i + 1), x + .15, y + .15, .55, s.c, z=20)
                 u = s.text(hd, x + .85, y + .12, w - 1, .62, 22, 15, b=1); v = s.text(t, x + .2, y + .82, w - .4, hh - .92, 21, 14, va='t'); s.show(b, d, u, v)
         s.done()
 
@@ -293,6 +307,7 @@ class Deck:
         for j, r in enumerate(rows):
             y = 1.78 + (j + 1) * h; hide = []
             for i, (x, w, t) in enumerate(zip(xs, ws, r)):
+                if i and guess: s.box('?', x, y, w - .08, h - .08, 'FBFAF6', '5A6B80', 20, 13, al='c', r=.08, lw=1.25, ln='B9C2CF')
                 q = s.box(t, x, y, w - .08, h - .08, mix(s.c, .13) if i == 0 else WHITE, INK, 23, 13, b=i == 0, al='l' if i else 'c', r=.08, lw=1.25)
                 if i: hide.append(q)
             if guess: s.show(*hide)
@@ -329,7 +344,8 @@ class Deck:
         s.slide(title, 'Worked example', f'(6 minutes)\nEach click shows one line. Ask for the next line before you click.\n{note}\nQuestion: {q}\n' + '\n'.join(steps) + f'\nAnswer: {ans}')
         w = W - 2 * M - (4.3 if a else 0); s.box(q, M, 1.75, w, 1.25, mix(s.c, .13), INK, 23, 16, b=1); n = len(steps); h = min(2.85 / n, .8)
         for i, t in enumerate(steps):
-            y = 3.15 + i * h; d = s.disc(str(i + 1), M, y + (h - .46) / 2, .46, s.c, z=17); v = s.text(t, M + .65, y, w - .65, h, 24, 15); s.show(d, v)
+            y = 3.15 + i * h; s.disc(str(i + 1), M, y + (h - .46) / 2, .46, mix(s.c, .13), s.c, 17, ln=s.c); d = s.disc(str(i + 1), M, y + (h - .46) / 2, .46, s.c, z=17); v = s.text(t, M + .65, y, w - .65, h, 24, 15); s.show(d, v)
+        s.box('Answer: ?', M, 6.08, w, .8, mix(GREEN, .15), GREEN, 24, 16, b=1, al='c')
         s.show(s.box('Answer: ' + ans, M, 6.08, w, .8, GREEN, WHITE, 26, 16, b=1, al='c', name='Answer'))
         if a: s.pic(a, W - M - 4.05, 1.75, 4.05, 5.13, cover=bool(a.photo))
         s.done()
@@ -342,7 +358,7 @@ class Deck:
         if all(p.get('hl') for p in P) and not any(title.startswith(t) for t in HLT.get(s.n, [])): s.hl()
         for i, p in enumerate(P):
             x = M + i * (w + .3); s.box('', x, 1.75, w, 5.1, WHITE, r=.16); s.box(['First', 'Then', 'Challenge'][i], x + .15, 1.9, 1.5, .4, [s.c, INK, '5B3E96'][i], WHITE, 16, 14, b=1, al='c', r=.5, ln=None)
-            s.text(p['q'].replace('N_A', 'Avogadro constant'), x + .2, 2.4, w - .4, 1.95, 22, 14, va='t'); wk = [z for z in p['w']]; full = '\n'.join(wk) + ('' if re.sub(r'\s', '', p['a']) in re.sub(r'\s', '', wk[-1]) else '\n' + p['a'])
+            s.text(p['q'].replace('N_A', 'Avogadro constant').replace(' Type the number, with a minus sign if it is negative.', ''), x + .2, 2.4, w - .4, 1.95, 22, 14, va='t'); wk = [z for z in p['w']]; full = '\n'.join(wk) + ('' if re.sub(r'\s', '', p['a']) in re.sub(r'\s', '', wk[-1]) else '\n' + p['a'])
             g = s.box('Show the working', x + .15, 4.45, w - .3, 2.25, mix(GREEN, .15), GREEN, 20, 15, b=1, al='c'); v = s.box(full, x + .15, 4.45, w - .3, 2.25, GREEN, WHITE, 21, 12, al='c', gap=3, name='Working'); s.on(g, v); s.show(v)
         s.done()
 
@@ -351,7 +367,7 @@ class Deck:
         s.slide(t, k, f"(One double class)\nAim: {x['aim']}\nYou need: {x['app']}\nMethod:\n" + '\n'.join(f'{i + 1}. {m}' for i, m in enumerate(x['method'])) + '\n' + '\n'.join(f'{q}: {v}' for q, v in x['teach'].items()) + '\nDo your own risk assessment before the class.\n' + extra)
         w = min(3.95 * a.ar, 5.9) if not a.photo else 5.4; s.pic(a, M, 1.75, w, 3.95, cover=bool(a.photo)); X = M + w + .35; ww = W - M - X; h = 3.95 / len(steps)
         for i, u in enumerate(steps):
-            y = 1.75 + i * h; b = s.box(u, X, y, ww, h - .09, WHITE, INK, 20, 14, pad=.68); d = s.disc(str(i + 1), X + .1, y + (h - .09 - .46) / 2, .46, s.c, z=17); s.show(b, d)
+            y = 1.75 + i * h; s.wait(X, y, ww, h - .09, i, X + .1, y + (h - .09 - .46) / 2, .46); b = s.box(u, X, y, ww, h - .09, WHITE, INK, 20, 14, pad=.68); d = s.disc(str(i + 1), X + .1, y + (h - .09 - .46) / 2, .46, s.c, z=17); s.show(b, d)
         s.ask(*ask, y=5.9, h=.95); s.done()
 
     def vote(s, i, extra=''):
@@ -370,11 +386,11 @@ class Deck:
         s.slide('True or false? Stand up, sit down', 'Move', '(4 minutes)\nStand for true, sit for false. Click a statement, or press Next, for each answer.\n' + '\n'.join(f"{t} {'True' if v else 'False'}. {w}" for t, v, w in items))
         h = 5.1 / len(items)
         for i, (t, v, w) in enumerate(items):
-            y = 1.75 + i * h; g = s.box(t, M, y, 6.3, h - .14, WHITE, INK, 22, 15, b=1, pad=.2); r = s.box(f"**{'True' if v else 'False'}.** {w}", 7.05, y, 5.68, h - .14, GREEN if v else RED, WHITE, 20, 14, name='Answer'); s.on(g, r); s.show(r)
+            y = 1.75 + i * h; g = s.box(t, M, y, 6.3, h - .14, WHITE, INK, 22, 15, b=1, pad=.2); s.box('True or false?', 7.05, y, 5.68, h - .14, 'FBFAF6', '5A6B80', 20, 14, al='c', ln='B9C2CF'); r = s.box(f"**{'True' if v else 'False'}.** {w}", 7.05, y, 5.68, h - .14, GREEN if v else RED, WHITE, 20, 14, name='Answer'); s.on(g, r); s.show(r)
         s.done()
 
     def mistakes(s, person):
-        ms = [m[:2] for m in NOTES[str(s.n)]['m'][:4]]; s.slide('Spot the mistake', 'Fix it', '(5 minutes)\nEach student below has made a common mistake. The class corrects it in their own words, then click the bubble.\n' + '\n'.join(f'{a} Correct: {b}' for a, b in ms)); n = len(ms); h = 5.1 / n; s.pic(person, M, 1.75, 2.9, 5.1, cover=False)
+        ms = [m[:2] for m in NOTES[str(s.n)]['m'] + MISTAKES.get(s.n, [])][:4]; s.slide('Spot the mistake', 'Fix it', '(5 minutes)\nEach student below has made a common mistake. The class corrects it in their own words, then click the bubble.\n' + '\n'.join(f'{a} Correct: {b}' for a, b in ms)); n = len(ms); h = 5.1 / n; s.pic(person, M, 1.75, 2.9, 5.1, cover=False)
         for i, (a, b) in enumerate(ms):
             y = 1.75 + i * h; g = s.box('“' + a + '”', 3.8, y, 8.93, h - .14, WHITE, INK, 24, 16, b=1, al='c', r=.3); s.box('', 3.55, y + h / 2 - .2, .26, .26, WHITE, shape=S.ISOSCELES_TRIANGLE).rotation = 270
             v = s.box('✓  ' + b, 3.8, y, 8.93, h - .14, GREEN, WHITE, 24, 15, b=1, al='c', r=.3, name='Correction'); s.on(g, v); s.show(v)
@@ -408,17 +424,41 @@ class Deck:
             h = etree.SubElement(r, qn('a:hlinkClick')); h.set(qn('r:id'), rid); h.set('action', 'ppaction://hlinksldjump')
         return b, end
 
-    def exam(s, parts, scheme, tip):
+    def exam(s, parts, scheme, tip, no=''):
         parts = [(('(HL) ' if i in HLP.get(s.n, []) else '') + q, m) for i, (q, m) in enumerate(parts)]
-        s.slide('Exam-style question', 'Write it', '(10 minutes, in silence)\nThis is an original question in the style of the exam, not a past paper question.\nThe next slide has the marking.\n' + '\n'.join(f'{q} ({m})' for q, m in parts)); first = s.s
+        s.slide('Exam-style question' + no, 'Write it', '(10 minutes, in silence)\nThis is an original question in the style of the exam, not a past paper question.\nThe next slide has the marking.\n' + '\n'.join(f'{q} ({m})' for q, m in parts)); first = s.s
         n = len(parts); tot = sum(m for _, m in parts); h = 4.35 / n
         for i, (q, m) in enumerate(parts):
             y = 1.75 + i * h; s.box(q, M, y, 10.75, h - .14, WHITE, INK, 24, 15, pad=.85); s.disc('abcde'[i], M + .16, y + (h - .14 - .54) / 2, .54, s.c, z=20); s.box(f'{m} marks', 11.5, y, 1.23, h - .14, mix(s.c, .13), INK, 19, 13, b=1, al='c', pad=.03)
         s.box(f'**{tot} marks.** Tip: {tip}', M, 6.18, W - 2 * M, .7, GOLD, INK, 21, 15); s.done()
-        s.slide('Mark it like an examiner', 'Marking', '(6 minutes)\nSwap copies. Each click shows the marking for one part.\nMarks here are our own suggestion, to practise with.\n' + '\n'.join(f"({'abcde'[i]}) {t}" for i, t in enumerate(scheme)))
+        s.slide('Mark it like an examiner' + no, 'Marking', '(6 minutes)\nSwap copies. Each click shows the marking for one part.\nMarks here are our own suggestion, to practise with.\n' + '\n'.join(f"({'abcde'[i]}) {t}" for i, t in enumerate(scheme)))
         for i, t in enumerate(scheme):
-            h2 = 5.1 / n; y = 1.75 + i * h2; d = s.disc('abcde'[i], M, y + (h2 - .14 - .6) / 2, .6, s.c, z=22); v = s.box(t, M + .8, y, W - 2 * M - .8, h2 - .14, WHITE, INK, 23, 14, pad=.2); s.show(d, v)
+            h2 = 5.1 / n; y = 1.75 + i * h2; s.disc('abcde'[i], M, y + (h2 - .14 - .6) / 2, .6, s.c, z=22); g = s.box('Click to show the marking', M + .8, y, W - 2 * M - .8, h2 - .14, 'FBFAF6', '5A6B80', 20, 14, al='c', ln='B9C2CF'); v = s.box(t, M + .8, y, W - 2 * M - .8, h2 - .14, WHITE, INK, 23, 13, pad=.2, name='Marking'); s.on(g, v); s.show(v)
         s.done(); return first
+
+    def wait(s, x, y, w, h, i, dx, dy, dd, r=.12):
+        """An empty numbered place that shows the class a step is still to come."""
+        s.box('', x, y, w, h, 'FBFAF6', ln='B9C2CF', r=r); s.disc(str(i + 1), dx, dy, dd, mix(s.c, .13), s.c, 17, ln=s.c)
+
+    def exam2(s):
+        """The chapter's question from the site's exam practice, with its marking."""
+        q = next(x for x in EXAM if x['c'] == s.n)['items'][0]; P = q['parts']; n = len(P); tot = q['marks']; stem = ' '.join(q['q']); m = lambda v: f"{v} mark{'s' if v > 1 else ''}"
+        s.slide('Exam-style question 2', 'Write it', '(12 minutes, in silence)\nThis is an original question in the style of the exam, not a past paper question.\nIt is also in Exam questions on the site.\nThe next slide has the marking.\n' + stem + '\n' + '\n'.join(f"{p['id']} {p['q']} ({p['marks']})" for p in P))
+        s.box(stem, M, 1.7, W - 2 * M, 1.12, mix(s.c, .13), INK, 21, 13, b=1, pad=.2); h = 4.0 / n
+        for i, p in enumerate(P):
+            y = 2.95 + i * h; s.box(('(HL) ' if p.get('hl') else '') + p['q'], M, y, 10.75, h - .1, WHITE, INK, 22, 13, pad=.8); s.disc('abcdef'[i], M + .16, y + (h - .1 - .5) / 2, .5, s.c, z=18); s.box(m(p['marks']), 11.5, y, 1.23, h - .1, mix(s.c, .13), INK, 18, 12, b=1, al='c', pad=.03)
+        s.done(); s.slide('Mark question 2', 'Marking', '(6 minutes)\nSwap copies. Each click shows the answer to one part.\nMarks here are our own suggestion, to practise with.\n' + '\n'.join(f"{p['id']} {' '.join(p['a'])}" for p in P)); h = 5.1 / n
+        for i, p in enumerate(P):
+            y = 1.75 + i * h; s.disc('abcdef'[i], M, y + (h - .14 - .6) / 2, .6, s.c, z=22); g = s.box('Click to show the answer', M + .8, y, 9.95, h - .14, 'FBFAF6', '5A6B80', 20, 14, al='c', ln='B9C2CF'); v = s.box(' '.join(p['a']), M + .8, y, 9.95, h - .14, WHITE, INK, 22, 13, pad=.2, name='Marking'); s.on(g, v); s.show(v)
+            s.box(m(p['marks']), 11.5, y, 1.23, h - .14, mix(s.c, .13), INK, 18, 12, b=1, al='c', pad=.03)
+        s.done()
+
+    def recap(s, items):
+        """Six questions on the whole chapter. Click one for its answer."""
+        s.slide('Six things to remember', 'Recap', '(5 minutes)\nGive pairs one minute to answer all six from memory. Then click a card, or press Next, for each answer.\nUse it again at the start of the next class.\n' + '\n'.join(f'{q} {a}' for q, a in items)); w = (W - 2 * M - .5) / 3
+        for i, (q, a) in enumerate(items):
+            x = M + (i % 3) * (w + .25); y = 1.8 + (i // 3) * 2.55; g = s.box(q, x, y, w, 2.35, mix(s.c, .13), INK, 24, 16, b=1, al='c', r=.18, name=f'Question {i + 1}'); v = s.box(f'{q}\n**{a}**', x, y, w, 2.35, GREEN, WHITE, 22, 14, al='c', r=.18, gap=6, name=f'Answer {i + 1}'); s.on(g, v); s.show(v)
+        s.done()
 
     def online(s, extra):
         s.slide('Try it on your phone or laptop', 'On the website', '(Homework or 10 minutes in class)\nStudents scan the code, or click a button to open it from this slide.\n' + '\n'.join(f'{t}: {SITE}{u}' for t, u, _ in extra))
@@ -442,4 +482,7 @@ class Deck:
         s.text('\n'.join(L), M, 1.8, W - 2 * M, 5.0, 20, 12, va='t', gap=8)
         s.s.notes_slide.notes_text_frame.text = 'Drawings and text: FIOS Learning.\n' + '\n'.join(f"{s.cr[k]['what']}: {s.cr[k]['u']}" for k in s.used); s.done()
 
-    def save(s, f): s.p.save(f)
+    def save(s, f):
+        for i, x in enumerate(s.p.slides, 1):
+            for e in x._element.iter(qn('a:fld')): e.find(qn('a:t')).text = str(i)
+        s.p.save(f)

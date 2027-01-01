@@ -17,7 +17,7 @@ def dots(x, y, pts, c, z=9): return ''.join(O(x + a, y + b, z, c, INK, 3) for a,
 def ion(x, y, r, c, s): return O(x, y, r, c) + T(x, y + 12, s, 34)
 
 def x2(d, k):
-    d.table('What each model assumed', ['Model', 'Assumed', 'Could not explain'], [('Dalton', 'Atoms cannot be divided and are all alike', 'Electrons and isotopes'), ('Thomson', 'Positive charge is spread through the atom', 'Alpha particles bouncing back'), ('Rutherford', 'A tiny positive nucleus with electrons around it', 'Line spectra, and why the atom is stable')], 'A model is useful for as long as it fits the evidence.')
+    d.table('What each model assumed', ['Model', 'Assumed', 'Could not explain'], [('Dalton', 'Atoms cannot be divided. Atoms of one element are all alike', 'Electrons and isotopes'), ('Thomson', 'Positive charge is spread through the atom', 'Alpha particles bouncing back'), ('Rutherford', 'A tiny positive nucleus with electrons around it', 'Line spectra, and why the atom is stable')], 'A model is useful for as long as it fits the evidence.')
 def x4(d, k):
     d.table('Electrons in main levels', ['Element', 'Arrangement', 'Where it is'], [('Sodium, 11', '2, 8, 1', 'Period 3, Group 1'), ('Chlorine, 17', '2, 8, 7', 'Period 3, Group 17'), ('Argon, 18', '2, 8, 8', 'Period 3, Group 18'), ('Calcium, 20', '2, 8, 8, 2', 'Period 4, Group 2')], 'Levels in use give the period. Outer electrons give the group.')
 def x5(d, k):

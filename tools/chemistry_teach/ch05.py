@@ -2,7 +2,7 @@ from art import *
 W = '#fff'
 def build(d, k):
     d.cover('Why is salt made of tiny cubes?', k.hero('Sodium gives an electron to chlorine, and two hydrogen atoms share a pair'), ['ionic bonding', 'covalent bonding', 'shapes of molecules', 'tests for anions'])
-    d.starter('Sodium is dangerous. Chlorine is poisonous.', k.pick('salt', k.mini(1, 'Ions packed in a regular lattice')), 'Sodium metal explodes in water. Chlorine gas can kill you. Put them together and you get table salt.',
+    d.starter('Sodium is dangerous. Chlorine is poisonous.', k.pick('salt', k.mini(1, 'Ions packed in a regular lattice')), 'Sodium metal reacts violently with water. Chlorine gas can kill you. Put them together and you get table salt.',
               ['What changed when they reacted?', 'What did each atom gain or lose?', 'Why does the new substance behave so differently?'], 'They became ions, Na⁺ and Cl⁻. The salt has new properties because the outer electrons have changed.')
     d.outcomes(['Use the octet rule to explain why atoms bond', 'Draw ionic and covalent bonds', 'Write the formula of an ionic compound', 'Tell sigma bonds from pi bonds', 'Predict the shape of a molecule', 'Test for anions in the lab'])
     d.keywords(['Octet rule', 'Ion', 'Ionic bond', 'Covalent bond', 'Sigma bond', 'Pi bond', 'Lone pair', 'VSEPR theory'])

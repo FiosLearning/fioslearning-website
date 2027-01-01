@@ -17,7 +17,7 @@ def build(d, k):
     d.turn([67, 71, 73])
     d.picture('Three-step sums', k.mini(2, 'Grams to moles, use the ratio, then back to grams'), ['**1.** Change what you know to moles.', '**2.** Use the ratio in the balanced equation.', '**3.** Change to what they ask for: grams or litres.'], ('Which step is about chemistry and not just arithmetic?', 'Step 2. The balanced equation gives the ratio.'))
     d.worked('Mass from an equation', 'What mass of magnesium oxide forms when 6 g of magnesium burns?  2Mg + O₂ → 2MgO  (Mg 24, O 16)', ['Moles of Mg = 6 ÷ 24 = 0.25 mol', 'Ratio Mg : MgO = 2 : 2 = 1 : 1', 'Moles of MgO = 0.25 mol', 'Mass = 0.25 × 40'], '10 g', k.pick('magnesium', k.svg('Bright flame', star(190, 220, 160, '#ffe27a', 12), 380, 490, '#14263f')))
-    d.turn([79, 85, 87])
+    d.turn([79, 85, 87], 'Your turn: mass and volume')
     d.practical(5, k.svg('Two solutions in a sealed flask on a balance', R(170, 345, 320, 80, '#dfe5ec', INK, 5, 12) + R(255, 366, 150, 38, '#14311f', INK, 3, 6) + T(330, 395, '185.42 g', 28, '#7dff9b') + flask(330, 345, 1.45, '#e3f2fa', .45) + R(300, 55, 60, 26, '#8a5a2b', INK, 4, 5) + tube(330, 300, 130, '#2f7be0', .5, 34)), ['Put sodium hydroxide in the flask. Hang a small tube of copper(II) sulfate inside it.', 'Stopper the flask. Record the total mass.', 'Tilt it so that the solutions mix and react.', 'Look for the blue solid that forms.', 'Record the mass again and compare.'], ('Why must the flask be sealed?', 'So that no gas or liquid can get in or out.'))
     d.vote(2); d.vote(6)
 END = dict(

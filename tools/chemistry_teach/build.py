@@ -1,6 +1,6 @@
 """Builds the decks.  python3 build.py 5 [6 ...] | all    Output: chemistry/teach/chNN-teaching-slides.pptx"""
 import importlib, json, os, sys
-import deck, extra
+import deck, extra, more
 from deck import Art, Deck, HERE, ROOT, render_art
 from art import *
 import posters1, posters2, posters3
@@ -27,14 +27,17 @@ def links(n, sim, labs):
 
 def finish(d, k, tf, qi, words, parts, scheme, tip, sims, labs, tickets):
     """The closing slides that every chapter shares."""
-    d.truefalse(tf); d.mistakes(k.student); _, end = d.board(qi, words); d.link(end, d.exam(parts, scheme, tip)); d.online(links(d.n, sims, labs)); d.exit(*tickets)
+    tf = [more.TF.get(d.n, {}).get(i, t) for i, t in enumerate(tf)]
+    d.truefalse(tf); d.mistakes(k.student); _, end = d.board(qi, words); d.link(end, d.exam(parts, scheme, tip)); d.exam2(); d.recap(more.RECAP[d.n]); d.online(links(d.n, sims, labs)); d.exit(*tickets)
 
 def make(n):
     m = importlib.import_module('ch%02d' % n); k = Kit(n)
     for go in (0, 1):  # the first pass collects the drawings, the second places them
         d = Deck(n, k.p['bg'].split(','), CR)
         if not go: d.pic = lambda a, x, y, w, h, **z: type('Q', (), dict(box=(x, y, w, h)))()
-        m.build(d, k); getattr(extra, f'x{n}', lambda d, k: None)(d, k); finish(d, k, **m.END); d.credits()
+        m.build(d, k); getattr(extra, f'x{n}', lambda d, k: None)(d, k)
+        for t, a in more.MOVE.get(n, []): d.move(t, a)
+        getattr(more, f'y{n}')(d, k); d.at(); finish(d, k, **m.END); d.credits()
         if not go: render_art()
     return d
 
