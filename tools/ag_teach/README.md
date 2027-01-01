@@ -6,3 +6,5 @@ One deck per chapter. `tpl.js` holds the ready-made slide types used by every ch
 2. `node chNN.js ../../ag/teach/chNN-teaching-slides.pptx`
 3. Render the deck and look at every slide.
 4. `python3 register.py NN` adds it to the chapter page, Resource Finder data, search and overview pages.
+
+`t.explain()` builds a model answer step by step (question, 3 or 4 linked ideas, full answer). A chapter with its own code (19) can borrow these slide types with `meta.use`. Short last rows stretch to fill the slide, so a row never looks like an item is missing.
