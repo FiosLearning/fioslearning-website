@@ -69,3 +69,9 @@ Checks after rebuild: 1,553 slides all with speaker notes; 110 lesson-plan PDFs 
 - Each worked example reveals one step per click, then a "Your turn" slide with the answer on click. HL examples carry a gold "Higher Level" badge.
 - 190 worked examples across 31 chapters (5 to 8 each). All calculations re-checked by script.
 - Rebuild: `python3 pt.py all && python3 register.py all`.
+
+## Teaching decks reread and +25% content (Jan 2027)
+- ext.py adds per-lesson Key words (with simple English), Watch out (common mistakes) and 4-option Quick quiz slides, taken from defs.json / quiz.json, fitted inside the 60-minute lesson timing.
+- pt.py review(): Chapter review section per deck (key formulae, physics in the news, remaining key words, more common mistakes, chapter quiz).
+- ch13: added fourth thermometric property (constant-volume gas) to match the lesson intention.
+- Full content reread (all 31 chapters) + codespell/pyspellchecker: no other errors. Every deck is +25% to +37% slides.
