@@ -1,7 +1,7 @@
 """Adds or updates one TY resource bank set on the site.
    python3 tools/add_ty_set.py <folder holding set.json, L01/, L02/ ... and shared/>
 Copies the files into ty/bank/<id>/, refreshes ty/bank/index.json (the short list the TY page and search load first)
-and files-meta.json. Then run: python3 tools/build_pages.py"""
+and files-meta.json, and makes the files smaller (see shrink_files.py). Then run: python3 tools/build_pages.py"""
 import json, os, re, shutil, subprocess, sys, zipfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STD = ["slides.pptx", "worksheet.pdf", "teacher-guide.pdf", "answer-key.pdf", "at-home.pdf"]
@@ -41,6 +41,7 @@ def main(src):
         FM[pre + f] = [pages(out), max(1, round(os.path.getsize(out) / 1024))]
     json.dump(D, open(os.path.join(dst, "set.json"), "w"), ensure_ascii=False, indent=1)
     json.dump(FM, open(mp, "w"), separators=(",", ":"))
+    subprocess.run([sys.executable, os.path.join(ROOT, "tools", "shrink_files.py"), dst], check=True)  # keeps the site under the 1 GB limit
     ip = os.path.join(ROOT, "ty", "bank", "index.json"); I = json.load(open(ip))
     row = {k: D.get(k) for k in ("id", "title", "kind", "icon", "blurb")}
     row["shared"] = D.get("shared", []); row["lessons"] = [{**{k: l.get(k) for k in LIGHT}, "extras": l.get("extras", [])} for l in D["lessons"]]
