@@ -73,6 +73,10 @@ The exam countdown date is set in `learn/index.html` (`var EXAM=[2027,5,9]`, whe
 
 If you add or rename chapters, resources or key words in any Leaving Cert subject, `search.json` needs rebuilding from the subject's `manifest.json` and `defs.json` so the landing page search picks them up. For Biology, run `python3 tools/biology_index.py`, then `python3 tools/build_pages.py`. `tools/build_pages.py` rebuilds the overview pages and sitemap, and refreshes the numbers on the homepage, so run it after adding any files, lessons or modules.
 
+## Keeping the site small
+
+GitHub Pages allows 1 GB for the whole site. After adding or rebuilding PDFs or PowerPoints, run `python3 tools/shrink_files.py <folder>`, then `python3 tools/build_pages.py`. It makes the files smaller without changing how they look, and compares each one with the original before replacing it. The TY import scripts run it for you.
+
 ## Visitor counter
 
 The landing page has a visitor counter powered by GoatCounter (no cookies, no personal data). It stays hidden until `const GC=''` near the end of `index.html` is set to your GoatCounter code.
