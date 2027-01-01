@@ -8,6 +8,8 @@
       Teacher view hides XP, levels and games. Student view hides marking schemes, answer keys, lesson plans
       and teacher guides. Teachers also get Share with class, Pin to My classes, Projector mode,
       a countdown timer and a random name picker (the last two are in lib/classroom.js, loaded when first opened).
+   7. PowerPoints on phones and tablets: a tapped .pptx link opens in the slide viewer (slides/), because phones often
+      have no app that opens the file. Computers still download it.
    The reporting address is stored scrambled below and is never displayed on the page. Empty FB hides the button. */
 (function(){
 var FB = "686c316e72726f777872437c68716875696d77"; /* reporting address, scrambled so it is not readable in the code or shown on the page */
@@ -295,5 +297,25 @@ function teacherTools(){
   };
 }
 
-ready(function(){skip();titles();feedback();switcher();totop();studentView();track();viewNote();teacherTools()});
+/* 7. PowerPoints on phones and tablets */
+function handheld(){var n=navigator,u=n.userAgent||"";return /Android|iPhone|iPad|iPod|Mobile/i.test(u)||(/Macintosh/.test(u)&&n.maxTouchPoints>1)} /* an iPad calls itself a Macintosh */
+function slideTitle(a){
+  var h=a.querySelector("b,strong,h3,h4"),t=((h||a).textContent||"").replace(/\s+/g," ").trim(),box=a.parentElement,i,x=null;
+  if(/^(open|slides|lesson slides|(download )?powerpoint|download)$/i.test(t)){ /* "Slides" alone says little, so use the lesson's name from the same row or card */
+    for(i=0;i<5&&box&&box!==document.body&&!x;i++,box=box.parentElement){x=box.tagName==="TR"?box.cells[0]:box.querySelector("h1,h2,h3,h4");if(x&&x.contains(a))x=null}
+    t=(x?x.textContent:pageTitle()).replace(/\s+/g," ").trim()}
+  return t.slice(0,90)}
+function slidesOnPhone(){
+  if(!ROOT||!handheld())return;
+  document.addEventListener("click",function(e){
+    if(e.defaultPrevented||e.button||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+    var a=e.target.closest&&e.target.closest("a[href]");if(!a||!/\.pptx$/i.test(a.pathname)||a.href.indexOf(ROOT)!==0)return;
+    e.preventDefault();e.stopPropagation();
+    location.href=ROOT+"slides/?f="+encodeURIComponent(decodeURIComponent(a.href.split(/[?#]/)[0].slice(ROOT.length)))+"&t="+encodeURIComponent(slideTitle(a));
+  },true);
+}
+/* the chapter pages say "PowerPoint, downloads" on a computer and "PowerPoint, opens here" on a phone */
+if(handheld()){var hs=document.createElement("style");hs.textContent=".ppd{display:none}.ppo[hidden]{display:inline!important}";(document.head||document.documentElement).appendChild(hs)}
+
+ready(function(){slidesOnPhone();skip();titles();feedback();switcher();totop();studentView();track();viewNote();teacherTools()});
 })();
