@@ -509,7 +509,7 @@ function ttl(c){return c.title}
 function filesFor(g){return D.files.filter(function(f){return f.g===g})}
 function byTitle(t){for(var i=0;i<D.files.length;i++)if(D.files[i].t.indexOf(t)===0)return D.files[i];return null}
 function nav(on){['home','quiz','games','course'].forEach(function(k){document.getElementById('n-'+k).classList.toggle('on',k===on)})}
-function tile(f,c){return '<a class="tile" style="--c:'+c+'" href="'+f.p+'"'+(/\.docx$/.test(f.p)?' download':'')+'><span class="e">'+(SEM[f.s]||'📄')+'</span><span><b>'+esc(f.t)+'</b><small>'+(f.s==='Marking Schemes'?'Answers: try the questions first':/\.pptx$/.test(f.p)?'PowerPoint, downloads':'PDF, opens here').replace('PDF, opens here',/\.docx$/.test(f.p)?'Word file you can edit':'PDF, opens here')+'</small></span></a>'}
+function tile(f,c){return '<a class="tile" style="--c:'+c+'" href="'+f.p+'"'+(/\.docx$/.test(f.p)?' download':'')+'><span class="e">'+(SEM[f.s]||'📄')+'</span><span><b>'+esc(f.t)+'</b><small>'+(f.s==='Marking Schemes'?'Answers: try the questions first':/\.pptx$/.test(f.p)?'PowerPoint, <span class="ppd">downloads</span><span class="ppo" hidden>opens here</span>':'PDF, opens here').replace('PDF, opens here',/\.docx$/.test(f.p)?'Word file you can edit':'PDF, opens here')+'</small></span></a>'}
 function home(){
   hero.style.display='';nav('home');
   var done=LS.get('lcb_done',{}),best=LS.get('lcb_best',{}),nd=Object.keys(done).length,last=LS.get('lcb_last',0);

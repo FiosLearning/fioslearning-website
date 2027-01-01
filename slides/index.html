@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Slides · FIOS Learning</title>
+<meta name="description" content="Opens any FIOS Learning PowerPoint in the browser, so it works on phones and tablets with no app.">
+<link rel="icon" href="../brand/fios-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="slides.css">
+</head>
+<body>
+<header class="bar">
+  <a class="b" id="back" href="../"><span aria-hidden="true">✕</span> Close</a>
+  <h1 id="ttl">Slides</h1>
+  <a class="b gold" id="dl" href="#" download hidden>Download</a>
+</header>
+<main id="main">
+  <div class="stage" id="stage"><p class="msg" id="msg" role="status">Opening the slides…</p></div>
+  <p class="tip">Turn your phone sideways for bigger slides. Pinch to zoom in.</p>
+</main>
+<nav class="ctl" aria-label="Slides">
+  <button type="button" class="b" id="prev" disabled><span aria-hidden="true">‹</span> <span>Previous</span></button>
+  <span id="count" aria-live="polite"></span>
+  <button type="button" class="b gold" id="next" disabled><span id="nextt">Next</span> <span aria-hidden="true">›</span></button>
+</nav>
+<noscript><p class="msg">The slides need JavaScript to open in the browser.</p></noscript>
+<script src="../vendor/fflate-0.8.4/fflate.min.js"></script>
+<script src="pptx.js"></script>
+<script src="viewer.js"></script>
+</body>
+</html>

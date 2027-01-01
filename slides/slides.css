@@ -1,0 +1,51 @@
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;background:#10291a;color:#f7f5ee;font:16px/1.4 "Source Sans 3",system-ui,-apple-system,sans-serif}
+.bar{display:flex;align-items:center;gap:10px;background:#173a24;padding:max(8px,env(safe-area-inset-top)) max(10px,env(safe-area-inset-right)) 8px max(10px,env(safe-area-inset-left))}
+.bar h1{flex:1;min-width:0;margin:0;font-size:1rem;line-height:1.25;text-align:center;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 14px;border-radius:12px;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;font:inherit;font-weight:700;text-decoration:none;cursor:pointer;touch-action:manipulation}
+.b[hidden]{display:none}
+.b.gold{background:#ffd166;border-color:#ffd166;color:#3b2c00}
+.b:disabled{opacity:.4;cursor:default}
+.b:focus-visible,.stage :focus-visible{outline:3px solid #ffd166;outline-offset:2px}
+main{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:12px;padding:10px 0}
+.stage{position:relative;overflow:hidden;background:#fff;color:#14263f;width:100%;display:grid;place-items:center;touch-action:pan-y pinch-zoom}
+.stage .msg{padding:56px 20px;text-align:center;margin:0;font-size:1.1rem}
+.msg .b{margin-top:14px;border-color:#ffd166}
+.tip{margin:0;padding:0 16px;text-align:center;color:#d9e4dc}
+.ctl{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#173a24;padding:10px max(12px,env(safe-area-inset-right)) max(10px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left))}
+.ctl .b{min-width:112px;min-height:48px}
+#count{font-weight:700;text-align:center}
+@media(orientation:landscape),(min-width:700px){.tip{display:none}}
+/* a phone on its side: the buttons move to the two edges so the slide gets the whole height */
+@media(orientation:landscape) and (max-height:520px){
+  .bar,.ctl{display:contents}.bar h1{display:none}
+  main{padding:0;height:100vh;height:100dvh}
+  .b,.ctl .b{position:fixed;z-index:5;min-width:0;width:78px;gap:3px;padding:0 2px;font-size:.82rem;background:#173a24}
+  .b.gold,.ctl .b.gold{background:#ffd166}
+  .stage .b{position:static;width:auto;padding:0 14px}
+  #back{left:max(6px,env(safe-area-inset-left));top:8px}
+  #dl{right:max(6px,env(safe-area-inset-right));top:8px}
+  #prev{left:max(6px,env(safe-area-inset-left));bottom:10px}
+  #next{right:max(6px,env(safe-area-inset-right));bottom:10px}
+  #count{position:fixed;right:max(6px,env(safe-area-inset-right));width:78px;top:calc(50% - 10px);font-size:.85rem}
+}
+
+/* the slide itself: drawn at full size, then scaled to fit */
+.sl{position:absolute;left:0;top:0;transform-origin:0 0;overflow:hidden;font-kerning:normal;user-select:none;-webkit-user-select:none}
+.sl *{box-sizing:border-box}
+.sl .o{position:absolute}
+.sl .o>svg{position:absolute;left:0;top:0;width:100%;height:100%;min-width:1px;min-height:1px;overflow:visible}
+.sl .im{position:absolute;inset:0;overflow:hidden}
+.sl .im img{position:absolute;max-width:none;display:block;-webkit-user-drag:none}
+.sl .tx{position:absolute;inset:0;display:flex;flex-direction:column}
+.sl .p{white-space:pre-wrap;overflow-wrap:break-word;flex:none;width:100%}
+.sl .nw .p{white-space:pre;width:auto}
+.sl .bu{display:inline-block;white-space:pre;text-indent:0}
+.sl .tap{cursor:pointer}
+.sl a{color:inherit}
+.sl table{position:absolute;left:0;top:0;border-collapse:collapse;table-layout:fixed}
+.sl td{overflow-wrap:break-word}
+.sl .hid{visibility:hidden!important;opacity:0}
+.sl .o{transition:opacity .35s}
+@media(prefers-reduced-motion:reduce){.sl .o{transition:none}}
