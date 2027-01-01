@@ -39,7 +39,7 @@ L1 = dict(
              rows=[["Mercury-in-glass", "Length of liquid column", "−39 to 356 °C", "Cheap; mercury dangerous if broken"],
                    ["Alcohol-in-glass", "Length of liquid column", "−114 to 78 °C", "Cheap, portable"],
                    ["Platinum resistance", "Electrical resistance", "−200 to 1200 °C", "Very accurate; slow to respond"],
-                   ["Thermocouple", "Voltage (emf)", "−250 to 1500 °C", "Small; follows rapid changes"]],
+                   ["Thermocouple", "Voltage (emf)", "−250 to 1500 °C", "Small; follows rapid changes"], ["Constant-volume gas", "Pressure of a fixed mass of gas", "−270 to 1500 °C", "Very accurate: the standard; bulky and slow"]],
              plan="Types of thermometer; colour as a fourth property (furnaces, crystals)."),
         dict(k="check", t="Practice", m=18, qs=[("Convert 37 °C to kelvin.", "310.15 K"), ("Convert 77 K to °C.", "−196.15 °C"),
                                                 ("A temperature rises from 20 °C to 50 °C. What is the rise in kelvin?", "30 K"),

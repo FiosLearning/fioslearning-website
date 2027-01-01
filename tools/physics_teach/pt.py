@@ -401,6 +401,109 @@ class Deck:
         paras.append((("Look back: ", True, C["blue"]), ("can you do everything on the learning intentions slide?", False, C["ink"])))
         s.fitted(sl, 0.6, 2.1, 12.1, 4.7, paras, 28, 16, gap=0.6)
 
+
+    # ---------- January 2027 extras: key words, common mistakes, quick quiz, chapter review ----------
+    def _word_cards(s, sl, items, y0=2.0, H=4.85):
+        n = len(items); gap = 0.15; h = min(1.45, (H - gap * (n - 1)) / n); y = y0
+        dh = (h - 0.12) * 0.56; ph = (h - 0.12) - dh
+        tsz = min(best([t], 3.0, h - 0.1, 24, 12, True) for t, d, p in items)
+        dsz = min(best([d], 8.4, dh, 20, 12) for t, d, p in items)
+        psz = min(min(best(["In simple English: " + p], 8.4, ph, 18, 11) for t, d, p in items), dsz)
+        for term, d, p in items:
+            s.rect(sl, 0.6, y, 12.1, h, C["card"], C["line"], MSO_SHAPE.ROUNDED_RECTANGLE, 0.08)
+            s.rect(sl, 0.6, y, 0.12, h, C["gold"])
+            s.text(sl, 0.9, y + 0.05, 3.0, h - 0.1, term, tsz, C["blue"], True, anchor=MSO_ANCHOR.MIDDLE)
+            s.text(sl, 4.1, y + 0.06, 8.4, dh, nb(d), dsz, C["ink"], anchor=MSO_ANCHOR.BOTTOM)
+            pp = [(("In simple English: ", True, C["green"]), (nb(p), False, C["green"]))]
+            s.text(sl, 4.1, y + 0.06 + dh, 8.4, ph, pp, psz, anchor=MSO_ANCHOR.TOP)
+            y += h + gap
+
+    def _word_groups(s, items):
+        for per in (4, 3, 2, 1):
+            groups = [items[i:i + per] for i in range(0, len(items), per)]
+            ok = True
+            for g in groups:
+                h = min(1.45, (4.85 - 0.15 * (len(g) - 1)) / len(g)); dh = (h - 0.12) * 0.56; ph = (h - 0.12) - dh
+                for term, d, p in g:
+                    if not (fits([term], 12, 3.0, h - 0.1, True) and fits([d], 12, 8.4, dh) and fits(["In simple English: " + p], 11, 8.4, ph)): ok = False
+            if ok: return groups
+        raise ValueError("Key words do not fit: %r" % (items[:1],))
+
+    def words(s, b):
+        groups = s._word_groups(b["items"])
+        for k, g in enumerate(groups):
+            sl = s.new(b["t"] + (" (%d of %d)" % (k + 1, len(groups)) if len(groups) > 1 else ""), "Key words", notes=b.get("note", s.DEFAULT["words"]))
+            s._word_cards(sl, g)
+
+    def mistakes(s, b):
+        sl = s.new(b["t"], "Watch out", notes=b.get("note", s.DEFAULT["mistakes"]))
+        n = len(b["pts"]); gap = 0.2; h = min(1.6, (4.85 - gap * (n - 1)) / n); y = 2.0
+        for p in b["pts"]:
+            s.rect(sl, 0.6, y, 12.1, h, C["card"], C["line"], MSO_SHAPE.ROUNDED_RECTANGLE, 0.08)
+            s.rect(sl, 0.85, y + h / 2 - 0.3, 0.6, 0.6, "#B3261E", shape=MSO_SHAPE.OVAL)
+            s.text(sl, 0.85, y + h / 2 - 0.3, 0.6, 0.6, "!", 24, "#FFFFFF", True, PP_ALIGN.CENTER, MSO_ANCHOR.MIDDLE)
+            s.text(sl, 1.7, y + 0.06, 10.8, h - 0.12, nb(p), best([p], 10.8, h - 0.12, 26, 14), C["ink"], anchor=MSO_ANCHOR.MIDDLE)
+            y += h + gap
+
+    def mcq(s, b, kicker="Quick quiz"):
+        sl = s.new(b["t"], kicker, notes=b.get("note", s.DEFAULT["mcq"]) + " Answer: %s (%s)." % ("ABCD"[b["a"]], b["o"][b["a"]]))
+        s.rect(sl, 0.6, 1.95, 12.1, 1.2, C["soft"], None, MSO_SHAPE.ROUNDED_RECTANGLE, 0.1)
+        s.fitted(sl, 0.85, 2.0, 11.6, 1.1, [nb(b["q"])], 26, 14, col=C["navy"], bold=True, anchor=MSO_ANCHOR.MIDDLE)
+        ow, oh = 5.95, 1.05; xs = (0.6, 6.75); ys = (3.35, 4.55); osz = min(best([nb(o)], ow - 1.2, oh - 0.1, 24, 13) for o in b["o"])
+        hit = None
+        for k, o in enumerate(b["o"]):
+            x, y = xs[k % 2], ys[k // 2]
+            s.rect(sl, x, y, ow, oh, C["card"], C["line"], MSO_SHAPE.ROUNDED_RECTANGLE, 0.15)
+            s.rect(sl, x + 0.18, y + oh / 2 - 0.28, 0.56, 0.56, C["blue"], shape=MSO_SHAPE.OVAL)
+            s.text(sl, x + 0.18, y + oh / 2 - 0.28, 0.56, 0.56, "ABCD"[k], 18, "#FFFFFF", True, PP_ALIGN.CENTER, MSO_ANCHOR.MIDDLE)
+            s.text(sl, x + 0.95, y + 0.05, ow - 1.1, oh - 0.1, nb(o), osz, C["ink"], anchor=MSO_ANCHOR.MIDDLE)
+            if k == b["a"]:
+                hit = s.rect(sl, x - 0.05, y - 0.05, ow + 0.1, oh + 0.1, None, C["green"], MSO_SHAPE.ROUNDED_RECTANGLE, 0.15, lw=4.5)
+        bg = s.rect(sl, 0.6, 5.78, 12.1, 1.1, "#E3F1E8", None, MSO_SHAPE.ROUNDED_RECTANGLE, 0.12)
+        txt = [(("Answer %s. " % "ABCD"[b["a"]], True, C["green"]), (nb(b["e"]), False, C["green"]))]
+        tb = s.text(sl, 0.85, 5.82, 11.6, 1.02, txt, best(["Answer A. " + b["e"]], 11.6, 1.02, 20, 11), anchor=MSO_ANCHOR.MIDDLE)
+        s.animate(sl, [hit, bg, tb])
+
+    def review(s):
+        R = s.ch.get("review")
+        if not R: return
+        sl = s.new("", dark=True)
+        s.text(sl, 0.8, 1.6, 11, 0.5, "CHAPTER REVIEW", 20, C["gold2"], True)
+        s.text(sl, 0.8, 2.2, 11.6, 1.8, "Chapter %d in review" % s.ch["n"], 48, "#FFFFFF", True, anchor=MSO_ANCHOR.MIDDLE)
+        s.text(sl, 0.8, 4.4, 11.6, 0.6, "Key formulae, physics in the news, key words and a quiz · for revision, homework or a cover lesson", 20, "#DCE6F2")
+        sl.notes_slide.notes_text_frame.text = "The chapter review is not part of the timed lessons. Use it at the end of the chapter, for revision before a test, for homework or in a cover lesson."
+        F = R["formulas"]
+        for k in range(0, len(F), 6):
+            g = F[k:k + 6]
+            sl = s.new("Key formulae" + (" (continued)" if k else ""), "Chapter review", notes="Students cover the formula side and recall each one from its name. Remind them which are in the Formulae and Tables booklet.")
+            n = len(g); gap = 0.12; h = min(1.0, (4.85 - gap * (n - 1)) / n); y = 2.0
+            fsz = min(best([f], 7.3, h - 0.1, 28, 14, True) for f, t in g); lsz = min(best([t], 4.2, h - 0.1, 22, 12, True) for f, t in g)
+            for f, t in g:
+                s.rect(sl, 0.6, y, 12.1, h, C["card"], C["line"], MSO_SHAPE.ROUNDED_RECTANGLE, 0.1)
+                s.text(sl, 0.9, y, 4.2, h, t, lsz, C["blue"], True, anchor=MSO_ANCHOR.MIDDLE)
+                s.text(sl, 5.2, y, 7.3, h, f, fsz, C["navy"], True, anchor=MSO_ANCHOR.MIDDLE)
+                y += h + gap
+        for c in R["cases"]:
+            sl = s.new(c["title"], "Physics in the news", notes="A real story linked to this chapter (%s, %s). The full story, with exam-style questions and a marking scheme, is in Physics in the news on the FIOS Learning Physics site. Ask: which ideas from this chapter does the story use?" % (c["src"], c["date"]))
+            s.text(sl, 0.6, 1.9, 12.1, 0.4, "%s · %s" % (c["src"], c["date"]), 16, C["mute"])
+            paras = list(c["summary"])
+            while paras:
+                try:
+                    s.fitted(sl, 0.6, 2.4, 7.6, 4.45, paras, 22, 13, bullets=True, gap=0.3); break
+                except ValueError: paras = paras[:-1]
+            facts = c.get("facts", [])[:4]
+            if facts:
+                s.rect(sl, 8.5, 2.4, 4.2, 4.45, C["soft"], None, MSO_SHAPE.ROUNDED_RECTANGLE, 0.06)
+                s.text(sl, 8.75, 2.5, 3.8, 0.4, "Key facts", 18, C["blue"], True)
+                fp = [((a + ": ", True, C["navy"]), (nb(v), False, C["ink"])) for a, v in facts]
+                s.fitted(sl, 8.75, 3.0, 3.8, 3.75, fp, 18, 11, gap=0.3)
+        if R["words"]:
+            s.words(dict(t="Key words: the rest of the chapter", items=[(d["t"], d["d"], d["p"]) for d in R["words"]]))
+        if R["mistakes"]:
+            s.mistakes(dict(t="More common mistakes", pts=R["mistakes"][:4]))
+        for q in R["mcq"]:
+            s.mcq(dict(t="Chapter quiz", q=q["q"], o=q["o"], a=q["a"], e=q["e"]), "Chapter review")
+
     DEFAULT = {
         "concept": "Take the points one at a time. After the last one, ask a student to explain the idea back in their own words.",
         "image": "Ask students what they notice in the diagram before you explain it, then talk it through using the caption.",
@@ -412,6 +515,9 @@ class Deck:
         "task": "Circulate while students work. Take answers from two or three students before moving on.",
         "check": "Students answer on mini-whiteboards or in their copies. Answers are on the next slide.",
         "we": "Click to reveal one step at a time. Then students try the Your turn question.",
+        "words": "Read each definition, then its simple English version. Students cover the definitions and test each other: the definitions are asked word for word in the exam.",
+        "mistakes": "Read each mistake and ask the class why it is wrong before you explain. These come up often in exam answers.",
+        "mcq": "Students choose A, B, C or D (show of fingers or mini-whiteboards). Click to highlight the answer and show the explanation.",
     }
 
     def fill_notes(s, b):
@@ -446,6 +552,7 @@ class Deck:
             s.text(sl, 0.8, 4.4, 11.6, 0.6, "Chapter %d: %s · for revision, homework or early finishers" % (s.ch["n"], s.ch["title"]), 20, "#DCE6F2")
             sl.notes_slide.notes_text_frame.text = "These worked examples are not part of the timed lessons. Use them for revision, homework, early finishers or a cover lesson. Each has a Your turn question."
             for b in s.ch["extra"]: s.we(b)
+        s.review()
         s.p.save(out)
         return s.n
 
@@ -533,6 +640,10 @@ def plan(ch, i, L, deckname, out_docx):
             for st_ in b["steps"]: para(d, "    " + st_, 10, after=1)
             para(d, "Answer: " + b.get("ans", ""), 10.5, True, after=2)
             if b.get("yt"): para(d, [("Your turn: " + b["yt"][0] + "  ", False), ("Answer: " + b["yt"][1], True)], 10.5, after=4)
+        if b["k"] == "mcq":
+            para(d, "Quick quiz", 11, True, C["navy"], 2)
+            para(d, b["q"] + "  " + "   ".join("%s. %s" % ("ABCD"[j], o) for j, o in enumerate(b["o"])), 10.5, after=2)
+            para(d, [("Answer: %s. %s  " % ("ABCD"[b["a"]], b["o"][b["a"]]), True), (b["e"], False)], 10.5, after=4)
     para(d, "Exit ticket", 11, True, C["navy"], 2)
     for k, (q, a) in enumerate(L["exit"]): para(d, [("%d. %s  " % (k + 1, q), False), ("Answer: " + a, True)], 10.5, after=2)
     heading(d, "Differentiation")
@@ -556,7 +667,7 @@ def teaching_notes(d, L):
     t0 = L.get("starter_min", 5) + 2
     for b in L["blocks"]:
         k = b["k"]
-        if k in ("check", "example", "we"):
+        if k in ("check", "example", "we", "mcq"):
             t0 += b["m"]; continue
         para(d, [("%d–%d min · " % (t0, t0 + b["m"]), True), (b["t"], True)], 11, col=C["navy"], after=2)
         if k in ("concept", "task"):
@@ -577,6 +688,10 @@ def teaching_notes(d, L):
                     para(d, "; ".join("%s: %s" % (h, c) for h, c in zip(hd, r) if c), 10.5, after=2)
         elif k == "image":
             para(d, b.get("cap", ""), 10.5, after=2)
+        elif k == "words":
+            for term, df, pl in b["items"]: para(d, [(term + ": ", True), (df + " ", False), ("Simple English: " + pl, False)], 10.5, after=2)
+        elif k == "mistakes":
+            bullets(d, b["pts"], 10.5)
         elif k == "lab":
             para(d, [("Aim: ", True), (b["aim"], False)], 10.5, after=2)
             if b.get("data"):
@@ -594,7 +709,7 @@ def sequence(L):
            ("Intentions", 2, "Share the learning intentions.", str(L["_first"] + 3))]
     for b in L["blocks"]:
         sl = str(b["_slide"]) if b["_slide"] == b["_last"] else "%d–%d" % (b["_slide"], b["_last"])
-        seq.append((b.get("phase", {"lab": "Experiment", "task": "Student task", "check": "Check", "example": "Worked example", "we": "Worked example"}.get(b["k"], "Teach")), b["m"], b.get("plan", b.get("note", b["t"])), sl))
+        seq.append((b.get("phase", {"lab": "Experiment", "task": "Student task", "check": "Check", "example": "Worked example", "we": "Worked example", "words": "Key words", "mistakes": "Teach", "mcq": "Quick quiz"}.get(b["k"], "Teach")), b["m"], b.get("plan", b.get("note", b["t"])), sl))
     seq.append(("Exit ticket", L.get("exit_min", 5), "Exit ticket, then set homework.", "%d–%d" % (L["_exit"], L["_last"])))
     return seq
 
@@ -653,6 +768,7 @@ def build(n):
     ch = mod.CH
     if hasattr(mod, "art"): mod.art()
     nwe = merge_we(ch, n)
+    import ext; nex = ext.add(ch, n)
     out = os.path.join(ROOT, "physics", "teach", "%02d" % n); os.makedirs(out, exist_ok=True)
     deckname = "ch%02d-teaching-slides.pptx" % n
     D = Deck(ch); nslides = D.build(os.path.join(out, deckname))
@@ -663,7 +779,7 @@ def build(n):
     to_pdf(docs, out)
     for p in docs:
         if not os.path.exists(p[:-5] + ".pdf"): raise SystemExit("PDF missing: " + p)
-    print("Chapter %d: %d slides, %d lesson plans, %d worked examples" % (n, nslides, len(docs), nwe))
+    print("Chapter %d: %d slides, %d lesson plans, %d worked examples, %d extra lesson blocks" % (n, nslides, len(docs), nwe, nex))
     return ch
 
 
